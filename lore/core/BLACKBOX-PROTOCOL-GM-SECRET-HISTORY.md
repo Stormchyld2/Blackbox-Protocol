@@ -413,7 +413,7 @@ These are fictional setting figures for future development. They are not intende
 |---|---|---|---|---|
 | Eleanor Vale | Deceased Looking Glass engineer | Original technical aims and objections | Later Protocol operations | Archival testimony and engineering notes |
 | Graham Ellison | Deceased continuity planner | Exceptional-authority arguments | Later abuses | Misquoted writings and conflicting interpretations |
-| Miriam Saye | Retired legal adviser, historical record | Early safeguard disputes | Full 2017 system inventory | Legal trail and reform precedent |
+| Miriam Saye | Deceased legal adviser (2012, working chronology); historical papers | Early safeguard disputes | Full 2017 system inventory | Legal trail and reform precedent |
 | Tomas Aranda | Deceased logistics researcher | Local resilience concepts | Later classified annexes | Global perspective and overlooked archives |
 | Martin Kessler | Former senior official | Port Meridian misconduct and suppression | Every later successor system | Historical accountability |
 | Leena Okafor | Former compliance analyst | Port Meridian irregularities | Whole Blackbox architecture | Credible witness with limited scope |
