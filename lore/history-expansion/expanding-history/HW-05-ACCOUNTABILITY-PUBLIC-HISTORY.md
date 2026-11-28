@@ -39,6 +39,8 @@ The Greybridge Hearings of 2024 returned attention to emergency-contract oversig
 
 By January 2026, this history is accessible through court records, published inquiries, union archives, professional literature and journalism. It provides substantial opportunities for citizens and professionals to examine the institutions on which they depend. It also demonstrates that reform is possible, even when its results are incomplete.
 
+The same questions of accountability apply to international assistance and security work. A useful service does not excuse misconduct by an official responsible for it, and an allegation concerning one contractor does not establish the guilt of every employee. The consequences of a disputed intervention may outlast the immediate emergency, particularly where local authorities must reconsider the relationships established during recovery. Such questions belong to the wider public debate over foreign assistance, sovereignty and the responsibilities of personnel working abroad. Particular cases require their own evidence.
+
 ## Editorial boundary
 
 Player-safe companion to HW-05. The classified decision chain, internal objections, named restricted reviews and Kessler's private motivations remain in the GM account. Okafor is not publicly identified as the Port Meridian analyst. Public allegations are not treated as proven beyond established findings. New fictional public developments are working branch canon. No future collapse is implied.
