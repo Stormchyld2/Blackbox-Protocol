@@ -1,0 +1,54 @@
+# G03-CO — Colombia: Beyond the Cartel Era
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Colombia's Caribbean and Pacific coasts, Andean cities, coffee-growing districts, eastern plains and Amazonian communities support different forms of commerce, culture and political life. Organized crime is a major historical and campaign subject, not a universal explanation for Colombian society.
+
+## Historical foundations
+
+**CO-R01 | 1810–1886 | Independence and republican development (REAL).** The independence movement began in 1810; the Republic of Colombia commonly called Gran Colombia was founded in 1819. Its dissolution around 1830 and subsequent constitutional development culminated in the 1886 constitution. Panama's later separation in 1903 remains historical fact. [C1, C2]
+
+**CO-R02 | 1940s–1970s | La Violencia and political transition (REAL).** Partisan violence devastated communities in the late 1940s and 1950s. The National Front power-sharing arrangement operated from 1958 to 1974. The emergence of guerrilla organizations and the ensuing armed conflict retain their documented historical context. [C1]
+
+**CO-R03 | 1970s–1990s | Cartel ascendancy and fragmentation (REAL).** The international narcotics trade expanded, with the Medellín cartel prominent in the 1980s and the Cali cartel in the early 1990s. Their competition, corruption, violence against civilians and institutions, and eventual dismantling remain factual. Smaller criminal organizations subsequently competed for influence; neither cartel is assigned a fictional Blackbox origin or survival. [C3, C4]
+
+**CO-R04 | 1991 | Constitutional reform (REAL).** The new constitution restructured political and legal institutions. The actual constitutional process and its relationship with contemporary political violence remain intact. [C4]
+
+**CO-R05 | 2011 | Coffee Cultural Landscape (REAL).** UNESCO inscribed the Coffee Cultural Landscape of Colombia as a World Heritage property, recognizing the country's longstanding agricultural traditions and distinctive cultural landscape. [C5]
+
+**CO-R06 | 2016 | Peace agreement (REAL).** The government and FARC-EP concluded a revised final peace agreement on 24 November 2016. Implementation, transitional justice, the experiences of victims and continuing insecurity remain distinct from fictional developments. The agreement did not end every form of armed violence. [C6]
+
+**CO-R07 | 2016–2018 | Colombia BIO expeditions (REAL).** Colombian scientific institutions and universities undertook biodiversity exploration through the Colombia BIO initiative. The program remains a real scientific achievement independent of fictional anomaly research. [C7]
+
+## Original developments
+
+**CO-F01 | 1997–2006 | The Cinder Ridge Cartel (WORKING FICTION).** Following the fragmentation of the large historical cartels, a fictional narcotics organization arose in invented inland districts. Its leadership pursued influence through intimidation and corruption, drawing opposition from local prosecutors, civic groups and rival criminals. A series of convictions weakened its central leadership by 2006; survivors and victims retain different accounts of the period. No actual cartel is depicted as its parent organization. Its legacy supports cold-case investigations, victim advocacy and historical campaigns.
+
+**CO-F02 | 2001–2010 | The Indigo Quay Syndicate (WORKING FICTION).** A separate fictional criminal organization acquired influence over businesses in invented coastal communities through extortion and illicit commerce. Competition with Cinder Ridge produced a period of insecurity and displacement. Investigations and internal fragmentation diminished its influence by 2010, although some former associates remained active independently. The two organizations are not national powers; no actual ports, routes or businesses are implicated.
+
+**CO-F03 | 2007–2012 | The Lantern Docket Inquiry (WORKING FICTION).** Investigators and independent reporters exposed apparent links between fictional municipal officeholders, commercial contractors and organized crime. Court proceedings established some allegations while rejecting others. The cases prompted local civic reform and generated a surviving record useful to legal, journalistic and forensic campaigns. No actual politician or official is accused.
+
+**CO-F04 | 2009–2016 | The Mountain Cup Renaissance (WORKING FICTION).** Independent growers, roasters and culinary educators in invented coffee districts developed a regional competition and apprenticeship circuit emphasizing distinctive local products. Successful participants established small businesses and professional exchanges. Players may compete, establish businesses or develop contacts through agricultural and culinary campaigns. Actual coffee institutions and UNESCO status remain intact.
+
+**CO-F05 | 2012–2019 | The Highland Rehabilitation Workshop (WORKING FICTION).** Colombian clinicians, engineers and patient advocates established an independent project developing affordable, maintainable rehabilitation equipment. Successful clinical evaluation enabled modest expansion and technical training. The project supports medical, engineering and community campaigns and makes no claim of extraordinary technology.
+
+**CO-F06 | 2017–2021 | The Return Road Initiative (WORKING FICTION).** Displaced families in invented districts organized local reconstruction, schooling and livelihood projects with lawful assistance. Outcomes varied according to local conditions; some families returned, others chose permanent relocation. The initiative is distinct from official peace-agreement programs and supports humanitarian, legal and community-centered campaigns.
+
+**CO-F07 | 2019–2025 | The Glass Ledger Prosecutions (WORKING FICTION).** A series of fictional financial investigations examined suspected laundering of narcotics proceeds and public-contract corruption involving unrelated private enterprises. Convictions in some cases and unresolved allegations in others produced lasting political debate. The investigations provide campaign opportunities in forensic accounting, witness support and public-interest journalism without detailing criminal methods or implicating actual firms.
+
+**CO-F08 | 2022–2025 | The Ember Meridian Network (WORKING FICTION).** An emerging fictional organized-crime network became the subject of several independent investigations concerning extortion and narcotics offenses. Its degree of internal unity and the identities of its senior figures remain disputed in the public record. By January 2026 it presents an active antagonist for investigative campaigns, without a predetermined outcome or nationwide control. No actual criminal organization or Blackbox affiliation is established.
+
+## Colombia in January 2026
+
+Colombia remains a functioning constitutional republic with diverse regions, major urban economies, cultural industries, scientific institutions and unresolved security and social challenges. Campaigns can address organized crime, financial investigations, public corruption, journalism, humanitarian recovery, medicine, agricultural enterprise and technical innovation. Cartel histories are presented through their effects on communities and institutions rather than as a model for criminal operations.
+
+## Sources and editorial status
+
+C1 US Department of State, historical background: https://2009-2017.state.gov/outofdate/bgn/colombia/168550.htm
+C2 Norwegian Agency for Development Cooperation, country evaluation brief: https://www.norad.no/contentassets/2e78cd85c6554abfab36f7194f612367/8.20-country-evaluation-brief---colombia
+C3 Congressional Research Service, Colombia: The Problem of Illegal Narcotics and U.S.-Colombian Relations: https://www.everycrsreport.com/reports/98-152F.html
+C4 Inter-American Development Bank, effects of the 1991 constitution: https://publications.iadb.org/publications/english/document/Political-Institutions-and-Policy-Outcomes-in-Colombia-The-Effects-of-the-1991-Constitution.pdf
+C5 UNESCO: https://whc.unesco.org/en/list/1121/
+C6 UN Peacemaker, agreement database: https://peacemaker.un.org/en/areas-of-work/peace-agreements-database-and-language-of-peace-tool/peace-agreements-search?field_country_entity_target_id=Colombia
+C7 Colombian Ministry of Science: https://minciencias.gov.co/portafolio/colombia-bio/expedicion-bio
+
+Initial source excerpts reviewed 28 November 2026. Eight fictional developments are working drafts pending creator approval. Fictional organization names, Spanish-language equivalents, exact locations, cross-corpus continuity and full historical context require further verification. No national borders, real institutional histories, later-era outcomes or game mechanics changed.
