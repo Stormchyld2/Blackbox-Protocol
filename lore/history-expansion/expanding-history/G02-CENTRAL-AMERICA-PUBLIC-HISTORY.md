@@ -23,6 +23,16 @@ Belize in 2026 offers coastal research, tourism, business and environmental inve
 
 The business has brought opportunities for local suppliers, skilled workers and professional services. Its long-term presence also provides grounds for public debate over employment, foreign investment, environmental responsibility and the limits of private security authority. Belizean institutions and communities retain their own interests and decisions. The company's name, founder, corporate governance, exact fictional locality and establishment date remain to be developed; no real facility, protected area or company is implicated.
 
+### Blackwater Point Regional Operations Center
+
+The fictional coastal locality of Blackwater Point lies in the broad Stann Creek District setting. The creator approved a permanent, developed regional compound there, separate from actual military installations, communities and protected areas. Its precise boundaries and mapped location are not established. The locality name is subject to a naming review because of its resemblance to a historical real-world private security brand; no affiliation is implied.
+
+The company established a regional commercial presence in 2002–2004, followed by a permanent compound in 2005–2006. Residential and administrative facilities expanded in 2009–2013, maritime, medical and technical services in 2014–2018, and modernization continued in 2019–2025. By January 2026 the permanent campus includes administrative and liaison offices, professional training facilities, engineering workshops, maritime services, medical care, logistics support and staff accommodation. A neighboring fictional civilian community developed its own businesses and services alongside it. Dates are working history; the exact establishment date remains open.
+
+The company is independently owned, not controlled by Cindrix, Halden, Vantrell, Veydran or another established corporate group. Its founder, corporate name and governance remain under development.
+
+**BZ-R03 | 1994 onward | British defense training presence (REAL).** The British Army Training Support Unit Belize was formed in 1994 and shares Price Barracks with the Belize Defence Force. Belize also has a documented security cooperation relationship with the United States. These arrangements remain distinct from BZ-F02; no real military unit is assigned fictional operations or wrongdoing. Sources: UK Parliament, Military Aid: Belize, 27 January 2009, https://hansard.parliament.uk/commons/2009-01-27/debates/09012749000133/MilitaryAidBelize ; UK Defence Infrastructure Organisation, Transforming the British Army estate in Belize, 21 November 2022, https://insidedio.blog.gov.uk/2022/11/21/transforming-the-british-army-estate-in-belize/ ; US Department of State, U.S. Relations With Belize (archived 2021–2025), https://2021-2025.state.gov/u-s-relations-with-belize/ . Official source excerpts reviewed; detailed source reconciliation pending.
+
 ## Guatemala
 
 **GT-R01 | 1821–1839 | Independence and the federation (REAL).** Independence from Spain and participation in the Central American federation form part of Guatemala's state history. Maya peoples and their histories long predate the republic. [A3, A6]
