@@ -181,6 +181,12 @@ The records sit in several places: sealed government archives, Cindrix's legal d
 
 ---
 
+## International private military presence — approved development direction
+
+By January 2026 Cindrix and Northreach Global Security Ltd. (NGS) are the two prominent allied international private military contractors in the fictional setting. Cindrix maintains permanent international operational facilities of its own; their locations, dates, legal arrangements, personnel establishments and public or restricted status remain for regional history and HW-10/11 development. Northreach's Belize regional headquarters is independently owned and governed. Corporate partnership does not confer shared command, and neither contractor is identical to directly assigned Blackbox personnel.
+
+A third prominent but smaller independent international private military organization is to be developed as a recurring antagonist. Its identity, national origin, ownership, leadership, history and relationships remain open. Antagonism arises from the organization's fictional decisions and interests, not nationality or an assumption that every employee is culpable. Other government forces, local security companies and independent operators remain part of the setting. Do not retroactively identify the proposed Field Services Group 7 (Seven) with the entire Cindrix military establishment or settle its proposed dissolution through this direction alone.
+
 ## Reconciliation register
 
 **Approved direction (Jason, 2026-11-26):** Cindrix entered private security and independent contracting in a late-1980s conflict (placed in Operation Earnest Will, 1987–88), so it was established before Desert Storm; it was prominent in Desert Storm and Operation Iraqi Freedom; it took part in classified operations, including fictional conflicts, that resolved global threats before the public heard of them.
