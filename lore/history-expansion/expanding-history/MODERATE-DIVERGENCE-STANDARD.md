@@ -13,3 +13,6 @@ Setting history is a resource for GM/player agency, not a mandatory storyline. B
 
 ## Implementation
 Apply to all G01–G12 dossiers, adventures, setting guides and encyclopedia-ready records. Document divergence scope, local causes, consequences and public/GM knowledge boundaries. Later regional specifics are developed as working canon, not automatically fixed by this qualitative approval. HW-17/18 reconcile earlier material. No mechanics, publication count or release plan changed.
+
+## Limited national interventions — creator direction 2026-11-28
+Develop a few geographically bounded national governmental breakdowns in Core history where Blackbox-derived assistance genuinely preserves services and supports restoration. Include contrasting successes, dependence and policy blowback when former beneficiaries later misuse inherited resources or authority. Preserve local sovereignty, lawful limits, independent actors, historical fidelity and the absence of any inevitable global collapse. See [Limited Interventions and Blowback](LIMITED-INTERVENTIONS-AND-BLOWBACK.md). Identify candidates in HW-08; develop public histories in HW-09 and classified decisions in HW-10; reconcile in HW-15/17/18. Exact countries, dates and case count remain open. No new mechanics.
