@@ -33,6 +33,8 @@
 - BZ-F02: creator-approved Belize location for a fictional regional headquarters and compound of an independent US-aligned American private military company. Develop its relationship with Blackbox and the proposed G02-IC01 Dominica intervention without presuming a pre-existing compound or common command. Distinct from Cindrix and BP-assigned personnel. Company identity, founding date, exact fictional locality, contracts and mission history remain open. See G02 public and restricted histories.
 - Develop several distinct competing fictional regional cartels and their historical relationships as appropriate; retain independent motives and narrative-level economic rivalries. Names, membership and relationships are open.
 
+- BZ-F02 refinement: approved permanent developed regional campus in fictional Blackwater Point, broad Stann Creek coastal setting; working 2002–2004 commercial presence, 2005–2006 compound establishment, subsequent staged growth. Independent ownership outside established corporations required. Founder, company name, board, exact site and classified mission history remain open. Preserve actual Belizean and British military institutions as separate entities; locality name requires association review.
+
 ## 5. Compromised operations and institutional infiltration
 - Develop wholly fictional incidents of false attribution, unauthorized government destabilization, political interference and abuse of field assignments.
 - Build overlapping networks of compromised individuals across senior government sponsors, Blackbox administration, contractors, regional command and field personnel.
