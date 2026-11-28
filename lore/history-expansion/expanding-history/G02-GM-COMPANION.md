@@ -19,6 +19,10 @@ The creator selected Belize rather than Panama or Dominica for the independent U
 
 Develop several competing original regional criminal organizations with distinct histories and rival economic interests, including competition over supplies and illicit markets at a narrative level. The previously proposed names are not approved. Their relationships to the company, Blackbox and one another remain open; do not make the company inherently hostile or establish a compulsory cartel conflict. No operational criminal methods are specified.
 
+### Blackwater Point development and ownership
+
+Creator approves the permanent developed campus, broad fictional Stann Creek coastal locality and staged development described in BZ-F02. Independent ownership outside existing corporate groups is required. Founder-controlled American private company is a proposed governance model; no founder, legal company name, ownership percentages or board roster adopted yet. The working locality name Blackwater Point requires collision/association review before publication. The facility remains distinct from real Belize Defence Force and BATSUB installations; no actual military organization is implicated in fictional operations. Potential participation in the Dominica intervention remains a candidate, not established mission history.
+
 ## Boundaries and handoff
 
 The real Cuban Missile Crisis, Central American conflicts, Haiti's earthquake and actual political crises retain their documented causes and outcomes. No invented culpability assigned to real people. Preserve local sovereignty, Level 3 baseline, the small global intervention count, the distinction between Blackbox and contractor personnel and warning-only global collapse. Candidate G02-IC01 belongs to HW-09/10 development and is not an approved intervention event. No rules changed.
