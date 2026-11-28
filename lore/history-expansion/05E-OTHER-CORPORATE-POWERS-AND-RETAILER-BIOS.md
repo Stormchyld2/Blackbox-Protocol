@@ -134,9 +134,57 @@ The existing retailer founding years and ownership types come from the corporate
 
 ## Northreach Global Security Ltd. — Beyond Borders. Without Compromise.
 
-**Founder and leadership:** Lieutenant-Colonel Daniel Bellerose (Ret.), born 1963 in Ottawa, is a bilingual French-Canadian former Joint Task Force 2 officer. He retired from the Canadian Armed Forces in 2003 and founded Northreach in Ottawa that year. In January 2026 he remains founder, chairman and CEO. His ambition was to bring experienced professionals from different countries into an independent international private military and security organization. Northreach is privately held, independent of Cindrix and the other established corporate groups, and maintains a strategic commercial relationship with Cindrix. Its permanent Central American and Caribbean Regional Headquarters occupies fictional redeveloped former British facilities in Belize (BZ-F02).
+**Identity:** Independent privately held Canadian international security and defence contractor, founded in Ottawa in late 2003. Its founder, chairman and CEO in January 2026 is retired Lieutenant-Colonel Daniel Bellerose. Northreach is a strategic commercial ally of Cindrix, not its subsidiary, and maintains a separate professional identity from Blackbox personnel. Its permanent Central American and Caribbean Regional Headquarters occupies fictional redeveloped former British facilities in Belize (BZ-F02).
 
-**Development boundaries:** Detailed service chronology, family background, ownership percentages, board membership and additional executive biographies remain proposals pending reconciliation and approval. The company is a major security contractor, not the organizing principle of the entire setting.
+### Daniel Bellerose — founder biography
+
+Born in Ottawa in 1963 to a modest French-Canadian family, Bellerose grew up speaking English and French. His father worked in the maritime industry and his mother was a registered nurse (working family details). Military-sponsored education offered him an opportunity that his family could not readily finance. He entered the Canadian Forces in 1981 at age eighteen through the Regular Officer Training Plan and attended the Royal Military College of Canada in Kingston from 1981 to 1985, earning a proposed Bachelor of Arts in Political Science. He was a Regular Force officer cadet, receiving military pay rather than completing four additional civilian years before entering service.
+
+| Year | Career development |
+|---|---|
+| 1981–1985 | Officer cadet; RMC academic and military training. |
+| 1985 | Commissioned second lieutenant; infantry officer training and service with the Royal 22e Régiment. |
+| 1987 | Lieutenant. |
+| 1990 | Captain; growing leadership and staff responsibilities. |
+| 1995 | Joins Joint Task Force 2; begins working with attached intelligence officer Paul Desjardins. |
+| 1996 | Major. |
+| 1997 | Meets Major Richard Ashcombe at a fictional Canadian-British professional exchange. |
+| 2000 | Lieutenant-colonel. |
+| 2001–2002 | Fictional coalition assignments in Afghanistan; renews acquaintance with Ashcombe and meets American intelligence officer Thomas Whitaker in 2002. |
+| Late 2002 | Begins planning a post-service business with Desjardins. |
+| Late 2003 | Retires at age forty after approximately 22 years of Regular Force service, including four cadet years, eighteen commissioned years and eight years with JTF 2. |
+
+Exact birth, enrollment, release and promotion dates remain to be reconciled. The career and meetings are fictional, not statements about actual personnel or JTF 2 internal organization.
+
+**Retirement finances (working estimate, 2003 CAD):** Establish a qualifying completed intermediate engagement and immediate annuity at age forty, subject to historical pension-law verification. Assuming 22 credited pensionable years and a five-year average pensionable salary of $85,000, the illustrative gross pension is 22 × 2% × $85,000 = $37,400 annually, or $3,116.67 monthly before tax and applicable adjustments. This is personal income, not corporate capital. Historical pay increments, exact entitlement, pension coordination and original source references require verification before publication; no actual payroll record is claimed.
+
+### Marriage and next generation
+
+Daniel married Anne Gagnon in 1987. Anne's civilian healthcare career, Daniel's retirement income and their accumulated savings helped the household absorb the risks of establishing Northreach. His loyalty to personnel and family can conflict with his duties to investors and clients.
+
+| Person | Born | Core 2026 age range | Signal Lost 2031 age range | Dead Zone 2046 age range | Background |
+|---|---:|---:|---:|---:|---|
+| Daniel Bellerose | 1963 | 62–63 | 67–68 | 82–83 | Founder, chairman and CEO. |
+| Anne Bellerose (née Gagnon) | 1965 | 60–61 | 65–66 | 80–81 | Wife; civilian healthcare professional. |
+| Michael Bellerose | 1989 | 36–37 | 41–42 | 56–57 | Son; corporate management and international business; possible successor. |
+| Claire Bellerose | 1993 | 32–33 | 37–38 | 52–53 | Daughter; physician specializing in emergency medicine. |
+| Nicholas Bellerose | 1997 | 28–29 | 33–34 | 48–49 | Son; Canadian military officer. |
+
+Age ranges reflect birthdays not yet assigned. The family backgrounds are approved; later survival, succession, affiliations and disagreements remain contingent on the GM's campaign history.
+
+### Founding partnership and growth
+
+Bellerose was not independently wealthy. Three former military colleagues participated as low-profile founding investors, with their professional relationships and capital complementing his own. Their identities are not inherently concealed from lawful ownership or contracting disclosures. Proposed biographies: Richard Ashcombe (born 1959, British SAS officer, retired lieutenant-colonel); Thomas Whitaker (born 1961, American Army military intelligence officer, retired lieutenant colonel); Paul Desjardins (born 1960, Canadian military intelligence major attached to support JTF 2, Bellerose's trusted colleague). Their names and backgrounds are working biography details; all require full individual and family profiles, historical career reconciliation and name checks.
+
+The proposed initial financing envelope is CAD $1 million: $80,000 Bellerose savings, $320,000 partner contributions, $350,000 commercial loan and $250,000 other independent investment. These amounts are working estimates, not approved share allocations. The earlier four-founder 40/20/20/20 equity proposal cannot simultaneously represent all outside investors; reconcile voting rights, economic ownership, investor terms and employee participation before adoption. Bellerose remains the public founder and executive leader.
+
+The company began with modest rented offices and consulting, risk assessment and training work in 2003–2005. Military relationships helped establish professional credibility and access to legitimate contracting opportunities. Working chronology: first substantial government and commercial contracts 2006–2008; Cindrix partnership 2009–2011; international expansion 2012–2014; reserves and expansion financing 2015–2017; Belize transfer targeted for 2018, redevelopment and regional headquarters establishment 2019–2021, modernization 2022–2025. The revised Belize dates remain subject to G04/HW-09 British emergency and transfer reconciliation. No particular real government contract or operational assignment is asserted.
+
+### Succession and the other founding families
+
+Creator-approved development standard: prepare comparably detailed biographies of Ashcombe, Whitaker and Desjardins covering birth, parents, childhood, education, military service and rank progression, professional relationships, retirement and historically appropriate pension, personal investment and ownership, spouse and children, motivations, flaws, corporate role and potential later-era succession. At least three next-generation members across the four founding families should have meaningful potential involvement in Northreach's future. Do not require all children to join or make leadership hereditary. By Dead Zone, differing views on humanitarian duty, corporate survival, regional autonomy and community protection may produce leadership disagreements; no fixed split, death, succession or antagonist outcome is canonical. Preserve civilian careers and the open-world balance.
+
+**Development boundaries:** Executive roster, seven-member board proposal, final capital structure, exact contract and transfer terms, further family biographies and name clearance remain outstanding. All personal and corporate particulars are fictional.
 
 ## Marketplace identity and canon boundaries
 
