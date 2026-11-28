@@ -17,6 +17,12 @@ The region contains seven distinct sovereign states. The former Central American
 
 Belize in 2026 offers coastal research, tourism, business and environmental investigation campaigns. Exact fictional sites remain unassigned.
 
+### The regional security and services compound
+
+**BZ-F02 | Established by January 2026; founding date open (WORKING FICTION, approved location).** Belize hosts the Central American and Caribbean regional headquarters of an independent, American-based and US-aligned private military and security company. The company maintains a fictional compound under arrangements negotiated with Belizean authorities. Its presence supports regional protective services, maritime commerce, technical employment, humanitarian assistance and international contracting. The facility is not a US sovereign enclave or a replacement for Belize's own defense and civilian institutions.
+
+The business has brought opportunities for local suppliers, skilled workers and professional services. Its long-term presence also provides grounds for public debate over employment, foreign investment, environmental responsibility and the limits of private security authority. Belizean institutions and communities retain their own interests and decisions. The company's name, founder, corporate governance, exact fictional locality and establishment date remain to be developed; no real facility, protected area or company is implicated.
+
 ## Guatemala
 
 **GT-R01 | 1821–1839 | Independence and the federation (REAL).** Independence from Spain and participation in the Central American federation form part of Guatemala's state history. Maya peoples and their histories long predate the republic. [A3, A6]
