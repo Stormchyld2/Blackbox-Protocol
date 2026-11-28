@@ -13,5 +13,7 @@ Malcolm's death in 2001 did not end the Institute's work. Its public legacy enco
 
 By January 2026, the Institute continues to operate under its own governance. Its declared research mission remains recognizable. A character with professional interests in engineering, emergency management, public administration, nonprofit governance or corporate history may encounter its published work or historical reputation. No special access to confidential research follows from that familiarity.
 
+A further question for researchers examining the Institute's public legacy is whether technical success and political success are necessarily the same thing. Restoring an essential service can be a considerable achievement even if the arrangements supporting it later become difficult to replace. The public debate over research independence therefore includes the responsibility of sponsors and the ability of local institutions to evaluate advice. It does not establish that the Institute controlled the decisions of its sponsors.
+
 ## Editorial boundary (not reader-facing)
 Derived from public portions of 05C/05A and the Core alternate history; complements the separate GM-only HW-02 dossier. The text does not disclose Looking Glass participation, the Initiative relationship, internal coalitions, restricted governance particulars or later-era outcomes. Proposed public artifacts and exact publication titles remain to be developed. This is a sourcebook passage, not a replacement for the existing full public history or a change to the paused handbook.
