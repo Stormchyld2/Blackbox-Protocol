@@ -124,6 +124,9 @@ Its daily decisions pass through employees, local managers, suppliers and govern
 
 ## CircuitPoint
 
+**Commercial scope (approved):** CircuitPoint operates physical civilian stores, online ordering, enterprise technology distribution and institutional procurement. Its customers include private businesses, Northreach Global Security, civilian government agencies, military organizations and authorized defence contractors. It supplies computing, storage, networking, communications infrastructure, electronics, diagnostic equipment and associated technical services through ordinary commercial channels, including direct contracts or authorized intermediaries as appropriate. Northreach's supplier relationship does not imply corporate ownership, exclusivity or preferential treatment through the Whitaker family. CircuitPoint remains an independent publicly traded technology retailer and supplier, not a private military company or weapons manufacturer. Specific contracts, dates, procurement arrangements and later-era outcomes remain to be developed.
+
+
 **Identity and 2026 base.** Public electronics and technical-service retailer; Austin, Texas. **Leadership:** Sophie Lin, CEO; David Ross, chief merchandising officer; Grace Whitaker, independent nine-director board chair. Merchandising, technical service, component distribution, audit and technology-risk oversight.
 
 Its daily decisions pass through employees, local managers, suppliers and governing bodies whose interests are not identical. A corporate directive can be disputed, delayed or lawfully challenged without assuming a hidden conspiracy.
