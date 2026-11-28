@@ -181,6 +181,18 @@ In 2026, these events leave records that characters can discover through ordinar
 
 The GM can use these histories separately. No campaign is required to follow every thread, and none establishes a future civilization-wide failure.
 
+### XII. The people who carried the arrangements into the field
+
+The first decade created a practical demand for personnel able to work across institutional boundaries. Communications engineers, logisticians, medical specialists, records personnel and protective staff could be assigned a continuity responsibility without becoming members of a new sovereign service. Their employment and obligations remained grounded in the organizations that assigned or supplied them.
+
+Bracken Estuary illustrates why such capabilities mattered. Outside specialists could perform useful work that the affected district could not readily undertake alone. Their presence did not transfer the district's governing responsibility. The distinction would remain important in later, more severe fictional national emergencies.
+
+Cindrix's classified contracting history provides a separate lineage of field capability. The proposed Field Services Group 7 in 05B belongs to that contractor history; its formation and missions remain subject to HW-10 reconciliation. It should not be confused with directly assigned Initiative personnel or treated as evidence that all field personnel shared its knowledge or responsibilities.
+
+The 1991 authorizations did not grant independent military command or a right to interfere in foreign political affairs. Protective or security activity beyond the stated continuity functions required its own valid authority. A person could have a legitimate assignment while an official requesting a particular action exceeded their authority.
+
+Port Meridian remains the first decisive institutional corruption. For the operational history, its significance is that suppression of a complete inquiry demonstrated the cost of confusing protection of sensitive work with protection of those responsible for misconduct. Later operational abuses require their own evidence and decision chains. Specific unit origins, insignia and missions remain for HW-10.
+
 ## Event register and source boundary
 
 | ID | Date | Event | Public and restricted status |
