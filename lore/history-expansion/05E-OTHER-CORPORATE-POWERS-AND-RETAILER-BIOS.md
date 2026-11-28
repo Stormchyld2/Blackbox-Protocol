@@ -423,6 +423,25 @@ In 2013 Northreach pursued commercial opportunities in Central America and the C
 
 Independent contractors are excluded. These approved planning ranges are not fixed scenario resource ledgers. The 2014 leased office is distinct from the permanent Belize headquarters: the existing 2018–2021 development chronology and Whitaker's 2021 principal-residence relocation are preserved. Exact contracts, financing, regional staffing and property transfer terms remain open. No second-generation control, secession or later-era events are established.
 
+### Phase IV — Corporate maturation, 2016–2020 (creator-approved)
+
+Approved November 28, 2026. Northreach's international obligations brought greater demands on its financial reporting and regulatory oversight. Its original four-member board expanded in stages: Fiona Ketteridge joined in 2016 for audit and finance oversight, Hugh Wetherby in 2017 for legal and compliance oversight, and Isabelle Renée Caron in 2018 to represent outside shareholders. Their appointments did not displace the founders or confer day-to-day executive authority.
+
+In 2017 Northreach began arranging financing for its permanent Central American and Caribbean headquarters, relying principally on corporate reserves and commercial borrowing rather than surrendering ownership to Cindrix. In 2018 the company began the transfer and acquisition process for the fictional former British facilities in Belize. Whitaker supervised project development while retaining his Ottawa executive appointment. The exact transfer terms and relationship to the British regional history remain subject to reconciliation.
+
+Redevelopment began in 2019, encompassing administration, personnel accommodation, training facilities, communications infrastructure, medical facilities and logistical support. Ashcombe continued directing European operations from the British satellite compound. In 2020 the pandemic disrupted travel, procurement and development schedules while increasing demand for infrastructure protection, emergency logistics, risk assessment and business continuity services. The Belize headquarters approached completion in preparation for its 2021 opening.
+
+| Year | Permanent employees worldwide |
+|---|---:|
+| 2015 | 1,300–1,600 |
+| 2016 | 1,700–2,100 |
+| 2017 | 2,200–2,700 |
+| 2018 | 2,800–3,400 |
+| 2019 | 3,500–4,200 |
+| 2020 | 4,300–5,000 |
+
+Independent contractors are excluded. These approved fictional staffing planning ranges are not fixed scenario resource ledgers. Exact property transfer terms, financing amounts, contracts and financial performance remain open. All four founders retain executive authority and board membership; no second-generation succession or secession occurs.
+
 ### Board of directors — Core era (January 2026)
 
 Northreach has seven directors: Daniel Bellerose (chairman), Paul Étienne Desjardins, Thomas Robert Whitaker, Richard Edward Ashcombe, and three non-executive directors. The latter are secondary characters, selected for civilian expertise rather than military connections.
@@ -431,7 +450,7 @@ Northreach has seven directors: Daniel Bellerose (chairman), Paul Étienne Desja
 - **Hugh Wetherby** (born 1967, Bristol, England) — independent non-executive director and legal and compliance oversight lead. A British commercial solicitor with experience in cross-border contracts and regulatory compliance, he emphasizes lawful contracting and conflicts of interest.
 - **Isabelle Renée Caron** (born 1970, Québec City, Québec) — non-executive director representing outside shareholder interests. A Canadian former international logistics executive with experience in infrastructure projects and commercial risk, she evaluates expansion plans and supply-chain resilience. Her individual shareholding, if any, is not yet established.
 
-The board oversees strategy, major capital commitments, risk and executive accountability; the CEO directs day-to-day management through the executive team. Directors disclose conflicts and recuse themselves where appropriate. The two independent directors have no executive appointments or established founding-family ties. Caron is not characterized as independent given her investor-representation role. The three outside directors are established as the January 2026 roster; appointment dates and any earlier board membership remain open until the corporate chronology is developed. Creator-approved names and profiles: Fiona Ketteridge and Hugh Wetherby replace the superseded Pembroke and Hargreaves names; Isabelle Renée Caron is retained. A targeted 14-document name audit found no occurrences of the replacement name components before adoption; exhaustive repository and real-world name clearance remain pending.
+The board oversees strategy, major capital commitments, risk and executive accountability; the CEO directs day-to-day management through the executive team. Directors disclose conflicts and recuse themselves where appropriate. The two independent directors have no executive appointments or established founding-family ties. Caron is not characterized as independent given her investor-representation role. The three outside directors are established as the January 2026 roster; their initial appointments are Ketteridge in 2016, Wetherby in 2017 and Caron in 2018, as established in Phase IV. Exact appointment dates within those years remain open. Creator-approved names and profiles: Fiona Ketteridge and Hugh Wetherby replace the superseded Pembroke and Hargreaves names; Isabelle Renée Caron is retained. A targeted 14-document name audit found no occurrences of the replacement name components before adoption; exhaustive repository and real-world name clearance remain pending.
 
 ### Founding capital and governance reconciliation — working allocation
 
