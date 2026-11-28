@@ -74,3 +74,7 @@
 - [Moderate Divergence Standard](MODERATE-DIVERGENCE-STANDARD.md)
 - [Encyclopedic Historical Editorial Standard](ENCYCLOPEDIC-HISTORY-STANDARD.md)
 - [Historical roadmap](00-ROADMAP.md)
+
+## Open-world balance — approved creator direction
+
+Military and private security organizations are one strand of Blackbox Protocol's open-world setting, not its default campaign or organizing principle. Cindrix, Northreach and the smaller antagonist contractor may have substantial international influence without dominating national histories, civilian institutions, occupations, adventure hooks or the publication program. Develop investigation, science and medicine, business and trade, government and diplomacy, crime and justice, exploration, technology, preparedness, community life and ordinary livelihoods with independent actors, stakes and outcomes. A campaign can remain entirely civilian without losing access to meaningful character progression or setting depth. Regional reviews should check the range of nonmilitary opportunities and avoid making every crisis a security assignment or every institution a contractor affiliate. Do not impose artificial numerical quotas or reduce established military content merely to meet a count; use editorial judgment and preserve regional differences. Apply across Core, Signal Lost and Dead Zone, with era-appropriate emphasis. No new rules or publication commitments established.
