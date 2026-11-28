@@ -85,7 +85,7 @@ Canada's fictional divergences create meaningful regional disputes, organized cr
 
 ### Canadian international contracting — cross-reference
 
-By January 2026 an independent Canadian multinational operates a developed regional security and services campus in Belize under fictional host-country arrangements. The parent company's earlier engineering and logistics history and later expansion into private military contracting provide an additional Canadian international corporate trajectory. See BZ-F02 in the G02 Central America dossier. Corporate name, founding history and Canadian headquarters remain open; no existing Canadian event is altered.
+By January 2026 Northreach Global Security Ltd. (NGS), an independent privately held Canadian security and defence company founded in Ottawa in 2003 by a former Joint Task Force 2 officer, operates a developed regional security and services campus in Belize under fictional host-country arrangements. Its internationally recruited workforce and expansion into international security and defence contracting provide an additional Canadian corporate trajectory. The Belize campus is its Central American and Caribbean Regional Headquarters. See BZ-F02 in the G02 Central America dossier. The founder's personal identity and detailed corporate history remain open; no existing Canadian event is altered.
 
 ### Source register (initial verification)
 C1 Government of Canada, Discover Canada: Canada's History: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-history.html
