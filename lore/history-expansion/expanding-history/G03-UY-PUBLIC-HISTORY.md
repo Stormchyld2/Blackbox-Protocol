@@ -15,13 +15,13 @@ Uruguay's national identity is not reducible to its larger neighbors. Montevideo
 
 ## Original developments
 
-**UY-F01 | 1998–2004 | Estuary Instrument Cooperative (WORKING FICTION).** Independent technicians in invented communities pooled calibration equipment for agricultural and maritime instruments. Some participated in the approved Southern Basin Service Exchange (SA-F01); no new national treaty or exclusive membership is implied. Disputed calibration certificates offer commercial investigations.
+**UY-F01 | 1998–2004 | Estuary Instrument Cooperative (APPROVED FICTION).** Independent technicians in invented communities pooled calibration equipment for agricultural and maritime instruments. Some participated in the approved Southern Basin Service Exchange (SA-F01); no new national treaty or exclusive membership is implied. Disputed calibration certificates offer commercial investigations.
 
-**UY-F02 | 2006–2013 | Rural Cinema Circuit (WORKING FICTION).** Independent projectionists and artists built a traveling film exhibition network, negotiated screening rights and preserved regional recordings. By 2026 its surviving collections support cultural campaigns and provenance mysteries. No real cultural institution is implicated.
+**UY-F02 | 2006–2013 | Rural Cinema Circuit (APPROVED FICTION).** Independent projectionists and artists built a traveling film exhibition network, negotiated screening rights and preserved regional recordings. By 2026 its surviving collections support cultural campaigns and provenance mysteries. No real cultural institution is implicated.
 
-**UY-F03 | 2012–2018 | Coastal Bird Census (WORKING FICTION).** Volunteer naturalists and independent researchers coordinated seasonal observations at invented sites. Differences in survey methods prompted an open review and revised records. Missing field notebooks and conflicting observations provide scientific campaigns without attributing misconduct to real researchers.
+**UY-F03 | 2012–2018 | Coastal Bird Census (APPROVED FICTION).** Volunteer naturalists and independent researchers coordinated seasonal observations at invented sites. Differences in survey methods prompted an open review and revised records. Missing field notebooks and conflicting observations provide scientific campaigns without attributing misconduct to real researchers.
 
-**UY-F04 | 2019–2025 | Second-Life Components Trial (WORKING FICTION).** Independent workshops tested repair and reuse of retired renewable-energy components under ordinary safety and commercial rules. Disagreement over warranties and ownership of salvaged materials led to revised contracts. Players may investigate disputed provenance, mediate claims or restore equipment. Actual energy infrastructure and policy remain unchanged.
+**UY-F04 | 2019–2025 | Second-Life Components Trial (APPROVED FICTION).** Independent workshops tested repair and reuse of retired renewable-energy components under ordinary safety and commercial rules. Disagreement over warranties and ownership of salvaged materials led to revised contracts. Players may investigate disputed provenance, mediate claims or restore equipment. Actual energy infrastructure and policy remain unchanged.
 
 ## Uruguay in January 2026
 
@@ -33,4 +33,4 @@ U1 US Department of State, historical background: https://2009-2017.state.gov/ou
 
 U2 OECD, Investment Policy Reviews: Uruguay: https://www.oecd.org/en/publications/oecd-investment-policy-reviews-uruguay_1135f88e-en/full-report/uruguay-in-transition-ongoing-reform-of-the-state_f2747ce4.html
 
-Initial source excerpts checked 28 November 2026. Fictional developments await creator approval; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
+Historical source references require direct verification. Fictional developments approved by the creator on 28 November 2026; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
