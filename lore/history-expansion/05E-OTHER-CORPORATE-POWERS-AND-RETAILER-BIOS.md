@@ -383,6 +383,27 @@ By 2005, completed assignments and growing client confidence allowed Northreach 
 
 The founders shared a commitment to professional integrity, international cooperation, corporate independence, advancement on merit, and responsibility toward employees and clients. Their individual professional experiences gave different emphases to these principles without dividing the company. Exact incorporation date, revenue, payroll, named contracts and financing performance remain open. No changes to founding equity, family histories, or later-era succession are authorized by this phase.
 
+### Phase II — International expansion, 2006–2010 (creator-approved)
+
+Approved November 28, 2026. By 2006, Northreach's completed commercial assignments gave it the credibility to compete for larger government and private-sector contracts in infrastructure protection, security consulting, training and risk management. Bellerose prioritized financial stability and reinvestment while Ashcombe assessed potential British facilities.
+
+In 2007, Ashcombe developed relationships with British and European businesses, public agencies and independent contractors. Northreach initially worked from leased British offices. In 2008, the company acquired a rural property in Herefordshire, England, for its permanent European satellite compound. The financial crisis encouraged staged redevelopment rather than committing all available capital at once. The facility was intended to support regional administration, professional training, intelligence analysis and risk assessment, contract coordination, equipment storage and logistics, and emergency response.
+
+The compound opened in 2009. Ashcombe transitioned from director of strategic development to regional director, United Kingdom and Europe, retaining his board seat and founding shareholding. This appointment supersedes earlier descriptions of him as solely an adviser; it does not establish the exact date of his household relocation or require that his family permanently resided in Canada. Northreach also began developing its strategic commercial relationship with Cindrix in this period, without transferring ownership or corporate control.
+
+By the end of 2010, the British compound was an established regional operating centre subordinate to Ottawa. The approved permanent worldwide workforce planning ranges are:
+
+| Year | Permanent employees |
+|---|---:|
+| 2005 | 45–60 |
+| 2006 | 70–90 |
+| 2007 | 100–130 |
+| 2008 | 140–180 |
+| 2009 | 200–250 |
+| 2010 | 275–350 |
+
+Independent contractors are excluded. These fictional staffing estimates are not a fixed game resource ledger. Herefordshire, the 2008 acquisition and 2009 opening are approved; exact property, purchase terms, local permissions, contract particulars, and establishment date of the Sabre Rapid Response Unit remain open. No second-generation control or later-era events are established.
+
 ### Board of directors — Core era (January 2026)
 
 Northreach has seven directors: Daniel Bellerose (chairman), Paul Étienne Desjardins, Thomas Robert Whitaker, Richard Edward Ashcombe, and three non-executive directors. The latter are secondary characters, selected for civilian expertise rather than military connections.
