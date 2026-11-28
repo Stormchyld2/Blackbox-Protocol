@@ -19,6 +19,8 @@ By 1990, the transformation of Eastern Europe and uncertainty about the future o
 
 For historians looking back from 2026, these decades matter because they established professional relationships, expectations and administrative practices that would acquire greater significance in the following years. They also established a tradition of disagreement about the relationship between useful expertise and legitimate authority.
 
+Preparedness also raised a distinction between the restoration of an office and the restoration of legitimate government. A technical specialist could assist an institution in resuming its work without being entitled to decide who should exercise its authority. The significance of that distinction increased as international assistance expanded in subsequent decades. Different legal traditions and local experiences continued to inform the debate.
+
 ## Public record and research possibilities
 
 Players may encounter fictional professional proceedings, public-service studies, biographies, university archives and administrative histories concerning these events. Public records can establish the existence and results of civilian research without establishing restricted affiliations. The four fictional public-facing episodes above are supplementary working history, not mandatory adventure events. Real crises retain their real causes and consequences.
