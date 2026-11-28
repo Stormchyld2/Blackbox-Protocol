@@ -23,12 +23,12 @@ Brazil's size and diverse economy do not make it the representative of all South
 
 ## Coverage and next dossiers
 
-- Brazil; Argentina, Chile, Paraguay and Uruguay (Southern Cone).
+- [Brazil](G03-BR-PUBLIC-HISTORY.md); Argentina, Chile, Paraguay and Uruguay (Southern Cone).
 - Colombia, Venezuela, Ecuador, Peru and Bolivia (northern and Andean states).
 - Guyana and Suriname, with cross-links to G02.
 - French Guiana territorial profile, with G04 France cross-reference.
 
-All twelve sovereign national dossiers and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026; detailed participants and localities remain open. Exact localities, institutional names, real-event research and cross-corpus reconciliation remain open. No rules changed.
+[Brazil](G03-BR-PUBLIC-HISTORY.md) has an initial national dossier. The other eleven sovereign national dossiers, French Guiana and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026; detailed participants and localities remain open. Exact localities, institutional names, real-event research and cross-corpus reconciliation remain open. No rules changed.
 
 ## Initial source notes
 
