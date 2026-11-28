@@ -5,7 +5,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 | Package | Initial regional narrative | Initial national dossiers | Research | Reconciliation |
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
-| G02 | Pending | Pending | Pending | Pending |
+| G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
 | G03 | Pending | Pending | Pending | Pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
@@ -32,3 +32,39 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 | 2022–2025 | CA-F11 | Northern Service Cooperative Network | Working fiction | Public |
 
 All nine have independent local causes and no established Blackbox connection. Exact local geography, named actors and institution IDs remain open. The national dossiers also contain dated real entries and references to established fiction. Global alphabetical, person/institution and complete chronological indexes remain to be expanded as the corpus grows; this is the initial coverage register, not an exhaustive index.
+
+## Initial chronological index — G02 original public events
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1996–2000 | MX-F01 | [The Independent Tooling Agreements](G02-MX-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2003–2008 | GT-F01 | [The Highland Market Agreements](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2004–2008 | PA-F01 | [The Isthmian Maintenance Review](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2007–2011 | MX-F02 | [The Sierra Corridor Cases](G02-MX-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2007–2012 | CR-F01 | [The Biological Field Research Exchange](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2008–2013 | JM-F01 | [The Independent Recording Rights Dispute](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2009–2014 | GD-F01 | [The Growers' Commercial Arbitration](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2009–2014 | SV-F01 | [The Workshop Renewal Program](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2010–2015 | HN-F01 | [The Valley Producers' Exchange](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2010–2015 | LC-F01 | [The Coastal Apprenticeship Exchange](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2011–2015 | BZ-F01 | [The Coastal Stewardship Contracts](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2011–2016 | NI-F01 | [The Lakeside Commercial Arbitration](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2011–2016 | TT-F01 | [The Industrial Maintenance Consortium Dispute](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2012–2016 | DM-F01 | [The Mountain Service Partnership](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2012–2017 | DO-F01 | [The Eastern Commercial Training Compact](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2013–2018 | HT-F01 | [The Independent Records Cooperative](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2014–2017 | MX-F03 | [The Pacific Freight Ownership Dispute](G02-MX-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2014–2019 | BB-F01 | [The Regional Professional Records Exchange](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2015–2019 | KN-F01 | [The Inter-Island Business Records Initiative](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2015–2020 | BS-F01 | [The Out-Island Service Contracts](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2016–2019 | GT-F02 | [The Regional Accounts Inquiry](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2016–2021 | AG-F01 | [The Independent Marine Services Association](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2016–2022 | VC-F01 | [The Inter-Island Supply Association](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2017–2020 | SV-F02 | [The Municipal Protection Controversy](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2017–2021 | CU-F01 | [The Maritime Technical Exchange](G02-CARIBBEAN-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2018–2022 | HN-F02 | [The Inland Commercial Security Cases](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2019–2023 | PA-F02 | [The Isthmian Commercial Liability Dispute](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2020–2024 | CR-F02 | [The Independent Clinical Supply Partnership](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction | Public |
+| 2022–2025 | MX-F04 | [The Southern Markets Partnership](G02-MX-PUBLIC-HISTORY.md) | Working fiction | Public |
+
+G02 has 29 original public events. Exact fictional sites, names and participants remain open. Restricted intervention candidates are tracked in the GM companion and HW-10 outline, not the public event index. Territorial profiles remain pending: Puerto Rico, US Virgin Islands, British territories (including Bermuda as an Atlantic scope item), French Caribbean and Dutch Caribbean jurisdictions. Guyana and Suriname are assigned G03 with Caribbean cross-links. This register tracks initial sovereign coverage, not full national encyclopedia completion.
