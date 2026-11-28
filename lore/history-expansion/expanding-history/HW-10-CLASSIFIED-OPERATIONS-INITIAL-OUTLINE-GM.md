@@ -30,6 +30,9 @@
 - G02-IC01: Dominica, proposed 2006–2008, separate fictional governmental-capacity crisis and successful limited assistance/handover. See [G02 GM companion](G02-GM-COMPANION.md). Location and chronology subject to historical suitability review and HW-09/10 reconciliation; no real official assigned invented wrongdoing. Does not modify actual disasters or establish an adopted operation.
 - G02 independent antagonist development: MX-F02, SV-F02 and HN-F02; no established Blackbox affiliation or common sponsor. Develop named actors in the owning histories.
 
+- BZ-F02: creator-approved Belize location for a fictional regional headquarters and compound of an independent US-aligned American private military company. Develop its relationship with Blackbox and the proposed G02-IC01 Dominica intervention without presuming a pre-existing compound or common command. Distinct from Cindrix and BP-assigned personnel. Company identity, founding date, exact fictional locality, contracts and mission history remain open. See G02 public and restricted histories.
+- Develop several distinct competing fictional regional cartels and their historical relationships as appropriate; retain independent motives and narrative-level economic rivalries. Names, membership and relationships are open.
+
 ## 5. Compromised operations and institutional infiltration
 - Develop wholly fictional incidents of false attribution, unauthorized government destabilization, political interference and abuse of field assignments.
 - Build overlapping networks of compromised individuals across senior government sponsors, Blackbox administration, contractors, regional command and field personnel.
