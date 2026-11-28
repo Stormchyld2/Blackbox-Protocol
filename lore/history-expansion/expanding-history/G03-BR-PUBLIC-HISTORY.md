@@ -17,7 +17,7 @@ Brazil's continental scale makes its national history inseparable from the diffe
 
 **BR-R04 | 2004 | Amazon deforestation action plan (REAL).** Brazil launched the Action Plan for the Prevention and Control of Deforestation in the Legal Amazon (PPCDAm). Its actual policy history remains distinct from the invented events below.
 
-**BR-F02 | 2006–2013 | The Aruana Survey Archive Cases (WORKING FICTION; provisional fictional title).** A group of independent Brazilian survey contractors disputed the ownership of records collected for privately financed environmental and infrastructure assessments. In several invented localities, community representatives objected both to the withholding of findings relevant to their land and to the unauthorized publication of sensitive local knowledge. Researchers and lawyers pursued separate settlements; some records became available for legitimate public review, while others remained protected by negotiated restrictions. The outcome strengthened a small market for independent archival verification. The cases precede and provide a possible professional connection to the Andean Field Records Dispute (SA-F02), not a common conspiracy. No actual Indigenous organization, research institution or public official is implicated.
+**BR-F02 | 2006–2013 | The Survey Archive Cases (WORKING FICTION).** A group of independent Brazilian survey contractors disputed the ownership of records collected for privately financed environmental and infrastructure assessments. In several invented localities, community representatives objected both to the withholding of findings relevant to their land and to the unauthorized publication of sensitive local knowledge. Researchers and lawyers pursued separate settlements; some records became available for legitimate public review, while others remained protected by negotiated restrictions. The outcome strengthened a small market for independent archival verification. The cases began before and overlapped with the Andean Field Records Dispute (SA-F02), providing a possible professional connection, not a common conspiracy. No actual Indigenous organization, research institution or public official is implicated.
 
 ## Public trust and commercial pressure
 
@@ -27,7 +27,7 @@ Brazil's continental scale makes its national history inseparable from the diffe
 
 **BR-F04 | 2018–2024 | The River Clinics Exchange (WORKING FICTION).** Independent clinicians, educators and transport cooperatives in fictional northern communities developed a voluntary arrangement to share equipment maintenance, professional training and medical supply coordination. The COVID-19 pandemic placed additional pressure on the arrangement; shortages and geographic isolation did not disappear, but several participating clinics retained useful services and technical expertise. By 2024 the exchange had developed relationships with civilian maintenance specialists associated with the Atlantic Skills and Supply Network (SA-F03). Its local members retain decision-making authority. No universal medical coverage or foreign command is implied.
 
-**BR-R06 | 2020 onward | COVID-19 pandemic (REAL).** The actual pandemic and its human consequences remain historical fact. The fictional River Clinics Exchange is a separate local response, not a replacement account of national policy.
+**BR-R06 | 2020–January 2026 | COVID-19 pandemic and continuing effects (REAL).** Brazil confirmed its first case on 26 February 2020. The actual pandemic and its human consequences remain historical fact. The fictional River Clinics Exchange is a separate local response, not a replacement account of national policy.
 
 ## Brazil in January 2026
 
@@ -35,4 +35,12 @@ Brazil remains a functioning federal republic. São Paulo offers industrial, com
 
 ## Source and editorial notes
 
-Historical verification targets: Brazilian federal Constitution of 1988 (Planalto); Banco Central do Brasil historical material on the Real Plan; Mercosur founding treaty; Brazilian Ministry of Environment PPCDAm documentation; FIFA and IOC historical event records. These are research leads, not a claim of completed source review. Detailed local-language verification, named fictional actors, geographic placement, full canon/name audit and country-level classified participation remain outstanding. BR-F01–04 are new working fiction pending creator approval. No mechanics changed.
+Historical date verification, 28 November 2026 (source excerpts reviewed):
+- BR-R01–02: Congressional Research Service, 5 August 2025, https://www.everycrsreport.com/files/2025-08-05_R46236_42b0252a7b481181077e313085c1ebd931e54742.html
+- BR-R03: Mercosur, https://www.mercosur.int/en/documents/founding-texts ; Banco Central do Brasil, https://www.bcb.gov.br/en/banknotesandcoins
+- BR-R04: Brazilian environment ministry, https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/planos-estaduais/planos-estaduais
+- BR-R05: FIFA, https://inside.fifa.com/en/tournaments/mens/worldcup/2014brazil/news/germans-reign-as-brazil-thrills-the-world-2404806 ; IOC, https://www.olympics.com/ioc/2016-host-city-election ; IPC, https://www.paralympic.org/rio-2016/results
+- BR-R06: PAHO, https://www.paho.org/en/news/26-2-2020-paho-director-calls-countries-americas-intensify-covid-19-preparedness-and-response-activities
+- Geography: IBGE, https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/19637-divisao-territorial.html
+
+The provisional Aruana title was removed because Aruanã is an actual municipality in Goiás (https://www.ibge.gov.br/cidades-e-estados/go/aruana.html). BR-F02 retains its ID and narrative; no real locality is implicated. The factual dates in the six entries have been checked against source excerpts; full historical context, local-language research, named actors, geographic placement, full canon/name audit and classified participation remain outstanding. BR-F01–04 remain working fiction pending creator approval. No mechanics changed.
