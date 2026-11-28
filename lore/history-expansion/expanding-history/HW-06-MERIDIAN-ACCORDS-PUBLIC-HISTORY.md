@@ -45,6 +45,8 @@ Public reviews during the Accountability Wave of 2009–2010 identified genuine 
 
 By 2026, the public legacy of the Meridian Accords includes both successful cooperation and unresolved questions about institutional dependence. Published agreements, parliamentary records, professional research and local accounts provide different perspectives on that history. None establishes a complete account of restricted government programs.
 
+The responsibilities of people deployed to assist another jurisdiction formed a practical part of this wider debate. Outside technical, medical or protective personnel could make useful contributions without acquiring the authority of the institutions they assisted. Cooperation depended on the responsibilities of the sending and receiving authorities, the scope of the assignment and appropriate review. A shared professional procedure was not equivalent to a common international command.
+
 ## Editorial boundary
 
 Player-safe companion to HW-06. The public agreement, general reservations, Wren Sound and independent Pacific declaration are suitable public history. Restricted annex contents, internal procedural designation history, implementation reviews and the Halden memorandum dependency remain in GM or editorial sources. The exact fictional treaty text and additional country participation remain to be developed. Real historical events retain their actual causes and consequences. No future collapse implied.
