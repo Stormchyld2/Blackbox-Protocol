@@ -28,7 +28,7 @@ Brazil's size and diverse economy do not make it the representative of all South
 - Guyana and Suriname, with cross-links to G02.
 - French Guiana territorial profile, with G04 France cross-reference.
 
-[Brazil](G03-BR-PUBLIC-HISTORY.md) has a creator-approved initial national dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md) has a creator-approved initial dossier. [Chile](G03-CL-PUBLIC-HISTORY.md) has a working initial dossier. The other nine sovereign national dossiers, French Guiana and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026. Their dates and cross-links to Brazil and Argentina have undergone an initial continuity check. Detailed participants, localities, institutional names and full cross-corpus reconciliation remain open. No rules changed.
+[Brazil](G03-BR-PUBLIC-HISTORY.md) has a creator-approved initial national dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md) has a creator-approved initial dossier. [Chile](G03-CL-PUBLIC-HISTORY.md) has a creator-approved initial dossier. The other nine sovereign national dossiers, French Guiana and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026. Their dates and cross-links to Brazil and Argentina have undergone an initial continuity check. Detailed participants, localities, institutional names and full cross-corpus reconciliation remain open. No rules changed.
 
 ## Initial source notes
 
