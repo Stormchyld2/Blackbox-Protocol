@@ -35,8 +35,12 @@ A functioning constitutional republic, Uruguay supports urban cultural, agricult
 
 ## Sources and editorial status
 
-U1 US Department of State, historical background: https://2009-2017.state.gov/outofdate/bgn/uruguay/187431.htm ; https://1997-2001.state.gov/background_notes/uruguay_0500_bgn.html ; https://2009-2017.state.gov/outofdate/bgn/uruguay/9872.htm
+U1 US Department of State, historical background: https://2009-2017.state.gov/outofdate/bgn/uruguay/187431.htm ; https://2009-2017.state.gov/outofdate/bgn/uruguay/9872.htm
 
 U2 OECD, Investment Policy Reviews: Uruguay: https://www.oecd.org/en/publications/oecd-investment-policy-reviews-uruguay_1135f88e-en/full-report/uruguay-in-transition-ongoing-reform-of-the-state_f2747ce4.html
 
-Historical source references require direct verification. UY-F01, F02 and F04 approved by the creator on 28 November 2026; F03 replaced at creator direction and awaits specific content approval; UY-F05–07 added at creator direction as working fiction pending specific content approval; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
+U3 IEA, National Energy Policy: https://www.iea.org/policies/5282-national-energy-policy
+
+U4 Academic historical analysis: https://academic.oup.com/icon/article/19/3/997/6365276
+
+Verification 28 November 2026: UY-R01–03 dates corroborated by US Department of State historical background and historical scholarship; UY-R04 corroborated by OECD and IEA. Exact English title searches were submitted for UY-F01–07; no exact conflicting titles appeared in the returned results. This is preliminary public-web screening, not legal trademark clearance, Spanish-language clearance or a complete repository-wide collision audit. The fictional wreck is not identified with any real wreck. All seven events fall within Core and retain separate factual/fictional status. UY-F01, F02 and F04 approved by the creator on 28 November 2026; F03 replaced at creator direction and awaits specific content approval; UY-F05–07 added at creator direction as working fiction pending specific content approval; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
