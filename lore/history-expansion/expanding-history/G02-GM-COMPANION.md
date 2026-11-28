@@ -13,6 +13,12 @@ The Sierra Corridor Cases (MX-F02), Municipal Protection Controversy (SV-F02) an
 
 The Pacific Freight Ownership Dispute and Isthmian Commercial Liability Dispute can intersect with the existing 2023 Sovereignty Reviews through public commercial debate. Do not attribute involvement to Cindrix, Vantrell or other established corporations without source reconciliation.
 
+## Belize regional compound — approved location (BZ-F02)
+
+The creator selected Belize rather than Panama or Dominica for the independent US-aligned private military company's Central American and Caribbean regional headquarters. Its permanent compound is wholly fictional; exact locality, name, foundation chronology, leadership and agreements remain open. The company is not a Blackbox unit, and its alignment does not establish US government ownership or a universal command relationship. A working relationship with Blackbox and possible assistance in the Dominica intervention are proposed, subject to HW-09/10 chronology and authorization review. Do not presume that the compound existed before the intervention. Dominica remains the selected country for development of the successful national intervention; its proposed dates and detailed circumstances remain open. Keep the compound separate from Dominica's domestic crisis.
+
+Develop several competing original regional criminal organizations with distinct histories and rival economic interests, including competition over supplies and illicit markets at a narrative level. The previously proposed names are not approved. Their relationships to the company, Blackbox and one another remain open; do not make the company inherently hostile or establish a compulsory cartel conflict. No operational criminal methods are specified.
+
 ## Boundaries and handoff
 
 The real Cuban Missile Crisis, Central American conflicts, Haiti's earthquake and actual political crises retain their documented causes and outcomes. No invented culpability assigned to real people. Preserve local sovereignty, Level 3 baseline, the small global intervention count, the distinction between Blackbox and contractor personnel and warning-only global collapse. Candidate G02-IC01 belongs to HW-09/10 development and is not an approved intervention event. No rules changed.
