@@ -346,6 +346,21 @@ Eleanor values local infrastructure and continuity of civilian services. Her fat
 
 **Editorial status:** Creator-approved biography and family foundation. Family chronology reviewed: Richard and Helen were 34–35 and 31–32 at marriage in 1985; at Eleanor's birth in 1988 they were 37–38 and 34–35, and at James's birth in 1992 they were 41–42 and 38–39. In 2003 Eleanor was 14–15 and James 10–11. All era age ranges are consistent; exact wedding and children's birth dates remain open. The family background and independent careers are preserved. Historical pension amount is an illustrative estimate; full repository name collision check, exact pension rate, final ownership and collective four-family reconciliation remain pending. Later-era family survival and affiliations are not fixed.
 
+### Approved founding executive appointments — Core era
+
+Creator-approved November 28, 2026. At the establishment of Northreach in Ottawa in late 2003, the four founding shareholders hold the following operational appointments:
+
+| Founder | Initial headquarters appointment | Subsequent Core-era appointment |
+|---|---|---|
+| Daniel Bellerose | Chairman and Chief Executive Officer | Remains Chairman and CEO, Ottawa |
+| Paul Étienne Desjardins | Chief Operating Officer | Remains COO, Ottawa |
+| Thomas Robert Whitaker | Director of Operational Development | Regional Director, Central America and Caribbean, Belize |
+| Richard Edward Ashcombe | Director of Strategic Development | Regional Director, United Kingdom and Europe, UK satellite compound |
+
+Whitaker establishes operational procedures, recruitment standards, personnel training and deployment readiness before relocating to Belize. Ashcombe develops expansion plans, international partnerships, defence-sector relationships and government contracting before relocating to the UK. Desjardins maintains company-wide operational continuity alongside Bellerose at corporate headquarters. Bellerose retains overall executive authority. The other founders are active, non-controlling founding shareholders rather than strictly silent partners while serving in these appointments.
+
+All four founders hold board seats; Whitaker and Ashcombe retain their seats after regional relocation. The remaining board structure, subsequent appointment dates and regional facility opening dates are to be reconciled during Core-era corporate development. These appointments do not alter approved founding equity subscriptions, family biographies or military histories. No Signal Lost or Dead Zone development is authorized by this entry.
+
 ### Founding capital and governance reconciliation — working allocation
 
 All figures are CAD, nominal 2003 amounts. The $1,000,000 financing envelope comprises $650,000 equity and $350,000 commercial debt. Pension income is personal and not counted as capital. Initial equity subscriptions and proposed share rights:
