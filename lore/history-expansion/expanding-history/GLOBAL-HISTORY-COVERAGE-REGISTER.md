@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Chile](G03-CL-PUBLIC-HISTORY.md), creator-approved initial dossier; nine sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Chile](G03-CL-PUBLIC-HISTORY.md), creator-approved initial dossier; [Paraguay](G03-PY-PUBLIC-HISTORY.md), working initial dossier; eight sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -113,3 +113,14 @@ See G03-AR-PUBLIC-HISTORY.md. Five real-history entries checked against EPRS, ME
 | 2021–2025 | CL-F04 | Pacific Cable Compensation Cases | Creator-approved fiction | Public |
 
 See G03-CL-PUBLIC-HISTORY.md. Three historical anchors supported by initial source excerpts; full verification pending.
+
+## G03 Paraguay addition — 2026-11-28
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1996–2003 | PY-F01 | River Carriers' Mutual | Working fiction | Public |
+| 2005–2012 | PY-F02 | Two-Language Legal Access Project | Working fiction | Public |
+| 2013–2019 | PY-F03 | Chaco Field Station Controversy | Working fiction | Public |
+| 2020–2025 | PY-F04 | Eastern Power Access Demonstration | Working fiction | Public |
+
+See G03-PY-PUBLIC-HISTORY.md. Four historical entries supported by initial source excerpts and inherited Mercosur anchor; targeted chronology review performed. Full research and corpus verification pending.
