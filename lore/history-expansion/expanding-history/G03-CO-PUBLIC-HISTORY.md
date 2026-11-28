@@ -5,7 +5,7 @@ Colombia's Caribbean and Pacific coasts, Andean cities, coffee-growing districts
 
 ## Historical foundations
 
-**CO-R01 | 1810–1886 | Independence and republican development (REAL).** The independence movement began in 1810; the Republic of Colombia commonly called Gran Colombia was founded in 1819. Its dissolution around 1830 and subsequent constitutional development culminated in the 1886 constitution. Panama's later separation in 1903 remains historical fact. [C1, C2]
+**CO-R01 | 1810–1903 | Independence and republican development (REAL).** The independence movement began in 1810; the Republic of Colombia commonly called Gran Colombia was founded in 1819. Its dissolution around 1830 and subsequent constitutional development culminated in the 1886 constitution. Panama's later separation in 1903 remains historical fact. [C1, C2]
 
 **CO-R02 | 1940s–1970s | La Violencia and political transition (REAL).** Partisan violence devastated communities in the late 1940s and 1950s. The National Front power-sharing arrangement operated from 1958 to 1974. The emergence of guerrilla organizations and the ensuing armed conflict retain their documented historical context. [C1]
 
@@ -15,7 +15,7 @@ Colombia's Caribbean and Pacific coasts, Andean cities, coffee-growing districts
 
 **CO-R05 | 2011 | Coffee Cultural Landscape (REAL).** UNESCO inscribed the Coffee Cultural Landscape of Colombia as a World Heritage property, recognizing the country's longstanding agricultural traditions and distinctive cultural landscape. [C5]
 
-**CO-R06 | 2016 | Peace agreement (REAL).** The government and FARC-EP concluded a revised final peace agreement on 24 November 2016. Implementation, transitional justice, the experiences of victims and continuing insecurity remain distinct from fictional developments. The agreement did not end every form of armed violence. [C6]
+**CO-R06 | 2016 | Peace agreement (REAL).** The government and FARC-EP signed a revised final peace agreement on 24 November 2016; it entered into force on 1 December following congressional ratification. Implementation, transitional justice, the experiences of victims and continuing insecurity remain distinct from fictional developments. The agreement did not end every form of armed violence. [C6]
 
 **CO-R07 | 2016–2018 | Colombia BIO expeditions (REAL).** Colombian scientific institutions and universities undertook biodiversity exploration through the Colombia BIO initiative. The program remains a real scientific achievement independent of fictional anomaly research. [C7]
 
@@ -51,4 +51,15 @@ C5 UNESCO: https://whc.unesco.org/en/list/1121/
 C6 UN Peacemaker, agreement database: https://peacemaker.un.org/en/areas-of-work/peace-agreements-database-and-language-of-peace-tool/peace-agreements-search?field_country_entity_target_id=Colombia
 C7 Colombian Ministry of Science: https://minciencias.gov.co/portafolio/colombia-bio/expedicion-bio
 
-Initial source excerpts reviewed 28 November 2026. Eight fictional developments are working drafts pending creator approval. Fictional organization names, Spanish-language equivalents, exact locations, cross-corpus continuity and full historical context require further verification. No national borders, real institutional histories, later-era outcomes or game mechanics changed.
+## Verification record — 28 November 2026
+
+Historical anchors CO-R01–07 corroborated against source excerpts, including the following additional references:
+
+- National Front and cartel chronology: https://www.everycrsreport.com/reports/RL30330.html and https://nsarchive.gwu.edu/briefing-book/colombia/2022-08-24/bloody-expensive-and-prolonged-coercive-effort
+- Peace agreement: https://peacemaker.un.org/en/node/9804 and https://dppa.un.org/en/news/eight-years-of-building-peace-in-colombia
+- Colombia BIO: https://minciencias.gov.co/sala_prensa/arranco-la-expedicion-bio and https://www.minambiente.gov.co/colombia-bio-inicia-sus-expediciones-2018-en-el-rio-apaporis/
+- Coffee heritage: UNESCO C5.
+
+Continuity: all eight fictional developments conclude by December 2025; Cinder Ridge and Indigo Quay overlap during 2001–2006, and the later investigations do not require either to survive as a unified cartel. Ember Meridian remains unresolved at the Core opening. Exact English event titles do not duplicate titles or text in the five previously completed national dossiers (BR, AR, CL, PY, UY). No direct cross-border dependencies are established.
+
+Preliminary public-web screening: eight English titles and provisional Spanish search equivalents were queried. No exact conflicting titles were identified in returned excerpts; a partial match for Cinder Ridge appeared in a generic fiction-name generator. Spanish queries returned weak or unrelated results, so local-language clearance remains inconclusive. These are not legal trademark checks, authoritative criminal-group alias checks or exhaustive repository-wide clearance. Exact locations and full corpus reconciliation remain open. Eight fictional developments remain working drafts pending creator approval. No national borders, real institutional histories, later-era outcomes or game mechanics changed.
