@@ -28,7 +28,7 @@ Brazil's size and diverse economy do not make it the representative of all South
 - Guyana and Suriname, with cross-links to G02.
 - French Guiana territorial profile, with G04 France cross-reference.
 
-All twelve sovereign national dossiers and the restricted GM companion remain pending. The three original regional developments are initial working fiction, not creator-approved event canon. Exact localities, institutional names, real-event research and cross-corpus reconciliation remain open. No rules changed.
+All twelve sovereign national dossiers and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026; detailed participants and localities remain open. Exact localities, institutional names, real-event research and cross-corpus reconciliation remain open. No rules changed.
 
 ## Initial source notes
 
