@@ -83,6 +83,10 @@ Atlantic Canada has maritime, fishing, port and rural histories distinct from Qu
 
 Canada's fictional divergences create meaningful regional disputes, organized crime investigations, industrial competition and opportunities for lawful community development. They do not turn the country into a failed state. The national institutions, ordinary livelihoods and distinct Canadian political identity remain recognizable.
 
+### Canadian international contracting — cross-reference
+
+By January 2026 an independent Canadian multinational operates a developed regional security and services campus in Belize under fictional host-country arrangements. The parent company's earlier engineering and logistics history and later expansion into private military contracting provide an additional Canadian international corporate trajectory. See BZ-F02 in the G02 Central America dossier. Corporate name, founding history and Canadian headquarters remain open; no existing Canadian event is altered.
+
 ### Source register (initial verification)
 C1 Government of Canada, Discover Canada: Canada's History: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-history.html
 C2 Canadian Heritage, History of Canada: https://www.canada.ca/en/canadian-heritage/services/history-canada.html ; Crown-Indigenous Relations, History of Treaty-Making: https://rcaanc.gc.ca/eng/1314977704533/1544620451420
