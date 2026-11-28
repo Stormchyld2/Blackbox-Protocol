@@ -51,6 +51,8 @@ Professional reviews considered the importance of maintaining qualified staff, r
 
 By 2000, the contractor economy had created genuine benefits alongside new dependencies. Communities had access to technical services that were previously difficult to obtain, but the ability to preserve those services independently varied considerably. These differences would shape later public debates.
 
+The developing service economy also created careers for people whose work took them beyond their ordinary place of employment. Medical personnel, engineers, transport specialists and protective staff could support public institutions during difficult assignments. Their usefulness depended upon professional competence and clear responsibility, not simply on the equipment available to them. Public employment histories and contract records describe parts of this development without establishing the nature of any restricted assignment.
+
 ## Editorial boundary
 
 Player-safe source companion. BI-03, BI-04 and BI-05 are newly developed fictional public events; BI-06 public findings are described only at the level appropriate to released administrative material. The established real Y2K effort and wider historical developments retain their real causes. Restricted authorization details, internal reviews and Port Meridian culpability belong to the separate GM account. No future outcomes or compulsory campaign events are established.
