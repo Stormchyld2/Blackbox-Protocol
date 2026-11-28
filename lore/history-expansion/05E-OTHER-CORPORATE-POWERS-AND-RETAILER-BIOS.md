@@ -132,6 +132,12 @@ The existing retailer founding years and ownership types come from the corporate
 **Store specialties:** Computers, cameras, storage, networking, electronic components and diagnostics.  
 **Signal Lost / Dead Zone possibilities:** Imported components become scarce and repairs increasingly important; remaining stock may support communications recovery and electronics maintenance.
 
+## Northreach Global Security Ltd. — Beyond Borders. Without Compromise.
+
+**Founder and leadership:** Lieutenant-Colonel Daniel Bellerose (Ret.), born 1963 in Ottawa, is a bilingual French-Canadian former Joint Task Force 2 officer. He retired from the Canadian Armed Forces in 2003 and founded Northreach in Ottawa that year. In January 2026 he remains founder, chairman and CEO. His ambition was to bring experienced professionals from different countries into an independent international private military and security organization. Northreach is privately held, independent of Cindrix and the other established corporate groups, and maintains a strategic commercial relationship with Cindrix. Its permanent Central American and Caribbean Regional Headquarters occupies fictional redeveloped former British facilities in Belize (BZ-F02).
+
+**Development boundaries:** Detailed service chronology, family background, ownership percentages, board membership and additional executive biographies remain proposals pending reconciliation and approval. The company is a major security contractor, not the organizing principle of the entire setting.
+
 ## Marketplace identity and canon boundaries
 
 | Entity | Player-facing role | Identity to preserve |
