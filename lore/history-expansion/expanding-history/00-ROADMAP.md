@@ -11,7 +11,7 @@ Creator authorized development on this branch, sequentially, without per-step pe
 | HW-05 | Political corruption and the erosion of oversight | Drafted and committed; [GM history](HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md), [public history](HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) |
 | HW-06 | The establishment of Blackbox Protocol in 2005 | Drafted and committed; [GM history](HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md), [public history](HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md) |
 | HW-07 | Increasing operational autonomy and institutional fragmentation | Drafted and committed; [GM history](HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md), [public history](HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) |
-| HW-08 | International participation, opposition and competing programs | Pending |
+| HW-08 | International participation, opposition and competing programs | In progress; G01 initial dossiers committed; G02 next; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
 | HW-09 | Major alternate historical events and geopolitical divergences | Pending |
 | HW-10 | Classified operations, interventions and international conflicts | Pending |
 | HW-11 | Corporate expansion, economic influence and competition | Pending |
@@ -67,3 +67,6 @@ For each actual historical event, preserve approximately 98% factual treatment w
 
 ## Approved Moderate Divergence and open-world longevity — 2026-11-28
 Creator approves Level 3 Moderate Divergence, with selected regions potentially approaching Level 4. The 98/2 guideline applies to individual real events, not the overall world. Core remains recognizable and functioning but more turbulent and regionally less secure, including the United States; original conflicts, institutions, political and economic developments create substantial exploration opportunities. Maintain ordinary life, regional variation, independent histories, credible reform and player-defined campaigns that need never involve Blackbox. Apply [Moderate Divergence Standard](MODERATE-DIVERGENCE-STANDARD.md) from G01 onward; reconcile earlier content in HW-17/18. No predetermined collapse, mandatory metaplot, new mechanics or additional publication approval.
+
+## HW-08 / G01 initial completion note
+United States and Canada regional overview, two national public dossiers and restricted companion committed. Nine original independent fictional developments introduce industrial conflict, regional insecurity, criminal cases, local recovery and service independence under Moderate Divergence. Real-event entries interleave historical milestones with fiction; initial external source discovery recorded, detailed fact-checking pending. No real-event outcomes rewritten. Geographic placement, named actors, subnational profiles, additional military/cultural history and full encyclopedia indexes remain open for later batches. G02 is next; HW-08 remains in progress until all twelve initial packages are drafted.
