@@ -127,6 +127,9 @@ The existing retailer founding years and ownership types come from the corporate
 
 **Starter:** CircuitPoint opened as a computer-components shop serving enthusiasts, technicians and small businesses. As personal computing and networking expanded, the company broadened into consumer electronics, professional computing, storage, cameras and diagnostics.
 
+**Commercial scope (approved):** CircuitPoint operates physical civilian stores, online ordering, enterprise technology distribution and institutional procurement. Its customers include private businesses, Northreach Global Security, civilian government agencies, military organizations and authorized defence contractors. It supplies computing, storage, networking, communications infrastructure, electronics, diagnostic equipment and associated technical services through ordinary commercial channels, including direct contracts or authorized intermediaries as appropriate. Northreach's supplier relationship does not imply corporate ownership, exclusivity or preferential treatment through the Whitaker family. CircuitPoint remains an independent publicly traded technology retailer and supplier, not a private military company or weapons manufacturer. Specific contracts, dates, procurement arrangements and later-era outcomes remain to be developed.
+
+
 **Corporate biography (2026):** CircuitPoint distinguishes itself through technical selection and knowledgeable staff. It serves consumers as well as organizations maintaining communications and information systems. International manufacturing and complex supply chains make the business vulnerable to shortages, even as its technicians become more valuable when replacement equipment is difficult to obtain.
 
 **Store specialties:** Computers, cameras, storage, networking, electronic components and diagnostics.  
