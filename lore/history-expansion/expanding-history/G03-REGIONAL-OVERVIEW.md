@@ -7,7 +7,7 @@ South America contains twelve sovereign states, with French Guiana treated separ
 
 **SA-R01 | 1983–1990 | Constitutional and democratic transitions (REAL).** Argentina returned to elected civilian government in 1983, Brazil and Uruguay in 1985, and Chile in 1990. Brazil adopted a new constitution in 1988. These transitions followed different national histories; they are not a single regional event engineered by outside actors. [S1]
 
-**SA-R02 | 26 March 1991 | Treaty of Asunción (REAL).** Argentina, Brazil, Paraguay and Uruguay signed the agreement founding Mercosur. The actual agreement remains part of the setting. Commercial cooperation does not eliminate differences between the four economies or transfer all national authority to a regional institution. [S2]
+**SA-R02 | 26 March 1991 | Treaty of Asunción (REAL).** Argentina, Brazil, [Paraguay](G03-PY-PUBLIC-HISTORY.md) and Uruguay signed the agreement founding Mercosur. The actual agreement remains part of the setting. Commercial cooperation does not eliminate differences between the four economies or transfer all national authority to a regional institution. [S2]
 
 ## Independent regional divergence
 
@@ -28,7 +28,7 @@ Brazil's size and diverse economy do not make it the representative of all South
 - Guyana and Suriname, with cross-links to G02.
 - French Guiana territorial profile, with G04 France cross-reference.
 
-[Brazil](G03-BR-PUBLIC-HISTORY.md) has a creator-approved initial national dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md) has a creator-approved initial dossier. [Chile](G03-CL-PUBLIC-HISTORY.md) has a creator-approved initial dossier. The other nine sovereign national dossiers, French Guiana and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026. Their dates and cross-links to Brazil and Argentina have undergone an initial continuity check. Detailed participants, localities, institutional names and full cross-corpus reconciliation remain open. No rules changed.
+[Brazil](G03-BR-PUBLIC-HISTORY.md) has a creator-approved initial national dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md) has a creator-approved initial dossier. [Chile](G03-CL-PUBLIC-HISTORY.md) has a creator-approved initial dossier. [Paraguay](G03-PY-PUBLIC-HISTORY.md) has a working initial dossier. The other eight sovereign national dossiers, French Guiana and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026. Their dates and cross-links to Brazil and Argentina have undergone an initial continuity check. Detailed participants, localities, institutional names and full cross-corpus reconciliation remain open. No rules changed.
 
 ## Initial source notes
 
