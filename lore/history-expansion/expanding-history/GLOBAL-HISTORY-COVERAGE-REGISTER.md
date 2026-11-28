@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | Pending | Pending | Pending | Pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), initial draft; eleven sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -76,3 +76,18 @@ G02 has 29 original public events. Exact fictional sites, names and participants
 | 2012–2025; transfer circa 2015 (working) | BZ-F02 | [Regional security and services compound](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction; Belize and Canadian ownership approved | Public |
 
 G02 now contains 30 original public entries (29 initial plus BZ-F02). The detailed corporate and operational history remains pending.
+
+
+## G03 initial chronological index
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1997–2004 | SA-F01 | Southern Basin Service Exchange | Creator-approved fiction | Public |
+| 1998–2005 | BR-F01 | Interior Engineering Cooperative | Working fiction | Public |
+| 2006–2013 | BR-F02 | Survey Archive Cases | Working fiction | Public |
+| 2008–2014 | SA-F02 | Andean Field Records Dispute | Creator-approved fiction | Public |
+| 2015–2019 | BR-F03 | Coastal Indemnity Hearings | Working fiction | Public |
+| 2017–2024 | SA-F03 | Atlantic Skills and Supply Network | Creator-approved fiction | Public |
+| 2018–2024 | BR-F04 | River Clinics Exchange | Working fiction | Public |
+
+Regional entries are in G03-REGIONAL-OVERVIEW.md; BR entries are in G03-BR-PUBLIC-HISTORY.md. The eight real-history entries were checked against source excerpts; duplicated regional/national anchors are intentional. The BR-F02 provisional name was removed due to a real municipality name overlap. Exact localities and participants remain open. No classified affiliations established.
