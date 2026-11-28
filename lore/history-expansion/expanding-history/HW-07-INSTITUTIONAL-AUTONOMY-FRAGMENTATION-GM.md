@@ -185,6 +185,18 @@ For a GM, the distinction permits varied campaigns. Characters might help restor
 
 Where a future scenario overlay introduces severe pressures, particular Blackbox arrangements might mitigate them, exacerbate them or have no meaningful effect. Different regions and campaigns may produce different histories. The Core setting does not establish a civilization-wide collapse, a fixed sequence of crises or an inevitable outcome.
 
+### XII. The consequences that survived the intervention
+
+The difficulty of tracing responsibility through distributed institutions became more serious when the work involved a national emergency rather than a commercial service transfer. Restoring a country's administrative capacity could be a humanitarian achievement. Its enduring value depended partly on whether local institutions could govern, maintain services and reconsider outside arrangements after the immediate danger passed.
+
+A successful handover could leave stronger local institutions. A less satisfactory settlement might leave a government dependent on commercial arrangements it found difficult to replace. Later leaders could inherit resources or relationships created during recovery and pursue hostile objectives of their own. Earlier assistance might have been legitimate even when subsequent decisions produced harm. The limited national interventions contemplated for HW-08–10 must distinguish these outcomes.
+
+Unauthorized operations introduced a different source of damage. A compromised official could misuse a field assignment for political interference or participate in a fictional incident involving deliberately misrepresented responsibility. Discovery could discredit legitimate humanitarian work that had no connection to the misconduct. Foreign partners might withdraw cooperation, local reformers lose political support and former partners become adversaries. Those consequences would reflect independent decisions as well as the original abuse.
+
+Compromised relationships could extend from senior sponsors to commercial managers, operational coordinators and field personnel. They did not amount to one concealed command. An official protecting a profitable contract could oppose another pursuing an unauthorized political objective; an administrator trying to preserve a useful program could support an investigator whose findings threatened their own position. The divisions were durable because the participants did not share one purpose.
+
+By January 2026, the wider historical direction includes strained alliances, regional insecurity and independent adversaries. Some operators may have served in successful assistance missions, others exposed misconduct, and others borne responsibility for it. Particular incidents, decision chains and biographies remain for the owning regional and operational phases. Harrowgate, the Fragmentation Audit classes, Continuity Zero limits, Strait Lantern uncertainty and Orion remain unchanged. No universal adversary, compulsory purge or future global collapse follows from this additional layer.
+
 ## Event register
 
 | ID | Date | Fictional development | Outcome and knowledge boundary |
