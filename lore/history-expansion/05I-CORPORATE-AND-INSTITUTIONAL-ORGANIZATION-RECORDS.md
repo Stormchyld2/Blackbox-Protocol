@@ -124,7 +124,7 @@ Its daily decisions pass through employees, local managers, suppliers and govern
 
 ## CircuitPoint
 
-**Identity and 2026 base.** Public electronics and technical-service retailer; Austin, Texas. **Leadership:** Sophie Lin, CEO; David Ross, chief merchandising officer; Grace Whitaker, independent nine-director board chair. Merchandising, technical service, component distribution, audit and technology-risk oversight.
+**Identity and 2026 base.** Public electronics and technical-service retailer; Austin, Texas. **Leadership:** Sophie Lin, CEO; David Ross, chief merchandising officer; Grace Merritt, independent nine-director board chair. Merchandising, technical service, component distribution, audit and technology-risk oversight.
 
 Its daily decisions pass through employees, local managers, suppliers and governing bodies whose interests are not identical. A corporate directive can be disputed, delayed or lawfully challenged without assuming a hidden conspiracy.
 
