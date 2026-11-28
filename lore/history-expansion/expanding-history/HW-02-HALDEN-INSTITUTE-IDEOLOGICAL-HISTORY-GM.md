@@ -163,6 +163,16 @@ The same Institute could be a valuable partner in one campaign and a difficult a
 
 Its influence may become relevant to future crises, but no particular crisis, collapse or institutional fate is established here. The GM may choose a scenario overlay in which Halden's research helps mitigate a threat, in which specific actors worsen it, or in which the Institute has no meaningful role.
 
+### 13. The distance between advice and action
+
+The Institute's influence over those who implemented its recommendations was not authority over them. As research passed into practical preparedness, a distinction acquired political importance: preserving the administrative capacity of a country was not the same as preserving a particular administration. A sponsor might prefer the latter while describing the objective in the language of the former.
+
+Malcolm's humanitarian commitment did not require his successors to accept that interpretation. Stewardship researchers regarded local legitimacy as part of recovery. Intervention-minded colleagues could favor urgent assistance while disagreeing about its political conditions. Institutional Continuity researchers could defend the preservation of expertise without defending an official who abused it. Such disagreements ran through the schools rather than neatly separating them.
+
+After 1991, professional relationships among researchers, government sponsors and commercial providers created opportunities for competing interests. A sponsor seeking diplomatic influence, a commercial officer seeking a market and a researcher seeking the survival of a valuable program might favor the same decision for different reasons. Temporary agreement did not establish a common ideology, a permanent network or collective guilt on the part of the Institute or the Halden family.
+
+A successful intervention could also provide misleading reassurance about the next one. Restoring medical distribution or administrative records during a national emergency might save lives without guaranteeing the legitimacy of the people who later inherited those arrangements. A sound technical assessment could fail to anticipate political consequences. The Institute's later disagreements over intervention therefore concern not only whether assistance works, but what remains when it ends. The particular cases belong to HW-10. This layer establishes neither an Institute field command nor a change to the Port Meridian chronology.
+
 ## Integration and evidence register
 
 - Established: founder biography and dates (05C); Institute founding and mission; contribution to Looking Glass, not sole invention; dormant architecture; Cindrix founding and contracting; Port Meridian responsibility; 2004–2006 milestones; Harrowgate and Fragmentation Audit; 2026 adopted governance (05D §XIII).
