@@ -39,6 +39,8 @@ The Orion Data Dispute, beginning in 2025, complicated public understanding of h
 
 The contemporary world is not defined by universal institutional failure. Its public services, businesses and communities continue to operate, with differing degrees of resilience and independence. The ability of people to scrutinize their institutions, maintain essential services and develop alternatives remains an important part of its political life.
 
+The longer-term consequences of international assistance are another aspect of institutional dependence. A successful recovery may strengthen a community's ability to manage its own affairs; an arrangement that remains indispensable after an emergency may instead restrict the choices of later administrations. Changes in political leadership can alter the character of relationships that once benefited both parties. The public history of particular interventions must distinguish documented outcomes from later allegations. Neither successful assistance nor subsequent controversy establishes that every participating institution shared the same objectives.
+
 ## Editorial boundary
 
 Player-safe companion to HW-07. Public audit summaries do not disclose its restricted inventory or particular installations. Internal institutional relationships, Continuity Zero, restricted follow-up projects and classified evidence remain GM-only. New public events are working fictional history. No future collapse is established.
