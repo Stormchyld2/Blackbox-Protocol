@@ -50,7 +50,7 @@ The earliest work is deliberately unglamorous: redundant records, transport prio
 
 **Dr. Eleanor Vale — systems engineer, United States.** A leading advocate for redundant communications and locally verifiable records. Vale believes resilience requires decentralization. She becomes one of the earliest critics of opaque emergency authority. By 2026 she is deceased; her technical memoranda survive in dispersed archives.
 
-**Adrian Mercer — continuity planner, United States.** A disciplined advocate for exceptional, time-limited emergency delegation. Mercer insists that delayed action can be as deadly as unauthorized action. He does not intend permanent emergency rule, but later administrators cite his work selectively.
+**Graham Ellison — continuity planner, United States.** A disciplined advocate for exceptional, time-limited emergency delegation. Ellison insists that delayed action can be as deadly as unauthorized action. He does not intend permanent emergency rule, but later administrators cite his work selectively.
 
 **Miriam Saye — civilian legal adviser, United Kingdom.** Insists that every emergency authorization have a lawful origin, a documented scope, an expiration, and review after the crisis. Her objections prevent several proposals from becoming operational. She is not a conspirator; her papers become crucial to later reformers.
 
@@ -412,7 +412,7 @@ These are fictional setting figures for future development. They are not intende
 | Person | Position or legacy | Knows | Does not know | Dramatic use |
 |---|---|---|---|---|
 | Eleanor Vale | Deceased Looking Glass engineer | Original technical aims and objections | Later Protocol operations | Archival testimony and engineering notes |
-| Adrian Mercer | Deceased continuity planner | Exceptional-authority arguments | Later abuses | Misquoted writings and conflicting interpretations |
+| Graham Ellison | Deceased continuity planner | Exceptional-authority arguments | Later abuses | Misquoted writings and conflicting interpretations |
 | Miriam Saye | Retired legal adviser, historical record | Early safeguard disputes | Full 2017 system inventory | Legal trail and reform precedent |
 | Tomas Aranda | Deceased logistics researcher | Local resilience concepts | Later classified annexes | Global perspective and overlooked archives |
 | Martin Kessler | Former senior official | Port Meridian misconduct and suppression | Every later successor system | Historical accountability |
