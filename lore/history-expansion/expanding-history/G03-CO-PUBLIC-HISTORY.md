@@ -51,6 +51,21 @@ C5 UNESCO: https://whc.unesco.org/en/list/1121/
 C6 UN Peacemaker, agreement database: https://peacemaker.un.org/en/areas-of-work/peace-agreements-database-and-language-of-peace-tool/peace-agreements-search?field_country_entity_target_id=Colombia
 C7 Colombian Ministry of Science: https://minciencias.gov.co/portafolio/colombia-bio/expedicion-bio
 
+## Geographic clearance — 28 November 2026
+
+Scope: all eight fictional developments reviewed for named settlements, administrative units, coordinates, borders and attribution to real localities. No fictional settlement names, coordinates, or mapped boundaries have been assigned. Broad geographic descriptions are setting guidance, not map pins.
+
+- CO-F01: unnamed inland districts; no real municipality assigned.
+- CO-F02: unnamed coastal communities; no real port assigned.
+- CO-F03: unspecified fictional municipal jurisdiction; no actual office or jurisdiction assigned.
+- CO-F04: unnamed coffee districts; no actual farm or UNESCO property assigned.
+- CO-F05: unspecified workshop location; no actual clinic or campus assigned.
+- CO-F06: unnamed reconstruction districts; no actual displaced community assigned.
+- CO-F07: unspecified jurisdictions and enterprises; no actual address assigned.
+- CO-F08: no headquarters, territory or mapped locality assigned.
+
+Result: passes the initial geographic attribution and map-readiness review for an unlocated public-history dossier; there are no invented toponyms or coordinates to clear against gazetteers. This is not final site-level clearance. Retain the existing real geography and administrative boundaries. Do not plot fictional sites on a real map until their names and proposed locations are independently checked against official geographic records, existing setting maps and local land use. No new locations are created by this audit.
+
 ## Verification record — 28 November 2026
 
 Historical anchors CO-R01–07 corroborated against source excerpts, including the following additional references:
