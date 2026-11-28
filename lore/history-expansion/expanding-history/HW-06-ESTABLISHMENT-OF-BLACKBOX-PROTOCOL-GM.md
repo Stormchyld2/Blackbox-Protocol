@@ -184,6 +184,16 @@ Characters may encounter a legitimate service that depends on an old arrangement
 
 The historical record should allow all four possibilities. It should not require every inquiry to lead to a single organization or every institutional weakness to become a future catastrophe.
 
+### XIII. Responsibility at the point of deployment
+
+Formalization made the distinction between a shared procedure and the authority to employ it particularly important for field personnel. A specialist assigned to a continuity program might cooperate with personnel from another government or contractor without surrendering obligations to the original employer. Common procedures supported cooperation; they did not constitute a sovereign chain of command.
+
+The restoration of communications, records or medical distribution could preserve surviving institutions during a national emergency. Where ordinary government genuinely broke down, assistance to lawful transitional arrangements raised additional questions of recognition and responsibility. Neither the Accords nor the Protocol granted an automatic entitlement to determine another country's government.
+
+The distinction also mattered when officials misused otherwise legitimate field capabilities. Authorization of a technical or protective assignment did not validate an undisclosed political objective. Officials exceeding their authority, personnel knowingly participating and those misled occupied different positions in any inquiry. Documentation and independent review could establish responsibility, although neither guaranteed that a complete record survived.
+
+The contemporary BP insignia belongs to the developing history of Blackbox-assigned personnel, not to the Institute as a research organization or Cindrix as a corporate entity. Assignment identity does not establish employment status, nationality, classified access or wrongdoing. Exact insignia adoption, unit designations and command arrangements remain open for HW-10 and public treatment in HW-17. No additional clause of the Accords or authority of the Protocol is established here.
+
 ## Historical event register
 
 | ID | Date | Fictional development | Result and knowledge boundary |
