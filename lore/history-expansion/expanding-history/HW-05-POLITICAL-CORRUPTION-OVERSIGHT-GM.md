@@ -163,6 +163,18 @@ In January 2026, a character may encounter a compromised official, an honest adm
 
 The program's capacity for political abuse represents a warning about the future, not a predetermined outcome. The GM may choose an overlay in which particular officials worsen a crisis, a campaign in which reform succeeds, or an entirely unrelated history of instability. No election result, collapse mechanism or inevitable political order is established by this account.
 
+### XIII. Corruption without a common cause
+
+The lesson of Port Meridian was not that the Initiative had been captured by a single hostile organization. The people who benefited from the restricted assessment, those who authorized it and those who resisted a full inquiry did not necessarily share the same purpose. Commercial advantage, career protection and concern about exposing legitimate sensitive work could produce overlapping decisions without creating a permanent alliance.
+
+The security environment after 2001 increased the number of places where such interests could meet. A government sponsor might favor a diplomatic outcome, a contractor a durable commercial relationship and an administrator the expansion of a program. Their positions could coincide on one decision and diverge on the next. Corruption could involve senior officials, regional administrators, contract officers or field personnel; its presence in one office did not prove it throughout the associated command.
+
+Field assignments introduced questions of responsibility that procurement reviews alone could not settle. Personnel might believe they were carrying out legitimate protective responsibilities when officials were pursuing an unauthorized political objective. Others might recognize the discrepancy and refuse participation; still others might knowingly accept it. Knowledge, intent and actual conduct had to be established individually. A uniform or professional association could not answer those questions.
+
+The exposure of foreign interference could damage the standing of local people who supported legitimate international cooperation. Some would demand independent investigations; others would withdraw support or exploit the loss of trust. A former beneficiary of assistance might later become hostile without making all recipients adversaries.
+
+The September 11 attacks remain entirely factual and unchanged, as do the documented causes and outcomes of the real wars that followed. Original post-2001 political interference and institutional failures will be separate fictional events. Their consequences can contribute to relative American geopolitical weakening, but Blackbox is not the sole cause. Harrowgate and established reform successes demonstrate that accountability remains possible. Particular false-flag incidents and unauthorized political operations belong to HW-10; none is silently added to the earlier event register.
+
 ## Event register
 
 | ID | Date | Fictional development | Outcome and knowledge boundary |
