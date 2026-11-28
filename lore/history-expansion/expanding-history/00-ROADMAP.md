@@ -13,7 +13,7 @@ Creator authorized development on this branch, sequentially, without per-step pe
 | HW-07 | Increasing operational autonomy and institutional fragmentation | Drafted and committed; [GM history](HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md), [public history](HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) |
 | HW-08 | International participation, opposition and competing programs | In progress; G01 initial dossiers committed; G02 next; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
 | HW-09 | Major alternate historical events and geopolitical divergences | Pending |
-| HW-10 | Classified operations, interventions and international conflicts | Pending |
+| HW-10 | Classified operations, interventions and international conflicts | Pending; [initial GM development outline](HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md) recorded |
 | HW-11 | Corporate expansion, economic influence and competition | Pending |
 | HW-12 | Technological and scientific divergence | Pending |
 | HW-13 | Changes to everyday life, culture and society | Pending |
