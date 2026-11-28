@@ -361,6 +361,18 @@ Whitaker establishes operational procedures, recruitment standards, personnel tr
 
 All four founders hold board seats; Whitaker and Ashcombe retain their seats after regional relocation. The remaining board structure, subsequent appointment dates and regional facility opening dates are to be reconciled during Core-era corporate development. These appointments do not alter approved founding equity subscriptions, family biographies or military histories. No Signal Lost or Dead Zone development is authorized by this entry.
 
+### Creator-approved Core chronology and succession boundary
+
+Approved November 28, 2026. The following development phases govern Northreach's Core-era corporate history; precise dates, contracts, financing and board appointment dates remain to be developed:
+
+- 2003–2005: Ottawa establishment, recruitment, administrative infrastructure and initial commercial contracts.
+- 2006–2010: international expansion and establishment of the UK satellite compound under Ashcombe.
+- 2011–2015: regional expansion and establishment of the Belize regional headquarters under Whitaker.
+- 2016–2020: corporate maturation, executive expansion, independent board oversight and supplier relationships.
+- 2021–January 2026: consolidation and professional development of second-generation personnel.
+
+Northreach remains unified under its four original founders throughout Core, with their approved executive and regional appointments and board seats preserved. Michael Bellerose, Sébastien Desjardins and Andrew Whitaker may develop independent careers, credentials and professional roles within Northreach, but no second-generation transfer of corporate control occurs in Core. Both leadership succession and corporate secession are reserved for Signal Lost, well after 2026. Axiom International does not exist during Core. The exact succession and secession dates, triggers and outcomes remain open for later-era development under the GM-selectable scenario framework. No founder death, forced retirement or later-era event is established by this approval.
+
 ### Board of directors — Core era (January 2026)
 
 Northreach has seven directors: Daniel Bellerose (chairman), Paul Étienne Desjardins, Thomas Robert Whitaker, Richard Edward Ashcombe, and three non-executive directors. The latter are secondary characters, selected for civilian expertise rather than military connections.
