@@ -155,6 +155,16 @@ The distinction between documentary evidence and interpretation is particularly 
 
 Possible campaign evidence includes the established 1973 memorandum, Vale's technical papers, Ellison's qualified delegation arguments, Saye's legal correspondence, and Aranda's independent professional work. The newly developed fictional studies supply further possible records. Exact archive locations, access restrictions and present custodians are campaign variables unless established elsewhere. No single archive contains an authoritative map of every later program.
 
+### XI. The distinction between a surviving office and a legitimate government
+
+If an administrative office ceased to function, who remained entitled to speak for the people it served? Restoring communications might reconnect surviving lawful authorities. It might also restore a capability that a competing claimant wished to use. A reliable communications channel was not proof of the legitimacy of the person speaking through it.
+
+The different professional backgrounds of Vale, Ellison, Saye and Aranda illustrate the problem. Technical reliability, military coordination, legal responsibility and local administrative knowledge were complementary concerns, not interchangeable sources of authority. The 1973 memorandum and subsequent custody debates remain the documentary anchors for the legal limits of the period. This interpretation assigns no new statements or actions to those individuals.
+
+National interests could differ even where participants agreed on the usefulness of preparedness. Governments concerned with security, civilian specialists concerned with public welfare and suppliers concerned with dependable contracts did not necessarily envision the same political outcome. Independent Pacific exchanges demonstrated that cooperation need not entail a common governing authority.
+
+These unresolved distinctions help explain later arguments over emergency deployments. They do not establish an operational Blackbox force in the Cold War, a covert intervention before 1991 or an earlier decisive institutional corruption. Later personnel inherited questions as well as technical knowledge; the answers depended upon their own circumstances and authorization.
+
 ## Historical event and information register
 
 | ID | Date | Fictional event | Outcome and knowledge boundary |
