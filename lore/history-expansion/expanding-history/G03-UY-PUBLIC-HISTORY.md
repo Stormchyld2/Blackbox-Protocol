@@ -19,7 +19,7 @@ Uruguay's national identity is not reducible to its larger neighbors. Montevideo
 
 **UY-F02 | 2006–2013 | Rural Cinema Circuit (APPROVED FICTION).** Independent projectionists and artists built a traveling film exhibition network, negotiated screening rights and preserved regional recordings. By 2026 its surviving collections support cultural campaigns and provenance mysteries. No real cultural institution is implicated.
 
-**UY-F03 | 2012–2018 | Coastal Bird Census (APPROVED FICTION).** Volunteer naturalists and independent researchers coordinated seasonal observations at invented sites. Differences in survey methods prompted an open review and revised records. Missing field notebooks and conflicting observations provide scientific campaigns without attributing misconduct to real researchers.
+**UY-F03 | 2012–2018 | The Submerged Passage Expedition (WORKING FICTION).** An independent team of maritime archaeologists, divers and historians surveyed a fictional wreck site in the Río de la Plata under appropriate heritage permissions. Their discovery of a previously undocumented merchant vessel and surviving cargo records opened a new avenue of research into regional trade. A traveling exhibition followed in 2018. By 2026, the expedition's legacy offers opportunities for underwater exploration, historical research and museum work. No actual wreck, discovery or heritage institution is implicated.
 
 **UY-F04 | 2019–2025 | Second-Life Components Trial (APPROVED FICTION).** Independent workshops tested repair and reuse of retired renewable-energy components under ordinary safety and commercial rules. Disagreement over warranties and ownership of salvaged materials led to revised contracts. Players may investigate disputed provenance, mediate claims or restore equipment. Actual energy infrastructure and policy remain unchanged.
 
@@ -39,4 +39,4 @@ U1 US Department of State, historical background: https://2009-2017.state.gov/ou
 
 U2 OECD, Investment Policy Reviews: Uruguay: https://www.oecd.org/en/publications/oecd-investment-policy-reviews-uruguay_1135f88e-en/full-report/uruguay-in-transition-ongoing-reform-of-the-state_f2747ce4.html
 
-Historical source references require direct verification. UY-F01–04 approved by the creator on 28 November 2026; UY-F05–07 added at creator direction as working fiction pending specific content approval; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
+Historical source references require direct verification. UY-F01, F02 and F04 approved by the creator on 28 November 2026; F03 replaced at creator direction and awaits specific content approval; UY-F05–07 added at creator direction as working fiction pending specific content approval; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
