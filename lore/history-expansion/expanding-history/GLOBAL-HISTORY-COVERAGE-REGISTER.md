@@ -68,3 +68,11 @@ All nine have independent local causes and no established Blackbox connection. E
 | 2022–2025 | MX-F04 | [The Southern Markets Partnership](G02-MX-PUBLIC-HISTORY.md) | Working fiction | Public |
 
 G02 has 29 original public events. Exact fictional sites, names and participants remain open. Restricted intervention candidates are tracked in the GM companion and HW-10 outline, not the public event index. Territorial profiles remain pending: Puerto Rico, US Virgin Islands, British territories (including Bermuda as an Atlantic scope item), French Caribbean and Dutch Caribbean jurisdictions. Guyana and Suriname are assigned G03 with Caribbean cross-links. This register tracks initial sovereign coverage, not full national encyclopedia completion.
+
+## Subsequent G02 addition — 2026-11-28
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| By January 2026; founding date open | BZ-F02 | [Regional security and services compound](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction; Belize location approved | Public |
+
+G02 now contains 30 original public entries (29 initial plus BZ-F02). The detailed corporate and operational history remains pending.
