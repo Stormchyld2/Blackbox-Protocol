@@ -1,0 +1,36 @@
+# G03-UY — Uruguay: The Estuary and the Interior
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Uruguay's national identity is not reducible to its larger neighbors. Montevideo's port and cultural institutions, interior agricultural communities and Atlantic coast offer distinct settings.
+
+## Historical foundations
+
+**UY-R01 | 1825–1830 | Independence and constitutional foundation (REAL).** The 1825 declaration, 1828 peace convention establishing independence, and first constitution of 1830 remain intact. [U1]
+
+**UY-R02 | 1903–1915 | Batllista reform era (REAL).** José Batlle y Ordóñez served as president in 1903–1907 and 1911–1915; the period shaped Uruguay's civic and social institutions. [U1]
+
+**UY-R03 | 1973–1985 | Dictatorship and democratic restoration (REAL).** The civilian-military dictatorship began in 1973; elections in 1984 preceded restoration of elected civilian government in 1985. Documented human rights abuses and their consequences remain intact. [U1]
+
+**UY-R04 | 2008–2016 | Energy diversification (REAL).** The 2008 national energy policy promoted diversification and renewable energy, with substantial wind capacity added by 2016. Actual institutions and projects remain unchanged. [U2]
+
+## Original developments
+
+**UY-F01 | 1998–2004 | Estuary Instrument Cooperative (WORKING FICTION).** Independent technicians in invented communities pooled calibration equipment for agricultural and maritime instruments. Some participated in the approved Southern Basin Service Exchange (SA-F01); no new national treaty or exclusive membership is implied. Disputed calibration certificates offer commercial investigations.
+
+**UY-F02 | 2006–2013 | Rural Cinema Circuit (WORKING FICTION).** Independent projectionists and artists built a traveling film exhibition network, negotiated screening rights and preserved regional recordings. By 2026 its surviving collections support cultural campaigns and provenance mysteries. No real cultural institution is implicated.
+
+**UY-F03 | 2012–2018 | Coastal Bird Census (WORKING FICTION).** Volunteer naturalists and independent researchers coordinated seasonal observations at invented sites. Differences in survey methods prompted an open review and revised records. Missing field notebooks and conflicting observations provide scientific campaigns without attributing misconduct to real researchers.
+
+**UY-F04 | 2019–2025 | Second-Life Components Trial (WORKING FICTION).** Independent workshops tested repair and reuse of retired renewable-energy components under ordinary safety and commercial rules. Disagreement over warranties and ownership of salvaged materials led to revised contracts. Players may investigate disputed provenance, mediate claims or restore equipment. Actual energy infrastructure and policy remain unchanged.
+
+## Uruguay in January 2026
+
+A functioning constitutional republic, Uruguay supports urban cultural, agricultural, maritime, scientific and technical campaigns. No national Blackbox allegiance, changed borders, or later-era outcomes are established.
+
+## Sources and editorial status
+
+U1 US Department of State, historical background: https://2009-2017.state.gov/outofdate/bgn/uruguay/187431.htm ; https://1997-2001.state.gov/background_notes/uruguay_0500_bgn.html ; https://2009-2017.state.gov/outofdate/bgn/uruguay/9872.htm
+
+U2 OECD, Investment Policy Reviews: Uruguay: https://www.oecd.org/en/publications/oecd-investment-policy-reviews-uruguay_1135f88e-en/full-report/uruguay-in-transition-ongoing-reform-of-the-state_f2747ce4.html
+
+Initial source excerpts checked 28 November 2026. Fictional developments await creator approval; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
