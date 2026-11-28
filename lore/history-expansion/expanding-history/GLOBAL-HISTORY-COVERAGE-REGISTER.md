@@ -73,6 +73,6 @@ G02 has 29 original public events. Exact fictional sites, names and participants
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| By January 2026; founding date open | BZ-F02 | [Regional security and services compound](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction; Belize location approved | Public |
+| 2012–2025; transfer circa 2015 (working) | BZ-F02 | [Regional security and services compound](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) | Working fiction; Belize and Canadian ownership approved | Public |
 
 G02 now contains 30 original public entries (29 initial plus BZ-F02). The detailed corporate and operational history remains pending.
