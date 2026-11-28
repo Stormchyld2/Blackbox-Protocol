@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Chile](G03-CL-PUBLIC-HISTORY.md), working initial dossier; nine sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Chile](G03-CL-PUBLIC-HISTORY.md), creator-approved initial dossier; nine sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -107,9 +107,9 @@ See G03-AR-PUBLIC-HISTORY.md. Five real-history entries checked against EPRS, ME
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1999–2007 | CL-F01 | Southern Passage Rescue Service | Working fiction | Public |
-| 2008–2015 | CL-F02 | Desert Water Accord | Working fiction | Public |
-| 2014–2020 | CL-F03 | Night Sky Access Dispute | Working fiction | Public |
-| 2021–2025 | CL-F04 | Pacific Cable Compensation Cases | Working fiction | Public |
+| 1999–2007 | CL-F01 | Southern Passage Rescue Service | Creator-approved fiction | Public |
+| 2008–2015 | CL-F02 | Desert Water Accord | Creator-approved fiction | Public |
+| 2014–2020 | CL-F03 | Night Sky Access Dispute | Creator-approved fiction | Public |
+| 2021–2025 | CL-F04 | Pacific Cable Compensation Cases | Creator-approved fiction | Public |
 
 See G03-CL-PUBLIC-HISTORY.md. Three historical anchors supported by initial source excerpts; full verification pending.
