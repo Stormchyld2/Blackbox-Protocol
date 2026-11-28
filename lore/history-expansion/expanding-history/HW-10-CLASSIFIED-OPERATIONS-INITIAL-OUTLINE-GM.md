@@ -15,6 +15,11 @@
 - Include technical, medical, logistical, investigative, protective and security personnel.
 - Reconcile Cindrix's separate classified contractor history and the proposed Field Services Group 7 (Seven), Ashfall, Saltline, Northlight and Quiet Ledger from 05B before adopting any specifics. Preserve distinction between Cindrix, Halden Institute and Blackbox.
 
+### International private military organizations
+- Develop Cindrix and Northreach Global Security as the two prominent allied international private military contractors. Cindrix maintains international bases of its own, to be placed through the regional histories; Northreach retains its independent Belize regional headquarters and may develop other facilities. Both have distinct corporate leadership, personnel and lawful contractual responsibilities.
+- Develop a third, smaller international private military contractor as a recurring antagonist, with independent ownership, motives and institutional history. Country, name, scale and leadership remain open; avoid assigning fictional wrongdoing to real organizations or national populations.
+- Reconcile Seven's proposed history with Cindrix's broader establishment; neither company's personnel are automatically Blackbox operators. Other contractors and national forces continue to exist. No global force totals or exact facility network adopted.
+
 ## 3. Legitimate field operations
 - Develop original historical missions involving continuity restoration, humanitarian relief, protection, emergency communications, authorized intelligence support and limited security work.
 - Show real successes within the fictional world, difficult choices, professional duty, civilian consequences and meaningful accountability.
