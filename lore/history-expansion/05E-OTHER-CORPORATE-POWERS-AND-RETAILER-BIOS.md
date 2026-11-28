@@ -442,6 +442,26 @@ Redevelopment began in 2019, encompassing administration, personnel accommodatio
 
 Independent contractors are excluded. These approved fictional staffing planning ranges are not fixed scenario resource ledgers. Exact property transfer terms, financing amounts, contracts and financial performance remain open. All four founders retain executive authority and board membership; no second-generation succession or secession occurs.
 
+### Phase V — Established global operations, 2021–January 2026 (creator-approved)
+
+Approved November 28, 2026. In 2021 Northreach opened its permanent Central American and Caribbean Regional Headquarters in Belize. Thomas Whitaker assumed the regional directorship and established his principal residence there with Elizabeth, retaining his founding shareholding and board seat. Ottawa remained the corporate headquarters, with the Herefordshire satellite and Belize regional headquarters subordinate to its executive authority.
+
+As international travel and commerce recovered in 2022, Northreach expanded its overseas contracts and invested in communications, transportation, training, employee welfare and logistical capacity. Its commercial relationship with Cindrix continued without compromising corporate independence. In 2023 Sébastien Desjardins left the Canadian Armed Forces and joined Northreach's defence operations, consistent with his established service biography and on the strength of his professional qualifications rather than a hereditary claim to leadership.
+
+In 2024 a company-wide modernization programme improved administrative systems, communications, equipment, professional standards and coordination between the three permanent facilities. CircuitPoint supported technology procurement through ordinary commercial arrangements, without preferential treatment or ownership arising from the Whitaker family connection. In 2025 Northreach concentrated on strengthening existing operations, financial reserves, contractual relationships and institutional stability.
+
+| Year | Permanent employees worldwide |
+|---|---:|
+| 2020 | 4,300–5,000 |
+| 2021 | 5,000–5,800 |
+| 2022 | 5,800–6,600 |
+| 2023 | 6,600–7,400 |
+| 2024 | 7,400–8,200 |
+| 2025 | 8,200–9,000 |
+| January 2026 | 8,200–9,000 |
+
+Independent contractors are excluded. These are fictional workforce planning ranges, not fixed scenario resource ledgers. By January 2026 Northreach is an established international security and defence contractor with approximately 22 years of corporate history. Daniel Bellerose remains chairman and CEO and Paul Desjardins remains COO in Ottawa; Richard Ashcombe directs the UK and European region from Herefordshire, and Thomas Whitaker directs Central America and the Caribbean from Belize. All seven board members remain in place. No founder relinquishes corporate authority; no second-generation succession or secession takes place in Core. Exact revenue, valuation, departmental leadership and regional personnel allocations remain open.
+
 ### Board of directors — Core era (January 2026)
 
 Northreach has seven directors: Daniel Bellerose (chairman), Paul Étienne Desjardins, Thomas Robert Whitaker, Richard Edward Ashcombe, and three non-executive directors. The latter are secondary characters, selected for civilian expertise rather than military connections.
