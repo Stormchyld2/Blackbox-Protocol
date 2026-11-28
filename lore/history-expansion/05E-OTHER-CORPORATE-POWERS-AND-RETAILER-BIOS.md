@@ -223,6 +223,29 @@ Eleanor values local infrastructure and continuity of civilian services. Her fat
 
 **Editorial status:** Creator-approved biography and family foundation. Family chronology reviewed: Richard and Helen were 25–26 and 23–24 at marriage in 1985; at Eleanor's birth in 1988 they were 28–29 and 26–27, and at James's birth in 1992 they were 32–33 and 30–31. In 2003 Eleanor was 14–15 and James 10–11, consistent with Helen's concern for retaining family reserves. All era age ranges are consistent; exact wedding and children's birth dates remain open. The family background and independent careers are preserved. Historical pension amount is an illustrative estimate; full repository name collision check, exact pension rate, final ownership and collective four-family reconciliation remain pending. Later-era family survival and affiliations are not fixed.
 
+### Founding capital and governance reconciliation — working allocation
+
+All figures are CAD, nominal 2003 amounts. The $1,000,000 financing envelope comprises $650,000 equity and $350,000 commercial debt. Pension income is personal and not counted as capital. Initial equity subscriptions and proposed share rights:
+
+| Subscriber | Equity cash | Economic ownership | Votes |
+|---|---:|---:|---:|
+| Daniel Bellerose | $80,000 | 12.3077% | 800,000 |
+| Richard Ashcombe | $100,000 | 15.3846% | 100,000 |
+| Thomas Whitaker | $110,000 | 16.9231% | 110,000 |
+| Paul Desjardins | $110,000 | 16.9231% | 110,000 |
+| Independent investors | $250,000 | 38.4615% | 250,000 |
+| Total | $650,000 | 100% (unrounded) | 1,370,000 |
+
+Proposed $1 subscription per share; Bellerose holds founder Class A shares with ten votes per share, other subscriptions Class B shares with one vote per share and equal economic rights. Bellerose holds 58.3942% of votes and 12.3077% of initial economic ownership, protecting leadership without pretending his cash contribution was a majority. Commercial loan conveys no equity. Founder-class transfer/conversion safeguards and independent oversight to be developed; no Cindrix equity. Whitaker and Desjardins contributions are equal planning allocations of the remaining $220,000, not established personal wealth; confirm against individual biographies. The initial cap table supersedes the mathematically incompatible 40/20/20/20 proposal; do not claim a final 2026 cap table or employee ownership percentage before subsequent investment and succession history is developed.
+
+### Interim founder continuity and name audit
+
+Ashcombe's approved family and career remain unchanged. MOD AFPS 75 guidance confirms commissioned-from-ranks immediate pension eligibility after 16 qualifying years from age 21 and at least five commissioned years (https://discovermybenefits.mod.gov.uk/army/your-pay-and-pension/armed-forces-pension-scheme-75/). January 2003 Hansard confirms pension-code rates were distributed in a contemporary booklet (https://api.parliament.uk/historic-hansard/written-answers/2003/jan/13/pension-benefits); original 2003 lieutenant-colonel rate table not located. £20,000 annual pension and £60,000 lump sum remain illustrative, not verified awards.
+
+Direct branch review of nine files: 02, 02A, 05A, 05E, 05I, notes/PREGENERATED-CHARACTERS.md, NPC-ARCHETYPES.md, ORGANIZATIONS.md and CORPORATE-AND-RETAIL-GUIDE.md. No conflicting Ashcombe, Bellerose, Gagnon or Desjardins surname found outside the Northreach section in those files. Whitaker surname already belongs to Grace Whitaker, CircuitPoint independent board chair (05E/05I); no exact Thomas Whitaker duplicate in checked files. Do not imply kinship. Decide whether to retain or rename Thomas during his biography. This is a targeted branch audit, not exhaustive repository-wide or real-world name clearance.
+
+Interim continuity: Bellerose and Ashcombe are both majors at their fictional 1997 meeting, both lieutenant-colonels by 2001, and retired in 2003 before incorporation. Family ages, marriage chronology, investment funding and later-era age ranges are compatible. Desjardins's 1995 attachment and Whitaker's 2002 meeting remain working anchors. Final four-founder validation is blocked until their biographies and finances are completed. Axiom International/Axiom second-generation split remains as approved, without predetermined child allegiance.
+
 ### Succession and the other founding families
 
 Creator-approved development standard: prepare comparably detailed biographies of Ashcombe, Whitaker and Desjardins covering birth, parents, childhood, education, military service and rank progression, professional relationships, retirement and historically appropriate pension, personal investment and ownership, spouse and children, motivations, flaws, corporate role and potential later-era succession. At least three next-generation members across the four founding families should have meaningful potential involvement in Northreach's future. Do not require all children to join or make leadership hereditary. By Dead Zone, differing views on humanitarian duty, corporate survival, regional autonomy and community protection may produce leadership disagreements; a creator-directed development option is a Northreach organizational split during Signal Lost, yielding two separate successor organizations in Dead Zone with different agendas. Explore public duty and community recovery versus institutional survival and autonomy, without assigning either automatic villain status. Names, date, leadership, assets and triggering circumstances remain open; the split is not mandatory in every campaign, and no fixed death or succession is canonical. Preserve civilian careers and the open-world balance.
