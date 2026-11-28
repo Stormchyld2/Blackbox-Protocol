@@ -367,7 +367,7 @@ Approved November 28, 2026. The following development phases govern Northreach's
 
 - 2003–2005: Ottawa establishment, recruitment, administrative infrastructure and initial commercial contracts.
 - 2006–2010: international expansion and establishment of the UK satellite compound under Ashcombe.
-- 2011–2015: regional expansion and establishment of the Belize regional headquarters under Whitaker.
+- 2011–2015: regional market development and a leased Belize office under Whitaker's oversight; permanent headquarters development follows in 2018–2021.
 - 2016–2020: corporate maturation, executive expansion, independent board oversight and supplier relationships.
 - 2021–January 2026: consolidation and professional development of second-generation personnel.
 
@@ -403,6 +403,25 @@ By the end of 2010, the British compound was an established regional operating c
 | 2010 | 275–350 |
 
 Independent contractors are excluded. These fictional staffing estimates are not a fixed game resource ledger. Herefordshire, the 2008 acquisition and 2009 opening are approved; exact property, purchase terms, local permissions, contract particulars, and establishment date of the Sabre Rapid Response Unit remain open. No second-generation control or later-era events are established.
+
+### Phase III — International growth, 2011–2015 (creator-approved)
+
+Approved November 28, 2026. In 2011 Northreach formalized its strategic commercial partnership with Cindrix Corporation. The relationship widened access to international assignments and established commercial and logistical networks without conveying equity, exclusivity or corporate control to Cindrix.
+
+By 2012 the Ottawa headquarters needed dedicated departments for finance and accounting, human resources and recruitment, legal and regulatory compliance, intelligence and strategic analysis, security and defence operations, logistics and procurement, training and professional development, and information technology and communications. Departmental directors reported through the existing executive structure; the founders retained their authority.
+
+In 2013 Northreach pursued commercial opportunities in Central America and the Caribbean, particularly infrastructure and maritime security, risk assessment and emergency response. Whitaker directed regional market development from Ottawa. A modest leased Belize office opened in 2014 to support contractual obligations. In 2015 the company began accumulating capital and evaluating requirements for a permanent regional headquarters, while strengthening corporate governance, personnel benefits, professional qualifications and accountability.
+
+| Year | Permanent employees worldwide |
+|---|---:|
+| 2010 | 275–350 |
+| 2011 | 400–500 |
+| 2012 | 550–700 |
+| 2013 | 750–950 |
+| 2014 | 1,000–1,250 |
+| 2015 | 1,300–1,600 |
+
+Independent contractors are excluded. These approved planning ranges are not fixed scenario resource ledgers. The 2014 leased office is distinct from the permanent Belize headquarters: the existing 2018–2021 development chronology and Whitaker's 2021 principal-residence relocation are preserved. Exact contracts, financing, regional staffing and property transfer terms remain open. No second-generation control, secession or later-era events are established.
 
 ### Board of directors — Core era (January 2026)
 
