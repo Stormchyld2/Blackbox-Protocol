@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), creator-approved initial dossier; eleven sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md), working initial dossier; ten sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -91,3 +91,14 @@ G02 now contains 30 original public entries (29 initial plus BZ-F02). The detail
 | 2018–2024 | BR-F04 | River Clinics Exchange | Creator-approved fiction | Public |
 
 Regional entries are in G03-REGIONAL-OVERVIEW.md; BR entries are in G03-BR-PUBLIC-HISTORY.md. The eight real-history entries were checked against source excerpts; duplicated regional/national anchors are intentional. The BR-F02 provisional name was removed due to a real municipality name overlap. Exact localities and participants remain open. No classified affiliations established.
+
+## G03 Argentina addition — 2026-11-28
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1998–2005 | AR-F01 | Provincial Workshop Trusts | Working fiction | Public |
+| 2009–2014 | AR-F02 | Provincial Water Allocation Hearings | Working fiction | Public |
+| 2015–2019 | AR-F03 | Traveling Sound Archive | Working fiction | Public |
+| 2021–2025 | AR-F04 | Southern Freight Guarantee Cases | Working fiction | Public |
+
+See G03-AR-PUBLIC-HISTORY.md. Five real-history entries supported by initial source excerpts; deeper verification and full continuity review pending.
