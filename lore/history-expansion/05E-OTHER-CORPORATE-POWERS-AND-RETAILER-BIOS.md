@@ -183,6 +183,30 @@ The proposed initial financing envelope is CAD $1 million: $80,000 Bellerose sav
 
 The company began with modest rented offices and consulting, risk assessment and training work in 2003–2005. Military relationships helped establish professional credibility and access to legitimate contracting opportunities. Working chronology: first substantial government and commercial contracts 2006–2008; Cindrix partnership 2009–2011; international expansion 2012–2014; reserves and expansion financing 2015–2017; Belize transfer targeted for 2018, redevelopment and regional headquarters establishment 2019–2021, modernization 2022–2025. The revised Belize dates remain subject to G04/HW-09 British emergency and transfer reconciliation. No particular real government contract or operational assignment is asserted.
 
+#### Thomas Robert Whitaker — approved career foundation
+
+Born in 1961, Whitaker is an American Army military intelligence officer whose career emphasizes conventional intelligence and strategic assessment rather than special operations. His approved fictional career chronology follows. Ages are approximate until exact birth and service dates are settled.
+
+| Year | Rank / career development |
+|---|---|
+| 1979 | Enters Virginia Tech, political science and Army ROTC. |
+| 1983 | Graduates and commissions as a second lieutenant in Military Intelligence. |
+| 1985 | First lieutenant; intelligence analysis and conventional assignments. |
+| 1987 | Captain; intelligence staff and leadership appointments. |
+| 1990–1991 | Intelligence support during the Gulf War. |
+| 1992–1994 | Advanced education and postgraduate study. |
+| 1994 | Major; senior intelligence and strategic assessment appointments. |
+| 1995–1999 | International intelligence cooperation and European assignments. |
+| 2000 | Lieutenant colonel; senior intelligence leadership. |
+| 2002 | Fictional coalition assignment in Afghanistan; joins the professional circle of Bellerose, Ashcombe and Desjardins. |
+| 2003 | Retires as lieutenant colonel after twenty years of active service; becomes a Northreach founding partner. |
+
+**Education:** Virginia Tech bachelor's in political science (1983); Military Intelligence Officer Basic Course (1983–1984); Military Intelligence Officer Advanced Course (late 1980s); Georgetown University master's in international relations (1993); Command and General Staff College, Fort Leavenworth (mid-1990s). These are creator-approved fictional biography choices; period-specific course and degree titles, promotion timing, service dates and historical assignment compatibility require verification. No real classified appointment or named historical operation beyond broad service context is asserted.
+
+**Founding philosophy:** Whitaker contributes strategic foresight and institutional independence. He believes independence depends on understanding the operating environment, anticipating change and avoiding excessive dependence on any government, corporation or political institution. His strategic intelligence experience supports Northreach's international relationships and long-term planning. This complements Bellerose's cooperation and responsible leadership, Ashcombe's meritocracy and personnel welfare, and Desjardins's intelligence integrity and informed decision-making.
+
+**Open biography items:** Exact birth date and place, parental and childhood details, spouse and children, Grace's education and career, retirement pension and investment affordability, and precise relocation dates. The approved career does not establish a verified pension or final ownership allocation.
+
 **Approved regional and family development:** Grace Whitaker is Thomas Whitaker's younger sister and remains based in the United States, pursuing her independent career at CircuitPoint. Thomas relocates to Canada following his 2003 retirement and subsequently to Belize during development of Northreach's regional headquarters; exact family relocation dates remain subject to his full biography. Northreach also establishes a smaller rural UK satellite compound, linked to Ashcombe's British professional relationships. Herefordshire is the proposed location, not yet fixed. The facility serves as Northreach's European staging and intelligence coordination point, supporting assignments throughout Europe through regional threat and geopolitical assessment, client and partner liaison, personnel coordination, professional training, administration and logistics. It remains smaller than the major headquarters and subordinate to Ottawa. European Operations and Intelligence Centre is a proposed functional designation; its formal name and reporting structure remain open. The creator additionally approves three permanently assigned Rapid Response Teams at the British satellite, sharing a collective unit designation with separate phonetic-letter suffixes. The approved collective designation is Sabre Rapid Response Unit (SRRU), comprising three teams designated Sabre Alpha, Sabre Bravo and Sabre Charlie. This supersedes the Viper and Sabre Squadron proposals and their troop designations. Individual staffing, leadership and detailed organization remain open. Check the designation against existing setting records before final publication. Ashcombe remains a low-profile shareholder and adviser rather than an assumed facility commander. Acquisition dates, site name, staffing, property and management remain open. Develop the British facility within the G04 regional history and reconcile the corporate facility register when details are settled.
 
 ### Richard Edward Ashcombe — founding partner biography
