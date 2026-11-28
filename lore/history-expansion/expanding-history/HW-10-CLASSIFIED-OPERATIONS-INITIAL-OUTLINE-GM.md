@@ -26,6 +26,10 @@
 - Develop background, local political context, legitimate mandate, restoration efforts, responsibility for failures, diplomatic consequences and status in January 2026.
 - Distinguish state capacity failure from loss of sovereignty. Never establish an inevitable global collapse or automatic transition between eras.
 
+### Candidate register (GM-only; not established events)
+- G02-IC01: Dominica, proposed 2006–2008, separate fictional governmental-capacity crisis and successful limited assistance/handover. See [G02 GM companion](G02-GM-COMPANION.md). Location and chronology subject to historical suitability review and HW-09/10 reconciliation; no real official assigned invented wrongdoing. Does not modify actual disasters or establish an adopted operation.
+- G02 independent antagonist development: MX-F02, SV-F02 and HN-F02; no established Blackbox affiliation or common sponsor. Develop named actors in the owning histories.
+
 ## 5. Compromised operations and institutional infiltration
 - Develop wholly fictional incidents of false attribution, unauthorized government destabilization, political interference and abuse of field assignments.
 - Build overlapping networks of compromised individuals across senior government sponsors, Blackbox administration, contractors, regional command and field personnel.
