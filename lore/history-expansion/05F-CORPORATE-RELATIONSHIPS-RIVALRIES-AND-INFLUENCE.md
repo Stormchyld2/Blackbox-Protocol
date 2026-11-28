@@ -74,6 +74,9 @@ The specialist retailers are not lesser branches of the three major powers. Each
 
 **CircuitPoint**, founded by **Victor Lin** and **Amelia Ross**, built its reputation among people who understand electronics and need access to components, diagnostics and repair expertise. **Sophie Lin** leads the publicly traded business. Its Voltaris Technologies line competes in a market shaped by international supply chains and rapid product turnover. A repair technician who keeps an old system operating may become more valuable than a showroom full of devices that cannot be maintained.
 
+**Commercial scope (approved):** CircuitPoint operates physical civilian stores, online ordering, enterprise technology distribution and institutional procurement. Its customers include private businesses, Northreach Global Security, civilian government agencies, military organizations and authorized defence contractors. It supplies computing, storage, networking, communications infrastructure, electronics, diagnostic equipment and associated technical services through ordinary commercial channels, including direct contracts or authorized intermediaries as appropriate. Northreach's supplier relationship does not imply corporate ownership, exclusivity or preferential treatment through the Whitaker family. CircuitPoint remains an independent publicly traded technology retailer and supplier, not a private military company or weapons manufacturer. Specific contracts, dates, procurement arrangements and later-era outcomes remain to be developed.
+
+
 None of these retailers is assigned a Vantrell ownership interest, Veydran research affiliation, Cindrix acquisition or hidden corporate allegiance by this dossier. A future adventure may establish a particular supplier agreement, loan or bid, but it must identify the parties and consequences rather than silently changing the retailer's independence.
 
 ---
