@@ -23,6 +23,12 @@ Uruguay's national identity is not reducible to its larger neighbors. Montevideo
 
 **UY-F04 | 2019–2025 | Second-Life Components Trial (APPROVED FICTION).** Independent workshops tested repair and reuse of retired renewable-energy components under ordinary safety and commercial rules. Disagreement over warranties and ownership of salvaged materials led to revised contracts. Players may investigate disputed provenance, mediate claims or restore equipment. Actual energy infrastructure and policy remain unchanged.
 
+**UY-F05 | 2004–2008 | The Open Courtyard Movement (WORKING FICTION).** Neighborhood theater groups, dance instructors and amateur sports organizers in invented urban neighborhoods began holding free outdoor performances and recreation days. The movement grew through voluntary participation, creating a tradition of annual public festivals and intergenerational mentorship. Players may organize performances, build community relationships or participate in competitive cultural events. No existing festival is replaced.
+
+**UY-F06 | 2010–2011 | The Eastern Lagoon Emergency (WORKING FICTION).** An unusually severe localized storm in an invented Atlantic coastal district isolated several communities and disrupted essential services. Civilian volunteers and public emergency responders coordinated evacuation, temporary shelter and restoration of transport links. The experience inspired recurring local preparedness exercises. Campaigns may revisit the event or involve emergency response and community recovery in 2026. No actual disaster, casualty figures or named agency are altered.
+
+**UY-F07 | 2016–2024 | The Field Sensor Breakthrough (WORKING FICTION).** A small team of independent electronics designers and agricultural technicians developed an inexpensive, repairable soil-moisture monitoring system for family farms. Successful field trials led to modest regional exports and practical training opportunities. By 2026 players can participate in prototype testing, agricultural innovation or commercial expansion. The technology uses ordinary contemporary electronics and establishes no extraordinary scientific capabilities or Blackbox affiliation.
+
 ## Uruguay in January 2026
 
 A functioning constitutional republic, Uruguay supports urban cultural, agricultural, maritime, scientific and technical campaigns. No national Blackbox allegiance, changed borders, or later-era outcomes are established.
@@ -33,4 +39,4 @@ U1 US Department of State, historical background: https://2009-2017.state.gov/ou
 
 U2 OECD, Investment Policy Reviews: Uruguay: https://www.oecd.org/en/publications/oecd-investment-policy-reviews-uruguay_1135f88e-en/full-report/uruguay-in-transition-ongoing-reform-of-the-state_f2747ce4.html
 
-Historical source references require direct verification. Fictional developments approved by the creator on 28 November 2026; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
+Historical source references require direct verification. UY-F01–04 approved by the creator on 28 November 2026; UY-F05–07 added at creator direction as working fiction pending specific content approval; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
