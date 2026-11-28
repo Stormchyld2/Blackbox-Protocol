@@ -9,6 +9,8 @@ Mexico's Sierra Corridor Cases precede the American Inland Freight Crisis, but a
 
 The Caribbean's diverse economies support maritime business, agriculture, research, education, media, finance and cultural careers. Civilian professional cooperation is as important to this setting as its conflicts. The Cuban Missile Crisis and Haitian earthquake remain actual events, not secret operations.
 
+Belize's fictional regional security and services compound (BZ-F02) provides an additional center of commercial, maritime and diplomatic activity in the alternate setting. Its American-based operator remains independent, subject to host-country authority, and is not an automatic antagonist. Panama retains its distinct canal and commerce history. The compound is not located in Dominica.
+
 ## Dossiers
 - [Mexico](G02-MX-PUBLIC-HISTORY.md)
 - [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md)
