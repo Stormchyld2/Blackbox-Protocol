@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) and [Peru](G03-PE-PUBLIC-HISTORY.md) approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) and [Guyana](G03-GY-PUBLIC-HISTORY.md) approved; [Suriname](G03-SR-PUBLIC-HISTORY.md) approved; [French Guiana](G03-GF-PUBLIC-HISTORY.md) approved | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved; restricted GM companion approved (GM-only) | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) and [Peru](G03-PE-PUBLIC-HISTORY.md) approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) and [Guyana](G03-GY-PUBLIC-HISTORY.md) approved; [Suriname](G03-SR-PUBLIC-HISTORY.md) approved; [French Guiana](G03-GF-PUBLIC-HISTORY.md) approved | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -82,13 +82,13 @@ G02 now contains 30 original public entries (29 initial plus BZ-F02). The detail
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1997–2004 | SA-F01 | Southern Basin Service Exchange | Creator-approved fiction | Public |
-| 1998–2005 | BR-F01 | Interior Engineering Cooperative | Creator-approved fiction | Public |
-| 2006–2013 | BR-F02 | Survey Archive Cases | Creator-approved fiction | Public |
-| 2008–2014 | SA-F02 | Andean Field Records Dispute | Creator-approved fiction | Public |
-| 2015–2019 | BR-F03 | Coastal Indemnity Hearings | Creator-approved fiction | Public |
-| 2017–2024 | SA-F03 | Atlantic Skills and Supply Network | Creator-approved fiction | Public |
-| 2018–2024 | BR-F04 | River Clinics Exchange | Creator-approved fiction | Public |
+| 1997–2004 | SA-F01 | The Southern Basin Service Exchange | Creator-approved fiction | Public |
+| 1998–2005 | BR-F01 | The Interior Engineering Cooperative | Creator-approved fiction | Public |
+| 2006–2013 | BR-F02 | The Survey Archive Cases | Creator-approved fiction | Public |
+| 2008–2014 | SA-F02 | The Andean Field Records Dispute | Creator-approved fiction | Public |
+| 2015–2019 | BR-F03 | The Coastal Indemnity Hearings | Creator-approved fiction | Public |
+| 2017–2024 | SA-F03 | The Atlantic Skills and Supply Network | Creator-approved fiction | Public |
+| 2018–2024 | BR-F04 | The River Clinics Exchange | Creator-approved fiction | Public |
 
 Regional entries are in G03-REGIONAL-OVERVIEW.md; BR entries are in G03-BR-PUBLIC-HISTORY.md. The eight real-history entries were checked against source excerpts; duplicated regional/national anchors are intentional. The BR-F02 provisional name was removed due to a real municipality name overlap. Exact localities and participants remain open. No classified affiliations established.
 
@@ -96,10 +96,10 @@ Regional entries are in G03-REGIONAL-OVERVIEW.md; BR entries are in G03-BR-PUBLI
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1998–2005 | AR-F01 | Provincial Workshop Trusts | Creator-approved fiction | Public |
-| 2009–2014 | AR-F02 | Provincial Water Allocation Hearings | Creator-approved fiction | Public |
-| 2015–2019 | AR-F03 | Traveling Sound Archive | Creator-approved fiction | Public |
-| 2021–2025 | AR-F04 | Southern Freight Guarantee Cases | Creator-approved fiction | Public |
+| 1998–2005 | AR-F01 | The Provincial Workshop Trusts | Creator-approved fiction | Public |
+| 2009–2014 | AR-F02 | The Provincial Water Allocation Hearings | Creator-approved fiction | Public |
+| 2015–2019 | AR-F03 | The Traveling Sound Archive | Creator-approved fiction | Public |
+| 2021–2025 | AR-F04 | The Southern Freight Guarantee Cases | Creator-approved fiction | Public |
 
 See G03-AR-PUBLIC-HISTORY.md. Five real-history entries checked against EPRS, MERCOSUR, IMF and CONAE source excerpts; four original events approved after targeted chronology review. Deeper research and full continuity review pending.
 
@@ -107,10 +107,10 @@ See G03-AR-PUBLIC-HISTORY.md. Five real-history entries checked against EPRS, ME
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1999–2007 | CL-F01 | Southern Passage Rescue Service | Creator-approved fiction | Public |
-| 2008–2015 | CL-F02 | Desert Water Accord | Creator-approved fiction | Public |
-| 2014–2020 | CL-F03 | Night Sky Access Dispute | Creator-approved fiction | Public |
-| 2021–2025 | CL-F04 | Pacific Cable Compensation Cases | Creator-approved fiction | Public |
+| 1999–2007 | CL-F01 | The Southern Passage Rescue Service | Creator-approved fiction | Public |
+| 2008–2015 | CL-F02 | The Desert Water Accord | Creator-approved fiction | Public |
+| 2014–2020 | CL-F03 | The Night Sky Access Dispute | Creator-approved fiction | Public |
+| 2021–2025 | CL-F04 | The Pacific Cable Compensation Cases | Creator-approved fiction | Public |
 
 See G03-CL-PUBLIC-HISTORY.md. Three historical anchors supported by initial source excerpts; full verification pending.
 
@@ -118,10 +118,10 @@ See G03-CL-PUBLIC-HISTORY.md. Three historical anchors supported by initial sour
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1996–2003 | PY-F01 | River Carriers' Mutual | Creator-approved fiction | Public |
-| 2005–2012 | PY-F02 | Two-Language Legal Access Project | Creator-approved fiction | Public |
-| 2013–2019 | PY-F03 | Chaco Field Station Controversy | Creator-approved fiction | Public |
-| 2020–2025 | PY-F04 | Eastern Power Access Demonstration | Creator-approved fiction | Public |
+| 1996–2003 | PY-F01 | The River Carriers' Mutual | Creator-approved fiction | Public |
+| 2005–2012 | PY-F02 | The Two-Language Legal Access Project | Creator-approved fiction | Public |
+| 2013–2019 | PY-F03 | The Chaco Field Station Controversy | Creator-approved fiction | Public |
+| 2020–2025 | PY-F04 | The Eastern Power Access Demonstration | Creator-approved fiction | Public |
 
 See G03-PY-PUBLIC-HISTORY.md. Four historical entries supported by initial source excerpts and inherited Mercosur anchor; targeted chronology review performed. Full research and corpus verification pending.
 
@@ -220,3 +220,123 @@ Venezuela and Guyana creator-approved. See [Guyana](G03-GY-PUBLIC-HISTORY.md) fo
 
 ## G03 French Guiana addition — 2026-11-28
 [French Guiana](G03-GF-PUBLIC-HISTORY.md) creator-approved: eight historical anchors and eight fictional developments. Initial public coverage complete for all twelve sovereign states and French Guiana. Restricted companion and comprehensive regional audit pending; G04 France cross-reference open.
+
+## G03 audit block 1 — supplemental public event index
+
+Entries omitted from the earlier partial index; owning dossiers remain authoritative. Real anchors are indexed for coverage, not asserted fully source-verified. Restricted material is excluded.
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1816–1853 | AR-R01 | Independence and constitutional government | Real history | Public |
+| 1976–1983 | AR-R02 | Dictatorship, war and democratic restoration | Real history | Public |
+| 1991–1994 | AR-R03 | Regional integration and constitutional reform | Real history | Public |
+| 2001–2002 | AR-R04 | Economic crisis | Real history | Public |
+| 2018–2020 | AR-R05 | SAOCOM satellite launches | Real history | Public |
+| Precolonial era–sixteenth century | BO-R01 | Tiwanaku and colonial mining | Real history | Public |
+| 1825–1839 | BO-R02 | Independence and confederation | Real history | Public |
+| 1879–1904 | BO-R03 | Loss of the Pacific coast | Real history | Public |
+| 1932–1935 | BO-R04 | Chaco War | Real history | Public |
+| 1952–1982 | BO-R05 | Revolution and political transformation | Real history | Public |
+| 2000–2009 | BO-R06 | Social mobilization and constitutional change | Real history | Public |
+| 2019–2020 | BO-R07 | Political crisis and elections | Real history | Public |
+| 1822–1889 | BR-R01 | Independence, abolition and republic | Real history | Public |
+| 1964–1988 | BR-R02 | Military rule and constitutional transition | Real history | Public |
+| 1991–1994 | BR-R03 | Regional integration and monetary reform | Real history | Public |
+| 2004 | BR-R04 | Amazon deforestation action plan | Real history | Public |
+| 2014–2016 | BR-R05 | International sporting events | Real history | Public |
+| 2020–January 2026 | BR-R06 | COVID-19 pandemic and continuing effects | Real history | Public |
+| 1810–1826 | CL-R01 | Independence | Real history | Public |
+| 1973–1990 | CL-R02 | Dictatorship and democratic restoration | Real history | Public |
+| 2013 | CL-R03 | ALMA inauguration | Real history | Public |
+| 1810–1903 | CO-R01 | Independence and republican development | Real history | Public |
+| 1940s–1970s | CO-R02 | La Violencia and political transition | Real history | Public |
+| 1970s–1990s | CO-R03 | Cartel ascendancy and fragmentation | Real history | Public |
+| 1991 | CO-R04 | Constitutional reform | Real history | Public |
+| 2011 | CO-R05 | Coffee Cultural Landscape | Real history | Public |
+| 2016 | CO-R06 | Peace agreement | Real history | Public |
+| 2016–2018 | CO-R07 | Colombia BIO expeditions | Real history | Public |
+| 1822–1830 | EC-R01 | Independence and republican foundation | Real history | Public |
+| 1895–1979 | EC-R02 | Liberal reform and twentieth-century political change | Real history | Public |
+| 1978 | EC-R03 | World heritage recognition | Real history | Public |
+| 1941–1998 | EC-R04 | Border conflict and peace with Peru | Real history | Public |
+| 1999–2000 | EC-R05 | Financial crisis and dollarization | Real history | Public |
+| 2008 | EC-R06 | Constitutional reform | Real history | Public |
+| 2016 | EC-R07 | Coastal earthquake | Real history | Public |
+| 2020–2025 | EC-R08 | Organized-crime and security crisis | Real history | Public |
+| Precolonial era–1763 | GF-R01 | Indigenous societies and colonial settlement | Real history | Public |
+| 1848 | GF-R02 | Abolition | Real history | Public |
+| 1852–1953 | GF-R03 | Penal colonies | Real history | Public |
+| 1900 | GF-R04 | Brazilian boundary arbitration | Real history | Public |
+| 1946–2016 | GF-R05 | Administrative integration | Real history | Public |
+| 1964–1979 | GF-R06 | Space centre | Real history | Public |
+| 2017 | GF-R07 | Social movement and Guiana Agreement | Real history | Public |
+| 2021–2025 | GF-R08 | Suriname boundary negotiations | Real history | Public |
+| 1996–2003 | GF-F01 | The Missing Telemetry Archive | Creator-approved fiction | Public |
+| 2001–2008 | GF-F02 | The Equatorial Materials Program | Creator-approved fiction | Public |
+| 2005–2012 | GF-F03 | The Forest Acoustics Expedition | Creator-approved fiction | Public |
+| 2009–2016 | GF-F04 | The Mosaic Atelier Movement | Creator-approved fiction | Public |
+| 2013–2019 | GF-F05 | The Payload Attribution Affair | Creator-approved fiction | Public |
+| 2017–2022 | GF-F06 | The Interior Connectivity Partnership | Creator-approved fiction | Public |
+| 2019–2025 | GF-F07 | The Vermilion Compact | Creator-approved fiction | Public |
+| 2021–2025 | GF-F08 | The Tropical Habitat Laboratory | Creator-approved fiction | Public |
+| Precolonial era–1831 | GY-R01 | Indigenous societies and colonial consolidation | Real history | Public |
+| 1834–1917 | GY-R02 | Emancipation and indentured immigration | Real history | Public |
+| 1899–1966 | GY-R03 | Boundary arbitration and Geneva Agreement | Real history | Public |
+| 1953–1966 | GY-R04 | Constitutional struggles and independence | Real history | Public |
+| 1970–1992 | GY-R05 | Republic and electoral transition | Real history | Public |
+| 1996 | GY-R06 | Iwokrama International Centre | Real history | Public |
+| 2015–2019 | GY-R07 | Offshore petroleum | Real history | Public |
+| 2018–2025 | GY-R08 | Essequibo proceedings | Real history | Public |
+| 1996–2003 | GY-F01 | Interior Airstrip Mystery | Creator-approved fiction | Public |
+| 2003–2009 | GY-F02 | River Foundry Cooperative | Creator-approved fiction | Public |
+| 2008–2014 | GY-F03 | Deep Canopy Expedition | Creator-approved fiction | Public |
+| 2015–2021 | GY-F04 | Offshore Patent Affair | Creator-approved fiction | Public |
+| 2017–2023 | GY-F05 | Golden Tributary Cases | Creator-approved fiction | Public |
+| 2019–2024 | GY-F06 | Demerara Artisan Renaissance | Creator-approved fiction | Public |
+| 2022–2025 | GY-F07 | Atlantic Manifest Inquiry | Creator-approved fiction | Public |
+| Antiquity–sixteenth century | PE-R01 | Ancient civilizations and conquest | Real history | Public |
+| 1821–1824 | PE-R02 | Independence | Real history | Public |
+| 1879–1883 | PE-R03 | War of the Pacific | Real history | Public |
+| 1980–2003 | PE-R04 | Internal conflict and transitional justice | Real history | Public |
+| 1992–1993 | PE-R05 | Constitutional crisis and reform | Real history | Public |
+| 1998 | PE-R06 | Peace with Ecuador | Real history | Public |
+| 2007 | PE-R07 | Pisco earthquake | Real history | Public |
+| 1983–2014 | PE-R08 | Heritage recognition | Real history | Public |
+| 1811–1870 | PY-R01 | Independence and the War of the Triple Alliance | Real history | Public |
+| 1932–1935 | PY-R02 | Chaco War | Real history | Public |
+| 1973 | PY-R03 | Itaipú Treaty | Real history | Public |
+| 1989–1992 | PY-R04 | Political transition and constitutional reform | Real history | Public |
+| Precolonial era–1667 | SR-R01 | Indigenous societies and colonial rule | Real history | Public |
+| 1760–1767 | SR-R02 | Maroon peace treaties | Real history | Public |
+| 1863 onward | SR-R03 | Emancipation and immigration | Real history | Public |
+| 1916–1950s | SR-R04 | Bauxite industry | Real history | Public |
+| 1954–1975 | SR-R05 | Autonomy and independence | Real history | Public |
+| 1980–1987 | SR-R06 | Military rule and constitutional restoration | Real history | Public |
+| 1986–1992 | SR-R07 | Interior War | Real history | Public |
+| 1998–2002 | SR-R08 | Conservation and heritage | Real history | Public |
+| 2020–2025 | SR-R09 | Offshore petroleum | Real history | Public |
+| Historical boundaries–2025 | SR-R10 | Territorial relations | Real history | Public |
+| 1996–2003 | SR-F01 | The Silent Press Affair | Creator-approved fiction | Public |
+| 2002–2009 | SR-F02 | River Memory Custodians | Creator-approved fiction | Public |
+| 2005–2012 | SR-F03 | The Botanical Inheritance Project | Creator-approved fiction | Public |
+| 2009–2016 | SR-F04 | Resonant Timber Collective | Creator-approved fiction | Public |
+| 2013–2019 | SR-F05 | The Broken Concession Hearings | Creator-approved fiction | Public |
+| 2017–2022 | SR-F06 | The Riverborne Classroom Initiative | Creator-approved fiction | Public |
+| 2020–2025 | SR-F07 | Brackish Ledger Syndicate | Creator-approved fiction | Public |
+| 2021–2025 | SR-F08 | The Pelagic Engineering Trials | Creator-approved fiction | Public |
+| 1825–1830 | UY-R01 | Independence and constitutional foundation | Real history | Public |
+| 1903–1915 | UY-R02 | Batllista reform era | Real history | Public |
+| 1973–1985 | UY-R03 | Dictatorship and democratic restoration | Real history | Public |
+| 2008–2016 | UY-R04 | Energy diversification | Real history | Public |
+| 1811–1830 | VE-R01 | Independence and republican foundation | Real history | Public |
+| 1958 | VE-R02 | Democratic transition | Real history | Public |
+| 1975–1976 | VE-R03 | Music education and petroleum nationalization | Real history | Public |
+| 1989–1999 | VE-R04 | Political and constitutional change | Real history | Public |
+| 1994 | VE-R05 | Canaima heritage recognition | Real history | Public |
+| 2002–2003 | VE-R06 | Political confrontation and oil strike | Real history | Public |
+| 2013–2025 | VE-R07 | Economic crisis and migration | Real history | Public |
+| 1899–2025 | VE-R08 | Essequibo territorial dispute | Real history | Public |
+| 1983–1990 | SA-R01 | Constitutional and democratic transitions | Real history | Public |
+| 26 March 1991 | SA-R02 | Treaty of Asunción | Real history | Public |
+
+All 175 public event IDs (88 real anchors, 87 fictional developments) reconciled against the 13 geographic dossiers and regional overview. GM companion creator-approved; restricted case detail remains in its owning companion. Historical-source verification and remaining audit blocks are open.
