@@ -27,9 +27,9 @@ Brazil's size and diverse economy do not make it the representative of all South
 - [Colombia](G03-CO-PUBLIC-HISTORY.md) — approved initial dossier; [Ecuador](G03-EC-PUBLIC-HISTORY.md) — approved initial dossier.
 - [Peru](G03-PE-PUBLIC-HISTORY.md) — approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) — approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) — approved.
 - [Guyana](G03-GY-PUBLIC-HISTORY.md) — approved; [Suriname](G03-SR-PUBLIC-HISTORY.md) — approved, with G02 cross-links.
-- French Guiana — pending territorial profile, with G04 France cross-reference.
+- [French Guiana](G03-GF-PUBLIC-HISTORY.md) — approved territorial profile, with G04 France cross-reference pending.
 
-All twelve sovereign national dossiers are approved; French Guiana and the restricted GM companion remain pending. The three regional fictional developments are creator-approved. The restricted GM companion remains pending. Regional cross-links, including EC-F03/SA-F02, have been checked at development stage; detailed localities, full name clearance and corpus reconciliation remain open. No rules changed.
+All twelve sovereign national dossiers and French Guiana's territorial profile are approved; the restricted GM companion remains pending. The three regional fictional developments are creator-approved. The restricted GM companion remains pending. Regional cross-links, including EC-F03/SA-F02, have been checked at development stage; detailed localities, full name clearance and corpus reconciliation remain open. No rules changed.
 
 ## Initial source notes
 
