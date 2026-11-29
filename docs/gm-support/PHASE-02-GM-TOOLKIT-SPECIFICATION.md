@@ -49,7 +49,7 @@ These are **deliverables**, not optional suggestions. Reproduce approved canonic
 | Essential | Monthly finances mini-table | F18; Design Notes §7.2 | One line: starting cash/bank, income, lifestyle, significant debt, remainder |
 | Essential | Training, practice and advancement reference | F08–F10; approved CDR decisions | Apply canonical time and eligibility, no new progression gates |
 | Support | Crafting, repair and construction quick tables | F21–F22; Design Notes §7.4 | Reference approved project scale/crew/time values |
-| Support | Faction clocks, world-state and downtime tables | F23–F24; F26 | Track campaign continuity |
+| Support | Faction clocks, faction standing (−10 to +10, F16/F23), world-state and downtime tables | F23–F24; F26 | Track campaign continuity |
 | Support | Era-transition infrastructure and resource matrix | F18–F20; F28 | Switch between BP, SL and DZ without altering core mechanics |
 | Support | Session-zero, encounter, NPC, evidence and session-close printable sheets | F26; above references | Record only actionable table information |
 

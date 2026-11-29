@@ -24,6 +24,7 @@ Status: **Approved sequencing 2026-11-25; compiled from approved text only.** De
 | Era | Blackbox Protocol era, Signal Lost or Dead Zone. | F02.01 |
 | Extended task | Progress-based task with target 3, 6 or 10. | R02 |
 | Faction | An organization with goals, resources and territory, recorded per F23. | F23 |
+| Faction standing | Integer −10 to +10 for one faction toward one named audience; bands Hostile −10 to −6, Wary −5 to −2, Neutral −1 to +1, Receptive +2 to +5, Supportive +6 to +10; moves ±1/±2/±3 on evidenced events. | F16, F23, 8.4 |
 | Governing attribute | The attribute whose half sets a skill's base. | 3.1 |
 | GM | The player who adjudicates the world. | F03 |
 | Health (HP) | floor((STR+CON)/10), min 1; 0 means incapacitated. | 3.4, 4.3 |
