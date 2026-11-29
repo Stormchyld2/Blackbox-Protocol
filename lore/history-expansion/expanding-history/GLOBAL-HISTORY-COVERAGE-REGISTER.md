@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) and [Peru](G03-PE-PUBLIC-HISTORY.md) approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) drafted; three sovereign dossiers and French Guiana pending | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) and [Peru](G03-PE-PUBLIC-HISTORY.md) approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) drafted; two sovereign dossiers and French Guiana pending | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -187,12 +187,27 @@ See [Peru](G03-PE-PUBLIC-HISTORY.md) for audit scope.
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1995–2002 | BO-F01 | The Abandoned Shaft Inquiry | Working fiction | Public |
-| 2004–2011 | BO-F02 | The Altitude Medicine Fellowship | Working fiction | Public |
-| 2008–2014 | BO-F03 | The Plateau Survey Agreements | Working fiction | Public |
-| 2011–2017 | BO-F04 | The Travelling Forge Exhibition | Working fiction | Public |
-| 2014–2020 | BO-F05 | The White Basin Patent Contest | Working fiction | Public |
-| 2018–2025 | BO-F06 | The Eastern Frontier Disappearances | Working fiction | Public |
-| 2021–2025 | BO-F07 | The Independent Current Demonstration | Working fiction | Public |
+| 1995–2002 | BO-F01 | The Abandoned Shaft Inquiry | Creator-approved fiction | Public |
+| 2004–2011 | BO-F02 | The Altitude Medicine Fellowship | Creator-approved fiction | Public |
+| 2008–2014 | BO-F03 | The Plateau Survey Agreements | Creator-approved fiction | Public |
+| 2011–2017 | BO-F04 | The Travelling Forge Exhibition | Creator-approved fiction | Public |
+| 2014–2020 | BO-F05 | The White Basin Patent Contest | Creator-approved fiction | Public |
+| 2018–2025 | BO-F06 | The Eastern Frontier Disappearances | Creator-approved fiction | Public |
+| 2021–2025 | BO-F07 | The Independent Current Demonstration | Creator-approved fiction | Public |
 
 See [Bolivia](G03-BO-PUBLIC-HISTORY.md) for audit scope.
+
+## G03 Venezuela addition
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1996–2004 | VE-F01 | The Pressure Vessel Inquiry | Working fiction | Public |
+| 2005–2012 | VE-F02 | The Northern Sound Conservatory | Working fiction | Public |
+| 2008–2015 | VE-F03 | The Missing Concession Files | Working fiction | Public |
+| 2014–2020 | VE-F04 | The Household Refrigeration Workshops | Working fiction | Public |
+| 2016–2023 | VE-F05 | The Families Across Water Project | Working fiction | Public |
+| 2018–2025 | VE-F06 | The Estuary Accounts Affair | Working fiction | Public |
+| 2021–2025 | VE-F07 | The Southern Escarpment Survey | Working fiction | Public |
+| 2022–2025 | VE-F08 | The Ashwater Consortium | Working fiction | Public |
+
+See [Venezuela](G03-VE-PUBLIC-HISTORY.md) for historical sources and remaining clearance requirements.
