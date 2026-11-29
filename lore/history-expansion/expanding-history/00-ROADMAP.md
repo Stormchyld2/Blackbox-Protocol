@@ -11,7 +11,7 @@ Creator authorized development on this branch, sequentially, without per-step pe
 | HW-05 | Political corruption and the erosion of oversight | Drafted and committed; [GM history](HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md), [public history](HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) |
 | HW-06 | The establishment of Blackbox Protocol in 2005 | Drafted and committed; [GM history](HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md), [public history](HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md) |
 | HW-07 | Increasing operational autonomy and institutional fragmentation | Drafted and committed; [GM history](HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md), [public history](HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) |
-| HW-08 | International participation, opposition and competing programs | In progress; G01–G02 initial dossiers committed; G03 overview and all twelve sovereign national dossiers approved; French Guiana territorial profile approved; restricted GM companion pending; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
+| HW-08 | International participation, opposition and competing programs | In progress; G01–G02 initial dossiers committed; G03 overview and all twelve sovereign national dossiers approved; French Guiana territorial profile and restricted GM companion approved; G03 comprehensive audit underway; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
 | HW-09 | Major alternate historical events and geopolitical divergences | Pending |
 | HW-10 | Classified operations, interventions and international conflicts | Pending; [initial GM development outline](HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md) recorded |
 | HW-11 | Corporate expansion, economic influence and competition | Pending |
@@ -147,3 +147,6 @@ Suriname creator-approved and committed. All twelve sovereign national dossiers 
 
 ## HW-08 / G03 French Guiana checkpoint — 2026-11-28
 French Guiana approved and committed. Initial public coverage complete. Restricted GM companion next, then comprehensive regional audit as directed by creator. Primary-source reconciliation of 2021 boundary protocol and November 2025 ratification status remains open, along with G04 France cross-reference.
+
+## G03 comprehensive audit — block 1: inventory and approval reconciliation
+Creator approved the restricted companion and its four development concepts on 28 November 2026; operational particulars remain reserved for HW-10/G04. Reviewed 13 geographic dossiers plus regional overview, 175 unique public IDs (88 real anchors, 87 fictional developments). Central register supplemented with 111 missing entries and 19 existing rows reconciled to owning dossiers. No narrative changes or new operations. Historical source verification is next; name, map, chronology, repetition, affiliations and publication clearance remain open.
