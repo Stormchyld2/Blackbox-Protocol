@@ -11,7 +11,7 @@ Creator authorized development on this branch, sequentially, without per-step pe
 | HW-05 | Political corruption and the erosion of oversight | Drafted and committed; [GM history](HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md), [public history](HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) |
 | HW-06 | The establishment of Blackbox Protocol in 2005 | Drafted and committed; [GM history](HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md), [public history](HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md) |
 | HW-07 | Increasing operational autonomy and institutional fragmentation | Drafted and committed; [GM history](HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md), [public history](HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) |
-| HW-08 | International participation, opposition and competing programs | In progress; G01–G02 initial dossiers committed; G03 overview and nine national dossiers approved; Venezuela drafted pending review; Guyana, Suriname and French Guiana pending; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
+| HW-08 | International participation, opposition and competing programs | In progress; G01–G02 initial dossiers committed; G03 overview and eleven national dossiers approved; Suriname and French Guiana pending; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
 | HW-09 | Major alternate historical events and geopolitical divergences | Pending |
 | HW-10 | Classified operations, interventions and international conflicts | Pending; [initial GM development outline](HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md) recorded |
 | HW-11 | Corporate expansion, economic influence and competition | Pending |
@@ -138,3 +138,6 @@ Ecuador and Peru approved. Peru targeted continuity and geographic review record
 
 ## HW-08 / G03 Bolivia and Venezuela checkpoint — 2026-11-28
 Bolivia creator-approved. Venezuela initial public dossier committed with eight real historical anchors and eight working fictional events. Historical source excerpts reviewed; exact title comparison across ten national dossiers found 0 duplicates. External title and alias screening and full historical source review remain open. No named fictional sites or coordinates assigned. Essequibo administrative status and unresolved dispute preserved; cross-reference in Guyana dossier. Nine sovereign dossiers approved, one drafted, two pending; French Guiana and restricted companion also pending. No new mechanics.
+
+## HW-08 / G03 Guyana checkpoint — 2026-11-28
+Venezuela and Guyana creator-approved. Guyana dossier committed; no exact duplicate among 57 extracted existing national titles. Brazil, Venezuela and regional overview continuity checked. Full corpus and site-level clearance remain open. Eleven of twelve sovereign dossiers approved; Suriname next, then French Guiana and restricted companion.
