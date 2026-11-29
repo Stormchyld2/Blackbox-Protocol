@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) audited, pending approval; five sovereign dossiers and French Guiana pending | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) and [Peru](G03-PE-PUBLIC-HISTORY.md) approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) drafted; three sovereign dossiers and French Guiana pending | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -158,12 +158,41 @@ See [Colombia](G03-CO-PUBLIC-HISTORY.md) for verification scope and limitations.
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1999–2004 | EC-F01 | The Small Ledger Recovery Project | Working fiction | Public |
-| 2003–2010 | EC-F02 | The Cacao Kitchen Circuit | Working fiction | Public |
-| 2008–2014 | EC-F03 | The Highland Research Access Hearings | Working fiction | Public |
-| 2011–2015 | EC-F04 | The Deep Shelf Survey | Working fiction | Public |
-| 2016–2020 | EC-F05 | The Rebuild Bench Initiative | Working fiction | Public |
-| 2018–2023 | EC-F06 | The Canopy Line Demonstration | Working fiction | Public |
-| 2021–2025 | EC-F07 | The Obsidian Harbor Cases | Working fiction | Public |
+| 1999–2004 | EC-F01 | The Small Ledger Recovery Project | Creator-approved fiction | Public |
+| 2003–2010 | EC-F02 | The Cacao Kitchen Circuit | Creator-approved fiction | Public |
+| 2008–2014 | EC-F03 | The Highland Research Access Hearings | Creator-approved fiction | Public |
+| 2011–2015 | EC-F04 | The Deep Shelf Survey | Creator-approved fiction | Public |
+| 2016–2020 | EC-F05 | The Rebuild Bench Initiative | Creator-approved fiction | Public |
+| 2018–2023 | EC-F06 | The Canopy Line Demonstration | Creator-approved fiction | Public |
+| 2021–2025 | EC-F07 | The Obsidian Harbor Cases | Creator-approved fiction | Public |
 
 See [Ecuador](G03-EC-PUBLIC-HISTORY.md) for verification scope and limitations.
+
+## G03 Peru addition
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1995–2002 | PE-F01 | The Broken Kiln Investigation | Creator-approved fiction | Public |
+| 2002–2009 | PE-F02 | The High Andes Transit Observatory | Creator-approved fiction | Public |
+| 2008–2014 | PE-F03 | The Mountain Survey Access Proceedings | Creator-approved fiction | Public |
+| 2010–2016 | PE-F04 | The Unfinished Gallery Discovery | Creator-approved fiction | Public |
+| 2013–2019 | PE-F05 | The Pacific Table Movement | Creator-approved fiction | Public |
+| 2015–2021 | PE-F06 | The Copper Reckoning | Creator-approved fiction | Public |
+| 2018–2025 | PE-F07 | The Condor Vale Criminal Association | Creator-approved fiction | Public |
+| 2020–2025 | PE-F08 | The Long Reach Medical Initiative | Creator-approved fiction | Public |
+
+See [Peru](G03-PE-PUBLIC-HISTORY.md) for audit scope.
+
+## G03 Bolivia addition
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1995–2002 | BO-F01 | The Abandoned Shaft Inquiry | Working fiction | Public |
+| 2004–2011 | BO-F02 | The Altitude Medicine Fellowship | Working fiction | Public |
+| 2008–2014 | BO-F03 | The Plateau Survey Agreements | Working fiction | Public |
+| 2011–2017 | BO-F04 | The Travelling Forge Exhibition | Working fiction | Public |
+| 2014–2020 | BO-F05 | The White Basin Patent Contest | Working fiction | Public |
+| 2018–2025 | BO-F06 | The Eastern Frontier Disappearances | Working fiction | Public |
+| 2021–2025 | BO-F07 | The Independent Current Demonstration | Working fiction | Public |
+
+See [Bolivia](G03-BO-PUBLIC-HISTORY.md) for audit scope.
