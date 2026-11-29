@@ -5,11 +5,11 @@ Brazil's continental scale makes its national history inseparable from the diffe
 
 ## Historical foundations
 
-**BR-R01 | 1822–1889 | Independence, abolition and republic (REAL).** Brazil declared independence in 1822. Slavery was legally abolished in 1888, and the monarchy gave way to a republic in 1889. The consequences of slavery, unequal land ownership and political exclusion did not disappear with these legal changes.
+**BR-R01 | 1822–1889 | Independence, abolition and republic (REAL).** Brazil declared independence on 7 September 1822. Slavery was legally abolished on 13 May 1888, and the republic was proclaimed on 15 November 1889. The consequences of slavery, unequal land ownership and political exclusion did not disappear with these legal changes.
 
-**BR-R02 | 1964–1988 | Military rule and constitutional transition (REAL).** Military government followed the 1964 coup. Civilian government returned in 1985 and a new constitution was promulgated in 1988. The period and its human consequences remain factual, not fictional covert operations.
+**BR-R02 | 1964–1988 | Military rule and constitutional transition (REAL).** Military government followed the 1964 coup. Civilian government returned on 15 March 1985 and a new constitution was promulgated on 5 October 1988. The period and its human consequences remain factual, not fictional covert operations.
 
-**BR-R03 | 1991–1994 | Regional integration and monetary reform (REAL).** Brazil was a founding signatory of Mercosur in 1991. The Real Plan introduced the real in July 1994 as part of the effort to stabilize prices. Neither development is attributed to Blackbox.
+**BR-R03 | 1991–1994 | Regional integration and monetary reform (REAL).** Brazil signed the founding Treaty of Asunción on 26 March 1991. The Real Plan introduced the real on 1 July 1994 as part of the effort to stabilize prices. Neither development is attributed to Blackbox.
 
 ## An increasingly independent technical economy
 
@@ -44,3 +44,16 @@ Historical date verification, 28 November 2026 (source excerpts reviewed):
 - Geography: IBGE, https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/19637-divisao-territorial.html
 
 The provisional Aruana title was removed because Aruanã is an actual municipality in Goiás (https://www.ibge.gov.br/cidades-e-estados/go/aruana.html). BR-F02 retains its ID and narrative; no real locality is implicated. The factual dates in the six entries have been checked against source excerpts; full historical context, local-language research, named actors, geographic placement, full canon/name audit and classified participation remain outstanding. BR-F01–04 are creator-approved fiction as of 28 November 2026. No mechanics changed.
+
+## Comprehensive audit — Block 2, Brazil (28 November 2026)
+
+All six existing historical anchors corroborated at the claim/date level against authoritative source excerpts. Precise dates added to BR-R01–03; BR-R04–06 retained. No fictional narrative or event ID changed.
+
+- BR-R01: National Museum/UFRJ chronology (https://obrasraras.museunacional.ufrj.br/o/Rev_Nac_Edu_15/16-Notas%20e%20informa%C3%A7%C3%B5es.pdf); original abolition law (https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm); National Archives imperial chronology (https://mapa.an.gov.br/index.php/assuntos/79-producao/80-cronologia/509-periodo-imperial-1822-a-1889).
+- BR-R02: Federal Senate transition history (https://www12.senado.leg.br/noticias/infomaterias/2025/03/a-redemocratizacao-em-dez-atos) and constitutional records (https://www25.senado.leg.br/web/atividade/anais/anais-das-constituintes).
+- BR-R03: Mercosur founding texts (https://www.mercosur.int/pt-br/documentos/textos-fundacionais); central bank Real Plan history (https://www.bcb.gov.br/controleinflacao/planoreal).
+- BR-R04: Environment ministry monitoring system (https://sisppcdam.mma.gov.br/) and 2023 ICMBio account (https://www.gov.br/icmbio/pt-br/assuntos/noticias/ultimas-noticias/novo-ppcdam-esta-aberto-para-consulta-publica).
+- BR-R05: FIFA tournament account (https://inside.fifa.com/en/tournaments/mens/worldcup/2014brazil/news/germans-reign-as-brazil-thrills-the-world-2404806); IPC Rio 2016 overview confirms both Olympic and Paralympic hosting (https://www.paralympic.org/rio-2016). Direct IOC access blocked; IPC provides corroboration.
+- BR-R06: PAHO contemporaneous confirmation (https://www.paho.org/pt/node/69303) and continuing disease context (https://www.paho.org/en/news/23-2-2024-qa-sars-cov-2-latin-america-and-caribbean-4-years-later).
+
+Scope: existing anchor verification, not exhaustive historiography or publication clearance. Later thematic research, names, exact locations and broader corpus audit remain open. Brazil portion of Block 2 complete.
