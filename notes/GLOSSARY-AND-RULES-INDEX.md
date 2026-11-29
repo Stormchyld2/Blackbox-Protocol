@@ -7,7 +7,7 @@ Status: **Approved sequencing 2026-11-25; compiled from approved text only.** De
 |---|---|---|
 | Adaptation milestone | A GM-approved demonstration of improved performance in an unfamiliar application of a skill; each removes 5 deficit points. | 5.1 |
 | Alternative attribute | A justified different governing attribute for one task; adjustment floor(alt/2) − floor(default/2). | 3.1, R03 |
-| Armor rating | 0–3 protection against the harm types it covers. | 4.2 |
+| Armor rating | 0–3 protection against the harm types it covers; several worn pieces add together, capped at 3 (provisional). | 4.2 |
 | Assistance | Up to two helpers each +5 (total +10). | R02 |
 | Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation total 350, range 15–80. | 1.1 |
 | Blackbox Protocol era | The contemporary era (default year 2026). | 9.1 |
