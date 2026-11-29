@@ -15,11 +15,11 @@ Ecuador encompasses Andean highlands, Pacific coastal plains, Amazonian regions 
 
 **EC-R05 | 1999–2000 | Financial crisis and dollarization (REAL).** Amid a severe economic crisis, the government announced adoption of the US dollar on 9 January 2000. The transition and its social consequences remain factual. [E6]
 
-**EC-R06 | 2008 | Constitutional reform (REAL).** The 2008 constitution recognizes rights of nature and Spanish, Kichwa and Shuar in distinct official-language capacities. Actual constitutional provisions and subsequent interpretation are preserved. [E7]
+**EC-R06 | 2008 | Constitutional reform (REAL).** The 2008 constitution recognizes rights of nature (Articles 71–74). Article 2 establishes Spanish as the official language and Spanish, Kichwa and Shuar as official languages for intercultural relations. Actual constitutional provisions and subsequent interpretation are preserved. [E7]
 
 **EC-R07 | 2016 | Coastal earthquake (REAL).** A magnitude 7.8 earthquake struck Ecuador on 16 April 2016, causing severe damage and humanitarian needs. The disaster and its documented consequences are not reattributed to fictional actors. [E8]
 
-**EC-R08 | 2020–2025 | Organized-crime and security crisis (REAL).** Criminal violence escalated in the early 2020s; on 9 January 2024 the government declared an internal armed conflict. Actual institutions, criminal groups and public responses remain distinct from invented events. [E9, E10]
+**EC-R08 | 2020–2025 | Organized-crime and security crisis (REAL).** Criminal violence escalated in the early 2020s; on 9 January 2024 the government issued a decree recognizing an internal armed conflict; the legal characterization was contested. Actual institutions, criminal groups and public responses remain distinct from invented events. [E9, E10]
 
 ## Original developments
 
@@ -54,4 +54,12 @@ E8 USGS: https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-ecuado
 E9 IMF security analysis: https://www.elibrary.imf.org/view/journals/002/2024/358/article-A003-en.xml
 E10 Human Rights Watch country chapter (2025): https://www.hrw.org/world-report/2025/country-chapters/ecuador
 
-Initial source excerpts reviewed 28 November 2026. Seven fictional developments are working drafts. Event and organization names, Spanish-language screening, regional continuity and tracking reconciliation await audit. No fictional coordinates or settlement names are established; exact site clearance is deferred until sites exist. No mechanics changed.
+## Verification record — 28 November 2026
+
+Historical anchors checked against returned source excerpts: R01–02 https://2009-2017.state.gov/outofdate/bgn/ecuador/2906.htm ; R03 https://whc.unesco.org/en/statesparties/ec and https://whc.unesco.org/en/list/1/documents ; R04 https://digitallibrary.un.org/record/267517/files/A_53_790-EN.pdf and https://1997-2001.state.gov/regions/wha/fs_0398_ecuador_peru.html ; R05 https://www.bce.fin.ec/banco-central-del-ecuador/historia/ ; R06 https://www.wipo.int/wipolex/en/legislation/details/17115 ; R07 https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-ecuador ; R08 https://www.hrw.org/news/2024/05/22/letter-president-noboa-internal-armed-conflict-and-human-rights-violations-ecuador . Clarified constitutional language status and contested legal characterization of the 2024 decree. Full source-text review remains outside this pass.
+
+Continuity: EC-F01 begins during the financial crisis, with dollarization adaptation from 2000; EC-F03 aligns exactly with SA-F02 (2008–2014); EC-F05 follows the April 2016 earthquake; EC-F07 overlaps the real security crisis but does not attribute it to fictional actors. All seven events end before the Core opening. Compared all seven national dossiers for exact fictional title duplication; none found. No new alliance with Colombian organizations or Blackbox established.
+
+Geographic attribution review: F01, F02, F03 and F05 use unnamed communities; F04 is an unlocated offshore survey outside any assigned protected site; F06 has no mapped training facility; F07 has no named harbor or assigned criminal territory. No invented place names, coordinates or boundaries exist to clear. Site-level map clearance remains pending when sites are developed.
+
+Name screening: exact English title queries for seven events and Sable Current Circle, plus a provisional Spanish rendering of that organization, were submitted to public search. Returned material was sparse or unrelated; no exact conflict was identified, but external title/alias screening remains inconclusive, not a legal or comprehensive clearance. Spanish event-title screening and full repository collision review remain open. Seven fictional developments await creator approval. No mechanics changed.
