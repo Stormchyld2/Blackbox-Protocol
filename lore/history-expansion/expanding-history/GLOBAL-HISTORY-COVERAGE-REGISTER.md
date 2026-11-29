@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md), creator-approved initial dossier; [Chile](G03-CL-PUBLIC-HISTORY.md), creator-approved initial dossier; [Paraguay](G03-PY-PUBLIC-HISTORY.md), working initial dossier; eight sovereign dossiers and French Guiana pending | Existing historical dates checked against source excerpts; deeper research pending | Initial chronology and regional/Brazil links checked; full audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) audited, pending approval; five sovereign dossiers and French Guiana pending | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -118,9 +118,52 @@ See G03-CL-PUBLIC-HISTORY.md. Three historical anchors supported by initial sour
 
 | Date | ID | Title | Provenance | Knowledge |
 |---|---|---|---|---|
-| 1996–2003 | PY-F01 | River Carriers' Mutual | Working fiction | Public |
-| 2005–2012 | PY-F02 | Two-Language Legal Access Project | Working fiction | Public |
-| 2013–2019 | PY-F03 | Chaco Field Station Controversy | Working fiction | Public |
-| 2020–2025 | PY-F04 | Eastern Power Access Demonstration | Working fiction | Public |
+| 1996–2003 | PY-F01 | River Carriers' Mutual | Creator-approved fiction | Public |
+| 2005–2012 | PY-F02 | Two-Language Legal Access Project | Creator-approved fiction | Public |
+| 2013–2019 | PY-F03 | Chaco Field Station Controversy | Creator-approved fiction | Public |
+| 2020–2025 | PY-F04 | Eastern Power Access Demonstration | Creator-approved fiction | Public |
 
 See G03-PY-PUBLIC-HISTORY.md. Four historical entries supported by initial source excerpts and inherited Mercosur anchor; targeted chronology review performed. Full research and corpus verification pending.
+
+## G03 Uruguay addition — 2026-11-28
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1998–2004 | UY-F01 | Estuary Instrument Cooperative | Creator-approved fiction | Public |
+| 2006–2013 | UY-F02 | Rural Cinema Circuit | Creator-approved fiction | Public |
+| 2012–2018 | UY-F03 | The Submerged Passage Expedition | Creator-approved fiction | Public |
+| 2019–2025 | UY-F04 | Second-Life Components Trial | Creator-approved fiction | Public |
+| 2004–2008 | UY-F05 | The Open Courtyard Movement | Creator-approved fiction | Public |
+| 2010–2011 | UY-F06 | The Eastern Lagoon Emergency | Creator-approved fiction | Public |
+| 2016–2024 | UY-F07 | The Field Sensor Breakthrough | Creator-approved fiction | Public |
+
+See [Uruguay](G03-UY-PUBLIC-HISTORY.md) for verification scope and limitations.
+
+## G03 Colombia addition — 2026-11-28
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1997–2006 | CO-F01 | The Cinder Ridge Cartel | Creator-approved fiction | Public |
+| 2001–2010 | CO-F02 | The Indigo Quay Syndicate | Creator-approved fiction | Public |
+| 2007–2012 | CO-F03 | The Lantern Docket Inquiry | Creator-approved fiction | Public |
+| 2009–2016 | CO-F04 | The Mountain Cup Renaissance | Creator-approved fiction | Public |
+| 2012–2019 | CO-F05 | The Highland Rehabilitation Workshop | Creator-approved fiction | Public |
+| 2017–2021 | CO-F06 | The Return Road Initiative | Creator-approved fiction | Public |
+| 2019–2025 | CO-F07 | The Glass Ledger Prosecutions | Creator-approved fiction | Public |
+| 2022–2025 | CO-F08 | The Ember Meridian Network | Creator-approved fiction | Public |
+
+See [Colombia](G03-CO-PUBLIC-HISTORY.md) for verification scope and limitations.
+
+## G03 Ecuador addition — 2026-11-28
+
+| Date | ID | Title | Provenance | Knowledge |
+|---|---|---|---|---|
+| 1999–2004 | EC-F01 | The Small Ledger Recovery Project | Working fiction | Public |
+| 2003–2010 | EC-F02 | The Cacao Kitchen Circuit | Working fiction | Public |
+| 2008–2014 | EC-F03 | The Highland Research Access Hearings | Working fiction | Public |
+| 2011–2015 | EC-F04 | The Deep Shelf Survey | Working fiction | Public |
+| 2016–2020 | EC-F05 | The Rebuild Bench Initiative | Working fiction | Public |
+| 2018–2023 | EC-F06 | The Canopy Line Demonstration | Working fiction | Public |
+| 2021–2025 | EC-F07 | The Obsidian Harbor Cases | Working fiction | Public |
+
+See [Ecuador](G03-EC-PUBLIC-HISTORY.md) for verification scope and limitations.
