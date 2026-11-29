@@ -7,7 +7,10 @@
 | Establish stakes | Participants, awareness, intent, position, feasible actions, consequences |
 | Round | **6 seconds** (F11/F12) |
 | Turn resources | **One main action, movement and reaction**; main may convert to movement |
-| Surprise | **No free surprise round** |
+| Initiative | Each participant rolls **D20 + IM** once at the start (IM = floor((Initiative − 50)/10)); highest first. Ties: higher Initiative stat, then PER, then simultaneous |
+| Surprise | Surprised participants lose **main, move and reaction in round 1 only**; no extra round, no automatic hit (F11 4.2) |
+| Delay / Ready | Delay: act after any later turn, score drops to that slot. Ready: spend main action; response uses reaction (F11 4.3) |
+| Joining | Roll D20 + IM on joining; act in that slot this round if later than the current turn, else next round (F11 4.4) |
 | Position | Engaged / near / far / out of reach (abstract bands) |
 | Reaction defense | Aware, eligible defender declares **before dice**; DEX evasion or applicable Close Combat defense |
 | Attack vs defense | D100 category then signed margin; attacker must **succeed and strictly win**; ties and both-fail cause no hit |
@@ -54,14 +57,15 @@
 4. **After stabilization:** deterioration stops, but HP and consciousness do not automatically return. Use F13 rest and recovery rules. No extra rescue mechanic or automatic revival.
 
 ## Encounter record (one line per participant)
-| Participant | Initiative | Awareness | Range band | Main used? | Move used? | Reaction used? | Current condition / resources |
-|---|---|---|---|---|---|---|---|
-| __________ | ____ | ____ | ____ | □ | □ | □ | __________ |
-| __________ | ____ | ____ | ____ | □ | □ | □ | __________ |
-| __________ | ____ | ____ | ____ | □ | □ | □ | __________ |
-| __________ | ____ | ____ | ____ | □ | □ | □ | __________ |
+| Participant | D20 | IM | Score | Aware / surprised | Range band | Main used? | Move used? | Reaction used? | Delay / readied | Current condition / resources |
+|---|---|---|---|---|---|---|---|---|---|---|
+| __________ | ___ | ___ | ____ | ____ | ____ | □ | □ | □ | ____ | __________ |
+| __________ | ___ | ___ | ____ | ____ | ____ | □ | □ | □ | ____ | __________ |
+| __________ | ___ | ___ | ____ | ____ | ____ | □ | □ | □ | ____ | __________ |
+| __________ | ___ | ___ | ____ | ____ | ____ | □ | □ | □ | ____ | __________ |
 
-**Boundary:** F13 owns injury, recovery and mortality. F14 owns stress and psychological consequences. No automatic morale roll or D&D-style challenge rating. Do not double-count cover, armor or impairment.
+
+**Boundary:** F13 owns injury, recovery and mortality. F14 owns stress and psychological consequences. No automatic morale roll or D&D-style challenge rating. Initiative, surprise, delay/ready and joiner values are provisional pending playtest. Do not double-count cover, armor or impairment.
 
 ## Simple encounter-scaling guidance (GM advice, not rules)
 Use the party's overall skills, equipment, and circumstances—not HP alone. These bands are quick reminders, never encounter restrictions or a challenge-rating formula.

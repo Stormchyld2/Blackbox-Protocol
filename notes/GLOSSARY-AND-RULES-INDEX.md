@@ -29,7 +29,8 @@ Status: **Approved sequencing 2026-11-25; compiled from approved text only.** De
 | Health (HP) | floor((STR+CON)/10), min 1; 0 means incapacitated. | 3.4, 4.3 |
 | Harm die | D20 base harm 1–4 plus Low/Moderate/High/Extreme profile +0/+1/+2/+3. | 4.2 |
 | Indicator | One of twelve 0–6 world-state ratings. | F02.07, 8.1 |
-| Initiative | floor((DEX+PER)/2). | 3.4 |
+| Initiative | floor((DEX+PER)/2) stat. Encounter initiative score = D20 + IM, IM=floor((Initiative−50)/10). | 3.4, 4.1A |
+| Surprise (round 1) | Surprised participants lose main action, movement and reaction in round 1 only. | 4.1A |
 | Injury severity | Minor 1, moderate 2–3, severe 4–6, critical 7+ post-protection loss. | 4.3 |
 | Language modality | Spoken, reading, writing, each 0–5. | 3.3 |
 | Means | Optional 0–6 simplified wealth rating. | 7.2 |

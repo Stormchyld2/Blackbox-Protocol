@@ -251,7 +251,7 @@ Authoritative working specification: DESIGN-NOTES.md Section 3. Retain 30 genera
 | Health | max(1,floor((STR+CON)/10)) for living characters |
 | Stamina | floor((CON+WIL)/2) |
 | Psychological resilience | floor((WIL+CON)/2) |
-| Initiative | floor((DEX+PER)/2) |
+| Initiative | floor((DEX+PER)/2); encounter score = D20 + floor((Initiative−50)/10) |
 | Movement index | floor((STR+DEX+CON)/3) |
 | Carry reference (kg) | STR×0.5 |
 | Recovery index | floor((2×CON+WIL)/3) |
