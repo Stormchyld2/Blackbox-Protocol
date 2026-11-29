@@ -23,12 +23,13 @@ Brazil's size and diverse economy do not make it the representative of all South
 
 ## Coverage and next dossiers
 
-- [Brazil](G03-BR-PUBLIC-HISTORY.md); [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), Paraguay and Uruguay (Southern Cone).
-- Colombia, Venezuela, Ecuador, Peru and Bolivia (northern and Andean states).
-- Guyana and Suriname, with cross-links to G02.
-- French Guiana territorial profile, with G04 France cross-reference.
+- [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md) — approved initial dossiers.
+- [Colombia](G03-CO-PUBLIC-HISTORY.md) — approved initial dossier; [Ecuador](G03-EC-PUBLIC-HISTORY.md) — drafted and audited, awaiting creator approval.
+- Peru, Bolivia and Venezuela — pending.
+- Guyana and Suriname — pending, with G02 cross-links.
+- French Guiana — pending territorial profile, with G04 France cross-reference.
 
-[Brazil](G03-BR-PUBLIC-HISTORY.md) has a creator-approved initial national dossier; [Argentina](G03-AR-PUBLIC-HISTORY.md) has a creator-approved initial dossier. [Chile](G03-CL-PUBLIC-HISTORY.md) has a creator-approved initial dossier. [Paraguay](G03-PY-PUBLIC-HISTORY.md) has a working initial dossier. The other eight sovereign national dossiers, French Guiana and the restricted GM companion remain pending. The three original regional developments were creator-approved on 28 November 2026. Their dates and cross-links to Brazil and Argentina have undergone an initial continuity check. Detailed participants, localities, institutional names and full cross-corpus reconciliation remain open. No rules changed.
+Six of twelve sovereign national dossiers are approved, one awaits approval, and five remain undrafted. The three regional fictional developments are creator-approved. The restricted GM companion remains pending. Regional cross-links, including EC-F03/SA-F02, have been checked at development stage; detailed localities, full name clearance and corpus reconciliation remain open. No rules changed.
 
 ## Initial source notes
 
