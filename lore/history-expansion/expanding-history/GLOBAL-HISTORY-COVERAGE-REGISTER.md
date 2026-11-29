@@ -6,7 +6,7 @@ Initial HW-08 coverage. Drafted does not imply full research, reconciliation or 
 |---|---|---|---|---|
 | G01 | [Overview](G01-REGIONAL-OVERVIEW.md) | [US](G01-US-PUBLIC-HISTORY.md), [Canada](G01-CA-PUBLIC-HISTORY.md), [GM](G01-GM-COMPANION.md) | Initial source discovery; detailed verification pending | Targeted continuity; full audit pending |
 | G02 | [Overview](G02-REGIONAL-OVERVIEW.md) | [Mexico](G02-MX-PUBLIC-HISTORY.md), [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md), [Caribbean](G02-CARIBBEAN-PUBLIC-HISTORY.md), [GM](G02-GM-COMPANION.md); 21 sovereign states; territories pending | Initial source excerpts reviewed; detailed verification pending | Targeted continuity; full audit pending |
-| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) and [Peru](G03-PE-PUBLIC-HISTORY.md) approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) drafted; two sovereign dossiers and French Guiana pending | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
+| G03 | [Overview](G03-REGIONAL-OVERVIEW.md), creator-approved | [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md), [Colombia](G03-CO-PUBLIC-HISTORY.md) approved; [Ecuador](G03-EC-PUBLIC-HISTORY.md) and [Peru](G03-PE-PUBLIC-HISTORY.md) approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) and [Guyana](G03-GY-PUBLIC-HISTORY.md) approved; Suriname and French Guiana pending | Historical anchors checked at development stage; deeper research pending | Targeted national/regional chronology checks; site-level and full corpus audit pending |
 | G04 | Pending | Pending | Pending | Pending |
 | G05 | Pending | Pending | Pending | Pending |
 | G06 | Pending | Pending | Pending | Pending |
@@ -211,3 +211,6 @@ See [Bolivia](G03-BO-PUBLIC-HISTORY.md) for audit scope.
 | 2022–2025 | VE-F08 | The Ashwater Consortium | Working fiction | Public |
 
 See [Venezuela](G03-VE-PUBLIC-HISTORY.md) for historical sources and remaining clearance requirements.
+
+## G03 Guyana addition — 2026-11-28
+Venezuela and Guyana creator-approved. See [Guyana](G03-GY-PUBLIC-HISTORY.md) for eight real anchors, seven fictional developments and development-stage clearance limitations. Eleven sovereign dossiers approved; Suriname remains.
