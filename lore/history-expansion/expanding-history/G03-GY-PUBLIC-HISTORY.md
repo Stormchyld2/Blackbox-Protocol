@@ -39,7 +39,7 @@ Guyana's coastal settlements, interior forests, river transport, Caribbean cultu
 
 ## Guyana in January 2026
 
-Guyana administers Essequibo while Venezuela maintains its claim. No national boundary, administrative status or real geopolitical outcome is changed. The regional Atlantic Skills and Supply Network (SA-F03) provides a compatible civilian commercial background alongside Brazil and Suriname; no new membership or corporate affiliation is inferred. No classified connection, later-era outcome or rules change is established.
+Guyana administers Essequibo while Venezuela maintains its claim. Guyana also administers the New River Triangle (Tigri Area), claimed by Suriname; see SR-R10 in [Suriname](G03-SR-PUBLIC-HISTORY.md). No national boundary, administrative status or real geopolitical outcome is changed. The regional Atlantic Skills and Supply Network (SA-F03) provides a compatible civilian commercial background alongside Brazil and Suriname; no new membership or corporate affiliation is inferred. No classified connection, later-era outcome or rules change is established.
 
 ## Sources and editorial status
 
