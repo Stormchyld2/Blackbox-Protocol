@@ -25,11 +25,11 @@ Brazil's size and diverse economy do not make it the representative of all South
 
 - [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md) — approved initial dossiers.
 - [Colombia](G03-CO-PUBLIC-HISTORY.md) — approved initial dossier; [Ecuador](G03-EC-PUBLIC-HISTORY.md) — approved initial dossier.
-- [Peru](G03-PE-PUBLIC-HISTORY.md) — approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) — drafted, awaiting review; Venezuela — pending.
+- [Peru](G03-PE-PUBLIC-HISTORY.md) — approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) — approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) — drafted, awaiting approval.
 - Guyana and Suriname — pending, with G02 cross-links.
 - French Guiana — pending territorial profile, with G04 France cross-reference.
 
-Eight of twelve sovereign national dossiers are approved, one awaits approval, and three remain undrafted. The three regional fictional developments are creator-approved. The restricted GM companion remains pending. Regional cross-links, including EC-F03/SA-F02, have been checked at development stage; detailed localities, full name clearance and corpus reconciliation remain open. No rules changed.
+Nine of twelve sovereign national dossiers are approved, one awaits approval, and two remain undrafted. The three regional fictional developments are creator-approved. The restricted GM companion remains pending. Regional cross-links, including EC-F03/SA-F02, have been checked at development stage; detailed localities, full name clearance and corpus reconciliation remain open. No rules changed.
 
 ## Initial source notes
 
