@@ -1,9 +1,9 @@
 # F12 — Combat
 
-Fictional tabletop conflict reference. Canonical DESIGN-NOTES Section4.1–4.2, R01–R06, F06 and F11. No real-world weapon performance or tactical instruction. No new numeric rules.
+Fictional tabletop conflict reference. Canonical DESIGN-NOTES Section4.1–4.2, R01–R06, F06 and F11. No real-world weapon performance or tactical instruction. No new numeric rules except the initiative, surprise, delay/ready and joiner rules added in F11 section 4 (provisional).
 
 ## Encounter procedure
-Establish fictional stakes, participants, awareness, positions, feasible actions and consequences. Use F11 six-second rounds, derived initiative, one main, movement and reaction; main may convert to movement. No banked actions or free surprise round. End when stakes resolve, disengagement occurs or meaningful opposition ends. Player agency remains; surrender and negotiation are legitimate outcomes.
+Establish fictional stakes, participants, awareness, positions, feasible actions and consequences. Use F11 six-second rounds, the F11 4.1 initiative roll (D20 + Initiative modifier), one main, movement and reaction; main may convert to movement. No banked actions. Surprised participants lose round 1 actions per F11 4.2; there is no extra surprise round and no automatic hit. End when stakes resolve, disengagement occurs or meaningful opposition ends. Player agency remains; surrender and negotiation are legitimate outcomes.
 
 ## Resolution
 One D100 using existing relevant skill, contextual attribute adjustment, highest applicable competency bonus, difficulty and distinct modifiers. Routine/impossible determined before rolling; possible uncertain target clamp1–99. Natural01 critical success, 100 critical failure. Exceptional <=floor(T/5), strong <=floor(T/2), standard <=T, otherwise failure. Aware eligible defender may declare reaction before dice: DEX evasion or applicable Close Combat defense. Compare category then signed margin; attacker must succeed and strictly win, tie or both fail no hit. No reaction available means ordinary check. No extra attacks from retreat or numeric multiple-opponent bonus. Abstract engaged/near/far/out-of-reach bands; equipment defines feasibility; complete obstruction prevents direct attack. Partial/substantial cover -10/-20 only when not already included in difficulty. No double-counted cover, armor or impairment.

@@ -42,7 +42,7 @@ G01 consult existing rules; G02 no duplicate systems; G03 identify dependencies;
 ## Current implementation reconciliation — 2026-11-27
 
 - **Authority:** F01 defines intent, not mechanics. Use [character rules](../rules/characters/), [core rules](../rules/core-rules/), [world systems](../rules/world-systems/), and [publication/tool rules](../rules/publishing-and-tools/) for current procedures. [Roadmap](../roadmaps/POST-BRANCH-CLEANUP-OUTSTANDING-WORK-2026-11-27.md) tracks unfinished verification. Do not revive superseded numerical proposals from foundation prose.
-- **Dice:** Blackbox tabletop checks and opposed actions use D100; harm uses D20 under F12/F13. The standalone multi-system dice tray may support other dice without changing Blackbox rules.
+- **Dice:** Blackbox tabletop checks and opposed actions use D100; harm uses D20 under F12/F13, and encounter initiative is D20 plus a modifier under F11 section 4.1. The standalone multi-system dice tray may support other dice without changing Blackbox rules.
 - **Characters:** Occupations remain backgrounds, not classes (F08); thirty shared skills and bounded competencies follow F09; advancement, retraining and context-specific adaptation follow F10. The original F01 ideals remain unchanged.
 - **Psychology:** F14's pressure/stress and recovery rules preserve agency; no mandatory sanity or involuntary personality control.
 - **Complexity:** Standard/Advanced/Simulation remain design goals, but a foundation preset is not evidence that every optional implementation has been calibrated or playtested (F28).
