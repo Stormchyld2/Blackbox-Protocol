@@ -11,7 +11,7 @@ Creator authorized development on this branch, sequentially, without per-step pe
 | HW-05 | Political corruption and the erosion of oversight | Drafted and committed; [GM history](HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md), [public history](HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) |
 | HW-06 | The establishment of Blackbox Protocol in 2005 | Drafted and committed; [GM history](HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md), [public history](HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md) |
 | HW-07 | Increasing operational autonomy and institutional fragmentation | Drafted and committed; [GM history](HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md), [public history](HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) |
-| HW-08 | International participation, opposition and competing programs | In progress; G01–G02 initial dossiers committed; G03 overview and six national dossiers approved (Brazil, Argentina, Chile, Paraguay, Uruguay, Colombia); Ecuador audited pending approval; five sovereign dossiers and French Guiana pending; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
+| HW-08 | International participation, opposition and competing programs | In progress; G01–G02 initial dossiers committed; G03 overview and eight national dossiers approved; Bolivia drafted pending review; Venezuela, Guyana, Suriname and French Guiana pending; [coverage register](GLOBAL-HISTORY-COVERAGE-REGISTER.md) |
 | HW-09 | Major alternate historical events and geopolitical divergences | Pending |
 | HW-10 | Classified operations, interventions and international conflicts | Pending; [initial GM development outline](HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md) recorded |
 | HW-11 | Corporate expansion, economic influence and competition | Pending |
@@ -132,3 +132,6 @@ Paraguay initial public dossier committed with four historical entries and four 
 
 ## HW-08 / G03 consolidated checkpoint — 2026-11-28
 Paraguay, Uruguay (including seven final fictional developments) and Colombia (eight fictional developments) have creator approval recorded in their owning dossiers. Ecuador initial dossier has eight real-history entries and seven working fictional developments; targeted historical excerpt, geography and chronology audit committed. External name screening remains inconclusive; no invented map sites yet assigned. Six approved, one awaiting approval, five sovereign national dossiers plus French Guiana and restricted companion pending. This checkpoint supersedes stale progress labels above; no later-era outcomes or mechanics established.
+
+## HW-08 / G03 Peru and Bolivia checkpoint — 2026-11-28
+Ecuador and Peru approved. Peru targeted continuity and geographic review recorded; deeper source and external name screening remain open. Bolivia drafted with seven real anchors and seven fictional developments; pending approval and further audit. Eight approved, one drafted, three sovereign dossiers plus French Guiana and restricted companion pending. No new mechanics.
