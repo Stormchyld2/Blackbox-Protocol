@@ -1,0 +1,413 @@
+{
+ "status": "Proposed; see docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md. Source of truth for the rule text is that file; this JSON is the machine-readable copy checked by tests/f12a-weapons-reference.test.mjs.",
+ "firearms": [
+  {
+   "id": "FW-001",
+   "model": "Alder V9",
+   "weaponClass": "Handgun",
+   "profile": "High",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -20
+   },
+   "capacity": 17,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "press",
+   "handling": "One-handed"
+  },
+  {
+   "id": "FW-002",
+   "model": "Alder C9",
+   "weaponClass": "Handgun",
+   "profile": "High",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -20
+   },
+   "capacity": 12,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "press",
+   "handling": "One-handed"
+  },
+  {
+   "id": "FW-003",
+   "model": "Hartwell M38",
+   "weaponClass": "Handgun",
+   "profile": "High",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -20
+   },
+   "capacity": 6,
+   "feed": "cylinder",
+   "reload": "Main action (loose) / movement (speedloader AX-012 if it fits)",
+   "rapidFire": "none",
+   "handling": "One-handed"
+  },
+  {
+   "id": "FW-004",
+   "model": "Hartwell M357",
+   "weaponClass": "Handgun",
+   "profile": "High",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -20
+   },
+   "capacity": 6,
+   "feed": "cylinder",
+   "reload": "Main action (loose) / movement (speedloader AX-012 if it fits)",
+   "rapidFire": "none",
+   "handling": "One-handed"
+  },
+  {
+   "id": "FW-005",
+   "model": "Vesper H45",
+   "weaponClass": "Handgun",
+   "profile": "High",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -20
+   },
+   "capacity": 8,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "press",
+   "handling": "One-handed"
+  },
+  {
+   "id": "FW-006",
+   "model": "Rook AR-15",
+   "weaponClass": "Rifle",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 20,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "full",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-007",
+   "model": "Rook Patrol",
+   "weaponClass": "Rifle",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 30,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "full",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-008",
+   "model": "Northfield P308",
+   "weaponClass": "Rifle",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 10,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "full",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-009",
+   "model": "Northfield Trail",
+   "weaponClass": "Rifle",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 5,
+   "feed": "internal",
+   "reload": "Main action",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-010",
+   "model": "Hartwell Timber",
+   "weaponClass": "Rifle",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 6,
+   "feed": "tubular",
+   "reload": "Main action",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-011",
+   "model": "Alder Field .22",
+   "weaponClass": "Light rifle",
+   "profile": "High",
+   "profileBasis": "Proposed exception",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": -10
+   },
+   "capacity": 10,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-012",
+   "model": "Vesper DMR",
+   "weaponClass": "Rifle",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 10,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "full",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-013",
+   "model": "Marshland Twelve",
+   "weaponClass": "Shotgun",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -30
+   },
+   "capacity": 5,
+   "feed": "tubular",
+   "reload": "Main action",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-014",
+   "model": "Marshland Sixteen",
+   "weaponClass": "Shotgun",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -30
+   },
+   "capacity": 2,
+   "feed": "chambers",
+   "reload": "Movement",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-015",
+   "model": "Marshland Twenty",
+   "weaponClass": "Shotgun",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -30
+   },
+   "capacity": 4,
+   "feed": "tubular",
+   "reload": "Main action",
+   "rapidFire": "press",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-016",
+   "model": "Rook Breacher",
+   "weaponClass": "Shotgun",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -30
+   },
+   "capacity": 6,
+   "feed": "tubular",
+   "reload": "Main action",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-017",
+   "model": "Vesper K9",
+   "weaponClass": "SMG/PDW",
+   "profile": "High",
+   "profileBasis": "Proposed exception",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -20
+   },
+   "capacity": 20,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "full",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-018",
+   "model": "Vesper S9",
+   "weaponClass": "SMG/PDW",
+   "profile": "High",
+   "profileBasis": "Proposed exception",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -20
+   },
+   "capacity": 30,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "full",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-019",
+   "model": "Alder PDW",
+   "weaponClass": "SMG/PDW",
+   "profile": "High",
+   "profileBasis": "Proposed exception",
+   "bands": {
+    "engaged": 0,
+    "near": 0,
+    "far": -10
+   },
+   "capacity": 20,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "full",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-020",
+   "model": "Northfield Summit",
+   "weaponClass": "Heavy rifle",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -20,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 5,
+   "feed": "magazine",
+   "reload": "Movement (ready magazine) / main action (loose)",
+   "rapidFire": "none",
+   "handling": "Two-handed; Heavy (-10 unless braced)"
+  },
+  {
+   "id": "FW-021",
+   "model": "Hartwell Wayfarer",
+   "weaponClass": "Light rifle",
+   "profile": "High",
+   "profileBasis": "Proposed exception",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": -10
+   },
+   "capacity": 1,
+   "feed": "single",
+   "reload": "Movement",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-022",
+   "model": "Hartwell Ember",
+   "weaponClass": "Muzzleloader",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -10,
+    "near": 0,
+    "far": -10
+   },
+   "capacity": 1,
+   "feed": "single charge",
+   "reload": "Two main actions",
+   "rapidFire": "none",
+   "handling": "Two-handed"
+  },
+  {
+   "id": "FW-023",
+   "model": "Rook SAW",
+   "weaponClass": "Support",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -20,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 100,
+   "feed": "belt",
+   "reload": "Main action (new belt box)",
+   "rapidFire": "full",
+   "handling": "Two-handed; Heavy (-20 unless braced)"
+  },
+  {
+   "id": "FW-024",
+   "model": "Rook GPMG",
+   "weaponClass": "Support",
+   "profile": "Extreme",
+   "profileBasis": "Canon class default",
+   "bands": {
+    "engaged": -20,
+    "near": 0,
+    "far": 0
+   },
+   "capacity": 100,
+   "feed": "belt",
+   "reload": "Main action (new belt box)",
+   "rapidFire": "full",
+   "handling": "Two-handed; Heavy (-20 unless braced)"
+  }
+ ]
+}

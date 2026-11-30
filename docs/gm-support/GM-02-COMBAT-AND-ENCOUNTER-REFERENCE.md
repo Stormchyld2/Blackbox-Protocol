@@ -50,6 +50,27 @@
 **Example:** D20 **12** gives base harm **3**; Moderate +1, Strong +1, armor 2 ⇒ **3 HP lost**. The previous D6 example is superseded. Profiles are abstract, not real-world weapon specifications.
 
 
+## Weapon, range and condition quick reference (proposed)
+Full text in F12A and F12B. Class harm: unarmed and improvised Low; knives, hatchets, clubs Moderate; axes, machetes, bows, handguns, SMGs High; rifles, shotguns, support weapons Extreme.
+
+| Weapon class | Engaged | Near | Far |
+|---|---:|---:|---:|
+| Hand weapons | +0 | — | — |
+| Handgun, SMG | +0 | +0 | −20 |
+| Rifle, carbine | −10 | +0 | +0 |
+| Shotgun | +0 | +0 | −30 |
+| Bow / crossbow | −20 / −10 | +0 | −20 |
+
+| Condition | Effect |
+|---|---|
+| Prone | −10 own Close Combat and evasion; engaged attackers +10; far attackers −10 |
+| Dim / Dark / Blinded | −10 / −20 / −30 (sight tasks) |
+| Dazed | −10 all checks, no reaction until end of next turn |
+| Burning | Moderate D20 each turn; main action to put out |
+| Unconscious | Helpless; zero HP and unstable means unconscious |
+
+**Area effect:** roll one D20 once (base + profile); each target one DEX evasion: strong+ none, standard half (round down), failure full; one profile step lower per band from the origin; armor once.
+
 ## Saving a fallen teammate — quick procedure
 1. **At zero HP:** character is incapacitated, not automatically dead. Mark **unstable** for severe/critical injury or an established life-threatening condition; otherwise stable.
 2. **Teammate aid:** a teammate with applicable medical training, suitable resources and an available **main action** makes the existing **Medicine D100 check**. Success stabilizes; ordinary failure expends the action/resources; critical failure additionally marks **one deterioration box**.
