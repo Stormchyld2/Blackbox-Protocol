@@ -6,7 +6,7 @@
 
 | Strained begins | Pressured begins | Overwhelmed begins |
 |---|---|---|
-| ceil(P/2) | P | min(100, P+25) |
+| max(1, ceil(P/2)) | max(1, P) | max(1, min(100, P+25)) |
 
 **Example P=50:** Composed 0–24; Strained 25–49; Pressured 50–74; Overwhelmed 75–100.
 
@@ -36,7 +36,7 @@ Clamp current Stress to **0–100**. Do not add a D20 pressure roll.
 | Pressured | At least pressured threshold | −10 |
 | Overwhelmed | At least overwhelmed threshold | −20 |
 
-**Use the highest applicable band only.** Penalty applies **only** when pressure materially affects the task; never duplicate the same WIL impairment. Overwhelmed characters retain player choice: pause, continue, seek support, withdraw or another feasible response.
+**Use the highest applicable band only, including coincident thresholds.** Penalty applies **only** when pressure materially affects the task; never duplicate the same WIL impairment. Overwhelmed characters retain player choice: pause, continue, seek support, withdraw or another feasible response.
 
 ## 4. Major psychological event: optional lasting consequence
 A **singular severe event** or **sustained overwhelmed state** may justify a *player/GM-agreed* persistent fictional condition **in addition to** the existing Stress score. It is not automatic at a number and requires **no second roll**.
