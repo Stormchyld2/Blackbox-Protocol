@@ -1,5 +1,5 @@
 # GM-08 — Travel and Exertion Reference
-**Sources:** `notes/DESIGN-NOTES.md` F11, F19, §§3.4, 4.1, 7.3. **Status:** GM procedure and printable worksheet. Fixed strategic travel speed, fuel and exposure rates are **not approved/calibrated**; do not invent them.
+**Sources:** `notes/DESIGN-NOTES.md` F11, F19, §§3.4, 4.1, 7.3. **Status:** GM procedure and printable worksheet. F19B travel speed and exertion approved 2026-11-30; playtest required. Fuel and exposure use their governing sources or scenario declarations.
 
 ## Travel resolution
 | Step | GM decision |
@@ -29,3 +29,15 @@
 **Example (F19):** A closed bridge forces a detour. Record revised route, time and consumption; do not require a roll when the closure is already established. A meaningful uncertain hazard uses the normal check.
 
 **Calibration flag:** Speeds and exertion costs (approved by Jason 2026-11-30, playtest required) are in `F19B-Travel-Speed-and-Exertion-Calibration.md` (foot 4 km/h, terrain and pace tables, 8-hour day). Weather/exposure harm and fuel consumption still come from approved source records or GM scenario declarations.
+
+## Standard foot travel desk table (F19B)
+| Terrain/load at steady pace | km/h | km per 8-hour movement day | Stamina/day |
+|---|---:|---:|---:|
+| Road | 4 | 32 | 16 |
+| Trail | 3 | 24 | 16 |
+| Open rough | 2 | 16 | 16 |
+| Difficult | 1 | 8 | 16 |
+| Road, burdened | 3 | 24 | 32 |
+| Road, heavily burdened | 2 | 16 | 48 |
+
+Use F19B for other pace and transport values. Blocked terrain is impassable until cleared. Track actual movement hours separately from stops; charge daily rations once. Record stamina per traveler on the existing route record as needed.
