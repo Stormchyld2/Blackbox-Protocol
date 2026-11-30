@@ -10,7 +10,7 @@ Repository: https://github.com/Stormchyld2/Blackbox-Protocol (default branch `ma
 
 > You are taking over rules-writing for **Blackbox Protocol**, a tabletop role-playing game designed by Jason. Repository: https://github.com/Stormchyld2/Blackbox-Protocol. Read `notes/CHATGPT-HANDOFF-BLOCKS-3-4.md` in that repository (on branch `main` once its pull request is merged, otherwise on the branch of the pull request that adds it) and follow it exactly. It tells you the canon you must never change, what is already written, exactly which items remain (Block 3, then Block 4), and how to write, test and submit them.
 >
-> Work in this order: (1) read `AGENTS.md`, `notes/DESIGN-NOTES.md` and the files named in section 5 of the handoff; (2) tell Jason which branch you are starting from and list the Block 3 items you will do; (3) write Block 3 as one pull request into `main`; (4) stop and report to Jason before starting Block 4.
+> Work in this order: (1) read `AGENTS.md`, `notes/DESIGN-NOTES.md` and the files named in section 4.1 of the handoff; (2) tell Jason which branch you are starting from and list the Block 3 items you will do; (3) write Block 3 as one pull request into `main`; (4) stop and report to Jason before starting Block 4.
 >
 > Non-negotiable rules: never overturn canon; never invent anything and present it as approved: every new number or judgment call is marked **(P)** for Proposed and listed in the file's judgment-call register and in the pull request description; never copy text, tables or wording from other games; commit often; run the repository test suite before every push; when something needs a ruling from Jason, stop and ask him a plain question instead of guessing.
 
