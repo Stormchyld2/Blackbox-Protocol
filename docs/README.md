@@ -111,3 +111,11 @@ Historical validation and balance reports; not independent game rules.
 
 - [Block 4 completion and decisions](../notes/BLOCK4-COMPLETION-REVIEW.md).
 - [Future strategic-play supplement concept](../notes/STRATEGIC-PLAY-SUPPLEMENT-PROPOSAL.md) — approved for later planning, outside the initial twelve books.
+
+## Approved gameplay expansion (Blocks 5–7)
+- [F10A Everyday life and personal development](rules/characters/F10A-Everyday-Life-and-Personal-Development.md)
+- [F22A Property and headquarters](rules/world-systems/F22A-Property-and-Headquarters.md)
+- [F19D Exploration and extended activities](rules/world-systems/F19D-Exploration-and-Extended-Activities.md)
+- [GM-17 Circumstance and activity examples](gm-support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md)
+- [The Late Return — optional solo tutorial](manuscripts/solo-introduction/THE-LATE-RETURN.md)
+- [Blocks 5–7 decision and completion review](../notes/BLOCKS-5-7-COMPLETION-REVIEW.md)

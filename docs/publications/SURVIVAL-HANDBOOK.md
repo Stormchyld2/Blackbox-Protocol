@@ -35,3 +35,6 @@ F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot sp
 
 ### Disease and illness
 Use F20A's existing D-01–D-12 entries. Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. F20A's proposed Sleepless restriction remains flagged for owner review; do not publish it as an approved exception to F14. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.
+
+## Blocks 5–6 applications
+Use F19D exploration and regional map guidance for unfamiliar terrain, F10A for work and learning during downtime, and F22A for homes, farms and workshops. F19/F20/F21/F22 retain travel, supplies, production and service ownership. Do not duplicate movement rates or introduce a new regional currency.

@@ -19,3 +19,5 @@ Standard narrative blocks with declared duration and supply costs; Advanced segm
 
 ## Core hazard reference
 F19C supplies the proposed Core environmental hazard procedure; F12/F13 own harm, F12B owns Burning and area effects, F14 owns pressure, F20 owns shortage and F19B owns travel exertion. F19A supports horses only as riding animals (owner ruling); its draft and pack roles remain separate.
+
+**Exploration application:** F19D provides exploration activities, shared guidance and regional map procedures; F19/F19B remain sole travel-time and exertion authorities.
