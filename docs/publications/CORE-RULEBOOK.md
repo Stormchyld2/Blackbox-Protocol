@@ -15,10 +15,10 @@ Authoritative shared mechanics and contemporary 2026 setting; US research baseli
 
 ## Development status
 
-Detailed chapter structure, mechanics, artwork, research, examples and playtesting remain pending.
+Core mechanics are now written in `docs/rules/` (F07 to F26 plus the Block 1 and Block 2 additions, all marked Proposed where their files say so). Chapter drafting is led by the Core author from `docs/manuscripts/core-rulebook/00-OUTLINE.md`. Artwork and human playtesting remain pending.
 
 ## Established foundation requirements
 
-2026 US baseline with worldwide local adaptation and earlier prequels. Classless occupational backgrounds (14 families, roster pending), half governing attribute skill base before bonuses, D100 competency and D20 secondary circumstances. Grounded optional genre modules; Standard/Advanced/Simulation independently configurable. Shared combat, investigation, social, health, inventory and advancement rules; exact procedures pending.
+2026 US baseline with worldwide local adaptation and earlier prequels. Classless occupational backgrounds (14 families, roster pending), half governing attribute skill base before bonuses, D100 competency and D20 secondary circumstances. Grounded optional genre modules; Standard/Advanced/Simulation independently configurable. Shared combat, investigation, social, health, inventory and advancement rules; exact procedures are in `docs/rules/` (provisional values marked there).
 
 See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md). Initial publication scope is locked to twelve; specialized expansions deferred. These requirements are design inputs, not finished manuscript rules.

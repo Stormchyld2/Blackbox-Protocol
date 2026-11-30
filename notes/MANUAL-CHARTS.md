@@ -274,6 +274,8 @@ Language records separate from competency CDR/PCP. Use lowest required modality;
 
 DESIGN-NOTES.md Section 4 is authoritative. Six-second round; one main action, movement allowance and reaction. Opposed defense uses existing D100 resolution; ties preserve status quo. D20 harm base 1–4 (1–5/6–10/11–15/16–20); Low/Moderate/High/Extreme profile +0/+1/+2/+3; degree bonus 0/1/2/3; armor 0–3; loss=max(0,base+profile+degree−armor). HP clamps at zero. Injury severity uses post-protection harm 1/2–3/4–6/7+ and affected-task penalties 0/−10/−20/−30. Zero HP incapacitates; instability and care follow Section 4.3. Stable eligible daily recovery 1 or 2 HP by recovery index, at most 3 with qualified care. Stamina and stress are separate records. Stress 0–100; pressure intensity 5/10/20; highest applicable threshold ceil(P/2), P, min(100,P+25), minimum1; penalties −5/−10/−20. No duplicate penalties or automatic trauma diagnosis.
 
+*Update 2026-11-30:* initiative is rolled (D20 plus IM, F11 section 4); weapon, range and armor numbers are in F12A (stacked armor cap 3); conditions, areas and vehicles are in F12B; standard actions are in F11A. These are Proposed or provisional where their files say so.
+
 Arithmetic boundary verification: 1792 harm/armor/HP combinations and 10201 resilience/stress combinations checked; 0 bound/order failures. This is arithmetic verification only, not encounter balance or clinical validation.
 
 

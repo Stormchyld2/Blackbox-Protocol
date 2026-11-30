@@ -30,6 +30,8 @@
 | Affluent | **Pending numeric calibration** |
 | Wealthy | **Pending numeric calibration** |
 
+**Figures:** `F18A-Lifestyle-and-Income-Calibration.md` gives Poverty $1,400, Modest $2,600, Comfortable $4,200, Affluent $7,500 and Wealthy $15,000 per month, with net-income bands. Approved by Jason 2026-11-30; playtest required.
+
 ## Scarcity and access (F18)
 | Market scarcity | Reference price guidance | Availability |
 |---|---|---|

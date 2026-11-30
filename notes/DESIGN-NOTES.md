@@ -1112,24 +1112,26 @@ Working list from the 2026-11-24 design review. Each item names the problem, whe
 AGENTS.md and FOUNDATION-SUMMARY.md say F04–F10 require joint design. The Sourcebook handoff index says F04–F10 reserved status is superseded and that combat/medical conversions, equipment tables and similar items are "manuscript/testing work, not new approval gates". Decide which applies. Recommended: the character system (1.1–2.9) is closed at working-default level; combat, injury, psychology, economy, equipment and survival numbers remain joint-design items. Then update AGENTS.md, FOUNDATION-SUMMARY.md and the handoff index to match.
 ### 1.2 Review of delegated defaults
 Sections 1.2–1.7 and 2.3–2.9 were adopted under delegated authority and are marked "not individually user-reviewed". Review at least 2.3 occupational budgets, 2.4 specializations and 2.8 advancement, and record approval or changes.
-### 1.3 Unconfirmed proposals [Partly resolved 2026-11-25]
+### 1.3 Unconfirmed proposals [Resolved 2026-11-25; stale text marked 2026-11-30]
 Confirm, revise or defer: the fifteen F02.02 canon principles ("retained for confirmation"); the twelve world-state indicators, 0–6 scale and twelve-step transition procedure (F02.05, F02.07); Session Zero / prequel / opening adventure distinction (F02.02).
-Resolved 2026-11-25: twelve indicators, 0–6 scale and transition procedure confirmed (see 8.1); Session Zero approved as a recommended, non-mandatory preparation procedure (CANON-AND-SESSION-ZERO.md Part 2). **Still unconfirmed:** the F02.02 canon principles, presented verbatim in CANON-AND-SESSION-ZERO.md Part 1 together with a discrepancy (the text says fifteen but lists thirteen).
-### 1.4 Superseded text still reading as current
+Resolved 2026-11-25: twelve indicators, 0–6 scale and transition procedure confirmed (see 8.1); Session Zero approved as a recommended, non-mandatory preparation procedure (CANON-AND-SESSION-ZERO.md Part 2). *Update 2026-11-30:* the F02.02 canon principles are approved. CANON-AND-SESSION-ZERO.md Part 1 (approved 2026-11-25) lists them as fifteen and resolves the fifteen-versus-thirteen discrepancy. Nothing remains unconfirmed under 1.3.
+### 1.4 Superseded text still reading as current [Resolved 2026-11-30: each item marked below]
 Mark inline as Superseded, or move to a history file: "Mechanics pending" (old D20 thresholds); F05 "half/fifth… candidates, not adopted"; F06 five attributes and 250-point budget; F04–F10 "Reserved joint design" header; the 60-occupation historical roster; Foundation review bullet saying rounding, attributes and thresholds remain open. Today only the precedence index at the end of the working notes resolves these.
+
+*Resolution 2026-11-30 (Block 2 cleanup):* "Mechanics pending" old D20 thresholds are superseded by 4.1 to 4.4 and R04 to R06; F05 half/fifth candidates are superseded by R06; the F06 five attributes and 250-point budget are superseded by seven attributes and 350 points (3.1, 3.4); the F04 to F10 "Reserved joint design" header is superseded by 1.1 (delegated authority, user final); the 60-occupation roster is superseded by the 352 reviewed occupation profiles (F08, OCCUPATION-INDEX.json); the foundation-review bullet on open rounding, attributes and thresholds is superseded by Sections 3 and 4. The F04 to F10 section is already headed historical, so no text was deleted.
 
 ## 2. Core resolution
 ### 2.1 Attribute checks [Approved working default — see R01–R06]
 No procedure for rolling an attribute directly (lifting, resisting poison, resisting deception). Decide the target (full attribute, half, or attribute plus difficulty) and when it is used instead of a skill.
 ### 2.2 Assistance, retries and extended tasks [Approved working default — see R01–R06]
 F05 lists assistance, retries, pushing and caps as pending; 1.4 and the resolution defaults do not cover them. Also needed: extended/project checks for F21 crafting and F22 construction, and combined-skill checks.
-### 2.3 Difficulty table gap
+### 2.3 Difficulty table gap [Resolved: −30 severe added, see R03]
 Modifiers are +30/+20/+10/0/−10/−20/−40. Decide whether a −30 step is intended.
-### 2.4 D20 circumstance frequency
+### 2.4 D20 circumstance frequency [Approved working default: see R04; GM guidance in F28B tone dial]
 The optional D20 produces a complication 35% of the time (major 15%). Write GM guidance on when to call for it, and decide whether it is rolled together with the D100.
-### 2.5 Psychological pressure die
+### 2.5 Psychological pressure die [Resolved: removed, see R05]
 F14 refers to a "D20 pressure concept distinct from circumstance roll". Define it or remove it.
-### 2.6 Probability appendix
+### 2.6 Probability appendix [Done: R06 and MANUAL-CHARTS source tables 3 and 4]
 G06 requires documented probability. Add tables for success categories by skill and difficulty, opposed outcomes and D20 results.
 
 ## 3. Attributes, skills and derived statistics — resolved working specification
@@ -1181,6 +1183,20 @@ Authoritative text is in each new file. All are Proposed; every new number is ma
 Needed items: F11A standard actions; F14A fear examples by intensity 5, 10, 20; F28A hero-resource decision (**approved by Jason 2026-11-30: Core has no hero resource; Resolve is an optional module**, its numbers still Proposed); F15A physical security and entry; F15B technology intrusion.
 Nice-to-have items: F07A personal prompts, age (none by default) and successor rule; F13A optional lingering injuries; F23A followers, allies and hirelings; F16A law and legal consequences; F12C minions, mobs and force clashes; F19A mounts and animal travel; F20A disease catalogue D-01 to D-12; F15C infiltration and heist; GM-11 random tables (with `notes/RANDOM-TABLES.json`); GM-12 rewards and treasure; GM-13 handouts and the Zero Day kit. The shared party resource is the Team Resolve variant in F28A.
 Canon kept: human only, stress fully recoverable, D100 skills and D20 initiative, point-based creation, competency-based advancement, bows +0 near and -20 far, stacked armor cap 3. Builds on 4.2A (F12A, F12B) without changing it. Tests: `tests/block1-needed-reference.test.mjs`, `tests/block1-nice-reference.test.mjs`.
+
+### 4.2C Block 2 rules additions: finish items from the benchmark (added 2026-11-30; rulings 1 to 6 approved by Jason 2026-11-30, the rest Proposed)
+**Approved 2026-11-30 (Jason, as drafted):** (1) survival counter: 7.3 for Advanced and Simulation, plus the Standard whole-day lookup (thresholds 2/3/5 days water, 4/7/21 food; 4 consecutive fully supplied days remove 1; flat 5 stamina per unmet category per day); (2) stacked armor cap 3 as canon; (3) workmanship thresholds ceil(0.35T) Superior, ceil(0.15T) Standard, Exceptional 6/11/16 at levels 3/4/5; (4) F18A lifestyle costs and income bands; (5) F19B travel numbers; (6) F28B lethality dial (boxes 4/3/2, +10 to stabilize at Forgiving). All remain playtest required.
+Authoritative text is in each new file; every new number is marked (P) and listed in that file's judgment-call register.
+- F09B example uses and sample difficulties for the 30 general skills (governing attributes STR 1, CON 2, DEX 6, INT 12, PER 5, PRE 4).
+- F19B travel speed and exertion calibration: foot speed 4 km/h, terrain and pace tables, 8-hour travel day, stamina cost per hour (closes the F19 and GM-08 calibration flag; F19A multiples now have a base).
+- F18A lifestyle and income calibration: Poverty $1,400, Modest $2,600, Comfortable $4,200, Affluent $7,500, Wealthy $15,000 per month; five net-income bands (closes the 7.2 and GM-10 calibration flag).
+- F28B tone and lethality dials: three dials, canon as the default column; deterioration boxes 4/3/2 are the only new number besides +10 to stabilize at Forgiving.
+- GM-14 first-session checklist and GM-15 resolution desk reference, six worked examples and an example of play (Phase 02 deliverables 1 and 2).
+- Sheets: `tools/sheets/generate.py` regenerates `docs/sheets/` for seven attributes, rolled D20 initiative, stacked armor cap 3 and conditions; PDFs need a print test.
+- Decision sheet `notes/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md`: survival counter (Standard whole-day lookup), stacked armor cap, workmanship thresholds, each with a recommendation.
+- Stale text marked superseded (1.3, 1.4, 2.3 to 2.6 above, MANUAL-CHARTS section 4 reference, Core outline status).
+- Reclassified, no work: the Equipment Compendium price research is closed by the estimation policy approved 2026-11-25 (EQUIPMENT-CATALOGUE.md). Pregenerated character approval and human playtest PT-08 are Jason's. Signal Lost and Dead Zone chapters are the era books' own work and stay outlines.
+Canon kept: human only, stress fully recoverable, D100 skills and D20 initiative, point-based creation, competency advancement, bows +0 near and -20 far, stacked armor cap 3, no hero resource in Core (optional Resolve). Tests: `tests/block2-calibration-reference.test.mjs`.
 
 ### 4.3 Health depletion, dying and healing
 HP is integer 0..Hmax; no negative HP. Individual post-protection loss 1 minor, 2–3 moderate, 4–6 severe, 7+ critical; severity is independent of current HP and may be escalated by fictional circumstances only with documented GM reason. Standard records HP plus most consequential unresolved condition; Advanced tracks individual injury IDs, severity, functional limitation, stability, care and recovery; Simulation adds care capacity and resource/time ledger. Minor condition has no automatic penalty; moderate -10 to directly affected tasks, severe -20, critical -30 or task infeasible when justified. Use highest applicable injury penalty once; do not also subtract same impairment through effective attribute adjustment. No arbitrary unrelated penalties.
@@ -1316,7 +1332,7 @@ Original problem statement: Currency scale, BP price list, SL mixed currency/bar
 
 **Travel, crafting, training and finances:** Prepare speed/rate references in advance; use checkboxes or progress marks during scenes; handle project labor, training time and monthly finance totals during downtime or between sessions. This is a usability constraint, not a blanket revision of approved progression or economic rules.
 
-### 7.3 Survival consumption [Original baseline approved 2026-11-25; simulation issue #5 correction drafted 2026-11-25 — pending owner confirmation and human playtest]
+### 7.3 Survival consumption [Original baseline approved 2026-11-25; correction approved by Jason 2026-11-30 for Advanced/Simulation, with a Standard whole-day lookup (see 4.2C and notes/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md); human playtest required]
 Adds a shortage counter on top of F20 and expresses every effect through the existing Section 4.3 condition penalties and 4.4 pressure events. No HP loss, no new dice, no mortality timetable.
 - *Demand (F20, unchanged).* 1 food and 1 water ration unit per character per day. The GM declares altered demand before the interval (for example heat or heavy exertion doubles water; cold without adequate shelter doubles food).
 - *Daily review (playtest correction to the original F20 interaction).* For each category, calculate the fraction of that day's declared demand supplied, from 0 to 1. An entirely unmet category costs 5 stamina; a partially met category costs 5 × missing fraction, rounded up to the next whole stamina point (half ration = 3). Record stamina lost to shortage separately as **unrecovered shortage loss**; ordinary sleep or rest cannot restore that portion while that category has a positive shortage counter. Other stamina recovery is permitted up to maximum stamina minus unrecovered shortage loss. When both shortage counters reach zero, the protected shortage loss becomes recoverable at ordinary rates; it is not immediately refunded. Do not charge this loss twice in the same daily review.
@@ -1332,6 +1348,7 @@ Adds a shortage counter on top of F20 and expresses every effect through the exi
 - *Recovery.* Conditions fall away as the counter drops below each threshold. Once both shortage counters reach zero, unrecovered shortage stamina loss can be restored by normal 4.3 recovery; HP and stress recover when their other prerequisites are met. Severe deprivation still prevents all sleep-based stamina recovery as specified above.
 - *Other supplies (replaces the four-slot prototype).* Ammunition in Standard mode is tracked as uses, with one use spent per encounter in which a ranged weapon is fired; Advanced counts individual loads. Medical supplies: one use per stabilization attempt or daily care assessment (4.3). Repair supplies: one use per repair project (B2).
 - *Shelter, sanitation and energy* stay as declared conditions and feasibility limits (F20), with exposure harm under F19 and 4.2 environmental harm.
+*Standard lookup (approved 2026-11-30):* count whole days a category went unsupplied (half a ration or more counts as supplied); every 4 consecutive fully supplied days remove 1 counted day; thresholds are the table above; flat 5 stamina per unmet category per day. Four days of full, missed, full, missed water read 2 (Deprived) in Standard against 1.75 in the Advanced counter.
 *Simulation check examples:* Zero water for two days gives water counter 2 (Deprived); half water for two days gives counter 1 (not yet Deprived); full water every other day for four days gives counter 1.75, continuing to accumulate over time rather than resetting. Two days without water followed by eight fully supplied days clear counter 2. Thresholds and the 0.25 recovery rate remain provisional for human playtesting.
 Original problem statement: The four-slot ration model is a prototype. Decide consumption rates, deprivation intervals and effects.
 ### 7.4 Crafting and construction math [Approved 2026-11-25 — user decision; provisional calibration, playtest required]
