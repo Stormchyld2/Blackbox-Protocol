@@ -47,7 +47,7 @@
 | High | +2 | Exceptional | +2 |
 | Extreme | +3 | Critical | +3 |
 
-**HP loss = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (approved 2026-11-30; playtest required):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury and stability.
+**HP loss = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (approved 2026-11-30; playtest required):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury from penetrating harm before the current-HP clamp, not merely the actual HP decrement.
 
 **Example:** D20 **12** gives base harm **3**; Moderate +1, Strong +1, armor 2 ⇒ **3 HP lost**. The previous D6 example is superseded. Profiles are abstract, not real-world weapon specifications.
 
@@ -113,6 +113,9 @@ These are descriptions, not ratings, encounter budgets or modifiers. Reassess wh
 **Judgment-call register (Block 3):** (P) qualitative danger labels and preparation questions only. Existing mechanics and NPC profiles unchanged; Core sample NPC decision L11 remains with Jason.
 
 **Acceptance:** `tests/block3-reference.test.mjs` checks the example. Not playtested; F36 must test whether the advice communicates danger without forcing combat.
+
+## Minor NPC and NPC Group quick reference (F12C)
+A designated Minor NPC leaves the fight on the first point of penetrating harm; this need not mean death. An NPC Group consists of 2–8 identical Minor NPCs, one initiative slot and one opposed attack check per distinct target per round. Successful strict wins produce 1/2/3/4 hits for Standard/Strong/Exceptional/Critical, capped by remaining group members and those able to reach the target (default four in open space). Each hit uses its own D20 harm; only the first receives the degree bonus. Armor applies per hit. Each penetrating hit against the group removes one Minor NPC; named leaders retain full records. Track current group size on the existing encounter record. No new mechanics.
 
 ## Optional force-clash desk reference (F12C)
 For fictional group conflicts beyond personal-scale scenes. Keep player characters at personal scale. A clash round spans roughly one to fifteen minutes as established by the GM.
