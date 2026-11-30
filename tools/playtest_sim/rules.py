@@ -42,9 +42,37 @@ def derived(a):
 
 # --- Section 4.2 harm ---
 DEGREE_BONUS = {STD: 0, STRONG: 1, EXC: 2, CRIT: 3}
-def harm(die, deg, armor, rng, environmental=False):
-    rolled = rng.randint(1, die) + (0 if environmental else DEGREE_BONUS[deg])
-    return max(0, rolled - armor)
+def harm(profile, deg, armor, rng, environmental=False):
+    """D20 quarter-band base, abstract harm profile 0–3, degree bonus, armor cap 3."""
+    if profile not in range(4): raise ValueError("invalid harm profile")
+    rolled = (rng.randint(1, 20) - 1) // 5 + 1 + profile
+    rolled += 0 if environmental else DEGREE_BONUS[deg]
+    return max(0, rolled - max(0, min(3, armor)))
+
+def deprivation_day(counters, streaks, protected, supplied, stamina_max, mode):
+    """One daily review; supplied fractions are relative to declared demand."""
+    import math
+    if mode not in ("Standard", "Advanced", "Simulation"): raise ValueError("invalid mode")
+    loss = 0
+    for i, fraction in enumerate(supplied):
+        if not 0 <= fraction <= 1: raise ValueError("invalid supplied fraction")
+        if mode == "Standard":
+            if fraction < .5:
+                counters[i] += 1
+                loss += 5
+            streaks[i] = streaks[i] + 1 if fraction == 1 else 0
+            if streaks[i] == 4:
+                counters[i] = max(0, counters[i] - 1)
+                streaks[i] = 0
+        else:
+            missing = 1 - fraction
+            counters[i] = max(0, counters[i] + missing if missing else counters[i] - .25)
+            loss += math.ceil(5 * missing)
+    protected = min(stamina_max, protected + loss)
+    w, f = counters
+    condition = ("CRITICAL" if w >= 5 or f >= 21 else "severe" if w >= 3 or f >= 7
+                 else "deprived" if w >= 2 or f >= 4 else "ok")
+    return protected, condition, loss
 
 def severity(loss):
     if loss <= 0: return None
@@ -56,7 +84,7 @@ def severity(loss):
 # --- Section 4.4 stress ---
 def stress_bands(P):
     import math
-    return dict(strained=max(1, math.ceil(P / 2)), pressured=max(1, P), overwhelmed=min(100, P + 25))
+    return dict(strained=max(1, math.ceil(P / 2)), pressured=max(1, P), overwhelmed=max(1, min(100, P + 25)))
 
 def stress_band(stress, P):
     b = stress_bands(P)
