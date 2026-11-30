@@ -113,3 +113,39 @@ These are descriptions, not ratings, encounter budgets or modifiers. Reassess wh
 **Judgment-call register (Block 3):** (P) qualitative danger labels and preparation questions only. Existing mechanics and NPC profiles unchanged; Core sample NPC decision L11 remains with Jason.
 
 **Acceptance:** `tests/block3-reference.test.mjs` checks the example. Not playtested; F36 must test whether the advice communicates danger without forcing combat.
+
+## Optional force-clash desk reference (F12C)
+For fictional group conflicts beyond personal-scale scenes. Keep player characters at personal scale. A clash round spans roughly one to fifteen minutes as established by the GM.
+
+| Rating | Approximate people |
+|---:|---:|
+| 1 | 4–8 |
+| 2 | 9–20 |
+| 3 | 21–50 |
+| 4 | 51–120 |
+| 5 | 121+ |
+
+| Existing F12C modifier | Value |
+|---|---|
+| Rating difference | +10 per step for larger force; rating adjustment capped at ±30 |
+| Ground | ±10 or ±20 |
+| Supply and morale | +10 fresh/well supplied; −10 short/exhausted |
+| Surprise | +10 first round only |
+| Player scene contribution | Up to ±10 total on next check |
+
+Each leader makes an opposed Leadership D100 check (Resource Management for a logistics-driven clash). Use R03 distinct modifiers and normal category-then-margin comparison; ties and both-fail leave the situation unchanged. Do not double-count circumstances.
+
+| Winning degree | Losing force outcome |
+|---|---|
+| Standard | −1 rating if margin is at least 20; otherwise position shifts |
+| Strong | −1 rating |
+| Exceptional | −1 rating and withdraw or surrender |
+| Critical | −2 ratings |
+
+Rating cannot fall below zero. Zero means routed or destroyed in the fiction, not automatic death of every participant; regrouping follows F24 where appropriate. Resolve PC harm only through their personal scenes. Strategic expansion is reserved for the later supplement.
+
+**Worked example — fictional settlement dispute:** Two equal rating-2 forces have Leadership targets of 60 and 50, with no situational modifiers. The first leader rolls 25 (strong success); the second rolls 40 (standard success). Strong beats standard, so the second force falls from rating 2 to rating 1. The GM narrates reduced effective cohesion and people leaving the confrontation, not a fixed casualty count. The PCs continue their own scene; a successful contribution can affect the next clash check within the existing F12C limit. The GM reassesses whether the conflict continues.
+
+**Table record:** Round ___ | Force A rating ___ | Force B rating ___ | Effective targets ___ / ___ | Rolls ___ / ___ | Outcome ___ | PC scene consequence ___ | Continue? ___
+
+**Verification:** Source-derived reference only; no new numerical mechanics. Playtest rating loss, withdrawal and meaningful PC participation. F12C is the rule owner.
