@@ -1,0 +1,58 @@
+name: Printable sheet validation
+on:
+  push:
+    paths:
+      - 'tools/sheets/**'
+      - 'docs/sheets/**'
+      - '.github/workflows/printable-sheet-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regenerate sheets and run regression suite
+        run: |
+          python tools/sheets/generate.py docs/sheets
+          node --test tests/*.test.mjs
+      - name: Render and validate US Letter PDFs
+        run: |
+          python -m pip install playwright pypdf
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          from pypdf import PdfReader
+          root = Path('docs/sheets').resolve()
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for stem, expected in [('character-sheet', 3), ('trackers', 5)]:
+                  page = browser.new_page()
+                  page.goto((root / (stem + '.html')).as_uri())
+                  page.emulate_media(media='print')
+                  page.evaluate('document.fonts.ready')
+                  assert page.locator('.page').count() == expected
+                  page.pdf(path=str(root / (stem + '.pdf')), format='Letter', print_background=True, prefer_css_page_size=True)
+                  reader = PdfReader(root / (stem + '.pdf'))
+                  assert len(reader.pages) == expected, (stem, len(reader.pages))
+                  for sheet in reader.pages:
+                      assert abs(float(sheet.mediabox.width) - 612) < 1
+                      assert abs(float(sheet.mediabox.height) - 792) < 1
+                  page.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-printable-sheets
+          path: |
+            docs/sheets/*.html
+            docs/sheets/*.pdf
