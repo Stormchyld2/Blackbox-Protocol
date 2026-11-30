@@ -65,3 +65,18 @@ Next event/review: ______
 For a helper record use the NPC card plus type, scope, compensation, duration, standing and termination terms. F23A owns direction and compensation; do not create a separate loyalty track. F22 owns capacity; F18 owns transactions. For a simple residence or contact, a single line of notes is enough.
 
 **Publication check:** These are reusable source templates, not final print layouts. No new rules or mandatory records.
+
+## Faction extension to the organization record (F23)
+For an active faction add objectives, territory, membership/asset references, and relevant relationships only. Record standing toward a named audience using GM-07; preserve GM-only knowledge. For an optional progress clock declare the target and prerequisites before work begins; record evidenced milestones, cap progress at target, and verify prerequisites before completion. Do not create a global faction score or duplicate assets.
+
+Audience/scope ____ | Standing ____ | Source/event/date ____ | Visibility ____ | Objective ____ | Clock progress/target ____ | Prerequisites ____ | Next action/review ____.
+
+## Shared campaign event ledger (F24)
+Use one ledger for faction actions, legal follow-ups, outbreaks, property events and other scheduled consequences. Record only relevant events. Advance the campaign clock to the next meaningful due event; verify prerequisites, resolve uncertainty under existing rules, apply effects once, disclose only observable consequences, then continue. Review conflicting same-time events together. Explicitly reschedule or abandon blocked events; do not silently complete them. Link to authoritative inventory, faction or settlement records instead of copying balances.
+
+| Event ID / cause | Due campaign time | Prerequisites / owner | Outcome / before-after reference | Visibility | Status / next review |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+
+Example: A road repair event restores access; a linked market reopening remains blocked until stock and access prerequisites both hold. Record the road event once and reschedule the market review explicitly. No separate world clock or automatic era transition.
