@@ -7,7 +7,7 @@
 | OW-1 | Everyday life | GM/player support drafts completed; human/print verification pending |
 | OW-2 | Business and commerce | GM/player support drafts completed; optional demand question and human/print verification pending |
 | OW-3 | Exploration and adventure | GM/player support drafts completed; travel rounding clarification and human/print verification pending |
-| OW-4 | Society and organizations | Pending |
+| OW-4 | Society and organizations | GM/player support drafts completed; source consistency and human/print verification pending |
 | OW-5 | Survival and reconstruction | Pending |
 
 Classifications: existing procedure; guidance needed; possible mechanic gap requiring owner review; unverified. Scope approval of working procedures does not certify actual playability.
@@ -87,3 +87,24 @@ F19B says duration is distance/speed rounded up; F19 specifies integer seconds, 
 
 ### Support delivery
 GM-17 expansion committed bcf915f04d8095a860e11b88ac92b7ed10380a4e. Player Handbook outline insert committed 790e4372b50bc8bbbaf41cf13ef049ed31b35fbd. Existing aids reused; no separate exploration tracker. No manuscript edits, new mechanics, human playtest or print certification. OW-4 next.
+
+## OW-4 — society and organizations
+Directly reviewed F16, F16A, F23, F24 and GM-07; F23A, F10A, F22A and GM-17 reviewed in previous blocks.
+| Activity | Existing authority | Disposition |
+|---|---|---|
+| Civic participation and governance | F16/F22/F23 | Existing consent, authority and decision procedures; GM example added |
+| Join, found, lead or leave organizations | F16/F23/F18 | Existing records; example of voluntary association and shared assets |
+| Political negotiation and institutional decisions | F16/F19D/F23 | Existing checks and established fictional decision process; no election or political influence minigame needed for ordinary play |
+| Reputation and relationships | F16/F23 | Scoped standing, one change per evidenced event; GM-07 and worked example |
+| Independent faction projects and events | F23/F24/F11 | Existing optional clocks and event ledger; check actual prerequisites and preserve player agency |
+| Succession, split, merger and dissolution | F23/F17/F18 | Existing asset provenance and agreements; no automatic debt cancellation |
+| Law, accusations, disputes and advocacy | F16A/F15/F18/F23 | Existing working ladder; GM-07 and new guidance, preserve playtest status |
+| Community service and volunteering | F22/F23/F10A | Existing capacity and goal rules; no automatic reward |
+
+Desk walkthrough: an association receives permission, willing volunteers, agreed supplies and a scheduled council review; actual consent is distinct from the outcome of a social check. A verified significant event changes scoped standing +2 to +4 once. An unrelated audience remains unchanged. A completed clock without access cannot deliver service. No confirmed new mechanic required for these activities. More granular political simulation remains a potential future specialty, not necessary for ordinary open-world play and not adopted.
+
+### Source consistency flags
+F16A says move one step at a time, but permits skipped steps during Signal Lost; its general statement and era exception should be clarified in publication, not replaced with a new escalation rule. Its heading remains Proposed despite prior owner review of the abstract legal ladder; reconcile status against decision register before release. F23's tiered 4/6/8/12 clock guidance and earlier arbitrary positive-integer clock description require a current-authority check against Design Notes before printing a universal table. F16A's hearing clock is 4/6/8; do not silently substitute 12. No mechanics changed.
+
+### Support delivery
+GM-17 civic/organizational procedures and examples committed 4e907fb0604066f261f7b8749ea8e9aa8a4c6179; matching player-facing outline insert committed 5fb99ad4292bc1436f6c041d23845cd800259097. Reuse existing social cards, organization/faction records and event ledger. No new mandatory tracks or manuscripts edited. Human F36 and print verification remain open. Next OW-5.
