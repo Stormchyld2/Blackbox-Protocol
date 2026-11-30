@@ -18,6 +18,8 @@ Actions, combat, harm, injuries and psychology.
 
 - [F11-Time-and-Action-Economy.md](rules/core-rules/F11-Time-and-Action-Economy.md) — time and action economy.
 - [F12-Combat.md](rules/core-rules/F12-Combat.md) — combat.
+- [F12A-Weapons-Ranges-and-Armor.md](rules/core-rules/F12A-Weapons-Ranges-and-Armor.md) — weapon, range and armor numbers (proposed).
+- [F12B-Conditions-Area-Effects-and-Vehicles.md](rules/core-rules/F12B-Conditions-Area-Effects-and-Vehicles.md) — conditions, area effects and vehicle combat (proposed).
 - [F13-Damage-Injuries-and-Recovery.md](rules/core-rules/F13-Damage-Injuries-and-Recovery.md) — damage injuries and recovery.
 - [F14-Psychological-Mechanics.md](rules/core-rules/F14-Psychological-Mechanics.md) — psychological mechanics.
 

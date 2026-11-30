@@ -11,3 +11,6 @@ Standard counts relevant items/uses; Advanced mass, compatibility and maintenanc
 
 ## Approved calibration (2026-11-25)
 User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md, Outstanding work 7.1. That section is authoritative where it fills values this file left to calibration.
+
+## Combat statistics (proposed)
+Per-entry combat numbers (harm profile, range-band modifiers, capacity, reload and rapid-fire tags, armor ratings and coverage) are owned by F12A; vehicle Hull values by F12B. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.

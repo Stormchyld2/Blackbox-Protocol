@@ -303,6 +303,8 @@ Required skill (typical): Resource Management. Default availability C/C/C.
 | FW-023 | Rook SAW | 5.56mm squad automatic support weapon | Belt-fed; 100-load box | 17 lb | $6,000–$12,000 restricted |
 | FW-024 | Rook GPMG | 7.62mm general-purpose machine gun | Belt-fed; 100-load box | 24 lb | $9,000–$18,000 restricted |
 
+**Combat numbers (Proposed, 2026-11-30):** harm profile, range-band modifiers, reload cost and rapid-fire tags for FW-001 to FW-024 are now in `docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md` (machine-readable copy `notes/FIREARM-COMBAT-STATS.json`). They are proposed and need owner review and playtesting; price, mass and availability remain the values in this table.
+
 **Scope checks:** five handguns, seven rifles/carbines, four shotguns, three SMG/PDWs, three specialized arms, two support weapons = 24. The 20-round included magazine on FW-006 is an explicit owner requirement. A 16-gauge model is included despite its narrower modern market; availability can reflect that. These entries are fictional game models; no firearm performance, harm dice, range modifiers, rapid-fire tags, magazine interchangeability, or reload timing is approved by this roster alone. Automatic support arms and SMGs are not ordinary civilian store inventory; access and legal restrictions are setting/GM-controlled. Prices and masses need balancing against the approved economy and ammunition entries. Bow and crossbow six-packs and reusable projectile durability remain to be reconciled with equipment wear rules.
 
 
