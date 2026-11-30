@@ -15,7 +15,7 @@ const files={
  GM12:'docs/gm-support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md',
  GM13:'docs/gm-support/GM-13-HANDOUTS-AND-PROPS.md',
  GM11:'docs/gm-support/GM-11-RANDOM-TABLES-AND-GENERATORS.md'};
-const T={};for(const [k,p] of Object.entries(files)){T[k]=rd(p);ok(/Proposed/.test(T[k]),k+' Proposed');ok(/Judgment-call register/i.test(T[k])||k==='GM11',k+' register');}
+const T={};for(const [k,p] of Object.entries(files)){T[k]=rd(p);ok(k==='F12C'?/owner-approved/.test(T[k]):/Proposed/.test(T[k]),k+(k==='F12C'?' approved':' Proposed'));ok(/Judgment-call register/i.test(T[k])||k==='GM11',k+' register');}
 // F07A: standing carry-over half absolute value toward zero
 const carry=s=>Math.sign(s)*Math.floor(Math.abs(s)/2);
 eq(carry(5),2);eq(carry(-7),-3);eq(carry(1),0);eq(carry(-10),-5);eq(carry(0),0);
