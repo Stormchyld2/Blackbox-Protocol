@@ -21,7 +21,7 @@ Files:
 | Skills and default governing attributes | DESIGN-NOTES 1.3; MANUAL-CHARTS Source table 1 |
 | Occupational and personal points, ceilings, advancement marks | Sections 2.3, 5.6, 5.8 |
 | Competency bonus by level | CCDD-20 |
-| CDR, personal budget, training slots | CCDD-12, CCDD-19, Section 5.4–5.5 |
+| CDR, personal budget, training slots | CCDD-12 and Section 5.4–5.5; retired global CCDD-19 eligibility gate must not be used |
 | Languages | Section 3.3 |
 | Adaptation deficits and milestones | Sections 5.1–5.3 |
 | Equipment fields, condition, harm, armor | Section 7.1, Section 4.2, F17 |
@@ -34,7 +34,17 @@ Files:
 | Project ledger fields and states | Section 5.7 |
 | Extended task progress, crafting and construction | R02, Section 7.4 |
 
-## Not included (not defined in the repo)
-- Rules for grappling, chases, reloading, rapid fire, falling and poison (see the readiness audit).
-- Travel speeds (F19 has no approved defaults), so there is no travel tracker.
-- Final art, logos and family emblems (F29).
+## Related GM references and publication limits
+- Grappling, chases, reloading and rapid fire are covered by F12/F12A/F12B; falls and poison by F13. Use the GM references rather than duplicate every procedure on the character sheet.
+- Travel speeds and exertion are approved in F19B (playtest required); the route worksheet is in GM-08.
+- Final art, logos and family emblems (F29) remain separate from mechanical validation.
+
+## Stage 3 initial source audit (2026-11-30)
+The generator and both HTML outputs have been inspected. Correct the following in the generator before regenerating HTML and PDF:
+- Replace the unsupported +1D4 advancement notation with the F10 D20 quarter-band improvement (1–4).
+- Reconcile carrying reference and recorded equipment mass to pounds/ounces per F17; retain the original kg formula only as a conversion reference.
+- Replace the obsolete pending Standard deprivation ruling on the survival tracker with the approved whole-day lookup; distinguish it from Advanced fractional accounting and record protected shortage stamina.
+- Apply F14 minimum-one stress thresholds and the highest applicable band, and clarify rest eligibility.
+- Verify the encounter tracker against the approved lethality variants, and review the project tracker for separation of labor-based crafting from R02 progress.
+- Keep final PDF generation, layout/overflow verification and paper testing open. The current generated sheets have not yet been corrected by this audit.
+
