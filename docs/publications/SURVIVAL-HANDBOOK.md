@@ -28,3 +28,10 @@ See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes 
 - Animals and livestock: reproduce AN-01–AN-12 as provisional fictional profiles, indexed by behavior and use. Horses alone support riding; F19A owns mounted, draft and pack travel. Other animals retain existing roles. No new wildlife.
 - Cross-reference F13 exposure, F12B conditions, F20 consumption, F19B exertion and F14 pressure; do not repeat their arithmetic as competing rules. Keep research data separate from fictional game statistics.
 - F36: test whether players can identify hazards and make meaningful choices, and whether catalogue lookup remains quick.
+
+## Block 4 catalogue completion (Proposed)
+### Horse travel, draft and pack transport
+F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot speed and exertion. Horses are the only supported mounts (owner-approved); cattle remain draft animals and dogs/goats/sheep retain non-mounted roles. Organize entries by riding, pack, draft and herd travel, with a route record and cross-reference to F17 load and F20 supplies. Preserve F19A's existing proposed values; no new species or travel calibration.
+
+### Disease and illness
+Use F20A's existing D-01–D-12 entries. Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. F20A's proposed Sleepless restriction remains flagged for owner review; do not publish it as an approved exception to F14. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.

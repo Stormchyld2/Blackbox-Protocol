@@ -1,6 +1,6 @@
 # GM-12 — Rewards and Treasure Guidance
 
-**Status: Proposed GM guidance.** Companion to F10 (advancement), F17 (equipment), F18 (economics), F22, F23, F24 and F26, and to GM-10 (finances). Numbers are provisional because GM-10's lifestyle tiers are still pending calibration; amounts are therefore given as **percentages of the standard starting funds ($2,500, GM-10)** so they follow whatever calibration is adopted. **Marking.** *(P)* marks a new number or judgment call; the register at the end lists them.
+**Status: Proposed GM guidance.** Companion to F10 (advancement), F17 (equipment), F18 (economics), F22, F23, F24 and F26, and to GM-10 (finances). Amounts are Proposed and use the approved F18A Modest monthly lifestyle cost ($2,600) as the reference, rather than starting funds. Existing ratios are retained; this is flexible fictional compensation guidance. **Marking.** *(P)* marks a new number or judgment call; the register at the end lists them.
 
 ## 1. Principles
 
@@ -26,15 +26,15 @@
 
 ## 3. Sizes *(P)*
 
-Funds per character for a job, as a share of $2,500. The fee also scales with risk, time and the client's means; use this as a range, not a price list.
+Funds per character for a job, as a share of the F18A $2,600 Modest monthly lifestyle reference (P). The fee also scales with risk, time and the client's means; use this as a range, not a price list.
 
-| Size | Share | At $2,500 | Typical fit |
+| Size | Share | At $2,600 (P) | Typical fit |
 |---|---:|---:|---|
-| **Token** | 2% | $50 | A favor, a delivery, a small errand |
-| **Minor** | 5% | $125 | A day's honest work, a modest risk |
-| **Moderate** | 20% | $500 | A session-long job with real risk |
-| **Major** | 60% | $1,500 | A multi-session job, serious danger or high skill |
-| **Exceptional** | 150% | $3,750 | A campaign-changing job, a rare opportunity |
+| **Token** | 2% | $52 | A favor, a delivery, a small errand |
+| **Minor** | 5% | $130 | A day's honest work, a modest risk |
+| **Moderate** | 20% | $520 | A session-long job with real risk |
+| **Major** | 60% | $1,560 | A multi-session job, serious danger or high skill |
+| **Exceptional** | 150% | $3,900 | A campaign-changing job, a rare opportunity |
 
 **Goods.** Convert by value at the setting's scarcity (GM-10: ×1, ×2 to 5, ×5 to 20). A moderate fee in a scarce setting is a few days of supplies for the group, not a bag of cash.
 
@@ -69,11 +69,13 @@ For loose finds (RT-08 in GM-11), the GM picks the item from the catalogues, not
 
 ## 7. Judgment-call register
 
-1. Reward sizes as percentages of starting funds (2%, 5%, 20%, 60%, 150%), because lifestyle calibration is pending.
+1. (P) Rebase the existing percentages (2%, 5%, 20%, 60%, 150%) on F18A's approved Modest monthly cost of $2,600: $52, $130, $520, $1,560, $3,900. Preserve ratios; these are per-character examples, not guaranteed rates.
 2. Standing as a reward: ±1 or ±2 for ordinary jobs; ±3 for major.
 3. Learning opportunities as rewards, never as free progress.
 4. One notable item per major job.
 
 ## 8. Acceptance
 
-`tests/block1-nice-reference.test.mjs` checks the percentage-to-dollar table against the $2,500 baseline. Not playtested; F36 must test whether the sizes feel right against GM-10 once calibrated.
+`tests/block1-nice-reference.test.mjs` checks the percentage-to-dollar table against the revised $2,600 baseline; the source expectation is migrated in Block 4, not disabled. tests/block4-reference.test.mjs checks the same reference against F18A. Not playtested; F36 must test whether the sizes feel right against F18A's approved lifestyle ladder.
+
+**Calibration note (P):** a Moderate fee of $520 is one fifth of a Modest month. A four-character party receiving that fee each costs the client $2,080; the GM checks the client's means and may instead negotiate a smaller total or noncash benefit. No mandatory payment, automatic wealth increase or change to F18A.

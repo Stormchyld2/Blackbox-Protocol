@@ -25,7 +25,7 @@ Actions, combat, harm, injuries and psychology.
 - [F12A-Weapons-Ranges-and-Armor.md](rules/core-rules/F12A-Weapons-Ranges-and-Armor.md) — weapon, range and armor numbers (approved, playtest required).
 - [F11A-Standard-Actions.md](rules/core-rules/F11A-Standard-Actions.md) — the standard actions list: aim, help, hide, take cover, use item (proposed).
 - [F12B-Conditions-Area-Effects-and-Vehicles.md](rules/core-rules/F12B-Conditions-Area-Effects-and-Vehicles.md) — conditions, area effects and vehicle combat (approved, playtest required).
-- [F12C-Minions-Mobs-and-Group-Conflict.md](rules/core-rules/F12C-Minions-Mobs-and-Group-Conflict.md) — minions, mobs and group conflict (proposed, optional).
+- [F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md](rules/core-rules/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md) — Minor NPCs, NPC Groups and optional force clashes..
 - [F13A-Lingering-Injuries.md](rules/core-rules/F13A-Lingering-Injuries.md) — lingering injuries addendum (proposed, optional).
 - [F14A-Fear-and-Pressure-Examples.md](rules/core-rules/F14A-Fear-and-Pressure-Examples.md) — fear and pressure examples by intensity (proposed).
 - [F13-Damage-Injuries-and-Recovery.md](rules/core-rules/F13-Damage-Injuries-and-Recovery.md) — damage injuries and recovery.
@@ -108,3 +108,6 @@ Historical validation and balance reports; not independent game rules.
 - [GM-16 Session Zero](gm-support/GM-16-SESSION-ZERO.md) — procedure and worksheet layout source.
 - [Zero Day](manuscripts/zero-day/DEAD-AIR.md) — proposed GM manuscript; [handouts](manuscripts/zero-day/HANDOUT-PAGES.md).
 - [Block 3 completion review](../notes/BLOCK3-COMPLETION-REVIEW.md).
+
+- [Block 4 completion and decisions](../notes/BLOCK4-COMPLETION-REVIEW.md).
+- [Future strategic-play supplement concept](../notes/STRATEGIC-PLAY-SUPPLEMENT-PROPOSAL.md) — approved for later planning, outside the initial twelve books.

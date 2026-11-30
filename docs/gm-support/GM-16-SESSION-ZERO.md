@@ -48,3 +48,6 @@ Open questions / revisit: __________
 ## Acceptance
 
 `tests/block3-reference.test.mjs` checks all approved worksheet questions are reproduced verbatim. Not playtested; F36 must test ease of use and consent-sensitive facilitation. Physical print test remains with Jason.
+
+## Continuity reference (Block 4)
+When discussing the existing Character continuity question, consult F07A's proposed retirement, death and successor options and F28B's approved lethality dial. Record the selected options in the existing campaign agreement. No new question, compulsory variant or rule is added.

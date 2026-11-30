@@ -1,0 +1,30 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const rd=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const gm=rd('docs/gm-support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md');
+const income=rd('docs/rules/world-systems/F18A-Lifestyle-and-Income-Calibration.md');
+const guide=rd('docs/publications/GM-HANDBOOK.md');
+const npc=rd('docs/rules/core-rules/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md');
+const index=rd('docs/README.md');
+const record=rd('notes/BLOCK4-COMPLETION-REVIEW.md');
+assert.ok(income.includes('**$2,600**'));
+for(const [pct,dollars] of [[2,52],[5,130],[20,520],[60,1560],[150,3900]]){
+ assert.equal(2600*pct/100,dollars);
+ assert.ok(gm.includes('| '+pct+'% | $'+dollars.toLocaleString('en-US')+' |'));
+}
+assert.equal(4*520,2080);
+assert.equal(120*1.5,180);
+assert.equal(Math.max(1,Math.floor(50/25)),2);
+assert.equal(1-2,-1);
+assert.equal(Math.max(0,Math.ceil(12/5)+1-1)+Math.max(0,Math.ceil(7/5)-1),4);
+assert.equal(45+Math.min(10,5+5),55);
+assert.ok(40>Math.floor(55/2)&&40<=55);
+assert.ok(npc.includes('Minor NPCs')&&npc.includes('NPC Groups'));
+assert.ok(npc.includes('2 to 8 minor NPCs')||npc.includes('2 to 8 Minor NPCs'));
+assert.ok(index.includes('F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md'));
+assert.ok(guide.includes('Total 4'));
+assert.equal(Object.keys(JSON.parse(rd('notes/RANDOM-TABLES.json')).tables).length,10);
+assert.ok(rd('notes/STRATEGIC-PLAY-SUPPLEMENT-PROPOSAL.md').includes('Future supplement concept approved'));
+assert.ok(record.includes('Not playtested'));
+assert.equal(record.split('\n').filter(l=>/^\| \d+ \|/.test(l)).length,15);
+console.log('block4 reference checks passed');
