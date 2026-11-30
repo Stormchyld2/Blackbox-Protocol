@@ -37,15 +37,15 @@ def one_hit_loss(die, armor, att):
     return {k: v / N for k, v in sorted(out.items())}
 
 print("\n## Single successful hit: HP loss and injury severity (attack target 50)\n")
-print("| Harm die | Armor | Mean loss | P(no loss) | P(severe+) | P(critical) | P(drops HP 8) | P(drops HP 12) |")
+print("| Harm profile | Armor | Mean loss | P(no loss) | P(severe+) | P(critical) | P(drops HP 8) | P(drops HP 12) |")
 print("|---|---:|---:|---:|---:|---:|---:|---:|")
-for die in [4, 6, 8, 10]:
+for die in range(4):
     for armor in [0, 1, 2, 3]:
         dist = one_hit_loss(die, armor, 50)
         mean = sum(k * v for k, v in dist.items())
         p0 = dist.get(0, 0); sev = sum(v for k, v in dist.items() if k >= 4); crit = sum(v for k, v in dist.items() if k >= 7)
         d8 = sum(v for k, v in dist.items() if k >= 8); d12 = sum(v for k, v in dist.items() if k >= 12)
-        print(f"| D{die} | {armor} | {mean:.2f} | {100*p0:.0f}% | {100*sev:.0f}% | {100*crit:.0f}% | {100*d8:.1f}% | {100*d12:.1f}% |")
+        print(f"| D20 profile {die} | {armor} | {mean:.2f} | {100*p0:.0f}% | {100*sev:.0f}% | {100*crit:.0f}% | {100*d8:.1f}% | {100*d12:.1f}% |")
 
 def duel(a, b, medic_a=None, max_rounds=60):
     """a,b dicts: att, dex, hp, die, armor, defend(bool). Simultaneous-ish: higher init first.
@@ -62,12 +62,9 @@ def duel(a, b, medic_a=None, max_rounds=60):
             if down[o]: continue
             att, dfn = side[s], side[o]
             if dfn["defend"]:
-                res = opposed(att["att"], dfn["dex"], rng)
-                if res != "A": continue
-                # degree of the attacker's roll is needed for harm; re-roll conditional degree approx:
-                while True:
-                    d, _ = check(att["att"], rng)
-                    if d >= STD: break
+                d, ar = check(att["att"], rng)
+                dd, dr = check(dfn["dex"], rng)
+                if d < STD or (d, clamp(att["att"])-ar) <= (dd, clamp(dfn["dex"])-dr): continue
             else:
                 d, _ = check(att["att"], rng)
                 if d < STD: continue
@@ -104,14 +101,14 @@ print("\n## Duels (first to 0 HP), 40k runs each\n")
 print("| Matchup | A wins % | Median rounds | Loser unstable (dying) % |")
 print("|---|---:|---:|---:|")
 scen = [
- ("Pregen Tomas (Firearms 30, handgun D8, HP10, DEX60) vs competent raider (CC 35, D6 club, HP11, armor 1, DEX55); both defend", 
-  dict(att=30, dex=60, hp=10, die=8, armor=0, defend=True, init=55), dict(att=35, dex=55, hp=11, die=6, armor=1, defend=True, init=52)),
+ ("Pregen Tomas (Firearms 30, handgun High, HP10, DEX60) vs competent raider (CC 35, Moderate club, HP11, armor 1, DEX55); both defend", 
+  dict(att=30, dex=60, hp=10, die=2, armor=0, defend=True, init=55), dict(att=35, dex=55, hp=11, die=1, armor=1, defend=True, init=52)),
  ("Same, nobody defends",
-  dict(att=30, dex=60, hp=10, die=8, armor=0, defend=False, init=55), dict(att=35, dex=55, hp=11, die=6, armor=1, defend=False, init=52)),
- ("Expert vs expert: target 70, D8, HP10, DEX 50, both defend",
-  dict(att=70, dex=50, hp=10, die=8, armor=0, defend=True, init=52), dict(att=70, dex=50, hp=10, die=8, armor=0, defend=True, init=50)),
- ("Elena unarmed (CC 25, D4, HP12, DEX50) vs novice raider (CC 15 listed, D6, HP11, armor 1)",
-  dict(att=25, dex=50, hp=12, die=4, armor=0, defend=True, init=50), dict(att=15, dex=55, hp=11, die=6, armor=1, defend=True, init=52)),
+  dict(att=30, dex=60, hp=10, die=2, armor=0, defend=False, init=55), dict(att=35, dex=55, hp=11, die=1, armor=1, defend=False, init=52)),
+ ("Expert vs expert: target 70, High, HP10, DEX 50, both defend",
+  dict(att=70, dex=50, hp=10, die=2, armor=0, defend=True, init=52), dict(att=70, dex=50, hp=10, die=2, armor=0, defend=True, init=50)),
+ ("Elena unarmed (CC 25, Low, HP12, DEX50) vs novice raider (CC 15 listed, Moderate, HP11, armor 1)",
+  dict(att=25, dex=50, hp=12, die=0, armor=0, defend=True, init=50), dict(att=15, dex=55, hp=11, die=1, armor=1, defend=True, init=52)),
 ]
 for name, a, b in scen:
     wins = 0; rounds = []; unst = 0; n = 20000
@@ -135,7 +132,7 @@ for mt in [None, 22, 32, 57, 67, 72]:
     print(f"| {mt if mt else 'none'} | " + " | ".join(row) + " |")
 
 print("\n## Nonlethal strain vs Stamina (4.2): successful hits needed to exhaust\n")
-for die in [4, 6]:
+for die in [0, 1]:
     for S in [47, 50, 57]:
         hits = []
         for _ in range(N):
@@ -146,4 +143,4 @@ for die in [4, 6]:
                 s -= harm(die, d, 0, rng); h += 1
             hits.append(h)
         hits.sort()
-        print(f"- D{die} strain vs Stamina {S}: median {hits[N//2]} successful hits (~{hits[N//2]*2} rounds at a 50% hit rate); compare HP 8-12 lethal")
+        print(f"- D20 profile {die} strain vs Stamina {S}: median {hits[N//2]} successful hits (~{hits[N//2]*2} rounds at a 50% hit rate); compare HP 8-12 lethal")
