@@ -101,3 +101,16 @@ Organizations can act independently of your character. Their projects depend on 
 If a dispute or accusation arises, the GM establishes the fictional authority, evidence and applicable response using F16A. You may explain, challenge evidence, seek assistance, negotiate or accept the consequence where feasible. Suspicion is not guilt, and consequences do not automatically escalate. Actual institutions and local circumstances determine how the process works in each era. Agree on boundaries for sensitive scenes.
 
 Use existing character, agreement, property and campaign records. There is no mandatory political alignment, universal influence pool, extra advancement award or compulsory faction conflict. GM-07 and GM-17 provide adjudication and records; no new mechanics or release acceptance.
+
+## Open-world player guidance — survival and reconstruction (OW-5)
+Draft Player Handbook insert; separate manuscript untouched. F17, F20, F21 and F22 govern these activities.
+
+You may choose to maintain a household, farm, workshop or settlement, whether or not the world is in crisis. Establish what you want to produce or sustain, who has access and authority, and what supplies, skills, tools, labor and time are available. Ordinary feasible tasks can be summarized; uncertain consequential work uses the existing rules.
+
+Track food and water using the current GM-09 ration and deprivation reference when relevant. These are abstract game units. Four characters using the baseline demand consume four units of each per day. Twelve units of each cover three fully supplied days; an expected delivery does not count until it arrives. Record actual allocations and avoid charging the same supplies for both travel and daily consumption.
+
+For farming, animal care, preservation and gathering, agree on actual resources, season, time and expected output with the GM. A successful check cannot create absent resources or an early harvest. For crafting and repairs, meet the required competency, tools, materials and labor. Qualified routine crafting may accept Standard quality without rolling; uncertain work uses the approved single D100 roll-under procedure in F21. A repair restores an existing item, not a duplicate. Use actual output and agreed sales rather than guaranteed profit.
+
+You can help restore services, construct buildings or operate a community facility. Construction alone does not supply staff or operating inputs. A clinic with installed capacity 10, staff capacity 6 and supply capacity 4 can serve at most 4 units when demand is sufficient. Choose whether to seek supplies, recruit willing staff, repair equipment or pursue another goal. Authority and consent remain governed by existing social and organization rules.
+
+Use the same campaign calendar, inventory and project records. In Core, functioning services may make survival a background consideration; in Signal Lost or Dead Zone, actual local circumstances may demand more attention. No forced collapse, mandatory combat, automatic settlement ownership or advancement reward. Detailed recipe and agricultural reference content belongs in the appropriate existing supplements. GM-09 and GM-17 support these procedures; no new mechanics introduced.
