@@ -4,8 +4,8 @@
 ## Work blocks
 | Block | Domain | Status |
 |---|---|---|
-| OW-1 | Everyday life | Source review complete; tabletop walkthrough pending |
-| OW-2 | Business and commerce | Mechanics and GM-support source review complete; worked examples and open question pending |
+| OW-1 | Everyday life | GM/player support drafts completed; human/print verification pending |
+| OW-2 | Business and commerce | GM/player support drafts completed; optional demand question and human/print verification pending |
 | OW-3 | Exploration and adventure | Pending |
 | OW-4 | Society and organizations | Pending |
 | OW-5 | Survival and reconstruction | Pending |
@@ -61,3 +61,8 @@ Use GM-10 for finance/market references, GM-07 for negotiations, GM-17 for prope
 
 ### OW-1 follow-up
 GM-07 supplies feasible agreement/rejection and authority guidance; GM-10 confirms monthly accounting and no double lifestyle charge. Job application example: a qualified character asks an employer about an available role. Routine agreement needs no roll; uncertain interview uses relevant social check with declared stakes; absent vacancy or missing mandatory authorization cannot be overcome by rolling. Rejection leaves the character free to seek another employer, train or negotiate changed terms. Record actual income only after employment begins. No new mechanics. Succession/recreation and paper walkthrough remain open.
+
+## OW-1/2 support delivery and acceptance checkpoint
+Owner requested completion of both GM and player support. GM-17 expanded with employment, ordinary monthly finances, interruptions, retirement/continuity pointer, startup, staffing, operating month, unpaid invoices, trade/credit, sale/closure and an optional business interval record (commit 4acd7db9cc49ef1337265694f881f0a3c76bdd71). Player Handbook outline contains matching standalone player-facing draft guidance (commit 16dca333af5e15edf32b791360b14df9734baccc); separate manuscript untouched. Existing GM-07/10/17 aids reused. F19D sections 6/7 verify recreation, competition and gatherings; F07A verifies retirement and successor procedure, with F28B threshold taking precedence over older fixed-three-box wording. No new rule or mechanic adopted.
+
+Desk arithmetic: 3800-2600-300=900; 2500+900-150=3250. Business capacity min(8,5,6,6)=5; 5*600-900-700-600=800; 500+300=800. With one unpaid invoice, 4*600-2200=200. The draft examples preserve actual income, no automatic profit, no double charge, no extra action, and no duplicate training credit. This is paper reasoning, not a human test. Standard-mode business demand remains GM-established; optional generator remains an unresolved question, not an approved mechanic. Human F36 and physical print checks remain pending. OW-3 onward continue dual GM/player support and mechanics review.
