@@ -48,3 +48,6 @@ Place GM-11 RT-01/02/03/04/09 in scenario and NPC preparation, RT-05/06/10 in tr
 Cross-reference F28A Team Resolve (instead of individual Resolve, never in addition), F13A lingering injuries, GM-13 handout procedure and the completed Zero Day kit. Do not duplicate their mechanics. F36 tests pacing, accessibility and consequences; no human playtest claimed.
 
 **Judgment-call register:** (P) chapter structure and illustrative examples only; retain all existing optional thresholds. Reward recalibration separately owned by GM-12. Acceptance: tests/block4-reference.test.mjs checks example arithmetic and pointers.
+
+## Blocks 5–7 activity chapters (approved scope, proposed production placement)
+Everyday life: F10A downtime card, personal/group goals, connections, credentials and obligations; F22A property card, employment and staffing examples. Expanded activities: F19D exploration choices, research project, negotiation terms, shared guide check, regional map knowledge, competition and gathering examples. GM-17 circumstance examples and declaration checklist. Provide compact printable cards that reference existing authoritative records rather than copy their data. The Late Return is optional self-guided teaching material, not a new GM-less system. F36 tests pacing and workload; no new default mechanics.
