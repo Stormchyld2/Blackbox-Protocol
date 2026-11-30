@@ -19,7 +19,7 @@ GM declares altered demand before the interval when fictional conditions justify
 Count inventory **once**: ownership in F17, consumption in F20, production/repair in F21–F22. Identify finite, renewable, recoverable, manufacturable and environmental sources. No automatic replenishment.
 
 ## Deprivation quick reference — approved, playtest required
-Use the following thresholds in all modes; Standard uses whole days and Advanced/Simulation use fractional counters.
+Use the following thresholds in all modes; Standard uses integer half-day ticks (two ticks per shortage day); Advanced/Simulation use fractional counters.
 
 | Condition | Water shortage counter | Food shortage counter | Effect |
 |---|---:|---:|---|
@@ -31,7 +31,7 @@ Use the following thresholds in all modes; Standard uses whole days and Advanced
 
 **Other supply use (approved §7.3):** Standard ammunition uses per encounter when fired; medical use per stabilization/daily care; repair use per project.
 
-**Standard whole-day lookup:** At least half of declared demand counts as supplied; below half counts as an unsupplied day and costs 5 stamina per unmet category. Every four consecutive fully supplied days remove one counted day for that category, minimum zero. Keep food and water separate; apply the table above and existing shortage recovery limits. Once both counters clear, ordinary recovery can restore protected shortage stamina loss; it is not automatically refunded. Record each review once.
+**Standard shortage lookup (balance revision):** Full demand adds zero ticks; at least half but less than full adds one tick and costs 3 stamina; below half adds two ticks and costs 5 stamina. Every four consecutive fully supplied days remove two ticks, minimum zero. Water thresholds 4/6/10 ticks; food 8/14/42 ticks (two ticks per shortage day). Keep food and water separate; apply the table above and existing shortage recovery limits. Once both counters clear, ordinary recovery can restore protected shortage stamina loss; it is not automatically refunded. Record each review once.
 
 Character ____ | Date ____ | Food shortage ____ | Water shortage ____ | Fully supplied streaks ____ | Unrecovered shortage stamina ____ | Condition ____ | Next review ____.
 
