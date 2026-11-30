@@ -35,7 +35,7 @@ Core publication author handoff contains optional personality box, creation/age 
 
 ## Remaining owner responsibilities
 
-Combat pack approved via PR 24 (playtest required); any granular Block 1 proposals beyond this review (including Lock/Security grades/tags and alert details, specific force-clash figures and other unreviewed numerical defaults), sample NPC inclusion L11, six pregens, character sheet/trackers and handout print tests, human PT-08. F20A Sleepless stress recovery interaction remains flagged; approval to retain profiles is not approval to override F14. Dead Zone history deferred; era manuscripts out of scope. No license or real equipment research reopened.
+Combat pack approved via PR 24 (playtest required); any granular Block 1 proposals beyond this review (including Lock/Security grades/tags and alert details, specific force-clash figures and other unreviewed numerical defaults), sample NPC inclusion L11, six pregens, character sheet/trackers and handout print tests, human PT-08. Stage 1 later resolved F20A Sleepless: Jason approved ordinary F14 stress recovery whenever rest qualifies. Dead Zone history deferred; era manuscripts out of scope. No license or real equipment research reopened.
 
 ## Canon and verification
 

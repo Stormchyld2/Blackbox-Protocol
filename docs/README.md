@@ -119,3 +119,5 @@ Historical validation and balance reports; not independent game rules.
 - [GM-17 Circumstance and activity examples](gm-support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md)
 - [The Late Return — optional solo tutorial](manuscripts/solo-introduction/THE-LATE-RETURN.md)
 - [Blocks 5–7 decision and completion review](../notes/BLOCKS-5-7-COMPLETION-REVIEW.md)
+
+- [Stage 1 competency reconciliation](../notes/STAGE1-COMPETENCY-RECONCILIATION.md) — all 43 historical flags individually reviewed.

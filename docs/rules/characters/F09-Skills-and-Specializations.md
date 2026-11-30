@@ -29,3 +29,6 @@ A supporting prerequisite may be fulfilled by the recorded required competency l
 
 ## Approved CDR revision — 2026-11-26
 Supersedes older F09 statements: **there is no global cumulative CDR minimum for any competency level**. CDR awards, complexity, hours, PCP and CDR-based extra learning slots are unchanged. Catalogue tables no longer contain obsolete gate values. All target-level prerequisites (or approved scoped equivalency), access, training, supervision, evidence and assessments remain mandatory. Historical audits of CDR eligibility are not current eligibility tests.
+
+## Stage 1 reconciliation — historical 43 flags
+All 43 historical REVIEW IDs located in current SKILL-NOTES blob ae0330117c089369f6b0dc60b603da24bf483277. Current mappings, complexities and supporting prerequisites extracted and individually reconciled; no further changes recommended. See notes/STAGE1-COMPETENCY-RECONCILIATION.md for the dispositions and proposed discipline-specific III/V assessment examples. No new gate or change to training math; the remaining 507 historical provisional-clear entries have not been independently re-adjudicated by this pass. Whole-catalogue quality and human playtesting remain separate.

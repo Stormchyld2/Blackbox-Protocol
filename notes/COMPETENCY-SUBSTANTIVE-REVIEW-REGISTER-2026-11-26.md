@@ -1,5 +1,7 @@
 # Blackbox Protocol — 550-record substantive competency review register (2026-11-26)
 
+**Historical snapshot:** all 43 REVIEW rows below have since been individually reconciled against the current catalogue in [Stage 1 reconciliation](STAGE1-COMPETENCY-RECONCILIATION.md). Preserve these original findings as audit history, not an active backlog. F09 records the intervening corrections. Human validation and the broader assessment-quality gate remain open.
+
 Source: canonical `notes/SKILL-NOTES.md`, blob `84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df`. **This is a full-population record-level editorial triage, not a completed independent human adjudication of every discipline.** No rules, names or IDs are silently changed.
 
 ## Method and limits
