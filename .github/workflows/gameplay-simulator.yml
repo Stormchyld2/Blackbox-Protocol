@@ -4,6 +4,10 @@ on:
     paths:
       - 'tools/playtest_sim/**'
       - '.github/workflows/gameplay-simulator.yml'
+  pull_request:
+    paths:
+      - 'tools/playtest_sim/**'
+      - '.github/workflows/gameplay-simulator.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,6 +23,7 @@ jobs:
       - name: Execute revised training model and boundary assertions
         working-directory: tools/playtest_sim
         run: |
+          set -euo pipefail
           python - <<'PY'
           import rules
           expected = [[4,8,16,32,64],[8,16,32,64,128],[16,32,64,128,256],[40,80,160,320,640],[80,160,320,640,1280],[50,100,200,400,1600],[90,180,360,720,2880]]
@@ -49,6 +54,10 @@ jobs:
           print('Half-ration and protected recovery regression assertions passed')
           PY
           python sim_progression.py | tee progression-results.md
+          grep -Fq '17 new c1 competencies through II (+5100 CDR, 204 h)' progression-results.md
+          grep -Fq '18 new c1 competencies through II (+5400 CDR, 216 h)' progression-results.md
+          grep -Fq '4 new c1 competencies through II (+1200 CDR, 48 h)' progression-results.md
+          grep -Fq 'C7, 2x: 2115 actual hours, 264.375 active eight-hour days' progression-results.md
         shell: bash
       - name: Execute broader gameplay simulations
         working-directory: tools/playtest_sim
