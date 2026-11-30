@@ -49,3 +49,5 @@ Session Zero is a conversation, held before play, where the group agrees how the
 
 ### Output
 A one-page **campaign agreement**: era and date, tone, modes and modules, boundaries, resource tier (constrained, ordinary or well-supported, Section 2.6), objectives, and any house rules. The GM keeps it and updates it when the group changes it (F27 campaign overrides).
+
+**GM Handbook production:** GM-16 provides the proposed printable worksheet and full facilitation procedure, preserving the approved questions. GM-14 covers first-session readiness.

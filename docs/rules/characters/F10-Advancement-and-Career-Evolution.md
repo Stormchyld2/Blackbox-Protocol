@@ -57,3 +57,8 @@ Before opening a competency advancement project, check each supporting prerequis
 
 ## Approved CDR revision — 2026-11-26
 No individual competency advancement project is blocked by the character's cumulative CDR. Retain CDR as cumulative earned development and the basis for extra concurrent learning slots. Do not require the retired CCDD-19 complexity/level gate. All other gates and training-hour requirements remain. The CDR decision is approved canon, not a candidate; previous scenario reports must be read as historical snapshots.
+
+## Post-play corrections (P)
+If a mark or roll was recorded incorrectly, the player and GM compare the session evidence, record the original entry, reason and corrected value under the same event or transaction reference, then reconcile any dependent advancement in chronological order. Remove an ineligible mark and its attributable outcome; retain eligible marks and actual recorded rolls, recalculating their results against the corrected underlying skill. If an actual roll is missing or disputed, do not invent it or silently grant an outcome: leave the affected entry pending until the GM and player agree how to resolve it. Do not reroll merely to improve a valid result. Preserve unrelated earned training and avoid duplicate awards.
+
+**Judgment-call register:** (P) Audit trail and chronological correction procedure, including pending unresolved records. **Acceptance:** `tests/block3-reference.test.mjs` checks the correction boundary. Not playtested; F36 must test whether corrections remain straightforward after later advancement.

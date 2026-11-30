@@ -14,3 +14,5 @@ User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md,
 
 ## Combat statistics (proposed)
 Per-entry combat numbers (harm profile, range-band modifiers, capacity, reload and rapid-fire tags, armor ratings and coverage) are owned by F12A; vehicle Hull values by F12B. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.
+
+**Travel effects:** F19B already owns the approved foot-travel speed and stamina consequences of the F17 load bands. No second burden modifier or new load threshold is added by Block 3.

@@ -100,3 +100,16 @@ Use the party's overall skills, equipment, and circumstances—not HP alone. The
 | High (11+ HP) | More dangerous opposition may be reasonable if skills, armor, and situation support it. |
 
 **Playtest check:** Include a 3-HP participant, an 8-HP participant and a 16-HP participant; test limited reactions, cover, retreat, surrender, and multiple opponents. Record whether players had meaningful choices before incapacitation. No HP-based enemy bans, automatic modifiers, new dice, or changes to damage.
+
+## Encounter danger without a challenge rating (P)
+Start with the actual objective, not a required fight. Compare the threatened characters' remaining HP, applicable armor, expected harm profiles, relevant skill targets, available reactions and feasible exits. A specialist tier changes competence, not HP. A group that faces more consequential actions than it can answer is in greater danger even when individual opponents are inexperienced. Use GM-05's existing card and F12/F13 for resolution.
+
+- **Manageable (P):** The characters can pursue the objective without accepting direct harm, and withdrawal remains credible. A failed check may cost time or trust rather than begin combat.
+- **Dangerous (P):** Opposition can inflict consequential harm or prevent the preferred approach. Signal the danger, make alternatives discoverable and allow the group to change its objective.
+- **Severe (P):** The expected harm, exposure or lack of retreat makes incapacitation credible before the party can accomplish its aim. Warn clearly; do not assume the group will or must engage.
+
+These are descriptions, not ratings, encounter budgets or modifiers. Reassess when circumstances change. Example: an exhausted courier with 3 HP and no applicable armor faces an environmental Moderate hazard. A D20 result of 12 gives 3 + 1 = 4 harm, enough to incapacitate. An uninjured 8-HP character taking the same hit remains at 4 HP. The scene is not automatically safe for the latter; use ordinary F13 severity and recovery. Give both the option to decline exposure.
+
+**Judgment-call register (Block 3):** (P) qualitative danger labels and preparation questions only. Existing mechanics and NPC profiles unchanged; Core sample NPC decision L11 remains with Jason.
+
+**Acceptance:** `tests/block3-reference.test.mjs` checks the example. Not playtested; F36 must test whether the advice communicates danger without forcing combat.
