@@ -22,6 +22,7 @@ for(const [T,gain] of [[30,10],[50,10],[70,10],[90,9]]){eq(edge(T)-T,gain,'edge 
 for(let T=1;T<=99;T++){eq(edge(T)<=99,true,'clamp');ok(edge(T)>=T,'edge monotonic');}
 // Steady halves, rounded down
 for(const [s,h] of [[5,2],[10,5],[20,10],[25,12]])eq(Math.floor(s/2),h,'steady '+s);
+ok(/approved by Jason 2026-11-30/i.test(F28A),'F28A approval recorded');
 ok(/\*\*2\*\*/.test(F28A)&&/maximum held is \*\*3\*\*/.test(F28A),'resolve refresh and cap documented');
 // Help cap equals R02 cap (+5 each, two helpers, +10 total)
 eq(5*2,10,'help cap');ok(/never exceeds \+10/.test(F11A),'help cap text');

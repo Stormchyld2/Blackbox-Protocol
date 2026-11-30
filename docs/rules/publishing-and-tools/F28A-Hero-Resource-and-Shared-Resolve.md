@@ -1,6 +1,6 @@
 # F28A — Hero Resource Decision and the Optional Resolve Module
 
-Fictional tabletop reference. Companion to F28 (complexity and optional rules), R02 (retries and pushing), R04 (circumstance D20) and F14. **Status: Proposed. This is a recommendation that needs Jason's ruling; it is not canon.** Nothing here changes a canon rule until it is approved.
+Fictional tabletop reference. Companion to F28 (complexity and optional rules), R02 (retries and pushing), R04 (circumstance D20) and F14. **Status: Decision approved by Jason 2026-11-30: no hero resource in Core, with Resolve as an optional module.** The Resolve numbers in section 5 (pool size, refresh, earning, spends, Team Resolve) remain **Proposed** and need playtest.
 
 The benchmark games each carry some way for a player to bend a bad roll or protect a character: luck, fate, inspiration, hero points. Blackbox Protocol has none written. This file records the decision, argues for a default, and specifies the optional module so the ruling is a choice between finished options.
 
@@ -31,7 +31,7 @@ Push is already a risk-for-reroll valve. What the game lacks is a way for a *pla
 | **B. Optional Resolve module** (section 4) | A small per-session pool. Spend one for +10 before a roll or to halve one stress gain. | Gives players one deliberate lever. Bounded and refreshes, so it never builds into permanent power. | One more thing to track. Pushes outcomes toward success. |
 | **C. Core hero point** | Every character always has Resolve and it is part of the rules text. | The most consistent with other games. | Changes the core probabilities. Weakens the tension the game is built on. |
 
-## 4. Recommendation
+## 4. Decision (approved by Jason, 2026-11-30)
 
 **Adopt A for the Core text, and ship B as a labeled optional module** in the Core appendix and in the GM Handbook. The Core Rulebook states plainly: "Blackbox Protocol has no luck, fate or hero-point mechanic by default; use Push (R02) when the stakes justify the risk." A table that wants a lever turns on Resolve at Session Zero (F28 optional rules; a Session Zero line item, F03). This keeps canon unchanged and makes the optional lever a table choice, not a rules change. *(P)*
 
@@ -76,7 +76,7 @@ Resolve is not luck, which has no in-fiction reason to run out, and it is not a 
 
 ## 6. Judgment-call register
 
-1. **The default is "no hero resource" for Core, with Resolve as an optional module.** Needs Jason's ruling.
+1. **The default is "no hero resource" for Core, with Resolve as an optional module. Approved by Jason 2026-11-30.** The remaining numbers are Proposed.
 2. Resolve range 0 to 3, starting each session at 2.
 3. Earned by accepting a GM-proposed complication, at most 1 per scene.
 4. Edge is +10 declared before the roll; Steady halves one stress gain, rounded down.
