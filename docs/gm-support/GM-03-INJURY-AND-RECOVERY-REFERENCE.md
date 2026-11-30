@@ -1,8 +1,8 @@
 # GM-03 — Injury, Dying and Recovery Reference
 **Source:** `notes/DESIGN-NOTES.md` §§3.4, 4.3; F12–F13. **Status:** Working canonical quick reference; numeric calibration remains provisional pending playtest.
 
-## Injury from actual HP loss
-| Post-armor HP loss in one event | Injury severity | Directly affected task penalty |
+## Injury from penetrating harm
+| Post-protection harm before HP clamp | Injury severity | Directly affected task penalty |
 |---|---|---|
 | 0 | No automatic wound | None |
 | 1 | Minor | No automatic penalty |
@@ -10,7 +10,7 @@
 | 4–6 | Severe | −20 |
 | 7+ | Critical | −30 or infeasible where justified |
 
-Classify by **actual post-protection loss**, not raw damage or current HP. Use only the **highest applicable injury penalty once** on a task; do not duplicate it through attribute impairment. HP stays between 0 and maximum.
+Classify by **penetrating harm before the current-HP clamp**, not raw damage or the actual HP decrement. Record both values. For example, 5 penetrating harm against 2 remaining HP causes a severe injury and reduces HP by 2. Use only the **highest applicable injury penalty once** on a task; do not duplicate it through attribute impairment. HP stays between 0 and maximum.
 
 ## At zero HP
 | Condition | Procedure |
