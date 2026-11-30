@@ -26,3 +26,6 @@ Standing is an integer from **−10 to +10** held by a faction (or NPC) toward o
 Standard qualitative NPC cards; Advanced relationship and faction records; Simulation evolving networks and obligations. Example former official retains expertise but lacks authority in a new community. Record event ID and before/after state, visibility, rationale; F23 owns faction mechanics, F18 debts, F24 propagation. F36 tests agency and social pacing.
 
 **Social activity application:** F19D §§3, 7 provide negotiation and gathering structures; F10A provides connection and credential examples. F16 remains authoritative for standing, consent and scope of authority.
+
+## Optional rank assignment reference (approved 2026-11-30)
+GM-assigned rank remains the default; GM-18's optional D20 starting-rank table is owner-approved, pending playtest. It maps to eligible contextual appointments and does not modify F16 standing, skill checks, authority scope or player agency. Existing appointments are not rerolled. GM-18 is the single numerical table source.
