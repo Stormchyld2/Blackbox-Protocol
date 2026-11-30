@@ -1,0 +1,43 @@
+name: Gameplay simulator execution
+on:
+  push:
+    paths:
+      - 'tools/playtest_sim/**'
+      - '.github/workflows/gameplay-simulator.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  progression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Execute revised training model and boundary assertions
+        working-directory: tools/playtest_sim
+        run: |
+          python - <<'PY'
+          import rules
+          expected = [[4,8,16,32,64],[8,16,32,64,128],[16,32,64,128,256],[40,80,160,320,640],[80,160,320,640,1280],[50,100,200,400,1600],[90,180,360,720,2880]]
+          for c, row in enumerate(expected, 1):
+              for t, hours in enumerate(row, 1):
+                  assert rules.inc_hours(c,t) == hours
+                  for mode in (1,1.25,1.5,1.75,2):
+                      assert abs(rules.effective_hours(rules.actual_hours(c,t,mode),mode)-hours) < 1e-8
+          for era, base in [('BP',2),('SL',3),('DZ',4)]:
+              for i, threshold in enumerate([10000,25000,50000,100000,200000,400000]):
+                  for score, extra in [(threshold-1,i),(threshold,i+1),(threshold+1,i+1)]:
+                      assert rules.training_slots(era,score)==base+extra
+          assert [rules.advancement_gain(r) for r in range(1,21)] == [1]*5+[2]*5+[3]*5+[4]*5
+          assert not hasattr(rules,'ELIG')
+          print('Python training boundary assertions passed')
+          PY
+          python sim_progression.py | tee progression-results.md
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: progression-simulation-results
+          path: tools/playtest_sim/progression-results.md
