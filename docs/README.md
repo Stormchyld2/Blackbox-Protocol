@@ -11,6 +11,7 @@ Character creation, occupations, skills, training and advancement.
 - [F08-Occupational-Framework.md](rules/characters/F08-Occupational-Framework.md) — occupational framework.
 - [F09-Skills-and-Specializations.md](rules/characters/F09-Skills-and-Specializations.md) — skills and specializations.
 - [F10-Advancement-and-Career-Evolution.md](rules/characters/F10-Advancement-and-Career-Evolution.md) — advancement and career evolution.
+- [F07A-Personal-Identity-Age-and-Succession.md](rules/characters/F07A-Personal-Identity-Age-and-Succession.md) — personal prompts, age and successor rule (proposed).
 
 ## core rules
 
@@ -19,7 +20,11 @@ Actions, combat, harm, injuries and psychology.
 - [F11-Time-and-Action-Economy.md](rules/core-rules/F11-Time-and-Action-Economy.md) — time and action economy.
 - [F12-Combat.md](rules/core-rules/F12-Combat.md) — combat.
 - [F12A-Weapons-Ranges-and-Armor.md](rules/core-rules/F12A-Weapons-Ranges-and-Armor.md) — weapon, range and armor numbers (proposed).
+- [F11A-Standard-Actions.md](rules/core-rules/F11A-Standard-Actions.md) — the standard actions list: aim, help, hide, take cover, use item (proposed).
 - [F12B-Conditions-Area-Effects-and-Vehicles.md](rules/core-rules/F12B-Conditions-Area-Effects-and-Vehicles.md) — conditions, area effects and vehicle combat (proposed).
+- [F12C-Minions-Mobs-and-Group-Conflict.md](rules/core-rules/F12C-Minions-Mobs-and-Group-Conflict.md) — minions, mobs and group conflict (proposed, optional).
+- [F13A-Lingering-Injuries.md](rules/core-rules/F13A-Lingering-Injuries.md) — lingering injuries addendum (proposed, optional).
+- [F14A-Fear-and-Pressure-Examples.md](rules/core-rules/F14A-Fear-and-Pressure-Examples.md) — fear and pressure examples by intensity (proposed).
 - [F13-Damage-Injuries-and-Recovery.md](rules/core-rules/F13-Damage-Injuries-and-Recovery.md) — damage injuries and recovery.
 - [F14-Psychological-Mechanics.md](rules/core-rules/F14-Psychological-Mechanics.md) — psychological mechanics.
 
@@ -28,14 +33,21 @@ Actions, combat, harm, injuries and psychology.
 Investigation, social systems, equipment, survival, crafting, world and campaigns.
 
 - [F15-Investigation-and-Evidence.md](rules/world-systems/F15-Investigation-and-Evidence.md) — investigation and evidence.
+- [F15A-Physical-Security-and-Entry.md](rules/world-systems/F15A-Physical-Security-and-Entry.md) — physical security and entry (proposed).
+- [F15B-Technology-Intrusion.md](rules/world-systems/F15B-Technology-Intrusion.md) — technology intrusion (proposed).
+- [F15C-Infiltration-and-Heist.md](rules/world-systems/F15C-Infiltration-and-Heist.md) — infiltration and heist subsystem (proposed, optional).
 - [F16-Social-Interaction-and-Reputation.md](rules/world-systems/F16-Social-Interaction-and-Reputation.md) — social interaction and reputation.
+- [F16A-Law-and-Legal-Consequences.md](rules/world-systems/F16A-Law-and-Legal-Consequences.md) — law and legal consequences (proposed).
 - [F17-Equipment-and-Inventory.md](rules/world-systems/F17-Equipment-and-Inventory.md) — equipment and inventory.
 - [F18-Economics-and-Trade.md](rules/world-systems/F18-Economics-and-Trade.md) — economics and trade.
 - [F19-Travel-and-Environment.md](rules/world-systems/F19-Travel-and-Environment.md) — travel and environment.
+- [F19A-Mounts-and-Animal-Travel.md](rules/world-systems/F19A-Mounts-and-Animal-Travel.md) — mounts and animal travel (proposed).
 - [F20-Survival-and-Resources.md](rules/world-systems/F20-Survival-and-Resources.md) — survival and resources.
+- [F20A-Disease-Catalogue.md](rules/world-systems/F20A-Disease-Catalogue.md) — disease catalogue (proposed).
 - [F21-Crafting-and-Manufacturing.md](rules/world-systems/F21-Crafting-and-Manufacturing.md) — crafting and manufacturing.
 - [F22-Construction-and-Settlements.md](rules/world-systems/F22-Construction-and-Settlements.md) — construction and settlements.
 - [F23-Factions-and-Organizations.md](rules/world-systems/F23-Factions-and-Organizations.md) — factions and organizations.
+- [F23A-Followers-Allies-and-Hirelings.md](rules/world-systems/F23A-Followers-Allies-and-Hirelings.md) — followers, allies and hirelings (proposed).
 - [F24-Persistent-World-Simulation.md](rules/world-systems/F24-Persistent-World-Simulation.md) — persistent world simulation.
 - [F25-Anomalies-and-Optional-Horror.md](rules/world-systems/F25-Anomalies-and-Optional-Horror.md) — anomalies and optional horror.
 - [F26-Adventures-and-Campaign-Design.md](rules/world-systems/F26-Adventures-and-Campaign-Design.md) — adventures and campaign design.
@@ -46,6 +58,7 @@ Optional rules, publication, licensing, digital tools and governance.
 
 - [F27-Homebrew-and-Extensibility.md](rules/publishing-and-tools/F27-Homebrew-and-Extensibility.md) — homebrew and extensibility.
 - [F28-Complexity-and-Optional-Rules.md](rules/publishing-and-tools/F28-Complexity-and-Optional-Rules.md) — complexity and optional rules.
+- [F28A-Hero-Resource-and-Shared-Resolve.md](rules/publishing-and-tools/F28A-Hero-Resource-and-Shared-Resolve.md) — hero-resource decision and optional Resolve module (proposed, needs ruling).
 - [F29-Publication-Structure.md](rules/publishing-and-tools/F29-Publication-Structure.md) — publication structure.
 - [F30-Licensing-and-Intellectual-Property.md](rules/publishing-and-tools/F30-Licensing-and-Intellectual-Property.md) — licensing and intellectual property.
 - [F31-Digital-Architecture.md](rules/publishing-and-tools/F31-Digital-Architecture.md) — digital architecture.
@@ -73,7 +86,7 @@ Historical validation and balance reports; not independent game rules.
 ## Other important locations
 
 - [Foundation](foundation/) — identity and setting foundations.
-- [GM support](gm-support/) — at-table quick references and tools.
+- [GM support](gm-support/) — at-table quick references and tools; GM-11 random tables, GM-12 rewards and GM-13 handouts are proposed additions.
 - [Manuscripts](manuscripts/core-rulebook/) — handbook prose in development, not the authority for mechanics.
 - [Publication plans](publications/) — planned books and scope.
 - [Licensing](licensing/) — legal and community content policies.

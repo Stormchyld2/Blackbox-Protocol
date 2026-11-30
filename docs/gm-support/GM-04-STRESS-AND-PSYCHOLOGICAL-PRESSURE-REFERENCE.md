@@ -26,6 +26,8 @@
 
 Clamp current Stress to **0–100**. Do not add a D20 pressure roll.
 
+**Examples by intensity:** F14A (proposed) lists worked examples for 5, 10 and 20 to help choose the tier.
+
 ## 3. Apply the current band
 | Band | When Stress is… | Relevant-task penalty |
 |---|---|---:|

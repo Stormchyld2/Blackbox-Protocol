@@ -8,6 +8,8 @@ Stress is integer0–100, initially0 unless agreed history. P=floor((effective W
 ## Bands and functional effects
 For living characters use thresholds at least1: strained=max(1,ceil(P/2)), pressured=max(1,P), overwhelmed=max(1,min(100,P+25)). Highest applicable band wins, including coincident thresholds. Below strained composed, strained -5, pressured -10, overwhelmed -20. Apply only to materially affected tasks; no duplicate WIL impairment. Reevaluate bands after resilience changes without automatically changing stress. Player chooses plausible response: pause, seek support, withdraw or continue with applicable penalty. No compulsory violence, arbitrary loss of agency or diagnosis.
 
+*Examples:* F14A (proposed) gives worked examples for intensity 5, 10 and 20.
+
 ## Recovery and support
 Safe eligible quiet hour reduces5; adequate eight-hour sleep reduces20 instead of hourly stress recovery for same interval. Clamp at0. Consensual supportive interaction with appropriate skill may reduce additional5 once per day on success. No repeated farming or recovery during ongoing acute threat. F11 records elapsed intervals, evidence and unique outcome IDs. F13 stamina/HP recovery remains separate; eligible rest can update independent pools but not duplicate the same stress award. Failed support does not automatically increase stress. Resource and support availability depend on fiction, not era label.
 

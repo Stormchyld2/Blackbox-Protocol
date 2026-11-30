@@ -26,6 +26,8 @@ Define an exposure by its route, onset, potency (Low/Moderate/High/Extreme), dur
 
 Use the D20 base and profile adjustments above, with **no degree bonus**; armor applies only if it genuinely protects against the specific exposure. A toxin may instead cause a defined functional condition or noninjurious stamina effect, not both by default. The GM sets intervals and duration according to the fictional exposure; do not add automatic daily damage or a universal poison counter. A qualified Medicine check with suitable supplies may stop or reduce further effects when treatment is feasible; success does not automatically restore lost HP. Extreme or explicitly life-threatening exposure at zero HP causes instability under the ordinary rules. Persistent illness uses the existing condition, reassessment and recovery framework rather than an independent injury system.
 
+*Optional:* F13A (proposed) lists lingering injuries and how they clear; F20A (proposed) lists illnesses that use the poison and illness procedure.
+
 ## Recovery
 R=floor((2 effective CON+effective WIL)/3). Stable eligible rest per24h restores1 HP if R<60, otherwise2. One qualified care assessment per24h can add1 on strong or better with adequate resources; ordinary success/failure no bonus; critical failure declared fictional setback, not automatic harm. Max3 per interval, clamp Hmax. No recovery while unstable/deteriorating. No duplicate helpers or assessments. Minimum eligible rest intervals for reassessment: minor1, moderate3, severe7, critical14 days; not automatic clearance. Persistent conditions require appropriate reassessment and may last longer. Track eligible intervals separately from calendar elapsed; interruptions do not grant unearned rest. F11 governs time and resources.
 
