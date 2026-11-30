@@ -4,6 +4,10 @@ Fictional tabletop reference. Companion to F19 (travel and environment), F20 (su
 
 It adds no die and no new pool except the animal's own **stamina**, which reuses the F13 stamina arithmetic. **Marking.** *(P)* marks a new number or judgment call; section 7 lists them.
 
+## Owner ruling — horses only
+
+**Approved by Jason:** horses (AN-02) are the only supported riding animals. Cattle remain draft animals; dogs and goats/sheep retain their existing non-mounted pack or herd roles. The mounted gait and mounted combat procedures apply only to horses. No wild or other domestic animal is a supported mount; do not create new mount profiles. All existing numerical proposals remain unchanged.
+
 ## 1. How speed works
 
 Let **v** be the foot-walking speed the GM declares for the segment (F19: terrain, weather, route). Duration still equals distance divided by speed, rounded up, plus stops (F19). Mounted speed is a multiple of v:
@@ -46,7 +50,7 @@ An animal's **carrying reference** is the same STR formula as characters (about 
 | AN-05 | Goat or sheep | 1 × v | 1.5 × v | none | 22 | A very light pack up to STR × 1.1 lb ×1; herd travel at their pace |
 | Wagon with a team | 0.75 × v | 1.25 × v | none | the team's | Needs a road or firm ground; Vehicle Operation for the rig |
 
-Other animals (AN-04, AN-06 to AN-12) are not travel animals. A tamed wild animal is a GM matter.
+Other animals (AN-04, AN-06 to AN-12) are not travel animals. Taming a wild animal does not make it a supported mount.
 
 ## 6. Feed, water and care *(P)*
 
