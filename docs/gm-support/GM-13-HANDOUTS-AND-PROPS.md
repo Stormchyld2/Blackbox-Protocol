@@ -142,3 +142,5 @@ Every conclusion has at least two independent routes in play, as the brief requi
 ## 8. Acceptance
 
 `tests/block1-nice-reference.test.mjs` checks that all seven Zero Day handouts are present and that every brief conclusion (C1 to C3) has at least two routes represented. Not playtested.
+
+**Block 3:** The proposed Dead Air GM manuscript and player handout-page extracts are in `docs/manuscripts/zero-day/`. This kit remains the source for handout text and reliability notes.

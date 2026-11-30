@@ -48,3 +48,6 @@ Real-world animals use the same record as NPCs, with fewer entries. Attribute va
 | AN-10 | Wild boar | 55 | 55 | 40 | 50 | 11 | 45 | Moderate profile | 1 | aggressive if cornered | wild game |
 | AN-11 | Rat or pest swarm | 5 | 15 | 60 | 70 | 2 | 65 | — | 0 | food loss and disease exposure | — |
 | AN-12 | Bee colony | 1 | 10 | 30 | 30 | 1 | 30 | Low profile swarm if disturbed | 0 | defends hive | honey, pollination |
+
+## Travel cross-reference (Block 3)
+F19A owns animal travel, stamina, handling and load. Jason approved horses (AN-02) as the only supported riding animals. AN-03 remains draft-only; AN-01 and AN-05 retain pack/herd roles, not riding. The listed CON values agree with the F19A stamina examples: dog 20, horse 30, cattle 32, goat/sheep 22 (floor(CON/2)). Other entries are not travel animals. No creatures added. All catalogue statistics remain provisional; see F19C for Core hazard procedure.

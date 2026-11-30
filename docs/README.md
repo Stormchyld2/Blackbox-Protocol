@@ -14,6 +14,8 @@ Character creation, occupations, skills, training and advancement.
 - [F10-Advancement-and-Career-Evolution.md](rules/characters/F10-Advancement-and-Career-Evolution.md) — advancement and career evolution.
 - [F07A-Personal-Identity-Age-and-Succession.md](rules/characters/F07A-Personal-Identity-Age-and-Succession.md) — personal prompts, age and successor rule (proposed).
 
+- [F07B Languages](rules/characters/F07B-Languages.md) — player reference and proposed sheet field.
+
 ## core rules
 
 Actions, combat, harm, injuries and psychology.
@@ -45,6 +47,7 @@ Investigation, social systems, equipment, survival, crafting, world and campaign
 - [F19-Travel-and-Environment.md](rules/world-systems/F19-Travel-and-Environment.md) — travel and environment.
 - [F19A-Mounts-and-Animal-Travel.md](rules/world-systems/F19A-Mounts-and-Animal-Travel.md) — mounts and animal travel (proposed).
 - [F19B-Travel-Speed-and-Exertion-Calibration.md](rules/world-systems/F19B-Travel-Speed-and-Exertion-Calibration.md) — foot speed, terrain, pace and the travel day (proposed).
+- [F19C Core hazards](rules/world-systems/F19C-Core-Environmental-Hazards.md) — proposed environmental hazard procedure.
 - [F20-Survival-and-Resources.md](rules/world-systems/F20-Survival-and-Resources.md) — survival and resources.
 - [F20A-Disease-Catalogue.md](rules/world-systems/F20A-Disease-Catalogue.md) — disease catalogue (proposed).
 - [F21-Crafting-and-Manufacturing.md](rules/world-systems/F21-Crafting-and-Manufacturing.md) — crafting and manufacturing.
@@ -101,3 +104,7 @@ Historical validation and balance reports; not independent game rules.
 - [Design notes](../notes/DESIGN-NOTES.md) — decisions and historical context; reconcile any conflict against the latest approved F-rule.
 
 **Navigation rule:** When a rule changes, edit its canonical file under `docs/rules/`. Keep links updated as manuscripts are edited.
+
+- [GM-16 Session Zero](gm-support/GM-16-SESSION-ZERO.md) — procedure and worksheet layout source.
+- [Zero Day](manuscripts/zero-day/DEAD-AIR.md) — proposed GM manuscript; [handouts](manuscripts/zero-day/HANDOUT-PAGES.md).
+- [Block 3 completion review](../notes/BLOCK3-COMPLETION-REVIEW.md).

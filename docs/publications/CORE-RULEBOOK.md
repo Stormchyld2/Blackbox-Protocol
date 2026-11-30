@@ -22,3 +22,6 @@ Core mechanics are now written in `docs/rules/` (F07 to F26 plus the Block 1 and
 2026 US baseline with worldwide local adaptation and earlier prequels. Classless occupational backgrounds (14 families, roster pending), half governing attribute skill base before bonuses, D100 competency and D20 secondary circumstances. Grounded optional genre modules; Standard/Advanced/Simulation independently configurable. Shared combat, investigation, social, health, inventory and advancement rules; exact procedures are in `docs/rules/` (provisional values marked there).
 
 See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md). Initial publication scope is locked to twelve; specialized expansions deferred. These requirements are design inputs, not finished manuscript rules.
+
+## Block 3 rules references (Proposed)
+Player-facing language capability: F07B (DESIGN-NOTES §3.3); environmental hazards: F19C (harm remains F12/F13); less-lethal agreement: F13 and F28B, referencing the proposed F07A alternatives. Session Zero summary points to GM-16; travel burden is already owned by F19B. No sample NPC decision or Core manuscript chapter changes made here.

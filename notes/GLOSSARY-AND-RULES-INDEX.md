@@ -1,13 +1,13 @@
 # Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)
 
-Status: **Approved sequencing 2026-11-25; compiled from approved text only.** Definitions restate DESIGN-NOTES and add no rules. Update this file whenever a rule changes. Terminology: "Blackbox" is the game, "BlackBox" is software, the contemporary era is "the Blackbox Protocol era" (9.1, 9.2).
+Status: **Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate DESIGN-NOTES and add no rules. Update this file whenever a rule changes. Terminology: "Blackbox" is the game, "BlackBox" is software, the contemporary era is "the Blackbox Protocol era" (9.1, 9.2).
 
 ## Part 1 — Glossary
 | Term | Definition | Source |
 |---|---|---|
 | Adaptation milestone | A GM-approved demonstration of improved performance in an unfamiliar application of a skill; each removes 5 deficit points. | 5.1 |
 | Alternative attribute | A justified different governing attribute for one task; adjustment floor(alt/2) − floor(default/2). | 3.1, R03 |
-| Armor rating | 0–3 protection against the harm types it covers; several worn pieces add together, capped at 3 (provisional). | 4.2 |
+| Armor rating | 0–3 protection against the harm types it covers; several worn pieces add together, capped at 3 (approved; playtest required). | 4.2 |
 | Assistance | Up to two helpers each +5 (total +10). | R02 |
 | Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation total 350, range 15–80. | 1.1 |
 | Blackbox Protocol era | The contemporary era (default year 2026). | 9.1 |
@@ -64,21 +64,110 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Equipment record format and general rules | Core Rulebook | F17, 7.1 |
 | Item catalogue, prices, vehicles | Equipment Compendium | 7.1, 7.2 |
 | Currency, prices, markets and barter procedure | Core Rulebook | F18, 7.2 |
-| Era-specific economy | Signal Lost, Dead Zone | 7.2 |
+| Crisis economy | Signal Lost | 7.2 |
+| Collapse economy | Dead Zone | 7.2 |
 | Time and action economy | Core Rulebook | F11 |
-| Travel | Core Rulebook (procedure), Survival Handbook (tables) | F19 |
+| Foot travel and exertion | Core Rulebook | F19, F19B |
+| Animal travel | Survival Handbook | F19A |
 | Survival consumption and deprivation | Survival Handbook | F20, 7.3 |
 | Crafting and repair | Survival Handbook | F21, 7.4 |
 | Construction and settlements | Dead Zone | F22, 7.4, 8.4 |
 | Factions | GM Handbook | F23, 8.4 |
 | World state, events, simulation | GM Handbook | F24, 8.1 |
-| Collapse scenarios and organizations | GM Handbook, Signal Lost | 8.3 |
+| Collapse scenario framework | GM Handbook | 8.3 |
+| Crisis-era setting treatment | Signal Lost | F02, 8.3 |
 | Dead Zone timeframe | Dead Zone | 8.2 |
 | Investigation and evidence | Investigation Handbook | F15 |
 | Anomalies | Anomaly Compendium | F25, ANOMALY-CATALOGUE |
 | Starter adventure | Zero Day | F26, ZERO-DAY-BRIEF |
 | Homebrew and packages | Homebrew Creator's Guide | F27 |
-| Complexity modes | Core Rulebook, GM Handbook | F28 |
+| Complexity modes | Core Rulebook | F28 |
 
 ## 2026-11-26 rule update
 The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. DESIGN-NOTES.md is authoritative.
+
+## Block 3 glossary supplement (P)
+
+Source definitions, not new mechanics. (P) denotes Proposed source rules; approved sources retain their status.
+
+| Term | Definition | Source |
+|---|---|---|
+| Age review / successor (P) | Optional aging review and replacement character without inherited skill or CDR | F07A |
+| Language ceiling | Lowest required modality limits uncertain feasible checks | DESIGN-NOTES 3.3, F07B |
+| Aim / Help / Hide / Take cover / Use item / Operate (P) | Standard action options | F11A |
+| Delay / Ready / Joiner | Initiative handling for later actions, triggers and new participants | F11 |
+| Range band (P) | Engaged, near, far or out of reach; class-dependent modifiers | F12A |
+| Harm profile | Low, Moderate, High or Extreme adjustment to D20 base | F12 |
+| Armor coverage | Applicable harm type; stacked total capped once | F12, F12A |
+| Capacity / reload / rapid-fire tag (P) | Equipment-specific ammunition and action attributes | F12A |
+| Prone (P) | Position affecting attack and evasion | F12B |
+| Dim light / Dark (P) | Reduced visibility | F12B |
+| Blinded / Deafened (P) | Sight or hearing restriction | F12B |
+| Dazed (P) | Temporary check and reaction impairment | F12B |
+| Burning (P) | Recurring environmental harm until ended | F12B |
+| Held / Restrained | Grappling states restricting feasible movement or actions | F12 |
+| Suppressed | Temporary pressure on attacks | F12 |
+| Exhausted | Zero stamina prevents strenuous activity | F13 |
+| Helpless / Unconscious (P) | Inability to act or react; consciousness tracked separately | F12B |
+| Area effect / Reach / Rider (P) | Shared effect, Contained/Wide/Massive reach, additional condition | F12B |
+| Hull (P) | Vehicle durability record | F12B |
+| Minion / Mob / Force clash (P) | Optional streamlined opposition and group conflict | F12C |
+| Lingering injury (P) | Optional reassessed functional condition; lasting traits require agreement | F13A |
+| Distinct pressure event | Meaningful new exposure, not unchanged repetition | F14, F14A |
+| Composed / Strained / Pressured / Overwhelmed | Stress bands | F14 |
+| Barrier / Detection / Response / Security grade (P) | Abstract fictional security classification | F15A |
+| System grade / Reach / Foothold / Objective / Cover (P) | Abstract technology access stages | F15B |
+| Alert (P) | Quiet, Noticed or Locked down | F15B |
+| Preparation / Beat / Fallback (P) | Optional infiltration planning and execution records | F15C |
+| Legal severity / Legal ladder (P) | Fictional enforcement consequences | F16A |
+| Load band (P) | Normal, burdened or heavily burdened | F17 |
+| Lifestyle / Net income band | Approved fictional monthly economy references | F18A |
+| Gait / Animal stamina (P) | Animal travel pace and exertion; only horses support riding | F19A |
+| Terrain / Pace / Travel day | Approved strategic travel references | F19B |
+| Exposure interval (P) | Declared consequential hazard interval | F19C, F13 |
+| Potency / Incubation / Contagion (P) | Fictional illness exposure and progression | F20A |
+| Unwell / Ill / Weakened / Sleepless (P) | Proposed illness conditions | F20A |
+| Contact / Ally / Hireling / Follower (P) | Helper relationships and obligations | F23A |
+| Resolve / Team Resolve (P) | Optional resource only; no Core hero pool | F28A |
+| Tone / Lethality dial | Approved campaign settings, playtest required | F28B |
+| Preparation checklist / Desk reference (P) | First-session and resolution aids | GM-14, GM-15 |
+| Encounter danger (P) | Qualitative warning, not challenge rating | GM-02 |
+| Session Zero | Optional planning conversation | CANON-AND-SESSION-ZERO, GM-16 |
+| Random table / Reward size (P) | GM inspiration and reward guidance | GM-11, GM-12 |
+| Handout / Clue route | Player-facing evidence and independent discovery routes | GM-13, F15 |
+
+## Block 3 ownership expansion (P)
+
+Each line has one owning book. These subdivide the broad index entries, not relocate mechanics. Other books reference the owning source.
+
+| Mechanic or aid | Owning book | Source |
+|---|---|---|
+| Identity, age and succession | Core Rulebook | F07A |
+| Languages | Core Rulebook | F07B, DESIGN-NOTES 3.3 |
+| General skill examples | Core Rulebook | F09B |
+| Post-play corrections | Core Rulebook | F10 |
+| Standard actions and initiative | Core Rulebook | F11, F11A |
+| Generic weapon and combat conditions | Core Rulebook | F12A, F12B |
+| Specific equipment catalogue statistics | Equipment Compendium | F12A, F17 |
+| Optional minions, mobs and force clashes | GM Handbook | F12C |
+| Lingering injuries and less-lethal agreement | Core Rulebook | F13, F13A, F07A |
+| Pressure examples | Core Rulebook | F14A |
+| Physical security, technology intrusion and infiltration | Investigation Handbook | F15A, F15B, F15C |
+| Legal consequences | GM Handbook | F16A |
+| Lifestyle and income | Core Rulebook | F18A |
+| Core hazard procedure | Core Rulebook | F19C |
+| Hazard and animal catalogue | Survival Handbook | HAZARDS-AND-ANIMALS, F19A |
+| Disease catalogue | Survival Handbook | F20A |
+| Helpers | GM Handbook | F23A |
+| Optional Resolve | Core Rulebook | F28A |
+| Tone and lethality | Core Rulebook | F28B |
+| NPC templates and encounter danger | GM Handbook | GM-05, GM-02 |
+| Session Zero full procedure and worksheet | GM Handbook | GM-16 |
+| Random tables and rewards | GM Handbook | GM-11, GM-12 |
+| Handout creation procedure | GM Handbook | GM-13 |
+| First-session checklist and desk reference | GM Handbook | GM-14, GM-15 |
+| Dead Air scenario and specific handouts | Zero Day | F26, GM-13 kit, docs/manuscripts/zero-day/ |
+
+F20A Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
+
+**Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. **Acceptance:** tests/block3-reference.test.mjs checks selected ownership references. Not playtested; F36 must test lookup usability.

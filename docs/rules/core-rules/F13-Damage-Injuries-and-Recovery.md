@@ -39,3 +39,8 @@ Standard HP and most consequential unresolved condition; Advanced individual inj
 
 ## Analytical validation and dependencies
 Boundary tests cover HP3/8/16/20, severity thresholds, deterioration, stabilization and retained boxes, recovery caps, stamina and sleep. Low HP can reach zero from a single abstract harm event; severity is not reduced merely by low remaining HP. F36 must test mortality pacing, care access, participation during recovery and rest availability. F17 equipment, F19/F20 environment and F14 psychology remain separate. No source numerical changes or real clinical claims.
+
+## Optional less-lethal table (P)
+At Session Zero, a table may choose a less-lethal campaign and record it alongside the F28B lethality dial. Favor feasible noninjurious objectives, restraint, surrender and withdrawal under F12; genuinely noninjurious effects use stamina, not HP. For mortality alternatives use F07A's optional Gentle or No death choices only by explicit table agreement; those proposals remain subject to Jason's approval. The F28B dial governs instability settings, and the chosen F07A alternative governs the outcome where enabled. Neither intent nor a label converts a harmful act into safe harm. Default F13 harm, recovery and mortality remain unchanged.
+
+**Judgment-call register:** (P) Cross-reference and explicit agreement procedure only; no new mechanic or number. **Acceptance:** `tests/block3-reference.test.mjs` checks the owner pointers. Not playtested; F36 must test whether the variant supports the agreed tone without removing meaningful consequences.
