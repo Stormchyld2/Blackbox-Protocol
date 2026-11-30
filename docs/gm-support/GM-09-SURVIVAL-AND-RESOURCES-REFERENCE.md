@@ -41,3 +41,14 @@ Character ____ | Date ____ | Food shortage ____ | Water shortage ____ | Fully su
 Declare the warning, threatened character, feasible avoidance, applicable harm profile and next consequential exposure interval. Routine avoidance needs no roll. Use a relevant D100 check for uncertain avoidance, or F13 resistance for ongoing internal exposure rather than both for the same event. F12B governs area effects and ongoing Burning. Apply D20 environmental harm without degree bonuses, subtract genuinely applicable protection once, then apply F13 injury severity. Stop the exposure when clear and record the next review on the campaign clock. Weather alone does not cause HP loss; F19B owns exertion and F20 owns ration demand. Use F14 only for a distinct pressure event.
 
 Hazard ID/profile ____ | Warning/avoidance ____ | Exposure interval ____ | Protection ____ | Harm/condition ____ | Next review ____.
+
+## Equipment and load desk reference (F17)
+Use the existing character inventory or shared stores record; track one authoritative item or lot, owner/custodian, location, access, quantity, condition and relevant mass. Reserved stock reduces availability, not physical quantity; consumption or transfer changes stock once. Condition is usable, degraded or unusable; wear is recorded when established, not automatically each day. Use F21 for repair, GM-02/F12A for combat statistics and GM-08/F19B for travel effects.
+
+| Load band (F17 provisional, playtest required) | Carried mass / carrying reference |
+|---|---|
+| Normal | Up to 1 |
+| Burdened | Above 1 through 1.5 |
+| Heavily burdened | Above 1.5 |
+
+Carrying reference = effective STR × 0.5 kg, or approximately STR × 1.10231 lb. Convert once because inventory uses pounds and ounces. Example STR 50 gives about 55.12 lb; 60 lb carried is burdened. Include carried containers and contents once; exclude remote stock. Reference is not a hard maximum; adjudicate feasibility and zero reference separately. Apply load consequences once, not as a second travel modifier.
