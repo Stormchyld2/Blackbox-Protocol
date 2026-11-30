@@ -1,5 +1,5 @@
 # GM-09 — Survival and Resource Reference
-**Sources:** `notes/DESIGN-NOTES.md` F17, F19–F20, §7.3; §§4.3–4.4. **Status:** Baseline approved; **fractional shortage correction and thresholds remain pending owner confirmation and human playtest**. Draft mechanics below are clearly marked, not final canon.
+**Sources:** `notes/DESIGN-NOTES.md` F17, F19–F20, §7.3; §§4.3–4.4. **Status:** Deprivation correction and Standard lookup approved 2026-11-30 (Block 2 decision sheet); human playtest required.
 
 ## Daily baseline (approved)
 | Resource | Default demand |
@@ -18,17 +18,26 @@ GM declares altered demand before the interval when fictional conditions justify
 
 Count inventory **once**: ownership in F17, consumption in F20, production/repair in F21–F22. Identify finite, renewable, recoverable, manufacturable and environmental sources. No automatic replenishment.
 
-## Provisional deprivation worksheet — NOT APPROVED AS FINAL
-Design Notes §7.3 proposes fractional food and water shortage counters, unrecovered shortage stamina, and the thresholds below. **Do not silently enforce this draft in a published game or claim its numbers are locked.** It requires owner confirmation and playtest.
+## Deprivation quick reference — approved, playtest required
+Use the following thresholds in all modes; Standard uses whole days and Advanced/Simulation use fractional counters.
 
-| Draft condition | Water shortage counter | Food shortage counter | Draft effect |
+| Condition | Water shortage counter | Food shortage counter | Effect |
 |---|---:|---:|---|
 | Deprived | 2+ | 4+ | −10 to physical tasks; no HP recovery |
-| Severely deprived | 3+ | 7+ | −20 physical/sustained concentration; no HP recovery or sleep-based stamina recovery |
+| Severely deprived | 3+ | 7+ | −20 physical/sustained concentration; no HP recovery or sleep-based stamina recovery; sleep does not qualify for stress recovery |
 | Critical deprivation | 5+ | 21+ | −30 or infeasible; life-threatening condition only when GM establishes and records reason |
 
-**Draft counter method:** Daily add missing fraction of declared demand; fully met day subtracts 0.25 from that category, minimum zero. A fully unmet category costs 5 stamina; partial shortage costs ceil(5 × missing fraction). Shortage stamina remains unrecovered until both counters clear; no double charge for the same day. This is a **playtest proposal**, not a physiology model. Deprivation penalties use the highest applicable injury-type penalty once; stress remains separate. The first severe deprivation event in an episode is a moderate pressure event under §4.4 (draft).
+**Advanced/Simulation counter method:** Daily add missing fraction of declared demand; fully met day subtracts 0.25 from that category, minimum zero. A fully unmet category costs 5 stamina; partial shortage costs ceil(5 × missing fraction). Shortage stamina remains unrecovered until both counters clear; no double charge for the same day. This is an approved fictional mechanic, not a physiology model. Deprivation penalties use the highest applicable injury-type penalty once; stress remains separate. The first severe deprivation event in an episode is a moderate pressure event under §4.4 (10 stress).
 
-**Other supply use (draft §7.3):** Standard ammunition uses per encounter when fired; medical use per stabilization/daily care; repair use per project. Keep these provisional pending confirmation.
+**Other supply use (approved §7.3):** Standard ammunition uses per encounter when fired; medical use per stabilization/daily care; repair use per project.
+
+**Standard whole-day lookup:** At least half of declared demand counts as supplied; below half counts as an unsupplied day and costs 5 stamina per unmet category. Every four consecutive fully supplied days remove one counted day for that category, minimum zero. Keep food and water separate; apply the table above and existing shortage recovery limits. Once both counters clear, ordinary recovery can restore protected shortage stamina loss; it is not automatically refunded. Record each review once.
+
+Character ____ | Date ____ | Food shortage ____ | Water shortage ____ | Fully supplied streaks ____ | Unrecovered shortage stamina ____ | Condition ____ | Next review ____.
 
 **GM boundary:** Use existing injury, stress and environmental harm rules where applicable. No independent dehydration death clock or real-world treatment claims.
+
+## Environmental hazard quick reference (F19C — source status: proposed, playtest required)
+Declare the warning, threatened character, feasible avoidance, applicable harm profile and next consequential exposure interval. Routine avoidance needs no roll. Use a relevant D100 check for uncertain avoidance, or F13 resistance for ongoing internal exposure rather than both for the same event. F12B governs area effects and ongoing Burning. Apply D20 environmental harm without degree bonuses, subtract genuinely applicable protection once, then apply F13 injury severity. Stop the exposure when clear and record the next review on the campaign clock. Weather alone does not cause HP loss; F19B owns exertion and F20 owns ration demand. Use F14 only for a distinct pressure event.
+
+Hazard ID/profile ____ | Warning/avoidance ____ | Exposure interval ____ | Protection ____ | Harm/condition ____ | Next review ____.
