@@ -1,6 +1,6 @@
 # Stage 4 — Player Handbook and GM Handbook publication handoff
 Date: 2026-11-30. Status: initiated; editorial integration checklist, not manuscript or release approval.
-Authority: Forward Roadmap phase 4; F29; DESIGN-NOTES; CA-01–20 audit; existing GM-01–17.
+Authority: Forward Roadmap phase 4; F29; DESIGN-NOTES; CA-01–21 audit (including owner-resolved starting money); existing GM-01–17.
 Player Handbook is the owner-approved reader-facing name for the shared Core publication. Existing Core Rulebook file paths are retained for compatibility. Do not edit the separate manuscript or draft GM Handbook/Zero Day without separate authorization.
 
 ## Stage 3 evidence and limitations
@@ -19,7 +19,7 @@ Player Handbook is the owner-approved reader-facing name for the shared Core pub
 | 3–4 Attributes and skills | Seven attributes, current derived formulas, half governing attribute baseline, occupational/personal points and caps; competency applied once | F07–09, Design Notes; CA-01/02 |
 | 5 Combat | D20 initiative, six-second round, reaction limits, D20 harm profiles, armor cap 3, cover, conditions, grapple/chase/reload/rapid fire; nonviolent exit | F11/F12/F12A/B, GM-02; CA-04/11 |
 | 6 Injury/stress | Penetrating harm severity, stabilization and deterioration, recovery, stress highest band; optional lethality dial | F13/F14/F28B, GM-03/04; CA-06/07 |
-| 7–8 Equipment/economy | Ownership, lb/oz, load reference, access, transactions, costs, scarcity; avoid duplicate ledgers | F17/F18/F18A, GM-09/10; CA-10 |
+| 7–8 Equipment/economy | Ownership, lb/oz, load reference, access, transactions, costs, scarcity; standard BP $2,500 total starting funds split between cash and bank; one monthly net income/lifestyle/debt summary; avoid duplicate ledgers | F17/F18/F18A, GM-09/10; CA-10/21 |
 | 9 Time/travel/survival | Current travel tables and corrected shortage lookup; protected recovery; distinguish provisional hazards | F11/F19/F20, Design Notes 7.3, GM-08/09; CA-12 |
 | 10 Projects | Crafting/construction labor, prerequisites, material conservation, quality; distinguish R02 progress | F21/F22, GM-17; CA-14 |
 | 11 Development | Current training tables C6/C7, credit modes, nonspendable CDR slots, no global gate, D20 advancement, downtime and continuity | F09/F10, Nov 26 revision, GM-17; CA-13/17 |
@@ -47,7 +47,7 @@ Each chapter uses existing rules and aids; no duplicated authoritative tables un
 Player Handbook (shared rules); GM Handbook (adjudication and GM tools); Quick Start Rules (condensed teaching); Zero Day (starter scenario, separate authorization); Signal Lost and Dead Zone (era-specific content); Transition Handbook (continuity); Equipment Compendium (item catalogue); Survival Handbook (specialized resource, crafting and settlement content); Investigation Handbook (specialized cases); Anomaly Compendium (optional anomalies); Homebrew Creators Guide (compatible extension). Existing publication files remain intact. No thirteenth book.
 
 ## Exit gates
-1. Verify every CA row against actual reader-facing handoff and source status, including proposed legal/environmental content; avoid presenting proposals as approved.
+1. Verify every CA-01–21 row against actual reader-facing handoff and source status, including proposed legal/environmental content; avoid presenting proposals as approved.
 2. Confirm author accepts the chapter mapping and completes the creation-to-play example and cross-reference checklist.
 3. Reconcile current GM aids and chart labels with latest rules; keep printable outputs versioned and physical tests pending.
 4. Record unresolved editorial items and owner decisions; Stage 5 independent GM/player trial, actual print, scenario acceptance and final release approval remain open.
