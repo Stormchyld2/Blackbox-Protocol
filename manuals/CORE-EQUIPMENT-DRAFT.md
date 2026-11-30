@@ -262,7 +262,7 @@ The following 24 models are fictional game products. Each listed capacity is its
 | FW-023 | Rook SAW | 5.56mm squad automatic support weapon | Belt-fed; 100-load box | 17 lb | $6,000–$12,000 restricted |
 | FW-024 | Rook GPMG | 7.62mm general-purpose machine gun | Belt-fed; 100-load box | 24 lb | $9,000–$18,000 restricted |
 
-**Combat numbers (Proposed, 2026-11-30):** harm profile, range-band modifiers, reload cost and rapid-fire tags for FW-001 to FW-024 are now in `docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md` (machine-readable copy `notes/FIREARM-COMBAT-STATS.json`). They are proposed and need owner review and playtesting; price, mass and availability remain the values in this table.
+**Combat numbers (approved by Jason 2026-11-30, playtest required):** harm profile, range-band modifiers, reload cost and rapid-fire tags for FW-001 to FW-024 are now in `docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md` (machine-readable copy `notes/FIREARM-COMBAT-STATS.json`). They are owner-approved and still need playtesting; price, mass and availability remain the values in this table.
 
 ## Accessories and compatibility
 

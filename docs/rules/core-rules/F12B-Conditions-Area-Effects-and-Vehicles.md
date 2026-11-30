@@ -1,8 +1,8 @@
 # F12B — Conditions, Area Effects and Vehicle Combat
 
-Fictional tabletop reference. Companion to F12, F12A, F13 and F14. **Status: Proposed, playtest required.** Uses only D100 checks, the R03 ladder, the single D20 harm roll and the existing F12/F13 outcome ladders. No new dice, pools or tracks except the vehicle **Hull** pool in Section 4. Explosive and incendiary entries are abstract game classes: they carry no composition, construction or deployment detail and imply no real-world performance.
+Fictional tabletop reference. Companion to F12, F12A, F13 and F14. **Status: Approved by Jason 2026-11-30 (all judgment calls, as drafted); numbers still need playtesting.** Uses only D100 checks, the R03 ladder, the single D20 harm roll and the existing F12/F13 outcome ladders. No new dice, pools or tracks except the vehicle **Hull** pool in Section 4. Explosive and incendiary entries are abstract game classes: they carry no composition, construction or deployment detail and imply no real-world performance.
 
-**Marking.** *(P)* is a judgment call; Section 5 lists them all.
+**Marking.** *(P)* marks a judgment call; Jason approved every (P) as drafted on 2026-11-30 (Section 5). The marker stays so playtests know which values were design choices.
 
 ## 1. Conditions
 
@@ -82,7 +82,7 @@ Vehicles reuse the chase subsystem (F12), the collision hazard H-12 and the ordi
 | Farm tractor | EQ-114 | 16 | 2 | Slow | Open |
 | Rowboat or canoe | EQ-116 | 4 | 0 | Slow | Open |
 
-All values are Proposed (P), on the same 2–20 range as character HP.
+All values are approved judgment calls (P), on the same 2–20 range as character HP.
 
 **Driving.** Holding a course on a clear road is routine and uses the movement allowance. Maneuvering in a consequential situation (pursuit, evasion, ramming) uses the driver's main action. In a chase, the opposed check is the one F12 already defines. A vehicle two or more speed classes faster than the other keeps or breaks contact without rolling (routine); the slower vehicle cannot close at all.
 
@@ -101,7 +101,7 @@ All values are Proposed (P), on the same 2–20 range as character HP.
 
 Vehicle damage never double-counts: harm to Hull and harm to occupants are separate events from one roll.
 
-## 5. Judgment-call register (all Proposed)
+## 5. Judgment-call register (all approved 2026-11-30, playtest required)
 
 1. Prone, Dazed and light/dark penalties and the −40 infeasible guideline.
 2. Unconscious is tied to the unstable/stable split at zero HP, and the wake rule.

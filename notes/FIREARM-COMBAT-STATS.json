@@ -1,5 +1,5 @@
 {
- "status": "Proposed; see docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md. Source of truth for the rule text is that file; this JSON is the machine-readable copy checked by tests/f12a-weapons-reference.test.mjs.",
+ "status": "Approved by Jason 2026-11-30, playtest required; see docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md. Source of truth for the rule text is that file; this JSON is the machine-readable copy checked by tests/f12a-weapons-reference.test.mjs.",
  "firearms": [
   {
    "id": "FW-001",
@@ -176,7 +176,7 @@
    "model": "Alder Field .22",
    "weaponClass": "Light rifle",
    "profile": "High",
-   "profileBasis": "Proposed exception",
+   "profileBasis": "Approved exception",
    "bands": {
     "engaged": -10,
     "near": 0,
@@ -278,7 +278,7 @@
    "model": "Vesper K9",
    "weaponClass": "SMG/PDW",
    "profile": "High",
-   "profileBasis": "Proposed exception",
+   "profileBasis": "Approved exception",
    "bands": {
     "engaged": 0,
     "near": 0,
@@ -295,7 +295,7 @@
    "model": "Vesper S9",
    "weaponClass": "SMG/PDW",
    "profile": "High",
-   "profileBasis": "Proposed exception",
+   "profileBasis": "Approved exception",
    "bands": {
     "engaged": 0,
     "near": 0,
@@ -312,7 +312,7 @@
    "model": "Alder PDW",
    "weaponClass": "SMG/PDW",
    "profile": "High",
-   "profileBasis": "Proposed exception",
+   "profileBasis": "Approved exception",
    "bands": {
     "engaged": 0,
     "near": 0,
@@ -346,7 +346,7 @@
    "model": "Hartwell Wayfarer",
    "weaponClass": "Light rifle",
    "profile": "High",
-   "profileBasis": "Proposed exception",
+   "profileBasis": "Approved exception",
    "bands": {
     "engaged": -10,
     "near": 0,
