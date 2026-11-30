@@ -1,6 +1,6 @@
 # Starting inventory packages
 
-Status: **Proposed (requested by Jason 2026-11-25); not an approved rule until Jason approves.** Reusable inventory packages that give every one of the 352 occupations a starting kit **without per-occupation invention**: each kit is assembled from existing data (the occupation's family and its first two ordered skills in OCCUPATION-INDEX.json) and item IDs from EQUIPMENT-CATALOGUE.md. Machine-readable copy: STARTING-INVENTORIES.json.
+Status: **Approved by Jason 2026-11-29** (proposed 2026-11-25 at his request). Kits remain subject to GM approval and actual carried load, as stated below. Reusable inventory packages that give every one of the 352 occupations a starting kit **without per-occupation invention**: each kit is assembled from existing data (the occupation's family and its first two ordered skills in OCCUPATION-INDEX.json) and item IDs from EQUIPMENT-CATALOGUE.md. Machine-readable copy: STARTING-INVENTORIES.json.
 
 ## Six pregen-specific corrections (2026-11-25)
 O-291 Chef uses EQ-076 Cookset instead of EQ-030 Hand saw for its ordinary kit. Other generic Crafting-family occupations are unchanged. For the six pregenerated characters, ownership and stored/issued status are specified in PREGENERATED-CHARACTERS.md: work radios and other agency gear require assignment, Priya's heavy tools stay at the garage unless carried, and Samuel's EQ-064 consists only of ordinary nonprescription medications. These access notes do not award extra equipment.
