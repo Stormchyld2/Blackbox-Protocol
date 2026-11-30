@@ -58,18 +58,21 @@ def deprivation_day(counters, streaks, protected, supplied, stamina_max, mode):
         if not 0 <= fraction <= 1: raise ValueError("invalid supplied fraction")
         if mode == "Standard":
             if fraction < .5:
-                counters[i] += 1
+                counters[i] += 2
                 loss += 5
+            elif fraction < 1:
+                counters[i] += 1
+                loss += 3
             streaks[i] = streaks[i] + 1 if fraction == 1 else 0
             if streaks[i] == 4:
-                counters[i] = max(0, counters[i] - 1)
+                counters[i] = max(0, counters[i] - 2)
                 streaks[i] = 0
         else:
             missing = 1 - fraction
             counters[i] = max(0, counters[i] + missing if missing else counters[i] - .25)
             loss += math.ceil(5 * missing)
     protected = min(stamina_max, protected + loss)
-    w, f = counters
+    w, f = (x / 2 for x in counters) if mode == "Standard" else counters
     condition = ("CRITICAL" if w >= 5 or f >= 21 else "severe" if w >= 3 or f >= 7
                  else "deprived" if w >= 2 or f >= 4 else "ok")
     return protected, condition, loss
