@@ -29,3 +29,6 @@ Session log, objective state, timeline, NPC/faction links, evidence, unresolved 
 
 ## Block 3 manuscript pointer
 The proposed playable Dead Air scenario and separated GM-13 handout pages are in `docs/manuscripts/zero-day/`. This closes the missing draft, not F36 playtesting or final publication acceptance. Custom characters remain valid; pregens are not approved by this work.
+
+## Open-world campaign creation procedure
+[GM-18](../../gm-support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md) operationalizes this foundation through Quick Start and Guided Creation, ongoing continuity and optional worksheet sources. The Shared Workshop walkthrough is instructional, not required canon. Existing rule owners remain authoritative; no mandatory adventure, investigation, combat, collapse or software. Human and physical print acceptance remain open.
