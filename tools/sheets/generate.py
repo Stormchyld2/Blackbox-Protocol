@@ -129,7 +129,7 @@ def character_sheet():
         ("Init. modifier (IM)", "floor((I−50)/10); score = D20 + IM"),
         ("Movement (M)", "floor((STR+DEX+CON)/3)"),
         ("Walk m / 6 s", "max(1, floor(M/5))"),
-        ("Carry ref (kg)", "STR × 0.5"),
+        ("Carry ref (lb)", "effective STR × 1.10231"),
         ("Recovery (R)", "floor((2×CON+WIL)/3)"),
     ]
     derived_html = "".join(f'<div class="field"><label>{l}</label><span class="formula">{f}</span></div>' for l, f in derived)
@@ -167,12 +167,12 @@ def character_sheet():
       <h2>Stress (0–100)</h2>
       <div class="field"><label>Current stress</label></div>
       <div class="bands" style="margin-top:6px">
-        <div><b>Composed</b><span class="note">below ceil(P/2)</span></div>
-        <div><b>Strained −5</b><span class="note">from ceil(P/2):</span></div>
-        <div><b>Pressured −10</b><span class="note">from P:</span></div>
-        <div><b>Overwhelmed −20</b><span class="note">from min(100, P+25):</span></div>
+        <div><b>Composed</b><span class="note">below max(1, ceil(P/2))</span></div>
+        <div><b>Strained −5</b><span class="note">from max(1, ceil(P/2)):</span></div>
+        <div><b>Pressured −10</b><span class="note">from max(1, P):</span></div>
+        <div><b>Overwhelmed −20</b><span class="note">from max(1, min(100, P+25)):</span></div>
       </div>
-      <p class="note">Penalty only on tasks affected by pressure. Quiet safe hour −5; 8 h sleep −20; support once a day −5.</p>
+      <p class="note">Highest applicable band only; penalty only on affected tasks. Safe quiet hour −5; adequate 8 h sleep −20 instead of hourly recovery; successful consensual support −5 once daily. No recovery under acute threat.</p>
     </div>
   </section>
   <section>
@@ -198,7 +198,7 @@ def character_sheet():
     <div>
       <h2>General skills</h2>
       <div class="wrap"><table><thead><tr><th>Skill</th><th>Gov.</th><th>Base ½</th><th>Occ.</th><th>Pers.</th><th>Underlying</th><th>Deficit</th><th>Marks</th></tr></thead><tbody>{sk_rows}</tbody></table></div>
-      <p class="note">Base = half the governing attribute, rounded down. Occupational: the profile's ordered +30/+25/+20/+15/+10. Personal: 100 points, max 20 per skill. Starting ceiling 85, learned ceiling 99. Advancement mark: D100 above underlying gives +1D4.</p>
+      <p class="note">Base = half the governing attribute, rounded down. Occupational: the profile's ordered +30/+25/+20/+15/+10. Personal: 100 points, max 20 per skill. Starting ceiling 85, learned ceiling 99. Advancement mark: D100 above underlying: roll D20; 1–5 = +1, 6–10 = +2, 11–15 = +3, 16–20 = +4 (F10).</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px;min-width:0">
       <div>
@@ -230,11 +230,11 @@ def character_sheet():
   <header class="mast"><h1>Equipment and background</h1><span class="sub">Character record · continued</span></header>
   <section>
     <h2>Equipment carried</h2>
-    {table(["EQ-ID", "Item", "Qty", "Mass kg", "Cond.", "Harm / armor", "Range bands", "Skill", "Notes"], 13)}
+    {table(["EQ-ID", "Item", "Qty", "Mass lb/oz", "Cond.", "Harm / armor", "Range bands", "Skill", "Notes"], 13)}
     <p class="note">Condition: usable / degraded (−10 to tasks relying on it) / unusable. Harm: one D20 (1–5→1, 6–10→2, 11–15→3, 16–20→4), plus profile Low +0 / Moderate +1 / High +2 / Extreme +3 and success degree +0/+1/+2/+3, minus applicable armor 0–3 once.</p>
   </section>
   <section class="grid g4">
-    {field("Total carried mass (kg)")}{field("Load ratio (mass ÷ carry ref)")}{field("Load band (provisional)")}{field("Armor worn: rating and covers")}
+    {field("Total carried mass (lb/oz)")}{field("Load ratio (mass ÷ carry ref)")}{field("Load band (provisional)")}{field("Armor worn: rating and covers")}
   </section>
   <p class="note">Provisional load bands (F17, proposed): ratio ≤ 1 normal, above 1 burdened, above 1.5 heavily burdened. Bulk 0–3 only in Advanced or Simulation play.</p>
   <section class="grid g4">
@@ -330,10 +330,10 @@ def trackers():
   <section class="grid g4">{field("Character or group", "span2")}{field("Start date")}{field("Declared demand changes")}</section>
   <section>
     <h2>Daily review</h2>
-    <div class="wrap"><table><thead><tr><th>Day</th><th>Water: met / half / unmet</th><th>Water counter</th><th>Food: met / half / unmet</th><th>Food counter</th><th>Stamina cost</th><th>Condition</th><th>Supplies used</th><th>Notes</th></tr></thead><tbody>{surv_rows}</tbody></table></div>
+    <div class="wrap"><table><thead><tr><th>Day</th><th>Water: met / half / unmet</th><th>Water counter</th><th>Food: met / half / unmet</th><th>Food counter</th><th>Stamina cost / protected total</th><th>Condition</th><th>Supplies used</th><th>Notes</th></tr></thead><tbody>{surv_rows}</tbody></table></div>
   </section>
   <section class="ref">
-    <p class="note">Demand: 1 food and 1 water ration per character per day. An entirely unmet category costs 5 stamina; a partly met one costs 5 × missing fraction, rounded up (half ration 3). Counter (quarter steps): add the missing fraction each day, subtract 0.25 on a fully met day, minimum 0. Standard-mode whole-day thresholds are awaiting a ruling (BLOCK2 decision sheet).</p>
+    <p class="note">Demand: 1 food and 1 water ration per character per day. Standard: at least half supplied counts as supplied; below half adds one day and costs 5 stamina per category. Four consecutive fully supplied days remove one counted day. Advanced/Simulation: add missing fraction; fully met day subtracts 0.25; cost ceil(5 × missing fraction). Counters minimum 0. Shortage stamina stays protected until both counters clear, then ordinary recovery applies; no automatic refund or double charge.</p>
     <p class="note">Deprived (water 2+, food 4+): −10 physical, no HP recovery. Severely deprived (water 3+, food 7+): −20 physical and sustained concentration, no HP recovery, sleep restores no stamina. Critical (water 5+, food 21+): −30 or infeasible; GM may declare a life-threatening condition.</p>
     <p class="note">Ammunition: one use per encounter with ranged fire (Standard). Medical: one use per stabilization or daily care assessment. Repair: one use per repair project.</p>
   </section>
@@ -344,7 +344,7 @@ def trackers():
     proj_block = f"""
   <section class="grid g4">{field("Goal", "span2")}{field("Lead skill")}{field("Competency required")}</section>
   <section class="grid g4">{field("Scale or size class")}{field("Labor hours required")}{field("Workers assigned / max")}{field("Elapsed minimum")}</section>
-  <section class="grid g4">{field("Interval")}{field("Progress target (3 / 6 / 10)")}{field("Deadline")}{field("Difficulty")}</section>
+  <section class="grid g4">{field("Interval")}{field("R02 target (3 / 6 / 10; otherwise N/A)")}{field("Deadline")}{field("Difficulty")}</section>
   <div class="track" style="grid-template-columns: repeat(10, 1fr)">{prog}</div>
   {table(["Interval / date", "Labor h", "Result", "Progress", "Materials and notes"], 9)}"""
     t5 = f"""
@@ -353,7 +353,7 @@ def trackers():
   <section><h2>Project A</h2></section>{proj_block}
   <section><h2>Project B</h2></section>{proj_block}
   <section class="ref">
-    <p class="note">Extended task progress: critical +4, exceptional +3, strong +2, standard +1, failure 0, critical failure 0 plus a declared setback. Crafting and construction: progress = min(1, credited labor ÷ required labor) with one D100 at the point of meaningful uncertain completion; scale 5+ may declare stages, each with its own check.</p>
+    <p class="note">Extended task progress: critical +4, exceptional +3, strong +2, standard +1, failure 0, critical failure 0 plus a declared setback. For labor projects do not use R02 progress boxes. Crafting and construction: progress = min(1, credited labor ÷ required labor) with one D100 at the point of meaningful uncertain completion; scale 5+ may declare stages, each with its own check.</p>
   </section>
   {footer("Trackers", 5, total)}
 </div>"""
