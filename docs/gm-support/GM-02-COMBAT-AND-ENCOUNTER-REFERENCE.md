@@ -52,7 +52,7 @@
 **Example:** D20 **12** gives base harm **3**; Moderate +1, Strong +1, armor 2 ⇒ **3 HP lost**. The previous D6 example is superseded. Profiles are abstract, not real-world weapon specifications.
 
 
-## Weapon, range and condition quick reference (proposed)
+## Weapon, range and condition quick reference (approved 2026-11-30)
 Full text in F12A and F12B. Class harm: unarmed and improvised Low; knives, hatchets, clubs Moderate; axes, machetes, bows, handguns, SMGs High; rifles, shotguns, support weapons Extreme.
 
 | Weapon class | Engaged | Near | Far |
