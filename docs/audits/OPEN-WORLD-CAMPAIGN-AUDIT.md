@@ -8,7 +8,7 @@
 | OW-2 | Business and commerce | GM/player support drafts completed; optional demand question and human/print verification pending |
 | OW-3 | Exploration and adventure | GM/player support drafts completed; travel rounding clarification and human/print verification pending |
 | OW-4 | Society and organizations | GM/player support drafts completed; source consistency and human/print verification pending |
-| OW-5 | Survival and reconstruction | Pending |
+| OW-5 | Survival and reconstruction | GM/player support drafts completed; specialized content and human/print verification pending |
 
 Classifications: existing procedure; guidance needed; possible mechanic gap requiring owner review; unverified. Scope approval of working procedures does not certify actual playability.
 
@@ -108,3 +108,26 @@ F16A says move one step at a time, but permits skipped steps during Signal Lost;
 
 ### Support delivery
 GM-17 civic/organizational procedures and examples committed 4e907fb0604066f261f7b8749ea8e9aa8a4c6179; matching player-facing outline insert committed 5fb99ad4292bc1436f6c041d23845cd800259097. Reuse existing social cards, organization/faction records and event ledger. No new mandatory tracks or manuscripts edited. Human F36 and print verification remain open. Next OW-5.
+
+## OW-5 — survival and reconstruction
+Reviewed F20/F20A, F21, F22, GM-09, Survival Handbook outline and progressive crafting plan; prior F17/F19/F22A/F23/F24 review informs dependencies.
+| Activity | Existing authority | Disposition |
+|---|---|---|
+| Household subsistence and deprivation | F20/F13/F14 | Current GM-09 lookup and protected recovery; old flat shortage text superseded |
+| Agriculture, husbandry, gathering and preservation | F20/F21/F19D | General production procedures sufficient for declared scenario yields; specialized crop/animal/output content unfinished |
+| Manufacturing and repair | F21/F17 | Approved single roll-under workmanship and project requirements; detailed recipes/material mappings outstanding |
+| Construction and infrastructure | F21/F22 | Existing labor, access, handover and service-capacity procedure |
+| Settlement management, education, healthcare, sanitation, energy | F22/F23/F24 | Capacity, staffing, inputs and actual demand; facility-specific conversions/content still need verification |
+| Disease and environmental hazards | F20A/F13/F19C | Existing working profiles; no new treatment or exposure calibration; preserve psychological recovery ruling |
+| Sustainable production and trade | F20/F18/F22 | Existing stock conservation, actual output and consent; no automatic replenishment or sales |
+
+Desk checks: 12/4=3 fully supplied days; stock 6-4+8-1=9; 2*8=16 labor; target 60 roll 30 gives margin 30 >= ceil(.35*60)=21 and LII caps quality at Superior. Clinic min(10,6,4,8)=4 and shortfall 4; min(10,6,7,8)=6 and shortfall 2. No human or CI execution claimed.
+
+### Remaining content and source reconciliation
+No confirmed new generic survival mechanic required for the walkthroughs. Detailed crop yields, herd production, seasonal and preservation references, actual recipe catalogue/material requirements, and facility-specific upkeep and unit conversions remain substantive content/calibration work, not completed by examples. If universal numeric production rules are desired, bring them to owner for approval first. Progressive crafting plan targets 50/150/400 cumulative recipes, not verified delivered counts. F21's later approved roll-under threshold section conflicts with stale candidate/provisional wording and historical roll-high tables; reconcile editorial status without altering approved thresholds. F20 older provisional shortage text must not override current 7.3. F20A preserves normal stress recovery when eligible; do not silently adopt unapproved physical effects. Verify exact disease decision status and applicable profile details before printing.
+
+### Support delivery
+GM-17 committed b23754bb26e3469374cc37aa23692033506c941b; Player Handbook outline committed cecc6db963c8e0ae2fd219ff469d2bf2f1610637. Existing GM-09/10/17 records reused. No manuscript edits, new mechanics or final print/physical playtest claim.
+
+## Five-block disposition
+All five activity domains now have initial mechanics coverage and matching GM/player support drafts. Remaining owner question: whether GM-established ordinary business demand/receipts are sufficient or optional standardized revenue generation is wanted. Existing travel rounding/recovery and legal/clock/status discrepancies require reconciliation. Specialized survival content remains separately outstanding. Next deliverable: unified Quick Start and ten-step Guided Campaign Creation, including worked multi-session open-world example and printable planning source; retain human F36, print and Stage 4 runtime gates. No forced adventure or era transition, no new mandatory system.
