@@ -1,4 +1,4 @@
-# Blackbox Protocol Core Rulebook
+# Blackbox Protocol Player Handbook
 
 Status: Approved publication concept; development outline, not a finished rulebook.
 
