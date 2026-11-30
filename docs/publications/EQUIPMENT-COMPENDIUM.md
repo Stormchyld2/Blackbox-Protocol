@@ -4,7 +4,7 @@
 
 ## Purpose and scope
 
-Equipment, tools, vehicles and resources across the Blackbox Protocol, Signal Lost and Dead Zone eras. The Core Rulebook owns universal equipment and inventory procedures under F17; this publication expands the catalogue and references those rules without inventing a competing inventory system.
+Equipment, tools, vehicles and resources across the Blackbox Protocol, Signal Lost and Dead Zone eras. The Player Handbook owns universal equipment and inventory procedures under F17; this publication expands the catalogue and references those rules without inventing a competing inventory system.
 
 ## Current source hierarchy
 
