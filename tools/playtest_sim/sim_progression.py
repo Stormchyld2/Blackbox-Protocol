@@ -81,10 +81,20 @@ for t in [35, 45, 55, 65, 75]:
     pf = (99 - clamp(t)) + 1
     print(f"| {t} | {st.mean(totA):.1f} h | {40 + 10*pf/100:.1f} h | {pf}% | 1% |")
 
-print("\n## R02 extended task: intervals to reach progress target\n")
+print("\n## R02 extended task: mean intervals among completed trials; unfinished percentage in parentheses\n")
+print("500-interval simulation cutoff; unfinished trials are not counted as completed.")
 print("| Target | Progress 3 | Progress 6 | Progress 10 |")
 print("|---:|---:|---:|---:|")
 PROG = {5: 4, 4: 3, 3: 2, 2: 1, 1: 0, 0: -1}
+
+def summarize_trials(completed, total):
+    unfinished = total - len(completed)
+    mean = f"{st.mean(completed):.1f}" if completed else "N/A"
+    return f"{mean} ({100 * unfinished / total:.2f}% unfinished)"
+
+assert summarize_trials([2, 4], 4) == "3.0 (50.00% unfinished)"
+assert summarize_trials([], 4) == "N/A (100.00% unfinished)"
+assert summarize_trials([500], 1) == "500.0 (0.00% unfinished)"
 for t in [30, 50, 70, 90]:
     row = []
     for goal in [3, 6, 10]:
@@ -93,6 +103,7 @@ for t in [30, 50, 70, 90]:
             p = 0; i = 0
             while p < goal and i < 500:
                 i += 1; d, _ = check(t, rng); p = max(0, p + PROG[d])
-            iv.append(i)
-        row.append(f"{st.mean(iv):.1f}")
+            if p >= goal:
+                iv.append(i)
+        row.append(summarize_trials(iv, N // 4))
     print(f"| {t} | " + " | ".join(row) + " |")
