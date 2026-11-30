@@ -34,6 +34,19 @@ jobs:
           assert [rules.advancement_gain(r) for r in range(1,21)] == [1]*5+[2]*5+[3]*5+[4]*5
           assert not hasattr(rules,'ELIG')
           print('Python training boundary assertions passed')
+          for mode in ('Standard','Advanced','Simulation'):
+              counters=[0,0]; streaks=[0,0]; protected=0
+              for day in range(1,11):
+                  protected, condition, loss = rules.deprivation_day(counters,streaks,protected,[.5,1],50,mode)
+                  assert loss==3
+                  assert counters[0] == (day if mode=='Standard' else day/2)
+                  assert condition == ('CRITICAL' if day>=10 else 'severe' if day>=6 else 'deprived' if day>=4 else 'ok')
+                  assert protected == min(50,3*day)
+              for day in range(4):
+                  protected, condition, loss = rules.deprivation_day(counters,streaks,protected,[1,1],50,mode)
+                  assert loss==0 and protected==30
+              assert counters[0] == (8 if mode=='Standard' else 4)
+          print('Half-ration and protected recovery regression assertions passed')
           PY
           python sim_progression.py | tee progression-results.md
         shell: bash
