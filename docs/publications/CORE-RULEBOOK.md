@@ -86,3 +86,18 @@ You may accept a contract, investigate an event, pursue a personal ambition, or 
 In Signal Lost and Dead Zone, evaluate actual infrastructure, access, supplies, local knowledge and hazards. Do not assume all routes or services fail solely because the era changes. Existing injury, recovery, trade and adaptation rules remain in force.
 
 GM reference: GM-08 travel worksheet, GM-06 evidence reference, GM-17 activity examples, GM-11 optional inspiration. No new skill, mandatory encounter, exploration currency, reward mechanic or check frequency.
+
+## Open-world player guidance — society and organizations (OW-4)
+Draft Player Handbook insert; separate manuscript untouched. F16/F16A, F23/F23A and F24 govern these activities.
+
+You may participate in your community, join an organization, form an association, seek a leadership role, negotiate public services or remain independent. Describe your goal to the GM. Establish who can make the relevant decision, what resources or permissions are available and what other people want. Routine agreements need no roll. Uncertain feasible outcomes use existing checks; success does not confer an office, credential or authority beyond the declared result.
+
+For example, residents want to reopen a reading room. They obtain permission to use the premises, agree on volunteer responsibilities and arrange payment for supplies. A council review is scheduled. Your character may help, propose alternatives, or pursue an unrelated goal. An uncertain negotiation may resolve a specific objection; actual approval still follows the institution's established fictional process.
+
+Standing describes how a named person or organization regards a particular audience, not your universal reputation or moral worth. A faction at +2 toward your association that receives a verified significant benefit may move to +4 under F16. Other audiences need not change. Standing is not spendable and does not automatically rise when you succeed at a check.
+
+Organizations can act independently of your character. Their projects depend on actual people, resources, permissions and time. You may found, join, leave, cooperate with or oppose them; membership does not make their assets yours. Leadership, obligations and asset transfers must be established in the fiction. A faction's progress clock, when used, records actual milestones rather than automatic political power.
+
+If a dispute or accusation arises, the GM establishes the fictional authority, evidence and applicable response using F16A. You may explain, challenge evidence, seek assistance, negotiate or accept the consequence where feasible. Suspicion is not guilt, and consequences do not automatically escalate. Actual institutions and local circumstances determine how the process works in each era. Agree on boundaries for sensitive scenes.
+
+Use existing character, agreement, property and campaign records. There is no mandatory political alignment, universal influence pool, extra advancement award or compulsory faction conflict. GM-07 and GM-17 provide adjudication and records; no new mechanics or release acceptance.
