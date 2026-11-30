@@ -1,6 +1,6 @@
 # Block 2 — Provisional items awaiting Jason's ruling
 
-**Status: Proposed. Nothing here is approved.** The Rules Completeness Benchmark listed three provisional items to decide before the books are final (survival counter correction, stacked armor cap, workmanship thresholds). Each has a recommendation, the arithmetic behind it and the one thing Jason must say. Tests: `tests/block2-calibration-reference.test.mjs`.
+**Status: Rulings 1 to 6 approved by Jason 2026-11-30 as drafted (survival counter with the Standard whole-day lookup, stacked armor cap 3, workmanship thresholds, lifestyle costs, travel numbers, lethality dial). All numbers still need playtest.** The Rules Completeness Benchmark listed three provisional items to decide before the books are final (survival counter correction, stacked armor cap, workmanship thresholds). Each has a recommendation, the arithmetic behind it and the one thing Jason must say. Tests: `tests/block2-calibration-reference.test.mjs`.
 
 ## 1. Survival counter correction (DESIGN-NOTES 7.3)
 
@@ -49,6 +49,10 @@
 
 **Jason must say:** approve (recommended), or ask for Exceptional to scale with target.
 
-## What changes if approved
+## Outcome (2026-11-30)
+
+All three items above are **Approved** as recommended. DESIGN-NOTES 7.3 (Advanced counter plus the Standard lookup in section 1), the F12 stacked-armor text and the F21 workmanship thresholds now read Approved, playtest required.
+
+## What changed on approval
 
 The three items move from Proposed to Approved in DESIGN-NOTES and the F-files, with the date. If Jason approves, run the Block 2 reference test again; it fails if any threshold changes.

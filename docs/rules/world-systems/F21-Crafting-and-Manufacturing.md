@@ -64,7 +64,7 @@ The user explicitly selected canonical R01–R03 **D100 roll-under** for craftin
 
 ## Candidate player-facing roll-under workmanship thresholds — mathematical test (2026-11-25)
 
-**Candidate only; not yet user-approved as final canonical numbers.** Let T be the canonical adjusted D100 target (1–99), r the natural die result, and margin M=T-r. Resolve canonical critical success/failure and success first. For a successful rolled project, assign quality in this priority order:
+**Approved by Jason 2026-11-30 (Block 2 ruling 3), playtest required; formerly candidate only.** Let T be the canonical adjusted D100 target (1–99), r the natural die result, and margin M=T-r. Resolve canonical critical success/failure and success first. For a successful rolled project, assign quality in this priority order:
 
 1. Exceptional if competency level 3+ and r <= E, where E=6 at level 3, 11 at level 4, 16 at level 5. This is equivalent to M >= T-E, preserving margin-of-success resolution. The chance is min(T,E)% for ordinary targets, including the natural 01 critical success. No Exceptional below level 3.
 2. Superior if level 2+ and M >= ceil(0.35*T), unless already Exceptional.

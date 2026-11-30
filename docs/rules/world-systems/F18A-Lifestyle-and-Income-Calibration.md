@@ -1,6 +1,6 @@
 # F18A — Lifestyle and Income Calibration
 
-Fictional tabletop reference. Companion to F18 (economics and trade), DESIGN-NOTES 7.2 and GM-10. **Status: Proposed, playtest required.** The approved method (monthly take-home pay minus one lifestyle cost minus significant debt payments) had no dollar figures. This file gives one monthly reference cost for each of the five lifestyle labels and a ladder of approximate 2026 US net monthly pay, so a GM and the sheet's money fields can be filled in. It adds no new mechanic, no tax, household or credit mini-game, and no itemized bills.
+Fictional tabletop reference. Companion to F18 (economics and trade), DESIGN-NOTES 7.2 and GM-10. **Status: approved by Jason 2026-11-30 (Block 2 ruling 4, as drafted); numbers still need playtest. Originally Proposed.** The approved method (monthly take-home pay minus one lifestyle cost minus significant debt payments) had no dollar figures. This file gives one monthly reference cost for each of the five lifestyle labels and a ladder of approximate 2026 US net monthly pay, so a GM and the sheet's money fields can be filled in. It adds no new mechanic, no tax, household or credit mini-game, and no itemized bills.
 
 **Marking.** *(P)* is a new number. Figures are rounded, illustrative 2026 US single-adult levels after tax, not a statistical survey, and the GM adjusts them for a costly or cheap place or a different campaign year (DESIGN-NOTES 7.2). Section 5 lists the judgment calls.
 

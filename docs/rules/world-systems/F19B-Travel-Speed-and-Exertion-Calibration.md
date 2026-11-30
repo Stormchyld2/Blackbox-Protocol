@@ -1,6 +1,6 @@
 # F19B — Travel Speed and Exertion Calibration
 
-Fictional tabletop reference. Companion to F19 (travel and environment), F19A (mounts), F13 (stamina), F17 (load bands) and GM-08. **Status: Proposed, playtest required.** F19 and GM-08 left the strategic speed and the stamina cost of travel uncalibrated. This file supplies one foot speed **v** per segment, a pace table, a terrain table and a day's journey, so F19A's mounted multiples have something to multiply. It adds no die and no new pool: exertion is the existing stamina track (S = floor((CON+WIL)/2), quiet-rest recovery floor(S/4) per hour, F13).
+Fictional tabletop reference. Companion to F19 (travel and environment), F19A (mounts), F13 (stamina), F17 (load bands) and GM-08. **Status: approved by Jason 2026-11-30 (Block 2 ruling 5, as drafted); numbers still need playtest. Originally Proposed.** F19 and GM-08 left the strategic speed and the stamina cost of travel uncalibrated. This file supplies one foot speed **v** per segment, a pace table, a terrain table and a day's journey, so F19A's mounted multiples have something to multiply. It adds no die and no new pool: exertion is the existing stamina track (S = floor((CON+WIL)/2), quiet-rest recovery floor(S/4) per hour, F13).
 
 **Marking.** *(P)* is a new number or judgment call. Section 6 lists them. Fictional gameplay figures, not training or medical advice.
 
