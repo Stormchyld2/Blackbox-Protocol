@@ -17,7 +17,7 @@
 | No reaction available | Resolve ordinary attack check |
 | End | Stakes resolved, withdrawal/disengagement, or meaningful opposition ends |
 
-**Standard actions (proposed):** aim, help, hide, take cover, use item and the rest are listed in F11A. Minions, mobs and force clashes (optional) are in F12C.
+**Standard actions (proposed):** aim, help, hide, take cover, use item and the rest are listed in F11A. Minor NPCs, NPC Groups and force clashes (optional) are in F12C.
 
 ## Cover and attack modifiers
 | Situation | Modifier / outcome |

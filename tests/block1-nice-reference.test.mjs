@@ -5,7 +5,7 @@ const ok=(c,m)=>{if(!c)throw Error('failure '+m);checks++};
 const rd=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const files={
  F07A:'docs/rules/characters/F07A-Personal-Identity-Age-and-Succession.md',
- F12C:'docs/rules/core-rules/F12C-Minions-Mobs-and-Group-Conflict.md',
+ F12C:'docs/rules/core-rules/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md',
  F13A:'docs/rules/core-rules/F13A-Lingering-Injuries.md',
  F15C:'docs/rules/world-systems/F15C-Infiltration-and-Heist.md',
  F16A:'docs/rules/world-systems/F16A-Law-and-Legal-Consequences.md',
@@ -29,15 +29,15 @@ attrs.STR-=5;attrs.INT+=5;eq(tot(attrs),350,'aging preserves total');
 eq(1+2,3,'F13A example progress');
 // F23A command limit
 const lim=pre=>Math.max(1,Math.floor(pre/25));eq(lim(1),1);eq(lim(24),1);eq(lim(25),1);eq(lim(50),2);eq(lim(75),3);eq(lim(99),3);
-// F12C mob hit distribution over D100 vs defender
+// F12C NPC Group hit distribution over D100 vs defender
 const hits=(a,d)=>{ // attacker target a, defender target d; returns avg hits over all 10000 pairs
   const cat=(t,r)=>r===1?4:r===100?-1:r<=Math.floor(t/5)?3:r<=Math.floor(t/2)?2:r<=t?1:0;
   let sum=0;for(let x=1;x<=100;x++)for(let y=1;y<=100;y++){const ca=cat(a,x),cd=cat(d,y);const margin=(c,t,r)=>c>=1?(t-r):-1;
    const wins=ca>=1&&(ca>cd||(ca===cd&&(a-x)>(d-y)));if(wins)sum+=Math.min(4,ca>=4?4:ca)}
   return sum/10000};
 const single=(a,d)=>{let n=0;const cat=(t,r)=>r===1?4:r===100?-1:r<=Math.floor(t/5)?3:r<=Math.floor(t/2)?2:r<=t?1:0;for(let x=1;x<=100;x++)for(let y=1;y<=100;y++){const ca=cat(a,x),cd=cat(d,y);if(ca>=1&&(ca>cd||(ca===cd&&(a-x)>(d-y))))n++}return n/10000};
-ok(hits(50,50)>single(50,50),'mob expected hits exceed a single minion');
-ok(hits(50,50)<4*single(50,50),'mob expected hits below four independent attacks');
+ok(hits(50,50)>single(50,50),'NPC Group expected hits exceed a single Minor NPC');
+ok(hits(50,50)<4*single(50,50),'NPC Group expected hits below four independent attacks');
 // force clash modifier cap
 const diff=s=>Math.max(-30,Math.min(30,10*s));eq(diff(1),10);eq(diff(3),30);eq(diff(4),30);eq(diff(-4),-30);
 // F19A arithmetic

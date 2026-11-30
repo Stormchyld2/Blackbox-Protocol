@@ -1,6 +1,6 @@
 # Future supplement proposal — Group, strategic and mass play
 
-**Status: Proposed concept only; Jason decision required.** No new publication is authorized and the initial twelve-book scope remains locked. F12C already supplies optional force clashes; F23 and F24 own factions and persistent events. Core stays at personal scale, with existing abstractions by reference.
+**Status: Future supplement concept approved by Jason; development deferred until after the initial twelve books.** This is roadmap approval only, not authorization to write additional mechanics or expand the initial twelve-book scope. F12C already supplies optional force clashes; F23 and F24 own factions and persistent events. Core stays at personal scale, with existing abstractions by reference.
 
 ## Purpose
 Support campaigns in which characters lead organizations, coordinate major operations or make decisions with regional consequences without turning ordinary sessions into a wargame. Possible settings include contemporary institutions, emergency response, commercial logistics and later-era settlement defense and reconstruction. Conflict is one application, not a mandatory focus.
@@ -16,6 +16,6 @@ Support campaigns in which characters lead organizations, coordinate major opera
 No new dice, ratings, modifiers, troop statistics, budgets or publication commitment in this proposal. No changes to existing F12C figures. Do not write additional mechanics until Jason explicitly authorizes the later scope; do not add this concept to the twelve planned books now.
 
 ## Owner decision
-Recommend defer the supplement until the initial books are complete. Jason may approve the concept for the future roadmap, reject it, or request a different scope. This is not an approval of any future mechanic.
+Jason approved the concept for the future roadmap, with development deferred until the initial twelve books are complete. This does not approve any future mechanic.
 
 **Judgment-call register:** (P) proposed scope and chapter themes only. No numerical changes. Not playtested.

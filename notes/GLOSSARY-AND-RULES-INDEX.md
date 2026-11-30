@@ -111,7 +111,8 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Helpless / Unconscious (P) | Inability to act or react; consciousness tracked separately | F12B |
 | Area effect / Reach / Rider (P) | Shared effect, Contained/Wide/Massive reach, additional condition | F12B |
 | Hull (P) | Vehicle durability record | F12B |
-| Minion / Mob / Force clash (P) | Optional streamlined opposition and group conflict | F12C |
+| Minor NPC / NPC Group | Owner-approved optional streamlined human NPC resolution; playtest required | F12C |
+| Force clash (P) | Optional large-group abstraction; numerical proposals remain under review | F12C |
 | Lingering injury (P) | Optional reassessed functional condition; lasting traits require agreement | F13A |
 | Distinct pressure event | Meaningful new exposure, not unchanged repetition | F14, F14A |
 | Composed / Strained / Pressured / Overwhelmed | Stress bands | F14 |
@@ -149,7 +150,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Standard actions and initiative | Core Rulebook | F11, F11A |
 | Generic weapon and combat conditions | Core Rulebook | F12A, F12B |
 | Specific equipment catalogue statistics | Equipment Compendium | F12A, F17 |
-| Optional minions, mobs and force clashes | GM Handbook | F12C |
+| Optional Minor NPCs, NPC Groups and force clashes | GM Handbook | F12C |
 | Lingering injuries and less-lethal agreement | Core Rulebook | F13, F13A, F07A |
 | Pressure examples | Core Rulebook | F14A |
 | Physical security, technology intrusion and infiltration | Investigation Handbook | F15A, F15B, F15C |
