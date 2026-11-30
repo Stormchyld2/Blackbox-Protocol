@@ -159,7 +159,7 @@ def character_sheet():
       <div class="track">{hp_track}</div>
       <p class="note">Mark HP lost. 0 HP: incapacitated. No negative HP. Max recovery 3 HP per day.</p>
       <div class="grid g2" style="margin-top:6px">
-        <div class="field"><label>Deterioration (only if unstable)</label><span class="boxes">☐ ☐ ☐</span><span class="note">At 0 HP: severe/critical injury or ongoing life-threatening threat = unstable. Mark at end of each subsequent unstable round; three = death.</span></div>
+        <div class="field"><label>Deterioration (only if unstable)</label><span class="boxes">☐ ☐ ☐ ☐</span><span class="note">At 0 HP: severe/critical injury or ongoing life-threatening threat = unstable. Mark at end of each subsequent unstable round. Death at 4/3/2 boxes for Forgiving/Standard/Harsh respectively (F28B).</span></div>
         <div class="field"><label>Stamina: current / max</label><span class="note">0 = exhausted, no strenuous actions</span></div>
       </div>
     </div>
@@ -277,11 +277,12 @@ def character_sheet():
 # ---------------- Trackers ----------------
 def trackers():
     total = 5
-    enc_rows = "".join("<tr>" + "<td></td>" * 6 + '<td class="m">☐</td><td class="m">☐ ☐ ☐</td><td></td></tr>' for _ in range(26))
+    enc_rows = "".join("<tr>" + "<td></td>" * 6 + '<td class="m">☐</td><td class="m">☐ ☐ ☐ ☐</td><td></td></tr>' for _ in range(26))
     t1 = f"""
 <div class="page">
   <header class="mast"><h1>Encounter tracker</h1><span class="sub">GM · Section 4.1–4.4</span></header>
   <section class="grid g4">{field("Encounter / stakes", "span2")}{field("Date and place")}{field("Round")}</section>
+  <p class="note">Lethality: Forgiving / Standard / Harsh (circle; Standard default). F28B.</p>
   <section>
     <h2>Initiative order (highest first)</h2>
     <div class="wrap"><table><thead><tr><th>Participant</th><th>Init. score (D20+IM)</th><th>Init. / PER (ties)</th><th>HP / max</th><th>Stamina</th><th>Stress band</th><th>Reaction used</th><th>Deterioration</th><th>Conditions, cover, range band</th></tr></thead><tbody>{enc_rows}</tbody></table></div>
@@ -290,7 +291,7 @@ def trackers():
     <span class="lbl">Round procedure</span>
     <p class="note">Each participant: one main action and one movement allowance in either order, plus one reaction. Main action may become a second move, never a second reaction. Unused actions expire. Initiative is rolled once per encounter: D20 + IM. Ties: score, then Initiative stat, then effective PER, then simultaneous. Surprised participants lose action, movement and reaction in round 1 only. Joiners roll on joining. Delay and ready follow F11 4.3. Standard actions: F11A.</p>
     <p class="note">Defense: an aware defender may spend the reaction on an opposed evasion (DEX) or Close Combat check, chosen before dice. Attacker wins only if defense does not win or tie. Range bands: engaged / near / far / out of reach. Cover −10 partial, −20 substantial. Conditions (F12B) are recorded in the last column; the highest applicable penalty applies once.</p>
-    <p class="note">At 0 HP after severe or critical injury (or an established ongoing life-threatening condition): unstable; otherwise stable incapacitated. Mark one deterioration box at the end of each later round; death at three. Stabilize: helper's main action, Medicine check, one medical supply use.</p>
+    <p class="note">At 0 HP after severe or critical injury (or an established ongoing life-threatening condition): unstable; otherwise stable incapacitated. Mark one deterioration box at the end of each later round; death at 4/3/2 boxes (Forgiving/Standard/Harsh). Stabilize: helper's main action, Medicine check, one medical supply use; Forgiving +10 to stabilize. See F28B.</p>
   </section>
   {footer("Trackers", 1, total)}
 </div>"""
