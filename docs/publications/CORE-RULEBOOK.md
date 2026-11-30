@@ -64,3 +64,25 @@ You may change services, negotiate with suppliers, seek customers, pause operati
 **At the table:** State your goal, agree to the relevant costs and time, resolve meaningful uncertainty, record the outcome and decide what to do next. You may decline an offered opportunity. No combat, formal quest or mandatory business-management minigame is required.
 
 GM reference: GM-17 open-world examples and optional business interval record; GM-10 finances; GM-07 social adjudication. Suggested placement with character life/downtime and economy chapters. Final placement belongs to the handbook author. No new mechanics or publication-ready claim.
+
+## Open-world player guidance — exploration and adventure (OW-3)
+Draft Player Handbook insert; the separate manuscript remains untouched. F19/F19B–D, F15 and F26 govern these activities.
+
+### Go somewhere because you want to
+Your character can travel for work, pleasure, education, curiosity, family, research or a chosen adventure. Tell the GM where you want to go, why, and what you intend to do along the way. Agree on accessible routes, transportation, time, equipment and meaningful costs. Routine trips need no roll. If a route is blocked, choose an available detour, ask for information, postpone the visit or turn back. A map shows what is known, not everything that is true. Record useful discoveries and distinguish a reported route from one you have actually verified.
+
+For example, an unburdened traveler walking eight kilometers on a road at Steady pace uses two hours and four stamina under F19B. A four-kilometer detour adds one hour and two stamina. A one-hour museum visit adds elapsed time but not walking exertion. Actual supplies, eligible rest and significant costs follow their existing rules; no duplicate daily ration charge.
+
+### Explore, learn and participate
+Choose activities such as sightseeing, photography, surveying, searching, research, gathering, competitions or community events. Ordinary feasible activity can be narrated. For an uncertain task, state the intended result and use the appropriate existing check. A competent guide and relevant helpers can settle a shared navigation uncertainty without every traveler rolling separately; individual hazards or restrictions remain separate.
+
+If a research question needs several intervals, use the existing extended-task procedure. Agree on sources, access, target progress and time. Obvious accessible information is given freely; a failed check may cost time or reduce detail but does not erase established facts. A successful search cannot create an item that was never present or grant permission to enter restricted premises.
+
+For a competition, ask what qualifies as success, how ties are handled and what prizes are actually available. For a gathering, decide whom to approach and what you want to learn or agree. Your character's relationships and choices remain yours. A successful social check cannot compel an impossible concession.
+
+### Choose your own adventure
+You may accept a contract, investigate an event, pursue a personal ambition, or simply continue your journey. A formal mission is optional. If you change your mind, tell the GM; actual deadlines and consequences remain part of the world, but declining an opportunity does not incur an automatic penalty. Record discoveries, expenses, commitments and qualifying learning using existing records.
+
+In Signal Lost and Dead Zone, evaluate actual infrastructure, access, supplies, local knowledge and hazards. Do not assume all routes or services fail solely because the era changes. Existing injury, recovery, trade and adaptation rules remain in force.
+
+GM reference: GM-08 travel worksheet, GM-06 evidence reference, GM-17 activity examples, GM-11 optional inspiration. No new skill, mandatory encounter, exploration currency, reward mechanic or check frequency.
