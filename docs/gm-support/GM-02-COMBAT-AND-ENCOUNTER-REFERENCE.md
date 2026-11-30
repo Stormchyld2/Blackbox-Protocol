@@ -59,7 +59,7 @@ Full text in F12A and F12B. Class harm: unarmed and improvised Low; knives, hatc
 | Handgun, SMG | +0 | +0 | −20 |
 | Rifle, carbine | −10 | +0 | +0 |
 | Shotgun | +0 | +0 | −30 |
-| Bow / crossbow | −20 / −10 | −20 | −20 |
+| Bow / crossbow | −20 / −10 | +0 | −20 |
 
 | Condition | Effect |
 |---|---|

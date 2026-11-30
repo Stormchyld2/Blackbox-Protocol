@@ -34,8 +34,8 @@ Range stays abstract (engaged, near, far, out of reach). The modifier applies to
 |---|---:|---:|---:|---|
 | Unarmed and hand weapons | +0 | infeasible | infeasible | Canon (engaged only) |
 | Thrown | infeasible | −10 | infeasible | (P) |
-| Bow | −20 | −20 | −20 | Canon text "near and far at −20" read as both; engaged (P) |
-| Crossbow | −10 | −20 | −20 | Canon for near and far; engaged (P) |
+| Bow | −20 | +0 | −20 | Jason 2026-11-30: no penalty near, −20 far; engaged (P) |
+| Crossbow | −10 | +0 | −20 | Same as bow per Jason's bow ruling (P for crossbow); engaged (P) |
 | Handgun, SMG | +0 | +0 | −20 | Canon far −20; engaged and near +0 |
 | PDW | +0 | +0 | −10 | (P) |
 | Rifle, carbine (all except below) | −10 | +0 | +0 | Canon near and far; engaged −10 (P) |
@@ -172,7 +172,7 @@ Range effect: a High handgun at far (−20) with attack target 50 hits a defende
 2. SMG and PDW High (pistol caliber), not Extreme.
 3. Engaged-range penalties: rifles −10, heavy rifle and support weapons −20, bow −20, crossbow −10; handguns, SMG, PDW and shotguns +0.
 4. Far-range penalties: shotgun −30, PDW −10, light rifle and muzzleloader −10.
-5. Bow and crossbow penalty at near read as −20 both bands, following the catalogue wording; this makes bows poor beside firearms, which may be intended.
+5. Bow: no penalty near, −20 far (Jason, 2026-11-30). The crossbow takes the same near and far values for consistency (P); engaged −20 bow and −10 crossbow remain (P).
 6. Press spends 3 loads, Suppress 6 (previously only validation scenarios).
 7. Which weapons are tagged Press or Press + Suppress (semi-automatic and automatic arms only).
 8. Heavy tag and bracing for FW-020, FW-023, FW-024.
