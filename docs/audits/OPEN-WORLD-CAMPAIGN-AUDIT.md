@@ -6,7 +6,7 @@
 |---|---|---|
 | OW-1 | Everyday life | GM/player support drafts completed; human/print verification pending |
 | OW-2 | Business and commerce | GM/player support drafts completed; optional demand question and human/print verification pending |
-| OW-3 | Exploration and adventure | Pending |
+| OW-3 | Exploration and adventure | GM/player support drafts completed; travel rounding clarification and human/print verification pending |
 | OW-4 | Society and organizations | Pending |
 | OW-5 | Survival and reconstruction | Pending |
 
@@ -66,3 +66,24 @@ GM-07 supplies feasible agreement/rejection and authority guidance; GM-10 confir
 Owner requested completion of both GM and player support. GM-17 expanded with employment, ordinary monthly finances, interruptions, retirement/continuity pointer, startup, staffing, operating month, unpaid invoices, trade/credit, sale/closure and an optional business interval record (commit 4acd7db9cc49ef1337265694f881f0a3c76bdd71). Player Handbook outline contains matching standalone player-facing draft guidance (commit 16dca333af5e15edf32b791360b14df9734baccc); separate manuscript untouched. Existing GM-07/10/17 aids reused. F19D sections 6/7 verify recreation, competition and gatherings; F07A verifies retirement and successor procedure, with F28B threshold taking precedence over older fixed-three-box wording. No new rule or mechanic adopted.
 
 Desk arithmetic: 3800-2600-300=900; 2500+900-150=3250. Business capacity min(8,5,6,6)=5; 5*600-900-700-600=800; 500+300=800. With one unpaid invoice, 4*600-2200=200. The draft examples preserve actual income, no automatic profit, no double charge, no extra action, and no duplicate training credit. This is paper reasoning, not a human test. Standard-mode business demand remains GM-established; optional generator remains an unresolved question, not an approved mechanic. Human F36 and physical print checks remain pending. OW-3 onward continue dual GM/player support and mechanics review.
+
+## OW-3 — exploration and adventure
+Reviewed F19B, F19C, F19D, GM-06, GM-08 and GM-11 directly; F15/F26/F19 already reviewed in Stage 4. 
+| Activity | Existing rule owners | Support disposition |
+|---|---|---|
+| Ordinary trips, sightseeing and leisure | F11/F19/F19B/F19D | GM-08 route worksheet; new ordinary outing example |
+| Exploration, navigation, regional maps | F19/F19D/R02 | Known versus actual geography, shared assistance, no roll per map cell |
+| Research and discovery | F15/F19D/R02 | GM-06 clue/evidence records; existing extended research example |
+| Hobbies, competitions and gatherings | F19D/F16 | GM-17 new examples; no compulsory contest or universal score |
+| Hazards and interruptions | F19C/F13/F20/F24 | GM-08/11/17 warnings, alternatives and governing procedures; retain proposal status |
+| Player-directed adventures and optional contracts | F26/F15/F18/F24 | GM-06/11/12/17; no forced mission or combat |
+| Supply gathering and actual finds | F19D/F17/F20 | GM-11 inspiration only; actual ownership, access and stock remain authoritative |
+| Scheduled transport | F19/F11/F18 | Use established timetable/fare; no universal train/air speed needed for routine trips |
+
+Paper arithmetic: 8/4=2 hours, 4/4=1 hour detour, 2*(2+1)=6 stamina, plus one hour museum visit = four elapsed hours. Research progress 2+0+3+1=6 in four intervals. These are desk checks, not human tests. No confirmed need for a new exploration mechanic.
+
+### Source consistency flags
+F19B says duration is distance/speed rounded up; F19 specifies integer seconds, but F19B's worked burdened trail example rounds 8.888... hours up to 9 whole hours and charges exertion on that basis. Distinguish Standard approximate planning from exact elapsed accounting; do not silently introduce a rounding rule. Reconcile against Design Notes before changing examples. F19B's statement that one rest hour pays for about two Steady travel hours or one Hard hour is not universal: F13 recovery depends on Smax, e.g. Smax50 restores12, equivalent to six Steady or 2.4 Hard hours at unburdened rates. Flag explanatory prose for correction without altering rates. F19C remains proposed; avoid presenting hazard profile guidance as newly approved. F36 must test workload and independent exploration choices.
+
+### Support delivery
+GM-17 expansion committed bcf915f04d8095a860e11b88ac92b7ed10380a4e. Player Handbook outline insert committed 790e4372b50bc8bbbaf41cf13ef049ed31b35fbd. Existing aids reused; no separate exploration tracker. No manuscript edits, new mechanics, human playtest or print certification. OW-4 next.
