@@ -1,6 +1,6 @@
 # F12C — Minor NPCs, NPC Groups and Group Conflict
 
-Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Force-clash numerical proposals remain subject to separate review. Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for human opposition whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
+Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Optional, owner-approved Block 4 decisions on Minor NPCs and NPC Groups; playtest required.** Stage 1 owner approval retains the existing optional force-clash numerical values without expansion; balance remains subject to playtesting. Detailed strategic and mass-play systems are reserved for the future supplement after the initial twelve planned books. Historical references to the former terms refer to the same mechanics. F12 deliberately has no numeric multiple-opponent bonus, and this file keeps that. It gives the GM two speed tools for human opposition whose individual records are not needed (**minor NPCs** and **NPC Groups**) and one optional abstraction for larger clashes (**forces**). Combat stays one D100 check, one D20 harm roll and one reaction per round. No new die is added.
 
 **Marking.** *(P)* marks a new number or judgment call; section 6 lists them.
 
@@ -85,6 +85,8 @@ Force clashes are a story tool for the GM to decide *who wins and what it costs*
 | A named opponent | Full NPC; no one-hit rule |
 
 ## 6. Judgment-call register
+
+Items 4–6 are retained as approved for provisional tabletop use during publication readiness; approval does not constitute balance validation. No numerical changes were made.
 
 1. One-hit rule for minor NPCs (any harm after armor takes the minor NPC out).
 2. NPC Group size 2 to 8; one check per target; hits by category 1, 2, 3, 4; default positions 4.
