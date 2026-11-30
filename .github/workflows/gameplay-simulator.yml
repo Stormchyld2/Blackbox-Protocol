@@ -37,7 +37,19 @@ jobs:
           PY
           python sim_progression.py | tee progression-results.md
         shell: bash
+      - name: Execute broader gameplay simulations
+        working-directory: tools/playtest_sim
+        shell: bash
+        run: |
+          set -euo pipefail
+          python sim_resolution.py > resolution-results.md
+          python sim_combat.py > combat-results.md
+          python sim_attrition.py > attrition-results.md
+          python session_log.py 25 > session-results.txt
+          python sim_balance.py > exploratory-balance-results.md
       - uses: actions/upload-artifact@v4
         with:
           name: progression-simulation-results
-          path: tools/playtest_sim/progression-results.md
+          path: |
+            tools/playtest_sim/*-results.md
+            tools/playtest_sim/session-results.txt
