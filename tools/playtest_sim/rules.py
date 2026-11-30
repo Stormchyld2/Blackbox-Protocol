@@ -74,14 +74,30 @@ def pressure_event(stress, wil, intensity, rng):
     return min(100, stress + add), d
 
 # --- CCDD-12/19/20 ---
-H_C = {1: 4, 2: 8, 3: 16, 4: 40, 5: 80, 6: 160, 7: 320}
+H_C = {1: 4, 2: 8, 3: 16, 4: 40, 5: 80, 6: 100, 7: 180}
 def Q(l): return 0 if l == 0 else 2 ** l - 1
 def M(l): return 0 if l == 0 else 2 ** (l - 1)
 def B(l): return 5 * max(0, l - 1)
 THRESH = [(400000, 6), (200000, 5), (100000, 4), (50000, 3), (25000, 2), (10000, 1), (0, 0)]
 def extra_slots(cdr): return next(k for t, k in THRESH if cdr >= t)
-ELIG = {1: [0, 100, 500, 1500, 3000], 2: [0, 200, 1000, 3000, 6000], 3: [0, 500, 2500, 7500, 15000],
-        4: [0, 1000, 5000, 15000, 30000], 5: [2500, 5000, 10000, 30000, 60000],
-        6: [5000, 10000, 25000, 60000, 120000], 7: [10000, 25000, 50000, 120000, 250000]}
+# CCDD-19 global CDR eligibility matrix retired; CDR controls extra slots only.
 def cdr(comps): return sum(100 * c * Q(l) for c, l in comps)
-def inc_hours(c, target): return H_C[c] * 2 ** (target - 1)
+def inc_hours(c, target):
+    if c not in H_C or target not in range(1, 6): raise ValueError('invalid complexity or level')
+    return H_C[c] * 2 ** (target - 1) // (2 if c >= 6 and target < 5 else 1)
+
+LEARNING_CREDIT = (1.0, 1.25, 1.5, 1.75, 2.0)
+def effective_hours(actual, mode):
+    if actual < 0 or mode not in LEARNING_CREDIT: raise ValueError('invalid hours or credit mode')
+    return actual * mode
+
+def actual_hours(c, target, mode=1.0):
+    if mode not in LEARNING_CREDIT: raise ValueError('invalid credit mode')
+    return inc_hours(c, target) / mode
+
+def training_slots(era, score):
+    return {'BP': 2, 'SL': 3, 'DZ': 4}[era] + extra_slots(score)
+
+def advancement_gain(d20):
+    if not 1 <= d20 <= 20: raise ValueError('invalid D20')
+    return (d20 - 1) // 5 + 1
