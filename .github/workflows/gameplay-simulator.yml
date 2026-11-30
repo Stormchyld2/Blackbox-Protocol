@@ -55,6 +55,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          python sim_targeted_balance.py | tee targeted-balance-results.md
           python sim_resolution.py > resolution-results.md
           python sim_combat.py > combat-results.md
           python sim_attrition.py > attrition-results.md
