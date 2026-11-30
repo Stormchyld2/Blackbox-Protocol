@@ -69,3 +69,17 @@ Only record meaningful changes. Existing GM-17 event ledger owns scheduled event
 
 ## Acceptance
 Worked example and GM/player usability audit companion: OPEN-WORLD-CAMPAIGN-WALKTHROUGH.md. Both creation routes must produce a usable opening without mandatory combat, investigation, adversary, collapse or software. Verify all five activity domains, actual resource and time conservation, agency, secret/public separation, and first-session-to-next-session continuity. Final layout, independent human GM/player trial (F36), source reconciliation and publication acceptance remain open. No new mechanical calibration.
+
+## Optional starting rank assignment (owner direction, 2026-11-30)
+GM assigns rank or organizational position in consultation with the player, based on established occupation, service history, qualifications, actual appointments and campaign scope. If no position is established and chance would help, roll one D20 using the following draft inspiration table. It is not a skill check, initiative score, promotion system or universal rank equivalency.
+| D20 | Responsibility level | Probability |
+|---|---|---|
+| 1–5 | Junior personnel | 25% |
+| 6–10 | Established personnel | 25% |
+| 11–14 | Senior personnel | 20% |
+| 15–17 | First-line supervisor | 15% |
+| 18–19 | Senior supervisor | 10% |
+| 20 | Command or management | 5% |
+
+Before rolling establish the eligible career track and plausible appointments; interpret the result within that range, or assign a suitable position directly if the table does not fit. An enlisted career cannot become commissioned solely through a roll; a natural 20 grants no automatic generalship or executive office. Use the actual organization's titles and hierarchy. Existing established ranks are not rerolled. Record rank/title, appointment, issuer, scope, restrictions and validity under F16; F23 owns organization records. Rank grants no automatic skill bonus, free action, wealth, promotion or control of another player's character. Pay and duties follow actual F18 agreements or institutional arrangements. Promotions follow fictional institutional decisions. Players may agree on a group leader without formal rank. In a formal chain of command, distinguish authority to issue an order from a player's choice to comply, question or refuse and the applicable fictional consequences. Delegate NPC work within actual authority, staffing, resources and time; use existing Leadership checks only for meaningful uncertainty. No formation combat mechanic introduced.
+Status: optional roll table authorized in direction; exact distribution and wording drafted here, subject to owner review and F36. Do not apply to existing canon characters or established appointments.
