@@ -1,0 +1,66 @@
+# F19A — Mounts and Animal Travel
+
+Fictional tabletop reference. Companion to F19 (travel and environment), F20 (supplies), F17 (load) and the animal records (`notes/HAZARDS-AND-ANIMALS.md`, AN-01 to AN-12). **Status: Proposed, playtest required.** F19 sets no foot speed and has no mount rules. This file gives mounted and animal travel as **ratios to the foot speed the GM declares for the segment**, so it follows whatever speed calibration is adopted later (F19: speed tables need F36 calibration). Animal numbers are fictional gameplay statistics, not zoological data.
+
+It adds no die and no new pool except the animal's own **stamina**, which reuses the F13 stamina arithmetic. **Marking.** *(P)* marks a new number or judgment call; section 7 lists them.
+
+## 1. How speed works
+
+Let **v** be the foot-walking speed the GM declares for the segment (F19: terrain, weather, route). Duration still equals distance divided by speed, rounded up, plus stops (F19). Mounted speed is a multiple of v:
+
+| Gait | Speed | Stamina cost to the animal *(P)* | Notes |
+|---|---:|---|---|
+| **Walk** | **1.25 × v** | 2 per hour | Sustainable all day on good footing |
+| **Trot** | **2 × v** | 5 per hour | The usual hard-travel gait; fatigues the rider too (F19 exertion) |
+| **Gallop** | **4 × v** | 4 per 10 minutes | Only on open, firm ground; a short burst, not a travel gait |
+
+**Broken terrain** (steep, rubble, dense woods, deep mud): mounted speed is capped at **1 × v** and gallop is infeasible. **Dead or collapsed roads** use the GM's declared terrain; a mount is never faster than the ground allows.
+
+## 2. Animal stamina and rest *(P)*
+
+An animal has **stamina = floor(CON / 2)**. A horse (CON 60) has 30; cattle (CON 65) 32; a working dog (CON 40) 20. Stamina falls by the gait cost each hour. Rest restores **max(1, floor(Smax / 4))** per quiet hour, as F13 gives for characters, and a night of rest restores the rest if feed and water are adequate. At **0 stamina** the animal stops: it will not carry a rider or pull a load until it has rested at least one hour (and recovered at least one quarter of its maximum). It is never harmed by this; pushing an exhausted animal on is not a rule, it is a decision with consequences from the GM (a lame animal, a lost mount). No automatic HP loss.
+
+**Example.** A fresh horse starts at 30. Eight hours at a walk costs 16, leaving 14. On another day, four hours of trot costs 20 and leaves 10; an hour's quiet rest restores 7, to 17.
+
+## 3. Load
+
+An animal's **carrying reference** is the same STR formula as characters (about STR × 1.1 lb, F17), multiplied by a **quadruped load factor of 3** *(P)* for pack and riding animals: a horse (STR 70) carries about 231 lb of rider and gear in the normal band. Bands follow F17 and F19: normal ×1, burdened speed ×0.75 and double stamina cost, heavily burdened speed ×0.5 and triple stamina cost. Cattle drawing a cart or sledge use the same figures for the load pulled on a smooth surface, **doubled** *(P)*. A rider counts toward the load: a 180 lb rider and 40 lb of kit use 220 of a horse's 231.
+
+## 4. Riding and handling
+
+- **Skill.** Riding and driving use **Animal Husbandry** (INT) unless the competency catalogue adds a riding specialization; a tagged specialization counts as a distinct R03 modifier. Vehicle Operation covers wheeled carts (F12 chase rules name "the appropriate riding skill for mounts").
+- **Routine.** Walking an animal you know, on good ground, is routine.
+- **Trot** is standard when the footing is good and the rider is comfortable; challenging (−10) on rough ground or at night.
+- **Gallop** is challenging (−10) on firm ground, difficult (−20) on rough ground or in a crowd. A failure slows the animal to a walk and ends the burst; a critical failure throws the rider: environmental harm at the **Low** profile (F13), and the mount runs off unless it is bonded or tied.
+- **Spooking.** A flighty animal (the horse's "flees from danger") may bolt at gunfire, fire or a threat. The GM calls for an Animal Husbandry check when it matters, challenging for an untrained animal, standard for a trained one. A bolt ends a chase turn like a failed move (F12).
+- **Mounted combat.** The rider attacks at the usual F12A modifiers with **−10** at a gallop and no extra penalty at a walk or trot, as for shooting from a moving vehicle (F12B uses −20 for a car; a horse is easier to control). The mount is a large target: attacks against it are favorable (+10).
+- **Dismounting and mounting** costs the movement allowance.
+
+## 5. The animal table
+
+| ID | Animal | Walk | Trot | Gallop | Stamina | Pack and draft notes |
+|---|---|---:|---:|---:|---:|---|
+| AN-01 | Dog (working) | 1 × v | 1.5 × v | 3 × v | 20 | Carries a light pack up to STR × 1.1 lb ×1 (about 38 lb); no rider |
+| AN-02 | Horse | 1.25 × v | 2 × v | 4 × v | 30 | Rider or pack; the mount of this file |
+| AN-03 | Cattle | 0.75 × v | none | none | 32 | Draft only: pulls load doubled; does not carry riders |
+| AN-05 | Goat or sheep | 1 × v | 1.5 × v | none | 22 | A very light pack up to STR × 1.1 lb ×1; herd travel at their pace |
+| Wagon with a team | 0.75 × v | 1.25 × v | none | the team's | Needs a road or firm ground; Vehicle Operation for the rig |
+
+Other animals (AN-04, AN-06 to AN-12) are not travel animals. A tamed wild animal is a GM matter.
+
+## 6. Feed, water and care *(P)*
+
+A mount or draft animal needs **4 food ration units and 4 water ration units per day** (a person needs 1 of each, F20); a dog needs 1 food and 1 water; a goat or sheep 1 food and 1. Where forage and clean water are available along the route, the GM may waive the food cost for a day. Heat, cold and heavy work double needs, as F20 does for characters. An animal without feed loses its stamina recovery for that day; one without water at the end of a day will not travel the next until watered. **Care** (grooming, hoof and tack checks) is a daily Animal Husbandry maintenance task, routine if the character has the time; skipping it for several days is a story complication, not an automatic penalty.
+
+## 7. Judgment-call register
+
+1. Gait multiples (1.25, 2, 4 times declared foot speed) and the terrain cap.
+2. Animal stamina = floor(CON / 2); gait costs 2, 5 and 4 per 10 minutes; rest as F13.
+3. Load factor 3 for riding and pack animals; draft doubled.
+4. Riding uses Animal Husbandry (no new skill).
+5. Mounted combat −10 at a gallop; mount attacked at +10.
+6. Animal feed: 4 food and 4 water ration units per day for large animals.
+
+## 8. Acceptance
+
+`tests/block1-nice-reference.test.mjs` checks the stamina examples, the load figures and the animal table's arithmetic. Not playtested; F36 must test whether mounted travel makes long journeys trivial, and whether feed costs are a meaningful decision.
