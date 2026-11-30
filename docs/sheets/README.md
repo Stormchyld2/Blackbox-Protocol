@@ -48,3 +48,6 @@ The generator and both HTML outputs have been inspected. Correct the following i
 - Verify the encounter tracker against the approved lethality variants, and review the project tracker for separation of labor-based crafting from R02 progress.
 - Keep final PDF generation, layout/overflow verification and paper testing open. The current generated sheets have not yet been corrected by this audit.
 
+
+## Stage 3 balance revision
+The generator now uses D20 advancement, lb/oz mass, corrected stress thresholds, lethality settings and Standard integer shortage ticks (two ticks per shortage day). The prior whole-day half-ration exemption is superseded. Regenerated outputs must be validated against this revision; physical print testing remains outstanding.
