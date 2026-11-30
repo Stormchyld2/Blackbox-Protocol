@@ -80,3 +80,28 @@ Use one ledger for faction actions, legal follow-ups, outbreaks, property events
 | | | | | | |
 
 Example: A road repair event restores access; a linked market reopening remains blocked until stock and access prerequisites both hold. Record the road event once and reschedule the market review explicitly. No separate world clock or automatic era transition.
+
+## Project and development desk references
+Use the existing development and extended-task trackers; no new form is necessary. For skill advancement (F10), one eligible mark per meaningful scenario or 40 active practice hours, D100 strictly above underlying skill, then D20 quarter-band gain 1–4 capped at 99. Attribute checks require approved monthly evidence and at least 30 days of development; one eligible attribute per checkpoint, roll above underlying for +1 capped at 100. Competency training uses F09, F10 and MANUAL-CHARTS MC-02–06; CDR grants capacity, not a global eligibility gate. Check the current approved training table and prerequisite equivalency rules before assigning hours.
+
+| Craft scale (Design Notes §7.4) | Labor hours | Max workers | Required level |
+|---:|---:|---:|---|
+| 1 | 2 | 1 | None |
+| 2 | 6 | 1 | I |
+| 3 | 16 | 2 | II |
+| 4 | 40 | 2 | III |
+| 5 | 120 | 3 | III |
+| 6 | 400 | 4 | IV |
+| 7 | 1,200 | 6 | V |
+
+| Construction size | Labor hours | Max crew |
+|---|---:|---:|
+| Small | 40 | 2 |
+| Medium | 400 | 6 |
+| Large | 2,000 | 12 |
+| Major | 8,000+ | 30 |
+
+Apply declared prerequisites, capacity, actual worker hours, elapsed minimum and material commitments. Construction elapsed days = labor / (crew × actual hours/day; default 8); Large/Major use stages. Completion is not automatic service: F22 limits operation by installed, staffing and input capacity. Qualified routine crafting can choose guaranteed Standard. For rolled workmanship use F21's approved roll-under table: on success, Exceptional first at L3/4/5 on rolls ≤6/11/16; otherwise Superior at L2+ with margin ≥ceil(0.35T), Standard at margin ≥ceil(0.15T), otherwise Basic. Natural 100 fails; tier gates remain. These values are approved but require playtest; historical roll-high tables are not operational.
+
+## Era and mode transition check (F10, F18–F20, F24, F28)
+Use the existing campaign agreement, event ledger and adaptation tracker. Record old/new era and date, local infrastructure and access, accepted tender and accessible balances, carried stock and obligations, training progress and contextual deficits, and next review. No new starting funds, equipment, CDR or creation budget; no automatic reset of HP, stress or time. Apply only the largest relevant adaptation deficit; each distinct accepted milestone removes up to 5. Regional eligibility (Design Notes §8.1): Signal Lost when four of twelve indicators are ≤3 for 14 days, or two of electricity, communications, water and government are ≤2 for seven days. Dead Zone when eight indicators are ≤2 for 365 days and no outside restoration is expected. GM adjudicates, not automatic transition. Recovery does not reverse an established era. Mode changes preserve history and earned progress.
