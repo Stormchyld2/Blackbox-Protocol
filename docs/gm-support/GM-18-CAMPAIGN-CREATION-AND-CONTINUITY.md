@@ -1,0 +1,71 @@
+# GM-18 — Campaign creation and continuity
+Status: draft tabletop procedure, owner-approved scope (Quick Start and Guided), awaiting editorial and human acceptance. F26 owns campaign design; F03 agency; F11 time; F24 world events; F28 configuration. Companion to GM-14, GM-16 and GM-17. No new mechanics, mandatory adventure, software dependency or publication.
+
+## What a campaign is
+A campaign is a shared place and history in which characters pursue their own purposes. It may follow a single case, a sequence of contracts, an ordinary household, a business, an institution or the rebuilding of a community. The GM establishes circumstances and portrays people whose lives do not depend on the party accepting a job. Players decide which possibilities matter. Structured adventures and open exploration may coexist; neither is compulsory. Prepare only what the next meaningful decisions require.
+
+## Quick Start
+Use this condensed route if the group already understands the game. It produces the same campaign record as Guided Creation.
+1. Agree the premise, starting era/date/place, boundaries, complexity and enabled modules using GM-16 or an equivalent existing agreement.
+2. Establish legal characters, actual resources, personal goals and a reason to share table time. Characters need not have the same occupation, goal or employer.
+3. Sketch the immediate area, available services, relevant people and one or more independent developments. Provide known facts and leave unknowns open. No required antagonist.
+4. Ask players what they want to do first. Prepare a feasible opening situation, alternatives, likely costs and consequences. Use GM-14 as relevant; investigation clues and opposition are conditional, not required.
+5. Start play. At close use the continuity loop below. Expand the world only when relevant.
+
+## Guided Campaign Creation — ten steps
+| Step | GM and player decisions | Record / readiness |
+|---|---|---|
+| 1. Concept | Agree what kind of life or activity interests the group. Choose sandbox, episodic, structured, persistent or generational format, or blend them. Discuss scale and desired duration, not a fixed plot. | One-sentence premise, scale, preferred activities; F01/F03/F26 |
+| 2. Starting world | Choose era, year, locality, public knowledge, functioning services and relevant divergence. Decide whether future transition is even desired. | F02/F24; starting location and dated world snapshot |
+| 3. Table agreement | Discuss boundaries, tone, lethality, resources, complexity, optional modules and house rules. Session Zero recommended, not compulsory. Record unresolved decisions and revisit. | GM-16, F27/F28/F28B; no default hero resource |
+| 4. Characters | Create under F07–F10 or validate existing characters; establish actual credentials, occupations, personal connections, goals, resources and shared reason to play. | Existing sheets, F10A goals, F18/F17 holdings; no extra grant |
+| 5. Local world | Map only relevant places, routes, services, homes, workplaces and access. Establish observable facts versus private GM truth. | GM-08 map/route notes, GM-06 when evidence matters; no compulsory grid |
+| 6. People and organizations | Develop relevant NPC motives, relationships, actual authority, resources, objectives and independent plans. A friendly institution is as valid as a rival. | GM-05/07/17, F16/F23; scoped standing if needed |
+| 7. Opportunities and commitments | Ask each player what they want. Prepare reachable opportunities, existing obligations, optional contracts and likely effects if ignored. Include non-adventure activities. | F10A/F18/F19D/F26; opportunity list; no compulsory mission |
+| 8. Time and consequences | Set campaign clock and meaningful scheduled/triggered developments. Declare applicable supplies, financial reviews, projects and dependencies; avoid redundant records. | F11/F24, GM-09/10/17; next meaningful event |
+| 9. Opening session | Give public facts; ask for first intent. Prepare feasible alternatives and relevant references. Validate character sheets; use GM-14 selectively. No required clue, danger, opponent or dice roll. | Opening situation; playable entry and fallback; F26 |
+| 10. Continue or conclude | After each session review actual consequences, progress, obligations, recovery and next player choices. Revisit scope, retire/replace characters or close by agreement. Transition only under existing criteria and GM adjudication if appropriate. | Session close record below, F07A/F10/F24/F28 |
+
+A playable prequel is play with recorded consequences; Session Zero is agreement, not a source of free training, assets or history changes. Neither is required. A campaign can start in any era without playing another.
+
+## Ongoing campaign loop
+Before play: read the last session summary; check due events, current commitments and player objectives. Ask what people want to pursue next. Prepare facts, access and likely consequences; do not preselect a successful outcome.
+
+During play: ask intent and approach; establish feasible stakes and time. Resolve routine or impossible tasks without a roll, uncertain consequential tasks using their owning rules. Follow the chosen pace. For parallel activities advance the shared clock once; allocate actual active hours without double counting. When time crosses a meaningful event, use F24: check prerequisites, resolve conflicts, apply actual effects once, disclose only observable consequences, then continue. Do not advance the world simply because real time passed between sessions.
+
+At close: record actual elapsed date/time, changed facts, resources, outstanding agreements, injuries/conditions and eligible recovery, learning evidence and projects, scoped standing events, and next choices. Review F10 advancement only for qualifying evidence; no automatic XP. Review income/lifestyle/debt only at relevant intervals; use actual receipts for businesses. Preserve unfinished goals and unresolved events. Invite feedback and update the campaign agreement by consent. If a player declines every prepared opportunity, ask for their own next goal rather than manufacturing an attack. If players split, alternate meaningful scenes and reconcile elapsed time.
+
+Long campaigns: use F07A retirement/succession and F28B for selected lethality. F10 preserves earned knowledge and actual surviving assets across eras; F24 handles eligibility and GM authorization, not automatic collapse. Changes of mode or house rules are explicit and recorded, not retroactive. Campaign closure may be a fulfilled objective, agreed retirement, change of focus, or simply a mutually chosen ending.
+
+## Choose the support that matches the campaign
+| Interest | Existing support |
+|---|---|
+| Ordinary life, careers, training, recreation | F10A/F19D, GM-17, GM-10 |
+| Business, property and trade | F18/F22A, GM-10/17 |
+| Travel, exploration, investigation and contracts | F19/F15/F26, GM-08/06/12/17 |
+| Society, politics, organizations and law | F16/F16A/F23, GM-07/17 |
+| Survival, farming, manufacturing and rebuilding | F20–22, GM-09/17 |
+Combat, psychological pressure and optional anomalies use their existing references only when relevant. Standard may use a single page of notes; Advanced/Simulation use detailed existing records rather than extra mandatory checks.
+
+## Planning sheet — printable source, not final print layout
+Campaign title ____ | Era/date/place ____ | Premise/scale ____ | Public setting facts ____.
+Agreement reference (GM-16 or equivalent) ____ | Rules/modules/house-rule reference ____ | Character sheet links ____.
+Player goals/connections ____ | Shared interests ____ | Starting access/resources (record links) ____.
+Relevant places/services ____ | NPC/faction record links ____ | Known facts ____ | GM-only notes kept separately ____.
+Opening intent/alternatives ____ | Likely constraints ____ | Next meaningful event ____ | Existing deadlines ____.
+Use existing GM-14 and activity-specific aids; do not copy their ledgers. Empty or irrelevant fields can remain blank.
+
+## Opportunity and session continuity sheet — printable source
+| Opportunity / goal (owner) | Known facts and access | Relevant cost/deadline | Current state / next choice |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+Session/date start ____ | Date/time end ____ | Shared elapsed interval ____.
+Actual changes and linked event IDs ____ | Observable consequences ____ | GM-only notes separate ____.
+Inventory/finances/conditions/project/learning references ____ | Outstanding obligations ____.
+Player-declared next goals ____ | Next event/review ____ | Agreement changes if any ____.
+Only record meaningful changes. Existing GM-17 event ledger owns scheduled events; this sheet references them.
+
+## Acceptance
+Worked example and GM/player usability audit companion: OPEN-WORLD-CAMPAIGN-WALKTHROUGH.md. Both creation routes must produce a usable opening without mandatory combat, investigation, adversary, collapse or software. Verify all five activity domains, actual resource and time conservation, agency, secret/public separation, and first-session-to-next-session continuity. Final layout, independent human GM/player trial (F36), source reconciliation and publication acceptance remain open. No new mechanical calibration.
