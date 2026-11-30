@@ -56,3 +56,6 @@ All three items above are **Approved** as recommended. DESIGN-NOTES 7.3 (Advance
 ## What changed on approval
 
 The three items move from Proposed to Approved in DESIGN-NOTES and the F-files, with the date. If Jason approves, run the Block 2 reference test again; it fails if any threshold changes.
+
+## Subsequent survival balance revision (2026-11-30)
+The original Standard half-ration exemption above is historical and superseded by DESIGN-NOTES 7.3: full demand adds zero ticks; half to less than full adds one tick and costs 3 stamina; below half adds two ticks and costs 5 stamina. Four consecutive full days remove two ticks. Water thresholds 4/6/10 ticks; food 8/14/42. Advanced/Simulation unchanged. Playtest required.
