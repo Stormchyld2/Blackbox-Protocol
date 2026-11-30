@@ -31,3 +31,9 @@ A character takes ordinary paid work, rents a room and chooses to study in spare
 
 ### OW-1 acceptance limits
 No confirmed missing mechanic in reviewed everyday-life activities. Guidance deliverables: job search/change example, concise ordinary-life campaign setup, and a session-to-session walkthrough using existing GM-17 and GM-10 records. Do not create a new employment, relationship, education or household subsystem. Verify optional succession and F19D details, then exercise actual worked campaign and later F36 human trials. No software work, manuscript edit or claim of Stage 4 acceptance. Blocks 1/2 runtime gates unaffected.
+
+## Parallel GM support audit (owner direction, 2026-11-30)
+Every OW block must include both mechanics coverage and GM-support coverage before closure. For each activity verify adjudication, routine/uncertain/impossible decisions, declared costs and consequences, worked examples, relevant printable aids, record ownership, and Standard-mode workload; distinguish missing guidance from missing mechanics. Reuse existing GM-01–17 materials before proposing new aids. Check Advanced/Simulation differences only where applicable. Record source paths, findings and unresolved items; no new mechanics without owner approval.
+
+### OW-1 GM-support checkpoint
+GM-17 already provides a reusable activity/downtime worksheet, property/organization record, event ledger, and independent circumstance examples. F10A provides a downtime card and examples for credentials, relationships and competing commitments. F22A provides a property card. These are source templates, not verified final print layouts. Remaining: check GM-10 monthly accounting and GM-07 social guidance against an ordinary-life example; add job search/change and rejection guidance if absent; verify retirement/recreation pointers and conduct a paper-only walkthrough. Do not mark OW-1 closed until both audits are recorded. OW-2 onward must follow the same dual review.
