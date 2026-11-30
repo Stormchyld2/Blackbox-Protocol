@@ -5,7 +5,7 @@
 | Block | Domain | Status |
 |---|---|---|
 | OW-1 | Everyday life | Source review complete; tabletop walkthrough pending |
-| OW-2 | Business and commerce | Pending detailed review |
+| OW-2 | Business and commerce | Mechanics and GM-support source review complete; worked examples and open question pending |
 | OW-3 | Exploration and adventure | Pending |
 | OW-4 | Society and organizations | Pending |
 | OW-5 | Survival and reconstruction | Pending |
@@ -37,3 +37,27 @@ Every OW block must include both mechanics coverage and GM-support coverage befo
 
 ### OW-1 GM-support checkpoint
 GM-17 already provides a reusable activity/downtime worksheet, property/organization record, event ledger, and independent circumstance examples. F10A provides a downtime card and examples for credentials, relationships and competing commitments. F22A provides a property card. These are source templates, not verified final print layouts. Remaining: check GM-10 monthly accounting and GM-07 social guidance against an ordinary-life example; add job search/change and rejection guidance if absent; verify retirement/recreation pointers and conduct a paper-only walkthrough. Do not mark OW-1 closed until both audits are recorded. OW-2 onward must follow the same dual review.
+
+## OW-2 — business and commerce
+Sources reviewed: F18/F18A, F22/F22A, F23A, F10A, GM-07, GM-10, GM-12 and GM-17. Current F18A and GM-10 agree on five lifestyle costs, income bands, starting funds and local scarcity.
+| Activity | Mechanics | GM-support disposition |
+|---|---|---|
+| Start or acquire a business | F18 transactions/credit; F22A property/access; F10A credentials | GM-07 agreement, GM-10 market card, GM-17 property record; needs startup example including insufficient capital and leasing |
+| Operate shop/service business | F22 capacity and demand, F22A operating procedure, F17 stock, F18 receipts/costs | GM-17 property record and GM-10 market card available; needs compact recurring business accounting example |
+| Hire, manage and dismiss staff | F18 contracts, F23A independent helpers, F11 time, F22 staffing capacity | GM-07 NPC/social card, GM-17 staffing links; clarify encounter direction limit is not a payroll or staffing cap; ordinary staff wages use F18 agreements, not compulsory adventure hireling ratios |
+| Buy, sell, barter, contract and borrow | F18 market/transaction/obligation rules, F16 consent | GM-10 local market card and GM-07 social adjudication; add credit, partial fulfillment and barter examples |
+| Expand, repair or relocate | F21 labor/materials, F22 handover and operating capacity, F22A access | GM-17 project desk references/property record; existing clinic and restaurant examples useful |
+| Sell/close a business or transfer ownership | F18 agreed exchange, F17 transfers, F22A ownership/access, F16 authority | Guidance needed on remaining debts, joint ownership consent, stock and staff obligations; no automatic debt forgiveness or resale value |
+| Trade under disruption | F18 local tender/scarcity, F20 stock, F24 events | GM-10 scarcity and GM-17 event ledger; no automatic era-wide price or cash reset |
+
+### Paper walkthrough (illustrative figures, not a price table)
+A group leases a repair shop with documented access and funding. For one monthly interval, declare demand of six repair jobs and supported capacity of five (installed eight, staffing five, input six). At most five jobs may be delivered; payment requires actual customer agreements. Assume five completed and paid jobs at $600 each, $900 actual business inputs, $700 rent/utilities, and $600 paid staff costs. Receipts $3,000 less costs $2,200 leaves $800 before any other agreed obligations. If owners agree to retain $500 and distribute $300, the business retains $500 and only $300 enters the recipient's personal income, once. Do not treat gross receipts as salary or charge business rent against personal lifestyle twice. If a supplier fails to deliver, reevaluate actual input capacity and reschedule affected jobs; no mandatory check for routine work. A sale or closure requires actual buyer agreement, authority, transfer of assets and explicit treatment of outstanding obligations. These are ordinary F18 transactions, not a new profit formula or universal business pricing model.
+
+### Possible mechanics gap — owner review if confirmed
+Existing rules deliberately leave demand, actual quotes, and service commitments to GM judgment; there is no general automatic business revenue/demand generator or standard business-size cost table in reviewed sources. The paper walkthrough works using declared customers and costs. Do not assume a new mechanic is necessary. Test whether a GM can run a routine month without roleplaying every sale; if not, present optional abstraction versus GM-declared monthly receipts to owner before implementing. No automatic profit, growth, or random business event table authorized. Joint ownership disputes can use existing consent and obligation rules; no equity minigame proposed.
+
+### GM support follow-through
+Use GM-10 for finance/market references, GM-07 for negotiations, GM-17 for property and scheduled events, and GM-12 only for plausible contract compensation, not ordinary business revenues. Existing aids lack a worked consolidated business-month example; the above is a candidate for GM-10/17 after editorial review. Reuse existing ledgers, with separate business and personal records where relevant. No mandatory new worksheet. Verify actual paper usability and scenario balance in F36. Source review only; no human test or final acceptance claimed.
+
+### OW-1 follow-up
+GM-07 supplies feasible agreement/rejection and authority guidance; GM-10 confirms monthly accounting and no double lifestyle charge. Job application example: a qualified character asks an employer about an available role. Routine agreement needs no roll; uncertain interview uses relevant social check with declared stakes; absent vacancy or missing mandatory authorization cannot be overcome by rolling. Rejection leaves the character free to seek another employer, train or negotiate changed terms. Record actual income only after employment begins. No new mechanics. Succession/recreation and paper walkthrough remain open.
