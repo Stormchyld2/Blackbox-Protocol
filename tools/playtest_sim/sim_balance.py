@@ -118,20 +118,20 @@ def pc(name, weapon):
     p = P[name]; a = p["a"]; dv = derived(a)
     skill = "Firearms" if weapon == "gun" else "CloseCombat"
     return dict(att=p["s"][skill], dex=a["DEX"], cc=p["s"]["CloseCombat"], hp=dv["H"], init=dv["I"],
-                die=8 if weapon == "gun" else 6, armor=0, defend=True, melee=(weapon != "gun"))
+                die=2 if weapon == "gun" else 1, armor=0, defend=True, melee=(weapon != "gun"))
 
 
-RAIDER = dict(att=35, dex=55, cc=35, hp=11, init=52, die=6, armor=1, defend=True, melee=True)
-NOVICE = dict(att=15, dex=55, cc=15, hp=11, init=52, die=6, armor=1, defend=True, melee=True)
+RAIDER = dict(att=35, dex=55, cc=35, hp=11, init=52, die=1, armor=1, defend=True, melee=True)
+NOVICE = dict(att=15, dex=55, cc=15, hp=11, init=52, die=1, armor=1, defend=True, melee=True)
 SCEN = [
-    ("Tomas, handgun (Firearms 30, D8) vs competent raider (CC 35, D6 club, armor 1)", pc("Tomas", "gun"), RAIDER),
-    ("Priya, wrench (CC 27, D6) vs competent raider", pc("Priya", "club"), RAIDER),
-    ("Marcus, club (CC 25, D6, HP 8) vs competent raider", pc("Marcus", "club"), RAIDER),
-    ("Elena unarmed (CC 25, D4) vs novice raider (CC 15, D6, armor 1)", dict(pc("Elena", "club"), die=4), NOVICE),
-    ("Expert vs expert: CC 70, D8, HP 10, DEX 50", dict(att=70, dex=50, cc=70, hp=10, init=52, die=8, armor=0, defend=True, melee=True),
-     dict(att=70, dex=50, cc=70, hp=10, init=50, die=8, armor=0, defend=True, melee=True)),
-    ("Skill gap: CC 60 (DEX 50) vs CC 30 (DEX 50), D6, HP 10", dict(att=60, dex=50, cc=60, hp=10, init=50, die=6, armor=0, defend=True, melee=True),
-     dict(att=30, dex=50, cc=30, hp=10, init=50, die=6, armor=0, defend=True, melee=True)),
+    ("Tomas, handgun (Firearms 30, High) vs competent raider (CC 35, Moderate club, armor 1)", pc("Tomas", "gun"), RAIDER),
+    ("Priya, wrench (CC 27, Moderate) vs competent raider", pc("Priya", "club"), RAIDER),
+    ("Marcus, club (CC 25, Moderate, HP 8) vs competent raider", pc("Marcus", "club"), RAIDER),
+    ("Elena unarmed (CC 25, Low) vs novice raider (CC 15, Moderate, armor 1)", dict(pc("Elena", "club"), die=0), NOVICE),
+    ("Expert vs expert: CC 70, High, HP 10, DEX 50", dict(att=70, dex=50, cc=70, hp=10, init=52, die=2, armor=0, defend=True, melee=True),
+     dict(att=70, dex=50, cc=70, hp=10, init=50, die=2, armor=0, defend=True, melee=True)),
+    ("Skill gap: CC 60 (DEX 50) vs CC 30 (DEX 50), Moderate, HP 10", dict(att=60, dex=50, cc=60, hp=10, init=50, die=1, armor=0, defend=True, melee=True),
+     dict(att=30, dex=50, cc=30, hp=10, init=50, die=1, armor=0, defend=True, melee=True)),
 ]
 
 pdh = p_death_helper()
@@ -152,11 +152,11 @@ for name, opt in OPTIONS.items():
     print(f"| {name} | " + " | ".join(row) + " |")
 
 print("\n## Single landed hit: chance it is severe or worse (target HP 10, attack 50, no armor)\n")
-print("| Option | D4 punch | D6 club | D8 handgun | D4 vs HP 16 | D8 vs HP 16 |")
+print("| Option | Low punch | Moderate club | High handgun | Low vs HP 16 | High vs HP 16 |")
 print("|---|---:|---:|---:|---:|---:|")
 for name, fn in [("Rules as written / options 1, 2, 3b", sev_abs), ("3a: scaled to max HP", sev_scaled)]:
     row = []
-    for die, hmax in [(4, 10), (6, 10), (8, 10), (4, 16), (8, 16)]:
+    for die, hmax in [(0, 10), (1, 10), (2, 10), (0, 16), (2, 16)]:
         n = s = 0
         while n < N:
             d, _ = check(50, rng)
