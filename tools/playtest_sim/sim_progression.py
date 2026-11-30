@@ -34,9 +34,16 @@ for name, c, t in cases:
 print()
 for who, c0 in [("Dana", 4900), ("Priya", 4700), ("Samuel", 8800)]:
     need = 10000 - c0
-    print(f"- {who}: CDR {c0}; needs {need} more for the first extra slot. Cheapest route = many c1 I->II steps "
-          f"(+200 CDR for 4+8=12 h each from scratch => {need/200:.0f} new c1 competencies, {need/200*12:.0f} h); "
-          f"or c4 to III (+2800 for 280 h) => {need/2800:.1f} such projects, {need/2800*280:.0f} h")
+    # Whole completed projects only: cumulative CDR from unlearned, not the II-only increment.
+    from math import ceil
+    n2 = ceil(need / (100 * Q(2)))
+    n3 = ceil(need / (400 * Q(3)))
+    print(f"- {who}: CDR {c0}; needs {need} more for the first extra slot. "
+          f"Illustrative route: {n2} new c1 competencies through II "
+          f"(+{n2 * 100 * Q(2)} CDR, {n2 * sum(inc_hours(1, t) for t in (1, 2))} h); "
+          f"or {n3} new c4 competencies through III "
+          f"(+{n3 * 400 * Q(3)} CDR, {n3 * sum(inc_hours(4, t) for t in (1, 2, 3))} h). "
+          "Assumes distinct eligible competencies, completed assessments and no acceleration.")
 print("- No minimum CDR for learning; prior levels, prerequisites or approved equivalency, access, resources, supervision and assessment still apply.")
 print("\n## Training credit and era capacity")
 for c in (6, 7):
