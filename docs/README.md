@@ -20,9 +20,9 @@ Actions, combat, harm, injuries and psychology.
 
 - [F11-Time-and-Action-Economy.md](rules/core-rules/F11-Time-and-Action-Economy.md) — time and action economy.
 - [F12-Combat.md](rules/core-rules/F12-Combat.md) — combat.
-- [F12A-Weapons-Ranges-and-Armor.md](rules/core-rules/F12A-Weapons-Ranges-and-Armor.md) — weapon, range and armor numbers (proposed).
+- [F12A-Weapons-Ranges-and-Armor.md](rules/core-rules/F12A-Weapons-Ranges-and-Armor.md) — weapon, range and armor numbers (approved, playtest required).
 - [F11A-Standard-Actions.md](rules/core-rules/F11A-Standard-Actions.md) — the standard actions list: aim, help, hide, take cover, use item (proposed).
-- [F12B-Conditions-Area-Effects-and-Vehicles.md](rules/core-rules/F12B-Conditions-Area-Effects-and-Vehicles.md) — conditions, area effects and vehicle combat (proposed).
+- [F12B-Conditions-Area-Effects-and-Vehicles.md](rules/core-rules/F12B-Conditions-Area-Effects-and-Vehicles.md) — conditions, area effects and vehicle combat (approved, playtest required).
 - [F12C-Minions-Mobs-and-Group-Conflict.md](rules/core-rules/F12C-Minions-Mobs-and-Group-Conflict.md) — minions, mobs and group conflict (proposed, optional).
 - [F13A-Lingering-Injuries.md](rules/core-rules/F13A-Lingering-Injuries.md) — lingering injuries addendum (proposed, optional).
 - [F14A-Fear-and-Pressure-Examples.md](rules/core-rules/F14A-Fear-and-Pressure-Examples.md) — fear and pressure examples by intensity (proposed).

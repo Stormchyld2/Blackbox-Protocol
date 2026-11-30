@@ -29,7 +29,7 @@ for(const f of stats.firearms){
   eq(cells[4].replace(' (P)',''),f.profile);
   eq(Number(cells[5]),f.bands.engaged);eq(Number(cells[6]),f.bands.near);eq(Number(cells[7]),f.bands.far);
   eq(cells[8].startsWith(String(f.capacity)),true,f.id+' capacity cell');
-  eq(cells[4].includes('(P)'),f.profileBasis==='Proposed exception');
+  eq(cells[4].includes('(P)'),f.profileBasis==='Approved exception');
   // rapid-fire tags only on semi/auto feed (no bolt/lever/pump/break/single)
   if(f.rapidFire!=='none')eq(['magazine','tubular','belt'].includes(f.feed),true,f.id+' rapid feed');
 }

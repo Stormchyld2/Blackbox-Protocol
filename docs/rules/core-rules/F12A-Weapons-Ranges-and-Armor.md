@@ -1,10 +1,10 @@
 # F12A — Weapons, Ranges and Armor (combat numbers pack)
 
-Fictional tabletop reference. Companion to F12 (combat procedure and harm formula) and F17 (equipment records). **Status: Proposed, playtest required.** Every number here sits on the existing scales: D100 attack checks, the R03 modifier ladder (±10 steps), the D20 harm conversion with Low/Moderate/High/Extreme profiles (+0/+1/+2/+3), degree bonuses and armor 0–3 with the provisional stacking cap of 3. Nothing here adds a die, a roll or a pool. Profiles and modifiers are game abstractions, not real-world weapon performance.
+Fictional tabletop reference. Companion to F12 (combat procedure and harm formula) and F17 (equipment records). **Status: Approved by Jason 2026-11-30 (all judgment calls, as drafted); numbers still need playtesting.** Every number here sits on the existing scales: D100 attack checks, the R03 modifier ladder (±10 steps), the D20 harm conversion with Low/Moderate/High/Extreme profiles (+0/+1/+2/+3), degree bonuses and armor 0–3 with the provisional stacking cap of 3. Nothing here adds a die, a roll or a pool. Profiles and modifiers are game abstractions, not real-world weapon performance.
 
 **Authority.** F12 owns the harm formula and range-band procedure. This file owns the *numbers* that equipment entries point to: harm profile per weapon class, the range-band modifier table, per-entry firearm statistics for FW-001 to FW-024, ammunition and reload costs, and armor ratings and coverage. `notes/FIREARM-COMBAT-STATS.json` is the machine-readable copy of the firearm table (checked against this file by `tests/f12a-weapons-reference.test.mjs`). The catalogue rows (EQ-xxx, FW-xxx) keep price, mass and availability and point here for combat numbers.
 
-**Marking.** *Canon* means it restates an approved rule (DESIGN-NOTES 4.1, 4.2, 7.1 and the catalogue's generic EQ-098 to EQ-104 entries). *(P)* means a judgment call that is not canon. Section 9 lists every (P).
+**Marking.** *Canon* means it restates an approved rule (DESIGN-NOTES 4.1, 4.2, 7.1 and the catalogue's generic EQ-098 to EQ-104 entries). *(P)* marks a judgment call that is not restated canon; Jason approved every (P) as drafted on 2026-11-30 (Section 9). The marker stays so playtests know which values were design choices.
 
 ## 1. Harm profile by weapon class
 
@@ -166,7 +166,7 @@ Per-attack figures for attack target 50 against defense target 50 (hit chance 37
 
 Range effect: a High handgun at far (−20) with attack target 50 hits a defender at target 50 only 20.8% of the time (expected loss 1.12), versus 37.2% (2.00) at near. A rifle at far has no penalty, so the far band separates handguns from rifles by hit chance, not by harm. These are mathematical conversions. They are **not** encounter pacing evidence; F36 playtests must still check low-HP vulnerability (at HP 3 a single standard Low hit incapacitates 50% of the time, conditional on the hit) and whether the −20 far penalty makes handguns feel useless.
 
-## 9. Judgment-call register (all Proposed)
+## 9. Judgment-call register (all approved 2026-11-30, playtest required)
 
 1. Light rifles (.22) High, one step under the Extreme long-gun default.
 2. SMG and PDW High (pistol caliber), not Extreme.
