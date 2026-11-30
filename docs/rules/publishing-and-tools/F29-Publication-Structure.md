@@ -6,7 +6,7 @@ Canonical DESIGN-NOTES F29; delegated working foundation. Existing approved deci
 | Publication | Authoritative scope |
 |---|---|
 | Quick-Start Rules | Guided presentation; references Core |
-| Core Rulebook | Universal dice, attributes, creation, advancement, time, conflict, injury, stress, social rules; contemporary setting separate part |
+| Player Handbook | Universal dice, attributes, creation, advancement, time, conflict, injury, stress, social rules; contemporary setting separate part |
 | GM Handbook | Adjudication, factions, persistent world, campaign design |
 | Signal Lost | Crisis setting, era-specific content |
 | Dead Zone | Reconstruction setting, era-specific content |
@@ -17,7 +17,7 @@ Canonical DESIGN-NOTES F29; delegated working foundation. Existing approved deci
 | Anomaly Compendium | Optional anomaly mechanics and catalogue |
 | Homebrew Creator's Guide | Package creation, extension and configuration |
 | Zero Day | Starter adventure and teaching sequence |
-Delegated ownership allocation resolves overlapping book scope; Core owns shared resolution, other books reference it. F28 configuration core guidance in Core, creator details in Homebrew. No additional initial books.
+Player Handbook is the approved reader-facing name for the shared Core publication; existing Core Rulebook file paths and historical fixture labels remain unchanged. Delegated ownership allocation resolves overlapping book scope; Core owns shared resolution, other books reference it. F28 configuration core guidance in Core, creator details in Homebrew. No additional initial books.
 ## Manuscript contract
 Each rule has stable ID, owner, dependencies, procedure, inputs, outputs, examples, variants, printable tracker, digital parity and playtest criteria. Cross-reference by ID plus edition, not page alone. Quickstart characters transfer without recreation. Draft → mechanical review → semantic review → playtest → editorial → rights/art review → layout/accessibility → release approval. No stage inferred from outline existence. Proposed page counts and free quickstart remain unlocked.
 ## Visual and production plan
