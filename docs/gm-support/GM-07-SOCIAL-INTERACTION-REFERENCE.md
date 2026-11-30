@@ -42,3 +42,17 @@ Attitude changes only when supported by actual events and GM adjudication; **not
 Name/ID ____ | Goal ____ | Boundary ____ | Leverage ____ | Attitude ____ | Standing (−10 to +10) toward ____ | Trust ____ | Contextual reputation ____ | Actual authority ____ | Offer/request ____ | Outcome/consequence ____ | Next follow-up ____.
 
 **No universal morality score or global faction score, mind control, or automatic persuasion success against an impossible concession.** F23 owns faction mechanics; F18 owns debts and economic obligations; F24 owns wider world propagation.
+
+## Legal consequences (F16A — proposed, playtest required)
+Establish jurisdiction/interest, evidence and severity before selecting a response. Without evidence record suspicion, not automatic arrest. The following is a reference to the existing proposed ladder, not new approval.
+
+| Step | Response | Existing record |
+|---|---|---|
+| 1 | Notice | Standing −1 |
+| 2 | Contact | −1 if uncooperative or evasive |
+| 3 | Penalty | F18 obligation or F17 custody |
+| 4 | Detention | F11 elapsed time |
+| 5 | Charge or judgment | F23 clock: 4/6/8 by significance |
+| 6 | Sanction | Major standing change −3; applicable F10/F24 consequence |
+
+Minor, serious and grave cases typically reach steps 3, 5 and 6 respectively with solid evidence. Context may change severity by one step. Resolve defense and appeals using F16A; do not escalate automatically. Record enforcer/jurisdiction, evidence reference, severity, current step, obligation or clock, and next review on the existing case or campaign record. Apply standing changes once per event. Adapt authority and procedure to the era.
