@@ -28,4 +28,4 @@
 
 **Example (F19):** A closed bridge forces a detour. Record revised route, time and consumption; do not require a roll when the closure is already established. A meaningful uncertain hazard uses the normal check.
 
-**Calibration flag:** Strategic travel speeds, weather/exposure harm and fuel consumption must come from approved source records or GM scenario declarations, not this aid.
+**Calibration flag:** Proposed speeds and exertion costs are now in `F19B-Travel-Speed-and-Exertion-Calibration.md` (foot 4 km/h, terrain and pace tables, 8-hour day), awaiting approval. Weather/exposure harm and fuel consumption still come from approved source records or GM scenario declarations.

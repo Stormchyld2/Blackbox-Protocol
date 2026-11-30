@@ -10,6 +10,7 @@ Character creation, occupations, skills, training and advancement.
 - [F07.2-F07.12-Character-Creation-Requirements.md](rules/characters/F07.2-F07.12-Character-Creation-Requirements.md) — character creation requirements.
 - [F08-Occupational-Framework.md](rules/characters/F08-Occupational-Framework.md) — occupational framework.
 - [F09-Skills-and-Specializations.md](rules/characters/F09-Skills-and-Specializations.md) — skills and specializations.
+- [F09B-General-Skill-Examples.md](rules/characters/F09B-General-Skill-Examples.md) — example uses and sample difficulties for the 30 general skills (proposed).
 - [F10-Advancement-and-Career-Evolution.md](rules/characters/F10-Advancement-and-Career-Evolution.md) — advancement and career evolution.
 - [F07A-Personal-Identity-Age-and-Succession.md](rules/characters/F07A-Personal-Identity-Age-and-Succession.md) — personal prompts, age and successor rule (proposed).
 
@@ -40,8 +41,10 @@ Investigation, social systems, equipment, survival, crafting, world and campaign
 - [F16A-Law-and-Legal-Consequences.md](rules/world-systems/F16A-Law-and-Legal-Consequences.md) — law and legal consequences (proposed).
 - [F17-Equipment-and-Inventory.md](rules/world-systems/F17-Equipment-and-Inventory.md) — equipment and inventory.
 - [F18-Economics-and-Trade.md](rules/world-systems/F18-Economics-and-Trade.md) — economics and trade.
+- [F18A-Lifestyle-and-Income-Calibration.md](rules/world-systems/F18A-Lifestyle-and-Income-Calibration.md) — lifestyle costs and net-income bands (proposed).
 - [F19-Travel-and-Environment.md](rules/world-systems/F19-Travel-and-Environment.md) — travel and environment.
 - [F19A-Mounts-and-Animal-Travel.md](rules/world-systems/F19A-Mounts-and-Animal-Travel.md) — mounts and animal travel (proposed).
+- [F19B-Travel-Speed-and-Exertion-Calibration.md](rules/world-systems/F19B-Travel-Speed-and-Exertion-Calibration.md) — foot speed, terrain, pace and the travel day (proposed).
 - [F20-Survival-and-Resources.md](rules/world-systems/F20-Survival-and-Resources.md) — survival and resources.
 - [F20A-Disease-Catalogue.md](rules/world-systems/F20A-Disease-Catalogue.md) — disease catalogue (proposed).
 - [F21-Crafting-and-Manufacturing.md](rules/world-systems/F21-Crafting-and-Manufacturing.md) — crafting and manufacturing.
@@ -59,6 +62,7 @@ Optional rules, publication, licensing, digital tools and governance.
 - [F27-Homebrew-and-Extensibility.md](rules/publishing-and-tools/F27-Homebrew-and-Extensibility.md) — homebrew and extensibility.
 - [F28-Complexity-and-Optional-Rules.md](rules/publishing-and-tools/F28-Complexity-and-Optional-Rules.md) — complexity and optional rules.
 - [F28A-Hero-Resource-and-Shared-Resolve.md](rules/publishing-and-tools/F28A-Hero-Resource-and-Shared-Resolve.md) — hero-resource decision and optional Resolve module (proposed, needs ruling).
+- [F28B-Tone-and-Lethality-Dials.md](rules/publishing-and-tools/F28B-Tone-and-Lethality-Dials.md) — tone and lethality dials for Session Zero (proposed).
 - [F29-Publication-Structure.md](rules/publishing-and-tools/F29-Publication-Structure.md) — publication structure.
 - [F30-Licensing-and-Intellectual-Property.md](rules/publishing-and-tools/F30-Licensing-and-Intellectual-Property.md) — licensing and intellectual property.
 - [F31-Digital-Architecture.md](rules/publishing-and-tools/F31-Digital-Architecture.md) — digital architecture.
@@ -86,7 +90,9 @@ Historical validation and balance reports; not independent game rules.
 ## Other important locations
 
 - [Foundation](foundation/) — identity and setting foundations.
-- [GM support](gm-support/) — at-table quick references and tools; GM-11 random tables, GM-12 rewards and GM-13 handouts are proposed additions.
+- [Character sheet and trackers](sheets/) — regenerated 2026-11-30 from `tools/sheets/generate.py`; print test needed.
+- [Block 2 decision sheet](../notes/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md) — provisional items awaiting a ruling.
+- [GM support](gm-support/) — at-table quick references and tools; GM-11 random tables, GM-12 rewards, GM-13 handouts, GM-14 first-session checklist and GM-15 resolution desk reference with an example of play are proposed additions.
 - [Manuscripts](manuscripts/core-rulebook/) — handbook prose in development, not the authority for mechanics.
 - [Publication plans](publications/) — planned books and scope.
 - [Licensing](licensing/) — legal and community content policies.

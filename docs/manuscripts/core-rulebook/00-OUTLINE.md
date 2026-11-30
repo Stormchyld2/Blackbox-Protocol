@@ -10,16 +10,18 @@ Eras are written as "the Blackbox Protocol era", Signal Lost and Dead Zone (DESI
 | I | 2 Resolution | R01–R06, remaining resolution defaults | Drafted |
 | II Characters | 3 Attributes and derived statistics | 1.1, Section 3 | Drafted |
 | II | 4 Skills | 1.3 list, Section 3.1–3.3, CCDD-20 | Drafted (list and use); learning in ch. 11 |
-| III Conflict and condition | 5 Action, combat and harm | Section 4.1–4.2 | Drafted |
+| III Conflict and condition | 5 Action, combat and harm | Section 4.1–4.2, F11A, F12A, F12B | Drafted (needs update for F11A, F12A, F12B) |
 | III | 6 Injury, recovery and stress | Section 4.3–4.4 | Drafted |
-| IV World and gear | 7 Equipment and inventory | F17, 7.1 | Pending |
-| IV | 8 Money and trade | F18, 7.2 | Pending |
-| IV | 9 Time, travel and survival | F11, F19, F20, 7.3 | Pending |
+| IV World and gear | 7 Equipment and inventory | F17, 7.1, F12A | Pending |
+| IV | 8 Money and trade | F18, F18A, 7.2 | Pending |
+| IV | 9 Time, travel and survival | F11, F19, F19B, F20, 7.3 | Pending |
 | IV | 10 Crafting and construction | F21, F22, 7.4 | Pending |
 | V Development | 11 Competencies, learning and advancement | CCDD-01–22, Section 5.6–5.7 | Pending (needs full CCDD read) |
 | V | 12 Creating a character | 1.5, 2.3–2.8, Section 5 | Pending |
 | VI Setting | 13 The Blackbox Protocol era | F02, 8.1–8.3 | Pending |
 | Back matter | Glossary, rules index, charts | 9.3, 9.4, MANUAL-CHARTS | After all chapters |
+
+*Update 2026-11-30:* the source column now lists the Block 1 and Block 2 rules files (F09B, F11A, F12A, F12B, F18A, F19B and others). Status words are unchanged; the Core author decides when to draft from them. Tone and lethality dials are F28B; example of play is GM-15.
 
 ## Open for drafting (not decided anywhere in the repo)
 - Zero Day plot and anomaly concepts live in their own books; the Core only points to them.
