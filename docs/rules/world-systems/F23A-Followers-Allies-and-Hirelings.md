@@ -25,7 +25,7 @@ A helper is always a full NPC: seven attributes, the usual derived statistics, g
 
 ## 3. Cost *(P)*
 
-There is no single wage table in the game yet (GM-10 lifestyle tiers are pending calibration). Costs are therefore stated as **ratios to what the hirer's own character would earn for the same time**, so they follow whatever calibration is adopted.
+F18A now supplies approved monthly income and lifestyle guidance, not a universal daily wage table. Costs are therefore stated as **ratios to what the hirer's own character would earn for the same time**, so they follow whatever calibration is adopted.
 
 | Helper tier | Price for the job, relative to the hirer's own daily earning for equivalent work | Typical use |
 |---|---|---|
@@ -75,7 +75,7 @@ These are cues for the GM, not scripts; the helper still has their own goals and
 
 1. Four helper kinds and their binding (contact, ally, hireling, follower).
 2. Command limit max(1, floor(PRE / 25)).
-3. Cost ratios 0.5×, 1×, 2× with +50% for hazard, because wage calibration is pending.
+3. Cost ratios 0.5×, 1×, 2× with +50% for hazard, using comparable daily earnings; F18A now supplies monthly context without a universal daily conversion.
 4. Starting standing: hireling +1, ally +3, follower +4, contact 0.
 5. Standing bands applied to helper behavior (the helper behavior table).
 6. Followers commit at +4 standing; leave at −6.
@@ -84,3 +84,5 @@ These are cues for the GM, not scripts; the helper still has their own goals and
 ## 8. Acceptance
 
 `tests/block1-nice-reference.test.mjs` checks the command limit across PRE 1 to 99 and the cost ratios. Not playtested; F36 must test whether helpers crowd the table or make parties safer than the design intends.
+
+**Publication reference:** GM Handbook Block 4 includes a worked helper example; proposed ratios, limits and standing thresholds unchanged.

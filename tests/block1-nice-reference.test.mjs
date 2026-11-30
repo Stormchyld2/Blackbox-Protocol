@@ -59,7 +59,7 @@ eq(55-10+5,50,'F15C example target');
 eq(T.F16A.split('\n').filter(l=>/^\| \*\*\d\. /.test(l)).length,6,'ladder steps');
 const clamp=s=>Math.max(-10,Math.min(10,s));eq(clamp(-1-1-3-3-3-3),-10);eq(clamp(10+3),10);
 // GM-12 percentage table
-for(const [p,d] of [[2,50],[5,125],[20,500],[60,1500],[150,3750]]){eq(2500*p/100,d,'reward '+p);ok(T.GM12.includes('$'+d.toLocaleString('en-US')),'$'+d);}
+for(const [p,d] of [[2,52],[5,130],[20,520],[60,1560],[150,3900]]){eq(2600*p/100,d,'reward '+p);ok(T.GM12.includes('$'+d.toLocaleString('en-US')),'$'+d);}
 // GM-13 handouts and clue coverage
 for(let i=1;i<=7;i++)ok(T.GM13.includes('### H-'+i+' '),'H-'+i);
 for(const c of ['C1','C2','C3']){const row=T.GM13.split('\n').find(l=>l.startsWith('| '+c+' |'));ok(!!row,c+' row');ok((row.match(/route|H-\d|engineer|family|gas-station|junior/g)||[]).length>=2,c+' two routes');}

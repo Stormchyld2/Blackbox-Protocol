@@ -25,3 +25,14 @@ See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes 
 
 ## Block 3 rules references (Proposed)
 Player-facing language capability: F07B (DESIGN-NOTES §3.3); environmental hazards: F19C (harm remains F12/F13); less-lethal agreement: F13 and F28B, referencing the proposed F07A alternatives. Session Zero summary points to GM-16; travel burden is already owned by F19B. No sample NPC decision or Core manuscript chapter changes made here.
+
+## Block 4 author handoff (Proposed)
+The manuscript is paused for the Core author. Insert this optional box in the character/skills material (chapter 4 per benchmark; final placement with the Core author), and reference it from character creation (chapter 12 in the current outline).
+
+> **Who is your character?** Your occupation tells us what you have done, not who you are. Choose a mannerism, a principle you will not abandon, someone you owe, an unresolved problem, or something you hope to accomplish. These are invitations to roleplay, not modifiers or compulsory behavior. F07A provides the full prompt list. Resolve remains optional (F28A).
+
+Creation chapter: F07A's proposed default is no age modifier; attributes and documented experience already represent capability. Its optional long-campaign review at age 50+ retains the existing thresholds and remains Proposed. Point to F07A for succession and retirement, F10 for advancement, and GM-16 for the campaign agreement. Do not grant inherited CDR or free levels.
+
+Social consequences summary: characters operate within the institutions and rules of their setting. The GM establishes the applicable authority, evidence and likely response before adjudication. A violation does not automatically establish guilt or compel a particular punishment. Refer to F16A and the GM Handbook for the proposed procedure; this summary is fictional gameplay, not legal advice.
+
+Injury chapter: link optional lingering injuries to F13A; lasting effects require agreement. Optional appendix: link F28A Team Resolve, which replaces rather than adds to individual Resolve. No default hero resource. No new numbers or Core manuscript edits.
