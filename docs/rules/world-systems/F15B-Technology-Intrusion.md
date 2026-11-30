@@ -104,3 +104,6 @@ A character with Computing 60 and a helper (+5) tries to read a contractor's dep
 ## 10. Acceptance
 
 `tests/block1-reference.test.mjs` checks the grade table for monotonic difficulty and targets, the alert state machine (monitoring requirement, critical failure, R04 trigger, no rise on success) and the worked-example progress. Not playtested; F36 must test whether the alert step is useful, whether defenders have meaningful play, and whether the long intervals bore the table.
+
+## Stage 1 owner ruling — alert scope
+Retain Quiet, Noticed and Locked down as the only three alert states. A transition requires a plausible fictional detection or institutional response; a failed check alone does not establish detection where no relevant monitoring, witness or response exists. Resolve one event once, not separate duplicate site and system escalation for the same consequence. Record the actual scope and available response; no new alert pool or universal response timetable. Existing numerical effects and detailed grade/interval proposals remain at their existing review status. P-105 and P-106 remain authorized defensive competencies; F09 governs their use and nonstacking.
