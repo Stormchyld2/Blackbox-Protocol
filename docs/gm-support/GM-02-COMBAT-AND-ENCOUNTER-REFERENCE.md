@@ -47,7 +47,7 @@
 | High | +2 | Exceptional | +2 |
 | Extreme | +3 | Critical | +3 |
 
-**HP loss = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (provisional):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury and stability.
+**HP loss = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (approved 2026-11-30; playtest required):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury and stability.
 
 **Example:** D20 **12** gives base harm **3**; Moderate +1, Strong +1, armor 2 ⇒ **3 HP lost**. The previous D6 example is superseded. Profiles are abstract, not real-world weapon specifications.
 
