@@ -29,3 +29,6 @@ User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md,
 **Open integration gates:** authoritative lot transactions and reservation release, multi-facility shared-stock competition and actual concurrency, staff assignment across F21/F22, facility-specific service-unit conversion, ongoing upkeep and recovery timelines, settlement-specific construction data, F36 balance calibration, full Node CI and human playtesting.
 
 **Property application:** F22A applies F22 capacity and F21 project records to individual and shared premises, without a second facility or economy system.
+
+## Current calibration pointer (2026-11-30 reconciliation)
+DESIGN-NOTES §8.4 contains the owner-approved working service-unit, service-rating, labor, upkeep, morale and review defaults. Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.
