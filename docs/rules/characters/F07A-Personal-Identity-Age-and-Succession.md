@@ -24,6 +24,8 @@ Answer as few or as many as help. Two or three are enough.
 
 ## 2. Age
 
+> **Under review.** Jason said on 2026-12-01 that age should probably have a mechanical effect and asked for an opinion. Section 2.4 is a light proposal. **It is Proposed and awaiting his ruling; it is not canon.** Until he rules, sections 2.1 to 2.3 stand as written.
+
 ### 2.1 Default: age has no mechanical effect *(P)*
 Player characters are adults. Age is part of the character's history and presentation, not a statistic. A character's physical and mental capacities are already set by their attribute allocation (F07.1), occupation and competencies (F08, F09). A 62-year-old with CON 35 and PER 70 and a 24-year-old with CON 70 and PER 40 are both produced by the same point-based creation. No attribute ceiling, penalty or bonus is added for age.
 
@@ -42,6 +44,26 @@ These ranges describe a person, not a rule. A character with a high CDR and a ph
 
 ### 2.3 Optional: long-campaign aging review *(P)*
 Only in campaigns that cover many in-world years (for example a Core campaign that carries into Signal Lost or Dead Zone, F10 transitions). Once for every **ten full in-world years** that pass, a character aged **50 or older** may **move up to 5 attribute points from STR, CON or DEX to INT, PER, WIL or PRE** (or the reverse, at the player's choice). The player decides; the attribute total of 350 never changes; no attribute drops below 1 or rises above the attribute ceiling. The shift is a record entry with an event ID (F10). This models the experience of aging as a trade, never as loss.
+
+### 2.4 Proposed: starting age bands *(P, awaiting Jason's ruling)*
+**Opinion.** Yes, give age a small mechanical effect, but make it a trade and never a loss. A bonus or penalty on top of the 350 total would double count the attribute allocation and make some ages strictly better, so the proposal moves points that are already budgeted, costs nothing in total, and is optional for the player. Age then changes the shape of a character, and it ties into the aging review in 2.3 instead of competing with it.
+
+**The rule.** After attribute allocation (F07.2) and before derived statistics, the player records the character's starting age and may make **one age trade** for that band. The total stays **350**, every attribute stays within **15 to 80**, and the trade is recorded on the sheet. The player may take less than the maximum or none.
+
+| Starting age | Age trade (up to 5 points) | Experience tweak |
+|---|---|---|
+| 18 to 29 | Move up to 5 points from INT, PER, WIL or PRE into STR, CON or DEX | None. Youth has fewer completed competency levels already (2.2) |
+| 30 to 49 | None | None. This is the baseline the rest of the creation numbers were built on |
+| 50 to 69 | Move up to 5 points from STR, CON or DEX into INT, PER, WIL or PRE | One personal-pool skill may take up to **25** points instead of 20 (pool still 100, creation ceiling still 85) |
+| 70 and over | As 50 to 69, up to 5 points | As 50 to 69 |
+
+The trade is the same size in both directions, so no band is worth more. Moving 5 points changes a governing-attribute skill base by 2 or 3 (the skill base is half the attribute, rounded down), which is the intended scale: noticeable, not decisive.
+
+**Working with the aging review (2.3).** The starting band applies once, at creation. The aging review still counts from the character's starting age: a character who starts at 52 has taken the 50+ band trade and first reviews ten in-world years later, so there is no double dip. The review's 5-point shift may go either way, as before.
+
+**What it does not do.** No age penalty to any roll, no maximum age, no attribute loss, no change to the 350 total or to the creation ceiling, and no effect on advancement, recovery, stress or Resolve numbers.
+
+**Alternatives for Jason.** (a) Keep 2.1 as is, with no effect. (b) Adopt 2.4 as a Session Zero option, off by default. (c) Adopt 2.4 as standard (recommended, because the trade is optional and total-neutral, so it cannot force a character into a worse build).
 
 ## 3. Death, retirement and the successor
 
@@ -72,7 +94,7 @@ The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a
 
 | Question | Answer |
 |---|---|
-| Does age change my numbers? | No (optional aging review at 50+ every ten years: shift up to 5 points between physical and mental) |
+| Does age change my numbers? | Not by default (optional aging review at 50+ every ten years: shift up to 5 points between physical and mental). **Proposed 2.4, awaiting Jason's ruling:** a one-time trade of up to 5 points at creation by starting age band |
 | Do I get free skills if I make a new character? | No; up to 14 days of training before the first session |
 | Do I keep my old character's friends? | Only if the fiction connects them, at half standing |
 | Can I retire a character? | Yes, any time |
@@ -81,8 +103,9 @@ The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a
 ## 5. Judgment-call register
 
 1. Prompts have no mechanical effect; the optional link to Resolve is only via F28A.
-2. **Age has no mechanical effect by default.** Needs Jason's ruling.
+2. **Age has no mechanical effect by default.** Jason leans toward a mechanical effect (2026-12-01); 2.4 is the proposal and is awaiting his ruling.
 3. Optional long-campaign aging review: every 10 years at 50+, move up to 5 attribute points, total stays 350.
+3A. *(P)* Starting age bands (2.4): one trade of up to 5 attribute points at creation, 350 unchanged, 15 to 80 unchanged; 50+ may take one personal skill to 25. Awaiting Jason's ruling.
 4. The three death variants (Standard, Gentle, No death), with Standard the default under F13. **Gentle and No death approved by Jason 2026-12-01 as optional rules** a table chooses at Session Zero; the wording and the Standard default are unchanged.
 5. Successor: standard creation, same budget, no carried CDR, up to 14 days of training lead-in.
 6. Standing carries over at half absolute value, rounded toward zero.

@@ -23,6 +23,12 @@ eq(14*8,112,'lead-in hours');
 // aging review keeps total 350
 let attrs={STR:60,CON:55,DEX:50,INT:50,PER:45,WIL:45,PRE:45};const tot=o=>Object.values(o).reduce((a,b)=>a+b);eq(tot(attrs),350);
 attrs.STR-=5;attrs.INT+=5;eq(tot(attrs),350,'aging preserves total');
+// F07A 2.4 (Proposed): age trade of up to 5 points keeps 350 and 15-80; skill base shift is 2 for 5 points
+{const a2={STR:40,CON:40,DEX:40,INT:60,PER:55,WIL:55,PRE:60};eq(tot(a2),350);
+ const y={...a2,INT:a2.INT-5,STR:a2.STR+5};eq(tot(y),350,'young trade preserves total');
+ ok(Object.values(y).every(v=>v>=15&&v<=80),'young trade in range');
+ {const d=Math.floor(a2.INT/2)-Math.floor(y.INT/2);ok(d===2||d===3,'5 points moves a skill base by 2 or 3');}
+ ok(/Under review/.test(T.F07A)&&/awaiting Jason/i.test(T.F07A)&&/not canon/.test(T.F07A),'age bands flagged as awaiting ruling');}
 // F13A: D20 table covers 1..20 once
 {const rows=T.F13A.split('\n').filter(l=>/^\| \d+(–\d+)? \|/.test(l));const seen=new Set();for(const r of rows){const m=r.match(/^\| (\d+)(?:–(\d+))? \|/);for(let i=+m[1];i<=+(m[2]||m[1]);i++){ok(!seen.has(i),'dup '+i);seen.add(i)}}eq(seen.size,20,'F13A d20');}
 // recovery: progress 1 then 2 reaches 3
