@@ -34,7 +34,7 @@ const v=(t,burden=1)=>4*terrain[t]*burden;
 eq(v('road')*8,32,'road day');eq(v('trail')*8,24);eq(v('rough')*8,16);eq(v('difficult')*8,8);
 eq(v('road',.75)*8,24);eq(v('road',.5)*8,16);
 eq(8*2,16,'steady day stamina');eq(8*2*2,32,'burdened');eq(8*2*3,48,'heavy');
-{const h1=Math.ceil(20/v('trail',.75)),h2=Math.ceil(6/v('rough',.75));eq(h1,9,'trail hours');eq(h2,4,'rough hours');eq(h1+h2,13,'total');eq(8*2*2,32,'day1');eq(5*2*2,20,'day2');}
+{const h1=Math.ceil(20/v('trail',.75)),h2=Math.ceil(6/v('rough',.75));eq(h1,9,'approximate trail planning hours');eq(h2,4,'approximate rough planning hours');eq(h1+h2,13,'approximate block total');eq(Math.ceil(20/v('trail',.75)*3600),32000,'exact trail seconds');eq(Math.ceil(6/v('rough',.75)*3600),14400,'exact rough seconds');eq(32000+14400,46400,'exact total movement seconds');eq(Math.max(1,Math.floor(50/4)),12,'eligible rest at Smax50');eq(8*2*2,32,'day1');eq(5*2*2,20,'day2');}
 {const S=Math.floor((45+45)/2);ok(16<S,'steady day less than S');eq(Math.floor(S/4),11,'rest');}
 ok(/Standard play uses the preprinted day table/.test(F19B),'no live multiplication note');
 // F18A
