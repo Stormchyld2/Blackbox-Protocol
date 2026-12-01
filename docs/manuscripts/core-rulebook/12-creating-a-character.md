@@ -1,6 +1,6 @@
 # Chapter 12 — Creating a character
 
-*Sources: F07.1 (approved 2026-12-01), F07.2–F07.12, F07A, F07B, F08, F09, F18, F28A, DESIGN-NOTES 1.5, 2.3–2.6 and CCDD-12/20, STARTING-INVENTORIES. Numerical defaults are provisional pending playtesting (F36). Marked [Proposed] where a source is still Proposed. Status: working draft; written to be read by players.*
+*Sources: F07.1 (approved 2026-12-01), F07.2–F07.12, F07A (age bands standard, approved 2026-12-01), F07B, F08, F09, F18, F28A, DESIGN-NOTES 1.5, 2.3–2.6 and CCDD-12/20, STARTING-INVENTORIES. Numerical defaults are provisional pending playtesting (F36). Marked [Proposed] where a source is still Proposed. Status: working draft; written to be read by players.*
 
 Characters in Blackbox are built, not rolled. You spend a fixed budget of points on seven attributes, an occupation, skills and competencies, then record what the character owns. Nothing is random and nothing is a class. An occupation says where a character has been, not what they must become. If you would rather start playing now, the ten pregenerated characters were built with exactly these steps; see 12.13.
 
@@ -29,9 +29,16 @@ Start with a short concept: a name, an age, where they come from, what they did 
 
 The GM may build a scene from a bond or a complication, offered and never forced. Your character's personality and goals always belong to you.
 
-**Age.** Player characters are adults. Age is part of the character's history and how they present. By default it changes no number on the sheet, because your attribute and skill choices already say what the character can do. A 62-year-old with low CON and high PER and a 24-year-old with the reverse are both legal. Tables that cover many in-world years may use the **aging review**: once for every ten full in-world years, a character aged 50 or older may move up to 5 attribute points between the physical attributes (STR, CON, DEX) and the mental and social ones (INT, PER, WIL, PRE), in either direction. The total stays 350.
+**Age.** Player characters are adults. Age is part of the character's history and how they present, and it has one small effect on the sheet: a trade. After you set your attributes (12.3), you may make **one age trade** for your starting age band. It moves up to 5 points between attributes, never changes the 350 total, and keeps every attribute between 15 and 80. Take less, or none, if you like.
 
-> *Editor's note: whether starting age should carry a small mechanical effect is awaiting Jason's ruling (F07A 2.4, Proposed). This section describes the current canon.*
+| Starting age | Age trade (up to 5 points) | Also |
+|---|---|---|
+| 18 to 29 | Move points from INT, PER, WIL or PRE into STR, CON or DEX | None |
+| 30 to 49 | None | None |
+| 50 and over | Move points from STR, CON or DEX into INT, PER, WIL or PRE | One personal skill may take up to 25 points instead of 20 (12.6) |
+
+The trade is the same size in both directions, so no age is better than another. It is a record on your sheet, with your starting age. Age never adds a penalty to a roll, never sets a maximum age and never reduces an attribute below the creation range. Tables that cover many in-world years may also use the **aging review**: once for every ten full in-world years after the start, a character aged 50 or older may move up to 5 attribute points between the physical attributes (STR, CON, DEX) and the mental and social ones (INT, PER, WIL, PRE), in either direction. The total stays 350. A character who starts at 52 has already taken the 50 and over trade, and first reviews ten years later.
+
 
 A character's history does not hand out mechanical benefits by itself. A benefit comes from a creation rule in this chapter or from a GM-approved record. Writing "former detective" in the history does not grant detective skills; choosing the occupation does.
 
@@ -107,7 +114,7 @@ Pick **one** grounded advantage, with the GM's agreement: a **professional conta
 ## 12.6 Skills
 There are 30 general skills (Chapter 4). Each starts at **half of its governing attribute, rounded down**. Add your occupational points, then spend your **personal pool of 100 points**:
 
-- **Maximum 20** personal points in any one skill.
+- **Maximum 20** personal points in any one skill (25 in one skill if you are 50 or over, 12.2).
 - Whole points only.
 - No skill may go above **85** at creation, from all sources together (base, occupational and personal).
 
@@ -172,7 +179,7 @@ Everyone also carries the era's basics. In the Blackbox Protocol era that is a s
 Before play begins, go through the list in order. The GM, or the digital tool if you use one, reviews it with you.
 
 1. The era and any campaign restrictions are written down.
-2. Seven attributes, total 350, each 15 to 80.
+2. Seven attributes, total 350, each 15 to 80, with the age trade (if any) recorded and within its band.
 3. Derived statistics match the formulas.
 4. Occupation chosen; skill slots total 100 (or 80 + 20, or 60 + 20 + 20); combined occupational bonus per skill at most 30; any alternative approved and recorded.
 5. Personal skill points total 100, at most 20 per skill, no skill above 85.
@@ -215,7 +222,7 @@ Dana is the first of the pregenerated characters, a private investigator who use
 | Step | What to record | The numbers |
 |---|---|---|
 | 1 Era and campaign | Era, tier, optional rules | Ask the GM |
-| 2 Concept | Name, age, history, prompts | Optional |
+| 2 Concept | Name, age, history, prompts | Prompts optional; age trade of up to 5 attribute points by band |
 | 3 Attributes | STR CON DEX INT PER WIL PRE | Start 30, spend 140, reclaim up to 15 each, total 350, range 15–80 |
 | 4 Derived | Seven statistics | Formulas in 12.4 |
 | 5 Occupation | Five ordered skills, competencies, one advantage | BP 100: 30/25/20/15/10; combined cap 30 |
