@@ -31,7 +31,7 @@ The mockup shows four absolute classes: Light (up to 60 lb), Standard (61 to 100
 Recommendation: **drop the absolute weight class row** and print the four encumbrance bands plus capacity and current load, which carry the same information. If Jason wants a class row anyway, use the character's capacity: Light below 45 lb (STR 40 and below), Standard 45 to 66 lb (STR 41 to 60), Heavy 67 lb and over (STR 61 and over), with no Overload class (P). It would be for display only and carry no rule.
 
 ## 4. Worked example
-Marcus, STR 50 (C = 55 lb 1 oz). Protective vest 8 lb, rigid helmet 3 lb, work clothing 4 lb, Rook Patrol 7 lb 1 oz, backpack 3 lb and 15 lb of gear: L = 40 lb 1 oz, R = 73%, Encumbered: Stealth -10. Adding 20 lb of water and supplies makes L = 60 lb 1 oz, R = 109%: Overloaded, Stealth and Athletics -20, Close Combat and Firearms -10, walk allowance halved, foot travel x0.75.
+A character with STR 50 (C = 55 lb 1 oz). Protective vest 8 lb, rigid helmet 3 lb, work clothing 4 lb, Rook Patrol 7 lb 1 oz, backpack 3 lb and 15 lb of gear: L = 40 lb 1 oz, R = 73%, Encumbered: Stealth -10. Adding 20 lb of water and supplies makes L = 60 lb 1 oz, R = 109%: Overloaded, Stealth and Athletics -20, Close Combat and Firearms -10, walk allowance halved, foot travel x0.75.
 
 ## 5. Sheet fields
 Capacity (lb, oz), Current load (lb, oz), the computed ratio and band, and four tick boxes. Mark the bands as Proposed in the creator until ruled.
