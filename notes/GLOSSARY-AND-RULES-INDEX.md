@@ -147,6 +147,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Languages | Core Rulebook | F07B, DESIGN-NOTES 3.3 |
 | General skill examples | Core Rulebook | F09B |
 | Post-play corrections | Core Rulebook | F10 |
+| Advancement checkpoints, attribute advancement ledger (P) | Core Rulebook | F10B |
 | Standard actions and initiative | Core Rulebook | F11, F11A |
 | Generic weapon and combat conditions | Core Rulebook | F12A, F12B |
 | Specific equipment catalogue statistics | Equipment Compendium | F12A, F17 |
