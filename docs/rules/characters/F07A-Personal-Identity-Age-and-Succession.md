@@ -51,8 +51,8 @@ F13 governs death: unstable at zero HP, three deterioration boxes. F13 allows a 
 | Variant | What it means |
 |---|---|
 | **Standard** | A character who reaches three boxes dies. The player creates a successor. |
-| **Gentle** | At the third box the GM may offer **taken out** instead: the character is captured, lost, left for dead or forced to withdraw. They are out of the scene and may return as an NPC contact or in a later scene by agreement. If the table prefers consequence, they return with a lingering injury (F13A) instead of dying. |
-| **No death** | Characters cannot die from harm. They are taken out as above. Death only by the player's choice. |
+| **Gentle** *(optional rule, approved 2026-12-01)* | At the third box the GM may offer **taken out** instead: the character is captured, lost, left for dead or forced to withdraw. They are out of the scene and may return as an NPC contact or in a later scene by agreement. If the table prefers consequence, they return with a lingering injury (F13A) instead of dying. |
+| **No death** *(optional rule, approved 2026-12-01)* | Characters cannot die from harm. They are taken out as above. Death only by the player's choice. |
 
 ### 3.2 Making the successor *(P)*
 1. **Create** a new character with the standard creation procedure (F07.1) and the same point budget as the original starting characters. No free competency levels and no CDR carry over; CDR accrues only from completed levels (F10 and CCDD-19).
@@ -83,7 +83,7 @@ The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a
 1. Prompts have no mechanical effect; the optional link to Resolve is only via F28A.
 2. **Age has no mechanical effect by default.** Needs Jason's ruling.
 3. Optional long-campaign aging review: every 10 years at 50+, move up to 5 attribute points, total stays 350.
-4. The three death variants (Standard, Gentle, No death), with Standard the default under F13.
+4. The three death variants (Standard, Gentle, No death), with Standard the default under F13. **Gentle and No death approved by Jason 2026-12-01 as optional rules** a table chooses at Session Zero; the wording and the Standard default are unchanged.
 5. Successor: standard creation, same budget, no carried CDR, up to 14 days of training lead-in.
 6. Standing carries over at half absolute value, rounded toward zero.
 7. Retired characters become NPC contacts at the player's choice.
