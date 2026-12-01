@@ -131,3 +131,19 @@ GM-17 committed b23754bb26e3469374cc37aa23692033506c941b; Player Handbook outlin
 
 ## Five-block disposition
 All five activity domains now have initial mechanics coverage and matching GM/player support drafts. Remaining owner question: whether GM-established ordinary business demand/receipts are sufficient or optional standardized revenue generation is wanted. Existing travel rounding/recovery and legal/clock/status discrepancies require reconciliation. Specialized survival content remains separately outstanding. Next deliverable: unified Quick Start and ten-step Guided Campaign Creation, including worked multi-session open-world example and printable planning source; retain human F36, print and Stage 4 runtime gates. No forced adventure or era transition, no new mandatory system.
+
+## Final campaign retest and source reconciliation — 2026-11-30
+Final affected-scenario retest recorded in OPEN-WORLD-CAMPAIGN-STRESS-TEST.md (commit 5a4fde7e924e299c1f45eb689d4cc19a0a90a020): 20 rank faces, 1,222 parallel-duration/boundary cases, all ten scenario rows supported at desk level after GM/player guidance. No engine or human certification. GM-18 and F26 linked from both handbook outlines; GM-14 conditional checklist revised. Owner-approved optional rank table retained in GM-18 only; Design Notes and F16 link it.
+
+| Flag | Reconciliation | Status |
+|---|---|---|
+| F19B whole-hour rounding vs F19/F11 | Explicitly separate approximate declared Standard planning blocks from exact upward integer-second accounting. 20 km / 2.25 km/h = 32,000 s; additional 6 km / 1.5 km/h = 14,400 s. No change to rates. | Editorially reconciled; fractional-hour stamina rounding not newly defined |
+| F19B rest explanation | Use max(1,floor(Smax/4)) with existing eligibility and protected shortage restrictions. Smax 50 restores 12, not a universal two-hour equivalence. | Reconciled |
+| F16A escalation/status | Ordinary sequence with existing Signal Lost skip/delay exception; Block 4 decision 7 approves procedure, not every unreviewed granular number. GM-07 aligned. | Reconciled |
+| F23 clock tiers | DESIGN-NOTES §8.4: 4 minor, 6 significant, 8 major, 12 regional; existing review intervals. F16A hearing retains separate 4/6/8. | Reconciled |
+| F20 obsolete flat shortage | Active paragraph now directs to 7.3 current lookup and protected recovery; historical tests do not certify revision. | Reconciled |
+| F20A approval | Block 4 decision 13 retains 12 profiles; unreviewed granular parameters proposed; ordinary eligible F14 recovery approved separately. | Reconciled |
+| F21 historical roll-high and stale approval wording | Historical table explicitly non-operational; current single roll-under workmanship thresholds approved 2026-11-30, playtest required. | Reconciled |
+| F22 service units/upkeep | §8.4 already gives approved working units, rating, labor, upkeep, morale and reviews. Correct prior gap characterization; specialized facility inputs and detailed production data remain unfinished. | Existing defaults verified; pointer added |
+
+Travel regression fixture retains the approximate planning assertions and adds exact seconds and Smax50 recovery checks (ff1619c572ca1d7d3296e8bfd004b6429de813e9); full repository Node CI not run in this reconciliation. No new rules adopted beyond the previously owner-approved rank table. Historical audit flags above are superseded by this checkpoint, retained for traceability. Remaining: confirm any desired fractional-hour stamina accounting rule before introducing one; GM-established business demand versus optional generator; specialized recipe/yield and facility content; F36 human and print verification; Stage 4 Blocks 1/2 runtime and broader CA reference audit. Do not mark Stage 4 closed.
