@@ -41,3 +41,12 @@
 | Road, heavily burdened | 2 | 16 | 48 |
 
 Use F19B for other pace and transport values. Blocked terrain is impassable until cleared. Track actual movement hours separately from stops; charge daily rations once. Record stamina per traveler on the existing route record as needed.
+
+## Fractional travel lookup (F19B, owner-approved)
+| Movement minutes | Steady | Hard | Forced |
+|---:|---:|---:|---:|
+| 15 | 1 | 2 | 3 |
+| 30 | 1 | 3 | 5 |
+| 45 | 2 | 4 | 8 |
+| 60 | 2 | 5 | 10 |
+Unburdened cumulative costs, not additive per row. Apply existing modifiers before rounding; charge only the increase in rounded cumulative expenditure at each checkpoint of a continuous activity. Four 15-minute Steady segments cost 2 total. Stops do not count as movement. At zero stamina stop strenuous travel; F13 recovery unchanged. See F19B for exact accounting and scope.
