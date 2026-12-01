@@ -113,6 +113,7 @@ Historical validation and balance reports; not independent game rules.
 - [Future strategic-play supplement concept](../notes/STRATEGIC-PLAY-SUPPLEMENT-PROPOSAL.md) — approved for later planning, outside the initial twelve books.
 
 ## Approved gameplay expansion (Blocks 5–7)
+- [F10B Advancement checkpoints](rules/characters/F10B-Advancement-Checkpoints.md) — skill checkpoint rolls, attribute advancement, ledger records (Proposed)
 - [F10A Everyday life and personal development](rules/characters/F10A-Everyday-Life-and-Personal-Development.md)
 - [F22A Property and headquarters](rules/world-systems/F22A-Property-and-Headquarters.md)
 - [F19D Exploration and extended activities](rules/world-systems/F19D-Exploration-and-Extended-Activities.md)
