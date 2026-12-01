@@ -8,7 +8,7 @@ const inv=JSON.parse(fs.readFileSync('notes/STARTING-INVENTORIES.json','utf8')).
 const cat=fs.readFileSync('notes/EQUIPMENT-CATALOGUE.md','utf8');
 const pairs=(s,re)=>[...s.matchAll(re)].map(m=>[m[1].trim(),Number(m[2])]);
 const sections=txt.split('\n## ').slice(1).filter(s=>/\(.*, O-\d+\)/.test(s.split('\n')[0]));
-eq(sections.length,6,'six pregens');
+eq(sections.length,10,'ten pregens');
 const M=L=>L===0?0:2**(L-1);const ROM={I:1,II:2,III:3,IV:4,V:5};
 for(const sec of sections){
   const head=sec.split('\n')[0];const oid=head.match(/(O-\d+)\)/)[1];const nm=head.split(' — ')[0];
