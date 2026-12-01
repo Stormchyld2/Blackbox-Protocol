@@ -1,6 +1,6 @@
 # F16A — Law and Legal Consequences
 
-Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: Proposed, playtest required.** F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
+Fictional tabletop reference. Companion to F16 (authority and standing), F18 (obligations and fines), F23 (factions), F15 (evidence) and F11 (clock). **Status: six-step fictional legal procedure and era adaptation owner-approved (Block 4, decision 7); granular numeric subproposals not expressly reviewed remain proposed; playtest required.** F16 covers *authority* (who may do or order what). It has no answer to "what happens when a character breaks a rule or is accused of it". This file gives a generic, fictional procedure. It describes no real law, court or statute and gives no legal guidance.
 
 It adds no die or track. Consequences use F16 standing, F23 clocks and F18 obligations. **Marking.** *(P)* marks a new number or judgment call; section 8 lists them.
 
@@ -31,7 +31,7 @@ The GM may raise or lower severity by one step for context (self-defense, necess
 
 ## 4. The ladder *(P)*
 
-When an enforcer with evidence acts, move one step at a time. The GM chooses the step from the severity and the enforcer's stance.
+When an enforcer with evidence acts, ordinarily move one step at a time. The GM chooses the applicable step from severity and the enforcer's stance; the existing Signal Lost exception permits skipped or delayed steps where institutions are disrupted. No automatic escalation.
 
 | Step | What happens | Standing and time |
 |---|---|---|
