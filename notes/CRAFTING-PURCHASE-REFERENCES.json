@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "proposed purchasing references; not active marketplace listings or additive product counts",
+  "status": "proposed quote reference; 85 material profiles, 15 retained specialty tool candidates, one retired duplicate; not active SKU additions",
   "currency": "integer USD cents, estimated fictional 2026 reference",
   "source": "CRAFTING-MATERIALS-AND-DISCIPLINES.json",
   "material_packages": [
@@ -17,7 +17,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-002",
@@ -32,7 +34,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-003",
@@ -47,7 +51,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-004",
@@ -62,7 +68,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-005",
@@ -77,7 +85,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-006",
@@ -92,7 +102,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-007",
@@ -107,7 +119,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-008",
@@ -122,7 +136,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-009",
@@ -137,7 +153,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-010",
@@ -152,7 +170,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-011",
@@ -167,7 +187,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-012",
@@ -182,7 +204,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-013",
@@ -197,7 +221,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-014",
@@ -212,7 +238,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-015",
@@ -227,7 +255,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-016",
@@ -242,7 +272,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-017",
@@ -257,7 +289,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-018",
@@ -272,7 +306,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-019",
@@ -287,7 +323,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-020",
@@ -302,7 +340,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-021",
@@ -317,7 +357,12 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-046",
+        "EQ-143"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-022",
@@ -332,7 +377,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-023",
@@ -347,7 +394,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-024",
@@ -362,7 +411,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-025",
@@ -377,7 +428,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-026",
@@ -392,7 +445,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-027",
@@ -407,7 +462,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-028",
@@ -422,7 +479,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-029",
@@ -437,7 +496,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-030",
@@ -452,7 +513,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-031",
@@ -467,7 +530,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-032",
@@ -482,7 +547,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-033",
@@ -497,7 +564,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-034",
@@ -512,7 +581,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-035",
@@ -527,7 +598,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-036",
@@ -542,7 +615,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-037",
@@ -557,7 +632,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-038",
@@ -572,7 +649,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-039",
@@ -587,7 +666,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-040",
@@ -602,7 +683,11 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-008"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-041",
@@ -617,7 +702,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-042",
@@ -632,7 +719,11 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-071"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-043",
@@ -647,7 +738,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-044",
@@ -662,7 +755,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-045",
@@ -677,7 +772,11 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-143"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-046",
@@ -692,7 +791,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-047",
@@ -707,7 +808,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-048",
@@ -722,7 +825,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-049",
@@ -737,7 +842,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-050",
@@ -752,7 +859,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-051",
@@ -767,7 +876,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-052",
@@ -782,7 +893,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-053",
@@ -797,7 +910,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-054",
@@ -812,7 +927,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-055",
@@ -827,7 +944,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-056",
@@ -841,8 +960,13 @@
       "shipping_mass_oz": null,
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
-      "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Specify actual ingredient; price applies only to declared illustrative grade, not every ingredient.",
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-077",
+        "EQ-078"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-057",
@@ -857,7 +981,11 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-141"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-058",
@@ -872,7 +1000,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-059",
@@ -887,7 +1017,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-060",
@@ -902,7 +1034,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-061",
@@ -917,7 +1051,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-062",
@@ -932,7 +1068,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-063",
@@ -946,8 +1084,13 @@
       "shipping_mass_oz": null,
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
-      "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Define container capacity and closure; reusable vessel is equipment, not consumed unless actual disposition changes.",
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-072",
+        "EQ-073"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-064",
@@ -962,7 +1105,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-065",
@@ -977,7 +1122,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-066",
@@ -992,7 +1139,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-067",
@@ -1007,7 +1156,11 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-089"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-068",
@@ -1021,8 +1174,12 @@
       "shipping_mass_oz": null,
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
-      "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Specify species and verified seed count; cannot assume viability from sealed packet.",
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-089"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-069",
@@ -1037,7 +1194,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-070",
@@ -1052,7 +1211,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-071",
@@ -1067,7 +1228,11 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-129"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-072",
@@ -1082,7 +1247,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-073",
@@ -1097,7 +1264,11 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [
+        "EQ-124"
+      ],
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
     },
     {
       "id": "CM-074",
@@ -1112,7 +1283,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-075",
@@ -1127,13 +1300,15 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-076",
       "material_id": "MAT-076",
       "name": "Potable water — reference package",
-      "retailer": "Ironfield Supply",
+      "retailer": "Harvest & Homestead",
       "net_quantity": 128,
       "unit": "fl_oz",
       "price_cents": 199,
@@ -1142,7 +1317,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-077",
@@ -1157,7 +1334,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-078",
@@ -1172,7 +1351,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-079",
@@ -1187,7 +1368,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-080",
@@ -1202,7 +1385,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-081",
@@ -1217,7 +1402,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-082",
@@ -1232,7 +1419,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-083",
@@ -1247,7 +1436,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-084",
@@ -1262,7 +1453,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     },
     {
       "id": "CM-085",
@@ -1277,7 +1470,9 @@
       "availability": "GM-established; modern catalogue reference only",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
-      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot"
+      "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
+      "existing_archetype_overlap": [],
+      "market_disposition": "generic quote reference only; not active SKU"
     }
   ],
   "specialist_tool_candidates": [
@@ -1294,7 +1489,9 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
+      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents"
     },
     {
       "id": "CT-002",
@@ -1309,7 +1506,9 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
+      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents"
     },
     {
       "id": "CT-003",
@@ -1324,7 +1523,9 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
+      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents"
     },
     {
       "id": "CT-004",
@@ -1339,7 +1540,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-005",
@@ -1354,7 +1556,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-006",
@@ -1369,7 +1572,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-007",
@@ -1384,7 +1588,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-008",
@@ -1399,7 +1604,16 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "retired duplicate candidate; use existing EQ-128 and actual SKU",
+      "existing_refs": [
+        "EQ-128",
+        "SKU-0507",
+        "SKU-0508",
+        "SKU-0509",
+        "SKU-0510",
+        "SKU-EQ-128"
+      ]
     },
     {
       "id": "CT-009",
@@ -1414,7 +1628,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-010",
@@ -1429,7 +1644,9 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
+      "overlap_review": "EQ-127 preserving kit may overlap; confirm actual vessel before purchase"
     },
     {
       "id": "CT-011",
@@ -1444,7 +1661,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-012",
@@ -1459,7 +1677,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-013",
@@ -1474,7 +1693,9 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
+      "overlap_review": "TL-0064 grain scoop may be suitable for some tasks; do not require a second scoop if compatible"
     },
     {
       "id": "CT-014",
@@ -1489,7 +1710,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-015",
@@ -1504,7 +1726,8 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     },
     {
       "id": "CT-016",
@@ -1519,8 +1742,10 @@
       "availability": "GM-established",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
-      "mechanics": "existing F21 tool adequacy only"
+      "mechanics": "existing F21 tool adequacy only",
+      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
     }
   ],
-  "policy": "CM IDs identify proposed generic purchase profiles, not SKU or owned inventory. CT IDs are candidates pending semantic comparison and approval. Existing SKU quotes take precedence where equivalent; do not double count. Net contents separate from package/shipping mass. Some profiles overlap current equipment and food/feed retail categories and require listing-level review. No sale, stock or new recipe output guaranteed."
+  "policy": "CM IDs identify proposed generic purchase profiles, not SKU or owned inventory. CT IDs are candidates pending semantic comparison and approval. Existing SKU quotes take precedence where equivalent; do not double count. Net contents separate from package/shipping mass. Some profiles overlap current equipment and food/feed retail categories and require listing-level review. No sale, stock or new recipe output guaranteed.",
+  "cost_policy": "F18 actual agreed quote controls. For planning, proportional consumed-material cost is package price times consumed quantity divided by net package quantity; report cents rounded only on aggregate estimate. Whole packages purchased are paid in full, unused contents remain stock; no fractional package purchase unless seller agrees. No salvage resale guarantee."
 }
