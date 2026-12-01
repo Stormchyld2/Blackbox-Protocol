@@ -1,5 +1,5 @@
 # GM-18 — Campaign creation and continuity
-Status: Proposed GM guidance; F11, F16, F23, F24 and F26 remain authoritative. Reconstructed because the previously reported GM-18 was not found on main. No new dice, skill or mandatory objective.
+Status: Owner-approved GM guidance (2026-12-01); reference scenarios passed; production and human playtest gates remain; F11, F16, F23, F24 and F26 remain authoritative. Reconstructed because the previously reported GM-18 was not found on main. No new dice, skill or mandatory objective.
 
 ## Quick start
 Choose era, date, location, premise, boundaries and characters; record accessible opportunities, relevant NPCs and any due world events. Start play even when no mission is selected.
@@ -27,3 +27,6 @@ Session close: session ID | clock | unresolved activities | evidence/outcomes | 
 
 ## Reconstructed acceptance suite
 Ten representative cases (not recovered original tests): civilian everyday life without mission; commercial work with real resource limits; investigation with independent clue routes; social agreement with consent; travel with actual elapsed time; crafting with prerequisite/resource checks; survival with domain consumption; independent faction events with visibility and replay prevention; organizational authority and PC refusal; unequal-duration split party with interruptions and reservations. Human pacing and domain integration remain F36 gates.
+
+## Verification — 2026-12-01
+All ten reconstructed scenarios in `tests/gm18-campaign-stress.test.mjs` passed when fetched from this branch and executed using a JavaScript harness with equivalent assertion functions. This is not a native Node test-runner or full repository CI result. Original historical eight-of-ten report not recovered. Owner approved both rulings and authorized merging eligible work. F36 human playtesting and GM Command production integration remain open. Test source commit: 0233663116bce55310300cc7e4f4e7fe039d083f.
