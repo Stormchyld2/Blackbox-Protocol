@@ -120,3 +120,5 @@ Historical validation and balance reports; not independent game rules.
 - [GM-17 Circumstance and activity examples](gm-support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md)
 - [The Late Return — optional solo tutorial](manuscripts/solo-introduction/THE-LATE-RETURN.md)
 - [Blocks 5–7 decision and completion review](../notes/BLOCKS-5-7-COMPLETION-REVIEW.md)
+
+- [GM-18 Campaign creation and continuity](gm-support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md) — owner-approved guidance and reference verification.
