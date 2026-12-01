@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "proposed Core recipe draft; 49 proposed and one blocked; no new mechanics; not production or playtest certified",
+  "status": "proposed Core recipe draft; 49 proposed, one blocked; no new mechanics; not production or playtest certified",
   "authority": [
     "F11",
     "F17",
@@ -40,7 +40,7 @@
     {
       "id": "CO-BP-001",
       "name": "Small storage crate",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -49,7 +49,7 @@
     {
       "id": "CO-BP-002",
       "name": "Desktop organizer",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -58,7 +58,7 @@
     {
       "id": "CO-BP-003",
       "name": "Low shelf",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -67,7 +67,7 @@
     {
       "id": "CO-BP-004",
       "name": "Drawer pull",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -76,7 +76,7 @@
     {
       "id": "CO-BP-005",
       "name": "Document tray",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -85,7 +85,7 @@
     {
       "id": "CO-BP-006",
       "name": "Decorative hook",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -94,7 +94,7 @@
     {
       "id": "CO-BP-007",
       "name": "Decorative ring",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -103,7 +103,7 @@
     {
       "id": "CO-BP-008",
       "name": "Cabinet pull",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -112,7 +112,7 @@
     {
       "id": "CO-BP-009",
       "name": "Nameplate blank",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -121,7 +121,7 @@
     {
       "id": "CO-BP-010",
       "name": "Cabinet bracket",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -130,7 +130,7 @@
     {
       "id": "CO-BP-011",
       "name": "Cable guide",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -139,7 +139,7 @@
     {
       "id": "CO-BP-012",
       "name": "Parts tray",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -148,7 +148,7 @@
     {
       "id": "CO-BP-013",
       "name": "Label plate",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -157,7 +157,7 @@
     {
       "id": "CO-BP-014",
       "name": "Document sleeve",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -166,7 +166,7 @@
     {
       "id": "CO-BP-015",
       "name": "Accessory pouch",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -175,7 +175,7 @@
     {
       "id": "CO-BP-016",
       "name": "Luggage tag",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -184,7 +184,7 @@
     {
       "id": "CO-BP-020",
       "name": "Fabric pouch",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -197,7 +197,7 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     },
     {
       "id": "CO-BP-030",
@@ -206,7 +206,7 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     },
     {
       "id": "CO-BP-031",
@@ -215,7 +215,7 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     },
     {
       "id": "CO-BP-032",
@@ -224,7 +224,7 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     },
     {
       "id": "CO-BP-033",
@@ -233,7 +233,7 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     },
     {
       "id": "CO-BP-034",
@@ -242,7 +242,7 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     },
     {
       "id": "CO-BP-035",
@@ -251,30 +251,12 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
-    },
-    {
-      "id": "CO-BP-036",
-      "name": "Prepared container growing medium lot",
-      "unit": "batch",
-      "quantity": 1,
-      "status": "proposed output definition",
-      "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
-    },
-    {
-      "id": "CO-BP-037",
-      "name": "Four prepared planting pots",
-      "unit": "batch",
-      "quantity": 1,
-      "status": "proposed output definition",
-      "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     },
     {
       "id": "CO-BP-042",
       "name": "Decorative clay dish",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -283,7 +265,7 @@
     {
       "id": "CO-BP-043",
       "name": "Ceramic planter",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -292,8 +274,8 @@
     {
       "id": "CO-BP-044",
       "name": "Prepared-base soap batch",
-      "unit": "batch",
-      "quantity": 1,
+      "unit": "count",
+      "quantity": 4,
       "status": "proposed output definition",
       "mass_oz": null,
       "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
@@ -301,17 +283,17 @@
     {
       "id": "CO-BP-045",
       "name": "Two decorative candles",
-      "unit": "batch",
-      "quantity": 1,
-      "status": "proposed output definition",
+      "unit": "count",
+      "quantity": 2,
+      "status": "blocked; not available as inventory definition",
       "mass_oz": null,
       "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
     },
     {
       "id": "CO-BP-046",
       "name": "Spacer set",
-      "unit": "batch",
-      "quantity": 1,
+      "unit": "count",
+      "quantity": 4,
       "status": "proposed output definition",
       "mass_oz": null,
       "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
@@ -319,7 +301,7 @@
     {
       "id": "CO-BP-047",
       "name": "Masonry sample",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -328,7 +310,7 @@
     {
       "id": "CO-BP-048",
       "name": "Decorative edging sample",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -337,7 +319,7 @@
     {
       "id": "CO-BP-049",
       "name": "Storage basket",
-      "unit": "batch",
+      "unit": "count",
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
@@ -350,7 +332,7 @@
       "quantity": 1,
       "status": "proposed output definition",
       "mass_oz": null,
-      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
     }
   ],
   "recipes": [
@@ -394,7 +376,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 120,
       "minimum_elapsed_minutes": 120,
       "difficulty_modifier": 0,
@@ -403,7 +385,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-001",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Small storage crate"
       },
       "quality_acceptance": "Stable joints, no exposed sharp fasteners",
@@ -413,14 +395,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 641,
       "estimated_full_package_cost_cents": 2098,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-002",
@@ -460,7 +444,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 360,
       "difficulty_modifier": 0,
@@ -469,7 +453,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-002",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Desktop organizer"
       },
       "quality_acceptance": "Square compartments; adhesive cured per actual product",
@@ -479,14 +463,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 350,
       "estimated_full_package_cost_cents": 2598,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-003",
@@ -527,7 +513,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 180,
       "minimum_elapsed_minutes": 180,
       "difficulty_modifier": -10,
@@ -536,7 +522,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-003",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Low shelf"
       },
       "quality_acceptance": "Stable on level surface, intended light storage only",
@@ -546,14 +532,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 45,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 1187,
       "estimated_full_package_cost_cents": 2098,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-004",
@@ -593,7 +581,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -602,7 +590,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-004",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Drawer pull"
       },
       "quality_acceptance": "Fits declared drawer; smooth grip",
@@ -612,14 +600,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 114,
       "estimated_full_package_cost_cents": 2398,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-005",
@@ -659,7 +649,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 360,
       "difficulty_modifier": 0,
@@ -668,7 +658,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-005",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Document tray"
       },
       "quality_acceptance": "Flat base and smooth edges",
@@ -678,14 +668,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 450,
       "estimated_full_package_cost_cents": 2598,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-006",
@@ -720,7 +712,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 90,
       "difficulty_modifier": -10,
@@ -729,7 +721,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-006",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Decorative hook"
       },
       "quality_acceptance": "No cracks or sharp edges; no load rating",
@@ -739,14 +731,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 95,
       "estimated_full_package_cost_cents": 1899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-007",
@@ -780,7 +774,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 90,
       "difficulty_modifier": -10,
@@ -789,7 +783,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-007",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Decorative ring"
       },
       "quality_acceptance": "Closed shape; non-load-bearing use",
@@ -799,14 +793,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 71,
       "estimated_full_package_cost_cents": 1899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-008",
@@ -840,7 +836,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 120,
       "difficulty_modifier": -10,
@@ -849,7 +845,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-008",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Cabinet pull"
       },
       "quality_acceptance": "Smooth grip; fits specified furniture",
@@ -859,14 +855,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 119,
       "estimated_full_package_cost_cents": 1899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-009",
@@ -900,7 +898,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 120,
       "difficulty_modifier": -10,
@@ -909,7 +907,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-009",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Nameplate blank"
       },
       "quality_acceptance": "Flat decorative surface; edges finished",
@@ -919,14 +917,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 142,
       "estimated_full_package_cost_cents": 1899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-010",
@@ -961,7 +961,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 60,
       "difficulty_modifier": -10,
@@ -970,7 +970,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-010",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Cabinet bracket"
       },
       "quality_acceptance": "Fits nonstructural cabinet; edges deburred",
@@ -980,14 +980,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 200,
       "estimated_full_package_cost_cents": 1599,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-011",
@@ -1021,7 +1023,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -1030,7 +1032,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-011",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Cable guide"
       },
       "quality_acceptance": "Smooth edges and no cable pinch",
@@ -1040,14 +1042,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 159,
       "estimated_full_package_cost_cents": 1699,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-012",
@@ -1081,7 +1085,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 90,
       "difficulty_modifier": -10,
@@ -1090,7 +1094,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-012",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Parts tray"
       },
       "quality_acceptance": "Stable base; safe edges",
@@ -1100,14 +1104,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 400,
       "estimated_full_package_cost_cents": 1599,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-013",
@@ -1141,7 +1147,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
@@ -1150,7 +1156,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-013",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Label plate"
       },
       "quality_acceptance": "Legible marked surface; safe edges",
@@ -1160,14 +1166,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 119,
       "estimated_full_package_cost_cents": 1899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-014",
@@ -1206,7 +1214,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 120,
       "minimum_elapsed_minutes": 120,
       "difficulty_modifier": 0,
@@ -1215,7 +1223,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-014",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Document sleeve"
       },
       "quality_acceptance": "Secure seams; fits intended documents",
@@ -1225,14 +1233,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 1137,
       "estimated_full_package_cost_cents": 2898,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-015",
@@ -1270,7 +1280,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 90,
       "difficulty_modifier": 0,
@@ -1279,7 +1289,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-015",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Accessory pouch"
       },
       "quality_acceptance": "Secure seams and closure; nonprotective",
@@ -1289,14 +1299,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 980,
       "estimated_full_package_cost_cents": 2898,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-016",
@@ -1334,7 +1346,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -1343,7 +1355,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-016",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Luggage tag"
       },
       "quality_acceptance": "Secure tag attachment; legible identification",
@@ -1353,14 +1365,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 512,
       "estimated_full_package_cost_cents": 2898,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-017",
@@ -1399,7 +1413,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -1416,14 +1430,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 368,
       "estimated_full_package_cost_cents": 2198,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-018",
@@ -1462,7 +1478,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
@@ -1479,14 +1495,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 324,
       "estimated_full_package_cost_cents": 1398,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-019",
@@ -1519,7 +1537,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
@@ -1536,14 +1554,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 200,
       "estimated_full_package_cost_cents": 399,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-020",
@@ -1582,7 +1602,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 60,
       "difficulty_modifier": 0,
@@ -1591,7 +1611,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-020",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Fabric pouch"
       },
       "quality_acceptance": "Seams and closure hold ordinary light contents",
@@ -1601,14 +1621,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 512,
       "estimated_full_package_cost_cents": 1398,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-021",
@@ -1642,7 +1664,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": -10,
@@ -1659,14 +1681,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 899,
       "estimated_full_package_cost_cents": 899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-022",
@@ -1699,7 +1723,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 15,
       "minimum_elapsed_minutes": 15,
       "difficulty_modifier": 0,
@@ -1716,14 +1740,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 699,
       "estimated_full_package_cost_cents": 699,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-023",
@@ -1757,7 +1783,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 60,
       "difficulty_modifier": -10,
@@ -1774,14 +1800,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 2499,
       "estimated_full_package_cost_cents": 2499,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-024",
@@ -1815,7 +1843,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -1832,14 +1860,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 899,
       "estimated_full_package_cost_cents": 899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-025",
@@ -1878,7 +1908,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -1895,14 +1925,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 899,
       "estimated_full_package_cost_cents": 1598,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-026",
@@ -1941,7 +1973,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 90,
       "difficulty_modifier": -10,
@@ -1958,14 +1990,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 899,
       "estimated_full_package_cost_cents": 1598,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-027",
@@ -1998,7 +2032,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
@@ -2015,14 +2049,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 1299,
       "estimated_full_package_cost_cents": 1299,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-028",
@@ -2055,7 +2091,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -2072,14 +2108,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 299,
       "estimated_full_package_cost_cents": 499,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-029",
@@ -2124,7 +2162,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 60,
       "difficulty_modifier": 0,
@@ -2143,14 +2181,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 230,
       "estimated_full_package_cost_cents": 1098,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-030",
@@ -2205,7 +2245,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 180,
       "difficulty_modifier": 0,
@@ -2217,21 +2257,23 @@
         "unit": "batch",
         "description": "Bread batch"
       },
-      "quality_acceptance": "Declared edible batch; no automatic ration conversion",
+      "quality_acceptance": "Declared edible batch; no automatic ration conversion Appropriate bread starter must be identified; generic fermentation starter not automatically suitable.",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
       "failure": {
         "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 376,
       "estimated_full_package_cost_cents": 1396,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-031",
@@ -2281,7 +2323,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 120,
       "difficulty_modifier": 0,
@@ -2300,14 +2342,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 673,
       "estimated_full_package_cost_cents": 997,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-032",
@@ -2352,7 +2396,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
@@ -2371,14 +2415,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 661,
       "estimated_full_package_cost_cents": 1297,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-033",
@@ -2433,7 +2479,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 120,
       "minimum_elapsed_minutes": 120,
       "difficulty_modifier": 0,
@@ -2452,14 +2498,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 2455,
       "estimated_full_package_cost_cents": 3094,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-034",
@@ -2509,7 +2557,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 10080,
       "difficulty_modifier": -10,
@@ -2528,14 +2576,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 419,
       "estimated_full_package_cost_cents": 797,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-035",
@@ -2580,7 +2630,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 1440,
       "difficulty_modifier": -10,
@@ -2599,14 +2649,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 649,
       "estimated_full_package_cost_cents": 898,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-036",
@@ -2645,17 +2697,18 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
       "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
       "output": {
-        "mode": "manufacture",
-        "definition_id": "CO-BP-036",
-        "quantity": 1,
-        "unit": "batch",
-        "description": "Prepared container growing medium lot"
+        "mode": "existing_stock_transform",
+        "quantity": 80,
+        "unit": "oz",
+        "description": "One prepared medium lot, up to 80 oz of usable combined stock; actual usable mass and waste recorded",
+        "quantity_policy": "maximum before actual loss, not guaranteed",
+        "identity_policy": "transform two actual input lots once into a linked output lot; no duplicate source stock"
       },
       "quality_acceptance": "Compatible medium for selected plants",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
@@ -2664,14 +2717,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 355,
       "estimated_full_package_cost_cents": 1498,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Input value is referenced stock value; actual transaction determines expense."
     },
     {
       "id": "CR-BP-037",
@@ -2709,17 +2764,17 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
       "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
       "output": {
-        "mode": "manufacture",
-        "definition_id": "CO-BP-037",
-        "quantity": 1,
-        "unit": "batch",
-        "description": "Four prepared planting pots"
+        "mode": "existing_stock_transform",
+        "quantity": 4,
+        "unit": "count",
+        "description": "Four prepared planting pots",
+        "identity_policy": "retain four existing pot instances and allocate actual medium to each; no new pot instances"
       },
       "quality_acceptance": "Usable containers; no crop yield granted",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
@@ -2728,14 +2783,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 559,
       "estimated_full_package_cost_cents": 1398,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-038",
@@ -2768,7 +2825,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 30,
       "minimum_elapsed_minutes": 30,
       "difficulty_modifier": 0,
@@ -2776,7 +2833,7 @@
       "output": {
         "mode": "existing_stock_transform",
         "description": "Assessed seed lot",
-        "identity_policy": "transfer or assess actual existing stock once; no added physical quantity; preserve source provenance"
+        "identity_policy": "Assess actual packet and document verified seed counts. Do not consume packet stock and also retain it as unopened; no automatic seed yield."
       },
       "quality_acceptance": "Actual verified seed quantity only; no assumed viability",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
@@ -2785,14 +2842,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 299,
       "estimated_full_package_cost_cents": 299,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "F17/F20 source identity/quantity retained; no production or yield counted."
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
     },
     {
       "id": "CR-BP-039",
@@ -2835,7 +2894,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -2843,7 +2902,7 @@
       "output": {
         "mode": "existing_stock_transform",
         "description": "Four potted existing seedlings",
-        "identity_policy": "transfer or assess actual existing stock once; no added physical quantity; preserve source provenance"
+        "identity_policy": "Retain four existing plants and four pot identities; transfer actual medium into their associated stock; no new plants."
       },
       "quality_acceptance": "Existing plants transferred; no extra seedlings or harvest",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
@@ -2852,14 +2911,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 1955,
       "estimated_full_package_cost_cents": 2794,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "F17/F20 source identity/quantity retained; no production or yield counted."
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
     },
     {
       "id": "CR-BP-040",
@@ -2892,7 +2953,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 15,
       "minimum_elapsed_minutes": 15,
       "difficulty_modifier": 0,
@@ -2900,7 +2961,7 @@
       "output": {
         "mode": "existing_stock_transform",
         "description": "Measured feed lot",
-        "identity_policy": "transfer or assess actual existing stock once; no added physical quantity; preserve source provenance"
+        "identity_policy": "Split or relabel exactly 32 oz from actual input stock; do not create additional feed or bedding."
       },
       "quality_acceptance": "Species suitability verified; no new feed created",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
@@ -2909,14 +2970,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 120,
       "estimated_full_package_cost_cents": 1199,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "F17/F20 source identity/quantity retained; no production or yield counted."
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
     },
     {
       "id": "CR-BP-041",
@@ -2949,7 +3012,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 20,
       "minimum_elapsed_minutes": 20,
       "difficulty_modifier": 0,
@@ -2957,7 +3020,7 @@
       "output": {
         "mode": "existing_stock_transform",
         "description": "Measured bedding lot",
-        "identity_policy": "transfer or assess actual existing stock once; no added physical quantity; preserve source provenance"
+        "identity_policy": "Split or relabel exactly 32 oz from actual input stock; do not create additional feed or bedding."
       },
       "quality_acceptance": "Appropriate bedding; no automatic animal production",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
@@ -2966,14 +3029,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 200,
       "estimated_full_package_cost_cents": 999,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "F17/F20 source identity/quantity retained; no production or yield counted."
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
     },
     {
       "id": "CR-BP-042",
@@ -3006,7 +3071,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 90,
       "minimum_elapsed_minutes": 2880,
       "difficulty_modifier": -10,
@@ -3015,7 +3080,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-042",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Decorative clay dish"
       },
       "quality_acceptance": "Stable shape; decorative only, no food-contact claim",
@@ -3025,14 +3090,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 195,
       "estimated_full_package_cost_cents": 1299,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-043",
@@ -3065,7 +3132,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 120,
       "minimum_elapsed_minutes": 4320,
       "difficulty_modifier": -10,
@@ -3074,7 +3141,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-043",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Ceramic planter"
       },
       "quality_acceptance": "Stable vessel; intended planting use",
@@ -3084,14 +3151,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 390,
       "estimated_full_package_cost_cents": 1299,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-044",
@@ -3124,7 +3193,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 240,
       "difficulty_modifier": 0,
@@ -3132,8 +3201,8 @@
       "output": {
         "mode": "manufacture",
         "definition_id": "CO-BP-044",
-        "quantity": 1,
-        "unit": "batch",
+        "quantity": 4,
+        "unit": "count",
         "description": "Prepared-base soap batch"
       },
       "quality_acceptance": "Fictional usable hygiene product; no chemical process directions",
@@ -3143,14 +3212,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 650,
       "estimated_full_package_cost_cents": 1299,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-045",
@@ -3160,14 +3231,14 @@
       "status": "blocked_owner_ruling",
       "publication": "Core",
       "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
-      "lead_competency": {
-        "id": "G-060",
-        "name": "Workshop safety",
-        "min_level": 1,
-        "governing_skill": "Crafting (DEX)",
-        "canonical_supporting_prerequisites": "none proposed"
-      },
-      "additional_gates": [],
+      "lead_competency": null,
+      "additional_gates": [
+        {
+          "id": "G-060",
+          "min_level": 1,
+          "reason": "Workshop safety only; does not establish candle-making qualification"
+        }
+      ],
       "tools": [
         "CT-015"
       ],
@@ -3188,7 +3259,7 @@
           "unit": "count"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 240,
       "difficulty_modifier": 0,
@@ -3196,8 +3267,8 @@
       "output": {
         "mode": "manufacture",
         "definition_id": "CO-BP-045",
-        "quantity": 1,
-        "unit": "batch",
+        "quantity": 2,
+        "unit": "count",
         "description": "Two decorative candles"
       },
       "quality_acceptance": "Candidate only; candle-making qualification requires owner ruling",
@@ -3207,14 +3278,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 400,
       "estimated_full_package_cost_cents": 1698,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "G-060 is workshop safety only, not candle-making qualification. Do not execute pending ruling."
+      "notes": "No governing competency is approved for this task; blocked pending owner ruling. Workshop safety is not a substitute.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-046",
@@ -3249,7 +3322,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 45,
       "difficulty_modifier": 0,
@@ -3257,8 +3330,8 @@
       "output": {
         "mode": "manufacture",
         "definition_id": "CO-BP-046",
-        "quantity": 1,
-        "unit": "batch",
+        "quantity": 4,
+        "unit": "count",
         "description": "Spacer set"
       },
       "quality_acceptance": "Specified dimensions; no structural rating",
@@ -3268,14 +3341,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 150,
       "estimated_full_package_cost_cents": 1499,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-047",
@@ -3314,7 +3389,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 45,
       "minimum_elapsed_minutes": 1440,
       "difficulty_modifier": -10,
@@ -3323,7 +3398,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-047",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Masonry sample"
       },
       "quality_acceptance": "Stable decorative specimen; no structural use",
@@ -3333,14 +3408,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 109,
       "estimated_full_package_cost_cents": 1148,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-048",
@@ -3384,7 +3461,7 @@
           "unit": "fl_oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 1440,
       "difficulty_modifier": -10,
@@ -3393,7 +3470,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-048",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Decorative edging sample"
       },
       "quality_acceptance": "Matches declared dimensions; no facility activation",
@@ -3403,14 +3480,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 294,
       "estimated_full_package_cost_cents": 1947,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-049",
@@ -3443,7 +3522,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 120,
       "minimum_elapsed_minutes": 120,
       "difficulty_modifier": 0,
@@ -3452,7 +3531,7 @@
         "mode": "manufacture",
         "definition_id": "CO-BP-049",
         "quantity": 1,
-        "unit": "batch",
+        "unit": "count",
         "description": "Storage basket"
       },
       "quality_acceptance": "Stable weave; ordinary light storage",
@@ -3462,14 +3541,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 30,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 450,
       "estimated_full_package_cost_cents": 899,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
       "id": "CR-BP-050",
@@ -3502,7 +3583,7 @@
           "unit": "oz"
         }
       ],
-      "consumption_stage": "successful completion only; failed attempt preserves unconsumed reservations and actual spent labor; any actual irreversible loss must be declared and tracked separately before start",
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
       "labor_minutes": 60,
       "minimum_elapsed_minutes": 60,
       "difficulty_modifier": 0,
@@ -3521,14 +3602,16 @@
         "critical": "pause incomplete; inspection required; no automatic destruction or injury",
         "rework_minutes": 15,
         "additional_materials": [],
-        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once"
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
       },
       "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
       "estimated_consumed_cost_cents": 400,
       "estimated_full_package_cost_cents": 799,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No real-world fabrication instructions; numerical content proposed."
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     }
   ],
   "validation": {
@@ -3548,6 +3631,8 @@
       "gate": 7,
       "allocation": 1
     },
-    "total": 572
+    "total": 572,
+    "followup": "Read-back output and ledger semantics review; 2 proposed output definitions removed in favor of existing-stock transformations; blocked candle no longer assigned safety competency as lead.",
+    "followup_checks": 103
   }
 }
