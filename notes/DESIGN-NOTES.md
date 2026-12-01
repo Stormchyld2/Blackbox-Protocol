@@ -1783,3 +1783,7 @@ Jason approved normal F14 stress recovery whenever rest qualifies, including F20
 
 ## Campaign workflow decision — 2026-11-30
 Jason approved GM-assigned contextual rank/appointment as default and the optional D20 rank assignment table in GM-18 (owner approval commit 1e113875c722fc584fc23066619806e795b1f53a). GM-18 is the single numeric source; F16 governs actual authority, F23 organization, F18 agreements, and F11/F24 parallel time. No automatic promotion, skill bonus, extra action or control of another PC. Existing appointments are not rerolled. No new strategic formation combat mechanics. Human F36 playtest required. Open-world workflow and rank/parallel reference retest recorded in docs/audits/OPEN-WORLD-CAMPAIGN-STRESS-TEST.md.
+
+
+## Fractional travel exertion decision — 2026-11-30
+Jason approved integer stamina with proportional actual movement time, existing modifiers before rounding, cumulative upward rounding once per continuous travel activity, incremental checkpoint deductions, no segment-based repeated rounding, no strategic exertion for ordinary incidental movement, stop strenuous activity at zero and unchanged F13 recovery. F19B owns procedure; GM-08 supplies lookup. Rates unchanged; F36 required.
