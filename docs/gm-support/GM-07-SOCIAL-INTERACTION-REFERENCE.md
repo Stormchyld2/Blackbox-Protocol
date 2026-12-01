@@ -43,8 +43,8 @@ Name/ID ____ | Goal ____ | Boundary ____ | Leverage ____ | Attitude ____ | Stand
 
 **No universal morality score or global faction score, mind control, or automatic persuasion success against an impossible concession.** F23 owns faction mechanics; F18 owns debts and economic obligations; F24 owns wider world propagation.
 
-## Legal consequences (F16A — proposed, playtest required)
-Establish jurisdiction/interest, evidence and severity before selecting a response. Without evidence record suspicion, not automatic arrest. The following is a reference to the existing proposed ladder, not new approval.
+## Legal consequences (F16A — procedure owner-approved; unreviewed granular values proposed; playtest required)
+Establish jurisdiction/interest, evidence and severity before selecting a response. Without evidence record suspicion, not automatic arrest. The following references the owner-approved six-step procedure and existing granular working values; see F16A for approval scope and Signal Lost's skipped/delayed-step exception.
 
 | Step | Response | Existing record |
 |---|---|---|
