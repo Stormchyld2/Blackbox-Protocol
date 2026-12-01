@@ -3,7 +3,7 @@
 Fictional tabletop reference. Companion to F17 (load reference), F19B (approved foot-travel burden effects), F11 (movement allowance) and F12 (combat). **Status: Approved by Jason 2026-12-01 (bands, penalties, derived load class and the Athletics capacity bonus); numbers still need playtest.** Values marked (P) were proposed in the draft and are now approved as written. Nothing here changes an approved number: F17's capacity formula and the F19B travel factors are kept exactly as they are. This file adds the percentage bands and the combat and skill penalties that F17 and F19B left open, so the Equipment & Combat sheet has rules to print.
 
 ## 1. What already exists (kept)
-- Carry capacity C = effective STR x 0.5 kg, recorded in pounds as **C = STR x 1.10231 lb** (F17, approved unit reconciliation). The sheet prints C to the ounce, rounded down. STR 30 gives 33 lb, STR 50 gives 55 lb 1 oz, STR 80 gives 88 lb 3 oz.
+- Carry capacity C = effective STR x 0.5 kg, recorded in pounds as **C = STR x 1.10231 lb** (F17, approved unit reconciliation). The sheet prints C to the ounce, rounded down. STR 30 gives 33 lb 1 oz, STR 50 gives 55 lb 1 oz, STR 80 gives 88 lb 2 oz (each rounded down, never up).
 - Load L = mass carried, containers and contents counted once, remote stock not counted (F17). Ratio R = L / C.
 - F17 provisional bands: R <= 1 normal, > 1 burdened, > 1.5 heavily burdened. F19B (approved 2026-11-30) applies burdened x0.75 and heavily burdened x0.5 to foot-travel speed, once.
 - Modes: Standard counts items, not pounds; Advanced and Simulation track mass. Encumbrance is an **Advanced and Simulation** rule. In Standard the GM calls a load heavy only when it is plainly beyond what the character could carry (F17). Optional item bulk (0 to 3) stays as written in F17 and is not added to mass here.
@@ -41,7 +41,7 @@ Jason asked that capacity be tied to a skill so a character can train to carry m
 | 70 to 84 | +15% |
 | 85 and over | +20% (cap) |
 
-Round C' down to the ounce. The bonus is a multiplier on STR-based capacity, so STR stays the base and the largest effect is +20% (STR 50: 55 lb 1 oz becomes at most 66 lb 2 oz).
+Round C' down to the ounce. The bonus is a multiplier on STR-based capacity, so STR stays the base and the largest effect is +20% (STR 50: 55 lb 1 oz becomes at most 66 lb 1 oz).
 
 Interaction:
 - C' replaces C everywhere the ratio R = L / C' is used: the four bands in section 2, the F17 burdened (over 100%) and heavily burdened (over 150%) lines, the F19B travel factors (x0.75, x0.5) and the 200% no-movement line. The factors themselves do not change, only where the thresholds fall, so F19B stays untouched and the bonus is not a second burden modifier.
@@ -51,7 +51,7 @@ Interaction:
 - Does not apply to vehicles, mounts or shared stock (F19A, F12B, F17).
 
 ## 5. Worked example
-A character with STR 50 and Athletics 25 (C' = 55 lb 1 oz). Protective vest 8 lb, rigid helmet 3 lb, work clothing 4 lb, Rook Patrol 7 lb 1 oz, backpack 3 lb and 15 lb of gear: L = 40 lb 1 oz, R = 73%, Encumbered: Stealth -10. Adding 20 lb of water and supplies makes L = 60 lb 1 oz, R = 109%: Overloaded, Stealth and Athletics -20, Close Combat and Firearms -10, walk allowance halved, foot travel x0.75. After training Athletics to 70 (+15%), C' = 63 lb 6 oz and the same 60 lb 1 oz load is R = 95%: Heavily Encumbered, with no travel penalty.
+A character with STR 50 and Athletics 25 (C' = 55 lb 1 oz). Protective vest 8 lb, rigid helmet 3 lb, work clothing 4 lb, Rook Patrol 7 lb 1 oz, backpack 3 lb and 15 lb of gear: L = 40 lb 1 oz, R = 72.8% (shown as 72%), Encumbered: Stealth -10. Adding 20 lb of water and supplies makes L = 60 lb 1 oz, R = 109%: Overloaded, Stealth and Athletics -20, Close Combat and Firearms -10, walk allowance halved, foot travel x0.75. After training Athletics to 70 (+15%), C' = 63 lb 5 oz and the same 60 lb 1 oz load is R = 94.9% (shown as 94%): Heavily Encumbered, with no travel penalty.
 
 ## 6. Sheet fields (all fill in)
 | Field | Source |
