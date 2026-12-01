@@ -38,3 +38,12 @@ Every published ready-to-play pregen must include, at minimum:
 6. **One actionable goal or complication** that the GM can bring into a session.
 
 **Publication rule:** A character can be presented as a customizable template with blanks, but cannot be labeled **ready to play** until each minimum field is completed or explicitly marked “none/not applicable” where allowed. The GM validates funds, access and contacts against the campaign and era. These fields confer no automatic skill bonuses, equipment or institutional authority. Apply consistently to all six characters; preserve existing character concepts and mechanics. This establishes the minimum only; specific names, amounts and permissions remain to be authored and approved.
+
+# Review 2 — re-check against current canon (2026-12-01)
+Status: **checked, still not approved by Jason.** No character statistic, kit or sheet was changed.
+
+Automated: `tests/pregen-canon-reference.test.mjs` parses `notes/PREGENERATED-CHARACTERS.md` and checks, for all six: seven attributes 15–80 totalling 350; every derived value against DESIGN-NOTES 3.x (Health floor((STR+CON)/10), Stamina floor((CON+WIL)/2), Resilience floor((WIL+CON)/2), Initiative floor((DEX+PER)/2), Movement index, Recovery floor((2×CON+WIL)/3), Walk max(1, floor(M/5)), Carry STR×0.5); all 30 skills present with half-governing-attribute base; stated skills equal base + occupational + personal points; occupational 100 (max 30 each) and personal 100 (max 20 each); skills ≤ 85; occupational allocation equal to the profile in `notes/OCCUPATION-INDEX.json`; baseline grants equal to the profile; competency costs c×[M(L)−M(O)], bonuses +0/+5/+10/+15/+20, personal spend ≤ 10 and CDR 100×c×(2^L−1) summed; kit equal to `notes/STARTING-INVENTORIES.json` and every EQ id in the catalogue; all six background fields present.
+
+Result: **no inconsistencies found.** The old five-attribute model does not appear. The earlier script report is now independently reproduced.
+
+Still for Jason's ruling: (1) approve the six concepts and numbers as written; (2) unspent competency points (Elena 2, Priya 6, Samuel 2) stay unspent or get spent; (3) Samuel (Nursing practice III, target IV) and Elena (Fire service III to IV) remain the progression regression cases and receive no free level; (4) whether to supply default funds, contact and access values or leave them GM-set; (5) print test of the six sheets and the human playtest (PT-08) are still open.
