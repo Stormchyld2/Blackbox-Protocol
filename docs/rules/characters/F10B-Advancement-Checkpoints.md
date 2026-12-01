@@ -1,6 +1,6 @@
 # F10B — Advancement Checkpoints (skill checkpoint rolls and attribute advancement)
 
-Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Proposed, playtest required.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
+Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Proposed, playtest required; the three rulings of 2026-12-01 in section 7 are approved.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
 
 **Marking.** *(P)* marks a new number or judgment call. Everything not marked *(P)* restates approved F10 and DESIGN-NOTES text.
 
@@ -26,7 +26,7 @@ Expected gain per mark is in F10 section 8. The examples in section 6 below use 
 
 ## 3. Attribute advancement
 
-**Eligibility.** For the month the player nominates one attribute. The GM approves it when the character did sustained, documented, relevant work with it for at least 30 in-world days. *(P)* The record shows **at least 20 active hours** of that work in the period, using the F10 hours ledger without double-counting hours already credited to a skill mark.
+**Eligibility.** For the month the player nominates one attribute. The GM approves it when the character did sustained, documented, relevant work with it for at least 30 in-world days. *(P)* *(Approved 2026-12-01)* The record shows **at least 20 active hours** of that work in the period, using the F10 hours ledger without double-counting hours already credited to a skill mark.
 
 **Roll.** D100 strictly above the attribute's current underlying value gives +1, ceiling 100. There is no D20 increase, no modifier and no second check in the month.
 
@@ -48,7 +48,7 @@ Expected gain per mark is in F10 section 8. The examples in section 6 below use 
 
 Expected gain at 80 is 0.20 per eligible checkpoint, as F10 section 8 states. These are *(P)* pacing observations, not tuning: F36 must test whether the pace feels too slow for scenario play and too fast for long downtime campaigns.
 
-## 4. Order at a close *(P)*
+## 4. Order at a close *(approved 2026-12-01)*
 
 When one close covers several checkpoints, resolve in this order so results never depend on table habit:
 
@@ -57,7 +57,7 @@ When one close covers several checkpoints, resolve in this order so results neve
 3. Recalculate derived statistics and skill bases (F06).
 4. Write the ledger entries.
 
-Because the attribute check comes after the skill checks, an attribute rise at this close never changes the targets of marks being resolved at the same close. It applies from the next close. If a table prefers to resolve the attribute first, it must say so in the campaign agreement (GM-16).
+The same attribute may be nominated in consecutive months; there is no cooldown. Because the attribute check comes after the skill checks, an attribute rise at this close never changes the targets of marks being resolved at the same close. It applies from the next close. Jason approved this order; there is no table option to reverse it.
 
 ## 5. Records for the shared development ledger
 
@@ -80,13 +80,14 @@ Corrections follow F10 "Post-play corrections". A missing roll leaves the entry 
 
 ## 7. Judgment-call register
 
-| ID | Judgment call | Where |
-|---|---|---|
-| A1 | Attribute eligibility needs at least 20 active hours of relevant work in the month | section 3 |
-| A2 | Order at a close: skills, attribute, recalculation | section 4 |
-| A3 | A failed attribute check uses the month and cannot reuse its evidence | section 3 |
-| A4 | Ledger entry types and required fields | section 5 |
+| ID | Judgment call | Where | Status |
+|---|---|---|---|
+| A1 | Attribute eligibility needs at least 20 active hours of relevant work in the month | section 3 | **Approved 2026-12-01** |
+| A2 | Order at a close: skills, attribute, recalculation | section 4 | **Approved 2026-12-01** |
+| A3 | A failed attribute check uses the month and cannot reuse its evidence | section 3 | Proposed |
+| A4 | Ledger entry types and required fields | section 5 | Proposed |
+| A5 | No bar on nominating the same attribute in consecutive months | section 4 | **Approved 2026-12-01** (Jason declined a cooldown) |
 
-**Questions for Jason.** (1) Is 20 hours the right evidence floor for an attribute month, or should the 30-day rule stand alone? (2) Should the same attribute be barred from two consecutive monthly checkpoints, to stop one low attribute being farmed every month? (3) Is the order in section 4 acceptable?
+Pace figures in section 3 stay Proposed observations for F36.
 
 **Acceptance.** `tests/f10b-checkpoints-reference.test.mjs` enumerates the skill roll (every D100 and D20 pair), the attribute pace table, the ordering rule and the ledger validation. Not playtested; F36 must test pace and record keeping. No human sessions performed.
