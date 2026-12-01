@@ -1,6 +1,6 @@
 # F17A: Carry capacity, weight classes and encumbrance
 
-Fictional tabletop reference. Companion to F17 (load reference), F19B (approved foot-travel burden effects), F11 (movement allowance) and F12 (combat). **Status: Proposed. Jason approved the band structure and penalties direction on 2026-12-01 (via the thread); the Athletics capacity bonus in section 4 is new and needs his ruling.** Every value marked (P) is a proposal. Nothing here changes an approved number: F17's capacity formula and the F19B travel factors are kept exactly as they are. This file adds the percentage bands and the combat and skill penalties that F17 and F19B left open, so the Equipment & Combat sheet has rules to print.
+Fictional tabletop reference. Companion to F17 (load reference), F19B (approved foot-travel burden effects), F11 (movement allowance) and F12 (combat). **Status: Approved by Jason 2026-12-01 (bands, penalties, derived load class and the Athletics capacity bonus); numbers still need playtest.** Values marked (P) were proposed in the draft and are now approved as written. Nothing here changes an approved number: F17's capacity formula and the F19B travel factors are kept exactly as they are. This file adds the percentage bands and the combat and skill penalties that F17 and F19B left open, so the Equipment & Combat sheet has rules to print.
 
 ## 1. What already exists (kept)
 - Carry capacity C = effective STR x 0.5 kg, recorded in pounds as **C = STR x 1.10231 lb** (F17, approved unit reconciliation). The sheet prints C to the ounce, rounded down. STR 30 gives 33 lb, STR 50 gives 55 lb 1 oz, STR 80 gives 88 lb 3 oz.
@@ -64,6 +64,6 @@ A character with STR 50 and Athletics 25 (C' = 55 lb 1 oz). Protective vest 8 lb
 | Band tick boxes | The four bands of section 2, ticked by the derived band |
 | Penalties | Printed from the band: skill modifiers, walk allowance, foot-travel factor |
 
-## 7. Decisions for Jason
-1. Approve the Athletics capacity bonus (+5/10/15/20% at 40/55/70/85, cap +20%)? Smaller or larger steps, or no bonus?
-2. Approve the penalty numbers in section 2 (carried over from the earlier draft)?
+## 7. Rulings (2026-12-01)
+1. Four percentage bands and penalties approved; Advanced and Simulation only; absolute weight-class row dropped in favour of the derived load class.
+2. Athletics capacity bonus approved: +5/10/15/20% at Athletics 40/55/70/85, cap +20%.
