@@ -30,3 +30,14 @@ In Signal Lost a leased office may lose utility service while the lease and owne
 ## 4. Property card
 
 Name/location; owner/custodian; access/terms; facilities and condition; staff; stock links; service/dependency status; current project; finances/obligations link; next event. Standard uses only relevant fields. Advanced/Simulation retain F22 capacity and F21 scheduling where useful. F36 tests double charging, shared access, service interruptions, ownership changes and no free profits. No new property prices or facility bonuses.
+
+## Optional business demand generation — owner-approved 2026-11-30
+Default: use actual known customers, contracts and orders. Where ordinary customer demand is uncertain and the GM wants an abstract operating review, establish normal expected demand in consistent service/product units before rolling. Roll one D20 per meaningful operating period (normally monthly), applying only to uncertain demand, not already committed orders.
+| D20 | Conditions | Normal demand multiplier |
+|---|---|---:|
+| 1–2 | Very poor | 50% |
+| 3–5 | Slow | 75% |
+| 6–15 | Normal | 100% |
+| 16–18 | Busy | 125% |
+| 19–20 | Exceptional | 150% |
+The unrounded expected multiplier is 1.0. The table is not a profit roll. Respect actual F22 capacity, inputs, available staff and F18 prices, accepted transactions and payments. Do not roll for unavailable markets or add random demand to the same already-established sales. Agree a consistent treatment of indivisible demand units before the roll; the approved multiplier does not authorize fractional completed jobs. Example: normal demand 20, capacity 25, price $150 and actual expenses $2,000; assuming every delivered job is paid, outcomes by row are 10/15/20/25/25 jobs, receipts $1,500/$2,250/$3,000/$3,750/$3,750, operating remainder −$500/$250/$1,000/$1,750/$1,750 before other obligations. A business's receipts do not become owner income until actual agreed distribution. In barter markets record actual agreed exchanges, not fictional USD conversions. No new skill or compulsory subsystem. F36 playtest required.
