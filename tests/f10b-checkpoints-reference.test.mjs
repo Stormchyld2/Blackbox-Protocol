@@ -31,3 +31,8 @@ eq(validAttr({...e,month:'2027-01',hours:19},seen),false);
 eq(validAttr({...e,month:'2027-01',roll:53,after:52},seen),false);
 eq(validAttr({...e,month:'2027-01',roll:53,after:53},seen),true);
 console.log(checks+' F10B reference assertions passed');
+import fs from 'node:fs';
+const doc=fs.readFileSync('docs/rules/characters/F10B-Advancement-Checkpoints.md','utf8');
+for(const [id] of [['A1'],['A2'],['A5']])eq(new RegExp('\\| '+id+' \\|.*Approved 2026-12-01').test(doc),true);
+eq(/Questions for Jason/.test(doc),false);eq(/consecutive months; there is no cooldown/.test(doc),true);
+console.log('F10B ruling assertions passed');
