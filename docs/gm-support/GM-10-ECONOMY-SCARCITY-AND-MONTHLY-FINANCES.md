@@ -65,3 +65,6 @@ Below Means: routine; at Means: roughly once monthly without strain; above Means
 
 ## Local market card
 Market ____ | Era/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Scarcity ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
+
+## Optional business demand (approved 2026-11-30)
+Use F22A's optional D20 table only for uncertain customer demand during a meaningful operating period. Established demand needs no roll. Determine available capacity and actual completed and paid transactions, deduct actual expenses once, then record any agreed distribution. Do not confuse receipts, receivables and personal net income. No guaranteed profit or mandatory business simulation. F22A owns the table; use existing property and business records in GM-17.
