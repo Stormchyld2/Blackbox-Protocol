@@ -25,4 +25,15 @@ for(let c=1;c<=7;c++)for(let l=1;l<=5;l++){
 for(const era of ['BP','SL','DZ'])for(const t of [10000,25000,50000,100000,200000,400000])assert.equal(slots(era,t)-slots(era,t-1),1);
 assert.equal(slots('DZ',25000)-slots('BP',25000),2);
 assert.equal(Math.max(2,4),4);
+// Chapter 12 and F07.1/F07.2 state the canonical numbers; worked example arithmetic (Dana Reyes)
+import fs from 'node:fs';
+const ch12=fs.readFileSync(new URL('../docs/manuscripts/core-rulebook/12-creating-a-character.md',import.meta.url),'utf8');
+const f071=fs.readFileSync(new URL('../docs/rules/characters/F07.1-Character-Creation-Sequence.md',import.meta.url),'utf8');
+for(const t of ['**350**','$2,500','not yet defined','one-for-one'])assert(ch12.includes(t)||f071.includes(t),t);
+assert(/\*\*140\*\*/.test(f071)&&/\*\*350\*\*/.test(f071));
+assert(!/permitted options associated with the selected occupation/.test(f071));
+const dana=[45,50,45,60,60,50,40];assert(validAttributes(dana));
+assert.equal(Math.floor((45+60)/2),52);assert.equal(cost(2,2,3),4);assert.equal(cost(3,2,3),6);
+assert.equal(cdr(2,3)+cdr(2,3)+cdr(3,3),4900);
+assert.equal(sum([30,25,20,15,10]),100);assert.equal(sum([20,20,15,15,10,10,10]),100);
 console.log('F07 reference regression assertions passed');

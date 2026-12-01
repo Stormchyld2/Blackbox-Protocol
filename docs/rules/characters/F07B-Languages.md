@@ -25,7 +25,7 @@ Use the existing sequential assessed language milestones in §3.3 (provisional i
 
 ## Character sheet field specification (P)
 
-Repeatable language row: language name/identifier | spoken/receptive rating | reading | writing | history or evidence reference. For signed languages provide expressive and receptive labels and separate literacy fields as applicable. Record learning progress in the existing development ledger, not in a new pool. Do not alter existing sheet PDFs without Jason.
+Repeatable language row: language name/identifier | spoken/receptive rating | reading | writing | history or evidence reference. For signed languages provide expressive and receptive labels and separate literacy fields as applicable. Record learning progress in the existing development ledger, not in a new pool. Jason ruled on 2026-12-01 that languages belong on the printed Blackbox Protocol sheet, which he is designing (Signal Lost and Dead Zone get separate sheets). Do not alter existing sheet PDFs; Jason delivers the new sheet.
 
 ## Judgment-call register
 

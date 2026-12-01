@@ -1,6 +1,6 @@
 # F11 — Time and Action Economy
 
-Canonical sources: DESIGN-NOTES.md F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working implementation reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction and carry provisional values.
+Canonical sources: DESIGN-NOTES.md F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working implementation reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** The surprise, delay/ready and joiner rules and the numerical values remain provisional until playtested (F36).
 
 ## 1. Shared clock
 One authoritative in-world calendar and elapsed clock per campaign. Record epoch/date, current instant, elapsed duration, event history and scheduled events. Use integer seconds internally as a proposed implementation convention; tabletop may use calendar and elapsed blocks. Calendar months follow campaign calendar, not fixed 30-day substitutes; F10 separately requires at least30 days for attribute development. Real-world discussion, session gaps and application wall clock do not advance fiction automatically. GM authorizes advancement, players declare actions. Historical corrections are audited, not ordinary backward time travel.
@@ -15,7 +15,7 @@ Establish stakes, scale and feasible intent; declare duration and required resou
 Six seconds per round, not six seconds per participant. A **turn** is one participant's place in the round order. One main action, one movement allowance and one reaction per round; main may convert to second movement, never extra reaction. Brief feasible speech/drop incidental; no unlimited free actions, banking or extra round for surprise. Unused actions expire. Awareness limits reactions. Walk allowance max(1,floor(M/5)) metres for mobile character, zero if unable, M=floor((STR+DEX+CON)/3). F12 owns attack/defense and other encounter effects. At encounter exit, advance actual completed round intervals once; partial-round exit convention: count the started round as six seconds unless GM records a shorter actual elapsed interval, never charge both. No automatic movement or actions from unused allowances.
 
 ### 4.1 Initiative roll (D20)
-*Provisional values, require playtest (F36).* The Initiative stat stays floor((DEX+PER)/2) using effective attributes (range 15–80). Convert it to a modifier on the D20 scale: **Initiative modifier IM = floor((Initiative − 50) / 10)**.
+*Rolled initiative approved by Jason 2026-12-01; the IM conversion values still need playtest (F36).* The Initiative stat stays floor((DEX+PER)/2) using effective attributes (range 15–80). Convert it to a modifier on the D20 scale: **Initiative modifier IM = floor((Initiative − 50) / 10)**.
 
 | Initiative | 15–19 | 20–29 | 30–39 | 40–49 | 50–59 | 60–69 | 70–79 | 80 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
