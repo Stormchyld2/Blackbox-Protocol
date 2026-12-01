@@ -1,6 +1,6 @@
 # Pregenerated characters — ten, with a validation report
 
-Status: **Re-checked against current canon on 2026-12-01 (seven attributes, current derived formulas, occupation profiles, baseline grants, kits and the CDR revision); no statistic changed. See `notes/PREGEN-APPROVAL-REVIEW.md` review 2 and `tests/pregen-canon-reference.test.mjs`. Not yet approved by Jason.** The 2026-11-25 validation text below remains as historical record. All six use the Blackbox Protocol era creation procedure: attributes 350 (15–80), BP primary occupation 100 points (the profile's ordered +30/+25/+20/+15/+10), personal general 100 (max 20 each), underlying skill cap 85, base skill = half the governing attribute, occupational baseline grants as free competencies, personal competency budget 10 (cost = complexity × [M(L) − M(O)]), supporting prerequisites and assessment eligibility (revised CCDD-19; no global character-CDR gate). Names and short concepts are original and fictional; players can change names, pronouns and details. No party roles are implied. Numeric balance is provisional; **no human playtest has occurred**. Characters use the equipment kit for their occupation from STARTING-INVENTORIES.md (ordinary resource tier).
+Status: **Re-checked against current canon on 2026-12-01 (seven attributes, current derived formulas, occupation profiles, baseline grants, kits and the CDR revision); no statistic changed, then on 2026-12-01 six pregens spent their remaining personal competency points so all ten are complete from the start. See `notes/PREGEN-APPROVAL-REVIEW.md` review 2 and `tests/pregen-canon-reference.test.mjs`. Approved by Jason 2026-12-01.** The 2026-11-25 validation text below remains as historical record. All six use the Blackbox Protocol era creation procedure: attributes 350 (15–80), BP primary occupation 100 points (the profile's ordered +30/+25/+20/+15/+10), personal general 100 (max 20 each), underlying skill cap 85, base skill = half the governing attribute, occupational baseline grants as free competencies, personal competency budget 10 (cost = complexity × [M(L) − M(O)]), supporting prerequisites and assessment eligibility (revised CCDD-19; no global character-CDR gate). Names and short concepts are original and fictional; players can change names, pronouns and details. No party roles are implied. Numeric balance is provisional; **no human playtest has occurred**. Characters use the equipment kit for their occupation from STARTING-INVENTORIES.md (ordinary resource tier).
 
 Not included: the GM-validated starting funds, contact name and access record (2.5 and 2.6 say these come from history and campaign approval); each sheet lists what the player and GM must fill in.
 
@@ -90,8 +90,9 @@ A volunteer-turned-career firefighter and EMT. Calm under pressure, blunt, prote
 | P-071 | Fire service operations | Leadership | 4 | 3 | 3 | +10 | 0 |
 | G-166 | Fire safety | Search | 2 | 2 | 3 | +10 | 4 |
 | G-101 | First aid | Medicine | 2 | 2 | 3 | +10 | 4 |
+| G-168 | Hazard recognition | Search | 2 | 0 | 1 | +0 | 2 |
 
-Personal competency points spent: **8 of 10**. Character CDR: **5600**.
+Personal competency points spent: **10 of 10**. Character CDR: **5800**.
 
 **Kit (ordinary tier):** EQ-005 Smartphone, EQ-023 LED flashlight, EQ-072 Water bottle or bladder, EQ-055 First aid kit, EQ-001 GMRS handheld radio pair, EQ-091 Hi-visibility vest, EQ-092 Hard hat.  
 ### Character background, relationships and campaign hooks
@@ -156,8 +157,9 @@ An automotive mechanic running her late father's garage. Methodical, funny, and 
 | G-061 | Automotive maintenance | Mechanics | 3 | 3 | 3 | +10 | 0 |
 | G-064 | Mechanical troubleshooting | Mechanics | 4 | 2 | 2 | +5 | 0 |
 | G-070 | Spare parts management | Resource Management | 2 | 2 | 3 | +10 | 4 |
+| G-062 | Small engine maintenance | Mechanics | 3 | 0 | 2 | +5 | 6 |
 
-Personal competency points spent: **4 of 10**. Character CDR: **4700**.
+Personal competency points spent: **10 of 10**. Character CDR: **5600**.
 
 **Kit (ordinary tier):** EQ-005 Smartphone, EQ-023 LED flashlight, EQ-072 Water bottle or bladder, EQ-051 Multitool, EQ-048 Work gloves, EQ-046 Duct tape and zip ties, EQ-029 Claw hammer, EQ-035 Pliers set, EQ-036 Wrench and socket set, EQ-030 Hand saw, EQ-050 Utility knife.  
 ### Character background, relationships and campaign hooks
@@ -191,8 +193,9 @@ A hospital nurse who works night shifts and sees problems first. Steady, kind an
 | G-107 | Caregiving | Medicine | 2 | 2 | 3 | +10 | 4 |
 | G-106 | Infection prevention | Medicine | 2 | 2 | 3 | +10 | 4 |
 | G-103 | Human anatomy fundamentals | Medicine | 3 | 2 | 2 | +5 | 0 |
+| G-102 | CPR and AED awareness | Medicine | 2 | 0 | 1 | +0 | 2 |
 
-Personal competency points spent: **8 of 10**. Character CDR: **8800**.
+Personal competency points spent: **10 of 10**. Character CDR: **9000**.
 
 **Kit (ordinary tier):** EQ-005 Smartphone, EQ-023 LED flashlight, EQ-072 Water bottle or bladder, EQ-055 First aid kit, EQ-060 Stethoscope and thermometer, EQ-065 Hygiene and sanitation kit, EQ-064 Common medications (assorted).  
 ### Character background, relationships and campaign hooks
@@ -259,8 +262,9 @@ A seasonal wilderness guide who knows the back country better than the roads. Qu
 | G-023 | Wilderness camping | Survival | 2 | 3 | 3 | +10 | 0 |
 | G-031 | Map reading | Navigation | 2 | 2 | 3 | +10 | 4 |
 | G-027 | Outdoor risk assessment | Survival | 2 | 2 | 3 | +10 | 4 |
+| G-021 | Sheltercraft | Survival | 2 | 0 | 1 | +0 | 2 |
 
-Personal competency points spent: **8 of 10**. Character CDR: **4200**.
+Personal competency points spent: **10 of 10**. Character CDR: **4400**.
 
 **Kit (ordinary tier):** EQ-005 Smartphone, EQ-023 LED flashlight, EQ-072 Water bottle or bladder, EQ-067 Backpack 40 L, EQ-079 Compass, EQ-080 Paper map set (regional), EQ-083 Fire starter kit and lighter, EQ-084 Rain jacket, EQ-085 Hiking boots, EQ-071 Water filter (pump or squeeze).  
 ### Character background, relationships and campaign hooks
@@ -293,8 +297,9 @@ A third-generation crop farmer who reads soil and weather like other people read
 | G-013 | Soil management | Agriculture | 3 | 2 | 3 | +10 | 6 |
 | G-015 | Plant pest management | Agriculture | 3 | 2 | 2 | +5 | 0 |
 | G-011 | Vegetable gardening | Agriculture | 2 | 1 | 2 | +5 | 2 |
+| G-028 | Weather observation | Science | 2 | 0 | 1 | +0 | 2 |
 
-Personal competency points spent: **8 of 10**. Character CDR: **5700**.
+Personal competency points spent: **10 of 10**. Character CDR: **5900**.
 
 **Kit (ordinary tier):** EQ-005 Smartphone, EQ-023 LED flashlight, EQ-072 Water bottle or bladder, EQ-120 Hand tool set (garden), EQ-048 Work gloves, EQ-089 Seed packet set, EQ-045 Rope 15 m.  
 ### Character background, relationships and campaign hooks
@@ -326,8 +331,9 @@ A small-time freight broker who moves awkward cargo past inconvenient paperwork.
 | G-040 | Travel logistics | Resource Management | 3 | 3 | 3 | +10 | 0 |
 | G-137 | Inventory management | Resource Management | 3 | 2 | 3 | +10 | 6 |
 | G-140 | Contract literacy | Resource Management | 3 | 2 | 2 | +5 | 0 |
+| G-183 | Cargo handling | Resource Management | 2 | 0 | 2 | +5 | 4 |
 
-Personal competency points spent: **6 of 10**. Character CDR: **5100**.
+Personal competency points spent: **10 of 10**. Character CDR: **5700**.
 
 **Kit (ordinary tier):** EQ-005 Smartphone, EQ-023 LED flashlight, EQ-072 Water bottle or bladder, EQ-051 Multitool, EQ-046 Duct tape and zip ties, EQ-048 Work gloves, EQ-052 Lock pick set, EQ-138 Notebook and printed forms.  
 ### Character background, relationships and campaign hooks
@@ -359,16 +365,18 @@ These clarifications do not change competency scores, add free equipment or crea
 **Quantities:** One catalogue unit per listed ID; EQ-001 means one pair of handheld radios, not one unit. Water-bottle mass excludes filled water, and listed weights exclude unlisted cases and replenishment. The GM confirms access and current carried load at scene start. These notes supersede any implication that the whole occupational kit is continuously carried or personally owned.
 
 ## Validation report
+2026-12-01 (Jason): every pregen now spends all 10 personal competency points, so each is usable from the start with nothing to add. Added: Elena G-168 Hazard recognition I; Priya G-062 Small engine maintenance II; Samuel G-102 CPR and AED awareness I; Callum G-021 Sheltercraft I; Hannah G-028 Weather observation I; Rafael G-183 Cargo handling II. Each is a legal personal acquisition (level 1 or 2, no prerequisites above the baseline) and fits the character's occupation.
+
 Checks run by script against the repository data on 2026-11-25:
 - Dana Reyes: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 55); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 4900.
 - Marcus Oyelaran: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 72); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 6000.
-- Elena Vasquez: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 65); baseline prerequisites closed OK; personal competency points 8/10 OK; CDR 5600.
+- Elena Vasquez: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 65); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 5800.
 - Tomas Whitfield: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 60); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 4900.
-- Priya Nair: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 55); baseline prerequisites closed OK; personal competency points 4/10 OK; CDR 4700.
-- Samuel Okafor: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 62); baseline prerequisites closed OK; personal competency points 8/10 OK; CDR 8800.
+- Priya Nair: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 55); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 5600.
+- Samuel Okafor: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 62); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 9000.
 - Imani Brooks: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 57); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 6800.
-- Callum Reid: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 62); baseline prerequisites closed OK; personal competency points 8/10 OK; CDR 4200.
-- Hannah Lindqvist: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 60); baseline prerequisites closed OK; personal competency points 8/10 OK; CDR 5700.
-- Rafael Duarte: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 57); baseline prerequisites closed OK; personal competency points 6/10 OK; CDR 5100.
+- Callum Reid: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 62); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 4400.
+- Hannah Lindqvist: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 60); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 5900.
+- Rafael Duarte: attributes 350 OK; occupational 100 OK (30/25/20/15/10); personal general 100 OK (max 20); all skills ≤85 OK (max 57); baseline prerequisites closed OK; personal competency points 10/10 OK; CDR 5700.
 
 The script verified the arithmetic and the access rules it can parse (supporting prerequisites in the catalogue; global CDR thresholds have been retired). It does not replace GM validation of qualifications, authority and history, and it is not a playtest.

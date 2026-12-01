@@ -33,8 +33,8 @@ for(const sec of sections){
   for(const s of new Set([...Object.keys(om),...Object.keys(pm)]))eq(all[s],Math.floor(A[GOV[s]]/2)+(om[s]||0)+(pm[s]||0),nm+' stated '+s);
   const rows=[...sec.matchAll(/\| ([GP]-\d+) \| .*? \| .*? \| (\d) \| (\d) \| (\d) \| \+(\d+) \| (\d+) \|/g)].map(m=>m.slice(1).map((v,i)=>i?Number(v):v));
   let spent=0,cdr=0;const grants={};
-  for(const [id,c,g,f,b,pc] of rows){eq(c*(M(f)-M(g)),pc,nm+' cost '+id);eq(b,[0,0,5,10,15,20][f],nm+' bonus '+id);spent+=pc;cdr+=100*c*(2**f-1);grants[id]=g}
-  ok(spent<=10,nm+' budget');eq(Number(sec.match(/Personal competency points spent: \*\*(\d+) of/)[1]),spent,nm+' spent');
+  for(const [id,c,g,f,b,pc] of rows){eq(c*(M(f)-M(g)),pc,nm+' cost '+id);eq(b,[0,0,5,10,15,20][f],nm+' bonus '+id);spent+=pc;cdr+=100*c*(2**f-1);if(g>0)grants[id]=g}
+  eq(spent,10,nm+' budget fully spent');eq(Number(sec.match(/Personal competency points spent: \*\*(\d+) of/)[1]),spent,nm+' spent');
   eq(Number(sec.match(/Character CDR: \*\*(\d+)\*\*/)[1]),cdr,nm+' CDR');
   eq(JSON.stringify(Object.entries(grants).map(([id,g])=>[id,g]).sort()),JSON.stringify(prof.baselineGrants.map(x=>[x.id,x.level]).sort()),nm+' baseline grants');
   const kit=[...sec.match(/\*\*Kit \(ordinary tier\):\*\* (.*?)\n/)[1].matchAll(/EQ-\d+/g)].map(m=>m[0]);
