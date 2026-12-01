@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "status": "proposed crosswalk; no inventory or price changes",
+  "source_blob": "f4ffc6f4a0df6e74616364078bb0ce438b0dc5f8",
+  "source_count": 945,
+  "conditional_container_references": [
+    {
+      "sku": "SKU-0285",
+      "archetype": "EQ-072",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 1299,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-0286",
+      "archetype": "EQ-072",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 1899,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-0287",
+      "archetype": "EQ-072",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 2599,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-0288",
+      "archetype": "EQ-072",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 3199,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-0289",
+      "archetype": "EQ-073",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 1699,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-0290",
+      "archetype": "EQ-073",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 2199,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-0291",
+      "archetype": "EQ-073",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 2799,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-0292",
+      "archetype": "EQ-073",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 3299,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-EQ-072",
+      "archetype": "EQ-072",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 2250,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    },
+    {
+      "sku": "SKU-EQ-073",
+      "archetype": "EQ-073",
+      "material": "MAT-063",
+      "quantity": 1,
+      "unit": "count",
+      "status": "conditional",
+      "condition": "verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created",
+      "price_cents": 2500,
+      "price_scope": "existing whole container quote, not a new generic material price"
+    }
+  ],
+  "unresolved_package_references": [
+    {
+      "sku": "SKU-0353",
+      "archetype": "EQ-089",
+      "candidate_materials": [
+        "MAT-067",
+        "MAT-068"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion."
+    },
+    {
+      "sku": "SKU-0354",
+      "archetype": "EQ-089",
+      "candidate_materials": [
+        "MAT-067",
+        "MAT-068"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion."
+    },
+    {
+      "sku": "SKU-0355",
+      "archetype": "EQ-089",
+      "candidate_materials": [
+        "MAT-067",
+        "MAT-068"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion."
+    },
+    {
+      "sku": "SKU-0356",
+      "archetype": "EQ-089",
+      "candidate_materials": [
+        "MAT-067",
+        "MAT-068"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion."
+    },
+    {
+      "sku": "SKU-EQ-089",
+      "archetype": "EQ-089",
+      "candidate_materials": [
+        "MAT-067",
+        "MAT-068"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion."
+    },
+    {
+      "sku": "SKU-0491",
+      "archetype": "EQ-124",
+      "candidate_materials": [
+        "MAT-073"
+      ],
+      "status": "unresolved",
+      "reason": "One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability."
+    },
+    {
+      "sku": "SKU-0492",
+      "archetype": "EQ-124",
+      "candidate_materials": [
+        "MAT-073"
+      ],
+      "status": "unresolved",
+      "reason": "One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability."
+    },
+    {
+      "sku": "SKU-0493",
+      "archetype": "EQ-124",
+      "candidate_materials": [
+        "MAT-073"
+      ],
+      "status": "unresolved",
+      "reason": "One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability."
+    },
+    {
+      "sku": "SKU-0494",
+      "archetype": "EQ-124",
+      "candidate_materials": [
+        "MAT-073"
+      ],
+      "status": "unresolved",
+      "reason": "One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability."
+    },
+    {
+      "sku": "SKU-EQ-124",
+      "archetype": "EQ-124",
+      "candidate_materials": [
+        "MAT-073"
+      ],
+      "status": "unresolved",
+      "reason": "One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability."
+    },
+    {
+      "sku": "SKU-0511",
+      "archetype": "EQ-129",
+      "candidate_materials": [
+        "MAT-071"
+      ],
+      "status": "unresolved",
+      "reason": "Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents."
+    },
+    {
+      "sku": "SKU-0512",
+      "archetype": "EQ-129",
+      "candidate_materials": [
+        "MAT-071"
+      ],
+      "status": "unresolved",
+      "reason": "Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents."
+    },
+    {
+      "sku": "SKU-0513",
+      "archetype": "EQ-129",
+      "candidate_materials": [
+        "MAT-071"
+      ],
+      "status": "unresolved",
+      "reason": "Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents."
+    },
+    {
+      "sku": "SKU-0514",
+      "archetype": "EQ-129",
+      "candidate_materials": [
+        "MAT-071"
+      ],
+      "status": "unresolved",
+      "reason": "Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents."
+    },
+    {
+      "sku": "SKU-EQ-129",
+      "archetype": "EQ-129",
+      "candidate_materials": [
+        "MAT-071"
+      ],
+      "status": "unresolved",
+      "reason": "Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents."
+    },
+    {
+      "sku": "SKU-0566",
+      "archetype": "EQ-143",
+      "candidate_materials": [
+        "MAT-045",
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted repair supplies: verify contents, compatibility and quantity before allocation."
+    },
+    {
+      "sku": "SKU-0567",
+      "archetype": "EQ-143",
+      "candidate_materials": [
+        "MAT-045",
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted repair supplies: verify contents, compatibility and quantity before allocation."
+    },
+    {
+      "sku": "SKU-0568",
+      "archetype": "EQ-143",
+      "candidate_materials": [
+        "MAT-045",
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted repair supplies: verify contents, compatibility and quantity before allocation."
+    },
+    {
+      "sku": "SKU-0569",
+      "archetype": "EQ-143",
+      "candidate_materials": [
+        "MAT-045",
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted repair supplies: verify contents, compatibility and quantity before allocation."
+    },
+    {
+      "sku": "SKU-EQ-143",
+      "archetype": "EQ-143",
+      "candidate_materials": [
+        "MAT-045",
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Assorted repair supplies: verify contents, compatibility and quantity before allocation."
+    },
+    {
+      "sku": "SKU-0181",
+      "archetype": "EQ-046",
+      "candidate_materials": [
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified."
+    },
+    {
+      "sku": "SKU-0182",
+      "archetype": "EQ-046",
+      "candidate_materials": [
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified."
+    },
+    {
+      "sku": "SKU-0183",
+      "archetype": "EQ-046",
+      "candidate_materials": [
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified."
+    },
+    {
+      "sku": "SKU-0184",
+      "archetype": "EQ-046",
+      "candidate_materials": [
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified."
+    },
+    {
+      "sku": "SKU-EQ-046",
+      "archetype": "EQ-046",
+      "candidate_materials": [
+        "MAT-021"
+      ],
+      "status": "unresolved",
+      "reason": "Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified."
+    },
+    {
+      "sku": "SKU-0309",
+      "archetype": "EQ-078",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers."
+    },
+    {
+      "sku": "SKU-0310",
+      "archetype": "EQ-078",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers."
+    },
+    {
+      "sku": "SKU-0311",
+      "archetype": "EQ-078",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers."
+    },
+    {
+      "sku": "SKU-0312",
+      "archetype": "EQ-078",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers."
+    },
+    {
+      "sku": "SKU-EQ-078",
+      "archetype": "EQ-078",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers."
+    },
+    {
+      "sku": "SKU-0305",
+      "archetype": "EQ-077",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Ration assortment not a generic recipe ingredient or automatically convertible into ration units."
+    },
+    {
+      "sku": "SKU-0306",
+      "archetype": "EQ-077",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Ration assortment not a generic recipe ingredient or automatically convertible into ration units."
+    },
+    {
+      "sku": "SKU-0307",
+      "archetype": "EQ-077",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Ration assortment not a generic recipe ingredient or automatically convertible into ration units."
+    },
+    {
+      "sku": "SKU-0308",
+      "archetype": "EQ-077",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Ration assortment not a generic recipe ingredient or automatically convertible into ration units."
+    },
+    {
+      "sku": "SKU-EQ-077",
+      "archetype": "EQ-077",
+      "candidate_materials": [
+        "MAT-056"
+      ],
+      "status": "unresolved",
+      "reason": "Ration assortment not a generic recipe ingredient or automatically convertible into ration units."
+    },
+    {
+      "sku": "SKU-0029",
+      "archetype": "EQ-008",
+      "candidate_materials": [
+        "MAT-040"
+      ],
+      "status": "unresolved",
+      "reason": "Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit."
+    },
+    {
+      "sku": "SKU-0030",
+      "archetype": "EQ-008",
+      "candidate_materials": [
+        "MAT-040"
+      ],
+      "status": "unresolved",
+      "reason": "Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit."
+    },
+    {
+      "sku": "SKU-0031",
+      "archetype": "EQ-008",
+      "candidate_materials": [
+        "MAT-040"
+      ],
+      "status": "unresolved",
+      "reason": "Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit."
+    },
+    {
+      "sku": "SKU-0032",
+      "archetype": "EQ-008",
+      "candidate_materials": [
+        "MAT-040"
+      ],
+      "status": "unresolved",
+      "reason": "Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit."
+    },
+    {
+      "sku": "SKU-EQ-008",
+      "archetype": "EQ-008",
+      "candidate_materials": [
+        "MAT-040"
+      ],
+      "status": "unresolved",
+      "reason": "Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit."
+    },
+    {
+      "sku": "SKU-0281",
+      "archetype": "EQ-071",
+      "candidate_materials": [
+        "MAT-042"
+      ],
+      "status": "unresolved",
+      "reason": "Filter device is not a replacement filter element; compatibility and removable contents require verification."
+    },
+    {
+      "sku": "SKU-0282",
+      "archetype": "EQ-071",
+      "candidate_materials": [
+        "MAT-042"
+      ],
+      "status": "unresolved",
+      "reason": "Filter device is not a replacement filter element; compatibility and removable contents require verification."
+    },
+    {
+      "sku": "SKU-0283",
+      "archetype": "EQ-071",
+      "candidate_materials": [
+        "MAT-042"
+      ],
+      "status": "unresolved",
+      "reason": "Filter device is not a replacement filter element; compatibility and removable contents require verification."
+    },
+    {
+      "sku": "SKU-0284",
+      "archetype": "EQ-071",
+      "candidate_materials": [
+        "MAT-042"
+      ],
+      "status": "unresolved",
+      "reason": "Filter device is not a replacement filter element; compatibility and removable contents require verification."
+    },
+    {
+      "sku": "SKU-EQ-071",
+      "archetype": "EQ-071",
+      "candidate_materials": [
+        "MAT-042"
+      ],
+      "status": "unresolved",
+      "reason": "Filter device is not a replacement filter element; compatibility and removable contents require verification."
+    }
+  ],
+  "unmapped_policy": "All other listings remain existing equipment/products; no automatic material conversion. A verified quantity, unit, condition, actual lot and compatibility are required before transfer or consumption. No duplicate stock, no gross package mass as net ingredient mass.",
+  "unconditional_consumable_conversions": []
+}
