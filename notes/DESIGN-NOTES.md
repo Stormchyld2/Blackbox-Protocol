@@ -1787,3 +1787,7 @@ Jason approved GM-assigned contextual rank/appointment as default and the option
 
 ## Fractional travel exertion decision — 2026-11-30
 Jason approved integer stamina with proportional actual movement time, existing modifiers before rounding, cumulative upward rounding once per continuous travel activity, incremental checkpoint deductions, no segment-based repeated rounding, no strategic exertion for ordinary incidental movement, stop strenuous activity at zero and unchanged F13 recovery. F19B owns procedure; GM-08 supplies lookup. Rates unchanged; F36 required.
+
+
+## Optional business demand decision — 2026-11-30
+Jason approved the optional D20 business demand table in F22A: 1–2 50%, 3–5 75%, 6–15 100%, 16–18 125%, 19–20 150% of GM-established normal demand. Default actual customers/contracts; one optional roll per meaningful operating interval, normally monthly. F22 capacity and F18 actual agreed transactions and costs remain authoritative. No guaranteed profit, new skill, or automatic personal income. Across eras use accepted local exchange. F22A single numeric source; GM-10 pointer; F36 playtest required. Indivisible-unit rounding not specifically approved; agree consistently before rolling rather than silently establishing a universal rounding rule.
