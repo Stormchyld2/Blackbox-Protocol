@@ -61,7 +61,7 @@ For events larger than a scene (a settlement defense, a convoy ambush, a standof
    - **Supply and morale:** well supplied or fresh +10; short or exhausted −10.
    - **Surprise:** the surprising side +10 for the first round only.
    - Player-character actions in the scene (see 3 below) can add up to **+10** in total.
-2. **Compare** with the normal opposed procedure (category then margin, ties no change). The winner inflicts losses:
+2. **Compare** with the normal opposed procedure (category then margin, ties no change). The winner inflicts losses. *(P clarification)* Where the table says "margin", it means the winner's margin over the loser's (each side's target minus its roll, then the difference). A winner whose category is Failure inflicts no loss:
 
 | Winner's category | Loser's force |
 |---|---|
