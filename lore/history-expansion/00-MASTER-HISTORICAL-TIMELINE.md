@@ -202,6 +202,54 @@ Sources: [Gazetteer](04-HISTORICAL-LOCATIONS.md), [Expanded gazetteer](04A-HISTO
 
 Undated incidents and facilities remain in the gazetteer. Port Meridian requires a jurisdiction dossier; Harrowgate and Greybridge are designations, not confirmed towns. Briar Hollow and Heritage have intentionally unnamed counties. Core local region references R1–R3 are distinct from the Dead Zone global atlas IDs. No coordinates or founding dates have been invented. Corporate facility chronology remains for the corporate history block.
 
+## Corporate and institutional history — public chronology (Block 6A)
+
+Sources: [Corporate history](05-CORPORATE-HISTORY.md), [Expanded history](05A-CORPORATE-HISTORY-IN-DEPTH.md), [Approved working corporate profiles](05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md). Later working canon takes precedence over earlier open questions. Proposed launch windows and draft details remain provisional. Fictional contractor participation does not imply causation of real conflicts.
+
+| Year | Corporate event |
+|---|---|
+| 1956 | Ironfield Supply founded |
+| c. 1960 | Malcolm Halden establishes Halden Institute |
+| 1974 | Veydran Group founded (working canon, 05E) |
+| 1978 | Ridgeline Outfitters founded |
+| 1981 | Vantrell Group founded (working canon, 05E) |
+| 1983 | Harvest & Homestead founded |
+| 1984 | Cindrix founded as a communications and electrical components supplier (approved) |
+| 1987–88 | Cindrix enters security and independent contracting during Operation Earnest Will |
+| 1990–91 | Cindrix expands sharply in the Gulf War |
+| 1991 | Blackbox Initiative; private firms receive long-term continuity responsibilities |
+| 1992 | CircuitPoint founded |
+| 1993–94 | Contractor economy; Cindrix, Veydran and Vantrell rise |
+| 1998 | Cindrix Market founded; Port Meridian dispute |
+| 1999–2000 | Y2K remediation |
+| 2001–03 | Security-contracting boom |
+| 2003– | Cindrix contractors deployed in Iraq |
+| 2004 | Sentinel Supply Co. founded |
+| 2007–09 | Financial crisis; consolidation; Vantrell expands |
+| 2007–15 | Cindrix expands into cloud, logistics, business services |
+| 2009–10 | Accountability wave |
+| 2014–15 | Corporate rivalries intensify |
+| 2016 | Harrowgate Affair (an unnamed contractor, not one of the majors) |
+| 2017 | Fragmentation Audit raises acquisition-custody questions |
+| 2020 | Pandemic tests corporate continuity |
+| 2023 | Sovereignty Reviews |
+| 2024 | Greybridge Hearings |
+| 2025 | Orion Data Dispute (a defunct contractor) |
+
+### 2026 governance snapshot (working canon)
+
+| Company | Founded / origin | Founder(s) | Headquarters | 2026 executive leadership | Governance |
+|---|---|---|---|---|---|
+| **Veydran Group** | **1974**; research venture | **Dr. Evelyn Veydran**, biochemist; **Dr. Martin Kessler**, biomedical engineer | **Cambridge, Massachusetts** | **Dr. Celia Veydran**, CEO; **Dr. Priya Menon**, chief scientific officer | Private, investor-backed parent; **9-director board**, chaired by **Dr. Celia Veydran**; independent clinical ethics and audit committees |
+| **Vantrell Group** | **1981**; investment partnership | **Nathaniel Vantrell**, institutional investor; **Elaine Rourke**, commercial finance specialist  | **New York, New York** | **Julian Vantrell**, grandson of founder Nathaniel Vantrell and CEO; **Marissa Chen**, CFO | Public holding company (ownership model established here); **11-director board**, chaired by independent **Eleanor Sloane** ; risk, audit and investment committees |
+| **Ridgeline Outfitters** | **1978 established**; two-guide outdoor shop | **Jack Hensley** and **Susan Whitcomb**  | **Boise, Idaho** | **Nora Hensley**, president and CEO | Privately held by founding families and management; **5-member advisory board**, chaired by **Susan Whitcomb**; not a public-company board |
+| **Sentinel Supply Co.** | **2004 established**; responder supply firm | **Daniel Reeves**, former emergency-services logistics supervisor; **Teresa Cole**, civilian field contractor | **Colorado Springs, Colorado** | **Teresa Cole**, CEO; **Michael Grant**, operations director | Privately held with outside minority investors; **5-director board**, chaired by **Daniel Reeves**; procurement and contract-compliance oversight |
+| **Ironfield Supply** | **1956 established**; hardware/agricultural supplier | **Walter Briggs**, machinery dealer | **Columbus, Ohio** | **Rebecca Briggs**, CEO; **Owen Patel**, COO | Publicly traded; **9-director board**, chaired by independent **Helen Shaw**; audit, compensation and governance committees |
+| **Harvest & Homestead** | **1983 established**; mail-order seeds | **Arthur Fenwick** and **Martha Fenwick**, agricultural suppliers | **Des Moines, Iowa** | **Laura Fenwick**, president and CEO | Family-controlled private corporation; **5-director board**, chaired by **Martha Fenwick**, with two outside directors |
+| **CircuitPoint** | **1992 established**; computer-components retailer | **Victor Lin**, electronics technician; **Amelia Ross**, small-business systems consultant | **Austin, Texas** | **Sophie Lin**, CEO; **David Ross**, chief merchandising officer | Publicly traded; **9-director board**, chaired by independent **Grace Whitaker**; audit, technology-risk and compensation committees |
+
+Continuity flag: Dr. Martin Kessler, Veydran co-founder, shares a name with the former continuity administrator in 02A; identity or distinction requires explicit reconciliation. No merger of biographies is inferred. Cindrix leadership, facilities and restricted institutional chronology remain for subsequent sub-blocks.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
