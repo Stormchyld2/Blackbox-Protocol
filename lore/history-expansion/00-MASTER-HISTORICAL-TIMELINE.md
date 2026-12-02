@@ -138,10 +138,10 @@ Sources: [Public conflict register](03-CONFLICTS-AND-INCIDENTS.md), [Expanded Co
 **The Mercer Succession (2028 onward, fictional):** Elias loses practical control; Nathan and Rebecca reshape the institution. The 2029 renaming to The Heritage Settlement is a visible break.
 **South Granary Dispute (proposed 2033, fictional):** Allocation of food to affiliated and unaffiliated households becomes contentious.
 **First Steward Walkout (proposed 2037, fictional):** Administrators resign over compulsory membership and education policy.
-**County Road Conflicts (proposed 2039–2042, fictional):** A sequence of disputes over access, shipments, and security becomes violent. Responsibility varies by incident; do not depict all opponents as criminals or all Settlement residents as complicit.
-**Settlement Compact (proposed 2043–2045, fictional):** Dependent communities trade autonomy and service obligations for protection and access to resources.
+**County Road Conflicts (2039–2042, fictional; dates approved in 08A):** A sequence of disputes over access, shipments, and security becomes violent. Responsibility varies by incident; do not depict all opponents as criminals or all Settlement residents as complicit.
+**Settlement Compact (2043–2045, fictional; dates approved in 08A):** Dependent communities trade autonomy and service obligations for protection and access to resources.
 
-Continuity note: the County Road Conflicts and Settlement Compact dates are already used in the approved regional chronology; the original conflict register still labels them proposed. Retain both provenance and the approved dates pending final reconciliation. Distinguish allegations, documented findings and GM-only truth. Repeated events across sections are cross-references, not separate incidents.
+Continuity note: the later approved 08A regional chronology establishes the County Road Conflicts (2039–2042) and Settlement Compact (2043–2045) dates; individual incident details remain provisional. Distinguish allegations, documented findings and GM-only truth. Repeated events across sections are cross-references, not separate incidents.
 
 ## Historical locations — dated site development
 
@@ -490,8 +490,8 @@ Sources: [Era history](07-SIGNAL-LOST-HISTORY.md), [Expanded public history](07A
 | 2035–2036 | Ring of affiliated properties; stewards and registries | ORG-01 crews and ORG-03 volunteers hold services together | Delivery-era commerce ends; Blackbox fragments surface publicly |
 | 2037 | First Steward Walkout (proposed) | Fenwick dual councils (proposed) | Legitimacy contests begin |
 | 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board (proposed) | Councils diverge into democracies and patronage networks |
-| 2039–2042 | County Road Conflicts (proposed) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
-| 2043–2045 | Settlement Compact (proposed); territorial regime | Example successor states settle | Successor authorities harden |
+| 2039–2042 | County Road Conflicts (dates approved in 08A) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
+| 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime | Example successor states settle | Successor authorities harden |
 | **2046** | Nathan (~61) and Rebecca (~57) rule most of the county | Dead Zone example states | **Dead Zone begins** |
 
 ### Regional and institutional continuity
@@ -702,3 +702,7 @@ Editorial naming corrections authorized by the discrepancy-resolution instructio
 Verified against 05E, 05I, 05J, corporate guide, organization register and Core history reconciliation: Cindrix parent 1984; Market 1998; ORG-01 separate from ORG-04; Halden governance adopted working canon (38% economic equity, approximately 56% voting power); separate boards and nonprofit; independent major corporations; CircuitPoint founded 1992 by Victor Lin and Amelia Ross, 2026 CEO Sophie Lin and independent chair Grace Whitaker. No new ownership or successor outcomes inferred. Corrected superseded approval wording in 05J and 09. Headquarters and site ledgers intentionally open.
 
 Northreach/Axiom: no named dossier located in main or expanding-history tree; inspected Core histories and organization register do not establish their chronology. Do not invent split date or Richard/Grace Whitaker relationship. Recover approved source before integrating; this portion of 9C remains open. Earlier historical character names retained in Core manuscripts; corporate rename reference scan remains open.
+
+## Regional and settlement audit (Block 9D)
+
+Direct source comparison confirms all 21 regional and 78 settlement identifiers, names and dates match the master table. Corrected obsolete allocation in notes/DEAD-ZONE-WORLD-EXPANSION.md (previous allocations summed to 82). Later approved 08A chronology establishes Heritage conflict and compact dates, not every incident detail. Regional recognition can postdate local settlement founding. Cape Breakwater's governing affiliation remains explicitly unresolved in 08B; do not equate trade with sovereignty. The 2046 era start and 2051 retrospective atlas remain distinct; the phrase 10–15 years after Signal Lost requires an explicit anchor (onset versus end) before changing era boundaries. Atlas workbook and detailed boundaries not independently verified in this pass.
