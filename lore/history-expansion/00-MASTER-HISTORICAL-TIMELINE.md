@@ -696,3 +696,9 @@ Remaining audit: character identities and lifespans (9B), corporate/faction cont
 ## Character continuity audit (Block 9B)
 
 Editorial naming corrections authorized by the discrepancy-resolution instruction: Cindrix CEO Adrian Renshaw (formerly Adrian Mercer) and Veydran co-founder Dr. Martin Havelock (formerly Dr. Martin Kessler). Earlier GM historical figures retain their original names. Corporate roles and dates unchanged. Heritage source confirms Elias born 1964, Nathan 1985, Rebecca 1989; Elias's death in 2034 remains proposed, age 69–70. Repository search returned no results even for known names, so repository-wide reference coverage is not yet verified; known affected dossiers and organization register were corrected.
+
+## Corporate and faction continuity audit (Block 9C)
+
+Verified against 05E, 05I, 05J, corporate guide, organization register and Core history reconciliation: Cindrix parent 1984; Market 1998; ORG-01 separate from ORG-04; Halden governance adopted working canon (38% economic equity, approximately 56% voting power); separate boards and nonprofit; independent major corporations; CircuitPoint founded 1992 by Victor Lin and Amelia Ross, 2026 CEO Sophie Lin and independent chair Grace Whitaker. No new ownership or successor outcomes inferred. Corrected superseded approval wording in 05J and 09. Headquarters and site ledgers intentionally open.
+
+Northreach/Axiom: no named dossier located in main or expanding-history tree; inspected Core histories and organization register do not establish their chronology. Do not invent split date or Richard/Grace Whitaker relationship. Recover approved source before integrating; this portion of 9C remains open. Earlier historical character names retained in Core manuscripts; corporate rename reference scan remains open.
