@@ -464,6 +464,58 @@ Proposed media names: The Meridian Ledger, Countyline Radio and Repair Commons; 
 
 These are descriptive tendencies, not mechanical modifiers or universal character limitations. Rules govern skills, wealth and transitions. No future collapse outcome is fixed by the Core cultural dossier.
 
+## Signal Lost expanded history (Block 8)
+
+Sources: [Era history](07-SIGNAL-LOST-HISTORY.md), [Expanded public history](07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md). Approved era boundaries: 2031–2045, Dead Zone begins 2046. Uneven persistent failures and attempted recovery are established patterns; no single global catalyst or inevitable Core collapse. Phase labels, detailed incidents and regional examples remain provisional. Core publication firewall applies.
+
+### Six overlapping phases (proposed labels and default trajectory)
+
+| Phase | Years | Shape of the period |
+|---|---|---|
+| I. The Strain | 2031–2033 | Failures become frequent and then persistent. Institutions still function and still promise recovery. |
+| II. The Patchwork | 2033–2035 | Services survive in islands. Money weakens. Communities begin making their own arrangements. |
+| III. Competing Institutions | 2034–2037 | Utilities, councils, contractors, churches, cooperatives and private compounds compete to keep things running and to decide who gets what. |
+| IV. Legitimacy Contests | 2037–2039 | The argument shifts from "who can fix it" to "who has the right to govern". |
+| V. Routes and Reach | 2039–2042 | Roads, bridges, ports and passes become the arteries of power. Localised violence follows control of movement. |
+| VI. Successor Authorities | 2043–2045 | New arrangements harden into the councils, cooperatives, guilds, enclaves and regimes that Dead Zone inherits. |
+
+### Expanded chronology (source table)
+
+| Year | Heritage region | Calder / Aldane / Ridgeback (examples) | Wider world |
+|---|---|---|---|
+| **2031** | Settlement offers relief under the emergency argument; protected dependency begins | Intermittent outages and shortages | **Signal Lost begins.** Failures become frequent; institutions expect recovery |
+| 2032 | Help increasingly carries obligations | Fuel becomes Fenwick's key constraint | Payment systems unreliable; local scrip and barter appear; communications thin |
+| 2033 | South Granary Dispute (proposed) | First evacuations from Fenwick; Kestrel Bay cut off | Late-2033 turn: first unrestored winters in many regions |
+| 2034 | **Working date:** Elias Mercer dies | Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap (proposed) | Islands of service; competing institutions emerge |
+| 2035–2036 | Ring of affiliated properties; stewards and registries | ORG-01 crews and ORG-03 volunteers hold services together | Delivery-era commerce ends; Blackbox fragments surface publicly |
+| 2037 | First Steward Walkout (proposed) | Fenwick dual councils (proposed) | Legitimacy contests begin |
+| 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board (proposed) | Councils diverge into democracies and patronage networks |
+| 2039–2042 | County Road Conflicts (proposed) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
+| 2043–2045 | Settlement Compact (proposed); territorial regime | Example successor states settle | Successor authorities harden |
+| **2046** | Nathan (~61) and Rebecca (~57) rule most of the county | Dead Zone example states | **Dead Zone begins** |
+
+### Regional and institutional continuity
+
+National governments and international organizations continue to act with variable reach. Regional lenses: United States patchwork; European cross-border coordination; East and Southeast Asian maritime and industrial networks; South Asian water, agriculture and urban density; diverse African national and local responses; Latin American and Caribbean port, energy and agricultural networks; Oceanian maritime logistics. These are broad lenses, not dated local histories. Fenwick council merger, Port Aldane harbor board, Hollis Gap negotiations and 2045 example states remain conditional; compare approved 08A/08B formation records in Block 9. Briar Hollow has no fixed Signal Lost history. Heritage's 2034 death date for Elias and proposed incidents retain their source status; reconcile the Road Conflicts and Compact against the later approved Heritage/region records. Northreach split requires independent source review.
+
+### Evidence and public memory
+
+| Artefact | What it can reveal |
+|---|---|
+| Council minutes and emergency logs | Who decided what, when, and who objected. |
+| Ration and quartermaster ledgers | Who received food, how much, and who was excluded. Jonah Price's ledgers are the best-known example. |
+| Radio logs and recordings | Distant events, timings of failures, messages from people later lost. |
+| Ration agreements and the Settlement Compact | Terms that different parties remember differently. |
+| School exercise books and curricula | What children were taught, and how that changed. Mara Ellis's records document Heritage's changes. |
+| Elias Mercer's letters and sermons | His objections to the Settlement's direction, contradicting official histories. |
+| The original HERITAGE RANCH sign | Physical evidence that the institution once understood itself differently. Whereabouts disputed. |
+| Road permits and convoy tickets | Who could travel where, and under whose authority. |
+| Maintenance notebooks | How a grid, dam or water plant was kept running, and by whom. |
+| Personal diaries and oral testimony | Everyday life, and accounts that official records omit. |
+| Blackbox-era documents | Fragments of continuity planning found in sealed facilities. Treat with care; see GM Secret History. |
+
+Apprenticeship, mutual aid, education, faith and intergenerational knowledge are central to the era. No new mechanics: F02, F19–F24 and Transition Handbook govern. Players know only locally discoverable events up to their campaign date. Detailed non-US histories, Heritage county name/borders, third-generation Mercers and catalyst remain open. No fixed corporate collapse outcomes.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
