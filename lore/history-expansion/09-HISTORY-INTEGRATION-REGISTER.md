@@ -25,7 +25,7 @@ Full-length companions that supplement, and do not replace, the short chapters a
 - 07A Signal Lost history in depth (2031–2045)
 
 Decided 2026-11-26 (Jason): the Cindrix parent existed about fourteen years before Cindrix Market (1984) as a wholesale communications and electrical components supplier, adding trucking and warehousing, expanding through acquisitions and government contracts.
-Decided 2026-11-26 (Jason): Cindrix entered conflict contracting in Operation Earnest Will (1987–88), expanded in the Gulf War, and from 1991 is the Blackbox Initiative's principal private contractor (GM-only; see 05B). GM Secret History section 7 needs updating to match.
+Decided 2026-11-26 (Jason): Cindrix entered conflict contracting in Operation Earnest Will (1987–88), expanded in the Gulf War, and from 1991 is the Blackbox Initiative's principal private contractor (GM-only; see 05B). GM Secret History section 7 now reflects this decision.
 
 ## Approved continuity
 1962 Looking Glass origins; 1991 Blackbox Initiative activation; later Blackbox Protocol designation. Core baseline 2026, Signal Lost 2031–2045, Dead Zone 2046 onward. Elias Mercer acquires an existing 135-acre cattle ranch in 2008 **expressly to build a survivalist compound**, with cattle providing food self-reliance and revenue. Nathan and Rebecca succeed him and become the authoritarian rulers of the later Heritage Settlement. The original ranch parcel must never be confused with their later county-wide territory.
@@ -54,7 +54,7 @@ These chapters supply additional historical substance and links, but **do not** 
 ### Halden family and institutional leadership dossier — 2026-11-26
 
 - Added GM-only `05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`: multigenerational Halden roster; nonprofit/holding-company/legal separation; proposed equity and voting structure; Cindrix board; institute director succession; named 2026 Stewardship, Intervention, and Institutional Continuity leaders; investigations and player/GM firewall.
-- **Working proposals awaiting explicit canon confirmation:** Newly named relatives and institute officers, their dates, exact corporate ownership percentages, voting trust and board seats. These do not alter the approved founder biography or 1962/1984/1991 timeline.
+- **Status updated in Block 9C:** The governance model, ownership percentages, voting trust and board structure are adopted working canon under 05D/05J. Detailed biographies and dates remain provisional. These do not alter the approved founder biography or 1962/1984/1991 timeline.
 
 
 ### Halden governance and editorial reconciliation — 2026-11-26
