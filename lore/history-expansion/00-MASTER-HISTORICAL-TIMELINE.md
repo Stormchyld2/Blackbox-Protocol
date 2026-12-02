@@ -1,0 +1,142 @@
+# Master historical timeline
+
+**Status: Approved timeline framework; partial source integration, not yet comprehensive.**
+
+This chronological index supplements the detailed historical archive. Source records retain authority. GM-only material must be separately labeled before publication. No uncertain dates are silently reconciled.
+
+## Verified regional and settlement chronology
+
+| Year | Event | Source |
+|---|---|---|
+| 2008 | DZ-SET-006 — The Heritage Settlement — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2019 | DZ-SET-033 — Wrenford — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2035 | DZ-R11 — Nordic Shield — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2036 | DZ-R01 — Atlantic Compact — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2037 | DZ-R12 — Central European Belt — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2037 | DZ-SET-002 — Alder Crossing — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2038 | DZ-R03 — Pacific Marches — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2038 | DZ-SET-037 — Fjord Relay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2039 | DZ-R09 — Southern Cone — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2039 | DZ-SET-070 — Han Relay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2040 | DZ-R10 — Western Atlantic Europe — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2040 | DZ-SET-060 — Steppe Relay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2041 | DZ-R05 — Isthmus Corridor — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2041 | DZ-SET-015 — Aurora Landing — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2042 | DZ-R19 — Monsoon Heartland — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2043 | DZ-R04 — Boreal Reach — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2043 | DZ-R20 — Eastern Pacific Arc — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2044 | DZ-R02 — Heartland Territories — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2044 | DZ-R17 — Levant and Gulf Corridor — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2045 | DZ-R06 — Antillean Waters — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2045 | DZ-R13 — Eastern Mediterranean Marches — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2046 | DZ-R07 — Equatorial Basin — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2046 | DZ-R16 — Eastern and Southern African Reach — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2046 | DZ-SET-001 — Fenwick — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-003 — Port Aldane — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-008 — Prairie Junction — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-010 — Hollis Gap — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-019 — Canal Haven — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-023 — Orinoco Landing — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-030 — Pampa Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-036 — Polder Exchange — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-039 — Basalt Harbor — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-040 — Iron Weir — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-045 — Dnieper Haven — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-049 — Delta Granary — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-052 — Mangrove Quay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-055 — Cape Breakwater — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-059 — Gulf Anchorage — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-063 — Indus Weir — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-064 — Deccan Granary — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-068 — Jade Weir — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-071 — Mekong Granary — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-073 — Strait Anchorage — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-076 — Southern Grain Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-R14 — Saharan Rim — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2047 | DZ-SET-004 — Kestrel Bay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-007 — Red Fork — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-013 — Estuary Point — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-018 — Cayo Junction — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-020 — Cane Quay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-025 — Rio Claro Depot — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-027 — Piedra Alta — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-034 — Marais Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-041 — Vistula Granary — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-043 — Reed Crossing — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-047 — Atlas Cistern — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-051 — Volta Granary — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-054 — Lake Reed — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-057 — Salt Cistern — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-061 — Orchard Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-066 — Delta Reed — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-069 — Cedar Harbor — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-077 — Kauri Haven — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-R08 — Andean Spine — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2048 | DZ-R15 — Western Equatorial Africa — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2048 | DZ-SET-005 — Saint-Laurent Haven — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-014 — Tamarack Station — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-017 — Sierra Cistern — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-021 — Blue Anchorage — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-026 — Magdalena Crossing — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-031 — Austral Quay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-035 — Ribeira Haven — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-044 — Stone Quay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-050 — Sahel Wells — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-056 — Cedar Terrace — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-065 — Terai Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-075 — Red Earth Wells — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-R18 — Inner Asian Steppe — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2049 | DZ-SET-011 — Rainward — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-016 — Copper Inlet — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-024 — Guiana Landing — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-029 — Altiplano Forge — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-038 — Birch Weir — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-053 — Rift Cistern — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-067 — Cinnamon Quay — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-072 — Teak Crossing — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-078 — Reef Anchorage — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-009 — Cedar Weir — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-022 — Windward Cistern — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-028 — Quebrada Wells — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-042 — Alpine Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-046 — Apennine Wells — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-058 — Zagros Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-074 — Island Cistern — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-R21 — Southern Ocean Reach — formation or founding | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2051 | DZ-SET-012 — Juniper Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-SET-032 — Willow Ferry — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-SET-048 — Salt Gate — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-SET-062 — Pamir Cistern — formation or founding | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+
+## Era source records
+
+### 08-DEAD-ZONE-HISTORY.md
+
+[Detailed source](08-DEAD-ZONE-HISTORY.md)
+
+# Dead Zone historical development, 2046 onward
+**Status:** Baseline historical expansion. Dead Zone starts in 2046; exact global conditions and regional state must be reconciled with the era source documents. Outcomes vary by campaign.
+## 2046: a world of successors
+**The County Road Conflicts (2039–2042):** Remembered as the turning point from negotiated protection to enforced territorial rule.
+**The Settlement Compact (2043–2045):** A contested agreement imposing service and loyalty obligations on dependent communities.
+**The Founder's Memory Dispute (2046 onward, proposed):** Elders and younger administrators disagree over whether Elias intended a voluntary community or a permanent governing order. Documents, sermons, and the missing wooden sign become political artifacts.
+**The Border Harvest Disputes (post-2046, proposed):** Independent farms and Settlement administrators contest crop deliveries, seed access, and passage rights. Outcomes remain campaign-dependent.
+
+### 07-SIGNAL-LOST-HISTORY.md
+
+[Detailed source](07-SIGNAL-LOST-HISTORY.md)
+
+# Signal Lost historical development, 2031–2045
+## 2031–2033: strain becomes persistent
+**Heritage Settlement:** Nathan and Rebecca Mercer have assumed practical control after the succession begun in 2028 and the 2029 renaming. Their compound, founded on the original 135-acre cattle ranch, has useful food, livestock, maintenance, and storage capacity. They offer assistance but increasingly demand membership obligations and compliance. The proposed South Granary Dispute of 2033 exposes tensions between relief and control.
+## 2034–2036: competing institutions
+A working date of **2034** marks Elias Mercer's death. Official Settlement memorials emphasize his vision of discipline while dissenting elders remember his insistence on voluntary membership. In wider society, municipalities, utilities, hospitals, private contractors, and local volunteers compete to keep services operating. The first successful community responses are not necessarily the most heavily armed; maintenance skills and trusted distribution matter.
+## 2037–2039: legitimacy contests
+Communities argue over who may levy service obligations, adjudicate disputes, protect roads, and control shared stores. Some emergency councils become democratic local governments; others harden into patronage networks. The proposed **First Steward Walkout (2037)** creates a network of former Settlement administrators who favor independent local governance.
+## 2039–2042: routes and regional influence
+## 2043–2045: successor authorities
+
+
+## Outstanding integration
+
+Global events, notable people, conflicts, locations, corporate histories (including GM-only records), everyday life, in-depth Signal Lost history, and history integration register require source-by-source extraction. This index is not a completed continuity audit. Regional recognition differs from faction founding; the 2051 atlas is retrospective for earlier campaigns.
