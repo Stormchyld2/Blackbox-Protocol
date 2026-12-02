@@ -240,7 +240,7 @@ Sources: [Corporate history](05-CORPORATE-HISTORY.md), [Expanded history](05A-CO
 
 | Company | Founded / origin | Founder(s) | Headquarters | 2026 executive leadership | Governance |
 |---|---|---|---|---|---|
-| **Veydran Group** | **1974**; research venture | **Dr. Evelyn Veydran**, biochemist; **Dr. Martin Kessler**, biomedical engineer | **Cambridge, Massachusetts** | **Dr. Celia Veydran**, CEO; **Dr. Priya Menon**, chief scientific officer | Private, investor-backed parent; **9-director board**, chaired by **Dr. Celia Veydran**; independent clinical ethics and audit committees |
+| **Veydran Group** | **1974**; research venture | **Dr. Evelyn Veydran**, biochemist; **Dr. Martin Havelock**, biomedical engineer | **Cambridge, Massachusetts** | **Dr. Celia Veydran**, CEO; **Dr. Priya Menon**, chief scientific officer | Private, investor-backed parent; **9-director board**, chaired by **Dr. Celia Veydran**; independent clinical ethics and audit committees |
 | **Vantrell Group** | **1981**; investment partnership | **Nathaniel Vantrell**, institutional investor; **Elaine Rourke**, commercial finance specialist  | **New York, New York** | **Julian Vantrell**, grandson of founder Nathaniel Vantrell and CEO; **Marissa Chen**, CFO | Public holding company (ownership model established here); **11-director board**, chaired by independent **Eleanor Sloane** ; risk, audit and investment committees |
 | **Ridgeline Outfitters** | **1978 established**; two-guide outdoor shop | **Jack Hensley** and **Susan Whitcomb**  | **Boise, Idaho** | **Nora Hensley**, president and CEO | Privately held by founding families and management; **5-member advisory board**, chaired by **Susan Whitcomb**; not a public-company board |
 | **Sentinel Supply Co.** | **2004 established**; responder supply firm | **Daniel Reeves**, former emergency-services logistics supervisor; **Teresa Cole**, civilian field contractor | **Colorado Springs, Colorado** | **Teresa Cole**, CEO; **Michael Grant**, operations director | Privately held with outside minority investors; **5-director board**, chaired by **Daniel Reeves**; procurement and contract-compliance oversight |
@@ -248,7 +248,7 @@ Sources: [Corporate history](05-CORPORATE-HISTORY.md), [Expanded history](05A-CO
 | **Harvest & Homestead** | **1983 established**; mail-order seeds | **Arthur Fenwick** and **Martha Fenwick**, agricultural suppliers | **Des Moines, Iowa** | **Laura Fenwick**, president and CEO | Family-controlled private corporation; **5-director board**, chaired by **Martha Fenwick**, with two outside directors |
 | **CircuitPoint** | **1992 established**; computer-components retailer | **Victor Lin**, electronics technician; **Amelia Ross**, small-business systems consultant | **Austin, Texas** | **Sophie Lin**, CEO; **David Ross**, chief merchandising officer | Publicly traded; **9-director board**, chaired by independent **Grace Whitaker**; audit, technology-risk and compensation committees |
 
-Continuity flag: Dr. Martin Kessler, Veydran co-founder, shares a name with the former continuity administrator in 02A; identity or distinction requires explicit reconciliation. No merger of biographies is inferred. Cindrix leadership, facilities and restricted institutional chronology remain for subsequent sub-blocks.
+Resolved in 9B: Veydran co-founder Dr. Martin Havelock is distinct from former continuity administrator Martin Kessler.
 
 ## Corporate history — Halden family and Cindrix leadership (Block 6B)
 
@@ -274,7 +274,7 @@ Continuity flag: Dr. Martin Kessler, Veydran co-founder, shares a name with the 
 | 2012 | Rebecca Ivers joins Holdings board | Proposed |
 | 2016 | Marcus Bell joins Holdings board | Proposed |
 | 2017 | Miriam Calder succeeds Ward | Officeholder adopted; tenure proposed |
-| 2018 | Adrian Mercer appointed Cindrix CEO | Officeholder adopted; appointment date proposed |
+| 2018 | Adrian Renshaw appointed Cindrix CEO | Officeholder adopted; appointment date proposed |
 | 2020 | Elena Ortiz joins Holdings board | Proposed |
 | 2026 | Institute remains active; separate Holdings, Cindrix and institute governance | Adopted working canon |
 
@@ -290,16 +290,16 @@ Continuity flag: Dr. Martin Kessler, Veydran co-founder, shares a name with the 
 - Samuel Voss: 1939–2010 (proposed)
 - Helena Ward: born 1958 (proposed)
 - Miriam Calder: born 1971 (proposed)
-- Adrian Mercer: born 1969 (proposed)
+- Adrian Renshaw: born 1969 (proposed)
 
 ### Adopted 2026 governance snapshot
 
 - Halden Holdings LLC: seven directors, Thomas and Margaret co-chair; Claire family director. Independent directors Rebecca Ivers, Marcus Bell, Elena Ortiz and Graham Keene (individual details provisional).
-- Cindrix: distinct nine-member board, Thomas chair, Adrian Mercer CEO; Claire family-aligned director. Three family-aligned, four independent, one executive and one investor nominee.
+- Cindrix: distinct nine-member board, Thomas chair, Adrian Renshaw CEO; Claire family-aligned director. Three family-aligned, four independent, one executive and one investor nominee.
 - Halden Institute: separate nonprofit; Margaret trustee chair, Dr. Miriam Calder executive director.
 - Cindrix economic ownership: 38% family, 12% employee/executive plans, 35% institutional/private investors, 15% other minority investors. Family ordinary voting power approximately 56%.
 - No automatic inheritance of office, no nonprofit ownership by Cindrix, no government authority by virtue of corporate title. Exact legal dates and detailed procedures remain provisional.
-- Adrian Mercer is unrelated to the Heritage family; Helena Ward has no established relation to Elias Ward. No future-era corporate fate is fixed.
+- Adrian Renshaw is unrelated to the Heritage family; Helena Ward has no established relation to Elias Ward. No future-era corporate fate is fixed.
 
 Classified research relationships and incidents remain in their GM sources and will be indexed separately in Block 6C.
 
@@ -351,8 +351,8 @@ Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 201
 
 ### Continuity flags
 
-- Adrian Mercer: deceased continuity planner in Core GM history versus serving Cindrix CEO in 05D. Do not conflate; resolve name collision before publication.
-- Martin Kessler: former senior official versus Veydran co-founder; identity unresolved (6A).
+- Resolved in 9B: deceased continuity planner Adrian Mercer retains his name; serving Cindrix CEO is Adrian Renshaw.
+- Resolved in 9B: former senior official Martin Kessler retains his name; Veydran co-founder is Dr. Martin Havelock.
 - 05B requests incorporation of principal-contractor status into Core GM history; current section 7 already contains it. No additional amendment required for that point.
 - Master timeline contains restricted material: treat the entire compilation as GM/editorial reference, not a player handout. Public exports require separate filtering.
 
@@ -421,7 +421,7 @@ Cindrix remains ORG-04; the eight companion records have no new ORG identifiers 
 - CCA-04: Headquarters and individual site dossiers remain open (see 6D).
 - CCA-05: F23 local ledgers and identifier review deferred.
 
-The source audit closes the corporate narrative milestone for its current phase, not the repository-wide audit. All eleven 05-series sources are now represented in Blocks 6A–6E. The identity collisions flagged in 6A and 6C remain open for Block 9. Northreach and other separately maintained faction histories require cross-reference review in the final audit.
+The source audit closes the corporate narrative milestone for its current phase, not the repository-wide audit. All eleven 05-series sources are now represented in Blocks 6A–6E. The identity collisions flagged in 6A and 6C were resolved in 9B. Northreach and other separately maintained faction histories require cross-reference review in the final audit.
 
 ## Everyday life and cultural history (Block 7)
 
@@ -692,3 +692,7 @@ All 27 companion files in this directory are now referenced, including the [hist
 Source authority: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, regions and settlements register, and Core canon decisions take precedence within their respective scopes. Later explicit approved decisions supersede older proposal wording. The editorial register contains superseded governance and principal-contractor caveats; the current 05D/05J decision and GM manuscript control. The duplicated Part VIII heading in the Core public manuscript requires cross-reference review before renumbering.
 
 Remaining audit: character identities and lifespans (9B), corporate/faction continuity (9C), regional reconciliation (9D), unified ordering and final verification (9E). No unresolved story decision is promoted to canon by this audit.
+
+## Character continuity audit (Block 9B)
+
+Editorial naming corrections authorized by the discrepancy-resolution instruction: Cindrix CEO Adrian Renshaw (formerly Adrian Mercer) and Veydran co-founder Dr. Martin Havelock (formerly Dr. Martin Kessler). Earlier GM historical figures retain their original names. Corporate roles and dates unchanged. Heritage source confirms Elias born 1964, Nathan 1985, Rebecca 1989; Elias's death in 2034 remains proposed, age 69–70. Repository search returned no results even for known names, so repository-wide reference coverage is not yet verified; known affected dossiers and organization register were corrected.
