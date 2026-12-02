@@ -1,0 +1,42 @@
+name: H02 character continuity scan
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/h02-character-continuity-scan.yml"
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan tracked text and source files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import subprocess, pathlib, re, json
+          paths = subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
+          ext = re.compile(r'\.(md|json|txt|csv|ya?ml|mjs|js|ts|html|xml)$',re.I)
+          names = re.compile(r'Adrian\s+(?:Mercer|Renshaw)|Martin\s+(?:Kessler|Havelock)|(?:Thomas|Daniel|Michael)\s+Bellerose|(?:Edward|Richard(?:\s+Edward)?)\s+Ashcombe|(?:Michael|Paul(?:\s+Étienne)?|Sébastien)\s+Desjardins|(?:Richard|Thomas(?:\s+Robert)?|Grace|Andrew)\s+Whitaker',re.I)
+          scanned=[]; matches=[]; errors=[]
+          for p in paths:
+              if not ext.search(p) or p=='.github/workflows/h02-character-continuity-scan.yml': continue
+              try:
+                  data=pathlib.Path(p).read_text(encoding='utf-8')
+                  scanned.append(p)
+                  for i,line in enumerate(data.splitlines(),1):
+                      if names.search(line): matches.append(dict(path=p,line=i,text=line))
+              except Exception as e: errors.append(dict(path=p,error=str(e)))
+          result=dict(commit=subprocess.check_output(['git','rev-parse','HEAD']).decode().strip(),scanned_count=len(scanned),scanned=scanned,matches=matches,errors=errors)
+          pathlib.Path('audit-output').mkdir(exist_ok=True)
+          pathlib.Path('audit-output/h02.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print('Scanned:',len(scanned),'Matching lines:',len(matches),'Errors:',len(errors))
+          for m in matches: print(m['path'],m['line'],m['text'])
+          if errors: raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: h02-character-continuity
+          path: audit-output/h02.json
