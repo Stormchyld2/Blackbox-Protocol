@@ -55,6 +55,45 @@ Sources: [Global events](01-GLOBAL-EVENTS.md) and [In-depth public history](01A-
 - 2021: uneven recovery and institutional dependence.
 - 2024–2025: Heritage preparedness forum and former-member reporting (specific placement proposed in draft).
 
+## Notable historical people — public biographical chronology
+
+Sources: [Public register](02-NOTABLE-PEOPLE.md), [Expanded draft](02A-NOTABLE-PEOPLE-IN-DEPTH.md). Expanded draft details are not promoted to canon. Real historical figures retain their real roles; see the source register for their biographies. No fictional death dates are supplied by these entries.
+
+| Date | Event | Status |
+|---|---|---|
+| 1948 | Martin Kessler born | Proposed |
+| 1958 | Miriam Cole born | Proposed |
+| 1960 | Daniel Rusk born | Proposed |
+| 1964 | Elias Mercer born | Established |
+| 1966 | Amara Bell born | Proposed |
+| 1969 | Leena Okafor born | Proposed |
+| 1971 | Elias Ward born | Proposed |
+| 1973 | Yuki Tanabe born | Proposed |
+| 1975 | Adewale Bako born | Proposed |
+| 1977 | Caleb Voss born | Proposed |
+| 1979 | Nadia Serrano born | Proposed |
+| 1984 | Rina Mercado born | Proposed |
+| 1985 | Nathan Mercer born | Established |
+| 1989 | Rebecca Mercer born | Established |
+| 1990s | Kessler rises to senior continuity posts; Okafor enters procurement oversight | Expanded draft |
+| 1998 onward | Rusk advocates for Port Meridian workers; Ward covers later dispute | Expanded draft |
+| 2005–2023 | Bell studies emergency supply chains | Expanded draft |
+| 2008 | Elias Mercer purchases 135-acre cattle ranch and establishes Heritage Ranch | Established |
+| 2009 | Okafor model retention schedule | Proposed |
+| 2011–2012 | Tanabe trains volunteer radio teams and participates in Cascadia follow-ups | Expanded draft |
+| 2012–2025 | Kessler public forum transcripts | Expanded draft |
+| 2013 onward | Mercado covers Haiyan reconstruction | Expanded draft |
+| 2016 | Serrano disclosures and Ward reporting on Harrowgate | Established |
+| 2016–2017 | Serrano hearing testimony | Expanded draft |
+| 2020–2021 | Bell pandemic advisory work; Cole relief records | Expanded draft |
+| 2021 | Serrano audit-practice guide | Proposed |
+| 2022 | Mercado reports on Strait Lantern aftermath | Expanded draft |
+| 2023 | Bako participates in sovereignty debates | Expanded draft |
+| 2024 | Rusk testifies at Greybridge; Mercer family preparedness forum | Expanded draft |
+| 2026 | Elias remains founder; Nathan organizes security; Rebecca administers teaching and membership | Established |
+
+Undated career records remain in the source biographies, including Sofia Valdez's emergency-management work, Cole's relief activities and Voss's agricultural cooperative. Do not infer exact dates from narrative order.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
@@ -190,4 +229,4 @@ Communities argue over who may levy service obligations, adjudicate disputes, pr
 
 ## Outstanding integration
 
-Core manuscript reconciliation, notable people, conflicts, locations, corporate histories (including GM-only records), everyday life, in-depth Signal Lost history, and history integration register require source-by-source extraction. This index is not a completed continuity audit. Regional recognition differs from faction founding; the 2051 atlas is retrospective for earlier campaigns.
+Core manuscript reconciliation, conflicts, locations, corporate histories (including GM-only records), everyday life, in-depth Signal Lost history, and history integration register require source-by-source extraction. This index is not a completed continuity audit. Regional recognition differs from faction founding; the 2051 atlas is retrospective for earlier campaigns.
