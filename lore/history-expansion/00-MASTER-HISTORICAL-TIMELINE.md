@@ -101,6 +101,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2002 | Family voting trust formed — Proposed date | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2002–03 | Security-contracting boom; Iraq War begins 2003 — Inconsistent contractor-access standards; Cindrix contractors in Iraq | Global historical events and Core foundations (1962–2026) |
 | 2003– | Cindrix contractors deployed in Iraq | Corporate and institutional history — public chronology (Block 6A) |
+| 2003–2005 | Northreach incorporated in Ottawa late 2003; original four founders establish company | Northreach and Axiom historical chronology — GM/editorial |
 | 2004 | Indian Ocean tsunami — Meridian Accords | Global historical events and Core foundations (1962–2026) |
 | 2004 | Sentinel Supply Co. founded | Corporate and institutional history — public chronology (Block 6A) |
 | 2004 | Helena Ward succeeds Voss — Proposed tenure | Corporate history — Halden family and Cindrix leadership (Block 6B) |
@@ -114,6 +115,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2005–2006 | Formal Blackbox Protocol procedures | Established GM foundations |
 | 2005–2023 | Bell studies emergency supply chains — Expanded draft | Notable historical people — public biographical chronology |
 | 2006 | Internal review identifies Port Meridian secrecy-first failure | Established GM foundations |
+| 2006–2010 | Northreach international expansion | Northreach and Axiom historical chronology — GM/editorial |
 | 2007–09 | Global financial crisis — Consolidation; Vantrell Group expands | Global historical events and Core foundations (1962–2026) |
 | 2007–09 | Financial crisis; consolidation; Vantrell expands | Corporate and institutional history — public chronology (Block 6A) |
 | 2007–15 | Cindrix expands into cloud, logistics, business services | Corporate and institutional history — public chronology (Block 6A) |
@@ -124,16 +126,20 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2008 | Heritage Ranch — 135-acre cattle ranch acquired for compound — Established | Historical locations — dated site development |
 | 2008 | Financial crisis shapes careers and household security; Heritage Ranch established (see authoritative Heritage chronology). | Everyday life and cultural history (Block 7) |
 | 2008 | DZ-SET-006 — The Heritage Settlement — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2008 | Northreach acquires Herefordshire property | Northreach and Axiom historical chronology — GM/editorial |
 | 2009 | Okafor model retention schedule — Proposed | Notable historical people — public biographical chronology |
 | 2009 | Graham Keene joins Holdings board — Proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2009–10 | Cyber incidents — Accountability wave | Global historical events and Core foundations (1962–2026) |
 | 2009–10 | Accountability Wave — Reforms in place | Conflicts and incidents — chronological register |
 | 2009–10 | Accountability wave | Corporate and institutional history — public chronology (Block 6A) |
+| 2009 | Northreach UK satellite opens; Ashcombe regional director | Northreach and Axiom historical chronology — GM/editorial |
 | 2010s | Hollis Gap — Nine-day winter pass closure — Proposed | Historical locations — dated site development |
 | 2010s | Smartphones, social platforms, cloud services and advertising expand; 2016 Harrowgate intensifies privacy debate. | Everyday life and cultural history (Block 7) |
 | Late 2010s | Calder County — Spring flood tests alert system — Proposed | Historical locations — dated site development |
 | 2011 | Arab Spring; Fukushima — — | Global historical events and Core foundations (1962–2026) |
 | 2011–2012 | Tanabe trains volunteer radio teams and participates in Cascadia follow-ups — Expanded draft | Notable historical people — public biographical chronology |
+| 2011 | Northreach formalizes commercial partnership with Cindrix; no equity or control | Northreach and Axiom historical chronology — GM/editorial |
+| 2011–2015 | Northreach international growth | Northreach and Axiom historical chronology — GM/editorial |
 | 2012 | — — Cascadia Continuity Review | Global historical events and Core foundations (1962–2026) |
 | 2012 | Cascadia Continuity Review — Lessons adopted; records dispute open | Conflicts and incidents — chronological register |
 | 2012 | Cascadia — Continuity Review — Established | Historical locations — dated site development |
@@ -156,14 +162,18 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2016–2017 | Serrano hearing testimony — Expanded draft | Notable historical people — public biographical chronology |
 | 2016–2018 | Washington, D.C. / Harrowgate designation — Hearings and prosecutions — Fictional; venue details draft | Historical locations — dated site development |
 | 2016–2019 | Heritage Ranch — Road and boundary dispute — Expanded draft | Historical locations — dated site development |
+| 2016 | Fiona Ketteridge joins Northreach board | Northreach and Axiom historical chronology — GM/editorial |
+| 2016–2020 | Northreach corporate maturation | Northreach and Axiom historical chronology — GM/editorial |
 | 2017 | — — Fragmentation Audit | Global historical events and Core foundations (1962–2026) |
 | 2017 | Fragmentation Audit — Residual risks disputed | Conflicts and incidents — chronological register |
 | 2017 | Fragmentation Audit raises acquisition-custody questions | Corporate and institutional history — public chronology (Block 6A) |
 | 2017 | Miriam Calder succeeds Ward — Officeholder adopted; tenure proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2017 | Fragmentation Audit establishes that no single body can reliably inventory all surviving descendants | Established GM foundations |
 | 2017 | Fragmentation Audit — Several of the systems no one can trace passed through Cindrix acquisitions. The legacy component in GM Secret History section 7 is one of them. | Proposed Cindrix relationship chronology (source table) |
+| 2017 | Hugh Wetherby joins Northreach board | Northreach and Axiom historical chronology — GM/editorial |
 | 2018 | Adrian Renshaw appointed Cindrix CEO — Officeholder adopted; appointment date proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2018–19 | Legitimacy Debate — Ongoing politics | Conflicts and incidents — chronological register |
+| 2018 | Isabelle Renée Caron joins Northreach board; Grace Whitaker joins CircuitPoint board | Northreach and Axiom historical chronology — GM/editorial |
 | 2019 | DZ-SET-033 — Wrenford — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2020 | COVID-19 pandemic — Mixed performance of continuity systems | Global historical events and Core foundations (1962–2026) |
 | 2020 | Pandemic tests corporate continuity | Corporate and institutional history — public chronology (Block 6A) |
@@ -175,10 +185,13 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2020–22 | Heritage pandemic recruitment debate — Unresolved | Conflicts and incidents — chronological register |
 | Early 2020s | Kestrel Bay — Storm damages pier — Proposed | Historical locations — dated site development |
 | 2021 | Serrano audit-practice guide — Proposed | Notable historical people — public biographical chronology |
+| 2021 | Belize permanent regional headquarters opens; Thomas Whitaker regional director | Northreach and Axiom historical chronology — GM/editorial |
+| 2021–2026 | Northreach established global operations; founders retain control through Core | Northreach and Axiom historical chronology — GM/editorial |
 | 2022 | Russian invasion of Ukraine — Strait Lantern Disruption | Global historical events and Core foundations (1962–2026) |
 | 2022 | Mercado reports on Strait Lantern aftermath — Expanded draft | Notable historical people — public biographical chronology |
 | 2022 | Strait Lantern Disruption — Cause unknown | Conflicts and incidents — chronological register |
 | 2022 | Manila — Strait Lantern public debate — Fictional | Historical locations — dated site development |
+| 2022 | Grace Whitaker elected independent CircuitPoint chair | Northreach and Axiom historical chronology — GM/editorial |
 | 2023 | — — Sovereignty reviews | Global historical events and Core foundations (1962–2026) |
 | 2023 | Bako participates in sovereignty debates — Expanded draft | Notable historical people — public biographical chronology |
 | 2023 | Sovereignty Reviews — Ongoing by country | Conflicts and incidents — chronological register |
@@ -208,6 +221,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2031 | Settlement offers relief under the emergency argument; protected dependency begins — Intermittent outages and shortages — **Signal Lost begins.** Failures become frequent; institutions expect recovery | Expanded chronology (source table) |
 | 2031–2033 | I. The Strain — Failures become frequent and then persistent. Institutions still function and still promise recovery. | Six overlapping phases (proposed labels and default trajectory) |
 | 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. | Everyday life and cultural history (Block 7) |
+| 2031–2045 | Conditional Signal Lost split: Andrew Whitaker establishes Axiom International; Michael Bellerose and Sébastien Desjardins remain Northreach; exact date open | Northreach and Axiom historical chronology — GM/editorial |
 | 2032 | Help increasingly carries obligations — Fuel becomes Fenwick's key constraint — Payment systems unreliable; local scrip and barter appear; communications thin | Expanded chronology (source table) |
 | 2033 | South Granary Dispute (proposed) — First evacuations from Fenwick; Kestrel Bay cut off — Late-2033 turn: first unrestored winters in many regions | Expanded chronology (source table) |
 | 2033–2035 | II. The Patchwork — Services survive in islands. Money weakens. Communities begin making their own arrangements. | Six overlapping phases (proposed labels and default trajectory) |
@@ -265,6 +279,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2046 | DZ-SET-073 — Strait Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2046 | DZ-SET-076 — Southern Grain Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2046 onward | Dead Zone: knowledge persists through apprenticeships, recipes, oral histories, schoolbooks and records; regional outcomes vary. | Everyday life and cultural history (Block 7) |
+| 2046 onward | Conditional Dead Zone scenario: Northreach and Axiom survive separately; restructuring details open | Northreach and Axiom historical chronology — GM/editorial |
 | 2047 | DZ-R14 — Saharan Rim — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
 | 2047 | DZ-SET-004 — Kestrel Bay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2047 | DZ-SET-007 — Red Fork — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
@@ -320,6 +335,28 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2051 | DZ-SET-032 — Willow Ferry — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2051 | DZ-SET-048 — Salt Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2051 | DZ-SET-062 — Pamir Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+
+## Northreach and Axiom historical chronology — GM/editorial
+
+Recovered from the approved Northreach section of [05E](05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md) on expanding-history and restored to main. Core chronology approved November 28, 2026; later-era split conditional, not compulsory.
+
+| Date | Development |
+|---|---|
+| 2003–2005 | Northreach incorporated in Ottawa late 2003; original four founders establish company |
+| 2006–2010 | Northreach international expansion |
+| 2008 | Northreach acquires Herefordshire property |
+| 2009 | Northreach UK satellite opens; Ashcombe regional director |
+| 2011 | Northreach formalizes commercial partnership with Cindrix; no equity or control |
+| 2011–2015 | Northreach international growth |
+| 2016 | Fiona Ketteridge joins Northreach board |
+| 2017 | Hugh Wetherby joins Northreach board |
+| 2018 | Isabelle Renée Caron joins Northreach board; Grace Whitaker joins CircuitPoint board |
+| 2016–2020 | Northreach corporate maturation |
+| 2021 | Belize permanent regional headquarters opens; Thomas Whitaker regional director |
+| 2022 | Grace Whitaker elected independent CircuitPoint chair |
+| 2021–2026 | Northreach established global operations; founders retain control through Core |
+| 2031–2045 | Conditional Signal Lost split: Andrew Whitaker establishes Axiom International; Michael Bellerose and Sébastien Desjardins remain Northreach; exact date open |
+| 2046 onward | Conditional Dead Zone scenario: Northreach and Axiom survive separately; restructuring details open |
 
 ## Global historical events and Core foundations (1962–2026)
 
@@ -1018,7 +1055,7 @@ Editorial naming corrections authorized by the discrepancy-resolution instructio
 
 Verified against 05E, 05I, 05J, corporate guide, organization register and Core history reconciliation: Cindrix parent 1984; Market 1998; ORG-01 separate from ORG-04; Halden governance adopted working canon (38% economic equity, approximately 56% voting power); separate boards and nonprofit; independent major corporations; CircuitPoint founded 1992 by Victor Lin and Amelia Ross, 2026 CEO Sophie Lin and independent chair Grace Whitaker. No new ownership or successor outcomes inferred. Corrected superseded approval wording in 05J and 09. Headquarters and site ledgers intentionally open.
 
-Northreach/Axiom: no named dossier located in main or expanding-history tree; inspected Core histories and organization register do not establish their chronology. Do not invent split date or Richard/Grace Whitaker relationship. Recover approved source before integrating; this portion of 9C remains open. Earlier historical character names retained in Core manuscripts; corporate rename reference scan remains open.
+Northreach/Axiom: approved dossier recovered from expanding-history 05E, restored to main and integrated in H01. Corporate rename reference scan remains open.
 
 ## Regional and settlement audit (Block 9D)
 
@@ -1026,4 +1063,4 @@ Direct source comparison confirms all 21 regional and 78 settlement identifiers,
 
 ## Final verification and exceptions (Block 9E)
 
-Unified index contains 310 dated table references, sorted by starting year. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: Northreach/Axiom source recovery; repository-wide corporate rename scan; Cape Breakwater authority; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
+Unified index contains 325 dated table references, sorted by starting year. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; Cape Breakwater authority; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
