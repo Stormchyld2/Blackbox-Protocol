@@ -194,7 +194,7 @@ Commerce shifted toward local markets, farms, waterways and ports. Merchant and 
 
 **Government:** Competing cooperative and port administrations.
 
-Great Lakes farming, fishing and municipal communities formed the Mutual Council through food, water and trade cooperation. Southern maritime and industrial communities organized around ports and repair facilities, forming the Cape Port Authority. Neither governs the whole region; successor governments and independent authorities remain.
+Great Lakes farming, fishing and municipal communities formed the Mutual Council through food, water and trade cooperation. Southern maritime and industrial communities organized around ports and repair facilities, forming the Cape Port Authority. Cape Breakwater (DZ-SET-055) is a local municipal council affiliated with the Cape Port Authority, trading independently with the Great Lakes Mutual Council. Neither authority governs the whole region; successor governments and independent authorities remain.
 
 ## DZ-R17 — Levant and Gulf Corridor
 
