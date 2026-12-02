@@ -685,6 +685,10 @@ The [integration register](09-HISTORY-INTEGRATION-REGISTER.md) establishes sourc
 
 Verified master counts: 36 global summary entries; 21 regional recognition rows; 78 settlement formation rows. No dates changed. The 2051 atlas is retrospective for earlier campaigns.
 
-## Outstanding integration
+## Source coverage audit (Block 9A)
 
-Blocks 9B–9E: identity and family continuity, corporate and faction chronology, regional and settlement source comparison, unified ordering and final canon/firewall verification. Separate authoritative companion sources remain to be reconciled.
+All 27 companion files in this directory are now referenced, including the [history integration and editorial register](09-HISTORY-INTEGRATION-REGISTER.md). Repository readback confirms the 36-row global chronology, all eight integration blocks and 99 unique formation identifiers (21 regions and 78 settlements). Coverage means indexed, not exhaustive transcription or canon approval.
+
+Source authority: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, regions and settlements register, and Core canon decisions take precedence within their respective scopes. Later explicit approved decisions supersede older proposal wording. The editorial register contains superseded governance and principal-contractor caveats; the current 05D/05J decision and GM manuscript control. The duplicated Part VIII heading in the Core public manuscript requires cross-reference review before renumbering.
+
+Remaining audit: character identities and lifespans (9B), corporate/faction continuity (9C), regional reconciliation (9D), unified ordering and final verification (9E). No unresolved story decision is promoted to canon by this audit.
