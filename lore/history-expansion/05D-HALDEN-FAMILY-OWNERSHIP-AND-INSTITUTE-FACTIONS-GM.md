@@ -62,7 +62,7 @@ The percentages below describe **economic ownership of the Cindrix parent**, not
 
 **Control mechanism (adopted working canon):** Cindrix has two classes of voting shares under a disclosed charter. The Halden block carries enhanced voting rights for specified director elections, giving it approximately **56% of ordinary voting power** while holding 38% of economic equity. This does **not** permit lawful disregard of minority shareholders, regulators, lenders, courts or independent directors. Fundamental transactions and related-party deals face additional approval requirements. The structure may attract public criticism and is not invulnerable to dilution, litigation or regulatory reform.
 
-**Cindrix board governance (adopted working canon):** A nine-member Cindrix board includes **three Halden-aligned directors**, **four independent directors**, **one executive director**, and **one investor-nominated director**. Thomas chairs the board in 2026; he does not personally manage every division. Claire occupies one of the family-aligned seats but often votes independently. The current chief executive is a nonfamily professional, **Adrian Mercer (born 1969; proposed)**, appointed in 2018. His surname does **not** establish any relationship to the separate Heritage Ranch Mercer family; rename him if confusion arises. He prizes operational stability and opposes the institute using Cindrix staff without contracts and approvals.
+**Cindrix board governance (adopted working canon):** A nine-member Cindrix board includes **three Halden-aligned directors**, **four independent directors**, **one executive director**, and **one investor-nominated director**. Thomas chairs the board in 2026; he does not personally manage every division. Claire occupies one of the family-aligned seats but often votes independently. The current chief executive is a nonfamily professional, **Adrian Renshaw (born 1969; proposed)**, appointed in 2018. He is unrelated to the Heritage Ranch Mercer family and distinct from the deceased continuity planner Adrian Mercer. He prizes operational stability and opposes the institute using Cindrix staff without contracts and approvals.
 
 **Related-party boundary:** Institute research agreements with Cindrix require written scope, pricing, conflict disclosure and independent review. A classified contract may lawfully restrict publication without excusing unauthorized self-dealing. Historically, some Halden-connected individuals bypassed those safeguards; whether any particular transaction is unlawful must be established through evidence, not assumed from shared names.
 
@@ -134,7 +134,7 @@ This structure gives player characters choices beyond choosing a good or bad sid
 
 **GM-only:** Specific Halden contributions to classified Looking Glass research; Cindrix's principal-contractor status within the 1991 Blackbox Initiative; nonpublic trustee disputes, alleged improper contract steering, restricted archives, and the institute's internal handling of classified legacy systems.
 
-**Never infer:** The institute controls every government; all Halden descendants are implicated; Cindrix employees share classified knowledge; the family caused real wars or disasters; the institute owns Looking Glass; Continuity Zero is a global override; the fictional Cindrix CEO Adrian Mercer is related to Heritage Ranch's Elias Mercer.
+**Never infer:** The institute controls every government; all Halden descendants are implicated; Cindrix employees share classified knowledge; the family caused real wars or disasters; the institute owns Looking Glass; Continuity Zero is a global override; the fictional Cindrix CEO Adrian Renshaw is related to Heritage Ranch's Elias Mercer.
 
 ## VII. Reconciliation and decisions register
 
@@ -145,7 +145,7 @@ This structure gives player characters choices beyond choosing a good or bad sid
 | Einar and Ingrid Halden, Eleanor, Thomas, Margaret, Claire and Daniel | **New working proposal** | Family roster |
 | Family birth/death dates and professional histories | **New working proposal** | Chronology checked against 1960, 1984, 1991, 2001 and 2026 |
 | Halden Holdings LLC, family voting trust, 38% equity and 56% voting power | **New working proposal** | Legal/corporate canon decision; do not present as previously approved |
-| Nine-member Cindrix board and CEO Adrian Mercer | **New working proposal** | Confirm naming; avoid Heritage Ranch confusion |
+| Nine-member Cindrix board and CEO Adrian Renshaw | **New working proposal** | Name reconciled in Block 9B |
 | Malcolm, Voss, Ward and Calder leadership succession | **New working proposal** | Institute history |
 | Renn, Vale, Shah, Larkin and current faction leadership | **New working proposal** | Institute cast register |
 | Port Meridian warning subplot and three-file investigation | **Optional GM hooks** | Must not alter fixed incident responsibility |
@@ -177,7 +177,7 @@ The Holdings board has **seven directors**, including both co-chairs. Terms are 
 
 ### Cindrix's distinct nine-member board
 
-The previously proposed Cindrix nine-member board remains separate: Thomas chairs; Claire is one of the three family-aligned directors; four independent directors, one CEO-director and one investor nominee complete it. For coherence, **Dr. Rebecca Ivers is not automatically a Cindrix director** merely because she sits on Holdings; overlapping appointments must be expressly documented. The Cindrix board appoints and can dismiss CEO **Adrian Mercer**, whose surname is unrelated to the Heritage Mercer family. Its audit committee is chaired by a non-Halden independent director. No corporate subsidiary, including Cindrix Market, inherits the family board's power to direct government programs.
+The previously proposed Cindrix nine-member board remains separate: Thomas chairs; Claire is one of the three family-aligned directors; four independent directors, one CEO-director and one investor nominee complete it. For coherence, **Dr. Rebecca Ivers is not automatically a Cindrix director** merely because she sits on Holdings; overlapping appointments must be expressly documented. The Cindrix board appoints and can dismiss CEO **Adrian Renshaw**, whose surname is unrelated to the Heritage Mercer family. Its audit committee is chaired by a non-Halden independent director. No corporate subsidiary, including Cindrix Market, inherits the family board's power to direct government programs.
 
 ### The voting trust and the arithmetic of control
 
@@ -252,6 +252,6 @@ These are **schools of thought**, not paramilitary chains of command. Members ma
 
 ## XIII. Governance decision — 26 November 2026
 
-**Adopted as working canon for Core 2026:** Halden family influence is exercised through a separate investment holding company and family voting trust; the Cindrix parent capitalization is 38% family vehicles, 12% employee/executive plans, 35% long-term institutional/private investors and 15% other minority investors (100% total); enhanced-voting shares yield approximately 56% ordinary family voting power. Halden Holdings has a seven-director co-chair board, Cindrix a distinct nine-director board; Thomas Halden chairs Cindrix, Margaret Halden chairs the institute trustees, and Adrian Mercer and Dr. Miriam Calder occupy the respective 2026 executive roles under the current model. None of this makes the nonprofit a Cindrix subsidiary or transfers its charitable assets.
+**Adopted as working canon for Core 2026:** Halden family influence is exercised through a separate investment holding company and family voting trust; the Cindrix parent capitalization is 38% family vehicles, 12% employee/executive plans, 35% long-term institutional/private investors and 15% other minority investors (100% total); enhanced-voting shares yield approximately 56% ordinary family voting power. Halden Holdings has a seven-director co-chair board, Cindrix a distinct nine-director board; Thomas Halden chairs Cindrix, Margaret Halden chairs the institute trustees, and Adrian Renshaw and Dr. Miriam Calder occupy the respective 2026 executive roles under the current model. None of this makes the nonprofit a Cindrix subsidiary or transfers its charitable assets.
 
 **Still provisional:** Exact legal formation dates, full legal drafting and voting thresholds, unapproved family biographical details, historical institute director tenures and GM-only incidents. These remain flagged in the text and should not be presented as previously approved facts. No Signal Lost or Dead Zone outcome is fixed by this decision.
