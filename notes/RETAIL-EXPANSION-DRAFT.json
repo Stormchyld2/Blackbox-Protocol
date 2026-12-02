@@ -1,0 +1,1636 @@
+{
+  "schema_version": 1,
+  "status": "Proposed initial expansion; prices and masses are authoring estimates, not market quotations. Cross-listings require brand exclusivity review. New archetype mapping pending.",
+  "products": [
+    {
+      "id": "EXP-0001",
+      "name": "Digital thermometer",
+      "department": "Medical supplies",
+      "price_cents": 1299,
+      "weight_oz": 3,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Digital thermometer; fictional reference listing."
+    },
+    {
+      "id": "EXP-0002",
+      "name": "Manual blood pressure cuff",
+      "department": "Medical supplies",
+      "price_cents": 3499,
+      "weight_oz": 16,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Manual blood pressure cuff; fictional reference listing."
+    },
+    {
+      "id": "EXP-0003",
+      "name": "Examination gloves, box of 100",
+      "department": "Medical supplies",
+      "price_cents": 1299,
+      "weight_oz": 16,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Examination gloves, box of 100; fictional reference listing."
+    },
+    {
+      "id": "EXP-0004",
+      "name": "Sterile gauze pads, pack of 25",
+      "department": "Medical supplies",
+      "price_cents": 899,
+      "weight_oz": 5,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sterile gauze pads, pack of 25; fictional reference listing."
+    },
+    {
+      "id": "EXP-0005",
+      "name": "Medical examination light",
+      "department": "Medical supplies",
+      "price_cents": 11999,
+      "weight_oz": 96,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical examination light; fictional reference listing."
+    },
+    {
+      "id": "EXP-0006",
+      "name": "Patient transfer board",
+      "department": "Medical supplies",
+      "price_cents": 7999,
+      "weight_oz": 64,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Patient transfer board; fictional reference listing."
+    },
+    {
+      "id": "EXP-0007",
+      "name": "Clinical storage cabinet",
+      "department": "Medical supplies",
+      "price_cents": 24999,
+      "weight_oz": 640,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clinical storage cabinet; fictional reference listing."
+    },
+    {
+      "id": "EXP-0008",
+      "name": "Disposable examination gowns, pack of 10",
+      "department": "Medical supplies",
+      "price_cents": 1999,
+      "weight_oz": 24,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable examination gowns, pack of 10; fictional reference listing."
+    },
+    {
+      "id": "EXP-0009",
+      "name": "Engine oil, 5 quart jug",
+      "department": "Vehicle maintenance",
+      "price_cents": 2999,
+      "weight_oz": 160,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Engine oil, 5 quart jug; fictional reference listing."
+    },
+    {
+      "id": "EXP-0010",
+      "name": "Oil filter",
+      "department": "Vehicle maintenance",
+      "price_cents": 899,
+      "weight_oz": 12,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oil filter; fictional reference listing."
+    },
+    {
+      "id": "EXP-0011",
+      "name": "Cabin air filter",
+      "department": "Vehicle maintenance",
+      "price_cents": 1899,
+      "weight_oz": 8,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cabin air filter; fictional reference listing."
+    },
+    {
+      "id": "EXP-0012",
+      "name": "Windshield wiper blade",
+      "department": "Vehicle maintenance",
+      "price_cents": 1799,
+      "weight_oz": 10,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Windshield wiper blade; fictional reference listing."
+    },
+    {
+      "id": "EXP-0013",
+      "name": "Coolant, one gallon",
+      "department": "Vehicle maintenance",
+      "price_cents": 1899,
+      "weight_oz": 144,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coolant, one gallon; fictional reference listing."
+    },
+    {
+      "id": "EXP-0014",
+      "name": "Brake fluid, 12 fl oz",
+      "department": "Vehicle maintenance",
+      "price_cents": 799,
+      "weight_oz": 14,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake fluid, 12 fl oz; fictional reference listing."
+    },
+    {
+      "id": "EXP-0015",
+      "name": "Automotive fuse assortment",
+      "department": "Vehicle maintenance",
+      "price_cents": 999,
+      "weight_oz": 4,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive fuse assortment; fictional reference listing."
+    },
+    {
+      "id": "EXP-0016",
+      "name": "Rubber floor mat set",
+      "department": "Vehicle maintenance",
+      "price_cents": 3999,
+      "weight_oz": 96,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rubber floor mat set; fictional reference listing."
+    },
+    {
+      "id": "EXP-0017",
+      "name": "Long grain rice, 5 lb bag",
+      "department": "Groceries",
+      "price_cents": 649,
+      "weight_oz": 80,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Long grain rice, 5 lb bag; fictional reference listing."
+    },
+    {
+      "id": "EXP-0018",
+      "name": "All-purpose flour, 5 lb bag",
+      "department": "Groceries",
+      "price_cents": 449,
+      "weight_oz": 80,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-purpose flour, 5 lb bag; fictional reference listing."
+    },
+    {
+      "id": "EXP-0019",
+      "name": "Rolled oats, 42 oz carton",
+      "department": "Groceries",
+      "price_cents": 499,
+      "weight_oz": 42,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rolled oats, 42 oz carton; fictional reference listing."
+    },
+    {
+      "id": "EXP-0020",
+      "name": "Canned tomatoes, 14.5 oz",
+      "department": "Groceries",
+      "price_cents": 149,
+      "weight_oz": 17,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Canned tomatoes, 14.5 oz; fictional reference listing."
+    },
+    {
+      "id": "EXP-0021",
+      "name": "Dry black beans, 1 lb bag",
+      "department": "Groceries",
+      "price_cents": 199,
+      "weight_oz": 16,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dry black beans, 1 lb bag; fictional reference listing."
+    },
+    {
+      "id": "EXP-0022",
+      "name": "Whole milk, one gallon",
+      "department": "Groceries",
+      "price_cents": 429,
+      "weight_oz": 138,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whole milk, one gallon; fictional reference listing."
+    },
+    {
+      "id": "EXP-0023",
+      "name": "Large eggs, dozen",
+      "department": "Groceries",
+      "price_cents": 349,
+      "weight_oz": 26,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Large eggs, dozen; fictional reference listing."
+    },
+    {
+      "id": "EXP-0024",
+      "name": "Frozen mixed vegetables, 1 lb",
+      "department": "Groceries",
+      "price_cents": 229,
+      "weight_oz": 16,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Frozen mixed vegetables, 1 lb; fictional reference listing."
+    },
+    {
+      "id": "EXP-0025",
+      "name": "Chicken breast, 1 lb package",
+      "department": "Groceries",
+      "price_cents": 499,
+      "weight_oz": 16,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken breast, 1 lb package; fictional reference listing."
+    },
+    {
+      "id": "EXP-0026",
+      "name": "Apples, 3 lb bag",
+      "department": "Groceries",
+      "price_cents": 499,
+      "weight_oz": 48,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Apples, 3 lb bag; fictional reference listing."
+    },
+    {
+      "id": "EXP-0027",
+      "name": "Twin mattress",
+      "department": "Home furnishings",
+      "price_cents": 19999,
+      "weight_oz": 640,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Twin mattress; fictional reference listing."
+    },
+    {
+      "id": "EXP-0028",
+      "name": "Four-drawer dresser",
+      "department": "Home furnishings",
+      "price_cents": 17999,
+      "weight_oz": 960,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Four-drawer dresser; fictional reference listing."
+    },
+    {
+      "id": "EXP-0029",
+      "name": "Dining chair",
+      "department": "Home furnishings",
+      "price_cents": 6999,
+      "weight_oz": 240,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dining chair; fictional reference listing."
+    },
+    {
+      "id": "EXP-0030",
+      "name": "Two-seat sofa",
+      "department": "Home furnishings",
+      "price_cents": 49999,
+      "weight_oz": 1600,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Two-seat sofa; fictional reference listing."
+    },
+    {
+      "id": "EXP-0031",
+      "name": "Table lamp",
+      "department": "Home furnishings",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Table lamp; fictional reference listing."
+    },
+    {
+      "id": "EXP-0032",
+      "name": "Cotton sheet set",
+      "department": "Home furnishings",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cotton sheet set; fictional reference listing."
+    },
+    {
+      "id": "EXP-0033",
+      "name": "Bath towel",
+      "department": "Home furnishings",
+      "price_cents": 999,
+      "weight_oz": 18,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bath towel; fictional reference listing."
+    },
+    {
+      "id": "EXP-0034",
+      "name": "Electric kettle",
+      "department": "Home furnishings",
+      "price_cents": 2999,
+      "weight_oz": 40,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electric kettle; fictional reference listing."
+    },
+    {
+      "id": "EXP-0035",
+      "name": "Compact refrigerator",
+      "department": "Home furnishings",
+      "price_cents": 21999,
+      "weight_oz": 720,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Compact refrigerator; fictional reference listing."
+    },
+    {
+      "id": "EXP-0036",
+      "name": "Vacuum cleaner",
+      "department": "Home furnishings",
+      "price_cents": 12999,
+      "weight_oz": 192,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vacuum cleaner; fictional reference listing."
+    },
+    {
+      "id": "EXP-0037",
+      "name": "Yoga mat",
+      "department": "Fitness",
+      "price_cents": 2499,
+      "weight_oz": 40,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Yoga mat; fictional reference listing."
+    },
+    {
+      "id": "EXP-0038",
+      "name": "Resistance band set",
+      "department": "Fitness",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Resistance band set; fictional reference listing."
+    },
+    {
+      "id": "EXP-0039",
+      "name": "Jump rope",
+      "department": "Fitness",
+      "price_cents": 999,
+      "weight_oz": 6,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jump rope; fictional reference listing."
+    },
+    {
+      "id": "EXP-0040",
+      "name": "10 lb dumbbell",
+      "department": "Fitness",
+      "price_cents": 1999,
+      "weight_oz": 160,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "10 lb dumbbell; fictional reference listing."
+    },
+    {
+      "id": "EXP-0041",
+      "name": "Basketball",
+      "department": "Fitness",
+      "price_cents": 2499,
+      "weight_oz": 22,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Basketball; fictional reference listing."
+    },
+    {
+      "id": "EXP-0042",
+      "name": "Soccer ball",
+      "department": "Fitness",
+      "price_cents": 2299,
+      "weight_oz": 15,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Soccer ball; fictional reference listing."
+    },
+    {
+      "id": "EXP-0043",
+      "name": "Exercise bench",
+      "department": "Fitness",
+      "price_cents": 11999,
+      "weight_oz": 480,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exercise bench; fictional reference listing."
+    },
+    {
+      "id": "EXP-0044",
+      "name": "Training shoes, pair",
+      "department": "Fitness",
+      "price_cents": 6999,
+      "weight_oz": 28,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training shoes, pair; fictional reference listing."
+    },
+    {
+      "id": "EXP-0045",
+      "name": "Copy paper, 500 sheets",
+      "department": "Office supplies",
+      "price_cents": 699,
+      "weight_oz": 80,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Copy paper, 500 sheets; fictional reference listing."
+    },
+    {
+      "id": "EXP-0046",
+      "name": "Ballpoint pens, pack of 12",
+      "department": "Office supplies",
+      "price_cents": 499,
+      "weight_oz": 4,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ballpoint pens, pack of 12; fictional reference listing."
+    },
+    {
+      "id": "EXP-0047",
+      "name": "Letter-size file folders, pack of 25",
+      "department": "Office supplies",
+      "price_cents": 899,
+      "weight_oz": 20,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Letter-size file folders, pack of 25; fictional reference listing."
+    },
+    {
+      "id": "EXP-0048",
+      "name": "Desktop stapler",
+      "department": "Office supplies",
+      "price_cents": 899,
+      "weight_oz": 10,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desktop stapler; fictional reference listing."
+    },
+    {
+      "id": "EXP-0049",
+      "name": "Office chair",
+      "department": "Office supplies",
+      "price_cents": 12999,
+      "weight_oz": 480,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Office chair; fictional reference listing."
+    },
+    {
+      "id": "EXP-0050",
+      "name": "Writing desk",
+      "department": "Office supplies",
+      "price_cents": 14999,
+      "weight_oz": 800,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Writing desk; fictional reference listing."
+    },
+    {
+      "id": "EXP-0051",
+      "name": "Document shredder",
+      "department": "Office supplies",
+      "price_cents": 7999,
+      "weight_oz": 160,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document shredder; fictional reference listing."
+    },
+    {
+      "id": "EXP-0052",
+      "name": "Whiteboard, 24 x 36 in",
+      "department": "Office supplies",
+      "price_cents": 3999,
+      "weight_oz": 96,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whiteboard, 24 x 36 in; fictional reference listing."
+    },
+    {
+      "id": "EXP-0053",
+      "name": "Solar charge controller",
+      "department": "Power systems",
+      "price_cents": 4999,
+      "weight_oz": 24,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Solar charge controller; fictional reference listing."
+    },
+    {
+      "id": "EXP-0054",
+      "name": "Portable solar panel stand",
+      "department": "Power systems",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable solar panel stand; fictional reference listing."
+    },
+    {
+      "id": "EXP-0055",
+      "name": "Battery storage cabinet",
+      "department": "Power systems",
+      "price_cents": 19999,
+      "weight_oz": 480,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery storage cabinet; fictional reference listing."
+    },
+    {
+      "id": "EXP-0056",
+      "name": "Electrical cable organizer",
+      "department": "Power systems",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electrical cable organizer; fictional reference listing."
+    },
+    {
+      "id": "EXP-0057",
+      "name": "Power monitoring meter",
+      "department": "Power systems",
+      "price_cents": 2499,
+      "weight_oz": 8,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Power monitoring meter; fictional reference listing."
+    },
+    {
+      "id": "EXP-0058",
+      "name": "Weatherproof equipment enclosure",
+      "department": "Power systems",
+      "price_cents": 5999,
+      "weight_oz": 80,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Weatherproof equipment enclosure; fictional reference listing."
+    },
+    {
+      "id": "EXP-0059",
+      "name": "Commercial stockpot, 20 qt",
+      "department": "Commercial kitchen",
+      "price_cents": 8999,
+      "weight_oz": 128,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Commercial stockpot, 20 qt; fictional reference listing."
+    },
+    {
+      "id": "EXP-0060",
+      "name": "Stainless prep table",
+      "department": "Commercial kitchen",
+      "price_cents": 24999,
+      "weight_oz": 960,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stainless prep table; fictional reference listing."
+    },
+    {
+      "id": "EXP-0061",
+      "name": "Commercial reach-in refrigerator",
+      "department": "Commercial kitchen",
+      "price_cents": 249999,
+      "weight_oz": 4800,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Commercial reach-in refrigerator; fictional reference listing."
+    },
+    {
+      "id": "EXP-0062",
+      "name": "Commercial convection oven",
+      "department": "Commercial kitchen",
+      "price_cents": 329999,
+      "weight_oz": 6400,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Commercial convection oven; fictional reference listing."
+    },
+    {
+      "id": "EXP-0063",
+      "name": "Food storage container, 12 qt",
+      "department": "Commercial kitchen",
+      "price_cents": 2499,
+      "weight_oz": 24,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Food storage container, 12 qt; fictional reference listing."
+    },
+    {
+      "id": "EXP-0064",
+      "name": "Sheet pan, full size",
+      "department": "Commercial kitchen",
+      "price_cents": 1999,
+      "weight_oz": 40,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sheet pan, full size; fictional reference listing."
+    },
+    {
+      "id": "EXP-0065",
+      "name": "Commercial stand mixer",
+      "department": "Commercial kitchen",
+      "price_cents": 89999,
+      "weight_oz": 960,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Commercial stand mixer; fictional reference listing."
+    },
+    {
+      "id": "EXP-0066",
+      "name": "Bulk bread flour, 50 lb",
+      "department": "Commercial kitchen",
+      "price_cents": 2999,
+      "weight_oz": 800,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bulk bread flour, 50 lb; fictional reference listing."
+    },
+    {
+      "id": "EXP-0067",
+      "name": "Bulk vegetable oil, 35 lb",
+      "department": "Commercial kitchen",
+      "price_cents": 4499,
+      "weight_oz": 560,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bulk vegetable oil, 35 lb; fictional reference listing."
+    },
+    {
+      "id": "EXP-0068",
+      "name": "Commercial dish rack",
+      "department": "Commercial kitchen",
+      "price_cents": 2999,
+      "weight_oz": 64,
+      "package": "One named retail unit or stated package",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Commercial dish rack; fictional reference listing."
+    }
+  ],
+  "listings": [
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0217"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0218"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0219"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0220"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0221"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0222"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0223"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0224"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0225"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0226"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0227"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0228"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0237"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0238"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0239"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-0240"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-EQ-055"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-EQ-056"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-EQ-057"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "SKU-EQ-060"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0001"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0002"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0003"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0004"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0005"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0006"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0007"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0008"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "TL-0040"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0009"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0010"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0011"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0012"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0013"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0014"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0015"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0016"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0305"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0306"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0307"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0308"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0309"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0310"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0311"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-0312"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-EQ-077"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "SKU-EQ-078"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0017"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0018"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0019"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0020"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0021"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0022"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0023"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0024"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0025"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0026"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0027"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0028"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0029"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0030"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0031"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0032"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0033"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0034"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0035"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0036"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0428"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0429"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0430"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0431"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0432"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0433"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0434"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-0435"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-EQ-108"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "SKU-EQ-109"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0037"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0038"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0039"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0040"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0041"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0042"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0043"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0044"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0261"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0262"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0263"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0264"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0515"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0516"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0517"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0518"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0519"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0520"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0521"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0522"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0547"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0548"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0549"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-0550"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-EQ-066"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-EQ-130"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-EQ-131"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "SKU-EQ-138"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0045"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0046"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0047"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0048"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0049"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0050"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0051"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0052"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0049"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0050"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0051"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0052"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0053"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0054"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0055"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0056"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0057"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0058"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0059"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-0060"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-EQ-013"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-EQ-014"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "SKU-EQ-015"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-0053"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-0054"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-0055"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-0056"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-0057"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-0058"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0436"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0437"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0438"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0439"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0440"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0441"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0442"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0443"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0444"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0445"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0446"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0447"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0448"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0449"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0450"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-0451"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-EQ-110"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-EQ-111"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-EQ-112"
+    },
+    {
+      "retailer_id": "motorway-direct",
+      "product_id": "SKU-EQ-113"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "SKU-0293"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "SKU-0294"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "SKU-0295"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "SKU-0296"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "SKU-EQ-074"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0059"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0060"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0061"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0062"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0063"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0064"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0065"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0066"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0067"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-0068"
+    }
+  ]
+}
