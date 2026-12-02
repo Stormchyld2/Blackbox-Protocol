@@ -40,3 +40,5 @@ jobs:
         with:
           name: h02-character-continuity
           path: audit-output/h02.json
+
+# H02 audit retrigger: 2026-12-02
