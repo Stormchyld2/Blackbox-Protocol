@@ -143,6 +143,65 @@ Sources: [Public conflict register](03-CONFLICTS-AND-INCIDENTS.md), [Expanded Co
 
 Continuity note: the County Road Conflicts and Settlement Compact dates are already used in the approved regional chronology; the original conflict register still labels them proposed. Retain both provenance and the approved dates pending final reconciliation. Distinguish allegations, documented findings and GM-only truth. Repeated events across sections are cross-references, not separate incidents.
 
+## Historical locations — dated site development
+
+Sources: [Gazetteer](04-HISTORICAL-LOCATIONS.md), [Expanded gazetteer](04A-HISTORICAL-LOCATIONS-IN-DEPTH.md). Draft additions retain provisional status. Real places are geographic anchors only; no real institution is implicated in fictional wrongdoing.
+
+| Date | Place | Development | Status |
+|---|---|---|---|
+| Mid-20th century | Ridgeback Highlands | Hydroelectric dam construction | Proposed |
+| 1962 onward | Washington, D.C. | Archival roots of continuity debate | Source context |
+| 1989 | Berlin | Berlin Wall opens | Real |
+| Early 1990s | Berlin | Inherited infrastructure and archives debated | Fictional draft |
+| 1990s | Calder County | Hilltop alert system installed | Proposed |
+| 1996–1997 | Washington, D.C. | Civilian Boundary Debate hearings | Fictional draft |
+| 1997 | Manila | Asian financial crisis | Real |
+| 1998–2003 | Port Meridian | Contract dispute and records litigation | Fictional; detailed milestones provisional |
+| 2004–2006 | Brussels | Commentators debate Meridian Accords | Proposed |
+| 2007–2009 | London | Vantrell-linked acquisition financing | Proposed |
+| 2008 | Heritage Ranch | 135-acre cattle ranch acquired for compound | Established |
+| 2010s | Hollis Gap | Nine-day winter pass closure | Proposed |
+| 2012 | Cascadia | Continuity Review | Established |
+| 2012–2015 | Heritage Ranch | Expansion and storm assistance | Expanded draft |
+| 2013 | Manila / Visayas | Haiyan and reconstruction reporting | Real disaster; fictional reporting |
+| 2016–2018 | Washington, D.C. / Harrowgate designation | Hearings and prosecutions | Fictional; venue details draft |
+| 2016–2019 | Heritage Ranch | Road and boundary dispute | Expanded draft |
+| Late 2010s | Calder County | Spring flood tests alert system | Proposed |
+| Early 2020s | Kestrel Bay | Storm damages pier | Proposed |
+| 2020–2022 | Heritage Ranch | Pandemic assistance and recruitment debate | Expanded draft |
+| 2022 | Manila | Strait Lantern public debate | Fictional |
+| 2023 | Brussels / Nairobi | Sovereignty and procurement debates | Nairobi placement proposed |
+| 2024 | Washington, D.C. / Greybridge designation | Hearings; Rusk testimony | Fictional |
+| 2024–2025 | Heritage Ranch | Forum and membership controversy | Established |
+| 2025–2026 | Washington, D.C.; Manila; Briar Hollow | Oversight testimony; cargo records dispute; land transfer and road closure | Core foundation hooks |
+| 2029 | Heritage Ranch | Entrance renamed The Heritage Settlement | Established |
+| Dead Zone | Heritage Settlement | Original parcel remains capital of wider territory | Established |
+
+### Site reference index
+
+| Place | Real / fictional | Map placement | Best Core use |
+|---|---|---|---|
+| Washington, D.C. | Real | Real | Hearings, archives, whistleblowers |
+| Brussels | Real | Real | Policy and Accords debates |
+| Geneva | Real | Real | Conferences |
+| Berlin | Real | Real | Cold War archives |
+| Manila | Real | Real | Ports, journalism, Strait Lantern |
+| Pittsburgh | Real | Real | Infrastructure fraud and safety |
+| London | Real | Real | Corporate ownership puzzles |
+| Nairobi | Real | Real | Local innovation versus investor terms |
+| Cascadia | Real | Real | Emergency planning lessons |
+| Clarksville / Fort Campbell | Real | Real | Veteran and family stories |
+| Port Meridian | Fictional | Pending dossier | Records and labour history |
+| Harrowgate | Fictional designation | None | Scandal research |
+| Greybridge | Fictional designation | None | Hearing transcripts |
+| Briar Hollow | Fictional town, real state | Pending | Starting town |
+| Calder County | Fictional | R1 | Zero Day, rural services |
+| Aldane Coast | Fictional | R2 | Ports and fishing |
+| Ridgeback Highlands | Fictional | R3 | Mountain town, dam |
+| Heritage Ranch | Fictional | Pending | Preparedness community |
+
+Undated incidents and facilities remain in the gazetteer. Port Meridian requires a jurisdiction dossier; Harrowgate and Greybridge are designations, not confirmed towns. Briar Hollow and Heritage have intentionally unnamed counties. Core local region references R1–R3 are distinct from the Dead Zone global atlas IDs. No coordinates or founding dates have been invented. Corporate facility chronology remains for the corporate history block.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
