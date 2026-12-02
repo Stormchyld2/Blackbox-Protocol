@@ -1,8 +1,325 @@
 # Master historical timeline
 
-**Status: All 27 history-expansion sources indexed; comprehensive continuity audit in progress. GM/editorial reference; not a player handout.**
+**Status: All 27 history-expansion sources indexed; scheduled audit passes completed with open verification exceptions. GM/editorial reference; not a player handout.**
 
 This chronological index supplements the detailed historical archive. Source records retain authority. GM-only material must be separately labeled before publication. No uncertain dates are silently reconciled.
+
+## Unified chronological index (Block 9E) — GM ONLY
+
+Sorted by earliest stated year, not inferred exact date. This is a navigation index of dated table entries, not a count of unique events. Multiple subject perspectives are retained with their originating section; only identical rows within the same section are deduplicated. Undated material, narrative-only milestones and governance snapshots remain in the detailed sections. Original status and source precedence govern every entry; the entire index is restricted, including rows drawn from public sources.
+
+| Date / period | Development and source status | Originating section |
+|---|---|---|
+| Early 1920s | Halden parents immigrate from Norway — Approved; 1922 proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1926 | Malcolm Halden born in Minneapolis — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1944–1948 | BS electrical engineering, University of Minnesota — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1948 | Martin Kessler born — Proposed | Notable historical people — public biographical chronology |
+| 1948–1950 | MS electrical engineering, MIT — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1950–1955 | Research engineer and systems analyst — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1955–1959 | Senior research manager and interdisciplinary director — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1956 | Ironfield Supply founded | Corporate and institutional history — public chronology (Block 6A) |
+| 1958 | Miriam Cole born — Proposed | Notable historical people — public biographical chronology |
+| 1960 | Daniel Rusk born — Proposed | Notable historical people — public biographical chronology |
+| 1960 | Halden Institute founded — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1960s–1980s | Broadcast media, landlines, paper archives and industrial controls coexist with specialized computer networks. | Everyday life and cultural history (Block 7) |
+| c. 1960 | Malcolm Halden establishes Halden Institute | Corporate and institutional history — public chronology (Block 6A) |
+| 1962 | Cuban Missile Crisis — Project Looking Glass begins | Global historical events and Core foundations (1962–2026) |
+| 1962 onward | Washington, D.C. — Archival roots of continuity debate — Source context | Historical locations — dated site development |
+| 1962–1963 | Looking Glass research; Halden Institute contributes intellectual framework under government authority | Established GM foundations |
+| 1963–74 | Hotline, détente, civil defence — Custodial and continuity schools split | Global historical events and Core foundations (1962–2026) |
+| 1964 | Elias Mercer born — Established | Notable historical people — public biographical chronology |
+| 1966 | Amara Bell born — Proposed | Notable historical people — public biographical chronology |
+| 1969 | Leena Okafor born — Proposed | Notable historical people — public biographical chronology |
+| 1970–1990 | Disputed Blackbox Architecture develops; not an active global network | Established GM foundations |
+| 1970s | Continuity and Custody Schism — Historical; argument continues | Conflicts and incidents — chronological register |
+| 1971 | Elias Ward born — Proposed | Notable historical people — public biographical chronology |
+| 1973 | Oil shock — Reserve and leverage debate | Global historical events and Core foundations (1962–2026) |
+| 1973 | Yuki Tanabe born — Proposed | Notable historical people — public biographical chronology |
+| 1974 | Veydran Group founded (working canon, 05E) | Corporate and institutional history — public chronology (Block 6A) |
+| 1975 | Adewale Bako born — Proposed | Notable historical people — public biographical chronology |
+| 1975–83 | — — Blackbox Architecture drafted on paper | Global historical events and Core foundations (1962–2026) |
+| 1977 | Caleb Voss born — Proposed | Notable historical people — public biographical chronology |
+| 1978 | Ridgeline Outfitters founded | Corporate and institutional history — public chronology (Block 6A) |
+| 1979 | Iranian Revolution; Soviet intervention in Afghanistan — — | Global historical events and Core foundations (1962–2026) |
+| 1979 | Nadia Serrano born — Proposed | Notable historical people — public biographical chronology |
+| 1981 | Sofia Valdez born — Proposed | Notable historical people — public biographical chronology |
+| 1981 | Vantrell Group founded (working canon, 05E) | Corporate and institutional history — public chronology (Block 6A) |
+| 1983 | Harvest & Homestead founded | Corporate and institutional history — public chronology (Block 6A) |
+| 1983 | Halden Holdings formation — Proposed date | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1984 | Rina Mercado born — Proposed | Notable historical people — public biographical chronology |
+| 1984 | Cindrix founded as a communications and electrical components supplier (approved) | Corporate and institutional history — public chronology (Block 6A) |
+| 1984 | Cindrix Corporation founded — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1985 | Nathan Mercer born — Established | Notable historical people — public biographical chronology |
+| 1986 | Chernobyl — Independent-verification debate | Global historical events and Core foundations (1962–2026) |
+| 1987–1991 | A supplier doing Gulf contracting — Allied planners note Cindrix's speed, discretion and communications skill in Earnest Will and Desert Storm. | Proposed Cindrix relationship chronology (source table) |
+| 1987–88 | Tanker War; Operation Earnest Will — Cindrix's first conflict-zone contracting | Global historical events and Core foundations (1962–2026) |
+| 1987–88 | Cindrix enters security and independent contracting during Operation Earnest Will | Corporate and institutional history — public chronology (Block 6A) |
+| 1988 | Malcolm becomes chair emeritus; Samuel Voss succeeds him — Proposed tenure | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1989 | Berlin Wall opens — Planning group drafts activation proposal | Global historical events and Core foundations (1962–2026) |
+| 1989 | Rebecca Mercer born — Established | Notable historical people — public biographical chronology |
+| 1989 | Berlin — Berlin Wall opens — Real | Historical locations — dated site development |
+| 1990–91 | Gulf War (Desert Shield, Desert Storm) — Cindrix contracting expands | Global historical events and Core foundations (1962–2026) |
+| 1990–91 | Cindrix expands sharply in the Gulf War | Corporate and institutional history — public chronology (Block 6A) |
+| 1990s | Kessler rises to senior continuity posts; Okafor enters procurement oversight — Expanded draft | Notable historical people — public biographical chronology |
+| 1990s | Calder County — Hilltop alert system installed — Proposed | Historical locations — dated site development |
+| 1990s | Personal computing and public web reshape work and commerce; contractor economy expands. CircuitPoint opens in 1992; Cindrix Market in 1998; Y2K planning creates historical records. | Everyday life and cultural history (Block 7) |
+| Early 1990s | Berlin — Inherited infrastructure and archives debated — Fictional draft | Historical locations — dated site development |
+| 1991 | Soviet Union dissolves — **Blackbox Initiative activated** | Global historical events and Core foundations (1962–2026) |
+| 1991 | Blackbox Initiative; private firms receive long-term continuity responsibilities | Corporate and institutional history — public chronology (Block 6A) |
+| 1991 | Blackbox Initiative authorized; Cindrix selected as principal private contractor | Established GM foundations |
+| 1991 | Nothing — Cindrix is among the first private organisations given long-term Initiative responsibilities: emergency communications interoperability, secure logistics and records redundancy. | Proposed Cindrix relationship chronology (source table) |
+| 1992 | CircuitPoint founded | Corporate and institutional history — public chronology (Block 6A) |
+| 1992 | Cindrix wins more government work — The "first continuity contracts" set common technical standards; Cindrix writes or co-writes several and builds the hardware. Field Services Group 7 is formed. | Proposed Cindrix relationship chronology (source table) |
+| 1992–94 | Post-Cold War demobilisation — Contractor economy; Cindrix, Veydran, Vantrell Group rise | Global historical events and Core foundations (1962–2026) |
+| 1993–1994 | Cindrix's "ascent" through communications and systems integration — Steady Initiative funding pays for acquisitions of specialist firms, many chosen because the Initiative needed their capabilities. | Proposed Cindrix relationship chronology (source table) |
+| 1993–94 | Contractor economy; Cindrix, Veydran and Vantrell rise | Corporate and institutional history — public chronology (Block 6A) |
+| 1994 | Rwandan genocide — — (no fictional involvement) | Global historical events and Core foundations (1962–2026) |
+| 1995 | — — North Atlantic Relay Exercise | Global historical events and Core foundations (1962–2026) |
+| 1995 | A successful multinational relay exercise — Cindrix supplies and maintains most of the North Atlantic Relay Exercise equipment. The disputed maintenance records are Cindrix's. | Proposed Cindrix relationship chronology (source table) |
+| 1996–1997 | Washington, D.C. — Civilian Boundary Debate hearings — Fictional draft | Historical locations — dated site development |
+| 1996–97 | — — Civilian boundary debate | Global historical events and Core foundations (1962–2026) |
+| 1996–97 | Civilian Boundary Debate — Historical; patchwork oversight remains | Conflicts and incidents — chronological register |
+| 1997 | Asian financial crisis — Transaction-continuity planning | Global historical events and Core foundations (1962–2026) |
+| 1997 | Manila — Asian financial crisis — Real | Historical locations — dated site development |
+| 1998 | — — Port Meridian Contract Dispute | Global historical events and Core foundations (1962–2026) |
+| 1998 | Cindrix Market founded; Port Meridian dispute | Corporate and institutional history — public chronology (Block 6A) |
+| 1998 | Cindrix Market launches — Established | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1998 | Port Meridian improper commercial favoritism and suppression of complete inquiry; a Vantrell-linked investment group benefits | Established GM foundations |
+| 1998 | Cindrix Market launches — The marketplace runs on a national warehouse and freight network built and partly funded for continuity logistics. Retail makes that network pay for itself and gives it a public purpose. | Proposed Cindrix relationship chronology (source table) |
+| 1998 onward | Rusk advocates for Port Meridian workers; Ward covers later dispute — Expanded draft | Notable historical people — public biographical chronology |
+| 1998–2003 | Port Meridian — Contract dispute and records litigation — Fictional; detailed milestones provisional | Historical locations — dated site development |
+| 1998–2006 | Port Meridian Contract Dispute — Partly disclosed; records still sought | Conflicts and incidents — chronological register |
+| 1999 | Port Meridian union newsletter is an illustrative cultural artifact, not a separately verified publication. | Everyday life and cultural history (Block 7) |
+| 1999–2000 | Y2K remediation — Quiet Blackbox-linked participation | Global historical events and Core foundations (1962–2026) |
+| 1999–2000 | Y2K remediation | Corporate and institutional history — public chronology (Block 6A) |
+| 1999–2000 | Y2K work — Cindrix staff take part in Initiative-linked continuity planning under ordinary contracts. | Proposed Cindrix relationship chronology (source table) |
+| 2000s | Mobile phones, digital logistics, online marketplaces and networked finance spread unevenly. | Everyday life and cultural history (Block 7) |
+| 2001 | September 11 attacks — Pressure to extend continuity systems | Global historical events and Core foundations (1962–2026) |
+| 2001 | Malcolm dies — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2001–03 | Security-contracting boom | Corporate and institutional history — public chronology (Block 6A) |
+| 2001–2003 | Security boom; Iraq — Initiative-derived coordination systems, many Cindrix-built, are extended into security work. Cindrix's Iraq contracting runs alongside Seven's classified tasks. | Proposed Cindrix relationship chronology (source table) |
+| 2002 | Family voting trust formed — Proposed date | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2002–03 | Security-contracting boom; Iraq War begins 2003 — Inconsistent contractor-access standards; Cindrix contractors in Iraq | Global historical events and Core foundations (1962–2026) |
+| 2003– | Cindrix contractors deployed in Iraq | Corporate and institutional history — public chronology (Block 6A) |
+| 2004 | Indian Ocean tsunami — Meridian Accords | Global historical events and Core foundations (1962–2026) |
+| 2004 | Sentinel Supply Co. founded | Corporate and institutional history — public chronology (Block 6A) |
+| 2004 | Helena Ward succeeds Voss — Proposed tenure | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2004 | Meridian Accords | Established GM foundations |
+| 2004–06 | Meridian Accords jurisdiction debate — Framework in force; annexes classified | Conflicts and incidents — chronological register |
+| 2004–2006 | Brussels — Commentators debate Meridian Accords — Proposed | Historical locations — dated site development |
+| 2004–2006 | Meridian Accords; "Blackbox Protocol" procedures — Cindrix is an approved contractor under the classified annexes and operates several systems governed by the new Protocol procedures. | Proposed Cindrix relationship chronology (source table) |
+| 2005 | Hurricane Katrina — Auditable-logistics movement | Global historical events and Core foundations (1962–2026) |
+| 2005–06 | — — Designation **Blackbox Protocol** adopted | Global historical events and Core foundations (1962–2026) |
+| 2005–10 | Auditable Logistics campaign (proposed) — Best practice, unevenly applied | Conflicts and incidents — chronological register |
+| 2005–2006 | Formal Blackbox Protocol procedures | Established GM foundations |
+| 2005–2023 | Bell studies emergency supply chains — Expanded draft | Notable historical people — public biographical chronology |
+| 2006 | Internal review identifies Port Meridian secrecy-first failure | Established GM foundations |
+| 2007–09 | Global financial crisis — Consolidation; Vantrell Group expands | Global historical events and Core foundations (1962–2026) |
+| 2007–09 | Financial crisis; consolidation; Vantrell expands | Corporate and institutional history — public chronology (Block 6A) |
+| 2007–15 | Cindrix expands into cloud, logistics, business services | Corporate and institutional history — public chronology (Block 6A) |
+| 2007–2009 | London — Vantrell-linked acquisition financing — Proposed | Historical locations — dated site development |
+| 2007–2015 | Expansion into cloud, payments, infrastructure — Protocol-standard systems are folded into Cindrix Cloud, Communications and Infrastructure. Counties and utilities buy them without knowing their origins. | Proposed Cindrix relationship chronology (source table) |
+| 2008 | — — Heritage Ranch founded in Texas | Global historical events and Core foundations (1962–2026) |
+| 2008 | Elias Mercer purchases 135-acre cattle ranch and establishes Heritage Ranch — Established | Notable historical people — public biographical chronology |
+| 2008 | Heritage Ranch — 135-acre cattle ranch acquired for compound — Established | Historical locations — dated site development |
+| 2008 | Financial crisis shapes careers and household security; Heritage Ranch established (see authoritative Heritage chronology). | Everyday life and cultural history (Block 7) |
+| 2008 | DZ-SET-006 — The Heritage Settlement — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2009 | Okafor model retention schedule — Proposed | Notable historical people — public biographical chronology |
+| 2009 | Graham Keene joins Holdings board — Proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2009–10 | Cyber incidents — Accountability wave | Global historical events and Core foundations (1962–2026) |
+| 2009–10 | Accountability Wave — Reforms in place | Conflicts and incidents — chronological register |
+| 2009–10 | Accountability wave | Corporate and institutional history — public chronology (Block 6A) |
+| 2010s | Hollis Gap — Nine-day winter pass closure — Proposed | Historical locations — dated site development |
+| 2010s | Smartphones, social platforms, cloud services and advertising expand; 2016 Harrowgate intensifies privacy debate. | Everyday life and cultural history (Block 7) |
+| Late 2010s | Calder County — Spring flood tests alert system — Proposed | Historical locations — dated site development |
+| 2011 | Arab Spring; Fukushima — — | Global historical events and Core foundations (1962–2026) |
+| 2011–2012 | Tanabe trains volunteer radio teams and participates in Cascadia follow-ups — Expanded draft | Notable historical people — public biographical chronology |
+| 2012 | — — Cascadia Continuity Review | Global historical events and Core foundations (1962–2026) |
+| 2012 | Cascadia Continuity Review — Lessons adopted; records dispute open | Conflicts and incidents — chronological register |
+| 2012 | Cascadia — Continuity Review — Established | Historical locations — dated site development |
+| 2012 | Rebecca Ivers joins Holdings board — Proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2012–2015 | Heritage Ranch — Expansion and storm assistance — Expanded draft | Historical locations — dated site development |
+| 2012–2025 | Kessler public forum transcripts — Expanded draft | Notable historical people — public biographical chronology |
+| 2013 | Surveillance disclosures — Contractor-access investigations | Global historical events and Core foundations (1962–2026) |
+| 2013 | Contractor-Access Investigations — Mixed findings | Conflicts and incidents — chronological register |
+| 2013 | Manila / Visayas — Haiyan and reconstruction reporting — Real disaster; fictional reporting | Historical locations — dated site development |
+| 2013 onward | Mercado covers Haiyan reconstruction — Expanded draft | Notable historical people — public biographical chronology |
+| 2014–15 | Corporate rivalries intensify | Corporate and institutional history — public chronology (Block 6A) |
+| 2016 | — — Harrowgate Affair | Global historical events and Core foundations (1962–2026) |
+| 2016 | Serrano disclosures and Ward reporting on Harrowgate — Established | Notable historical people — public biographical chronology |
+| 2016 | Harrowgate Affair (an unnamed contractor, not one of the majors) | Corporate and institutional history — public chronology (Block 6A) |
+| 2016 | Marcus Bell joins Holdings board — Proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2016 | Harrowgate unlawful monitoring, accountability and restricted discovery of Initiative lineage | Established GM foundations |
+| 2016 | Harrowgate (another contractor) — Cindrix is not the Harrowgate contractor, but its lawyers see how close it came. Seven is dissolved. | Proposed Cindrix relationship chronology (source table) |
+| 2016–18 | Harrowgate Affair — Adjudicated; forgeries circulate | Conflicts and incidents — chronological register |
+| 2016–19 | Heritage road and boundary dispute — Partly settled | Conflicts and incidents — chronological register |
+| 2016–2017 | Serrano hearing testimony — Expanded draft | Notable historical people — public biographical chronology |
+| 2016–2018 | Washington, D.C. / Harrowgate designation — Hearings and prosecutions — Fictional; venue details draft | Historical locations — dated site development |
+| 2016–2019 | Heritage Ranch — Road and boundary dispute — Expanded draft | Historical locations — dated site development |
+| 2017 | — — Fragmentation Audit | Global historical events and Core foundations (1962–2026) |
+| 2017 | Fragmentation Audit — Residual risks disputed | Conflicts and incidents — chronological register |
+| 2017 | Fragmentation Audit raises acquisition-custody questions | Corporate and institutional history — public chronology (Block 6A) |
+| 2017 | Miriam Calder succeeds Ward — Officeholder adopted; tenure proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2017 | Fragmentation Audit establishes that no single body can reliably inventory all surviving descendants | Established GM foundations |
+| 2017 | Fragmentation Audit — Several of the systems no one can trace passed through Cindrix acquisitions. The legacy component in GM Secret History section 7 is one of them. | Proposed Cindrix relationship chronology (source table) |
+| 2018 | Adrian Renshaw appointed Cindrix CEO — Officeholder adopted; appointment date proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2018–19 | Legitimacy Debate — Ongoing politics | Conflicts and incidents — chronological register |
+| 2019 | DZ-SET-033 — Wrenford — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2020 | COVID-19 pandemic — Mixed performance of continuity systems | Global historical events and Core foundations (1962–2026) |
+| 2020 | Pandemic tests corporate continuity | Corporate and institutional history — public chronology (Block 6A) |
+| 2020 | Elena Ortiz joins Holdings board — Proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2020–2021 | Bell pandemic advisory work; Cole relief records — Expanded draft | Notable historical people — public biographical chronology |
+| 2020–2021 | Pandemic shortages encourage household preparedness; remote work, telehealth and gardening expand (expanded draft context). | Everyday life and cultural history (Block 7) |
+| 2020–2022 | Heritage Ranch — Pandemic assistance and recruitment debate — Expanded draft | Historical locations — dated site development |
+| 2020–2026 | Digital public services, emerging AI, supply-chain concerns and persistent cash/paper alternatives coexist. | Everyday life and cultural history (Block 7) |
+| 2020–22 | Heritage pandemic recruitment debate — Unresolved | Conflicts and incidents — chronological register |
+| Early 2020s | Kestrel Bay — Storm damages pier — Proposed | Historical locations — dated site development |
+| 2021 | Serrano audit-practice guide — Proposed | Notable historical people — public biographical chronology |
+| 2022 | Russian invasion of Ukraine — Strait Lantern Disruption | Global historical events and Core foundations (1962–2026) |
+| 2022 | Mercado reports on Strait Lantern aftermath — Expanded draft | Notable historical people — public biographical chronology |
+| 2022 | Strait Lantern Disruption — Cause unknown | Conflicts and incidents — chronological register |
+| 2022 | Manila — Strait Lantern public debate — Fictional | Historical locations — dated site development |
+| 2023 | — — Sovereignty reviews | Global historical events and Core foundations (1962–2026) |
+| 2023 | Bako participates in sovereignty debates — Expanded draft | Notable historical people — public biographical chronology |
+| 2023 | Sovereignty Reviews — Ongoing by country | Conflicts and incidents — chronological register |
+| 2023 | Brussels / Nairobi — Sovereignty and procurement debates — Nairobi placement proposed | Historical locations — dated site development |
+| 2023 | Sovereignty Reviews | Corporate and institutional history — public chronology (Block 6A) |
+| 2024 | — — Greybridge Hearings | Global historical events and Core foundations (1962–2026) |
+| 2024 | Rusk testifies at Greybridge; Mercer family preparedness forum — Expanded draft | Notable historical people — public biographical chronology |
+| 2024 | Greybridge Hearings — Recommendations contested | Conflicts and incidents — chronological register |
+| 2024 | Heritage preparedness forum — Recorded | Conflicts and incidents — chronological register |
+| 2024 | Washington, D.C. / Greybridge designation — Hearings; Rusk testimony — Fictional | Historical locations — dated site development |
+| 2024 | Greybridge Hearings | Corporate and institutional history — public chronology (Block 6A) |
+| 2024 | Greybridge — Cindrix executives testify carefully. Nothing about the Initiative comes out. | Proposed Cindrix relationship chronology (source table) |
+| 2024–2025 | Heritage Ranch — Forum and membership controversy — Established | Historical locations — dated site development |
+| 2024–2025 | Greybridge and Orion contribute to public debate and proposed documentary/podcast culture. | Everyday life and cultural history (Block 7) |
+| 2025 | — — Orion Data Dispute | Global historical events and Core foundations (1962–2026) |
+| 2025 | Heritage access controversy — Unresolved | Conflicts and incidents — chronological register |
+| 2025 | Orion Data Dispute (a defunct contractor) | Corporate and institutional history — public chronology (Block 6A) |
+| 2025– | Orion Data Dispute — Live | Conflicts and incidents — chronological register |
+| 2025–2026 | Washington, D.C.; Manila; Briar Hollow — Oversight testimony; cargo records dispute; land transfer and road closure — Core foundation hooks | Historical locations — dated site development |
+| 2025–2026 | Briar Hollow road closure is a local story in the expanded draft; retain provisional status pending regional source verification. | Everyday life and cultural history (Block 7) |
+| 1 January 2026 | Recognizable functioning society, uneven infrastructure access, ordinary employment, family life and civic institutions. | Everyday life and cultural history (Block 7) |
+| 2026 | — — **Core baseline** | Global historical events and Core foundations (1962–2026) |
+| 2026 | Elias remains founder; Nathan organizes security; Rebecca administers teaching and membership — Established | Notable historical people — public biographical chronology |
+| 2026 | Institute remains active; separate Holdings, Cindrix and institute governance — Adopted working canon | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 2026 | Fragmented institutional lineage; no single controlling actor | Established GM foundations |
+| 2029 | Heritage Ranch — Entrance renamed The Heritage Settlement — Established | Historical locations — dated site development |
+| 2031 | Settlement offers relief under the emergency argument; protected dependency begins — Intermittent outages and shortages — **Signal Lost begins.** Failures become frequent; institutions expect recovery | Expanded chronology (source table) |
+| 2031–2033 | I. The Strain — Failures become frequent and then persistent. Institutions still function and still promise recovery. | Six overlapping phases (proposed labels and default trajectory) |
+| 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. | Everyday life and cultural history (Block 7) |
+| 2032 | Help increasingly carries obligations — Fuel becomes Fenwick's key constraint — Payment systems unreliable; local scrip and barter appear; communications thin | Expanded chronology (source table) |
+| 2033 | South Granary Dispute (proposed) — First evacuations from Fenwick; Kestrel Bay cut off — Late-2033 turn: first unrestored winters in many regions | Expanded chronology (source table) |
+| 2033–2035 | II. The Patchwork — Services survive in islands. Money weakens. Communities begin making their own arrangements. | Six overlapping phases (proposed labels and default trajectory) |
+| 2034 | **Working date:** Elias Mercer dies — Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap (proposed) — Islands of service; competing institutions emerge | Expanded chronology (source table) |
+| 2034–2037 | III. Competing Institutions — Utilities, councils, contractors, churches, cooperatives and private compounds compete to keep things running and to decide who gets what. | Six overlapping phases (proposed labels and default trajectory) |
+| 2035 | DZ-R11 — Nordic Shield — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2035–2036 | Ring of affiliated properties; stewards and registries — ORG-01 crews and ORG-03 volunteers hold services together — Delivery-era commerce ends; Blackbox fragments surface publicly | Expanded chronology (source table) |
+| 2036 | DZ-R01 — Atlantic Compact — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2037 | First Steward Walkout (proposed) — Fenwick dual councils (proposed) — Legitimacy contests begin | Expanded chronology (source table) |
+| 2037 | DZ-R12 — Central European Belt — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2037 | DZ-SET-002 — Alder Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2037–2039 | IV. Legitimacy Contests — The argument shifts from "who can fix it" to "who has the right to govern". | Six overlapping phases (proposed labels and default trajectory) |
+| 2038 | Rival accounts of agreements circulate — Fenwick ledger audit and merger; Aldane harbour board (proposed) — Councils diverge into democracies and patronage networks | Expanded chronology (source table) |
+| 2038 | DZ-R03 — Pacific Marches — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2038 | DZ-SET-037 — Fjord Relay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2039 | DZ-R09 — Southern Cone — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2039 | DZ-SET-070 — Han Relay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2039–2042 | V. Routes and Reach — Roads, bridges, ports and passes become the arteries of power. Localised violence follows control of movement. | Six overlapping phases (proposed labels and default trajectory) |
+| 2039–2042 | County Road Conflicts (dates approved in 08A) — Hollis Gap trades power for food; Alder Crossing seed exchange — Routes and reach; guilds, escorts and raids | Expanded chronology (source table) |
+| 2040 | DZ-R10 — Western Atlantic Europe — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2040 | DZ-SET-060 — Steppe Relay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2041 | DZ-R05 — Isthmus Corridor — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2041 | DZ-SET-015 — Aurora Landing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2042 | DZ-R19 — Monsoon Heartland — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2043 | DZ-R04 — Boreal Reach — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2043 | DZ-R20 — Eastern Pacific Arc — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2043–2045 | VI. Successor Authorities — New arrangements harden into the councils, cooperatives, guilds, enclaves and regimes that Dead Zone inherits. | Six overlapping phases (proposed labels and default trajectory) |
+| 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime — Example successor states settle — Successor authorities harden | Expanded chronology (source table) |
+| 2044 | DZ-R02 — Heartland Territories — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2044 | DZ-R17 — Levant and Gulf Corridor — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2045 | DZ-R06 — Antillean Waters — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2045 | DZ-R13 — Eastern Mediterranean Marches — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | Nathan (~61) and Rebecca (~57) rule most of the county — Dead Zone example states — **Dead Zone begins** | Expanded chronology (source table) |
+| 2046 | DZ-R07 — Equatorial Basin — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-R16 — Eastern and Southern African Reach — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-001 — Fenwick — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-003 — Port Aldane — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-008 — Prairie Junction — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-010 — Hollis Gap — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-019 — Canal Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-023 — Orinoco Landing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-030 — Pampa Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-036 — Polder Exchange — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-039 — Basalt Harbor — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-040 — Iron Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-045 — Dnieper Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-049 — Delta Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-052 — Mangrove Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-055 — Cape Breakwater — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-059 — Gulf Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-063 — Indus Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-064 — Deccan Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-068 — Jade Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-071 — Mekong Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-073 — Strait Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-076 — Southern Grain Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 onward | Dead Zone: knowledge persists through apprenticeships, recipes, oral histories, schoolbooks and records; regional outcomes vary. | Everyday life and cultural history (Block 7) |
+| 2047 | DZ-R14 — Saharan Rim — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-004 — Kestrel Bay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-007 — Red Fork — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-013 — Estuary Point — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-018 — Cayo Junction — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-020 — Cane Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-025 — Rio Claro Depot — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-027 — Piedra Alta — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-034 — Marais Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-041 — Vistula Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-043 — Reed Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-047 — Atlas Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-051 — Volta Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-054 — Lake Reed — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-057 — Salt Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-061 — Orchard Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-066 — Delta Reed — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-069 — Cedar Harbor — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-077 — Kauri Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-R08 — Andean Spine — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-R15 — Western Equatorial Africa — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-005 — Saint-Laurent Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-014 — Tamarack Station — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-017 — Sierra Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-021 — Blue Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-026 — Magdalena Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-031 — Austral Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-035 — Ribeira Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-044 — Stone Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-050 — Sahel Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-056 — Cedar Terrace — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-065 — Terai Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-075 — Red Earth Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-R18 — Inner Asian Steppe — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-011 — Rainward — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-016 — Copper Inlet — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-024 — Guiana Landing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-029 — Altiplano Forge — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-038 — Birch Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-053 — Rift Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-067 — Cinnamon Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-072 — Teak Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-078 — Reef Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-009 — Cedar Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-022 — Windward Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-028 — Quebrada Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-042 — Alpine Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-046 — Apennine Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-058 — Zagros Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-074 — Island Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-R21 — Southern Ocean Reach — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-012 — Juniper Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-032 — Willow Ferry — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-048 — Salt Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-062 — Pamir Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 
 ## Global historical events and Core foundations (1962–2026)
 
@@ -691,7 +1008,7 @@ All 27 companion files in this directory are now referenced, including the [hist
 
 Source authority: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, regions and settlements register, and Core canon decisions take precedence within their respective scopes. Later explicit approved decisions supersede older proposal wording. The editorial register contains superseded governance and principal-contractor caveats; the current 05D/05J decision and GM manuscript control. The duplicated Part VIII heading in the Core public manuscript requires cross-reference review before renumbering.
 
-Remaining audit: character identities and lifespans (9B), corporate/faction continuity (9C), regional reconciliation (9D), unified ordering and final verification (9E). No unresolved story decision is promoted to canon by this audit.
+Audit passes 9B–9E are recorded below; unresolved exceptions remain open. No unresolved story decision is promoted to canon by this audit.
 
 ## Character continuity audit (Block 9B)
 
@@ -706,3 +1023,7 @@ Northreach/Axiom: no named dossier located in main or expanding-history tree; in
 ## Regional and settlement audit (Block 9D)
 
 Direct source comparison confirms all 21 regional and 78 settlement identifiers, names and dates match the master table. Corrected obsolete allocation in notes/DEAD-ZONE-WORLD-EXPANSION.md (previous allocations summed to 82). Later approved 08A chronology establishes Heritage conflict and compact dates, not every incident detail. Regional recognition can postdate local settlement founding. Cape Breakwater's governing affiliation remains explicitly unresolved in 08B; do not equate trade with sovereignty. The 2046 era start and 2051 retrospective atlas remain distinct; the phrase 10–15 years after Signal Lost requires an explicit anchor (onset versus end) before changing era boundaries. Atlas workbook and detailed boundaries not independently verified in this pass.
+
+## Final verification and exceptions (Block 9E)
+
+Unified index contains 310 dated table references, sorted by starting year. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: Northreach/Axiom source recovery; repository-wide corporate rename scan; Cape Breakwater authority; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
