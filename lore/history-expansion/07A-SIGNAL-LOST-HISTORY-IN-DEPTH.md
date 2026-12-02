@@ -375,8 +375,8 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 | 2035–2036 | Ring of affiliated properties; stewards and registries | ORG-01 crews and ORG-03 volunteers hold services together | Delivery-era commerce ends; Blackbox fragments surface publicly |
 | 2037 | First Steward Walkout (proposed) | Fenwick dual councils (proposed) | Legitimacy contests begin |
 | 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board (proposed) | Councils diverge into democracies and patronage networks |
-| 2039–2042 | County Road Conflicts (proposed) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
-| 2043–2045 | Settlement Compact (proposed); territorial regime | Example successor states settle | Successor authorities harden |
+| 2039–2042 | County Road Conflicts (dates approved in 08A) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
+| 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime | Example successor states settle | Successor authorities harden |
 | **2046** | Nathan (~61) and Rebecca (~57) rule most of the county | Dead Zone example states | **Dead Zone begins** |
 
 ---
