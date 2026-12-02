@@ -364,7 +364,7 @@ Fishing communities consolidated around a landing with preservation and boat wor
 
 **Location:** South Africa. **Founded:** 2046 (Dead Zone).
 
-Port workers restored harbor and industrial repair facilities; trades with Cape Port Authority and Great Lakes Mutual Council. Atlas affiliation with the latter remains pending political reconciliation.
+Port workers restored harbor and industrial repair facilities. Cape Breakwater is governed by its local municipal council affiliated with the Cape Port Authority; it maintains commercial relations with the Great Lakes Mutual Council without political subordination. This H03 reconciliation supersedes the earlier proposed atlas affiliation.
 
 ## DZ-R17 — Levant and Gulf Corridor
 
@@ -516,7 +516,7 @@ Fishing families and traders established sheltered landing, preservation and boa
 
 ## Continuity notes
 
-Cape Breakwater's governing affiliation requires further faction review. Exact regional boundaries and era chronology remain subject to reconciliation. No new supplier prices or faction leadership are established by this record.
+Cape Breakwater's governing affiliation is reconciled to the Cape Port Authority (H03). Exact regional boundaries and era chronology remain subject to reconciliation. No new supplier prices or faction leadership are established by this record.
 
 ## Founding counts
 
