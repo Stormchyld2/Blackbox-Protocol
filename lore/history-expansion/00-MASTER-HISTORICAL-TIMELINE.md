@@ -250,6 +250,59 @@ Sources: [Corporate history](05-CORPORATE-HISTORY.md), [Expanded history](05A-CO
 
 Continuity flag: Dr. Martin Kessler, Veydran co-founder, shares a name with the former continuity administrator in 02A; identity or distinction requires explicit reconciliation. No merger of biographies is inferred. Cindrix leadership, facilities and restricted institutional chronology remain for subsequent sub-blocks.
 
+## Corporate history — Halden family and Cindrix leadership (Block 6B)
+
+**GM reference section; not for wholesale player publication.** Sources: [Halden origins](05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md), [Family and governance dossier](05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md). Public facts may be adapted only according to the source firewall. The November 26 governance decision supersedes earlier provisional governance labels; biographical and appointment dates remain provisional where specified.
+
+| Date | Milestone | Status |
+|---|---|---|
+| Early 1920s | Halden parents immigrate from Norway | Approved; 1922 proposed |
+| 1926 | Malcolm Halden born in Minneapolis | Approved |
+| 1944–1948 | BS electrical engineering, University of Minnesota | Approved |
+| 1948–1950 | MS electrical engineering, MIT | Approved |
+| 1950–1955 | Research engineer and systems analyst | Approved |
+| 1955–1959 | Senior research manager and interdisciplinary director | Approved |
+| 1960 | Halden Institute founded | Approved |
+| 1983 | Halden Holdings formation | Proposed date |
+| 1984 | Cindrix Corporation founded | Approved |
+| 1988 | Malcolm becomes chair emeritus; Samuel Voss succeeds him | Proposed tenure |
+| 1998 | Cindrix Market launches | Established |
+| 2001 | Malcolm dies | Approved |
+| 2002 | Family voting trust formed | Proposed date |
+| 2004 | Helena Ward succeeds Voss | Proposed tenure |
+| 2009 | Graham Keene joins Holdings board | Proposed |
+| 2012 | Rebecca Ivers joins Holdings board | Proposed |
+| 2016 | Marcus Bell joins Holdings board | Proposed |
+| 2017 | Miriam Calder succeeds Ward | Officeholder adopted; tenure proposed |
+| 2018 | Adrian Mercer appointed Cindrix CEO | Officeholder adopted; appointment date proposed |
+| 2020 | Elena Ortiz joins Holdings board | Proposed |
+| 2026 | Institute remains active; separate Holdings, Cindrix and institute governance | Adopted working canon |
+
+### Proposed family and leadership life dates
+
+- Einar Halden: 1895–1972 (proposed)
+- Ingrid Solberg Halden: 1898–1981 (proposed)
+- Eleanor Price Halden: 1929–2013; marriage 1953 (proposed)
+- Thomas Einar Halden: born 1956 (proposed)
+- Margaret Ingrid Halden: born 1960 (proposed)
+- Claire Halden: born 1984 (proposed)
+- Daniel Price: born 1988 (proposed)
+- Samuel Voss: 1939–2010 (proposed)
+- Helena Ward: born 1958 (proposed)
+- Miriam Calder: born 1971 (proposed)
+- Adrian Mercer: born 1969 (proposed)
+
+### Adopted 2026 governance snapshot
+
+- Halden Holdings LLC: seven directors, Thomas and Margaret co-chair; Claire family director. Independent directors Rebecca Ivers, Marcus Bell, Elena Ortiz and Graham Keene (individual details provisional).
+- Cindrix: distinct nine-member board, Thomas chair, Adrian Mercer CEO; Claire family-aligned director. Three family-aligned, four independent, one executive and one investor nominee.
+- Halden Institute: separate nonprofit; Margaret trustee chair, Dr. Miriam Calder executive director.
+- Cindrix economic ownership: 38% family, 12% employee/executive plans, 35% institutional/private investors, 15% other minority investors. Family ordinary voting power approximately 56%.
+- No automatic inheritance of office, no nonprofit ownership by Cindrix, no government authority by virtue of corporate title. Exact legal dates and detailed procedures remain provisional.
+- Adrian Mercer is unrelated to the Heritage family; Helena Ward has no established relation to Elias Ward. No future-era corporate fate is fixed.
+
+Classified research relationships and incidents remain in their GM sources and will be indexed separately in Block 6C.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
