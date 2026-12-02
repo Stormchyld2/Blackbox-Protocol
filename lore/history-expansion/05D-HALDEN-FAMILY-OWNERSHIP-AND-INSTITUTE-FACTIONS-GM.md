@@ -145,7 +145,7 @@ This structure gives player characters choices beyond choosing a good or bad sid
 | Einar and Ingrid Halden, Eleanor, Thomas, Margaret, Claire and Daniel | **New working proposal** | Family roster |
 | Family birth/death dates and professional histories | **New working proposal** | Chronology checked against 1960, 1984, 1991, 2001 and 2026 |
 | Halden Holdings LLC, family voting trust, 38% equity and 56% voting power | **New working proposal** | Legal/corporate canon decision; do not present as previously approved |
-| Nine-member Cindrix board and CEO Adrian Renshaw | **New working proposal** | Name reconciled in Block 9B |
+| Nine-member Cindrix board and CEO Adrian Renshaw | **Adopted working canon** | Name reconciled in Block 9B |
 | Malcolm, Voss, Ward and Calder leadership succession | **New working proposal** | Institute history |
 | Renn, Vale, Shah, Larkin and current faction leadership | **New working proposal** | Institute cast register |
 | Port Meridian warning subplot and three-file investigation | **Optional GM hooks** | Must not alter fixed incident responsibility |
