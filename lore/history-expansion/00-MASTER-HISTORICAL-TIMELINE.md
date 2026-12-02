@@ -95,6 +95,54 @@ Sources: [Public register](02-NOTABLE-PEOPLE.md), [Expanded draft](02A-NOTABLE-P
 
 Undated career records remain in the source biographies, including Sofia Valdez's emergency-management work, Cole's relief activities and Voss's agricultural cooperative. Do not infer exact dates from narrative order.
 
+## Conflicts and incidents — chronological register
+
+Sources: [Public conflict register](03-CONFLICTS-AND-INCIDENTS.md), [Expanded Core register](03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md). All named conflicts in this table are fictional. The expanded register is a draft; its additional dates and details retain provisional status. The table describes public knowledge as of 1 January 2026, not GM truth.
+
+| Years | Conflict | Status on 1 January 2026 |
+|---|---|---|
+| 1970s | Continuity and Custody Schism | Historical; argument continues |
+| 1996–97 | Civilian Boundary Debate | Historical; patchwork oversight remains |
+| 1998–2006 | Port Meridian Contract Dispute | Partly disclosed; records still sought |
+| 2004–06 | Meridian Accords jurisdiction debate | Framework in force; annexes classified |
+| 2005–10 | Auditable Logistics campaign (proposed) | Best practice, unevenly applied |
+| 2009–10 | Accountability Wave | Reforms in place |
+| 2012 | Cascadia Continuity Review | Lessons adopted; records dispute open |
+| 2013 | Contractor-Access Investigations | Mixed findings |
+| 2016–18 | Harrowgate Affair | Adjudicated; forgeries circulate |
+| 2016–19 | Heritage road and boundary dispute | Partly settled |
+| 2017 | Fragmentation Audit | Residual risks disputed |
+| 2018–19 | Legitimacy Debate | Ongoing politics |
+| 2020–22 | Heritage pandemic recruitment debate | Unresolved |
+| 2022 | Strait Lantern Disruption | Cause unknown |
+| 2023 | Sovereignty Reviews | Ongoing by country |
+| 2024 | Greybridge Hearings | Recommendations contested |
+| 2024 | Heritage preparedness forum | Recorded |
+| 2025 | Heritage access controversy | Unresolved |
+| 2025– | Orion Data Dispute | Live |
+
+### Dated incident milestones (expanded draft; provisional)
+
+- 1998: Port Meridian bid protests, union meetings and press coverage.
+- 1999: Administrative review opens; officials removed.
+- 2000–2003: Records-access litigation and partial releases.
+- 2005–2006: Later internal review reportedly finds original secrecy-first response improper.
+- 2016: Harrowgate reporting, hearings and resignations.
+- 2016–2018: Harrowgate prosecutions and civil litigation.
+- 2017: Access and audit reforms; fabricated documents circulate thereafter.
+- 2024: Daniel Rusk testifies at Greybridge.
+
+### Later-era conflicts — not Core player knowledge
+
+(player knowledge varies by date)
+**The Mercer Succession (2028 onward, fictional):** Elias loses practical control; Nathan and Rebecca reshape the institution. The 2029 renaming to The Heritage Settlement is a visible break.
+**South Granary Dispute (proposed 2033, fictional):** Allocation of food to affiliated and unaffiliated households becomes contentious.
+**First Steward Walkout (proposed 2037, fictional):** Administrators resign over compulsory membership and education policy.
+**County Road Conflicts (proposed 2039–2042, fictional):** A sequence of disputes over access, shipments, and security becomes violent. Responsibility varies by incident; do not depict all opponents as criminals or all Settlement residents as complicit.
+**Settlement Compact (proposed 2043–2045, fictional):** Dependent communities trade autonomy and service obligations for protection and access to resources.
+
+Continuity note: the County Road Conflicts and Settlement Compact dates are already used in the approved regional chronology; the original conflict register still labels them proposed. Retain both provenance and the approved dates pending final reconciliation. Distinguish allegations, documented findings and GM-only truth. Repeated events across sections are cross-references, not separate incidents.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
@@ -230,4 +278,4 @@ Communities argue over who may levy service obligations, adjudicate disputes, pr
 
 ## Outstanding integration
 
-Core manuscript reconciliation, conflicts, locations, corporate histories (including GM-only records), everyday life, in-depth Signal Lost history, and history integration register require source-by-source extraction. This index is not a completed continuity audit. Regional recognition differs from faction founding; the 2051 atlas is retrospective for earlier campaigns.
+Core manuscript reconciliation, locations, corporate histories (including GM-only records), everyday life, in-depth Signal Lost history, and history integration register require source-by-source extraction. This index is not a completed continuity audit. Regional recognition differs from faction founding; the 2051 atlas is retrospective for earlier campaigns.
