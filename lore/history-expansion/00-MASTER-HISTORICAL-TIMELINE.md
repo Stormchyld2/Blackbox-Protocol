@@ -392,6 +392,37 @@ Source: [Corporate locations and facilities](05G-CORPORATE-LOCATIONS-AND-FACILIT
 
 Seven headquarters cities are working canon; Cindrix and Halden Institute headquarters remain unresolved in the reviewed dossier. No street addresses, coordinates, site counts, classified facilities, staffing defaults or specific regional contracts are established. Facility archetypes remain proposals. Existing F17/F18/F23/F24 rules govern relevant assets and operations. Later regional dossiers must establish actual sites and dates before they enter the chronological register.
 
+## Corporate relationships and organizational integration (Block 6E)
+
+Sources: [Relationships](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), [Faction integration](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md), [Organization records](05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md), [Continuity audit](05J-CORPORATE-CONTINUITY-AUDIT.md). This is a 2026 relationship snapshot and conditional era reference, not a register of historical transactions.
+
+Cindrix supplies distribution and infrastructure, Veydran specialized science and medicine, and Vantrell financing and insurance. Their interdependence does not establish common ownership or command. The five specialist retailers retain independent identities. Illustrative disputes in 05F are scenario options, not dated events.
+
+### Three-era organizational objectives (scenario options, not fixed outcomes)
+
+| Organization | Core 2026 | Signal Lost 2031–2045 | Dead Zone 2046 onward |
+|---|---|---|---|
+| Halden Institute | Maintain independent research and legitimate oversight | Preserve research access and review disputed records | Protect archives and teach surviving technical knowledge |
+| Veydran Group | Complete a documented product safety review | Maintain validated treatments and specialist staff despite supply disruptions | Preserve clinical knowledge, safe production and trained practitioners |
+| Vantrell Group | Resolve a disputed infrastructure financing agreement | Reconcile obligations and preserve records when payments become unreliable | Determine whether surviving claims have legitimate local recognition |
+| Ridgeline Outfitters | Resolve a field-equipment recall with local customers | Keep a regional supply and instruction service operating | Support a guide-and-repair cooperative if staff choose to establish one |
+| Sentinel Supply Co. | Reconcile competing delivery commitments to responders and civilian customers | Allocate limited communications and protective equipment under existing obligations | Maintain or transfer repair expertise and usable stock to lawful local successors |
+| Ironfield Supply | Correct a defective industrial-parts shipment | Maintain a regional parts-and-repair network | Keep essential machinery repair skills and workshops functioning |
+| Harvest & Homestead | Renegotiate a supplier agreement without undermining a small grower | Keep seasonal seed and preservation supplies moving | Support community seed stewardship and grower networks where feasible |
+| CircuitPoint | Trace a nonconforming replacement component | Preserve repair services as imported components become scarce | Train local repairers and salvage usable electronic equipment |
+
+Cindrix remains ORG-04; the eight companion records have no new ORG identifiers pending review. F23 governs actual resources, relationships and authority. Record any successor separation date, actual control and assets independently; a surviving logo is not proof of corporate survival. No new mechanical values or mandatory collapse outcomes are established.
+
+### Corporate continuity audit disposition
+
+- CCA-01: Veydran 1974 and Vantrell 1981 founding caveats resolved by later working canon.
+- CCA-02: Cindrix 1984 parent founding and 1998 marketplace launch distinguished.
+- CCA-03: 2026 Halden governance model adopted; detailed biographies and legal dates remain provisional.
+- CCA-04: Headquarters and individual site dossiers remain open (see 6D).
+- CCA-05: F23 local ledgers and identifier review deferred.
+
+The source audit closes the corporate narrative milestone for its current phase, not the repository-wide audit. All eleven 05-series sources are now represented in Blocks 6A–6E. The identity collisions flagged in 6A and 6C remain open for Block 9. Northreach and other separately maintained faction histories require cross-reference review in the final audit.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
