@@ -72,6 +72,7 @@ Sources: [Public register](02-NOTABLE-PEOPLE.md), [Expanded draft](02A-NOTABLE-P
 | 1975 | Adewale Bako born | Proposed |
 | 1977 | Caleb Voss born | Proposed |
 | 1979 | Nadia Serrano born | Proposed |
+| 1981 | Sofia Valdez born | Proposed |
 | 1984 | Rina Mercado born | Proposed |
 | 1985 | Nathan Mercer born | Established |
 | 1989 | Rebecca Mercer born | Established |
