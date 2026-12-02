@@ -303,6 +303,59 @@ Continuity flag: Dr. Martin Kessler, Veydran co-founder, shares a name with the 
 
 Classified research relationships and incidents remain in their GM sources and will be indexed separately in Block 6C.
 
+## Classified institutional chronology (Block 6C) — GM ONLY
+
+Sources: [Classified Cindrix dossier](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md), [Core GM Secret History](../core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md). Do not export this section to player-facing books or website. The Core GM manuscript governs conflicts; approved principal-contractor direction is already incorporated there. All individual operations and detailed relationship milestones in 05B remain proposed unless independently established.
+
+### Established GM foundations
+
+| Date | Development |
+|---|---|
+| 1962–1963 | Looking Glass research; Halden Institute contributes intellectual framework under government authority |
+| 1970–1990 | Disputed Blackbox Architecture develops; not an active global network |
+| 1991 | Blackbox Initiative authorized; Cindrix selected as principal private contractor |
+| 1998 | Port Meridian improper commercial favoritism and suppression of complete inquiry; a Vantrell-linked investment group benefits |
+| 2004 | Meridian Accords |
+| 2005–2006 | Formal Blackbox Protocol procedures |
+| 2006 | Internal review identifies Port Meridian secrecy-first failure |
+| 2016 | Harrowgate unlawful monitoring, accountability and restricted discovery of Initiative lineage |
+| 2017 | Fragmentation Audit establishes that no single body can reliably inventory all surviving descendants |
+| 2026 | Fragmented institutional lineage; no single controlling actor |
+
+### Proposed Cindrix relationship chronology (source table)
+
+| Years | What the public saw | GM truth (proposed detail) |
+|---|---|---|
+| 1987–1991 | A supplier doing Gulf contracting | Allied planners note Cindrix's speed, discretion and communications skill in Earnest Will and Desert Storm. |
+| 1991 | Nothing | Cindrix is among the first private organisations given long-term Initiative responsibilities: emergency communications interoperability, secure logistics and records redundancy. |
+| 1992 | Cindrix wins more government work | The "first continuity contracts" set common technical standards; Cindrix writes or co-writes several and builds the hardware. Field Services Group 7 is formed. |
+| 1993–1994 | Cindrix's "ascent" through communications and systems integration | Steady Initiative funding pays for acquisitions of specialist firms, many chosen because the Initiative needed their capabilities. |
+| 1995 | A successful multinational relay exercise | Cindrix supplies and maintains most of the North Atlantic Relay Exercise equipment. The disputed maintenance records are Cindrix's. |
+| 1998 | Cindrix Market launches | The marketplace runs on a national warehouse and freight network built and partly funded for continuity logistics. Retail makes that network pay for itself and gives it a public purpose. |
+| 1999–2000 | Y2K work | Cindrix staff take part in Initiative-linked continuity planning under ordinary contracts. |
+| 2001–2003 | Security boom; Iraq | Initiative-derived coordination systems, many Cindrix-built, are extended into security work. Cindrix's Iraq contracting runs alongside Seven's classified tasks. |
+| 2004–2006 | Meridian Accords; "Blackbox Protocol" procedures | Cindrix is an approved contractor under the classified annexes and operates several systems governed by the new Protocol procedures. |
+| 2007–2015 | Expansion into cloud, payments, infrastructure | Protocol-standard systems are folded into Cindrix Cloud, Communications and Infrastructure. Counties and utilities buy them without knowing their origins. |
+| 2016 | Harrowgate (another contractor) | Cindrix is not the Harrowgate contractor, but its lawyers see how close it came. Seven is dissolved. |
+| 2017 | Fragmentation Audit | Several of the systems no one can trace passed through Cindrix acquisitions. The legacy component in GM Secret History section 7 is one of them. |
+| 2024 | Greybridge | Cindrix executives testify carefully. Nothing about the Initiative comes out. |
+
+### Proposed classified operations
+
+- Operation Ashfall, 1994 (proposed)
+- Operation Saltline, 1999 (proposed)
+- Operation Northlight, 2006 (proposed)
+- Operation Quiet Ledger, 2014 (proposed)
+
+Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 2016 remain proposed. Operation details and possible links to Orion and legacy systems remain in 05B; do not promote them to established history. Port Meridian Cindrix involvement remains a flexible variable, default no. Harrowgate is not attributed to Cindrix. Continuity Zero is not a global override. Real wars and disasters were not caused by fictional institutions.
+
+### Continuity flags
+
+- Adrian Mercer: deceased continuity planner in Core GM history versus serving Cindrix CEO in 05D. Do not conflate; resolve name collision before publication.
+- Martin Kessler: former senior official versus Veydran co-founder; identity unresolved (6A).
+- 05B requests incorporation of principal-contractor status into Core GM history; current section 7 already contains it. No additional amendment required for that point.
+- Master timeline contains restricted material: treat the entire compilation as GM/editorial reference, not a player handout. Public exports require separate filtering.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
