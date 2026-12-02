@@ -423,6 +423,47 @@ Cindrix remains ORG-04; the eight companion records have no new ORG identifiers 
 
 The source audit closes the corporate narrative milestone for its current phase, not the repository-wide audit. All eleven 05-series sources are now represented in Blocks 6A–6E. The identity collisions flagged in 6A and 6C remain open for Block 9. Northreach and other separately maintained faction histories require cross-reference review in the final audit.
 
+## Everyday life and cultural history (Block 7)
+
+Sources: [Everyday life and culture](06-EVERYDAY-LIFE-AND-CULTURE.md), [Expanded social history](06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md). The latter is a player-safe expanded draft; new social details and vignettes remain proposed. Broad real-world trends are background, not new fictional divergence events.
+
+| Period | Social and technological development |
+|---|---|
+| 1960s–1980s | Broadcast media, landlines, paper archives and industrial controls coexist with specialized computer networks. |
+| 1990s | Personal computing and public web reshape work and commerce; contractor economy expands. CircuitPoint opens in 1992; Cindrix Market in 1998; Y2K planning creates historical records. |
+| 1999 | Port Meridian union newsletter is an illustrative cultural artifact, not a separately verified publication. |
+| 2000s | Mobile phones, digital logistics, online marketplaces and networked finance spread unevenly. |
+| 2008 | Financial crisis shapes careers and household security; Heritage Ranch established (see authoritative Heritage chronology). |
+| 2010s | Smartphones, social platforms, cloud services and advertising expand; 2016 Harrowgate intensifies privacy debate. |
+| 2020–2021 | Pandemic shortages encourage household preparedness; remote work, telehealth and gardening expand (expanded draft context). |
+| 2020–2026 | Digital public services, emerging AI, supply-chain concerns and persistent cash/paper alternatives coexist. |
+| 2024–2025 | Greybridge and Orion contribute to public debate and proposed documentary/podcast culture. |
+| 2025–2026 | Briar Hollow road closure is a local story in the expanded draft; retain provisional status pending regional source verification. |
+| 1 January 2026 | Recognizable functioning society, uneven infrastructure access, ordinary employment, family life and civic institutions. |
+| 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. |
+| 2046 onward | Dead Zone: knowledge persists through apprenticeships, recipes, oral histories, schoolbooks and records; regional outcomes vary. |
+
+### Core cultural baseline and proposed expansion
+
+Established themes: household obligations, employment and skilled trades, regional cultural diversity, religious and secular community support, ordinary preparedness and contested public memory. Expanded draft covers education, healthcare and accessibility, care work, foodways, transport, law and civic life, seasonal routines, language, humor and illustrative daily-life vignettes. No new NPC identity or facility is established by a vignette.
+
+Proposed media names: The Meridian Ledger, Countyline Radio and Repair Commons; collision checks remain outstanding. Proposed scandal slang, Heritage open days and documentary genre have no fixed founding dates. Heritage's voluntary founding ideal must remain distinct from later coercive governance. Sheriff Helen Mercer is explicitly unrelated to the Texas Mercer family.
+
+### 2026 dependencies carried into later eras (proposed descriptive table)
+
+| Area | What most people in 2026 rely on | What fewer people know how to do |
+|---|---|---|
+| Food | Supermarkets, delivery, long supply chains | Growing, preserving, butchering, storing |
+| Water | Treated municipal supply | Purifying, finding, storing at scale |
+| Power and heat | The grid, gas, fuel deliveries | Running and repairing generators, wood heat |
+| Communication | Phones, internet, messaging | Radio, written messages, local networks |
+| Money | Cards, apps, bank balances | Barter, valuing goods, keeping ledgers |
+| Health | Pharmacies, hospitals, clinics | First aid beyond basics, herbal and field care |
+| Transport | Cars, fuel stations, roads, deliveries | Mechanical repair, animal care, navigation without GPS |
+| Information | Search engines, social feeds | Verifying sources, keeping paper records |
+
+These are descriptive tendencies, not mechanical modifiers or universal character limitations. Rules govern skills, wealth and transitions. No future collapse outcome is fixed by the Core cultural dossier.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
