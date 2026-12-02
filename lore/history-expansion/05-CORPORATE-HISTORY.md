@@ -13,7 +13,7 @@ Companion to CORPORATE-AND-RETAIL-GUIDE.md and ORGANIZATIONS.md. This narrative 
 **Cross-era legacy:** In Signal Lost, distribution hubs and trained staff may become indispensable even as systems degrade. In Dead Zone, individual depots or subsidiaries may survive as independent enclaves, guilds, or abandoned infrastructure. These are scenario-dependent possibilities.
 
 ## Veydran Group
-**Public identity:** Science, biotechnology, pharmaceuticals, medical technology, and advanced materials. The later 05E starter biography establishes **1974** as its founding year and names **Dr. Evelyn Veydran** and **Dr. Martin Kessler** as founders, with **Dr. Celia Veydran** as 2026 CEO. These details are adopted **working canon**, not independently established earlier history.
+**Public identity:** Science, biotechnology, pharmaceuticals, medical technology, and advanced materials. The later 05E starter biography establishes **1974** as its founding year and names **Dr. Evelyn Veydran** and **Dr. Martin Havelock** as founders, with **Dr. Celia Veydran** as 2026 CEO. These details are adopted **working canon**, not independently established earlier history.
 
 **Historical tensions:** Intellectual-property control versus access to treatment; research speed versus informed consent; public grant conditions versus confidential commercial work. Veydran personnel may collaborate with hospitals and universities, compete with Cindrix Health, and depend on specialized suppliers. Ethical researchers and exploitative managers can coexist.
 
