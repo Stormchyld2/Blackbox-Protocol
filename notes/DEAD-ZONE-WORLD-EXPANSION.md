@@ -9,7 +9,7 @@ The Blackbox-Protocol repository is authoritative for world lore, factions, sett
 ## Approved scope
 - 78 named settlements worldwide, retaining Fenwick, Alder Crossing, Port Aldane, Kestrel Bay, Hollis Gap and The Heritage Settlement.
 - Expand factions by geographical region; preserve existing identities and continuity.
-- Exactly 15 existing supplier brands operate as chains across the 78 settlements, with 2–12 distinct chain branches per settlement according to population, resources and needs. Branches retain local inventories, prices, payment and restrictions. Existing brand names are retained even where they contain a founding settlement name.
+- Exactly 15 existing supplier brands operate as chains across the 78 settlements, with 2–12 distinct chain branches per settlement according to population, resources and needs. All branches of a chain share one master inventory; local currency, asking prices, payment and restrictions are settlement-specific. Campaign stock remains GM-controlled. Existing brand names are retained even where they contain a founding settlement name.
 - Record local currency, scrip, chits, labor credits or barter terms per settlement; no universal exchange rate. Each saleable item has a defined local asking price and unit or explicit barter quote, consistent with F18.
 - Dedicated Dead Zone equipment catalogue emphasizing sustainable local production and repairable salvage. Advanced pre-collapse technology is exceptional acquisition rather than routine retail. Preserve Core catalogue separately.
 - Supplier records include stable IDs, settlement, proprietor, specialty, stock, local prices, payment methods and restrictions. Appropriate inventory may repeat across stores.
@@ -25,7 +25,7 @@ The Blackbox-Protocol repository is authoritative for world lore, factions, sett
 Total: 78 settlements across 21 regions. Existing fictional regions remain local subregions; exact placement requires continuity review.
 
 ## Website filtering
-Dead Zone Suppliers uses cascading Region → Settlement → Supplier branch filters, with an optional item search across the selected scope. Changing region clears incompatible settlement selections. All-regions and all-settlements views remain available. Branch identity, not chain identity alone, determines inventory and local price. Existing 15 chain brands are preserved; no additional chain brands without owner approval.
+Dead Zone Suppliers uses cascading Region → Settlement → Supplier branch filters, with an optional item search across the selected scope. Changing region clears incompatible settlement selections. All-regions and all-settlements views remain available. Chain identity determines the shared inventory; settlement identity determines local price and payment. Existing 15 chain brands are preserved; no additional chain brands without owner approval.
 
 ## Work blocks
 DZ-01 worldwide settlement register; DZ-02 regional factions; DZ-03 settlement profiles and histories; DZ-04 currencies, economies and trade routes; DZ-05 dedicated equipment catalogue; DZ-06 named suppliers and proprietors; DZ-07 inventories and prices; DZ-08 website integration; DZ-09 application integration; DZ-10 continuity, balance and technical verification.
