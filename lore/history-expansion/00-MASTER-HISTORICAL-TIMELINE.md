@@ -4,6 +4,22 @@
 
 This chronological index supplements the detailed historical archive. Source records retain authority. GM-only material must be separately labeled before publication. No uncertain dates are silently reconciled.
 
+## Global historical events and Core foundations (1962–2026)
+
+Sources: [Global events](01-GLOBAL-EVENTS.md) and [In-depth public history](01A-GLOBAL-EVENTS-IN-DEPTH.md). The latter is an expanded draft; the [authoritative Core manuscript](../core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md) takes precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
+
+| Year | Real event | Fictional divergence |
+|
+
+
+### Additional dated context in the expanded draft
+
+- 2011 onward: networked public life and limited fictional contractor contributions.
+- 2014–2015: corporate rivalry and regional realignment.
+- 2018–2019: legitimacy debate and accountability reforms.
+- 2021: uneven recovery and institutional dependence.
+- 2024–2025: Heritage preparedness forum and former-member reporting (specific placement proposed in draft).
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
@@ -139,4 +155,4 @@ Communities argue over who may levy service obligations, adjudicate disputes, pr
 
 ## Outstanding integration
 
-Global events, notable people, conflicts, locations, corporate histories (including GM-only records), everyday life, in-depth Signal Lost history, and history integration register require source-by-source extraction. This index is not a completed continuity audit. Regional recognition differs from faction founding; the 2051 atlas is retrospective for earlier campaigns.
+Core manuscript reconciliation, notable people, conflicts, locations, corporate histories (including GM-only records), everyday life, in-depth Signal Lost history, and history integration register require source-by-source extraction. This index is not a completed continuity audit. Regional recognition differs from faction founding; the 2051 atlas is retrospective for earlier campaigns.
