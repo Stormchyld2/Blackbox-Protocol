@@ -15,6 +15,9 @@ The Blackbox-Protocol repository is authoritative for world lore, factions, sett
 - Supplier records include stable IDs, settlement, proprietor, specialty, stock, local prices, payment methods and restrictions. Appropriate inventory may repeat across stores.
 - Public website excludes GM-only information; campaign stock and transactions remain GM-controlled.
 
+## Canonical Dead Zone world geography
+The entire Dead Zone world is divided into exactly 21 geographical regions. This is the era-wide geographical framework, not merely a website or commercial classification. All regional lore, factions, settlements, territories, trade routes, economies and campaign geography use this framework. The initial 78 documented settlements do not constitute an exhaustive census of surviving communities. Regional boundaries and names below remain working proposals pending detailed geography; geographical regions are not necessarily unified political jurisdictions. This framework does not automatically apply to Core or Signal Lost.
+
 ## Regional allocation (21 regions; proposed distribution)
 - Eastern North America: 5; Central North America: 4; Western North America: 4; Northern North America: 3.
 - Central America: 3; Caribbean: 3.
