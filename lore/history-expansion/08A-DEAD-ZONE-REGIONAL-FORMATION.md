@@ -2,9 +2,11 @@
 
 **Status: Canon approved by Jason, 2026-12-02.**
 
-The 21 regions are geographical divisions of the entire Dead Zone world, not necessarily unified nations or universally recognized borders. Formation occurred unevenly during Signal Lost and the transition to Dead Zone, 10–15 years after Signal Lost. Exact founding years and detailed boundaries remain pending chronology and geography reconciliation. Modern country references describe geography, not a claim about present-day sovereignty or surviving statehood.
+The 21 regions are geographical divisions of the entire Dead Zone world, not necessarily unified nations or universally recognized borders. Formation occurred unevenly during Signal Lost and the transition to Dead Zone, 10–15 years after Signal Lost. Regional recognition dates below are approved working canon; detailed boundaries remain pending. Recognition is not a universal declaration of independence or a single worldwide partition treaty. Modern country references describe geography, not a claim about present-day sovereignty or surviving statehood.
 
 ## DZ-R01 — Atlantic Compact
+
+**Regional formation / recognition:** 2036 — Signal Lost. Emergency municipal jurisdictions became permanent as federal and provincial service coverage contracted; coastal delegates adopted the regional identity.
 
 **Former territories:** Eastern United States, Atlantic Canada and Quebec.
 
@@ -16,6 +18,8 @@ Municipal governments assumed national and provincial service responsibilities d
 
 ## DZ-R02 — Heartland Territories
 
+**Regional formation / recognition:** 2044 — Signal Lost. Competing agricultural jurisdictions and territorial regimes became recognizable as a distinct interior region; Heritage's 2043–2045 Settlement Compact remained a local process.
+
 **Former territories:** Central United States, Great Plains, Texas, Gulf interior and southern Canadian prairies.
 
 **Principal authority:** Heritage Territory; Prairie Mutual League.
@@ -25,6 +29,8 @@ Municipal governments assumed national and provincial service responsibilities d
 Agricultural communities gained influence as national distribution failed. Farming agreements formed the Prairie Mutual League, while Heritage expanded through centralized administration, protection agreements and compulsory obligations. Nathan and Rebecca Mercer rule from the former Heritage Ranch across its fictional Texas county, neighboring agricultural communities and selected trade corridors, not the entire Heartland. Independent settlements and rivals remain.
 
 ## DZ-R03 — Pacific Marches
+
+**Regional formation / recognition:** 2038 — Signal Lost. Western emergency water districts began coordinating across former administrative boundaries as central agencies delegated responsibilities they could no longer sustain.
 
 **Former territories:** Western United States and British Columbia.
 
@@ -36,6 +42,8 @@ Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transpo
 
 ## DZ-R04 — Boreal Reach
 
+**Regional formation / recognition:** 2043 — Signal Lost. Northern relay districts adopted a common geographic designation after distant administrations could no longer reliably supply isolated communities.
+
 **Former territories:** Northern Canada, Ontario, northern Manitoba, Labrador and Alaska.
 
 **Principal authority:** Northern Relay Council.
@@ -45,6 +53,8 @@ Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transpo
 Isolation from fuel, transport and communications encouraged hunting, fishing, forestry, local energy and seasonal trade. Communications operators established relays; the Council coordinates emergency assistance, winter preparations and supplies. Most settlements govern themselves; vast areas lack organized control.
 
 ## DZ-R05 — Isthmus Corridor
+
+**Regional formation / recognition:** 2041 — Signal Lost. Transport districts negotiated independent passage and commercial administration as national oversight became uneven.
 
 **Former territories:** Mexico, Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.
 
@@ -56,6 +66,8 @@ Fragmented international transport increased the importance of roads, ports and 
 
 ## DZ-R06 — Antillean Waters
 
+**Regional formation / recognition:** 2045 — Signal Lost. Island administrations recognized a shared maritime region while retaining separate political jurisdictions.
+
 **Former territories:** Cuba, Haiti, Dominican Republic, Jamaica, Bahamas, Antigua and Barbuda, Barbados, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago, and Caribbean dependencies.
 
 **Principal authority:** Island Harbor Accord.
@@ -65,6 +77,8 @@ Fragmented international transport increased the importance of roads, ports and 
 Import disruption encouraged fishing, agriculture, rainwater collection and local vessels. Harbor authorities and traders established navigation standards, recognized ports and mutual assistance, forming the Accord. Participating harbors retain independence; successor governments and competing authorities persist.
 
 ## DZ-R07 — Equatorial Basin
+
+**Regional formation / recognition:** 2046 — Dead Zone. River districts became the practical units of distribution and administration as national networks fragmented.
 
 **Former territories:** Colombia, Venezuela, Guyana, Suriname, Brazil and French Guiana.
 
@@ -76,6 +90,8 @@ As roads deteriorated, river communities, farmers and merchants built waterway t
 
 ## DZ-R08 — Andean Spine
 
+**Regional formation / recognition:** 2048 — Dead Zone. Highland districts recognized a common regional identity after years of local irrigation governance; earlier settlements retained their founding dates.
+
 **Former territories:** Ecuador, Peru and Bolivia.
 
 **Principal authority:** Highland Water Compact.
@@ -85,6 +101,8 @@ As roads deteriorated, river communities, farmers and merchants built waterway t
 Mountain isolation elevated reliable water, terraces and adapted farming. Agreements maintaining irrigation, distributing resources and resolving water disputes became the Compact. Communities retain autonomy; influence centers on productive highland districts.
 
 ## DZ-R09 — Southern Cone
+
+**Regional formation / recognition:** 2039 — Signal Lost. Agricultural provinces and port districts formalized independent distribution arrangements amid declining national coordination.
 
 **Former territories:** Argentina, Chile, Uruguay, Paraguay, Falkland Islands and South Atlantic dependencies.
 
@@ -96,6 +114,8 @@ Agricultural producers, livestock farmers, grain storage operators and port admi
 
 ## DZ-R10 — Western Atlantic Europe
 
+**Regional formation / recognition:** 2040 — Signal Lost. Municipal emergency administrations formalized cross-border civil agreements without requiring dissolution of every former state.
+
 **Former territories:** United Kingdom, Ireland, France, Belgium, Netherlands, Luxembourg, Spain, Portugal, Monaco and Andorra.
 
 **Principal authority:** Atlantic Civic League.
@@ -105,6 +125,8 @@ Agricultural producers, livestock farmers, grain storage operators and port admi
 Municipal administrations assumed food, healthcare, security and infrastructure duties as national institutions struggled. Cross-border service and commerce agreements became the League. Representative and civil institutions persist with local variation; influence centers on urban districts, ports and agricultural corridors.
 
 ## DZ-R11 — Nordic Shield
+
+**Regional formation / recognition:** 2035 — Signal Lost. Utility districts adopted cross-border emergency jurisdictions as national agencies delegated winter service responsibilities.
 
 **Former territories:** Iceland, Norway, Sweden, Finland, Denmark, Greenland, Faroe Islands, Estonia, Latvia and Lithuania.
 
@@ -116,6 +138,8 @@ Heating, electricity, water and winter preparedness drove cooperation between en
 
 ## DZ-R12 — Central European Belt
 
+**Regional formation / recognition:** 2037 — Signal Lost. Industrial municipalities established independent production and transport districts where national coordination failed.
+
 **Former territories:** Germany, Poland, Czechia, Slovakia, Austria, Switzerland, Liechtenstein and Hungary.
 
 **Principal authority:** Central Works Federation.
@@ -125,6 +149,8 @@ Heating, electricity, water and winter preparedness drove cooperation between en
 Workshops, factories, rail depots and technical schools supported recovery. Municipalities and skilled labor organizations cooperated to preserve machinery, train workers and maintain transport. The Federation's influence follows manufacturing capacity and connected industrial districts.
 
 ## DZ-R13 — Eastern Mediterranean Marches
+
+**Regional formation / recognition:** 2045 — Signal Lost. Successor administrations and local authorities recognized separate jurisdictions amid unresolved territorial claims.
 
 **Former territories:** Ukraine, Belarus, Moldova, Romania, Bulgaria, Greece, Albania, North Macedonia, Serbia, Montenegro, Bosnia and Herzegovina, Croatia, Slovenia, Kosovo, Italy, San Marino, Vatican City, Malta and European Russia west of the Urals.
 
@@ -136,6 +162,8 @@ Political divisions and uneven failures prevented unified authority. Former gove
 
 ## DZ-R14 — Saharan Rim
 
+**Regional formation / recognition:** 2047 — Dead Zone. Water districts and caravan authorities established a regional identity around surviving routes, without claiming the desert as a unified state.
+
 **Former territories:** Morocco, Algeria, Tunisia, Libya, Egypt, Sudan and Western Sahara.
 
 **Principal authority:** Oasis Passage Accord.
@@ -145,6 +173,8 @@ Political divisions and uneven failures prevented unified authority. Former gove
 Fuel, water and transport failures reorganized communities around reliable water and productive land. Coastal maritime trade and inland caravans persisted. Agreements among water administrators, merchants and councils formed the Accord, whose influence follows wells and trade corridors rather than the desert interior.
 
 ## DZ-R15 — Western Equatorial Africa
+
+**Regional formation / recognition:** 2048 — Dead Zone. Market towns formalized a commercial regional framework amid multiple surviving governments and local jurisdictions.
 
 **Former territories:** Mauritania, Mali, Niger, Chad, Senegal, Gambia, Guinea, Guinea-Bissau, Sierra Leone, Liberia, Côte d’Ivoire, Ghana, Togo, Benin, Burkina Faso, Nigeria, Cameroon, Central African Republic, Equatorial Guinea, Gabon, Republic of the Congo, Democratic Republic of the Congo, Cabo Verde and São Tomé and Príncipe.
 
@@ -156,6 +186,8 @@ Commerce shifted toward local markets, farms, waterways and ports. Merchant and 
 
 ## DZ-R16 — Eastern and Southern African Reach
 
+**Regional formation / recognition:** 2046 — Dead Zone. Great Lakes councils and southern port districts consolidated distinct spheres of influence within a shared geographical designation.
+
 **Former territories:** Eritrea, Djibouti, Ethiopia, Somalia, South Sudan, Kenya, Uganda, Rwanda, Burundi, Tanzania, Angola, Zambia, Malawi, Mozambique, Zimbabwe, Botswana, Namibia, South Africa, Lesotho, Eswatini, Madagascar, Comoros, Mauritius and Seychelles.
 
 **Principal authority:** Great Lakes Mutual Council; Cape Port Authority.
@@ -165,6 +197,8 @@ Commerce shifted toward local markets, farms, waterways and ports. Merchant and 
 Great Lakes farming, fishing and municipal communities formed the Mutual Council through food, water and trade cooperation. Southern maritime and industrial communities organized around ports and repair facilities, forming the Cape Port Authority. Neither governs the whole region; successor governments and independent authorities remain.
 
 ## DZ-R17 — Levant and Gulf Corridor
+
+**Regional formation / recognition:** 2044 — Signal Lost. Successor authorities negotiated resource corridors and recognized a common geographical designation without settling sovereignty disputes.
 
 **Former territories:** Türkiye, Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Iraq, Iran, Saudi Arabia, Kuwait, Bahrain, Qatar, United Arab Emirates, Oman, Yemen, Armenia, Azerbaijan and Georgia.
 
@@ -176,6 +210,8 @@ Supply and infrastructure deterioration pressured water, agriculture and transpo
 
 ## DZ-R18 — Inner Asian Steppe
 
+**Regional formation / recognition:** 2049 — Dead Zone. Caravan districts formalized regional passage arrangements after years of fragmented inland administration.
+
 **Former territories:** Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, Mongolia and Asian Russia east of the Urals.
 
 **Principal authority:** Steppe Transit Compact.
@@ -185,6 +221,8 @@ Supply and infrastructure deterioration pressured water, agriculture and transpo
 Fuel and mechanized transport decline increased isolation. Livestock, seasonal movement, local transport and caravan trade supported adaptation. Merchant and council agreements on passage, markets and resources formed the Compact. Its authority follows routes and towns; vast areas remain independent or lack permanent government.
 
 ## DZ-R19 — Monsoon Heartland
+
+**Regional formation / recognition:** 2042 — Signal Lost. Watershed and agricultural districts assumed regional service responsibilities while surviving national and local governments retained uneven authority.
 
 **Former territories:** Afghanistan, Pakistan, India, Nepal, Bhutan, Bangladesh, Sri Lanka and Maldives.
 
@@ -196,6 +234,8 @@ Population and agricultural and transport dependencies created severe pressures.
 
 ## DZ-R20 — Eastern Pacific Arc
 
+**Regional formation / recognition:** 2043 — Signal Lost. Coastal administrations established maritime districts as inland successor authorities followed separate political paths.
+
 **Former territories:** China, Japan, North Korea, South Korea, Taiwan, Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, Philippines, Brunei and Timor-Leste.
 
 **Principal authority:** Eastern Harbor Exchange; inland successor administrations.
@@ -205,6 +245,8 @@ Population and agricultural and transport dependencies created severe pressures.
 Industrial and maritime assets supported recovery despite supply-chain vulnerability. Coastal harbors, shipyards, workshops and farms renewed trade; the Exchange coordinates ports and commercial standards. Inland governments followed distinct paths, retaining national institutions or forming independent administrations and factions.
 
 ## DZ-R21 — Southern Ocean Reach
+
+**Regional formation / recognition:** 2051 — Dead Zone. Port and island authorities adopted a widely recognized geographical framework after years of separate recovery; Antarctica remained a geographic assignment only.
 
 **Former territories:** Australia, New Zealand, Papua New Guinea, Fiji, Solomon Islands, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Palau, Marshall Islands, Federated States of Micronesia, Pacific dependencies and Antarctica.
 
@@ -216,4 +258,8 @@ Shipping and aviation deterioration isolated Pacific communities. Local agricult
 
 ## Continuity and further development
 
-Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American internal boundaries require clarification; exact formation dates, capitals, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
+Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American internal boundaries require clarification; exact faction founding dates, capitals, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
+
+## Regional reorganization chronology
+
+2035–2039: five regions emerge through emergency delegation and administrative fragmentation. 2040–2045: nine further regions become recognizable as temporary jurisdictions harden into durable arrangements. 2046–2051: seven further regions consolidate. The complete 21-region atlas represents the 2051 baseline; earlier campaigns use the geography retrospectively and may encounter regions before formal recognition. Existing settlement founding dates remain unchanged. Heritage Ranch (2008), County Road Conflicts (2039–2042), Settlement Compact (2043–2045), and Red Fork (2047) retain their established chronology. No single government partitions the entire world.
