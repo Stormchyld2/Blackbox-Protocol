@@ -356,6 +356,42 @@ Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 201
 - 05B requests incorporation of principal-contractor status into Core GM history; current section 7 already contains it. No additional amendment required for that point.
 - Master timeline contains restricted material: treat the entire compilation as GM/editorial reference, not a player handout. Public exports require separate filtering.
 
+## Corporate locations and facilities (Block 6D)
+
+Source: [Corporate locations and facilities](05G-CORPORATE-LOCATIONS-AND-FACILITIES.md), with 05E as authority for established headquarters. This is a **2026 snapshot**, not a dated facility-opening chronology. The source supplies no individual facility opening dates. Corporate founding dates remain in 6A.
+
+| Organization | Established 2026 headquarters city | Proposed facilities for setting development |
+|---|---|---|
+| **Cindrix Corporation** | **Not yet fixed in the reviewed corporate dossiers** | Corporate headquarters city to be selected after continuity review; regional fulfillment, communications, infrastructure and field-service sites |
+| **Halden Institute** | **Not yet fixed as a formal headquarters address or city** | A research and administrative campus consistent with Malcolm Halden's Minneapolis origins, without treating his birthplace as proof of the institute's present location |
+| **Veydran Group** | **Cambridge, Massachusetts** | Research headquarters, clinical manufacturing support, specialist distribution and regional laboratory offices |
+| **Vantrell Group** | **New York, New York** | Executive headquarters, regional underwriting and investment offices, property-management and records sites |
+| **Ridgeline Outfitters** | **Boise, Idaho** | Flagship outfitter, regional gear warehouse, repair and instruction center |
+| **Sentinel Supply Co.** | **Colorado Springs, Colorado** | Institutional sales headquarters, equipment inspection and distribution depot, field-training demonstration facility |
+| **Ironfield Supply** | **Columbus, Ohio** | Headquarters, industrial parts distribution center, contractor-service branches |
+| **Harvest & Homestead** | **Des Moines, Iowa** | Headquarters, seed and agricultural distribution, grower-support offices |
+| **CircuitPoint** | **Austin, Texas** | Headquarters, electronics distribution, component counter and technical-service center |
+
+### Regional placement options (not established branches)
+
+| Campaign location | Proposed corporate presence |
+|---|---|
+| Pittsburgh | Contractor service, parts supply or technical office |
+| Washington, D.C. | Regulatory, contract or liaison office |
+| Manila | Shipping, procurement and communications partnerships |
+| London | Financing or corporate records inquiry |
+| Nairobi | Technology or emergency communications partnership |
+| Briar Hollow, West Virginia | Hardware supplier, delivery route or field technician |
+
+### Era transitions (conditional)
+
+- **2031–2045, Signal Lost:** Distribution, laboratory and regional office operations may be disrupted or adapted; no fixed site closure or transfer dates.
+- **2046 onward, Dead Zone:** Former facilities may become workshops, grower-administered warehouses, technical centers or archives. Signage does not establish current ownership or control.
+
+### Editorial boundaries
+
+Seven headquarters cities are working canon; Cindrix and Halden Institute headquarters remain unresolved in the reviewed dossier. No street addresses, coordinates, site counts, classified facilities, staffing defaults or specific regional contracts are established. Facility archetypes remain proposals. Existing F17/F18/F23/F24 rules govern relevant assets and operations. Later regional dossiers must establish actual sites and dates before they enter the chronological register.
+
 ## Verified regional and settlement chronology
 
 | Year | Event | Source |
