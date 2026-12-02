@@ -1,9 +1,15 @@
 name: H02 character continuity scan
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
   push:
+    branches: [main]
     paths:
       - ".github/workflows/h02-character-continuity-scan.yml"
+      - "lore/**"
+      - "docs/**"
+      - "notes/**"
 permissions:
   contents: read
 jobs:
