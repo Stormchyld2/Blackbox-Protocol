@@ -9,14 +9,23 @@ The Blackbox-Protocol repository is authoritative for world lore, factions, sett
 ## Approved scope
 - 78 named settlements worldwide, retaining Fenwick, Alder Crossing, Port Aldane, Kestrel Bay, Hollis Gap and The Heritage Settlement.
 - Expand factions by geographical region; preserve existing identities and continuity.
-- Each settlement has 2–12 named suppliers according to population, resources and needs.
+- Exactly 15 existing supplier brands operate as chains across the 78 settlements, with 2–12 distinct chain branches per settlement according to population, resources and needs. Branches retain local inventories, prices, payment and restrictions. Existing brand names are retained even where they contain a founding settlement name.
 - Record local currency, scrip, chits, labor credits or barter terms per settlement; no universal exchange rate. Each saleable item has a defined local asking price and unit or explicit barter quote, consistent with F18.
 - Dedicated Dead Zone equipment catalogue emphasizing sustainable local production and repairable salvage. Advanced pre-collapse technology is exceptional acquisition rather than routine retail. Preserve Core catalogue separately.
 - Supplier records include stable IDs, settlement, proprietor, specialty, stock, local prices, payment methods and restrictions. Appropriate inventory may repeat across stores.
 - Public website excludes GM-only information; campaign stock and transactions remain GM-controlled.
 
-## Proposed planning allocation
-North America 16; Central America and Caribbean 6; South America 10; Europe 12; Africa 10; Middle East 6; Central and South Asia 7; East and Southeast Asia 7; Oceania 4. Total 78. These allocations are planning defaults, not final lore.
+## Regional allocation (21 regions; proposed distribution)
+- Eastern North America: 5; Central North America: 4; Western North America: 4; Northern North America: 3.
+- Central America: 3; Caribbean: 3.
+- Northern South America: 4; Andean South America: 3; Southern South America: 3.
+- Western Europe: 4; Northern Europe: 3; Central Europe: 3; Eastern and Southeastern Europe: 4.
+- Northern Africa: 4; Western and Central Africa: 4; Eastern and Southern Africa: 4.
+- Middle East: 5; Central Asia: 3; South Asia: 5; East and Southeast Asia: 7; Oceania: 4.
+Total: 78 settlements across 21 regions. Existing fictional regions remain local subregions; exact placement requires continuity review.
+
+## Website filtering
+Dead Zone Suppliers uses cascading Region → Settlement → Supplier branch filters, with an optional item search across the selected scope. Changing region clears incompatible settlement selections. All-regions and all-settlements views remain available. Branch identity, not chain identity alone, determines inventory and local price. Existing 15 chain brands are preserved; no additional chain brands without owner approval.
 
 ## Work blocks
 DZ-01 worldwide settlement register; DZ-02 regional factions; DZ-03 settlement profiles and histories; DZ-04 currencies, economies and trade routes; DZ-05 dedicated equipment catalogue; DZ-06 named suppliers and proprietors; DZ-07 inventories and prices; DZ-08 website integration; DZ-09 application integration; DZ-10 continuity, balance and technical verification.
