@@ -9,8 +9,43 @@ This chronological index supplements the detailed historical archive. Source rec
 Sources: [Global events](01-GLOBAL-EVENTS.md) and [In-depth public history](01A-GLOBAL-EVENTS-IN-DEPTH.md). The latter is an expanded draft; the [authoritative Core manuscript](../core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md) takes precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
 
 | Year | Real event | Fictional divergence |
-|
-
+|---|---|---|
+| 1962 | Cuban Missile Crisis | Project Looking Glass begins |
+| 1963–74 | Hotline, détente, civil defence | Custodial and continuity schools split |
+| 1973 | Oil shock | Reserve and leverage debate |
+| 1975–83 | — | Blackbox Architecture drafted on paper |
+| 1979 | Iranian Revolution; Soviet intervention in Afghanistan | — |
+| 1986 | Chernobyl | Independent-verification debate |
+| 1987–88 | Tanker War; Operation Earnest Will | Cindrix's first conflict-zone contracting |
+| 1989 | Berlin Wall opens | Planning group drafts activation proposal |
+| 1990–91 | Gulf War (Desert Shield, Desert Storm) | Cindrix contracting expands |
+| 1991 | Soviet Union dissolves | **Blackbox Initiative activated** |
+| 1992–94 | Post-Cold War demobilisation | Contractor economy; Cindrix, Veydran, Vantrell Group rise |
+| 1994 | Rwandan genocide | — (no fictional involvement) |
+| 1995 | — | North Atlantic Relay Exercise |
+| 1996–97 | — | Civilian boundary debate |
+| 1997 | Asian financial crisis | Transaction-continuity planning |
+| 1998 | — | Port Meridian Contract Dispute |
+| 1999–2000 | Y2K remediation | Quiet Blackbox-linked participation |
+| 2001 | September 11 attacks | Pressure to extend continuity systems |
+| 2002–03 | Security-contracting boom; Iraq War begins 2003 | Inconsistent contractor-access standards; Cindrix contractors in Iraq |
+| 2004 | Indian Ocean tsunami | Meridian Accords |
+| 2005 | Hurricane Katrina | Auditable-logistics movement |
+| 2005–06 | — | Designation **Blackbox Protocol** adopted |
+| 2007–09 | Global financial crisis | Consolidation; Vantrell Group expands |
+| 2008 | — | Heritage Ranch founded in Texas |
+| 2009–10 | Cyber incidents | Accountability wave |
+| 2011 | Arab Spring; Fukushima | — |
+| 2012 | — | Cascadia Continuity Review |
+| 2013 | Surveillance disclosures | Contractor-access investigations |
+| 2016 | — | Harrowgate Affair |
+| 2017 | — | Fragmentation Audit |
+| 2020 | COVID-19 pandemic | Mixed performance of continuity systems |
+| 2022 | Russian invasion of Ukraine | Strait Lantern Disruption |
+| 2023 | — | Sovereignty reviews |
+| 2024 | — | Greybridge Hearings |
+| 2025 | — | Orion Data Dispute |
+| **2026** | — | **Core baseline** |
 
 ### Additional dated context in the expanded draft
 
