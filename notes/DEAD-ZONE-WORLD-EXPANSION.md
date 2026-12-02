@@ -16,16 +16,36 @@ The Blackbox-Protocol repository is authoritative for world lore, factions, sett
 - Public website excludes GM-only information; campaign stock and transactions remain GM-controlled.
 
 ## Canonical Dead Zone world geography
-The entire Dead Zone world is divided into exactly 21 geographical regions. This is the era-wide geographical framework, not merely a website or commercial classification. All regional lore, factions, settlements, territories, trade routes, economies and campaign geography use this framework. The initial 78 documented settlements do not constitute an exhaustive census of surviving communities. Regional boundaries and names below remain working proposals pending detailed geography; geographical regions are not necessarily unified political jurisdictions. This framework does not automatically apply to Core or Signal Lost.
+The entire Dead Zone world is divided into exactly 21 geographical regions. This is the era-wide geographical framework, not merely a website or commercial classification. All regional lore, factions, settlements, territories, trade routes, economies and campaign geography use this framework. The initial 78 documented settlements do not constitute an exhaustive census of surviving communities. Regional names and recognition dates are approved; detailed boundaries remain pending; geographical regions are not necessarily unified political jurisdictions. This framework does not automatically apply to Core or Signal Lost.
 
-## Regional allocation (21 regions; proposed distribution)
-- Eastern North America: 5; Central North America: 4; Western North America: 4; Northern North America: 3.
-- Central America: 3; Caribbean: 3.
-- Northern South America: 4; Andean South America: 3; Southern South America: 3.
-- Western Europe: 4; Northern Europe: 3; Central Europe: 3; Eastern and Southeastern Europe: 4.
-- Northern Africa: 4; Western and Central Africa: 4; Eastern and Southern Africa: 4.
-- Middle East: 5; Central Asia: 3; South Asia: 5; East and Southeast Asia: 7; Oceania: 4.
-Total: 78 settlements across 21 regions. Existing fictional regions remain local subregions; exact placement requires continuity review.
+## Regional allocation (approved 2026-12-02)
+
+| ID | Region | Settlements |
+|---|---|---:|
+| DZ-R01 | Atlantic Compact | 5 |
+| DZ-R02 | Heartland Territories | 4 |
+| DZ-R03 | Pacific Marches | 4 |
+| DZ-R04 | Boreal Reach | 3 |
+| DZ-R05 | Isthmus Corridor | 3 |
+| DZ-R06 | Antillean Waters | 3 |
+| DZ-R07 | Equatorial Basin | 4 |
+| DZ-R08 | Andean Spine | 3 |
+| DZ-R09 | Southern Cone | 3 |
+| DZ-R10 | Western Atlantic Europe | 4 |
+| DZ-R11 | Nordic Shield | 3 |
+| DZ-R12 | Central European Belt | 3 |
+| DZ-R13 | Eastern Mediterranean Marches | 4 |
+| DZ-R14 | Saharan Rim | 3 |
+| DZ-R15 | Western Equatorial Africa | 3 |
+| DZ-R16 | Eastern and Southern African Reach | 3 |
+| DZ-R17 | Levant and Gulf Corridor | 4 |
+| DZ-R18 | Inner Asian Steppe | 3 |
+| DZ-R19 | Monsoon Heartland | 5 |
+| DZ-R20 | Eastern Pacific Arc | 7 |
+| DZ-R21 | Southern Ocean Reach | 4 |
+| | Total | 78 |
+
+Authority: `lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md` and `08B-DEAD-ZONE-SETTLEMENT-FORMATION.md`. Existing fictional regions remain local subregions.
 
 ## Website filtering
 Dead Zone Suppliers uses cascading Region → Settlement → Supplier branch filters, with an optional item search across the selected scope. Changing region clears incompatible settlement selections. All-regions and all-settlements views remain available. Chain identity determines the shared inventory; settlement identity determines local price and payment. Existing 15 chain brands are preserved; no additional chain brands without owner approval.
