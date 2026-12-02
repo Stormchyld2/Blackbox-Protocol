@@ -1,0 +1,49 @@
+name: H04 chronology audit
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chronology:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan tracked text for chronology conflicts
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, subprocess, sys
+          patterns = [
+              re.compile(r'\b(?:2|5|9)\s*[-–—]\s*15\s*years', re.I),
+              re.compile(r'\b(?:early|mid(?:dle)?)\s*\(?\s*(?:2\s*[-–—]\s*4|5\s*[-–—]\s*9)\s*years', re.I),
+              re.compile(r'signal lost.{0,100}(?:two|2) years after core', re.I),
+              re.compile(r'(?:dead zone|signal lost|core).{0,100}\b20(?:2[6-9]|3[0-9]|4[0-9]|50)\b', re.I),
+              re.compile(r'\b20(?:2[6-9]|3[0-9]|4[0-9]|50)\b.{0,100}(?:dead zone|signal lost|core)', re.I),
+          ]
+          files = subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
+          findings = []
+          for name in filter(None, files):
+              if name == '.github/workflows/h04-chronology-scan.yml':
+                  continue
+              p = pathlib.Path(name)
+              if not p.is_file() or p.is_symlink():
+                  continue
+              data = p.read_bytes()
+              if b'\0' in data:
+                  continue
+              try:
+                  lines = data.decode('utf-8-sig').splitlines()
+              except UnicodeDecodeError:
+                  continue
+              for n, line in enumerate(lines, 1):
+                  if any(x.search(line) for x in patterns):
+                      findings.append(f'{name}:{n}: {line[:1000]}')
+          pathlib.Path('h04-findings.txt').write_text('\n'.join(findings), encoding='utf-8')
+          print(f'{len(findings)} candidate references require review against Core 2026–2030; Signal Lost 2031–2045; Dead Zone 2046 onward.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h04-chronology-findings
+          path: h04-findings.txt
