@@ -1,0 +1,82 @@
+name: H05 final comprehensive regression
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-final-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  historical-economic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        audit: [h04-chronology-scan, h05-economic-audit, h05-production-audit, h05-transport-audit, h05-supplier-audit, h05-inventory-audit, h05-dead-zone-catalogue-audit, h05-settlement-payments-audit, h05-settlement-pricing-audit, h05-supplier-operations-audit, h05-integrated-economy, h05-commerce-channel-audit, h05-proprietor-audit, h05-historical-disclosure]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run existing audit steps at this revision
+        env:
+          AUDIT: ${{ matrix.audit }}
+        run: |
+          python3 -m pip install PyYAML
+          python3 - <<'PY'
+          import os,pathlib,subprocess,yaml
+          audit=os.environ['AUDIT']
+          file=pathlib.Path('.github/workflows')/(audit+'.yml')
+          spec=yaml.load(file.read_text(),Loader=yaml.BaseLoader)
+          for job in spec['jobs'].values():
+              assert not job.get('strategy'), 'Matrix audit requires dedicated job'
+              for step in job['steps']:
+                  if 'run' in step:
+                      assert not step.get('if') and not step.get('env'), 'Unsupported conditional or environment'
+                      print('Executing:',step.get('name',audit),flush=True)
+                      subprocess.run(['bash','-eo','pipefail','-c',step['run']],check=True)
+                  else:
+                      assert step['uses'].startswith(('actions/checkout@','actions/upload-artifact@')),step['uses']
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: final-${{ matrix.audit }}
+          path: |
+            *report*.json
+            *audit*.json
+            *scan*.json
+          if-no-files-found: ignore
+  reference-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/*.test.mjs
+  release-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record unresolved editorial and integration gates
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess
+          base=pathlib.Path('data/visibility')
+          editorial=json.loads((base/'h05-editorial-decisions.proposed.json').read_text())
+          source=json.loads((base/'h05-source-register.proposed.json').read_text())
+          contract=json.loads((base/'h05-cross-application-contract.proposed.json').read_text())
+          lore={x['path'] for x in source['records'] if x['path'].startswith('lore/')}
+          reviewed={x['path'] for x in editorial['documents']}
+          assert reviewed<=lore
+          for x in editorial['documents']:
+              assert subprocess.check_output(['git','hash-object',x['path']],text=True).strip()==x['sourceBlob']
+          report=dict(revision=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),loreDocuments=len(lore),documentsWithTargetedDecisions=len(reviewed),unreviewedDocuments=sorted(lore-reviewed),fullSemanticReviewComplete=editorial['release']['fullSemanticReviewComplete'],publicExcerptsApproved=editorial['release']['publicExcerptsApproved'],consumerIntegrationVerified=contract['release']['consumerIntegrationVerified'],economicApproval='outstanding',liveSupplierPageVerification='outstanding',obsoleteRemoteFileInspection='outstanding',releaseReady=False)
+          pathlib.Path('h05-release-gates.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          print('Technical regression does not confer release approval.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h05-release-gates
+          path: h05-release-gates.json
