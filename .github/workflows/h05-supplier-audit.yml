@@ -3,7 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/h05-supplier-audit.yml'
-      - 'data/dead-zone/supplier-branches.proposed.json'
+      - 'data/dead-zone/supplier-branches.json'
       - 'notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md'
       - 'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
   workflow_dispatch:
@@ -14,15 +14,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate canonical supplier branch proposal
+      - name: Validate canonical supplier branch allocation
         run: |
           python3 - <<'PY'
           import json,pathlib,re,collections
-          d=json.loads(pathlib.Path('data/dead-zone/supplier-branches.proposed.json').read_text())
+          d=json.loads(pathlib.Path('data/dead-zone/supplier-branches.json').read_text())
           source=pathlib.Path('notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md').read_text()
           expected={m[2]:(m[1],m[3],m[4]) for m in re.finditer(r'^\| (DZ-R\d+) \| (DZ-SET-\d+) \| ([^|]+?) \| ([^|]+?) \|$',source,re.M)}
           assert len(expected)==78
-          assert d['schemaVersion']==1 and d['status']=='proposed' and d['baselineYear']==2051
+          assert d['schemaVersion']==1 and d['status']=='approved' and d['baselineYear']==2051
           chains={c['id']:c for c in d['chains']}
           names=['Fenwick Supply','Fenwick Clinic Exchange','Fenwick Water Works','Alder Crossing Co-op','Alder Crossing Seed Exchange','Alder Crossing Preserves','Port Aldane Traders','Port Aldane Boat Yard','Port Aldane Cargo Exchange','Kestrel Bay Supply','Kestrel Bay Drying Sheds','Kestrel Bay Boat Workshop','Hollis Gap Trading Co.','Hollis Gap Hydro Workshop','Hollis Gap Pass Trading Post']
           homes=[1,1,1,2,2,2,3,3,3,4,4,4,10,10,10]
@@ -48,12 +48,12 @@ jobs:
                   branch_ids.add(b['id'])
                   assert b['masterInventoryId']==chains[cid]['masterInventoryId']
                   is_home=sid==chains[cid]['foundingSettlementId']
-                  assert b['status']==('existing_listing' if is_home else 'proposed')
+                  assert b['status']==('existing_listing' if is_home else 'approved')
                   if is_home: existing.add(cid)
                   counts[cid]+=1
           assert len(d['settlements'])==len(seen)==78 and seen==set(expected)
           assert existing==set(chains) and set(counts)==set(chains)
           assert 156<=len(branch_ids)<=936
-          print('SUPPLIERS PASS',json.dumps({'chains':len(chains),'settlements':len(seen),'branches':len(branch_ids),'founding_listings':len(existing),'new_proposed':len(branch_ids)-len(existing),'distribution':dict(distribution),'chain_counts':dict(counts)}))
-          print('LIMIT: proposal structure only; logistics, ownership, prices and inventory are not certified.')
+          print('SUPPLIERS PASS',json.dumps({'chains':len(chains),'settlements':len(seen),'branches':len(branch_ids),'founding_listings':len(existing),'new_approved':len(branch_ids)-len(existing),'distribution':dict(distribution),'chain_counts':dict(counts)}))
+          print('LIMIT: approved allocation structure only; logistics, ownership, prices and inventory are not certified.')
           PY
