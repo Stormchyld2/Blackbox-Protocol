@@ -41,7 +41,7 @@ jobs:
           assert len(operations)==len(o['branches'])==283
           assert all(d['policy']['universalExchangeRate'] is None for d in (p,q))
           assert not q['policy']['stockGuaranteed']
-          counts=collections.Counter(); issues=[]; seen=set()
+          counts=collections.Counter(dict.fromkeys(['lot_holds','negotiated_barter_holds','unlisted_tender','defined_lots'],0)); issues=[]; seen=set()
           for s in b['settlements']:
               sid=s['settlementId']; pr=profiles[sid]; pay=payments[sid]; union=set()
               assert pr['currencyId']==(pay['currency']['id'] if pay['currency'] else None)
@@ -64,10 +64,12 @@ jobs:
                       if price['basePoints'] is None:
                           counts['lot_holds']+=1
                           assert price['quoteMode']=='lot_definition_required'
+                      elif id==pr['barterTenderId']:
+                          counts['negotiated_barter_holds']+=1
                       else: counts['conditional']+=1
-                      if id==pr['barterTenderId']:
-                          counts['same_item_tender']+=1
-                          issues.append(dict(type='same_item_tender',branch=bid,item=id))
+                      if price['quoteMode']=='defined_lot_gm_quote':
+                          assert item['lotDefinition']['conditionRequired'] and price['gmReview']
+                          counts['defined_lots']+=1
               if pr['barterTenderId'] and pr['barterTenderId'] not in union:
                   counts['unlisted_tender']+=1
                   issues.append(dict(type='unlisted_tender',settlement=sid,item=pr['barterTenderId']))
@@ -76,10 +78,13 @@ jobs:
           assert counts['conditional']==q['totals']['conditionalQuotes']
           assert counts['lot_holds']==q['totals']['lotHolds']
           assert counts['legacy']==62356
+          assert counts['negotiated_barter_holds']==q['totals']['negotiatedBarterHolds']==40
+          assert counts['unlisted_tender']==counts['lot_holds']==0
+          assert counts['defined_lots']==1319
           report=dict(counts=dict(counts),issues=issues,releaseReady=False)
           pathlib.Path('economy-integration-report.json').write_text(json.dumps(report,indent=2))
           print('STRUCTURAL PASS',json.dumps(dict(counts)))
-          print('RELEASE HOLD: barter exceptions, balance, lot definitions, approvals, named proprietors and application integration remain open.')
+          print('RELEASE HOLD: balance, approvals, named proprietors and application integration remain open.')
           PY
       - uses: actions/upload-artifact@v4
         with:
