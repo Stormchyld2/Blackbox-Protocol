@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "proposed",
-  "scope": "Targeted semantic review of 23 documents; no automatic public export",
+  "scope": "Targeted historical review; no automatic public export",
   "default": "deny",
   "documents": [
     {
@@ -182,39 +182,15 @@
     },
     {
       "path": "lore/history-expansion/02-NOTABLE-PEOPLE.md",
-      "sourceBlob": "fc4dcdbe9bfff22f793f97a64b000279271ff3d9",
+      "sourceBlob": "2200641be9f0e96a5af384b48e0582a477db8a2d",
       "decisions": [
         {
           "lines": [
-            4,
-            13
-          ],
-          "classification": "public_candidate",
-          "rule": "Real figures only in documented public roles; omit editorial references to classified fictional programs."
-        },
-        {
-          "lines": [
-            14,
-            27
+            1,
+            65
           ],
           "classification": "mixed",
-          "rule": "Public careers and documented findings only; confidential records and unverified claims withheld."
-        },
-        {
-          "lines": [
-            28,
-            32
-          ],
-          "classification": "public_candidate",
-          "rule": "Core family roles only; no later succession."
-        },
-        {
-          "lines": [
-            33,
-            35
-          ],
-          "classification": "editorial_guidance",
-          "rule": "Not in-world knowledge."
+          "rule": "Core public biographies and separate 2051 roster; never disclose future officeholders in earlier eras."
         }
       ]
     },
@@ -627,6 +603,20 @@
           ],
           "classification": "mixed",
           "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/00-MASTER-HISTORICAL-TIMELINE.md",
+      "sourceBlob": "e2b90a1afa522f4c9fc328e1308556e30d17681a",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            1101
+          ],
+          "classification": "gm_only",
+          "rule": "Entire timeline is GM/editorial; formal founding distinct from regional recognition and officeholder dates."
         }
       ]
     }
