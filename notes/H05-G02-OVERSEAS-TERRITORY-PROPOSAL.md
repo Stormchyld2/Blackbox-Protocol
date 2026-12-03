@@ -1,8 +1,8 @@
 # G02 — Overseas dependencies and disputed territories
 
-Status: Proposed for owner approval, 2026-12-02. Geographic assignment for the 2051 retrospective atlas only. Preserve G01 and established historical canon. No sovereignty determination, new independence, faction jurisdiction or survival claim is implied. Labels include dependencies, autonomous areas, associated states and disputed territories; these are not equivalent legal categories.
+Status: Approved by owner 2026-12-02; canonical geographic assignments. Geographic assignment for the 2051 retrospective atlas only. Preserve G01 and established historical canon. No sovereignty determination, new independence, faction jurisdiction or survival claim is implied. Labels include dependencies, autonomous areas, associated states and disputed territories; these are not equivalent legal categories.
 
-| Region | Proposed geographic assignments |
+| Region | Approved geographic assignments |
 |---|---|
 | DZ-R01 | Bermuda; Saint Pierre and Miquelon |
 | DZ-R06 | Puerto Rico; US Virgin Islands; British Virgin Islands; Anguilla; Cayman Islands; Montserrat; Turks and Caicos; Aruba; Curaçao; Bonaire; Saba; Sint Eustatius; Sint Maarten; Saint Martin; Saint Barthélemy; Guadeloupe; Martinique; Navassa Island |
@@ -23,7 +23,7 @@ R14: Western Sahara. R07: Essequibo. R13: Crimea; Kosovo. R17: Palestine; Cyprus
 
 ## Verification limitations
 
-This is a proposed assignment register, not exhaustive cadastral coverage. Specific subantarctic islands, maritime boundaries, smaller disputed islands and exact polygons require additional review. Chagos, Christmas and Cocos assignments are fictional regional conventions rather than assertions about political or statistical classification. North Atlantic and South Atlantic island assignments likewise reflect proposed atlas conventions. No new settlements, faction influence or trade routes are established.
+This is an approved assignment register, not exhaustive cadastral coverage. Specific subantarctic islands, maritime boundaries, smaller disputed islands and exact polygons require additional review. Chagos, Christmas and Cocos assignments are fictional regional conventions rather than assertions about political or statistical classification. North Atlantic and South Atlantic island assignments likewise reflect approved atlas conventions. No new settlements, faction influence or trade routes are established.
 
 ## Real-world geographic reference sources
 
@@ -33,4 +33,4 @@ This is a proposed assignment register, not exhaustive cadastral coverage. Speci
 - https://www.insee.fr/en/metadonnees/definition/c1378
 - https://www.insee.fr/en/metadonnees/definition/c1842
 
-Consulted 2026-12-02. The sources establish geographic reference context, not the fictional region assignments. Upon approval integrate into 08A and the geographic register, retaining unresolved polygon and maritime issues.
+Consulted 2026-12-02. The sources establish geographic reference context, not the fictional region assignments. Integrate into 08A and the geographic register; unresolved polygon and maritime issues remain.
