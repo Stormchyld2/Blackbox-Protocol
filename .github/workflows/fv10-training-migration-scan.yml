@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'tools/c5-path-map.json'
       - "scripts/fv10-training-migration-scan.mjs"
       - "Mechanics/Characters/SKILL-NOTES.md"
       - "Mechanics/Characters/OCCUPATION-INDEX.json"

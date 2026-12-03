@@ -2,6 +2,7 @@ name: Gameplay simulator execution
 on:
   push:
     paths:
+      - 'tools/c5-path-map.json'
       - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - 'tools/playtest_sim/**'
       - '.github/workflows/gameplay-simulator.yml'

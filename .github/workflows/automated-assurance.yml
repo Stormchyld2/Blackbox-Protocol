@@ -2,6 +2,7 @@ name: Blackbox automated assurance
 on:
   push:
     paths:
+      - 'tools/c5-path-map.json'
       - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - 'tests/**'
       - 'History/**'
