@@ -16,3 +16,25 @@ test('R8 catalogue identity, package and unit consistency',()=>{
  for(const id of ['EXP-1146','EXP-1147'])assert.equal(exp.find(x=>x.id===id).archetype,null,id);
 });
 test('R7 reconciliation overlay matches integrated catalogue',()=>{execFileSync(process.execPath,['scripts/build-market-reconciliation-r7.mjs','--check'],{stdio:'inherit'});});
+
+
+test('R8 explicit package mass and comparable product review',()=>{
+ const d=JSON.parse(readFileSync('notes/RETAIL-EXPANSION-DRAFT.json','utf8'));
+ const groups=new Map();
+ for(const x of d.products){
+  const m=x.package.match(/(\d+).*?(\d+(?:\.\d+)?)\s*oz net each/i);
+  if(m) assert.ok(x.weight_oz>=Number(m[1])*Number(m[2]),x.id+' gross weight below net content');
+  if(x.inventory_class==='vehicle_asset') continue;
+  const v=x.name.match(/^(.*?)\s+[—–-]\s+(\d+(?:\.\d+)?)\s*(lb|oz|pack|count|piece|inch|ft|wh|ah|gal|gallon|liter|ml)\b/i);
+  if(!v)continue;
+  const k=[v[1].toLowerCase(),v[3].toLowerCase(),x.department,x.manufacturer].join('|');
+  if(!groups.has(k))groups.set(k,[]);
+  groups.get(k).push({id:x.id,n:Number(v[2]),price:x.price_cents,weight:x.weight_oz});
+ }
+ const flags=[];
+ for(const g of groups.values()){
+  g.sort((a,b)=>a.n-b.n);
+  for(let i=1;i<g.length;i++){const a=g[i-1],b=g[i];if(b.n>a.n&&(b.price<a.price||b.weight<a.weight))flags.push([a.id,b.id]);}
+ }
+ console.log('R8 comparable variant review flags (not automatic failures):',JSON.stringify(flags));
+});
