@@ -44,14 +44,18 @@ jobs:
                   for line in refs:
                       ref,sha=line.split()
                       branch=ref.removeprefix('refs/heads/')
-                      entry={'branch':branch,'sha':sha,'candidates':[]}
+                      entry={'branch':branch,'sha':sha,'candidates':[],'unique_commits':[],'added_rule_lines':[]}
                       row['branches'].append(entry)
                       try:
                           if ref==main:
                               paths=git(dest,'ls-tree','-r','--name-only',ref).decode().splitlines()
                           else:
-                              # Compare snapshots, including branches that predate current main.
-                              paths=git(dest,'diff','--name-only','--diff-filter=ACMR',main,ref).decode().splitlines()
+                              # Compare only branch-side changes since the merge base, then exclude identical current-main blobs.
+                              base=git(dest,'merge-base',main,ref).decode().strip()
+                              entry['unique_commits']=git(dest,'log','--cherry-pick','--right-only','--no-merges','--format=%h %s',main+'...'+ref).decode().splitlines()
+                              paths=git(dest,'diff','--name-only','--diff-filter=ACMR',base,ref).decode().splitlines()
+                              current=set(git(dest,'diff','--name-only','--diff-filter=ACMR',main,ref).decode().splitlines())
+                              paths=[p for p in paths if p in current]
                           for p in paths:
                               if not relevant(p): continue
                               raw=git(dest,'show',ref+':'+p)
@@ -59,6 +63,18 @@ jobs:
                                   entry['candidates'].append({'path':p,'status':'large file; manual inspection required','bytes':len(raw)})
                                   continue
                               txt=raw.decode('utf-8',errors='replace')
+                              if ref!=main:
+                                  patch=git(dest,'diff','--unified=0',base,ref,'--',p).decode('utf-8',errors='replace')
+                                  added=[l[1:] for l in patch.splitlines() if l.startswith('+') and not l.startswith('+++') and terms.search(l)]
+                                  try:
+                                      current_text=git(dest,'show',main+':'+p).decode('utf-8',errors='replace')
+                                  except subprocess.CalledProcessError:
+                                      current_text=''
+                                  current_lines=set(x.strip() for x in current_text.splitlines())
+                                  unmatched=[x for x in added if x.strip() not in current_lines]
+                                  if unmatched:
+                                      entry['added_rule_lines'].append({'path':p,'lines':unmatched})
+                                  if not unmatched: continue
                               hits=[{'line':i,'text':s[:500]} for i,s in enumerate(txt.splitlines(),1) if terms.search(s)]
                               if not hits: continue
                               entry['candidates'].append({'path':p,'hits':len(hits),'excerpts':hits[:20],'excerpt_limit':20})
@@ -77,11 +93,15 @@ jobs:
           for r in report:
               lines.append('## '+r['repository'])
               for b in r['branches']:
-                  lines.append(f"- {b['branch']} @ {b['sha']}: {len(b['candidates'])} candidate files")
+                  lines.append(f"- {b['branch']} @ {b['sha']}: {len(b['candidates'])} candidate files; {len(b['unique_commits'])} patch-unique commits; {len(b['added_rule_lines'])} files with unmatched rule-bearing additions")
+                  for x in b['added_rule_lines']:
+                      if x['path'].startswith(('docs/rules/','docs/gm-support/','notes/')) and x['path'].endswith('.md'):
+                          lines.append(f"  REVIEW {x['path']}: {len(x['lines'])} unmatched lines")
               if r.get('status'): lines.append('- '+r['status'])
               for e in r['errors']: lines.append('- ERROR: '+str(e))
           (out/'summary.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
           print('\n'.join(lines))
+          if any(r['errors'] for r in report): raise SystemExit('Incomplete repository scan; inspect evidence')
           PY
       - name: Upload audit evidence
         if: always()
