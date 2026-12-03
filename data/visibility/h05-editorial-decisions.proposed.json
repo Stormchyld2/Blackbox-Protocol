@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "scope": "Targeted semantic review, not full 31-document clearance",
+  "default": "deny",
+  "documents": [
+    {
+      "path": "lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md",
+      "sourceBlob": "21d020aea6f8ed9829bb100ad1af611b50a9657d",
+      "decisions": [
+        {
+          "lines": [
+            34,
+            59
+          ],
+          "classification": "restricted",
+          "rule": "Looking Glass designation and classified research history withheld; shared public historical context can be separately excerpted."
+        },
+        {
+          "lines": [
+            82,
+            91
+          ],
+          "classification": "restricted",
+          "rule": "1991 authorization and structure withheld."
+        },
+        {
+          "lines": [
+            118,
+            127
+          ],
+          "classification": "mixed",
+          "rule": "Public procurement dispute only; internal diversion and restricted escalation investigation-dependent."
+        },
+        {
+          "lines": [
+            156,
+            173
+          ],
+          "classification": "mixed",
+          "rule": "Public Accord purpose may be excerpted; annexes and internal protocol naming withheld."
+        },
+        {
+          "lines": [
+            220,
+            229
+          ],
+          "classification": "mixed",
+          "rule": "Public hearings, proceedings, misconduct findings and dismissed allegations distinguished; internal links and personnel divisions withheld."
+        },
+        {
+          "lines": [
+            230,
+            235
+          ],
+          "classification": "restricted",
+          "rule": "2017 audit conclusions not public."
+        },
+        {
+          "lines": [
+            388,
+            407
+          ],
+          "classification": "mixed",
+          "rule": "Do not disclose restricted audit; public research leads may be separately approved without confirming hidden connections."
+        },
+        {
+          "lines": [
+            478,
+            483
+          ],
+          "classification": "gm_only",
+          "rule": "Reserved GM material; no public export."
+        },
+        {
+          "lines": [
+            609,
+            648
+          ],
+          "classification": "mixed",
+          "rule": "Public ranch history candidate at Core baseline; preserve disputed allegations and omit future name or regime information."
+        }
+      ]
+    },
+    {
+      "path": "lore/factions/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md",
+      "sourceBlob": "cc89d55dbd8674081d79c5684b4d6adec1ec5aef",
+      "decisions": [
+        {
+          "lines": [
+            8,
+            15
+          ],
+          "classification": "mixed",
+          "rule": "Founding history public candidate; later authority and succession withheld in Core."
+        },
+        {
+          "lines": [
+            55,
+            68
+          ],
+          "classification": "proposed_internal",
+          "rule": "Proposed succession not automatically approved; each later public event requires explicit date and approval."
+        },
+        {
+          "lines": [
+            69,
+            78
+          ],
+          "classification": "mixed",
+          "rule": "Public relief, documented conflicts and authority arrangements only as known; internal motives withheld."
+        },
+        {
+          "lines": [
+            89,
+            114
+          ],
+          "classification": "mixed",
+          "rule": "Public territorial authority and observable practices separated from private motives, unestablished descendants and evidence requiring discovery."
+        },
+        {
+          "lines": [
+            115,
+            122
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Use explicit era-facing knowledge limits; do not publish guidance as historical facts."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md",
+      "sourceBlob": "1709389a4a8caf6a974747f563a91345a02f2403",
+      "decisions": [
+        {
+          "lines": [
+            7,
+            386
+          ],
+          "classification": "mixed",
+          "rule": "Regional recognition dates gate public identity; 2051 authority profiles never backdated; geography distinct from political jurisdiction."
+        },
+        {
+          "lines": [
+            387,
+            411
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Approved atlas assignments are not sovereignty claims; pending polygons and editorial notes withheld."
+        },
+        {
+          "lines": [
+            412,
+            414
+          ],
+          "classification": "retrospective_candidate",
+          "rule": "Complete regional configuration is 2051 baseline; no automatic earlier knowledge."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md",
+      "sourceBlob": "259877130c72cb48889ec311d44d756abc3ac4f6",
+      "decisions": [
+        {
+          "lines": [
+            9,
+            516
+          ],
+          "classification": "mixed",
+          "rule": "Founding date gates settlement form, not later political or economic developments. Heritage 2008 founding not authority date. Public retrospective candidates require separate approval and knowledge dates."
+        },
+        {
+          "lines": [
+            517,
+            517
+          ],
+          "classification": "retrospective_candidate",
+          "rule": "2051 administrative cross-references require explicit knowledge date; liaison office does not imply membership."
+        }
+      ]
+    }
+  ],
+  "release": {
+    "publicExcerptsApproved": false,
+    "fullSemanticReviewComplete": false
+  }
+}
