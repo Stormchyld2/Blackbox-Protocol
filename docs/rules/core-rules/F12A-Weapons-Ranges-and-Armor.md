@@ -1,6 +1,6 @@
 # F12A — Weapons, Ranges and Armor (combat numbers pack)
 
-Fictional tabletop reference. Companion to F12 (combat procedure and harm formula) and F17 (equipment records). **Status: Approved by Jason 2026-11-30 (all judgment calls, as drafted); numbers still need playtesting.** Every number here sits on the existing scales: D100 attack checks, the R03 modifier ladder (±10 steps), the D20 harm conversion with Low/Moderate/High/Extreme profiles (+0/+1/+2/+3), degree bonuses and armor 0–3 with the provisional stacking cap of 3. Nothing here adds a die, a roll or a pool. Profiles and modifiers are game abstractions, not real-world weapon performance.
+Fictional tabletop reference. Companion to F12 (combat procedure and harm formula) and F17 (equipment records). **Status: Approved by Jason 2026-11-30 (all judgment calls, as drafted); numbers still need playtesting.** Every number here sits on the existing scales: D100 attack checks, the R03 modifier ladder (±10 steps), the D20 harm conversion with Low/Moderate/High/Extreme profiles (+0/+1/+2/+3), degree bonuses and armor 0–3 with the approved stacking cap of 3 (playtest required). Nothing here adds a die, a roll or a pool. Profiles and modifiers are game abstractions, not real-world weapon performance.
 
 **Authority.** F12 owns the harm formula and range-band procedure. This file owns the *numbers* that equipment entries point to: harm profile per weapon class, the range-band modifier table, per-entry firearm statistics for FW-001 to FW-024, ammunition and reload costs, and armor ratings and coverage. `notes/FIREARM-COMBAT-STATS.json` is the machine-readable copy of the firearm table (checked against this file by `tests/f12a-weapons-reference.test.mjs`). The catalogue rows (EQ-xxx, FW-xxx) keep price, mass and availability and point here for combat numbers.
 
@@ -133,7 +133,7 @@ Close Combat remains the skill for hand weapons, Archery for bows and crossbows,
 
 ## 7. Armor
 
-Armor rating A is 0–3, applies once per hit after harm is computed, and only to harm types the piece genuinely protects against. Worn pieces add together and the total is capped at **3** (provisional stacking, PR #18). Armor does not mitigate falls or collisions unless an entry says so (F13, F12B).
+Armor rating A is 0–3, applies once per hit after harm is computed, and only to harm types the piece genuinely protects against. Worn pieces add together and the total is capped at **3** (approved 2026-11-30; playtest required; originally provisional in PR #18). Armor does not mitigate falls or collisions unless an entry says so (F13, F12B).
 
 **Harm types for coverage:** Projectile, Cut and pierce, Impact, Fire and heat, Chemical and toxic, Electrical, Abrasion. A piece lists which it covers.
 
