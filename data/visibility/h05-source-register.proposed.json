@@ -328,6 +328,335 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/00-ROADMAP.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/BLACKBOX-FIELD-OPERATIONS-STANDARD.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/ENCYCLOPEDIC-HISTORY-STANDARD.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G01-CA-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G01-GM-COMPANION.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G01-REGIONAL-OVERVIEW.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G01-US-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G02-CARIBBEAN-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G02-GM-COMPANION.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G02-MX-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G02-REGIONAL-OVERVIEW.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-AR-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-BO-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-BR-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-CL-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-CO-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-EC-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-GF-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-GM-COMPANION.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-GY-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-PE-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-PY-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-REGIONAL-OVERVIEW.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-SR-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-UY-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/G03-VE-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/GLOBAL-HISTORY-COVERAGE-REGISTER.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/GLOBAL-HISTORY-PROGRAM.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-01-CANON-AUDIT.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-02-HALDEN-INSTITUTE-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-03-INTERNATIONAL-PREPAREDNESS-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-03-LOOKING-GLASS-INTERNATIONAL-HISTORY-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-04-CONTINUITY-ECONOMY-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored restricted historical source; GM-only, no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/LIMITED-INTERVENTIONS-AND-BLOWBACK.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/MODERATE-DIVERGENCE-STANDARD.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/expanding-history/POST-2001-DIVERGENCE-AND-ANTAGONISTS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
     }
   ]
 }
