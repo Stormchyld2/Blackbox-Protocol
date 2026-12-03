@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 const d=read('notes/MARKET-CATALOGUE-R6.json'),r7=read('notes/MARKET-RECONCILIATION-R7.json'),r9=read('notes/MARKET-VEHICLES-R9.json');
 const products=new Map(d.products.map(x=>[x.id,x])),retailers=new Set(d.retailers.map(x=>x.id)),over7=new Map(r7.records.map(x=>[x.id,x])),over9=new Map(r9.records.map(x=>[x.id,x]));
-assert.equal(products.size,2274);assert.equal(retailers.size,16);assert.equal(d.listings.length,2376);
+assert.equal(products.size,2274);assert.equal(retailers.size,16);assert.equal(d.listings.length,2374);
 assert.equal(new Set(d.listings.map(x=>x.retailer_id+'|'+x.product_id)).size,d.listings.length);
 for(const id of [...over7.keys(),...over9.keys()])assert.ok(products.has(id),id);
 const records=d.listings.map(l=>{
