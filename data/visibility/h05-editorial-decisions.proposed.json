@@ -5,7 +5,7 @@
   "default": "deny",
   "documents": [
     {
-      "path": "lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md",
+      "path": "History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md",
       "sourceBlob": "21d020aea6f8ed9829bb100ad1af611b50a9657d",
       "decisions": [
         {
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "path": "lore/factions/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md",
+      "path": "History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md",
       "sourceBlob": "cc89d55dbd8674081d79c5684b4d6adec1ec5aef",
       "decisions": [
         {
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md",
+      "path": "History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md",
       "sourceBlob": "1709389a4a8caf6a974747f563a91345a02f2403",
       "decisions": [
         {
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md",
+      "path": "History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md",
       "sourceBlob": "259877130c72cb48889ec311d44d756abc3ac4f6",
       "decisions": [
         {
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/02-NOTABLE-PEOPLE.md",
+      "path": "History/Shared/02-NOTABLE-PEOPLE.md",
       "sourceBlob": "2200641be9f0e96a5af384b48e0582a477db8a2d",
       "decisions": [
         {
@@ -195,7 +195,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/02A-NOTABLE-PEOPLE-IN-DEPTH.md",
+      "path": "History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md",
       "sourceBlob": "5b2fa0de01b3375c094824a96328b649b606c6f9",
       "decisions": [
         {
@@ -209,7 +209,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/03-CONFLICTS-AND-INCIDENTS.md",
+      "path": "History/Shared/03-CONFLICTS-AND-INCIDENTS.md",
       "sourceBlob": "2a23b67d3b1525174e6edb5dd73a365d54de335a",
       "decisions": [
         {
@@ -223,7 +223,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md",
+      "path": "History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md",
       "sourceBlob": "05cf3d1bf381426980845b5bec5099e0c7ccede4",
       "decisions": [
         {
@@ -237,7 +237,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05-CORPORATE-HISTORY.md",
+      "path": "History/Core/05-CORPORATE-HISTORY.md",
       "sourceBlob": "cdcbed63cf74de7288bf55aa66efeb91828559c2",
       "decisions": [
         {
@@ -259,7 +259,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05A-CORPORATE-HISTORY-IN-DEPTH.md",
+      "path": "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md",
       "sourceBlob": "e872feff1a40f9b4f711a92f29f58b932b18fd0d",
       "decisions": [
         {
@@ -273,7 +273,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md",
+      "path": "History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md",
       "sourceBlob": "86932df7f5d260b02b0b0eac30f484fb15a0cd9e",
       "decisions": [
         {
@@ -287,7 +287,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md",
+      "path": "History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md",
       "sourceBlob": "d9ca5c9e3eb6c74143f12c5ce36ff69a02ed08ce",
       "decisions": [
         {
@@ -309,7 +309,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md",
+      "path": "History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md",
       "sourceBlob": "2978a79d0616e071d126faa3ee577636a1deab61",
       "decisions": [
         {
@@ -347,7 +347,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md",
+      "path": "History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md",
       "sourceBlob": "699ba74f15707b6c6d917e0583d5a8c07f233199",
       "decisions": [
         {
@@ -393,7 +393,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md",
+      "path": "History/Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md",
       "sourceBlob": "ff0c91d0799c97183b7cb33e6587b0aaf3b61d13",
       "decisions": [
         {
@@ -439,7 +439,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md",
+      "path": "History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md",
       "sourceBlob": "16827a49d65420d46b5b7d12b82c94d841186dce",
       "decisions": [
         {
@@ -477,7 +477,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md",
+      "path": "History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md",
       "sourceBlob": "a00c6d2c6bd945058b21a4393500c252c8d84b6e",
       "decisions": [
         {
@@ -523,7 +523,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md",
+      "path": "History/Core/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md",
       "sourceBlob": "5b7478f7b023bb82069d520a8cd0171116a1c66a",
       "decisions": [
         {
@@ -561,7 +561,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/05J-CORPORATE-CONTINUITY-AUDIT.md",
+      "path": "History/Reference/05J-CORPORATE-CONTINUITY-AUDIT.md",
       "sourceBlob": "81db733873c5fbc27b20c09a8fd6cbba7526bfca",
       "decisions": [
         {
@@ -575,7 +575,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/01-GLOBAL-EVENTS.md",
+      "path": "History/Shared/01-GLOBAL-EVENTS.md",
       "sourceBlob": "273062198e003f7ac625d368a73ad8527ee33df8",
       "decisions": [
         {
@@ -589,7 +589,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/01A-GLOBAL-EVENTS-IN-DEPTH.md",
+      "path": "History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md",
       "sourceBlob": "df12bcb3c15774359f857a4a2c2b4e21e9676317",
       "decisions": [
         {
@@ -603,7 +603,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md",
+      "path": "History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md",
       "sourceBlob": "7375fb1350a1da2ca95efc87b792c7adcffb68f4",
       "decisions": [
         {
@@ -617,7 +617,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md",
+      "path": "History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md",
       "sourceBlob": "08b2028a894252c52f85cdab1d10f795b946ff10",
       "decisions": [
         {
@@ -631,7 +631,7 @@
       ]
     },
     {
-      "path": "lore/history-expansion/00-MASTER-HISTORICAL-TIMELINE.md",
+      "path": "History/Shared/00-MASTER-HISTORICAL-TIMELINE.md",
       "sourceBlob": "e2b90a1afa522f4c9fc328e1308556e30d17681a",
       "decisions": [
         {
