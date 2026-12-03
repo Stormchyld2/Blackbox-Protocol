@@ -18,7 +18,7 @@ Reviewed F10A (a5a6176fbfde133e46261daca54d58305e09dfaa), F22A (04cc4e092053196f
 |---|---|---|
 | Find/change/lose employment | F10 career history, F10A credentials, F16 feasible agreement, F18 employment | Existing; GM example needed for application, rejection and alternative employer |
 | Ordinary paid work, unemployment, pension | F18/18A, GM-10, F10A | Existing; summarize routine work and pay once per month; no automatic salary without source |
-| School, apprenticeship, independent learning | F09/F10/F10A | Existing; distinguish actual credential and competence; no reinstated global CDR gate |
+| School, apprenticeship, independent learning | F09/F10/F10A | Existing; distinguish actual credential and competence; no global CDR eligibility gate applies (F09, approved 2026-11-26) |
 | Renting, buying, sharing housing | F22A/F18 | Existing; declare access, terms, and exceptional costs; no duplicate lifestyle charge |
 | Friends, family, romance, community connections | F10A/F07A/F16 | Existing; player agency and consent, no bond meter or compulsory relationship roll |
 | Recreation, hobbies, personal goals | F10A/GM-17; F19D for activity specifics | Existing for ordinary play; detailed F19D cross-check deferred to OW-3 |
