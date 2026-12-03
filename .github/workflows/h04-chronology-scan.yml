@@ -18,7 +18,7 @@ jobs:
           python3 - <<'PY'
           import pathlib, re, subprocess, sys
           patterns = [
-              re.compile(r'\b(?:2|5|9)\s*[-–—]\s*15\s*years', re.I),
+              re.compile(r'\b(?:2|5|9|10)\s*(?:[-–—]|to)\s*15\s*years', re.I),
               re.compile(r'\b(?:early|mid(?:dle)?)\s*\(?\s*(?:2\s*[-–—]\s*4|5\s*[-–—]\s*9)\s*years', re.I),
               re.compile(r'signal lost.{0,100}(?:two|2) years after core', re.I),
               re.compile(r'(?:dead zone|signal lost|core).{0,100}\b20(?:2[6-9]|3[0-9]|4[0-9]|50)\b', re.I),
