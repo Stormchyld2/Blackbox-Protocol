@@ -47,7 +47,7 @@
 | High | +2 | Exceptional | +2 |
 | Extreme | +3 | Critical | +3 |
 
-**HP loss = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (approved 2026-11-30; playtest required):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury from penetrating harm before the current-HP clamp, not merely the actual HP decrement.
+**Penetrating harm before the current-HP clamp = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (approved 2026-11-30; playtest required):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury from penetrating harm before the current-HP clamp, not merely the actual HP decrement.
 
 **Example:** D20 **12** gives base harm **3**; Moderate +1, Strong +1, armor 2 ⇒ **3 HP lost**. The previous D6 example is superseded. Profiles are abstract, not real-world weapon specifications.
 
@@ -88,7 +88,7 @@ Full text in F12A and F12B. Class harm: unarmed and improvised Low; knives, hatc
 | __________ | ___ | ___ | ____ | ____ | ____ | □ | □ | □ | ____ | __________ |
 
 
-**Boundary:** F13 owns injury, recovery and mortality. F14 owns stress and psychological consequences. No automatic morale roll or D&D-style challenge rating. Initiative, surprise, delay/ready and joiner values are provisional pending playtest. Do not double-count cover, armor or impairment.
+**Boundary:** F13 owns injury, recovery and mortality. F14 owns stress and psychological consequences. No automatic morale roll or D&D-style challenge rating. Rolled initiative is approved (2026-12-01); its conversion values require playtest. Surprise, delay/ready and joiner procedures remain provisional. Do not double-count cover, armor or impairment.
 
 ## Simple encounter-scaling guidance (GM advice, not rules)
 Use the party's overall skills, equipment, and circumstances—not HP alone. These bands are quick reminders, never encounter restrictions or a challenge-rating formula.
