@@ -1,0 +1,1509 @@
+{
+  "schema_version": 1,
+  "status": "proposed content; no new mechanics or prices",
+  "source_refs": {
+    "competencies": "notes/SKILL-NOTES.md",
+    "competency_blob": "ae0330117c089369f6b0dc60b603da24bf483277",
+    "equipment": "notes/EQUIPMENT-CATALOGUE.md",
+    "tools": "notes/MARKET-TOOLS-PRODUCTS.json"
+  },
+  "units": {
+    "oz": "mass ounce; 16 oz = 1 lb",
+    "fl_oz": "US fluid ounce; never convert to mass without explicit supported conversion",
+    "count": "whole item; package conversion must be explicit"
+  },
+  "disciplines": [
+    {
+      "id": "CRD-01",
+      "name": "Carpentry and woodworking",
+      "competencies": [
+        {
+          "id": "G-055",
+          "name": "Woodworking"
+        },
+        {
+          "id": "G-041",
+          "name": "Carpentry"
+        },
+        {
+          "id": "G-048",
+          "name": "Hand tool use"
+        },
+        {
+          "id": "G-058",
+          "name": "Adhesives and fastening"
+        },
+        {
+          "id": "DZ-G-091",
+          "name": "Manual sawmilling"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0014",
+          "name": "Hardline Tools 25 ft tape measure"
+        },
+        {
+          "id": "TL-0016",
+          "name": "Hardline Tools 12-inch combination square"
+        },
+        {
+          "id": "TL-0017",
+          "name": "Hardline Tools 24-inch bar clamp"
+        },
+        {
+          "id": "TL-0020",
+          "name": "Hardline Tools 1-inch wood chisel set"
+        },
+        {
+          "id": "TL-0022",
+          "name": "Hardline Tools 18-inch hand saw"
+        },
+        {
+          "id": "EQ-029",
+          "name": "Claw hammer"
+        },
+        {
+          "id": "EQ-030",
+          "name": "Hand saw"
+        }
+      ],
+      "scope": "Product woodworking distinct from structural assembly."
+    },
+    {
+      "id": "CRD-02",
+      "name": "Blacksmithing",
+      "competencies": [
+        {
+          "id": "G-052",
+          "name": "Blacksmithing fundamentals"
+        },
+        {
+          "id": "G-051",
+          "name": "Metalworking fundamentals"
+        },
+        {
+          "id": "G-060",
+          "name": "Workshop safety"
+        },
+        {
+          "id": "DZ-G-029",
+          "name": "Hand tool manufacturing"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0003",
+          "name": "Hardline Tools 16 oz ball-peen hammer"
+        },
+        {
+          "id": "TL-0018",
+          "name": "Hardline Tools 6-inch bench vise"
+        },
+        {
+          "id": "TL-0019",
+          "name": "Hardline Tools 12-inch flat file"
+        }
+      ],
+      "scope": "Forge and suitable supervised facility required separately; nonweapon scope."
+    },
+    {
+      "id": "CRD-03",
+      "name": "Metalworking and fabrication",
+      "competencies": [
+        {
+          "id": "G-051",
+          "name": "Metalworking fundamentals"
+        },
+        {
+          "id": "G-054",
+          "name": "Sheet metal fabrication"
+        },
+        {
+          "id": "G-053",
+          "name": "Welding fundamentals"
+        },
+        {
+          "id": "G-060",
+          "name": "Workshop safety"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0018",
+          "name": "Hardline Tools 6-inch bench vise"
+        },
+        {
+          "id": "TL-0019",
+          "name": "Hardline Tools 12-inch flat file"
+        },
+        {
+          "id": "TL-0023",
+          "name": "Hardline Tools 12-inch hacksaw frame"
+        },
+        {
+          "id": "TL-0034",
+          "name": "Forgewell portable welding machine"
+        },
+        {
+          "id": "TL-0035",
+          "name": "Forgewell welding helmet"
+        },
+        {
+          "id": "TL-0036",
+          "name": "Forgewell steel welding clamp set"
+        }
+      ],
+      "scope": "Welding only when appropriate facility and qualification established; no operational instructions."
+    },
+    {
+      "id": "CRD-04",
+      "name": "Leatherworking",
+      "competencies": [
+        {
+          "id": "G-057",
+          "name": "Leatherworking"
+        },
+        {
+          "id": "DZ-G-037",
+          "name": "Traditional tanning"
+        },
+        {
+          "id": "DZ-G-016",
+          "name": "Working animal harness maintenance"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0074",
+          "name": "Trailforge field sewing repair kit"
+        },
+        {
+          "id": "TL-0024",
+          "name": "Hardline Tools 6-inch utility knife"
+        }
+      ],
+      "scope": "Leather-specific hand tools/patterns not established by field sewing kit alone."
+    },
+    {
+      "id": "CRD-05",
+      "name": "Sewing and textiles",
+      "competencies": [
+        {
+          "id": "G-056",
+          "name": "Sewing and textile repair"
+        },
+        {
+          "id": "DZ-G-034",
+          "name": "Hand spinning"
+        },
+        {
+          "id": "DZ-G-035",
+          "name": "Hand weaving"
+        },
+        {
+          "id": "DZ-G-038",
+          "name": "Clothing manufacture"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0074",
+          "name": "Trailforge field sewing repair kit"
+        },
+        {
+          "id": "TL-0024",
+          "name": "Hardline Tools 6-inch utility knife"
+        }
+      ],
+      "scope": "Core repair scope; garment manufacture needs appropriate specialty."
+    },
+    {
+      "id": "CRD-06",
+      "name": "Electronics",
+      "competencies": [
+        {
+          "id": "G-071",
+          "name": "Electrical fundamentals"
+        },
+        {
+          "id": "G-075",
+          "name": "Electrical troubleshooting fundamentals"
+        },
+        {
+          "id": "G-072",
+          "name": "Battery systems"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0079",
+          "name": "Voltaris Technologies 32-bit precision driver kit"
+        },
+        {
+          "id": "TL-0080",
+          "name": "Voltaris Technologies plastic spudger set"
+        },
+        {
+          "id": "TL-0083",
+          "name": "Voltaris Technologies digital multimeter"
+        },
+        {
+          "id": "TL-0088",
+          "name": "Voltaris Technologies 24-inch ESD work mat"
+        },
+        {
+          "id": "TL-0092",
+          "name": "Voltaris Technologies precision tweezer set"
+        }
+      ],
+      "scope": "Low-risk external accessory or de-energized service only; conceptual knowledge not repair qualification."
+    },
+    {
+      "id": "CRD-07",
+      "name": "Mechanical repair",
+      "competencies": [
+        {
+          "id": "G-064",
+          "name": "Mechanical troubleshooting"
+        },
+        {
+          "id": "G-067",
+          "name": "Lubrication and bearings"
+        },
+        {
+          "id": "G-059",
+          "name": "Small appliance repair"
+        },
+        {
+          "id": "G-062",
+          "name": "Small engine maintenance"
+        },
+        {
+          "id": "G-068",
+          "name": "Bicycle maintenance"
+        },
+        {
+          "id": "G-070",
+          "name": "Spare parts management"
+        },
+        {
+          "id": "G-197",
+          "name": "Consumer product repair"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "EQ-053",
+          "name": "Toolbox (full set)"
+        },
+        {
+          "id": "TL-0011",
+          "name": "Hardline Tools 14-piece combination wrench set"
+        },
+        {
+          "id": "TL-0012",
+          "name": "Hardline Tools 40-piece socket and ratchet set"
+        },
+        {
+          "id": "TL-0018",
+          "name": "Hardline Tools 6-inch bench vise"
+        }
+      ],
+      "scope": "Select actual fault/task specialty; inventory skill not repair qualification."
+    },
+    {
+      "id": "CRD-08",
+      "name": "Automotive repair",
+      "competencies": [
+        {
+          "id": "G-061",
+          "name": "Automotive maintenance"
+        },
+        {
+          "id": "G-064",
+          "name": "Mechanical troubleshooting"
+        },
+        {
+          "id": "G-067",
+          "name": "Lubrication and bearings"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0012",
+          "name": "Hardline Tools 40-piece socket and ratchet set"
+        },
+        {
+          "id": "TL-0013",
+          "name": "Hardline Tools 1/2-inch torque wrench"
+        },
+        {
+          "id": "TL-0046",
+          "name": "Axleford OBD-II diagnostic scanner"
+        },
+        {
+          "id": "TL-0048",
+          "name": "Axleford oil filter wrench set"
+        }
+      ],
+      "scope": "Routine servicing and non-safety-critical tasks; vehicle-specific parts and authorized facility."
+    },
+    {
+      "id": "CRD-09",
+      "name": "Cooking and food production",
+      "competencies": [
+        {
+          "id": "G-001",
+          "name": "Culinary fundamentals"
+        },
+        {
+          "id": "G-002",
+          "name": "Baking"
+        },
+        {
+          "id": "G-003",
+          "name": "Food safety"
+        },
+        {
+          "id": "G-005",
+          "name": "Food preservation"
+        },
+        {
+          "id": "G-006",
+          "name": "Butchery and meat preparation"
+        },
+        {
+          "id": "G-008",
+          "name": "Bulk meal preparation"
+        },
+        {
+          "id": "DZ-G-085",
+          "name": "Food dehydration systems"
+        },
+        {
+          "id": "DZ-G-012",
+          "name": "Traditional dairying"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "EQ-076",
+          "name": "Cookset"
+        },
+        {
+          "id": "EQ-126",
+          "name": "Food dehydrator"
+        },
+        {
+          "id": "EQ-127",
+          "name": "Canning and preserving kit"
+        },
+        {
+          "id": "TL-0065",
+          "name": "Hearthroot canning jar lifter and funnel kit"
+        }
+      ],
+      "scope": "Food safety gate where appropriate; fictional resource results not preservation instructions."
+    },
+    {
+      "id": "CRD-10",
+      "name": "Brewing and fermentation",
+      "competencies": [
+        {
+          "id": "DZ-G-007",
+          "name": "Traditional fermentation"
+        },
+        {
+          "id": "G-003",
+          "name": "Food safety"
+        },
+        {
+          "id": "G-005",
+          "name": "Food preservation"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "EQ-127",
+          "name": "Canning and preserving kit"
+        }
+      ],
+      "scope": "Use food fermentation only; G-005 supports preservation, not automatic fermentation proficiency."
+    },
+    {
+      "id": "CRD-11",
+      "name": "Agriculture and horticulture",
+      "competencies": [
+        {
+          "id": "G-011",
+          "name": "Vegetable gardening"
+        },
+        {
+          "id": "G-012",
+          "name": "Field crop cultivation"
+        },
+        {
+          "id": "G-013",
+          "name": "Soil management"
+        },
+        {
+          "id": "G-014",
+          "name": "Plant propagation"
+        },
+        {
+          "id": "G-015",
+          "name": "Plant pest management"
+        },
+        {
+          "id": "G-016",
+          "name": "Orchard management"
+        },
+        {
+          "id": "G-017",
+          "name": "Greenhouse cultivation"
+        },
+        {
+          "id": "G-199",
+          "name": "Community gardening"
+        },
+        {
+          "id": "DZ-G-001",
+          "name": "Seed saving and seed banking"
+        },
+        {
+          "id": "DZ-G-002",
+          "name": "Crop rotation and intercropping"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "EQ-089",
+          "name": "Seed packet set"
+        },
+        {
+          "id": "EQ-120",
+          "name": "Hand tool set (garden)"
+        },
+        {
+          "id": "TL-0051",
+          "name": "Hearthroot round-point shovel"
+        },
+        {
+          "id": "TL-0053",
+          "name": "Hearthroot garden hoe"
+        },
+        {
+          "id": "TL-0056",
+          "name": "Hearthroot 8-inch pruning shears"
+        },
+        {
+          "id": "TL-0062",
+          "name": "Hearthroot soil moisture and pH tester"
+        }
+      ],
+      "scope": "F20 crop production, F21 only applicable processing; seeds are inputs, not instant harvest."
+    },
+    {
+      "id": "CRD-12",
+      "name": "Animal husbandry",
+      "competencies": [
+        {
+          "id": "G-018",
+          "name": "Poultry keeping"
+        },
+        {
+          "id": "G-019",
+          "name": "Livestock care"
+        },
+        {
+          "id": "G-020",
+          "name": "Beekeeping"
+        },
+        {
+          "id": "DZ-G-009",
+          "name": "Livestock breeding management"
+        },
+        {
+          "id": "DZ-G-010",
+          "name": "Pasture and forage management"
+        },
+        {
+          "id": "DZ-G-012",
+          "name": "Traditional dairying"
+        },
+        {
+          "id": "DZ-G-013",
+          "name": "Small-scale hatchery management"
+        },
+        {
+          "id": "DZ-G-014",
+          "name": "Animal feed production"
+        },
+        {
+          "id": "DZ-G-015",
+          "name": "Herd health observation"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "EQ-124",
+          "name": "Livestock feed (bag)"
+        },
+        {
+          "id": "TL-0066",
+          "name": "Hearthroot 12-inch livestock hoof trimmer"
+        }
+      ],
+      "scope": "F20 animal production; species-specific feed, actual animals, time; no universal yield."
+    },
+    {
+      "id": "CRD-13",
+      "name": "Pottery and ceramics",
+      "competencies": [
+        {
+          "id": "DZ-G-027",
+          "name": "Ceramics and pottery"
+        },
+        {
+          "id": "DZ-G-093",
+          "name": "Clay resource assessment"
+        },
+        {
+          "id": "DZ-G-028",
+          "name": "Brick and tile making"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0037",
+          "name": "Forgewell 48-inch portable workbench"
+        }
+      ],
+      "scope": "Workbench insufficient without proper pottery tools and facility."
+    },
+    {
+      "id": "CRD-14",
+      "name": "Soap and candle making",
+      "competencies": [
+        {
+          "id": "DZ-G-096",
+          "name": "Traditional soap making"
+        },
+        {
+          "id": "G-060",
+          "name": "Workshop safety"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0037",
+          "name": "Forgewell 48-inch portable workbench"
+        }
+      ],
+      "scope": "Soap specialty exists; G-003 not soap/candle qualification; candle specialty unresolved; only safe prepared-base project proposals."
+    },
+    {
+      "id": "CRD-15",
+      "name": "Construction and masonry",
+      "competencies": [
+        {
+          "id": "G-041",
+          "name": "Carpentry"
+        },
+        {
+          "id": "G-042",
+          "name": "Masonry"
+        },
+        {
+          "id": "G-045",
+          "name": "Painting and finishing"
+        },
+        {
+          "id": "G-046",
+          "name": "Insulation and weatherproofing"
+        },
+        {
+          "id": "G-050",
+          "name": "Site measurement"
+        },
+        {
+          "id": "DZ-G-028",
+          "name": "Brick and tile making"
+        },
+        {
+          "id": "DZ-G-050",
+          "name": "Earthen construction"
+        },
+        {
+          "id": "DZ-G-051",
+          "name": "Dry stone construction"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0002",
+          "name": "Hardline Tools 24 oz framing hammer"
+        },
+        {
+          "id": "TL-0014",
+          "name": "Hardline Tools 25 ft tape measure"
+        },
+        {
+          "id": "TL-0015",
+          "name": "Hardline Tools 48-inch box level"
+        },
+        {
+          "id": "TL-0016",
+          "name": "Hardline Tools 12-inch combination square"
+        }
+      ],
+      "scope": "F22 construction authority; F21 component projects only."
+    },
+    {
+      "id": "CRD-16",
+      "name": "Basketry and cordage",
+      "competencies": [
+        {
+          "id": "DZ-G-031",
+          "name": "Basketry"
+        },
+        {
+          "id": "DZ-G-030",
+          "name": "Traditional rope making"
+        },
+        {
+          "id": "DZ-G-094",
+          "name": "Natural fiber cordage production"
+        },
+        {
+          "id": "SL-G-003",
+          "name": "Ropework and knotcraft"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "EQ-045",
+          "name": "Rope 15 m"
+        },
+        {
+          "id": "TL-0075",
+          "name": "Trailforge camp cordage repair kit"
+        }
+      ],
+      "scope": "Rope repair and assembly distinct from manufacture; no safety rating inferred."
+    },
+    {
+      "id": "CRD-17",
+      "name": "General handicrafts",
+      "competencies": [
+        {
+          "id": "G-048",
+          "name": "Hand tool use"
+        },
+        {
+          "id": "G-055",
+          "name": "Woodworking"
+        },
+        {
+          "id": "G-057",
+          "name": "Leatherworking"
+        },
+        {
+          "id": "G-056",
+          "name": "Sewing and textile repair"
+        },
+        {
+          "id": "G-058",
+          "name": "Adhesives and fastening"
+        },
+        {
+          "id": "DZ-G-039",
+          "name": "Paper making"
+        }
+      ],
+      "equipment_refs": [
+        {
+          "id": "TL-0017",
+          "name": "Hardline Tools 24-inch bar clamp"
+        },
+        {
+          "id": "TL-0024",
+          "name": "Hardline Tools 6-inch utility knife"
+        },
+        {
+          "id": "TL-0074",
+          "name": "Trailforge field sewing repair kit"
+        }
+      ],
+      "scope": "Task-specific competency, no blanket craft permission."
+    }
+  ],
+  "materials": [
+    {
+      "id": "MAT-001",
+      "name": "Untreated softwood stock",
+      "family": "Wood",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-002",
+      "name": "Untreated hardwood stock",
+      "family": "Wood",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-003",
+      "name": "Plywood stock",
+      "family": "Wood",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-004",
+      "name": "Wood offcuts",
+      "family": "Wood",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-005",
+      "name": "Wood dowel stock",
+      "family": "Wood",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-006",
+      "name": "Mild steel stock",
+      "family": "Metal",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-007",
+      "name": "Steel sheet stock",
+      "family": "Metal",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-008",
+      "name": "Aluminum stock",
+      "family": "Metal",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-009",
+      "name": "Aluminum sheet stock",
+      "family": "Metal",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-010",
+      "name": "Copper stock",
+      "family": "Metal",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-011",
+      "name": "Compatible sorted metal scrap",
+      "family": "Metal",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-012",
+      "name": "Wood screw",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-013",
+      "name": "Machine screw",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-014",
+      "name": "Nut",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-015",
+      "name": "Washer",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-016",
+      "name": "Nail",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-017",
+      "name": "Rivet",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-018",
+      "name": "Hinge",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-019",
+      "name": "Bracket",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-020",
+      "name": "Compatible bearing",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-021",
+      "name": "Compatible replacement fastener",
+      "family": "Hardware",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-022",
+      "name": "Woven cotton cloth",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-023",
+      "name": "Heavy canvas cloth",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-024",
+      "name": "Wool fabric",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-025",
+      "name": "Synthetic fabric",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-026",
+      "name": "Prepared leather stock",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-027",
+      "name": "Textile offcuts",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-028",
+      "name": "Sewing thread",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-029",
+      "name": "Prepared natural fiber",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-030",
+      "name": "Yarn",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-031",
+      "name": "Prepared basketry reed",
+      "family": "Textile and leather",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-032",
+      "name": "Compatible prepared wood adhesive",
+      "family": "Adhesives and finish",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-033",
+      "name": "Compatible prepared general adhesive",
+      "family": "Adhesives and finish",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-034",
+      "name": "Prepared surface finish",
+      "family": "Adhesives and finish",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-035",
+      "name": "Prepared paint",
+      "family": "Adhesives and finish",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-036",
+      "name": "Prepared soap base",
+      "family": "Adhesives and finish",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-037",
+      "name": "Prepared candle wax",
+      "family": "Adhesives and finish",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-038",
+      "name": "Compatible external enclosure",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-039",
+      "name": "Compatible replacement connector",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-040",
+      "name": "Compatible detachable cable",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-041",
+      "name": "Compatible service replacement module",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-042",
+      "name": "Compatible filter element",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-043",
+      "name": "Compatible gasket",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-044",
+      "name": "Compatible drive belt",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-045",
+      "name": "Compatible noncritical replacement part",
+      "family": "Electronics and service parts",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-046",
+      "name": "Prepared clay stock",
+      "family": "Masonry and ceramics",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-047",
+      "name": "Sand stock",
+      "family": "Masonry and ceramics",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-048",
+      "name": "Gravel stock",
+      "family": "Masonry and ceramics",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-049",
+      "name": "Prepared mortar material",
+      "family": "Masonry and ceramics",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-050",
+      "name": "Stone stock",
+      "family": "Masonry and ceramics",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-051",
+      "name": "Prepared ceramic glaze",
+      "family": "Masonry and ceramics",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-052",
+      "name": "Grain",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-053",
+      "name": "Flour",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-054",
+      "name": "Dried beans",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-055",
+      "name": "Fresh produce",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-056",
+      "name": "Prepared food ingredient",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-057",
+      "name": "Food-grade salt",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-058",
+      "name": "Food-grade sugar",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-059",
+      "name": "Cooking oil",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-060",
+      "name": "Milk",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-061",
+      "name": "Egg contents",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-062",
+      "name": "Prepared food fermentation starter",
+      "family": "Food and processing",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-063",
+      "name": "Food-grade empty container",
+      "family": "Food and garden containers",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-064",
+      "name": "Compatible container lid",
+      "family": "Food and garden containers",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-065",
+      "name": "Planting pot",
+      "family": "Food and garden containers",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-066",
+      "name": "Seedling tray cell",
+      "family": "Food and garden containers",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-067",
+      "name": "Seed packet",
+      "family": "Food and garden containers",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-068",
+      "name": "Viable seed",
+      "family": "Food and garden containers",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-069",
+      "name": "Seedling",
+      "family": "Food and garden containers",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-070",
+      "name": "Growing medium",
+      "family": "Agriculture and husbandry",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-071",
+      "name": "Mature compost",
+      "family": "Agriculture and husbandry",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-072",
+      "name": "Mulch",
+      "family": "Agriculture and husbandry",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-073",
+      "name": "Suitable animal feed",
+      "family": "Agriculture and husbandry",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-074",
+      "name": "Suitable animal bedding",
+      "family": "Agriculture and husbandry",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-075",
+      "name": "Harvested forage",
+      "family": "Agriculture and husbandry",
+      "unit": "oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-076",
+      "name": "Potable water",
+      "family": "Water and liquid service inputs",
+      "unit": "fl_oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-077",
+      "name": "Nonpotable process water",
+      "family": "Water and liquid service inputs",
+      "unit": "fl_oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-078",
+      "name": "Compatible service lubricant",
+      "family": "Water and liquid service inputs",
+      "unit": "fl_oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-079",
+      "name": "Compatible cleaning solution",
+      "family": "Water and liquid service inputs",
+      "unit": "fl_oz",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-080",
+      "name": "Compatible abrasive sheet",
+      "family": "Miscellaneous workshop",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-081",
+      "name": "Compatible sanding pad",
+      "family": "Miscellaneous workshop",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-082",
+      "name": "Compatible cleaning cloth",
+      "family": "Miscellaneous workshop",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-083",
+      "name": "Compatible replacement tool handle",
+      "family": "Miscellaneous workshop",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-084",
+      "name": "Prepared wick",
+      "family": "Miscellaneous workshop",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    },
+    {
+      "id": "MAT-085",
+      "name": "Paper sheet",
+      "family": "Miscellaneous workshop",
+      "unit": "count",
+      "status": "proposed",
+      "availability": "contextual GM-established; no fixed era stock",
+      "lot_required": true
+    }
+  ]
+}
