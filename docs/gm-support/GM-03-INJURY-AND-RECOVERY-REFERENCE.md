@@ -1,8 +1,8 @@
 # GM-03 — Injury, Dying and Recovery Reference
 **Source:** `notes/DESIGN-NOTES.md` §§3.4, 4.3; F12–F13. **Status:** Working canonical quick reference; numeric calibration remains provisional pending playtest.
 
-## Injury from actual HP loss
-| Post-armor HP loss in one event | Injury severity | Directly affected task penalty |
+## Injury from penetrating harm
+| Post-protection harm before HP clamp | Injury severity | Directly affected task penalty |
 |---|---|---|
 | 0 | No automatic wound | None |
 | 1 | Minor | No automatic penalty |
@@ -10,7 +10,7 @@
 | 4–6 | Severe | −20 |
 | 7+ | Critical | −30 or infeasible where justified |
 
-Classify by **actual post-protection loss**, not raw damage or current HP. Use only the **highest applicable injury penalty once** on a task; do not duplicate it through attribute impairment. HP stays between 0 and maximum.
+Classify by **penetrating harm before the current-HP clamp**, not raw damage or the actual HP decrement. Record both values. For example, 5 penetrating harm against 2 remaining HP causes a severe injury and reduces HP by 2. Use only the **highest applicable injury penalty once** on a task; do not duplicate it through attribute impairment. HP stays between 0 and maximum.
 
 ## At zero HP
 | Condition | Procedure |
@@ -58,3 +58,8 @@ These are **not automatic cures**. Conditions may persist; record function, care
 A character with recovery index **65**, stable and eligible to rest, gains **2 HP** after 24 hours. A qualified Medicine check at **strong** success with supplies adds **1 HP**, totaling **3 HP** that day. A second helper cannot add another recovery bonus.
 
 **GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes □□□ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
+
+## Illness and exposure record (F20A)
+Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. F20A's remaining proposed values retain their source status.
+
+Character ____ | Illness ID ____ | Exposure/date ____ | Infection result ____ | Incubation ends ____ | Next interval ____ | Progress ____ / ____ | Effect ____ | Care/supplies ____ | End/review ____.
