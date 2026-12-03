@@ -13,8 +13,8 @@ Public historical register. Entries labeled fictional are invented; criminal all
 ## Harrowgate Affair — 2016 (fictional)
 **Parties:** Affected civilians, investigators, unlawful-surveillance participants, legal counsel, journalists, and oversight officials. **Trigger:** Disclosures of improper collection or access. **Outcome:** Public scandal, prosecutions and reforms in the established Core historical foundation; individual responsibility must be drawn from the GM manuscript and subsequent legal dossier rather than generalized to every institution. **Legacy:** Trust deficits, whistleblower debates, evidence preservation disputes.
 
-## Fragmentation Audit — 2017 (fictional)
-**Parties:** Auditors, archival custodians, technical operators, and oversight bodies. **Trigger:** Inconsistent record custody and inherited emergency permissions. **Outcome:** Some remediation, disputed residual risks. **Legacy:** An institutional mystery with mundane explanations and genuine misconduct side by side.
+## Post-Harrowgate oversight debates — 2017 (fictional)
+Public arguments continue over contractor accountability, records preservation and service continuity.
 
 ## Greybridge Hearings — 2024 (fictional)
 **Parties:** Legislators, affected workers, professional witnesses, public-interest advocates, and corporate representatives. **Trigger:** Demands for transparent emergency contracting and information governance. **Outcome:** Contested recommendations; no universal dissolution of the Blackbox legacy. **Legacy:** Public transcripts that PCs can consult.
