@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - '.github/workflows/handbook-readiness.yml'
+      - 'lore/**'
+      - 'data/visibility/h05-source-register.proposed.json'
 permissions:
   contents: read
 jobs:
@@ -56,6 +58,13 @@ jobs:
           source=Path('docs/publications/CORE-RULEBOOK.md').read_text()
           for marker in ['Final authoring handoff', 'no global CDR eligibility gate', 'numerical Condition Rating', 'separate acceptance gates']:
               if marker not in source: raise SystemExit(f'Missing handoff marker: {marker}')
+          register=json.loads(Path('data/visibility/h05-source-register.proposed.json').read_text())
+          lore={str(p) for p in Path('lore').rglob('*.md')}
+          records=[x for x in register['records'] if x['path'].startswith('lore/')]
+          assert {x['path'] for x in records}==lore, 'History disclosure source coverage mismatch'
+          assert len(records)==len(lore), 'Duplicate history source registration'
+          assert all(x['rawPublicExport'] is False for x in records), 'Unapproved raw lore export'
+          print(f'History source coverage: {len(lore)} files, no raw export permission.')
           print('Local references and authoring handoff gate passed; not release certification.')
           PY
       - uses: actions/setup-node@v4
