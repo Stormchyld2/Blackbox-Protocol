@@ -173,3 +173,6 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 F20A Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
 
 **Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. **Acceptance:** tests/block3-reference.test.mjs checks selected ownership references. Not playtested; F36 must test lookup usability.
+
+## Cross-application handbook source pointers (2026-12-03)
+Inventory, lots, custody, unique SKU and shared stock: F17/F17A. Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: MARKETPLACE-OPERATIONS.md. Missions, employment and optional board generation: F26 and MISSION-BOARDS.md; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Numerical Condition Rating rule: unresolved source; do not author a new track from a widget requirement. See SOFTWARE-RULES-RECONCILIATION-2026-12-03.md for provenance and outstanding discrepancies, not an additional rule source.
