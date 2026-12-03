@@ -16,17 +16,17 @@ Classify by **penetrating harm before the current-HP clamp**, not raw damage or 
 | Condition | Procedure |
 |---|---|
 | Zero HP, no severe/critical harm or ongoing life-threatening cause | Stable incapacitated; no ordinary actions |
-| Zero HP following severe/critical harm or established life-threatening cause | Unstable; start with three empty deterioration boxes |
+| Zero HP following severe/critical harm or established life-threatening cause | Unstable; start with the configured deterioration limit (three boxes by default; F28B: Forgiving four, Unforgiving two) |
 | End of each **subsequent** round while unstable | Mark one box; **do not tick in the initial depletion round** |
-| Three marked boxes | Death |
+| Configured box limit reached | Death under Standard mortality; apply selected F07A Gentle or No death alternative where enabled |
 | Eligible stabilization attempt | Helper spends main action, appropriate care resources and Medicine check |
 | Stabilization success | Stop deterioration |
 | Stabilization failure | Action and declared resources consumed |
-| Stabilization critical failure | Mark one deterioration box (death at three) |
+| Stabilization critical failure | Mark one deterioration box; resolve the selected mortality outcome at the configured limit |
 | Stable at zero | Still incapacitated until eligible HP recovery; consciousness is separate |
 | New harm | May reopen instability; no reset of old boxes until definitive care resolves episode |
 
-Deterioration: □ □ □  — Mark at the end of each subsequent unresolved round. No real-world medical timetable is implied.
+Deterioration (Standard example): □ □ □ — Use two, three or four boxes per F28B. Mark at the end of each subsequent unresolved round. No real-world medical timetable is implied.
 
 ## Recovery
 | Recovery circumstance | Canonical rate / limit |
@@ -57,7 +57,7 @@ These are **not automatic cures**. Conditions may persist; record function, care
 ## Worked case
 A character with recovery index **65**, stable and eligible to rest, gains **2 HP** after 24 hours. A qualified Medicine check at **strong** success with supplies adds **1 HP**, totaling **3 HP** that day. A second helper cannot add another recovery bonus.
 
-**GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes □□□ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
+**GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes marked ____ / configured limit ____ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
 
 ## Illness and exposure record (F20A)
 Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. F20A's remaining proposed values retain their source status.
