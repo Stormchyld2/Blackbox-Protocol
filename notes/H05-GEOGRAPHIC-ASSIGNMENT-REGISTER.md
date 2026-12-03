@@ -1,7 +1,7 @@
 # H05 geographic assignment register
 
-Status: audit transcription of approved regional descriptions; proposed clarification register, not new territorial canon.
-Source: lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md (blob c39e32a840dbf3f088c4f1093b9442ea8fb152a4).
+Status: approved G01/G02 assignments and open geographic verification register.
+Source: lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md (blob b11a68557bc5413bf1c885c00529a1d05b8e707e).
 Baseline: 2051 retrospective atlas. Core 2026–2030; Signal Lost 2031–2045; Dead Zone 2046 onward.
 
 ## Existing geographic assignments
@@ -30,21 +30,44 @@ Baseline: 2051 retrospective atlas. Core 2026–2030; Signal Lost 2031–2045; D
 | DZ-R20 | Eastern Pacific Arc | China, Japan, North Korea, South Korea, Taiwan, Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, Philippines, Brunei and Timor-Leste. |
 | DZ-R21 | Southern Ocean Reach | Australia, New Zealand, Papua New Guinea, Fiji, Solomon Islands, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Palau, Marshall Islands, Federated States of Micronesia, Hawaii, Pacific dependencies and Antarctica. |
 
+
+## Approved overseas and disputed geographic assignments (G02)
+
+These assignments supplement the former-territory descriptions above and take precedence over administering-country geography for the listed areas. They do not establish sovereignty or faction control. See `notes/H05-G02-OVERSEAS-TERRITORY-PROPOSAL.md` for the approved decision.
+
+| Region | Geographic assignments |
+|---|---|
+| DZ-R01 | Bermuda; Saint Pierre and Miquelon |
+| DZ-R06 | Puerto Rico; US Virgin Islands; British Virgin Islands; Anguilla; Cayman Islands; Montserrat; Turks and Caicos; Aruba; Curaçao; Bonaire; Saba; Sint Eustatius; Sint Maarten; Saint Martin; Saint Barthélemy; Guadeloupe; Martinique; Navassa Island |
+| DZ-R07 | French Guiana |
+| DZ-R09 | Falkland Islands; South Georgia and South Sandwich Islands; Saint Helena; Ascension; Tristan da Cunha |
+| DZ-R10 | Gibraltar; Jersey; Guernsey; Isle of Man; Azores; Madeira |
+| DZ-R11 | Greenland; Faroe Islands; Svalbard; Jan Mayen |
+| DZ-R14 | Canary Islands; Ceuta; Melilla |
+| DZ-R16 | Réunion; Mayotte; Scattered Islands |
+| DZ-R17 | Akrotiri and Dhekelia |
+| DZ-R19 | Chagos Archipelago |
+| DZ-R20 | Hong Kong; Macao; Christmas Island; Cocos (Keeling) Islands |
+| DZ-R21 | Guam; Northern Mariana Islands; American Samoa; New Caledonia; French Polynesia; Wallis and Futuna; Tokelau; Pitcairn Islands; Cook Islands; Niue; Clipperton Island; US Pacific minor outlying islands (Baker, Howland, Jarvis, Johnston, Kingman Reef, Midway, Palmyra, Wake); subantarctic islands; Antarctica |
+
+Disputed labels: R14 Western Sahara; R07 Essequibo; R13 Crimea and Kosovo; R17 Palestine and Cyprus including its northern portion; R19 Kashmir; R20 Taiwan, disputed South China Sea islands and Kuril Islands; R21 Antarctic territorial claims. These labels refer to geography only and must not duplicate geographic polygons. Exact smaller-island, maritime and polygon boundaries remain open.
+
+
 ## Open geographic reconciliation
 
 | ID | Scope | Finding / disposition |
 |---|---|---|
 | GEO-01 | R01–R04, R21 | Resolved by approved G01 state/province assignments, including Hawaii in R21. |
 | GEO-02 | R02/R04 | Resolved by approved 55° N division of Alberta, Saskatchewan and Manitoba. Prairie Junction remains R02; exact coordinates pending. |
-| GEO-03 | R05/R06/R10/R11/R21 | Explicitly distinguish physical location of dependencies from administering states. Caribbean and Pacific dependencies have collective labels; individually named assignments remain to be reconciled. Greenland and Faroe Islands are explicitly R11. |
-| GEO-04 | R07/R08/R09 | Verify coastal, offshore and disputed geographic assignments without changing approved mainland scope or treating geography as recognition of sovereignty. |
+| GEO-03 | Overseas dependencies | G02 approved named assignments; physical geography overrides administering-state labels. Smaller islands and polygons remain open. |
+| GEO-04 | R07/R08/R09 | G02 resolves listed offshore and disputed assignments; smaller offshore features remain open. |
 | GEO-05 | R13/R17/R18 | European and Asian Russia are divided at the Urals in source; detailed boundary course remains undefined. Do not infer sovereign successor states or resolution of territorial disputes. |
-| GEO-06 | R14/R15/R16 | Continental country labels are geographic references; audit offshore dependencies and disputed areas separately. |
-| GEO-07 | R20/R21 | Separate maritime Southeast Asia from Pacific dependencies using explicit assignments when approved; do not derive ownership from trade influence. |
+| GEO-06 | R14/R15/R16 | G02 approves listed offshore assignments; remaining small islands and polygons open. |
+| GEO-07 | R20/R21 | G02 approves named Pacific assignments; no political jurisdiction implied. |
 | GEO-08 | R21 | Antarctica is geographically included only; no Southern Maritime Accord sovereignty or confirmed research-station survival. |
 | GEO-09 | All | The framework does not define marine boundaries, exclusive economic zones, precise land polygons or exhaustive dependency coverage. A complete world map cannot be certified until these are resolved. |
 | GEO-10 | All | Recognition dates identify emergence of the regional designation, not establishment of universal government. Earlier-era maps must not project 2051 political control backward. |
 
 ## Verification status
 
-21/21 source region descriptions transcribed. G01 geographic assignments are owner-approved and incorporated; no new political borders, historical events or faction jurisdictions are established by this register. Country/dependency completeness and detailed polygon validation remain open. Continue H05.03 political authority verification in parallel with the boundary decision register; reopen geographic entries when authoritative details are established.
+21/21 source region descriptions transcribed. G01 and G02 geographic assignments are owner-approved and incorporated; no new political borders, historical events or faction jurisdictions are established by this register. Country/dependency completeness and detailed polygon validation remain open. Continue H05.03 political authority verification in parallel with the boundary decision register; reopen geographic entries when authoritative details are established.
