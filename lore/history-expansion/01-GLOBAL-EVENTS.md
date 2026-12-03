@@ -1,5 +1,5 @@
 # Global historical events and consequences
-Player-safe historical expansion; real events are identified as real and fictional divergences as fictional. The Blackbox Initiative did not cause real catastrophes.
+Player-safe historical expansion; real events are identified as real and fictional divergences as fictional. Fictional institutions did not cause real catastrophes.
 
 ## 1962–1989
 **1962 Cuban Missile Crisis (real).** Nuclear brinkmanship exposes fragile communications and the consequences of mistaken assumptions. Kennedy and Khrushchev remain historical figures, not fictional conspirators. Fictional Project Looking Glass researchers subsequently study distributed decision-making and preservation of civilian services. Public consequence: civil-defense planning gains legitimacy, though secrecy invites distrust.
@@ -13,7 +13,7 @@ Player-safe historical expansion; real events are identified as real and fiction
 **1989 Berlin Wall opens (real).** Changing security assumptions and the reorganization of institutions create both opportunity and uncertainty for the personnel who will later propose Blackbox activation.
 
 ## 1990–2000
-**1991 Soviet dissolution and Blackbox Initiative activation (real and fictional respectively).** The two are contemporaneous, not causally identical. The fictional program begins with limited continuity agreements. A lasting controversy concerns who may authorize exceptional coordination.
+**1991 Soviet dissolution (real).** The transition reshapes public institutions and prompts debate over emergency coordination.
 
 **1994 Rwanda genocide (real).** Humanitarian and diplomatic failures remain historical facts, not fictional program operations. Academic and public debate considers when coordination cannot substitute for political will.
 
@@ -39,7 +39,7 @@ Player-safe historical expansion; real events are identified as real and fiction
 
 **2016 Harrowgate Affair (fictional).** Reporting exposes unlawful surveillance; court processes and public oversight establish some wrongdoing while leaving other allegations disputed.
 
-**2017 Fragmentation Audit (fictional).** Auditors identify inconsistent obligations and missing custody links. Reformers favor public accountability; technical staff fear that hasty decommissioning will damage legitimate services.
+**2017 oversight debates (fictional).** Following Harrowgate, public debate continues over accountability and preservation of essential services.
 
 **2020 COVID-19 pandemic (real).** The pandemic affects health, labor, education, and supply chains. The fictional setting preserves the reality of personal loss and uneven institutional responses.
 
