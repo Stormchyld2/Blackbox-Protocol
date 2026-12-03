@@ -657,6 +657,20 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Restored history source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "History/Reference/CORE-HISTORY-RECONCILIATION.md",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Relocated internal decision and reconciliation record; not an approved public excerpt."
+    },
+    {
+      "path": "History/Reference/CORE-SETTING-CANON-DECISIONS.md",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Relocated internal decision and reconciliation record; not an approved public excerpt."
     }
   ]
 }
