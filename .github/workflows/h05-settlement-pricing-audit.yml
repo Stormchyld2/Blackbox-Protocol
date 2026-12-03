@@ -44,7 +44,8 @@ jobs:
           payments={x['settlementId']:x for x in p['settlements']}
           assert len(profiles)==len(d['settlementProfiles'])==78 and set(profiles)==set(payments)
           inventories={x['inventoryId']:x for x in v['inventories']}
-          totals=collections.Counter()
+          totals=collections.Counter(dict.fromkeys(['branchListings','conditionalQuotes','lotHolds','localCurrencyQuotes','barterQuotes','negotiatedBarterHolds'],0))
+          holds=[]
           coverage=[]
           for s in b['settlements']:
               sid=s['settlementId']; pr=profiles[sid]; pay=payments[sid]
@@ -68,6 +69,10 @@ jobs:
                       if x['basePoints'] is None:
                           totals['lotHolds']+=1
                           continue
+                      if id==pr['barterTenderId']:
+                          totals['negotiatedBarterHolds']+=1
+                          holds.append(dict(branchId=branch['id'],itemId=id))
+                          continue
                       totals['conditionalQuotes']+=1
                       numerator=x['basePoints']*pr['factors'][x['category']]
                       if currency:
@@ -80,10 +85,18 @@ jobs:
                           amount=(numerator*units+denominator-1)//denominator
                           totals['barterQuotes']+=1
                       assert type(amount) is int and amount>=1
+              if pr['barterTenderId']: assert pr['barterTenderId'] in distinct
               coverage.append(dict(settlementId=sid,distinctItems=len(distinct),branchCount=len(s['branches'])))
           assert coverage==d['coverage']
           assert dict(totals)==d['totals']
-          assert totals['branchListings']==totals['conditionalQuotes']+totals['lotHolds']
+          assert totals['branchListings']==totals['conditionalQuotes']+totals['lotHolds']+totals['negotiatedBarterHolds']
+          assert totals['lotHolds']==0 and totals['negotiatedBarterHolds']==40
+          assert sorted(holds,key=lambda x:(x['branchId'],x['itemId']))==sorted(d['negotiatedBarterHolds'],key=lambda x:(x['branchId'],x['itemId']))
+          lots=[x for x in items.values() if x['quoteMode']=='defined_lot_gm_quote']
+          assert len(lots)==36
+          for x in lots:
+              lot=catalogue[x['itemId']]['lotDefinition']
+              assert lot['quantity']>0 and lot['unit'] and lot['contents'] and lot['conditionRequired'] and x['gmReview']
           assert totals['conditionalQuotes']==totals['localCurrencyQuotes']+totals['barterQuotes']
           print('PRICING PASS',json.dumps(dict(totals)))
           print('LIMIT: conditional reference quotes only; undefined lots are blocked; actual supply, merchant consent, calibration and owner approval remain separate.')
