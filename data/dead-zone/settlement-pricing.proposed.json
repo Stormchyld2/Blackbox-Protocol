@@ -15,9 +15,10 @@
   "universalExchangeRate": null,
   "basePoints": "Abstract authoring effort/value bands, not currency or a convertible asset. Legacy bands use relative Core price brackets only to approximate complexity; no USD exchange rate.",
   "localQuote": "ceil(basePoints * settlement category factor / 100 * localScale), in the settlement's integer accounting units; minimum 1. Supplier-specific changes require merchant agreement.",
-  "barterQuote": "ceil(basePoints * settlement category factor / 100 * 16 / barter tender basePoints), minimum 1, in ounces of the named tender, except clean water measured in fluid ounces (32 per US qt). For water use 32 in place of 16. This is one proposed merchant asking quote, not a general commodity exchange rate. Confirm tender condition and merchant consent.",
+  "barterQuote": "ceil(basePoints * settlement category factor / 100 * 16 / barter tender basePoints), minimum 1, in ounces of the named tender, except clean water measured in fluid ounces (32 per US qt). For water use 32 in place of 16. This is one proposed merchant asking quote, not a general commodity exchange rate. Confirm tender condition and merchant consent. If the item is itself the reference tender, suppress the calculated quotation; require a separately negotiated alternative item or labor agreement.",
   "lotHold": "No saleable quote until size, contents, grade and condition are defined. All exceptional legacy goods require GM authorization before quotation is binding.",
-  "conditions": "Confirm condition, actual stock, access and both parties' consent; no automatic transactions. Labor and foreign currency require separately negotiated explicit terms."
+  "conditions": "Confirm condition, actual stock, access and both parties' consent; no automatic transactions. Labor and foreign currency require separately negotiated explicit terms.",
+  "sameTenderHold": "No automatic same-item barter quotation; no implied conversion or arbitrage. Alternative tender requires explicit GM/merchant quote."
  },
  "items": [
   {
@@ -6596,7 +6597,7 @@
     "materials": 115,
     "general": 110
    },
-   "barterTenderId": "DZ-LOCAL-066"
+   "barterTenderId": "DZ-LOCAL-123"
   },
   {
    "settlementId": "DZ-SET-013",
@@ -7148,7 +7149,7 @@
     "materials": 85,
     "general": 95
    },
-   "barterTenderId": "DZ-LOCAL-066"
+   "barterTenderId": "DZ-LOCAL-123"
   },
   {
    "settlementId": "DZ-SET-059",
@@ -7352,7 +7353,7 @@
     "materials": 115,
     "general": 95
    },
-   "barterTenderId": "DZ-LOCAL-027"
+   "barterTenderId": "DZ-LOCAL-174"
   },
   {
    "settlementId": "DZ-SET-076",
@@ -7785,9 +7786,172 @@
  ],
  "totals": {
   "branchListings": 67586,
-  "conditionalQuotes": 66267,
+  "conditionalQuotes": 66227,
   "lotHolds": 1319,
   "localCurrencyQuotes": 46775,
-  "barterQuotes": 19492
- }
+  "barterQuotes": 19452,
+  "negotiatedBarterHolds": 40
+ },
+ "negotiatedBarterHolds": [
+  {
+   "branchId": "DZ-BR-004-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-004-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-011-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-011-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-012-15",
+   "itemId": "DZ-LOCAL-123"
+  },
+  {
+   "branchId": "DZ-BR-014-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-014-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-016-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-016-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-021-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-021-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-024-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-026-04",
+   "itemId": "DZ-LOCAL-066"
+  },
+  {
+   "branchId": "DZ-BR-031-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-031-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-035-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-035-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-035-07",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-038-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-038-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-039-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-039-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-043-04",
+   "itemId": "DZ-LOCAL-066"
+  },
+  {
+   "branchId": "DZ-BR-044-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-044-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-044-07",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-048-15",
+   "itemId": "DZ-LOCAL-123"
+  },
+  {
+   "branchId": "DZ-BR-054-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-054-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-058-15",
+   "itemId": "DZ-LOCAL-123"
+  },
+  {
+   "branchId": "DZ-BR-065-04",
+   "itemId": "DZ-LOCAL-066"
+  },
+  {
+   "branchId": "DZ-BR-069-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-069-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-072-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-072-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-075-04",
+   "itemId": "DZ-LOCAL-174"
+  },
+  {
+   "branchId": "DZ-BR-077-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-077-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-078-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-078-11",
+   "itemId": "DZ-LOCAL-039"
+  }
+ ]
 }
