@@ -66,3 +66,6 @@ Use F18 existing physical cash and bank balances for cash/debit purchases and el
 
 ## Unified financial transaction boundary
 F18 Unified financial procedure governs selected cash/bank funding, access, actual receipts/outflows and no duplicate monthly posting. Checkout confirmation is not a second income source or an inventory grant; first financing installment follows next regular cycle per F18B. No silent fallback to inaccessible funds. Historical counts above are not a reason to duplicate product records or hardcode storefronts.
+
+## 2026-12-03 reconciliation
+Earlier catalogue counts above are historical snapshots, not current released totals. R8–R10 merged at c4f74ddb3547a7aa06ed7e3ee97f54fc92daef19; use canonical retailer registry, catalogue and R10 access records for current products and offers. Verify release packaging separately. F17 owns stock and custody, F18 trade/resale/barter and compensation, F18B financing. No second inventory ledger in finance or marketplace. Existing software limits cart lines to 10,000 units and financing to one item of quantity one per seller order; these are observed implementation restrictions, not approved tabletop rules. Shipping/tax/financing defaults remain proposed unless separately approved.
