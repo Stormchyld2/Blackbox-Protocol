@@ -62,3 +62,6 @@ Net monthly income − lifestyle cost − significant debt payments = **monthly 
 ## 6. Acceptance
 
 `tests/block2-calibration-reference.test.mjs` checks the remainder examples, that the lifestyle ladder is strictly increasing, and that $2,500 is one Modest month or less. Not playtested. F36 must test whether a Standard table finds the five costs plausible and whether Poverty to Comfortable gaps feel right to players who know their own budgets.
+
+## Purchase financing integration
+See F18B. Scheduled financing is included once in significant debt payments, not in lifestyle cost a second time. For example a $24,000 vehicle at the proposed 10% down/10% flat charge/48-month terms costs $495 monthly; $4,000 net less $2,600 Modest lifestyle and $495 debt leaves $905. Existing income/lifestyle calibration unchanged.

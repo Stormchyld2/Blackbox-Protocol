@@ -57,3 +57,6 @@ Below Means: routine; at Means: roughly once monthly without strain; above Means
 
 ## Local market card
 Market ____ | Era/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Scarcity ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
+
+## Purchase financing quick reference (F18B)
+Cindrix Financial is available across eligible retailers in Core. Working defaults: 10% minimum down, 25% combined debt-to-net-income cap, 10% flat financed charge; affordability after lifestyle and debts required. Add payment once to monthly expenses; remove at payoff. Paper note: asset / payment / remaining installments. GM Command tracks details automatically. No credit score or additional character-sheet section. Notice at one overdue payment, suspend new financing at two, default at three with GM discretion; no automatic seizure or extra interest. See F18B for terms and era rules.
