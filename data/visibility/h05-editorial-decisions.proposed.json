@@ -260,7 +260,7 @@
     },
     {
       "path": "lore/history-expansion/05A-CORPORATE-HISTORY-IN-DEPTH.md",
-      "sourceBlob": "fcf095f77bc7dc7ea461d097818ddd27149c55af",
+      "sourceBlob": "e872feff1a40f9b4f711a92f29f58b932b18fd0d",
       "decisions": [
         {
           "lines": [
@@ -268,21 +268,21 @@
             318
           ],
           "classification": "mixed",
-          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication. The revised line 50 references restricted governance sources as editorial provenance only; omit those references and private governance information from any player-facing adaptation."
         }
       ]
     },
     {
       "path": "lore/history-expansion/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md",
-      "sourceBlob": "68c81df6a2c577913a761eb77f9ecf21ced98a95",
+      "sourceBlob": "86932df7f5d260b02b0b0eac30f484fb15a0cd9e",
       "decisions": [
         {
           "lines": [
             1,
-            198
+            205
           ],
           "classification": "gm_only",
-          "rule": "Entire classified operations dossier restricted; approved direction does not approve individual proposed operations. Public contracting facts must come from separate public sources."
+          "rule": "Entire classified operations dossier restricted; approved direction does not approve individual proposed operations. Public contracting facts must come from separate public sources. The appended international contractor development direction is also GM-only in this dossier; no proposed facilities, antagonist identity or classified relationships are approved for public export."
         }
       ]
     },
@@ -348,7 +348,7 @@
     },
     {
       "path": "lore/history-expansion/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md",
-      "sourceBlob": "622f2d0207a375b0d1e3bfa4e9682045a45ea0c3",
+      "sourceBlob": "699ba74f15707b6c6d917e0583d5a8c07f233199",
       "decisions": [
         {
           "lines": [
@@ -381,12 +381,20 @@
           ],
           "classification": "editorial_guidance",
           "rule": "Marketplace implementation boundaries not in-world facts."
+        },
+        {
+          "lines": [
+            523,
+            526
+          ],
+          "classification": "mixed",
+          "rule": "Approved general CircuitPoint commercial scope is a public candidate only after editorial adaptation. Specific contracting relationships, defence procurement details and undeveloped arrangements are not automatic public facts; no raw export."
         }
       ]
     },
     {
       "path": "lore/history-expansion/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md",
-      "sourceBlob": "f540c8d9ab6dce35cf229b4d633d329754c326bf",
+      "sourceBlob": "ff0c91d0799c97183b7cb33e6587b0aaf3b61d13",
       "decisions": [
         {
           "lines": [
@@ -419,6 +427,14 @@
           ],
           "classification": "editorial_guidance",
           "rule": "Internal continuity requirements."
+        },
+        {
+          "lines": [
+            143,
+            145
+          ],
+          "classification": "editorial_guidance",
+          "rule": "CircuitPoint source cross-reference and ownership boundary are editorial continuity guidance; use reviewed public commercial facts only."
         }
       ]
     },
@@ -508,7 +524,7 @@
     },
     {
       "path": "lore/history-expansion/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md",
-      "sourceBlob": "1e1495955493414f1597c30eb4b8e6bcd07e0ca7",
+      "sourceBlob": "5b7478f7b023bb82069d520a8cd0171116a1c66a",
       "decisions": [
         {
           "lines": [
@@ -533,6 +549,14 @@
           ],
           "classification": "editorial_guidance",
           "rule": "No new ORG identifiers or automatic faction membership."
+        },
+        {
+          "lines": [
+            151,
+            153
+          ],
+          "classification": "editorial_guidance",
+          "rule": "CircuitPoint source cross-reference and ownership boundary are editorial continuity guidance; no new public disclosure authorization."
         }
       ]
     },
