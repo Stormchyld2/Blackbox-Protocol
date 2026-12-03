@@ -1,0 +1,55 @@
+name: H05 Dead Zone catalogue audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-dead-zone-catalogue-audit.yml'
+      - 'data/dead-zone/equipment-catalogue.proposed.json'
+      - 'data/dead-zone/supplier-master-inventories.json'
+      - 'notes/MARKET-PRODUCTS.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify catalogue coverage and source identity
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess,collections
+          def load(p): return json.loads(pathlib.Path(p).read_text())
+          cp='notes/MARKET-PRODUCTS.json'
+          ip='data/dead-zone/supplier-master-inventories.json'
+          d=load('data/dead-zone/equipment-catalogue.proposed.json')
+          core=load(cp); inv=load(ip)
+          for p,key in [(cp,'coreCatalogueBlob'),(ip,'inventoryBlob')]:
+              assert subprocess.check_output(['git','hash-object',p],text=True).strip()==d['sources'][key]
+          assert d['schemaVersion']==1 and d['status']=='proposed'
+          products={x['id']:x for x in core['products']}
+          legacy={x['id']:x for x in d['legacyItems']}
+          local={x['id']:x for x in d['localItems']}
+          assert len(legacy)==len(d['legacyItems'])==631
+          assert len(local)==len(d['localItems'])==176
+          assert not set(local)&set(legacy)
+          assert set(legacy)=={x['sku'] for i in inv['inventories'] for x in i['items']}
+          assert set(local)=={x['id'] for x in inv['localItems']}
+          assert set(local)=={x for i in inv['inventories'] for x in i['localItemIds']}
+          for id,x in legacy.items():
+              p=products[id]
+              assert x['name']==p['name'] and x['saleUnit']==p['package']
+              assert x['legacyAvailability']==p['availability'].split('/')[2]
+              assert x['routineRetail'] is False and x['gmReview'] is True
+              assert x['limitedSalvage']==any(v['limitedSalvage'] for i in inv['inventories'] for v in i['items'] if v['sku']==id)
+          for x in local.values():
+              target=local[x['canonicalId']]
+              assert target['canonicalId']==target['id']
+              assert x['saleUnit'] and x['saleUnit']==target['saleUnit']
+              assert x['sourceClass']==target['sourceClass']
+              assert x['gmReview']==target['gmReview']
+              assert (x['status']=='alias')==(x['id']!=x['canonicalId'])
+          unique={x['canonicalId'] for x in local.values()}
+          assert len(unique)==173
+          print('CATALOGUE PASS',json.dumps(dict(legacy=len(legacy),local_labels=len(local),distinct_local=len(unique),distinct_items=len(legacy)+len(unique),legacy_classes=dict(collections.Counter(x['sourceClass'] for x in legacy.values())),local_classes=dict(collections.Counter(x['sourceClass'] for x in local.values())))))
+          print('LIMIT: structural validation only; proposed sale units, aliases, classifications and actual local supply require review.')
+          PY
