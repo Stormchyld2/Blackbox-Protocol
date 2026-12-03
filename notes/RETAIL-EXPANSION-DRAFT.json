@@ -5335,6 +5335,3926 @@
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
       "description": "Trunk cargo net; one net. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Produce",
+      "name": "Bananas — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0382",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bananas — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Bananas — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0383",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bananas — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Oranges — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0384",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oranges — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Oranges — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0385",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oranges — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Pears — 16 oz",
+      "price_cents": 349,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0386",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pears — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Pears — 32 oz",
+      "price_cents": 549,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0387",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pears — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Peaches — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0388",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Peaches — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Peaches — 32 oz",
+      "price_cents": 599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0389",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Peaches — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Plums — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0390",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Plums — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Plums — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0391",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Plums — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Grapes — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0392",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Grapes — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Grapes — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0393",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Grapes — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Strawberries — 16 oz",
+      "price_cents": 349,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0394",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Strawberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Strawberries — 32 oz",
+      "price_cents": 549,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0395",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Strawberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Blueberries — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0396",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blueberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Blueberries — 32 oz",
+      "price_cents": 599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0397",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blueberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Raspberries — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0398",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Raspberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Raspberries — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0399",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Raspberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Blackberries — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0400",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blackberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Blackberries — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0401",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blackberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Lemons — 16 oz",
+      "price_cents": 349,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0402",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lemons — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Lemons — 32 oz",
+      "price_cents": 549,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0403",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lemons — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Limes — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0404",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Limes — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Limes — 32 oz",
+      "price_cents": 599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0405",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Limes — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Avocados — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0406",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Avocados — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Avocados — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0407",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Avocados — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Tomatoes — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0408",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomatoes — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Tomatoes — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0409",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomatoes — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Potatoes — 16 oz",
+      "price_cents": 349,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0410",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Potatoes — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Potatoes — 32 oz",
+      "price_cents": 549,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0411",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Potatoes — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Sweet potatoes — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0412",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sweet potatoes — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Sweet potatoes — 32 oz",
+      "price_cents": 599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0413",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sweet potatoes — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Yellow onions — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0414",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Yellow onions — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Yellow onions — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0415",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Yellow onions — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Red onions — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0416",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Red onions — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Red onions — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0417",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Red onions — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Carrots — 16 oz",
+      "price_cents": 349,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0418",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Carrots — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Carrots — 32 oz",
+      "price_cents": 549,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0419",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Carrots — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Celery — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0420",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Celery — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Celery — 32 oz",
+      "price_cents": 599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0421",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Celery — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Broccoli — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0422",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Broccoli — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Broccoli — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0423",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Broccoli — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Cauliflower — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0424",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cauliflower — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Cauliflower — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0425",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cauliflower — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Cucumbers — 16 oz",
+      "price_cents": 349,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0426",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cucumbers — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Cucumbers — 32 oz",
+      "price_cents": 549,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0427",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cucumbers — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Bell peppers — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0428",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bell peppers — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Bell peppers — 32 oz",
+      "price_cents": 599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0429",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bell peppers — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Zucchini — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0430",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Zucchini — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Zucchini — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0431",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Zucchini — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Green beans — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0432",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Green beans — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Green beans — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0433",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Green beans — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Spinach — 16 oz",
+      "price_cents": 349,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0434",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Spinach — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Spinach — 32 oz",
+      "price_cents": 549,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0435",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Spinach — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Romaine lettuce — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0436",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Romaine lettuce — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Romaine lettuce — 32 oz",
+      "price_cents": 599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0437",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Romaine lettuce — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Cabbage — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0438",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cabbage — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Cabbage — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0439",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cabbage — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Mushrooms — 16 oz",
+      "price_cents": 299,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0440",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mushrooms — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Produce",
+      "name": "Mushrooms — 32 oz",
+      "price_cents": 499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0441",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mushrooms — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Jasmine rice — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0442",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jasmine rice — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Jasmine rice — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0443",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jasmine rice — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Brown rice — 16 oz",
+      "price_cents": 279,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0444",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brown rice — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Brown rice — 32 oz",
+      "price_cents": 479,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0445",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brown rice — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Basmati rice — 16 oz",
+      "price_cents": 309,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0446",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Basmati rice — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Basmati rice — 32 oz",
+      "price_cents": 509,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0447",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Basmati rice — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Pinto beans — 16 oz",
+      "price_cents": 339,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0448",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pinto beans — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Pinto beans — 32 oz",
+      "price_cents": 539,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0449",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pinto beans — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Kidney beans — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0450",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Kidney beans — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Kidney beans — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0451",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Kidney beans — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Lentils — 16 oz",
+      "price_cents": 279,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0452",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lentils — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Lentils — 32 oz",
+      "price_cents": 479,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0453",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lentils — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Split peas — 16 oz",
+      "price_cents": 309,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0454",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Split peas — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Split peas — 32 oz",
+      "price_cents": 509,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0455",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Split peas — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Chickpeas — 16 oz",
+      "price_cents": 339,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0456",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chickpeas — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Chickpeas — 32 oz",
+      "price_cents": 539,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0457",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chickpeas — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Spaghetti — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0458",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Spaghetti — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Spaghetti — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0459",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Spaghetti — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Penne — 16 oz",
+      "price_cents": 279,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0460",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Penne — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Penne — 32 oz",
+      "price_cents": 479,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0461",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Penne — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Elbow macaroni — 16 oz",
+      "price_cents": 309,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0462",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Elbow macaroni — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Elbow macaroni — 32 oz",
+      "price_cents": 509,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0463",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Elbow macaroni — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Egg noodles — 16 oz",
+      "price_cents": 339,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0464",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Egg noodles — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Egg noodles — 32 oz",
+      "price_cents": 539,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0465",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Egg noodles — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Cornmeal — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0466",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cornmeal — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Cornmeal — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0467",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cornmeal — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Bread flour — 16 oz",
+      "price_cents": 279,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0468",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bread flour — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Bread flour — 32 oz",
+      "price_cents": 479,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0469",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bread flour — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Whole wheat flour — 16 oz",
+      "price_cents": 309,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0470",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whole wheat flour — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Whole wheat flour — 32 oz",
+      "price_cents": 509,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0471",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whole wheat flour — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Granulated sugar — 16 oz",
+      "price_cents": 339,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0472",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Granulated sugar — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Granulated sugar — 32 oz",
+      "price_cents": 539,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0473",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Granulated sugar — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Brown sugar — 16 oz",
+      "price_cents": 249,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0474",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brown sugar — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Brown sugar — 32 oz",
+      "price_cents": 449,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0475",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brown sugar — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Pearled barley — 16 oz",
+      "price_cents": 279,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0476",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pearled barley — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Pearled barley — 32 oz",
+      "price_cents": 479,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0477",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pearled barley — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Quinoa — 16 oz",
+      "price_cents": 309,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0478",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Quinoa — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Quinoa — 32 oz",
+      "price_cents": 509,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0479",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Quinoa — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Couscous — 16 oz",
+      "price_cents": 339,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0480",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Couscous — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Dry pantry",
+      "name": "Couscous — 32 oz",
+      "price_cents": 539,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0481",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Couscous — 32 oz; 32 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Sweet corn — 15 oz",
+      "price_cents": 179,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0482",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sweet corn — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Sweet corn — 30 oz",
+      "price_cents": 329,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0483",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sweet corn — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Green peas — 15 oz",
+      "price_cents": 209,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0484",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Green peas — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Green peas — 30 oz",
+      "price_cents": 359,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0485",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Green peas — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Cut green beans — 15 oz",
+      "price_cents": 239,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0486",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cut green beans — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Cut green beans — 30 oz",
+      "price_cents": 389,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0487",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cut green beans — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Sliced carrots — 15 oz",
+      "price_cents": 269,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0488",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sliced carrots — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Sliced carrots — 30 oz",
+      "price_cents": 419,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0489",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sliced carrots — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Diced potatoes — 15 oz",
+      "price_cents": 179,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0490",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Diced potatoes — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Diced potatoes — 30 oz",
+      "price_cents": 329,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0491",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Diced potatoes — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Black beans — 15 oz",
+      "price_cents": 209,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0492",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Black beans — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Black beans — 30 oz",
+      "price_cents": 359,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0493",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Black beans — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pinto beans — 15 oz",
+      "price_cents": 239,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0494",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pinto beans — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pinto beans — 30 oz",
+      "price_cents": 389,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0495",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pinto beans — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Chickpeas — 15 oz",
+      "price_cents": 269,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0496",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chickpeas — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Chickpeas — 30 oz",
+      "price_cents": 419,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0497",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chickpeas — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Tomato sauce — 15 oz",
+      "price_cents": 179,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0498",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomato sauce — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Tomato sauce — 30 oz",
+      "price_cents": 329,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0499",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomato sauce — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Crushed tomatoes — 15 oz",
+      "price_cents": 209,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0500",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Crushed tomatoes — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Crushed tomatoes — 30 oz",
+      "price_cents": 359,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0501",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Crushed tomatoes — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Tomato paste — 15 oz",
+      "price_cents": 239,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0502",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomato paste — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Tomato paste — 30 oz",
+      "price_cents": 389,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0503",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomato paste — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Peaches — 15 oz",
+      "price_cents": 269,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0504",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Peaches — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Peaches — 30 oz",
+      "price_cents": 419,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0505",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Peaches — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pears — 15 oz",
+      "price_cents": 179,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0506",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pears — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pears — 30 oz",
+      "price_cents": 329,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0507",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pears — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pineapple chunks — 15 oz",
+      "price_cents": 209,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0508",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pineapple chunks — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pineapple chunks — 30 oz",
+      "price_cents": 359,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0509",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pineapple chunks — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Applesauce — 15 oz",
+      "price_cents": 239,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0510",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Applesauce — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Applesauce — 30 oz",
+      "price_cents": 389,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0511",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Applesauce — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Chicken noodle soup — 15 oz",
+      "price_cents": 269,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0512",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken noodle soup — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Chicken noodle soup — 30 oz",
+      "price_cents": 419,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0513",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken noodle soup — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Tomato soup — 15 oz",
+      "price_cents": 179,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0514",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomato soup — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Tomato soup — 30 oz",
+      "price_cents": 329,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0515",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tomato soup — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Vegetable soup — 15 oz",
+      "price_cents": 209,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0516",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vegetable soup — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Vegetable soup — 30 oz",
+      "price_cents": 359,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0517",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vegetable soup — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Beef stew — 15 oz",
+      "price_cents": 239,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0518",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Beef stew — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Beef stew — 30 oz",
+      "price_cents": 389,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0519",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Beef stew — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Chicken and rice soup — 15 oz",
+      "price_cents": 269,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0520",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken and rice soup — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Chicken and rice soup — 30 oz",
+      "price_cents": 419,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0521",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken and rice soup — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pumpkin puree — 15 oz",
+      "price_cents": 179,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0522",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pumpkin puree — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pumpkin puree — 30 oz",
+      "price_cents": 329,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0523",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pumpkin puree — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Coconut milk — 15 oz",
+      "price_cents": 209,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0524",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coconut milk — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Coconut milk — 30 oz",
+      "price_cents": 359,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0525",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coconut milk — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Mushrooms — 15 oz",
+      "price_cents": 239,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0526",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mushrooms — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Mushrooms — 30 oz",
+      "price_cents": 389,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0527",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mushrooms — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Sliced olives — 15 oz",
+      "price_cents": 269,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0528",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sliced olives — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Sliced olives — 30 oz",
+      "price_cents": 419,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0529",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sliced olives — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pickled beets — 15 oz",
+      "price_cents": 179,
+      "weight_oz": 15,
+      "package": "15 oz retail unit",
+      "id": "EXP-0530",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pickled beets — 15 oz; 15 oz retail unit. "
+    },
+    {
+      "department": "Canned and jarred",
+      "name": "Pickled beets — 30 oz",
+      "price_cents": 329,
+      "weight_oz": 30,
+      "package": "30 oz retail unit",
+      "id": "EXP-0531",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pickled beets — 30 oz; 30 oz retail unit. "
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Broccoli florets — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0532",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Broccoli florets — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Broccoli florets — 32 oz",
+      "price_cents": 699,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0533",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Broccoli florets — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Cauliflower florets — 16 oz",
+      "price_cents": 429,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0534",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cauliflower florets — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Cauliflower florets — 32 oz",
+      "price_cents": 729,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0535",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cauliflower florets — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Green peas — 16 oz",
+      "price_cents": 459,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0536",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Green peas — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Green peas — 32 oz",
+      "price_cents": 759,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0537",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Green peas — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Sweet corn — 16 oz",
+      "price_cents": 489,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0538",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sweet corn — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Sweet corn — 32 oz",
+      "price_cents": 789,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0539",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sweet corn — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Chopped spinach — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0540",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chopped spinach — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Chopped spinach — 32 oz",
+      "price_cents": 699,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0541",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chopped spinach — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "French fries — 16 oz",
+      "price_cents": 429,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0542",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "French fries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "French fries — 32 oz",
+      "price_cents": 729,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0543",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "French fries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Hash browns — 16 oz",
+      "price_cents": 459,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0544",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hash browns — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Hash browns — 32 oz",
+      "price_cents": 759,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0545",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hash browns — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Mixed berries — 16 oz",
+      "price_cents": 489,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0546",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mixed berries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Mixed berries — 32 oz",
+      "price_cents": 789,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0547",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mixed berries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Blueberries — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0548",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blueberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Blueberries — 32 oz",
+      "price_cents": 699,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0549",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blueberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Strawberries — 16 oz",
+      "price_cents": 429,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0550",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Strawberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Strawberries — 32 oz",
+      "price_cents": 729,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0551",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Strawberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Mango chunks — 16 oz",
+      "price_cents": 459,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0552",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mango chunks — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Mango chunks — 32 oz",
+      "price_cents": 759,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0553",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mango chunks — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Cheese pizza — 16 oz",
+      "price_cents": 489,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0554",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cheese pizza — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Cheese pizza — 32 oz",
+      "price_cents": 789,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0555",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cheese pizza — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Pepperoni pizza — 16 oz",
+      "price_cents": 399,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0556",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pepperoni pizza — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Pepperoni pizza — 32 oz",
+      "price_cents": 699,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0557",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pepperoni pizza — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Vegetable lasagna — 16 oz",
+      "price_cents": 429,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0558",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vegetable lasagna — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Vegetable lasagna — 32 oz",
+      "price_cents": 729,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0559",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vegetable lasagna — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Chicken pot pie — 16 oz",
+      "price_cents": 459,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0560",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken pot pie — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Frozen foods",
+      "name": "Chicken pot pie — 32 oz",
+      "price_cents": 759,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0561",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken pot pie — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Ground beef — 16 oz",
+      "price_cents": 699,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0562",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ground beef — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Ground beef — 32 oz",
+      "price_cents": 1299,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0563",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ground beef — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Beef stew meat — 16 oz",
+      "price_cents": 799,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0564",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Beef stew meat — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Beef stew meat — 32 oz",
+      "price_cents": 1399,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0565",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Beef stew meat — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Sirloin steak — 16 oz",
+      "price_cents": 899,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0566",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sirloin steak — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Sirloin steak — 32 oz",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0567",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sirloin steak — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Pork chops — 16 oz",
+      "price_cents": 999,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0568",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pork chops — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Pork chops — 32 oz",
+      "price_cents": 1599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0569",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pork chops — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Pork tenderloin — 16 oz",
+      "price_cents": 1099,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0570",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pork tenderloin — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Pork tenderloin — 32 oz",
+      "price_cents": 1699,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0571",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pork tenderloin — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Ground pork — 16 oz",
+      "price_cents": 699,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0572",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ground pork — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Ground pork — 32 oz",
+      "price_cents": 1299,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0573",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ground pork — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Chicken thighs — 16 oz",
+      "price_cents": 799,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0574",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken thighs — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Chicken thighs — 32 oz",
+      "price_cents": 1399,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0575",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken thighs — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Chicken drumsticks — 16 oz",
+      "price_cents": 899,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0576",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken drumsticks — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Chicken drumsticks — 32 oz",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0577",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chicken drumsticks — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Ground turkey — 16 oz",
+      "price_cents": 999,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0578",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ground turkey — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Ground turkey — 32 oz",
+      "price_cents": 1599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0579",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ground turkey — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Turkey breast — 16 oz",
+      "price_cents": 1099,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0580",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Turkey breast — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Turkey breast — 32 oz",
+      "price_cents": 1699,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0581",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Turkey breast — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Salmon fillets — 16 oz",
+      "price_cents": 699,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0582",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Salmon fillets — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Salmon fillets — 32 oz",
+      "price_cents": 1299,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0583",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Salmon fillets — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Tilapia fillets — 16 oz",
+      "price_cents": 799,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0584",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tilapia fillets — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Tilapia fillets — 32 oz",
+      "price_cents": 1399,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0585",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tilapia fillets — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Cod fillets — 16 oz",
+      "price_cents": 899,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0586",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cod fillets — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Cod fillets — 32 oz",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0587",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cod fillets — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Raw shrimp — 16 oz",
+      "price_cents": 999,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0588",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Raw shrimp — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Raw shrimp — 32 oz",
+      "price_cents": 1599,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0589",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Raw shrimp — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Breakfast sausage — 16 oz",
+      "price_cents": 1099,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0590",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Breakfast sausage — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Meat and seafood",
+      "name": "Breakfast sausage — 32 oz",
+      "price_cents": 1699,
+      "weight_oz": 32,
+      "package": "32 oz retail unit",
+      "id": "EXP-0591",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Breakfast sausage — 32 oz; 32 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Reduced-fat milk — 8 fl oz",
+      "price_cents": 299,
+      "weight_oz": 8,
+      "package": "8 fl oz retail unit",
+      "id": "EXP-0592",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reduced-fat milk — 8 fl oz; 8 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Reduced-fat milk — 16 fl oz",
+      "price_cents": 499,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0593",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reduced-fat milk — 16 fl oz; 16 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Skim milk — 8 fl oz",
+      "price_cents": 329,
+      "weight_oz": 8,
+      "package": "8 fl oz retail unit",
+      "id": "EXP-0594",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Skim milk — 8 fl oz; 8 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Skim milk — 16 fl oz",
+      "price_cents": 529,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0595",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Skim milk — 16 fl oz; 16 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Plain yogurt — 8 oz",
+      "price_cents": 359,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0596",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Plain yogurt — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Plain yogurt — 16 oz",
+      "price_cents": 559,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0597",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Plain yogurt — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Vanilla yogurt — 8 oz",
+      "price_cents": 389,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0598",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vanilla yogurt — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Vanilla yogurt — 16 oz",
+      "price_cents": 589,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0599",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vanilla yogurt — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Greek yogurt — 8 oz",
+      "price_cents": 299,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0600",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Greek yogurt — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Greek yogurt — 16 oz",
+      "price_cents": 499,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0601",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Greek yogurt — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Cottage cheese — 8 oz",
+      "price_cents": 329,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0602",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cottage cheese — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Cottage cheese — 16 oz",
+      "price_cents": 529,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0603",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cottage cheese — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Sour cream — 8 oz",
+      "price_cents": 359,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0604",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sour cream — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Sour cream — 16 oz",
+      "price_cents": 559,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0605",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sour cream — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Cheddar cheese — 8 oz",
+      "price_cents": 389,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0606",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cheddar cheese — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Cheddar cheese — 16 oz",
+      "price_cents": 589,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0607",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cheddar cheese — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Mozzarella cheese — 8 oz",
+      "price_cents": 299,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0608",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mozzarella cheese — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Mozzarella cheese — 16 oz",
+      "price_cents": 499,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0609",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mozzarella cheese — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Monterey Jack cheese — 8 oz",
+      "price_cents": 329,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0610",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Monterey Jack cheese — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Monterey Jack cheese — 16 oz",
+      "price_cents": 529,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0611",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Monterey Jack cheese — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Cream cheese — 8 oz",
+      "price_cents": 359,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0612",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cream cheese — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Cream cheese — 16 oz",
+      "price_cents": 559,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0613",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cream cheese — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Salted butter — 8 oz",
+      "price_cents": 389,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0614",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Salted butter — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Salted butter — 16 oz",
+      "price_cents": 589,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0615",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Salted butter — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Unsalted butter — 8 oz",
+      "price_cents": 299,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0616",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Unsalted butter — 8 oz; 8 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Unsalted butter — 16 oz",
+      "price_cents": 499,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0617",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Unsalted butter — 16 oz; 16 oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Heavy cream — 8 fl oz",
+      "price_cents": 329,
+      "weight_oz": 8,
+      "package": "8 fl oz retail unit",
+      "id": "EXP-0618",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Heavy cream — 8 fl oz; 8 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Heavy cream — 16 fl oz",
+      "price_cents": 529,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0619",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Heavy cream — 16 fl oz; 16 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Buttermilk — 8 fl oz",
+      "price_cents": 359,
+      "weight_oz": 8,
+      "package": "8 fl oz retail unit",
+      "id": "EXP-0620",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Buttermilk — 8 fl oz; 8 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Dairy and refrigerated",
+      "name": "Buttermilk — 16 fl oz",
+      "price_cents": 559,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0621",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Buttermilk — 16 fl oz; 16 fl oz retail unit. Perishable; appropriate storage required."
+    },
+    {
+      "department": "Bakery",
+      "name": "White sandwich bread — 8 oz",
+      "price_cents": 249,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0622",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "White sandwich bread — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "White sandwich bread — 16 oz",
+      "price_cents": 449,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0623",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "White sandwich bread — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Whole wheat sandwich bread — 8 oz",
+      "price_cents": 279,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0624",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whole wheat sandwich bread — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Whole wheat sandwich bread — 16 oz",
+      "price_cents": 479,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0625",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whole wheat sandwich bread — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Multigrain bread — 8 oz",
+      "price_cents": 309,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0626",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Multigrain bread — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Multigrain bread — 16 oz",
+      "price_cents": 509,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0627",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Multigrain bread — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Rye bread — 8 oz",
+      "price_cents": 339,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0628",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rye bread — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Rye bread — 16 oz",
+      "price_cents": 539,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0629",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rye bread — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Sourdough bread — 8 oz",
+      "price_cents": 249,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0630",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sourdough bread — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Sourdough bread — 16 oz",
+      "price_cents": 449,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0631",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sourdough bread — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Hamburger buns — 8 oz",
+      "price_cents": 279,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0632",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hamburger buns — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Hamburger buns — 16 oz",
+      "price_cents": 479,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0633",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hamburger buns — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Hot dog buns — 8 oz",
+      "price_cents": 309,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0634",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hot dog buns — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Hot dog buns — 16 oz",
+      "price_cents": 509,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0635",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hot dog buns — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Dinner rolls — 8 oz",
+      "price_cents": 339,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0636",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dinner rolls — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Dinner rolls — 16 oz",
+      "price_cents": 539,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0637",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dinner rolls — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Flour tortillas — 8 oz",
+      "price_cents": 249,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0638",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Flour tortillas — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Flour tortillas — 16 oz",
+      "price_cents": 449,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0639",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Flour tortillas — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Corn tortillas — 8 oz",
+      "price_cents": 279,
+      "weight_oz": 8,
+      "package": "8 oz retail unit",
+      "id": "EXP-0640",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Corn tortillas — 8 oz; 8 oz retail unit. "
+    },
+    {
+      "department": "Bakery",
+      "name": "Corn tortillas — 16 oz",
+      "price_cents": 479,
+      "weight_oz": 16,
+      "package": "16 oz retail unit",
+      "id": "EXP-0641",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Corn tortillas — 16 oz; 16 oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Apple juice — 16 fl oz",
+      "price_cents": 199,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0642",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Apple juice — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Apple juice — 32 fl oz",
+      "price_cents": 349,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0643",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Apple juice — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Orange juice — 16 fl oz",
+      "price_cents": 229,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0644",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Orange juice — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Orange juice — 32 fl oz",
+      "price_cents": 379,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0645",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Orange juice — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Cranberry juice — 16 fl oz",
+      "price_cents": 259,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0646",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cranberry juice — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Cranberry juice — 32 fl oz",
+      "price_cents": 409,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0647",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cranberry juice — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Grape juice — 16 fl oz",
+      "price_cents": 289,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0648",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Grape juice — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Grape juice — 32 fl oz",
+      "price_cents": 439,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0649",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Grape juice — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Bottled water — 16 fl oz",
+      "price_cents": 199,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0650",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bottled water — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Bottled water — 32 fl oz",
+      "price_cents": 349,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0651",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bottled water — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Sparkling water — 16 fl oz",
+      "price_cents": 229,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0652",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sparkling water — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Sparkling water — 32 fl oz",
+      "price_cents": 379,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0653",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sparkling water — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Lemonade — 16 fl oz",
+      "price_cents": 259,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0654",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lemonade — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Lemonade — 32 fl oz",
+      "price_cents": 409,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0655",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lemonade — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Iced tea — 16 fl oz",
+      "price_cents": 289,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0656",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Iced tea — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Iced tea — 32 fl oz",
+      "price_cents": 439,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0657",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Iced tea — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Cola — 16 fl oz",
+      "price_cents": 199,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0658",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cola — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Cola — 32 fl oz",
+      "price_cents": 349,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0659",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cola — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Ginger ale — 16 fl oz",
+      "price_cents": 229,
+      "weight_oz": 17,
+      "package": "16 fl oz retail unit",
+      "id": "EXP-0660",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ginger ale — 16 fl oz; 16 fl oz retail unit. "
+    },
+    {
+      "department": "Beverages",
+      "name": "Ginger ale — 32 fl oz",
+      "price_cents": 379,
+      "weight_oz": 34,
+      "package": "32 fl oz retail unit",
+      "id": "EXP-0661",
+      "archetype": null,
+      "manufacturer": "Freshfield Market",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ginger ale — 32 fl oz; 32 fl oz retail unit. "
     }
   ],
   "listings": [
@@ -7265,6 +11185,1126 @@
     {
       "retailer_id": "redline-auto-parts",
       "product_id": "EXP-0381"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0382"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0383"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0384"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0385"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0386"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0387"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0388"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0389"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0390"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0391"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0392"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0393"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0394"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0395"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0396"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0397"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0398"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0399"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0400"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0401"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0402"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0403"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0404"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0405"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0406"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0407"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0408"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0409"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0410"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0411"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0412"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0413"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0414"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0415"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0416"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0417"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0418"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0419"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0420"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0421"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0422"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0423"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0424"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0425"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0426"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0427"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0428"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0429"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0430"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0431"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0432"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0433"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0434"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0435"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0436"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0437"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0438"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0439"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0440"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0441"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0442"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0443"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0444"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0445"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0446"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0447"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0448"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0449"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0450"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0451"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0452"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0453"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0454"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0455"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0456"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0457"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0458"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0459"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0460"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0461"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0462"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0463"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0464"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0465"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0466"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0467"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0468"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0469"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0470"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0471"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0472"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0473"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0474"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0475"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0476"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0477"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0478"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0479"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0480"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0481"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0482"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0483"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0484"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0485"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0486"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0487"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0488"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0489"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0490"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0491"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0492"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0493"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0494"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0495"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0496"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0497"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0498"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0499"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0500"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0501"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0502"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0503"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0504"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0505"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0506"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0507"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0508"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0509"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0510"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0511"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0512"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0513"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0514"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0515"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0516"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0517"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0518"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0519"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0520"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0521"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0522"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0523"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0524"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0525"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0526"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0527"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0528"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0529"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0530"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0531"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0532"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0533"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0534"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0535"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0536"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0537"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0538"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0539"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0540"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0541"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0542"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0543"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0544"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0545"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0546"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0547"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0548"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0549"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0550"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0551"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0552"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0553"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0554"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0555"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0556"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0557"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0558"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0559"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0560"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0561"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0562"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0563"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0564"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0565"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0566"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0567"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0568"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0569"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0570"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0571"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0572"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0573"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0574"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0575"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0576"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0577"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0578"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0579"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0580"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0581"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0582"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0583"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0584"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0585"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0586"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0587"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0588"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0589"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0590"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0591"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0592"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0593"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0594"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0595"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0596"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0597"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0598"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0599"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0600"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0601"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0602"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0603"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0604"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0605"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0606"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0607"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0608"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0609"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0610"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0611"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0612"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0613"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0614"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0615"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0616"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0617"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0618"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0619"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0620"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0621"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0622"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0623"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0624"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0625"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0626"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0627"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0628"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0629"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0630"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0631"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0632"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0633"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0634"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0635"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0636"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0637"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0638"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0639"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0640"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0641"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0642"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0643"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0644"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0645"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0646"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0647"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0648"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0649"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0650"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0651"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0652"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0653"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0654"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0655"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0656"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0657"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0658"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0659"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0660"
+    },
+    {
+      "retailer_id": "freshfield-market",
+      "product_id": "EXP-0661"
     }
   ]
 }
