@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('Handbook foundation and core references preserve current approval boundaries',()=>{
+ const f02=read('docs/foundation/F02-SETTING-STRUCTURE.md');
+ const age=read('docs/rules/characters/F07A-Personal-Identity-Age-and-Succession.md');
+ const creation=read('docs/rules/characters/F07.2-F07.12-Character-Creation-Requirements.md');
+ const advancement=read('docs/rules/characters/F10-Advancement-and-Career-Evolution.md');
+ const checkpoints=read('docs/rules/characters/F10B-Advancement-Checkpoints.md');
+ const combat=read('docs/rules/core-rules/F12-Combat.md');
+ const armor=read('docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md');
+ const injury=read('docs/rules/core-rules/F13-Damage-Injuries-and-Recovery.md');
+ assert.match(f02,/Fifteen canon principles from F02.02, subsequently approved/);
+ assert.match(age,/Gentle and No death variants \(approved optional rules\)/);
+ assert.match(age,/Long-campaign aging review in section 2.3 remains proposed/);
+ assert.match(creation,/base carrying reference=STR×1\.10231 lb, rounded down to the ounce/);
+ assert.match(advancement,/20-active-hour monthly evidence floor/);
+ assert.match(advancement,/detailed ledger fields remain proposed/);
+ assert.match(checkpoints,/dated approvals and §7 disposition take precedence/);
+ assert.match(combat,/rolled initiative approved 2026-12-01/);
+ assert.match(combat,/Penetrating harm before the current-HP clamp = max/);
+ assert.match(combat,/Companion numbers and conditions \(approved 2026-11-30; playtest required\)/);
+ assert.match(armor,/approved stacking cap of 3/);
+ assert.match(injury,/approved twelve-profile catalogue; unreviewed granular values remain proposed/);
+ assert.match(injury,/these alternatives were approved on 2026-12-01 and remain subject to playtest/);
+});
