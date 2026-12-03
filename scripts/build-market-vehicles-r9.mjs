@@ -1,0 +1,27 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const read=p=>JSON.parse(readFileSync(p,'utf8'));
+const data=read('notes/MARKET-CATALOGUE-R6.json');
+const r7=read('notes/MARKET-RECONCILIATION-R7.json');
+const rules=readFileSync('docs/rules/core-rules/F12B-Conditions-Area-Effects-and-Vehicles.md','utf8');
+const profiles=new Set([...rules.matchAll(/^\| [^|]+ \| (EQ-\d+) \| \d+ \| \d+ \| (?:Slow|Urban|Road|Highway) \| (?:Open|Enclosed) \|$/gm)].map(m=>m[1]));
+assert.equal(profiles.size,9);
+const products=new Map(data.products.map(x=>[x.id,x]));
+const special=new Set(['EXP-1206','EXP-1208','EXP-1209','EXP-1210','EXP-1213','EXP-1214','EXP-1215','EXP-1217','EXP-1220','EXP-1223','EXP-1224','EXP-1231','EXP-1232','EXP-1233','EXP-1234','EXP-1238','EXP-1196']);
+const records=r7.records.filter(x=>x.inventory_kind==='vehicle_asset').map(x=>{
+ const p=products.get(x.id);assert.ok(p,x.id);
+ assert.ok(Number.isSafeInteger(x.weight_oz)&&x.weight_oz>0,x.id);
+ assert.ok(Number.isSafeInteger(p.price_cents)&&p.price_cents>0,x.id);
+ const trailer=x.archetype==='EQ-117'||p.department==='Trailers';
+ const candidate=x.vehicle_profile_candidate;
+ assert.ok(!candidate||profiles.has(candidate),x.id);
+ const propulsion=/electric/i.test(p.name)?'electric':/hybrid/i.test(p.name)?'hybrid':null;
+ const review=trailer?'towed_asset_no_independent_profile':!candidate?'no_approved_profile':special.has(x.id)?'specialist_fit_requires_gm': 'existing_profile_candidate';
+ return {id:x.id,weight_oz:x.weight_oz,weight_display:x.weight_display,weight_basis:trailer?'estimated empty weight':'estimated vehicle weight',profile_candidate:trailer?null:candidate,profile_status:review,propulsion,requires_gm_approval:true,carried_load_policy:'asset_not_carried'};
+});
+assert.equal(records.length,130);assert.equal(new Set(records.map(x=>x.id)).size,130);
+const counts={};for(const x of records)counts[x.profile_status]=(counts[x.profile_status]??0)+1;
+const output=JSON.stringify({schema_version:1,status:'Proposed R9 overlay; existing F12B profiles only, no new mechanics or automatic approval',counts,records},null,2)+'\n';
+const path='notes/MARKET-VEHICLES-R9.json';
+if(process.argv.includes('--check'))assert.equal(readFileSync(path,'utf8'),output);else writeFileSync(path,output);
+console.log(counts);

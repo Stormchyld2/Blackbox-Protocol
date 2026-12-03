@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "status": "Approved retailer names; new inventory targets are planning targets, not existing stock. New histories and ownership pending history reconciliation.",
+  "retailers": [
+    {
+      "id": "cindrix-market",
+      "name": "Cindrix Market",
+      "target_listings": 198,
+      "existing": true,
+      "history_status": "existing catalogue identity",
+      "logo_status": "verify existing assets"
+    },
+    {
+      "id": "ironfield-supply",
+      "name": "Ironfield Supply",
+      "target_listings": 204,
+      "existing": true,
+      "history_status": "existing catalogue identity",
+      "logo_status": "verify existing assets"
+    },
+    {
+      "id": "sentinel-supply-co",
+      "name": "Sentinel Supply Co.",
+      "target_listings": 130,
+      "existing": true,
+      "history_status": "existing catalogue identity",
+      "logo_status": "verify existing assets"
+    },
+    {
+      "id": "blackgate-armory",
+      "name": "Blackgate Armory",
+      "target_listings": 111,
+      "existing": true,
+      "history_status": "existing catalogue identity",
+      "logo_status": "verify existing assets"
+    },
+    {
+      "id": "circuitpoint",
+      "name": "CircuitPoint",
+      "target_listings": 106,
+      "existing": true,
+      "history_status": "existing catalogue identity",
+      "logo_status": "verify existing assets"
+    },
+    {
+      "id": "harvest-homestead",
+      "name": "Harvest & Homestead",
+      "target_listings": 99,
+      "existing": true,
+      "history_status": "existing catalogue identity",
+      "logo_status": "verify existing assets"
+    },
+    {
+      "id": "ridgeline-outfitters",
+      "name": "Ridgeline Outfitters",
+      "target_listings": 97,
+      "existing": true,
+      "history_status": "existing catalogue identity",
+      "logo_status": "verify existing assets"
+    },
+    {
+      "id": "vitalis-medical-supply",
+      "name": "Vitalis Medical Supply",
+      "target_listings": 150,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "redline-auto-parts",
+      "name": "Redline Auto Parts",
+      "target_listings": 200,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "freshfield-market",
+      "name": "Freshfield Market",
+      "target_listings": 300,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "haven-home",
+      "name": "Haven Home",
+      "target_listings": 200,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "stride-athletics",
+      "name": "Stride Athletics",
+      "target_listings": 150,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "officepoint",
+      "name": "OfficePoint",
+      "target_listings": 150,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "gridline-energy",
+      "name": "Gridline Energy",
+      "target_listings": 100,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "motorway-direct",
+      "name": "Motorway Direct",
+      "target_listings": 100,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    },
+    {
+      "id": "meridian-foodservice-supply",
+      "name": "Meridian Foodservice Supply",
+      "target_listings": 200,
+      "existing": false,
+      "history_status": "pending",
+      "logo_status": "pending"
+    }
+  ],
+  "listing_contract": {
+    "primary_key": [
+      "retailer_id",
+      "product_id"
+    ],
+    "product_reference": "canonical product ID",
+    "price_unit": "integer USD cents",
+    "price_policy": "fixed canonical price or rounded midpoint of canonical range",
+    "weight_unit": "ounces",
+    "mechanics": "inherit existing rules; no new bonuses",
+    "public_checkout": false
+  }
+}
