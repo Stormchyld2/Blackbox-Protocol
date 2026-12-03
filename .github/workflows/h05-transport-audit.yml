@@ -1,0 +1,51 @@
+name: H05 trade and transportation audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-transport-audit.yml'
+      - 'notes/H05-06C-TRADE-AND-TRANSPORT-REGISTER.md'
+      - 'lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md'
+      - 'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify trade evidence coverage
+        run: |
+          python3 - <<'PY'
+          import pathlib,re,subprocess
+          a=pathlib.Path('lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md')
+          b=pathlib.Path('lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md')
+          t=pathlib.Path('notes/H05-06C-TRADE-AND-TRANSPORT-REGISTER.md').read_text()
+          regions=re.findall(r'^## (DZ-R\d+) — ',a.read_text(),re.M)
+          region_rows=re.findall(r'^\| (DZ-R\d+) \| ([^|]+) \|$',t,re.M)
+          assert len(regions)==len(set(regions))==len(region_rows)==21
+          assert set(regions)=={r for r,v in region_rows}
+          assert all(v.strip() for r,v in region_rows)
+          expected={}
+          region=None
+          for line in b.read_text().splitlines():
+              m=re.match(r'^## (DZ-R\d+) — ',line)
+              if m: region=m[1]
+              elif line.startswith('## '): region=None
+              m=re.match(r'^### (DZ-SET-\d+) — (.+)$',line)
+              if m:
+                  assert region and m[1] not in expected
+                  expected[m[1]]=(region,m[2])
+          rows=re.findall(r'^\| (DZ-R\d+) \| (DZ-SET-\d+) \| ([^|]+?) \| ([^|]+?) \|$',t,re.M)
+          assert len(rows)==len(expected)==78
+          actual={}
+          for region,ident,name,value in rows:
+              assert ident not in actual and value.strip()
+              actual[ident]=(region,name)
+          assert actual==expected
+          for p in [a,b]:
+              sha=subprocess.check_output(['git','hash-object',str(p)],text=True).strip()
+              assert 'blob '+sha in t, 'Source changed: '+str(p)
+          print('TRANSPORT PASS: 21 regions, 78 settlements, source identity and blob checks.')
+          print('LIMIT: structural verification only; no operational route graph certified.')
+          PY
