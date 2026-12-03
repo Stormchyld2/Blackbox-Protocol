@@ -40,3 +40,5 @@ test('R8 explicit package mass and comparable product review',()=>{
 });
 
 test('R9 vehicle reconciliation matches approved profile references',()=>{execFileSync(process.execPath,['scripts/build-market-vehicles-r9.mjs','--check'],{stdio:'inherit'});});
+
+test('R10 retail access preserves canonical listings and unresolved stock',()=>{execFileSync(process.execPath,['scripts/build-market-retail-access-r10.mjs','--check'],{stdio:'inherit'});});
