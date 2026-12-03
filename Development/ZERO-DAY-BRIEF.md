@@ -2,7 +2,7 @@
 
 Status: **Approved by Jason as the working basis for the Zero Day manuscript.** Plot details are original and may be revised in the manuscript. Owning book: Zero Day. Uses only existing rules: F15 evidence and clue routes, F26 teaching sequence, F16 social rules, Chapter 2 resolution (DESIGN-NOTES R01–R06), Section 4 for any harm. Contemporary, default year 2026, no mandatory collapse or metaplot.
 
-## Premise: "Dead Air"
+## Premise: Zero Day
 Late in the evening a false emergency-alert message goes out across a rural-and-suburban county. It is quickly corrected, and officials call it a software glitch. The next morning the technician who maintains the county's emergency-radio and alert systems is reported missing. The player characters are brought in by someone with a reason to care: for example a county emergency manager, a newspaper editor, an insurer or the technician's family. Characters can be any occupations; the briefing offers hooks for investigators, responders, technicians, civilians and others.
 
 What really happened (GM truth): a regional infrastructure contractor (optionally named CindrixOps, per DESIGN-NOTES 8.3) deferred maintenance on the control systems that link the county's grid, water and alert networks, and falsified inspection records. The technician found the faults, copied the evidence and was preparing to report them. A contractor manager, afraid of losing the county contract, had the technician's work credentials revoked and pressured them to stay quiet. The technician went into hiding rather than being harmed, which keeps the case grounded. The false alert was a symptom: a failing control server pushed an old test message. The same fault can cause a county-wide outage if it is not repaired.
