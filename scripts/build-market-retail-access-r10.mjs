@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 const d=read('notes/MARKET-CATALOGUE-R6.json'),r7=read('notes/MARKET-RECONCILIATION-R7.json'),r9=read('notes/MARKET-VEHICLES-R9.json');
 const products=new Map(d.products.map(x=>[x.id,x])),retailers=new Set(d.retailers.map(x=>x.id)),over7=new Map(r7.records.map(x=>[x.id,x])),over9=new Map(r9.records.map(x=>[x.id,x]));
-assert.equal(products.size,2274);assert.equal(retailers.size,16);assert.equal(d.listings.length,2374);
+assert.equal(products.size,2274);assert.equal(retailers.size,16);assert.equal(d.listings.length,2360);
 assert.equal(new Set(d.listings.map(x=>x.retailer_id+'|'+x.product_id)).size,d.listings.length);
 for(const id of [...over7.keys(),...over9.keys()])assert.ok(products.has(id),id);
 const records=d.listings.map(l=>{
@@ -11,11 +11,13 @@ const records=d.listings.map(l=>{
  const availability=over7.get(p.id)?.era_availability??p.availability??null;
  assert.ok(availability===null||/^(C|R|Ra|U)\/(C|R|Ra|U)\/(C|R|Ra|U)$/.test(availability),p.id);
  assert.ok(l.stock_default===null||(Number.isSafeInteger(l.stock_default)&&l.stock_default>=0),p.id);
- const brand_review=(p.brand_role==='existing private-label brand'||p.manufacturer==='Cindrix Essentials')&&l.retailer_id!=='cindrix-market';
+ const owners={"Cindrix Essentials":"cindrix-market","Trailforge":"ridgeline-outfitters","Vanguard Field Systems":"sentinel-supply-co","Hardline Tools":"ironfield-supply","Hearthroot":"harvest-homestead","Voltaris Technologies":"circuitpoint"};
+ const brand_review=Object.hasOwn(owners,p.manufacturer)&&owners[p.manufacturer]!==l.retailer_id;
  return {retailer_id:l.retailer_id,product_id:p.id,era_availability:availability,reference_stock:l.stock_default,live_stock:null,brand_review,listing_status:brand_review?'hold_brand_distribution_review':'reference_only',core_access:'confirm_local_stock_and_access',signal_lost_access:'confirm_surviving_service_and_access',dead_zone_access:'archive_only_not_supplier_inventory',public_checkout:false};
 });
 assert.equal(new Set(records.map(x=>x.product_id)).size,products.size);
 const counts={products:products.size,listings:records.length,retailers:retailers.size,unknown_availability:records.filter(x=>x.era_availability===null).length,unknown_reference_stock:records.filter(x=>x.reference_stock===null).length,brand_review:records.filter(x=>x.brand_review).length};
+assert.equal(counts.brand_review,0,'House-brand exclusivity violation');
 const output=JSON.stringify({schema_version:1,status:'Authoring integration only; no live stock, checkout or new distribution approval',counts,records},null,2)+'\n';
 const path='notes/MARKET-RETAIL-ACCESS-R10.json';
 if(process.argv.includes('--check'))assert.equal(readFileSync(path,'utf8'),output);else writeFileSync(path,output);
