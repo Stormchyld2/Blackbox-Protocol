@@ -34,7 +34,7 @@ const questions=source.split('### Worksheet topics')[1].split('### Output')[0].s
 assert.equal(questions.length,11);
 for(const row of questions){const cols=row.split('|').map(v=>v.trim());assert.ok(worksheet.includes('| '+cols[1]+' | '+cols[2]+' |'),cols[1]);}
 assert.ok(rd(f+'characters/F07B-Languages.md').includes('DESIGN-NOTES §3.3'));
-assert.ok(rd(f+'core-rules/F13-Damage-Injuries-and-Recovery.md').includes('Optional less-lethal table (P)'));
+assert.ok(rd(f+'core-rules/F13-Damage-Injuries-and-Recovery.md').includes('Optional less-lethal table (approved 2026-12-01; playtest required)'));
 assert.ok(rd(f+'characters/F10-Advancement-and-Career-Evolution.md').includes('retain eligible marks and actual recorded rolls'));
 for(const id of ['C1','C2','C3']){const row=scenario.split('\n').find(l=>l.startsWith('| '+id+' —'));assert.ok(row);assert.equal(row.split('|').filter(x=>x.trim()).length,4);}
 for(let i=1;i<=7;i++)assert.ok(pages.includes('## H-'+i+' '));
