@@ -1,6 +1,6 @@
 # GM-15 — Resolution Desk Reference, Worked Examples and an Example of Play
 
-Printable aid, Phase 02 deliverable 2 plus the worked examples and example of play the benchmark found missing. **Status: Proposed.** Every number below is computed from the approved rules (R01 to R06, F11, F11A, F12, F12A, F13, F14); the only new material is the example's story. It cites its sources, adds no mechanic and uses no real person or event.
+Printable aid, Phase 02 deliverable 2 plus the worked examples and example of play the benchmark found missing. **Status: Proposed.** The examples use R01 to R06, F11, F12, F12A, F13 and F14; any F11A standard-action or provisional F11 procedure remains subject to its owning source's approval status; the only new material is the example's story. It cites its sources, adds no mechanic and uses no real person or event.
 
 ## 1. Desk reference: one task in six steps
 
