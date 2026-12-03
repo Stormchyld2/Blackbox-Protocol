@@ -95,3 +95,5 @@ A three-person team needs a signed inspection record from a contractor's depot (
 ## 10. Acceptance
 
 `tests/block1-nice-reference.test.mjs` checks that preparation and helper bonuses never exceed +10, the worked example's modifiers, and that beats stay within 3 to 6. Not playtested; F36 must test whether planning feels rewarded without making the job a formality.
+
+**Stage 1 alert clarification:** apply F15B's owner-approved three-state scope and fictional causality. No duplicate escalation for the same event; no automatic detection in the absence of a plausible cause. No new skill or bonus.
