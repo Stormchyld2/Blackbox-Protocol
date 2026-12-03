@@ -1,5 +1,5 @@
 # GM-10 — Economy, Scarcity and Monthly Finances
-**Sources:** `docs/rules/world-systems/F18-Economics-and-Trade.md`; `notes/DESIGN-NOTES.md` §7.2. **Status:** Simplified economic method approved 2026-11-26; numeric salary and lifestyle calibration approved in F18A; playtest pending.
+**Sources:** `docs/rules/world-systems/F18-Economics-and-Trade.md`; `notes/DESIGN-NOTES.md` §7.2. **Status:** Simplified economic method approved 2026-11-26; numeric salary and lifestyle calibration approved in F18A on 2026-11-30; playtest required.
 
 ## Starting funds (contemporary US baseline, 2026)
 | Entry | Rule |
@@ -69,3 +69,6 @@ Deposit: subtract cash, add bank. Withdraw: subtract bank, add cash. Transfer: d
 
 ## Unified monthly finance reminder
 Use F18 Unified financial procedure: show planned remainder, post salary once and actual expenses once. Never post remainder again, overdraw or silently use cash. GM handles unpaid obligations. Banking transfers are not income. First installment next regular cycle; outages defer rather than automatically cause default. Two outstanding installments block new financing; three on the specific agreement permit discretionary REPO.
+
+## Optional business demand (approved 2026-11-30)
+Use F22A's optional D20 table only for uncertain customer demand during a meaningful operating period. Established demand needs no roll. Determine available capacity and actual completed and paid transactions, deduct actual expenses once, then record any agreed distribution. Do not confuse receipts, receivables and personal net income. No guaranteed profit or mandatory business simulation. F22A owns the table; use existing property and business records in GM-17.
