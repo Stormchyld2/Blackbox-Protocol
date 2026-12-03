@@ -8,7 +8,7 @@ One mark per skill per meaningful scenario or distinct completed 40 active hours
 ## 2. Attributes
 At least30 in-world days of sustained relevant development, documented evidence and GM approval; one eligible attribute per monthly checkpoint. D100 strictly above underlying grants +1 capped100. No automatic monthly award, no automatic healing; recalculate dependent statistics per F06. Optional Advanced/Simulation disuse review after six months without meaningful use: contextual unfamiliarity first, optional -5 contextual penalty, recover through demonstrated practice, no automatic underlying loss.
 
-*Checkpoint timing, order of operations and ledger records for sections 1 and 2: F10B (Proposed).*
+*F10B: the 20-active-hour monthly evidence floor, skills-before-attribute checkpoint order and consecutive-month nomination are approved (2026-12-01). The failed-check evidence reuse restriction and detailed ledger fields remain proposed; see F10B §7.*
 
 ## 3. Competency advancement
 Use F09 sequential gates, supporting prerequisites or approved target-specific equivalency, access, resources, assessment, shared slots and hours. Award incremental CDR only on approved completion; no character XP or level. Career retraining is a project classification within shared capacity, not another reward. Preserve earned learning when access lapses.
