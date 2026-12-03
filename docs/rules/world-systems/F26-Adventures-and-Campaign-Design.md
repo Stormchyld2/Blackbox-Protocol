@@ -29,3 +29,6 @@ Session log, objective state, timeline, NPC/faction links, evidence, unresolved 
 
 ## Block 3 manuscript pointer
 The proposed playable Dead Air scenario and separated GM-13 handout pages are in `docs/manuscripts/zero-day/`. This closes the missing draft, not F36 playtesting or final publication acceptance. Custom characters remain valid; pregens are not approved by this work.
+
+## Missions and ordinary employment (2026-12-03 approved product direction)
+Support assigned missions, public contracts, targeted/private assignments, group work, personal objectives, ordinary employment and recurring work. GM establishes eligibility, objectives, duration, deadlines, compensation, participants and outcomes; players may apply, accept, decline or negotiate where permitted. Use F11/GM-18 campaign clock and split-party procedure, F17/F18 compensation and F24 consequences. Personal objectives private unless shared; official outcomes and rewards GM-adjudicated. Default software board generation: two optional era/location-appropriate jobs per in-game week plus GM postings; GM may edit, withdraw or disable. This is a configurable board-population default, not a mandatory tabletop rule. Paper play needs no automatic generation. Dead Zone board interface approval does not approve individual proposed mission entries.
