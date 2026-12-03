@@ -39,9 +39,11 @@ Lethality is how close harm brings a character to death and how much it costs af
 | Stabilizing (F13) | Medicine check gets +10 *(P)* | As canon | As canon |
 | Stress | Unchanged (always fully recoverable) | Unchanged | Unchanged |
 
+The approved dial settings identify intended module selections; they do not independently ratify F28A Resolve or F13A lingering-injury procedures, which remain proposed. Use those detailed procedures only as explicitly agreed playtest content or authorized house rules until approved. F07A's approved optional Gentle and No death alternatives govern the outcome at the configured deterioration limit when selected; the dial governs the box count and stabilization modifier.
+
 Two safeguards hold on every setting.
 
-1. **No setting kills automatically.** Death still comes only through F13 instability, boxes and the GM's recorded reason, never from a single roll. At two boxes (Unforgiving) a medic with supplies can still try to stabilize on the main action in each of those rounds.
+1. **No setting kills automatically.** Under Standard mortality, death comes through F13 instability, the configured deterioration limit and the GM's recorded reason; apply F07A's approved alternative outcome when selected. No setting introduces an automatic instant-death roll. At two boxes (Unforgiving) a medic with supplies can still try to stabilize on the main action in each of those rounds.
 2. **Stress is never made permanent.** Stress remains fully recoverable (canon). The tone dial changes how often stress is pressured, never whether it can be recovered.
 
 Examples. A medic with Medicine 60 tries to stabilize a fallen character. At **Forgiving** the check gets +10, so the target is 70 (70% success), and the character has four boxes. At **Standard** the target is 60 with three boxes. At **Unforgiving** the target is 60 with two boxes; one helper (R02, +5) makes it 65, and one box is marked at the end of each round the character is still unstable (F13), so there are two attempts.
