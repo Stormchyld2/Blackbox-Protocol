@@ -8,7 +8,7 @@ The 21 regions are geographical divisions of the entire Dead Zone world, not nec
 
 **Regional formation / recognition:** 2036 — Signal Lost. Emergency municipal jurisdictions became permanent as federal and provincial service coverage contracted; coastal delegates adopted the regional identity.
 
-**Former territories:** Eastern United States, Atlantic Canada and Quebec.
+**Former territories:** US: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, West Virginia, North Carolina, South Carolina, Georgia, Florida and Washington, DC. Canada: Quebec, New Brunswick, Nova Scotia, Prince Edward Island and Newfoundland island.
 
 **Principal authority:** Atlantic Municipal Compact.
 
@@ -20,7 +20,7 @@ Municipal governments assumed national and provincial service responsibilities d
 
 **Regional formation / recognition:** 2044 — Signal Lost. Competing agricultural jurisdictions and territorial regimes became recognizable as a distinct interior region; Heritage's 2043–2045 Settlement Compact remained a local process.
 
-**Former territories:** Central United States, Great Plains, Texas, Gulf interior and southern Canadian prairies.
+**Former territories:** US: Ohio, Michigan, Indiana, Illinois, Wisconsin, Minnesota, Iowa, Missouri, Kentucky, Tennessee, Alabama, Mississippi, Louisiana, Arkansas, Texas, Oklahoma, Kansas, Nebraska, South Dakota and North Dakota. Canada: Alberta, Saskatchewan and Manitoba south of 55° N.
 
 **Principal authority:** Heritage Territory; Prairie Mutual League.
 
@@ -32,7 +32,7 @@ Agricultural communities gained influence as national distribution failed. Farmi
 
 **Regional formation / recognition:** 2038 — Signal Lost. Western emergency water districts began coordinating across former administrative boundaries as central agencies delegated responsibilities they could no longer sustain.
 
-**Former territories:** Western United States and British Columbia.
+**Former territories:** US: Washington, Oregon, California, Nevada, Idaho, Montana, Wyoming, Utah, Colorado, Arizona and New Mexico. Canada: British Columbia.
 
 **Principal authority:** Pacific Watershed Assembly.
 
@@ -44,7 +44,7 @@ Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transpo
 
 **Regional formation / recognition:** 2043 — Signal Lost. Northern relay districts adopted a common geographic designation after distant administrations could no longer reliably supply isolated communities.
 
-**Former territories:** Northern Canada, Ontario, northern Manitoba, Labrador and Alaska.
+**Former territories:** US: Alaska. Canada: Yukon, Northwest Territories, Nunavut, Ontario, Labrador and portions of Alberta, Saskatchewan and Manitoba at or north of 55° N.
 
 **Principal authority:** Northern Relay Council.
 
@@ -248,7 +248,7 @@ Industrial and maritime assets supported recovery despite supply-chain vulnerabi
 
 **Regional formation / recognition:** 2051 — Dead Zone. Port and island authorities adopted a widely recognized geographical framework after years of separate recovery; Antarctica remained a geographic assignment only.
 
-**Former territories:** Australia, New Zealand, Papua New Guinea, Fiji, Solomon Islands, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Palau, Marshall Islands, Federated States of Micronesia, Pacific dependencies and Antarctica.
+**Former territories:** Australia, New Zealand, Papua New Guinea, Fiji, Solomon Islands, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Palau, Marshall Islands, Federated States of Micronesia, Hawaii, Pacific dependencies and Antarctica.
 
 **Principal authority:** Southern Maritime Accord.
 
@@ -258,7 +258,7 @@ Shipping and aviation deterioration isolated Pacific communities. Local agricult
 
 ## Continuity and further development
 
-Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American internal boundaries require clarification; exact faction founding dates, capitals, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
+Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); overseas dependencies and detailed map polygons remain pending; exact faction founding dates, capitals, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
 
 ## Regional reorganization chronology
 
