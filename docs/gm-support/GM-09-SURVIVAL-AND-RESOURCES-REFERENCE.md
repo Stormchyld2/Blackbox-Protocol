@@ -45,7 +45,7 @@ Hazard ID/profile ____ | Warning/avoidance ____ | Exposure interval ____ | Prote
 ## Equipment and load desk reference (F17)
 Use the existing character inventory or shared stores record; track one authoritative item or lot, owner/custodian, location, access, quantity, condition and relevant mass. Reserved stock reduces availability, not physical quantity; consumption or transfer changes stock once. Condition is usable, degraded or unusable; wear is recorded when established, not automatically each day. Use F21 for repair, GM-02/F12A for combat statistics and GM-08/F19B for travel effects.
 
-| Load band (F17 provisional, playtest required) | Carried mass / carrying reference |
+| Travel load class (F17/F17A approved, playtest required) | Carried mass / carrying reference |
 |---|---|
 | Normal | Up to 1 |
 | Burdened | Above 1 through 1.5 |
