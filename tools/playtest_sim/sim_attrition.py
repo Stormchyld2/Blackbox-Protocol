@@ -1,6 +1,6 @@
 """3. Stress (4.4), deprivation (7.3), recovery (3.4/4.3), stamina interaction."""
 import random, statistics as st
-from rules import pressure_event, stress_band, stress_bands, check, STD, STRONG
+from rules import pressure_event, stress_band, stress_bands, check, STD, STRONG, deprivation_day
 rng = random.Random(7)
 N = 20000
 
@@ -31,48 +31,33 @@ for label, ev in [("Zero Day session (5 events, 1 quiet hour)", zero_day),
               ", ".join(f"{k} {100*v/N:.0f}%" for k, v in sorted(worst.items(), key=lambda x: -x[1])))
 
 print("\n## Deprivation counters (7.3)\n")
-def deprivation(pattern_water, pattern_food, days, S=50, sleep_restores=True):
-    """pattern: function(day)->'met'|'half'|'unmet'. Stamina loss per unmet category at daily review;
-    reading A: 8h sleep restores remaining stamina unless severely deprived."""
-    wc = fc = 0; stamina = S; log = []
+def deprivation(pattern_water, pattern_food, days, S=50, sleep_restores=True, mode="Standard"):
+    counters = [0, 0]; streaks = [0, 0]; protected = 0; stamina = S; log = []
+    fractions = {"met": 1, "half": .5, "unmet": 0}
     for d in range(1, days + 1):
-        loss = 0
-        for cat, pat in (("w", pattern_water), ("f", pattern_food)):
-            v = pat(d)
-            if v == "met":
-                if cat == "w": wc = max(0, wc - 1)
-                else: fc = max(0, fc - 1)
-            else:
-                loss += 5 if v == "unmet" else 2
-                if cat == "w": wc += 1
-                else: fc += 1
-        stamina = max(0, stamina - min(loss, stamina))
-        cond = "ok"
-        if wc >= 5 or fc >= 21: cond = "CRITICAL"
-        elif wc >= 3 or fc >= 7: cond = "severe"
-        elif wc >= 2 or fc >= 4: cond = "deprived"
+        supplied = [fractions[pattern_water(d)], fractions[pattern_food(d)]]
+        protected, cond, loss = deprivation_day(counters, streaks, protected, supplied, S, mode)
+        stamina = max(0, stamina - loss)
         if sleep_restores and cond not in ("severe", "CRITICAL"):
-            stamina = S
-        log.append((d, wc, fc, stamina, cond))
+            if not any(counters): protected = 0
+            stamina = min(S, max(stamina, S - protected))
+        log.append((d, *counters, stamina, cond))
     return log
+
 cases = {
  "No water at all": (lambda d: "unmet", lambda d: "met", 7),
  "No food at all": (lambda d: "met", lambda d: "unmet", 25),
  "Water every other day": (lambda d: "met" if d % 2 == 0 else "unmet", lambda d: "met", 30),
  "Half rations of both, indefinitely": (lambda d: "half", lambda d: "half", 25),
- "Food on 1 day in 3": (lambda d: "met" if d % 3 == 0 else "unmet", lambda d: "met", 30),
+ "Food on 1 day in 3": (lambda d: "met", lambda d: "met" if d % 3 == 0 else "unmet", 30),
 }
-for name, (pw, pf, days) in cases.items():
-    log = deprivation(pw, pf, days)
-    first = {}
-    for d, wc, fc, s, c in log:
-        first.setdefault(c, d)
-    stam = [s for *_, s, c in log]
-    print(f"- {name}: first day deprived {first.get('deprived','never')}, severe {first.get('severe','never')}, "
-          f"critical {first.get('CRITICAL','never')}; stamina at end of each day (sleep reading A): {stam[:10]}{'...' if len(stam)>10 else ''}")
-# food every 3rd day, swap
-log = deprivation(lambda d: "met", lambda d: "met" if d % 2 == 0 else "unmet", 60)
-print(f"- Food every other day for 60 days: max food counter {max(l[2] for l in log)} -> never deprived")
+for mode in ("Standard", "Advanced", "Simulation"):
+    for name, (pw, pf, days) in cases.items():
+        log = deprivation(pw, pf, days, mode=mode)
+        first = {}
+        for d, wc, fc, s, condition in log:
+            first.setdefault(condition, d)
+        print(f"- {mode}, {name}: deprived {first.get('deprived','never')}, severe {first.get('severe','never')}, critical {first.get('CRITICAL','never')}; final stamina {log[-1][3]}")
 
 print("\n## Recovery from 0 HP (4.3): days to full HP and to clear the injury\n")
 def recover(H, R, sev, med_target, rng):
