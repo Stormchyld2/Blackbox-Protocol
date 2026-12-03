@@ -3,7 +3,7 @@
  "status": "proposed",
  "baselineYear": 2051,
  "sources": {
-  "data/dead-zone/equipment-catalogue.proposed.json": "17ad0dad8db0326d6288bb3c4a5bfb6ae7740ed1",
+  "data/dead-zone/equipment-catalogue.proposed.json": "4e8ad58cb4067b3ad55717aebdad89010d868b8e",
   "data/dead-zone/settlement-payments.proposed.json": "ffe21734c60fe6d005f846320df4c41f81d6c8a8",
   "data/dead-zone/supplier-branches.json": "3ccc91585de520bc9edad9cc75476d591c29a06b",
   "data/dead-zone/supplier-master-inventories.json": "d558803d9b1a1c39bbb03e99e940441f341ea78b",
@@ -16,7 +16,7 @@
   "basePoints": "Abstract authoring effort/value bands, not currency or a convertible asset. Legacy bands use relative Core price brackets only to approximate complexity; no USD exchange rate.",
   "localQuote": "ceil(basePoints * settlement category factor / 100 * localScale), in the settlement's integer accounting units; minimum 1. Supplier-specific changes require merchant agreement.",
   "barterQuote": "ceil(basePoints * settlement category factor / 100 * 16 / barter tender basePoints), minimum 1, in ounces of the named tender, except clean water measured in fluid ounces (32 per US qt). For water use 32 in place of 16. This is one proposed merchant asking quote, not a general commodity exchange rate. Confirm tender condition and merchant consent. If the item is itself the reference tender, suppress the calculated quotation; require a separately negotiated alternative item or labor agreement.",
-  "lotHold": "No saleable quote until size, contents, grade and condition are defined. All exceptional legacy goods require GM authorization before quotation is binding.",
+  "lotHold": "Defined reference lots require GM verification of actual contents, compatibility, grade and condition before a binding quote; unspecified variants require a new explicit quote. Exceptional legacy goods require GM authorization.",
   "conditions": "Confirm condition, actual stock, access and both parties' consent; no automatic transactions. Labor and foreign currency require separately negotiated explicit terms.",
   "sameTenderHold": "No automatic same-item barter quotation; no implied conversion or arbitrage. Alternative tender requires explicit GM/merchant quote."
  },
@@ -31,18 +31,18 @@
   },
   {
    "itemId": "DZ-LOCAL-002",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 fl oz",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-003",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 10 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -63,10 +63,10 @@
   },
   {
    "itemId": "DZ-LOCAL-006",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 4 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 20,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -95,10 +95,10 @@
   },
   {
    "itemId": "DZ-LOCAL-010",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -247,10 +247,10 @@
   },
   {
    "itemId": "DZ-LOCAL-029",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 5 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -327,18 +327,18 @@
   },
   {
    "itemId": "DZ-LOCAL-040",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 lb",
    "category": "food",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-041",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 lb",
    "category": "food",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -359,10 +359,10 @@
   },
   {
    "itemId": "DZ-LOCAL-044",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -399,10 +399,10 @@
   },
   {
    "itemId": "DZ-LOCAL-049",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 10 each",
    "category": "materials",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -415,10 +415,10 @@
   },
   {
    "itemId": "DZ-LOCAL-051",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "water",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -503,10 +503,10 @@
   },
   {
    "itemId": "DZ-LOCAL-062",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -551,34 +551,34 @@
   },
   {
    "itemId": "DZ-LOCAL-068",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-069",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 3 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 36,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-070",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 10 each",
    "category": "materials",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 12,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-071",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 20 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -615,10 +615,10 @@
   },
   {
    "itemId": "DZ-LOCAL-076",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 package",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -639,26 +639,26 @@
   },
   {
    "itemId": "DZ-LOCAL-079",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 5 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-080",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 set",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 65,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-081",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 4 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -727,18 +727,18 @@
   },
   {
    "itemId": "DZ-LOCAL-090",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 20,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-091",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -751,10 +751,10 @@
   },
   {
    "itemId": "DZ-LOCAL-093",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -767,10 +767,10 @@
   },
   {
    "itemId": "DZ-LOCAL-095",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -855,10 +855,10 @@
   },
   {
    "itemId": "DZ-LOCAL-106",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 4 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 14,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -927,26 +927,26 @@
   },
   {
    "itemId": "DZ-LOCAL-116",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 lb",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-117",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 12,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-118",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -999,34 +999,34 @@
   },
   {
    "itemId": "DZ-LOCAL-125",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 14,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-126",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 5 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-127",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-128",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -1103,10 +1103,10 @@
   },
   {
    "itemId": "DZ-LOCAL-138",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 oz",
    "category": "food",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 5,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -1159,10 +1159,10 @@
   },
   {
    "itemId": "DZ-LOCAL-145",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -1223,10 +1223,10 @@
   },
   {
    "itemId": "DZ-LOCAL-154",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 20 each",
    "category": "general",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 5,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -1263,18 +1263,18 @@
   },
   {
    "itemId": "DZ-LOCAL-159",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "water",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 12,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
    "itemId": "DZ-LOCAL-160",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "category": "water",
-   "basePoints": null,
-   "quoteMode": "lot_definition_required",
+   "basePoints": 28,
+   "quoteMode": "defined_lot_gm_quote",
    "gmReview": true
   },
   {
@@ -7786,10 +7786,10 @@
  ],
  "totals": {
   "branchListings": 67586,
-  "conditionalQuotes": 66227,
-  "lotHolds": 1319,
-  "localCurrencyQuotes": 46775,
-  "barterQuotes": 19452,
+  "conditionalQuotes": 67546,
+  "lotHolds": 0,
+  "localCurrencyQuotes": 47794,
+  "barterQuotes": 19752,
   "negotiatedBarterHolds": 40
  },
  "negotiatedBarterHolds": [
