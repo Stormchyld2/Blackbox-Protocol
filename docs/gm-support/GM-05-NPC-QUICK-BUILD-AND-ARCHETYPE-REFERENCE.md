@@ -42,11 +42,11 @@ All archetype attributes total **350**; tier changes skill effectiveness, **not 
 | Initiative | floor((DEX+PER)/2) |
 | Movement index | floor((STR+DEX+CON)/3) |
 | Walk per 6-second movement interval | max(1, floor(movement index/5)) metres if mobile |
-| Reference carry | STR × 0.5 kg |
+| Base reference carry | STR × 1.10231 lb, rounded down to the ounce; apply F17A Athletics adjustment for total capacity |
 | Recovery index | floor((2×CON+WIL)/3) |
 
 ## Ready example — NPC-03 security guard
-Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; Health11, Stamina52, Resilience52, Initiative52, Movement index53 (walk10m/round), Carry27.5kg, Recovery53. **Competent** lead Search50; Surveillance, Close Combat, Persuasion and Communications each35. Variable disposition; wants to keep employment and avoid trouble. Armor0–1 only when supplied by actual kit. May negotiate or withdraw. These are existing archetype values, **not** a newly generated opponent.
+Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; Health11, Stamina52, Resilience52, Initiative52, Movement index53 (walk10m/round), base carry60 lb 10 oz (before F17A Athletics adjustment), Recovery53. **Competent** lead Search50; Surveillance, Close Combat, Persuasion and Communications each35. Variable disposition; wants to keep employment and avoid trouble. Armor0–1 only when supplied by actual kit. May negotiate or withdraw. These are existing archetype values, **not** a newly generated opponent.
 
 ## Printable NPC card
 | Field | Entry |
