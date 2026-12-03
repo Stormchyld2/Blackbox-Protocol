@@ -1,0 +1,59 @@
+name: H05 supplier distribution audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-supplier-audit.yml'
+      - 'data/dead-zone/supplier-branches.proposed.json'
+      - 'notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md'
+      - 'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  suppliers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate canonical supplier branch proposal
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,re,collections
+          d=json.loads(pathlib.Path('data/dead-zone/supplier-branches.proposed.json').read_text())
+          source=pathlib.Path('notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md').read_text()
+          expected={m[2]:(m[1],m[3],m[4]) for m in re.finditer(r'^\| (DZ-R\d+) \| (DZ-SET-\d+) \| ([^|]+?) \| ([^|]+?) \|$',source,re.M)}
+          assert len(expected)==78
+          assert d['schemaVersion']==1 and d['status']=='proposed' and d['baselineYear']==2051
+          chains={c['id']:c for c in d['chains']}
+          names=['Fenwick Supply','Fenwick Clinic Exchange','Fenwick Water Works','Alder Crossing Co-op','Alder Crossing Seed Exchange','Alder Crossing Preserves','Port Aldane Traders','Port Aldane Boat Yard','Port Aldane Cargo Exchange','Kestrel Bay Supply','Kestrel Bay Drying Sheds','Kestrel Bay Boat Workshop','Hollis Gap Trading Co.','Hollis Gap Hydro Workshop','Hollis Gap Pass Trading Post']
+          homes=[1,1,1,2,2,2,3,3,3,4,4,4,10,10,10]
+          assert len(chains)==len(d['chains'])==15
+          for i,(name,home) in enumerate(zip(names,homes),1):
+              c=chains[f'DZ-CHAIN-{i:02}']
+              assert c['name']==name and c['foundingSettlementId']==f'DZ-SET-{home:03}'
+              assert c['masterInventoryId']==f'DZ-INV-{i:02}'
+          seen=set(); branch_ids=set(); counts=collections.Counter(); distribution=collections.Counter(); existing=set()
+          for s in d['settlements']:
+              sid=s['settlementId']
+              assert sid not in seen and sid in expected
+              seen.add(sid)
+              assert (s['regionId'],s['name'],s['economicAnchor'])==expected[sid]
+              assert 2<=len(s['branches'])<=12
+              distribution[len(s['branches'])]+=1
+              local=set()
+              for b in s['branches']:
+                  cid=b['chainId']
+                  assert cid in chains and cid not in local
+                  local.add(cid)
+                  assert b['id']==f"DZ-BR-{sid[-3:]}-{cid[-2:]}" and b['id'] not in branch_ids
+                  branch_ids.add(b['id'])
+                  assert b['masterInventoryId']==chains[cid]['masterInventoryId']
+                  is_home=sid==chains[cid]['foundingSettlementId']
+                  assert b['status']==('existing_listing' if is_home else 'proposed')
+                  if is_home: existing.add(cid)
+                  counts[cid]+=1
+          assert len(d['settlements'])==len(seen)==78 and seen==set(expected)
+          assert existing==set(chains) and set(counts)==set(chains)
+          assert 156<=len(branch_ids)<=936
+          print('SUPPLIERS PASS',json.dumps({'chains':len(chains),'settlements':len(seen),'branches':len(branch_ids),'founding_listings':len(existing),'new_proposed':len(branch_ids)-len(existing),'distribution':dict(distribution),'chain_counts':dict(counts)}))
+          print('LIMIT: proposal structure only; logistics, ownership, prices and inventory are not certified.')
+          PY
