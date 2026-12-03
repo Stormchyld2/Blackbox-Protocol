@@ -24,7 +24,7 @@ Full-length companions that supplement, and do not replace, the short chapters a
 - 05B Cindrix as Blackbox Initiative principal contractor, and its classified operations (Core, GM-only)
 - 07A Signal Lost history in depth (2031–2045)
 
-Decided 2026-11-26 (Jason): the Cindrix parent existed about fourteen years before Cindrix Market (1984) as a wholesale communications and electrical components supplier, adding trucking and warehousing, expanding through acquisitions and government contracts.
+Decided 2026-11-26 (Jason): the Cindrix parent was founded in 1984, about fourteen years before Cindrix Market (1998) as a wholesale communications and electrical components supplier, adding trucking and warehousing, expanding through acquisitions and government contracts.
 Decided 2026-11-26 (Jason): Cindrix entered conflict contracting in Operation Earnest Will (1987–88), expanded in the Gulf War, and from 1991 is the Blackbox Initiative's principal private contractor (GM-only; see 05B). GM Secret History section 7 now reflects this decision.
 
 ## Approved continuity
