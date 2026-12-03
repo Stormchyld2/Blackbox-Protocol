@@ -45,7 +45,7 @@ Use F15C's five phases, preparation records, beats, fallback and aftermath, with
 Place GM-11 RT-01/02/03/04/09 in scenario and NPC preparation, RT-05/06/10 in travel, RT-07 in world/settlement events and RT-08 in finds and rewards. Existing ten tables already cover these needs; no additional table requested by this outline. Markdown and JSON remain unchanged. Use GM-12 for proposed compensation calibrated against F18A; no automatic loot or XP.
 
 ### Optional modules and props
-Cross-reference F28A Team Resolve (instead of individual Resolve, never in addition), F13A lingering injuries, GM-13 handout procedure and the completed Zero Day kit. Do not duplicate their mechanics. F36 tests pacing, accessibility and consequences; no human playtest claimed.
+Cross-reference F28A's approved optional Resolve concept; numerical mechanics including Team Resolve (instead of individual Resolve, never in addition) remain proposed. F13A lingering injuries are proposed optional content. GM-13 handout procedure and the drafted Zero Day kit remain publication aids pending acceptance. Do not duplicate their mechanics. F36 tests pacing, accessibility and consequences; no human playtest claimed.
 
 **Judgment-call register:** (P) chapter structure and illustrative examples only; retain all existing optional thresholds. Reward recalibration separately owned by GM-12. Acceptance: tests/block4-reference.test.mjs checks example arithmetic and pointers.
 
