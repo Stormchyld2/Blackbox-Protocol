@@ -30,3 +30,6 @@ Show REPO on the character's financial card once repossession has occurred, inde
 
 ## Unified banking interface
 F18 Basic banking governs cash/bank movements and transfers. Expand existing GM Command character cards/modal and OS Cindrix Financial page to include banking alongside financing; no separate dashboard or new funds pool.
+
+## 8. Reconciled financing boundaries
+Apply F18 Unified financial procedure: first installment next regular cycle strictly after confirmation (working implementation default); defer collection during authorized suspension/outage without marking missed; oldest arrears first unless GM records another allocation; no automatic cash sweep or duplicate expense deduction. Two outstanding installments on any agreement suspend new financing for the character; three outstanding on a particular agreement allow discretionary REPO for that asset only. The approved REPO closure in §7 remains unchanged. Transfers, deposits and windfalls do not count as recurring income.

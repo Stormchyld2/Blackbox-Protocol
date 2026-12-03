@@ -63,3 +63,6 @@ Under F18B §7, a completed repossession within the active campaign and characte
 
 ## Basic banking checkout
 Use F18 existing physical cash and bank balances for cash/debit purchases and eligible financed down payments. Validate correct balance and authorized access; record once in shared ledger. No extra wallet or duplicate monthly direct deposit. Banking is part of authenticated campaign companion, not public site.
+
+## Unified financial transaction boundary
+F18 Unified financial procedure governs selected cash/bank funding, access, actual receipts/outflows and no duplicate monthly posting. Checkout confirmation is not a second income source or an inventory grant; first financing installment follows next regular cycle per F18B. No silent fallback to inaccessible funds. Historical counts above are not a reason to duplicate product records or hardcode storefronts.

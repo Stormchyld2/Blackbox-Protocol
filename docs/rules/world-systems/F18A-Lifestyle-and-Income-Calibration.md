@@ -65,3 +65,6 @@ Net monthly income − lifestyle cost − significant debt payments = **monthly 
 
 ## Purchase financing integration
 See F18B. Scheduled financing is included once in significant debt payments, not in lifestyle cost a second time. For example a $24,000 vehicle at the proposed 10% down/10% flat charge/48-month terms costs $495 monthly; $4,000 net less $2,600 Modest lifestyle and $495 debt leaves $905. Existing income/lifestyle calibration unchanged.
+
+## Reconciled monthly processing
+F18 Unified financial procedure supersedes any interpretation of “remainder is saved to the bank” as a separate posting: credit actual income once, debit paid expenses once, and display the planned remainder. A negative remainder draws down available bank funds only to the extent actual obligations are paid; no overdraft. Cash use requires explicit documented payment. Direct deposit, financing and lifestyle share a single cycle.

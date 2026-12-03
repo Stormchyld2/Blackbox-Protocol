@@ -1797,3 +1797,6 @@ GM Command displays all active campaign player characters as selectable financia
 
 ## Basic banking and unified finance interface (owner-approved 2026-12-03)
 Approved deposits, withdrawals, character-to-character transfers, debit purchases, transaction history and existing automatic income/expenses. Existing cash/bank balances only. No savings account subsystem. Cindrix Financial page on Android and signed-in browser companion; expand existing GM Command financial cards/modal to cover banking and financing together. Incremental addition to Claude's already-started implementation; see F18 and software handoff.
+
+## Financial mechanics reconciliation (2026-12-03)
+F18 Unified financial procedure reconciles basic banking, F18A monthly income/lifestyle, F18B financing and approved repossession. Two owned balances; one journal and monthly cycle; planned remainder is derived; actual receipts/payments only; no overdraft/cash sweep; transfers not income; explicit service access; first installment next cycle and suspension deferral are working operational defaults, no new dice or banking subsystem. Financing numerical defaults remain proposed; approved repossession closure unchanged.

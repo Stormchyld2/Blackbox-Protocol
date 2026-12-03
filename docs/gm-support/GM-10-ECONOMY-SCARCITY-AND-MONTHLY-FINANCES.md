@@ -1,5 +1,5 @@
 # GM-10 — Economy, Scarcity and Monthly Finances
-**Sources:** `docs/rules/world-systems/F18-Economics-and-Trade.md`; `notes/DESIGN-NOTES.md` §7.2. **Status:** Simplified economic method approved 2026-11-26; numeric salary and lifestyle cost calibration still pending.
+**Sources:** `docs/rules/world-systems/F18-Economics-and-Trade.md`; `notes/DESIGN-NOTES.md` §7.2. **Status:** Simplified economic method approved 2026-11-26; numeric salary and lifestyle calibration approved in F18A; playtest pending.
 
 ## Starting funds (contemporary US baseline, 2026)
 | Entry | Rule |
@@ -24,11 +24,11 @@
 
 | Lifestyle tier | Monthly reference cost |
 |---|---|
-| Poverty | **Pending numeric calibration** |
-| Modest | **Pending numeric calibration** |
-| Comfortable | **Pending numeric calibration** |
-| Affluent | **Pending numeric calibration** |
-| Wealthy | **Pending numeric calibration** |
+| Poverty | **See F18A** |
+| Modest | **See F18A** |
+| Comfortable | **See F18A** |
+| Affluent | **See F18A** |
+| Wealthy | **See F18A** |
 
 **Figures:** `F18A-Lifestyle-and-Income-Calibration.md` gives Poverty $1,400, Modest $2,600, Comfortable $4,200, Affluent $7,500 and Wealthy $15,000 per month, with net-income bands. Approved by Jason 2026-11-30; playtest required.
 
@@ -66,3 +66,6 @@ After three currently unpaid monthly installments, the GM may choose REPO on the
 
 ## Basic banking quick reference
 Deposit: subtract cash, add bank. Withdraw: subtract bank, add cash. Transfer: debit sender bank and credit recipient bank atomically within campaign. Debit purchases use bank where accepted. Direct deposit already included in monthly accounting. Verify access, authorization and funds; no savings account or extra interest. See F18.
+
+## Unified monthly finance reminder
+Use F18 Unified financial procedure: show planned remainder, post salary once and actual expenses once. Never post remainder again, overdraw or silently use cash. GM handles unpaid obligations. Banking transfers are not income. First installment next regular cycle; outages defer rather than automatically cause default. Two outstanding installments block new financing; three on the specific agreement permit discretionary REPO.
