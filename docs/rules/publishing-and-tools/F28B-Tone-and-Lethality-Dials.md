@@ -21,7 +21,7 @@ Tone controls how often and how hard the GM brings pressure, and whether the ano
 | Setting | Pressure events (F14) | Circumstance D20 (R04) | Anomalies (F25) | Table feel |
 |---|---|---|---|---|
 | **Grounded** | The GM calls an event only for a clear threat; intensity 5 is common, 20 is rare | Rarely, only for time and resource costs | Off | Competence, problem solving and the world as it is |
-| **Tense** *(default)* | The GM calls events for threats and hard choices; the three intensities (5, 10, 20) as F14A | When an independent uncertainty matters | Optional, grounded or ambiguous readings | The standard game |
+| **Tense** *(default)* | The GM calls events for threats and hard choices; the three approved F14 intensities (5, 10, 20); F14A supplies proposed examples | When an independent uncertainty matters | Optional, grounded or ambiguous readings | The standard game |
 | **Harrowing** | The GM calls events more readily and favors intensity 10 and 20 | Whenever a scene could turn on an outside factor | On, any reading the table chose | Dread, isolation, loss |
 
 Content boundaries and safety tools (F03, the worksheet) override tone at all times. Tone never forces violence, a lasting mental condition or a character's loss of control: F14's player-chosen responses stay (a major event creates, at most, an agreed fictional pressure condition, DESIGN-NOTES 4.4a).
