@@ -953,6 +953,1714 @@
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
       "description": "Commercial dish rack; fictional reference listing."
+    },
+    {
+      "id": "EXP-0069",
+      "name": "Pulse oximeter",
+      "department": "Diagnostics",
+      "price_cents": 2499,
+      "weight_oz": 3,
+      "package": "one fingertip unit",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pulse oximeter; one fingertip unit."
+    },
+    {
+      "id": "EXP-0070",
+      "name": "Digital blood pressure monitor",
+      "department": "Diagnostics",
+      "price_cents": 4999,
+      "weight_oz": 18,
+      "package": "one upper-arm monitor",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Digital blood pressure monitor; one upper-arm monitor."
+    },
+    {
+      "id": "EXP-0071",
+      "name": "Stethoscope",
+      "department": "Diagnostics",
+      "price_cents": 2999,
+      "weight_oz": 7,
+      "package": "one dual-head instrument",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stethoscope; one dual-head instrument."
+    },
+    {
+      "id": "EXP-0072",
+      "name": "Penlight",
+      "department": "Diagnostics",
+      "price_cents": 699,
+      "weight_oz": 2,
+      "package": "one examination light",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Penlight; one examination light."
+    },
+    {
+      "id": "EXP-0073",
+      "name": "Reflex hammer",
+      "department": "Diagnostics",
+      "price_cents": 899,
+      "weight_oz": 4,
+      "package": "one instrument",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reflex hammer; one instrument."
+    },
+    {
+      "id": "EXP-0074",
+      "name": "Clinical scale",
+      "department": "Diagnostics",
+      "price_cents": 12999,
+      "weight_oz": 160,
+      "package": "one platform scale",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clinical scale; one platform scale."
+    },
+    {
+      "id": "EXP-0075",
+      "name": "Height measuring stand",
+      "department": "Diagnostics",
+      "price_cents": 8999,
+      "weight_oz": 96,
+      "package": "one stand",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Height measuring stand; one stand."
+    },
+    {
+      "id": "EXP-0076",
+      "name": "Peak flow meter",
+      "department": "Diagnostics",
+      "price_cents": 1999,
+      "weight_oz": 4,
+      "package": "one meter",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Peak flow meter; one meter."
+    },
+    {
+      "id": "EXP-0077",
+      "name": "Otoscope",
+      "department": "Diagnostics",
+      "price_cents": 5999,
+      "weight_oz": 8,
+      "package": "one handheld instrument",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Otoscope; one handheld instrument."
+    },
+    {
+      "id": "EXP-0078",
+      "name": "Vision screening chart",
+      "department": "Diagnostics",
+      "price_cents": 1299,
+      "weight_oz": 3,
+      "package": "one wall chart",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vision screening chart; one wall chart."
+    },
+    {
+      "id": "EXP-0079",
+      "name": "Medical tape measure",
+      "department": "Diagnostics",
+      "price_cents": 499,
+      "weight_oz": 1,
+      "package": "one flexible tape",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical tape measure; one flexible tape."
+    },
+    {
+      "id": "EXP-0080",
+      "name": "Noncontact thermometer",
+      "department": "Diagnostics",
+      "price_cents": 3499,
+      "weight_oz": 6,
+      "package": "one infrared unit",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Noncontact thermometer; one infrared unit."
+    },
+    {
+      "id": "EXP-0081",
+      "name": "Nonadherent dressing",
+      "department": "Wound care",
+      "price_cents": 1299,
+      "weight_oz": 6,
+      "package": "box of 20",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Nonadherent dressing; box of 20."
+    },
+    {
+      "id": "EXP-0082",
+      "name": "Transparent film dressing",
+      "department": "Wound care",
+      "price_cents": 1599,
+      "weight_oz": 4,
+      "package": "box of 10",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Transparent film dressing; box of 10."
+    },
+    {
+      "id": "EXP-0083",
+      "name": "Hydrocolloid dressing",
+      "department": "Wound care",
+      "price_cents": 1899,
+      "weight_oz": 5,
+      "package": "box of 10",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hydrocolloid dressing; box of 10."
+    },
+    {
+      "id": "EXP-0084",
+      "name": "Elastic compression bandage",
+      "department": "Wound care",
+      "price_cents": 699,
+      "weight_oz": 4,
+      "package": "one 4-inch roll",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Elastic compression bandage; one 4-inch roll."
+    },
+    {
+      "id": "EXP-0085",
+      "name": "Medical adhesive tape",
+      "department": "Wound care",
+      "price_cents": 899,
+      "weight_oz": 5,
+      "package": "pack of 4 rolls",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical adhesive tape; pack of 4 rolls."
+    },
+    {
+      "id": "EXP-0086",
+      "name": "Triangular bandage",
+      "department": "Wound care",
+      "price_cents": 499,
+      "weight_oz": 2,
+      "package": "one wrapped bandage",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Triangular bandage; one wrapped bandage."
+    },
+    {
+      "id": "EXP-0087",
+      "name": "Absorbent abdominal pad",
+      "department": "Wound care",
+      "price_cents": 1299,
+      "weight_oz": 10,
+      "package": "pack of 10",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Absorbent abdominal pad; pack of 10."
+    },
+    {
+      "id": "EXP-0088",
+      "name": "Saline wound wash",
+      "department": "Wound care",
+      "price_cents": 799,
+      "weight_oz": 9,
+      "package": "one 7-ounce spray",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Saline wound wash; one 7-ounce spray."
+    },
+    {
+      "id": "EXP-0089",
+      "name": "Cotton applicators",
+      "department": "Wound care",
+      "price_cents": 599,
+      "weight_oz": 4,
+      "package": "box of 100",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cotton applicators; box of 100."
+    },
+    {
+      "id": "EXP-0090",
+      "name": "Finger dressing",
+      "department": "Wound care",
+      "price_cents": 499,
+      "weight_oz": 2,
+      "package": "pack of 10",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Finger dressing; pack of 10."
+    },
+    {
+      "id": "EXP-0091",
+      "name": "Tubular retention net",
+      "department": "Wound care",
+      "price_cents": 1199,
+      "weight_oz": 4,
+      "package": "one roll",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tubular retention net; one roll."
+    },
+    {
+      "id": "EXP-0092",
+      "name": "Adhesive closure strips",
+      "department": "Wound care",
+      "price_cents": 799,
+      "weight_oz": 1,
+      "package": "pack of 30",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Adhesive closure strips; pack of 30."
+    },
+    {
+      "id": "EXP-0093",
+      "name": "Procedure masks",
+      "department": "Infection control",
+      "price_cents": 899,
+      "weight_oz": 7,
+      "package": "box of 50",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Procedure masks; box of 50."
+    },
+    {
+      "id": "EXP-0094",
+      "name": "Face shield",
+      "department": "Infection control",
+      "price_cents": 499,
+      "weight_oz": 3,
+      "package": "one reusable shield",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Face shield; one reusable shield."
+    },
+    {
+      "id": "EXP-0095",
+      "name": "Protective eyewear",
+      "department": "Infection control",
+      "price_cents": 999,
+      "weight_oz": 4,
+      "package": "one pair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Protective eyewear; one pair."
+    },
+    {
+      "id": "EXP-0096",
+      "name": "Disposable shoe covers",
+      "department": "Infection control",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "box of 100",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable shoe covers; box of 100."
+    },
+    {
+      "id": "EXP-0097",
+      "name": "Disposable hair covers",
+      "department": "Infection control",
+      "price_cents": 999,
+      "weight_oz": 8,
+      "package": "box of 100",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable hair covers; box of 100."
+    },
+    {
+      "id": "EXP-0098",
+      "name": "Hand sanitizer",
+      "department": "Infection control",
+      "price_cents": 699,
+      "weight_oz": 18,
+      "package": "one 16-fluid-ounce bottle",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand sanitizer; one 16-fluid-ounce bottle."
+    },
+    {
+      "id": "EXP-0099",
+      "name": "Surface disinfectant wipes",
+      "department": "Infection control",
+      "price_cents": 999,
+      "weight_oz": 24,
+      "package": "one 75-count tub",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Surface disinfectant wipes; one 75-count tub."
+    },
+    {
+      "id": "EXP-0100",
+      "name": "Biohazard waste bags",
+      "department": "Infection control",
+      "price_cents": 1999,
+      "weight_oz": 32,
+      "package": "pack of 50",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Biohazard waste bags; pack of 50."
+    },
+    {
+      "id": "EXP-0101",
+      "name": "Sharps disposal container",
+      "department": "Infection control",
+      "price_cents": 899,
+      "weight_oz": 12,
+      "package": "one 1-quart container",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sharps disposal container; one 1-quart container."
+    },
+    {
+      "id": "EXP-0102",
+      "name": "Disposable apron",
+      "department": "Infection control",
+      "price_cents": 1299,
+      "weight_oz": 16,
+      "package": "pack of 25",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable apron; pack of 25."
+    },
+    {
+      "id": "EXP-0103",
+      "name": "Instrument cleaning brush",
+      "department": "Infection control",
+      "price_cents": 499,
+      "weight_oz": 2,
+      "package": "one brush",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Instrument cleaning brush; one brush."
+    },
+    {
+      "id": "EXP-0104",
+      "name": "Hand soap dispenser",
+      "department": "Infection control",
+      "price_cents": 1999,
+      "weight_oz": 18,
+      "package": "one wall dispenser",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand soap dispenser; one wall dispenser."
+    },
+    {
+      "id": "EXP-0105",
+      "name": "Adjustable walking cane",
+      "department": "Mobility",
+      "price_cents": 2499,
+      "weight_oz": 18,
+      "package": "one cane",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Adjustable walking cane; one cane."
+    },
+    {
+      "id": "EXP-0106",
+      "name": "Forearm crutches",
+      "department": "Mobility",
+      "price_cents": 6999,
+      "weight_oz": 64,
+      "package": "one pair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Forearm crutches; one pair."
+    },
+    {
+      "id": "EXP-0107",
+      "name": "Underarm crutches",
+      "department": "Mobility",
+      "price_cents": 4999,
+      "weight_oz": 64,
+      "package": "one pair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Underarm crutches; one pair."
+    },
+    {
+      "id": "EXP-0108",
+      "name": "Folding walker",
+      "department": "Mobility",
+      "price_cents": 7999,
+      "weight_oz": 104,
+      "package": "one walker",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding walker; one walker."
+    },
+    {
+      "id": "EXP-0109",
+      "name": "Four-wheel rollator",
+      "department": "Mobility",
+      "price_cents": 15999,
+      "weight_oz": 272,
+      "package": "one rollator",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Four-wheel rollator; one rollator."
+    },
+    {
+      "id": "EXP-0110",
+      "name": "Transport wheelchair",
+      "department": "Mobility",
+      "price_cents": 22999,
+      "weight_oz": 352,
+      "package": "one chair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Transport wheelchair; one chair."
+    },
+    {
+      "id": "EXP-0111",
+      "name": "Manual wheelchair",
+      "department": "Mobility",
+      "price_cents": 32999,
+      "weight_oz": 576,
+      "package": "one chair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Manual wheelchair; one chair."
+    },
+    {
+      "id": "EXP-0112",
+      "name": "Wheelchair cushion",
+      "department": "Mobility",
+      "price_cents": 3999,
+      "weight_oz": 32,
+      "package": "one cushion",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wheelchair cushion; one cushion."
+    },
+    {
+      "id": "EXP-0113",
+      "name": "Transfer belt",
+      "department": "Mobility",
+      "price_cents": 1999,
+      "weight_oz": 8,
+      "package": "one belt",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Transfer belt; one belt."
+    },
+    {
+      "id": "EXP-0114",
+      "name": "Bedside commode",
+      "department": "Mobility",
+      "price_cents": 8999,
+      "weight_oz": 224,
+      "package": "one commode",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bedside commode; one commode."
+    },
+    {
+      "id": "EXP-0115",
+      "name": "Shower chair",
+      "department": "Mobility",
+      "price_cents": 5999,
+      "weight_oz": 112,
+      "package": "one chair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shower chair; one chair."
+    },
+    {
+      "id": "EXP-0116",
+      "name": "Raised toilet seat",
+      "department": "Mobility",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one seat",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Raised toilet seat; one seat."
+    },
+    {
+      "id": "EXP-0117",
+      "name": "Examination table",
+      "department": "Clinical furniture",
+      "price_cents": 64999,
+      "weight_oz": 1760,
+      "package": "one table",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Examination table; one table."
+    },
+    {
+      "id": "EXP-0118",
+      "name": "Rolling examination stool",
+      "department": "Clinical furniture",
+      "price_cents": 8999,
+      "weight_oz": 208,
+      "package": "one stool",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rolling examination stool; one stool."
+    },
+    {
+      "id": "EXP-0119",
+      "name": "Instrument trolley",
+      "department": "Clinical furniture",
+      "price_cents": 14999,
+      "weight_oz": 352,
+      "package": "one cart",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Instrument trolley; one cart."
+    },
+    {
+      "id": "EXP-0120",
+      "name": "Privacy screen",
+      "department": "Clinical furniture",
+      "price_cents": 12999,
+      "weight_oz": 256,
+      "package": "one folding screen",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Privacy screen; one folding screen."
+    },
+    {
+      "id": "EXP-0121",
+      "name": "IV pole",
+      "department": "Clinical furniture",
+      "price_cents": 6999,
+      "weight_oz": 144,
+      "package": "one stand",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "IV pole; one stand."
+    },
+    {
+      "id": "EXP-0122",
+      "name": "Overbed table",
+      "department": "Clinical furniture",
+      "price_cents": 11999,
+      "weight_oz": 320,
+      "package": "one table",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Overbed table; one table."
+    },
+    {
+      "id": "EXP-0123",
+      "name": "Bedside locker",
+      "department": "Clinical furniture",
+      "price_cents": 18999,
+      "weight_oz": 480,
+      "package": "one cabinet",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bedside locker; one cabinet."
+    },
+    {
+      "id": "EXP-0124",
+      "name": "Step stool",
+      "department": "Clinical furniture",
+      "price_cents": 3999,
+      "weight_oz": 96,
+      "package": "one nonslip stool",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Step stool; one nonslip stool."
+    },
+    {
+      "id": "EXP-0125",
+      "name": "Wall glove dispenser",
+      "department": "Clinical furniture",
+      "price_cents": 1999,
+      "weight_oz": 24,
+      "package": "one holder",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wall glove dispenser; one holder."
+    },
+    {
+      "id": "EXP-0126",
+      "name": "Linen hamper",
+      "department": "Clinical furniture",
+      "price_cents": 7999,
+      "weight_oz": 144,
+      "package": "one hamper",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Linen hamper; one hamper."
+    },
+    {
+      "id": "EXP-0127",
+      "name": "Medical supply organizer",
+      "department": "Clinical furniture",
+      "price_cents": 4999,
+      "weight_oz": 80,
+      "package": "one organizer",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical supply organizer; one organizer."
+    },
+    {
+      "id": "EXP-0128",
+      "name": "Patient chair",
+      "department": "Clinical furniture",
+      "price_cents": 19999,
+      "weight_oz": 400,
+      "package": "one chair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Patient chair; one chair."
+    },
+    {
+      "id": "EXP-0129",
+      "name": "Resistance exercise band",
+      "department": "Rehabilitation",
+      "price_cents": 899,
+      "weight_oz": 5,
+      "package": "one medium band",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Resistance exercise band; one medium band."
+    },
+    {
+      "id": "EXP-0130",
+      "name": "Therapy putty",
+      "department": "Rehabilitation",
+      "price_cents": 999,
+      "weight_oz": 5,
+      "package": "one 4-ounce tub",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Therapy putty; one 4-ounce tub."
+    },
+    {
+      "id": "EXP-0131",
+      "name": "Hand exercise ball",
+      "department": "Rehabilitation",
+      "price_cents": 699,
+      "weight_oz": 4,
+      "package": "one ball",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand exercise ball; one ball."
+    },
+    {
+      "id": "EXP-0132",
+      "name": "Balance cushion",
+      "department": "Rehabilitation",
+      "price_cents": 2499,
+      "weight_oz": 32,
+      "package": "one cushion",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Balance cushion; one cushion."
+    },
+    {
+      "id": "EXP-0133",
+      "name": "Foam exercise roller",
+      "department": "Rehabilitation",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "one roller",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Foam exercise roller; one roller."
+    },
+    {
+      "id": "EXP-0134",
+      "name": "Reusable cold pack",
+      "department": "Rehabilitation",
+      "price_cents": 899,
+      "weight_oz": 16,
+      "package": "one pack",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reusable cold pack; one pack."
+    },
+    {
+      "id": "EXP-0135",
+      "name": "Reusable heat pack",
+      "department": "Rehabilitation",
+      "price_cents": 1299,
+      "weight_oz": 24,
+      "package": "one pack",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reusable heat pack; one pack."
+    },
+    {
+      "id": "EXP-0136",
+      "name": "Ankle support sleeve",
+      "department": "Rehabilitation",
+      "price_cents": 1499,
+      "weight_oz": 4,
+      "package": "one sleeve",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ankle support sleeve; one sleeve."
+    },
+    {
+      "id": "EXP-0137",
+      "name": "Wrist support brace",
+      "department": "Rehabilitation",
+      "price_cents": 1999,
+      "weight_oz": 6,
+      "package": "one brace",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wrist support brace; one brace."
+    },
+    {
+      "id": "EXP-0138",
+      "name": "Knee support sleeve",
+      "department": "Rehabilitation",
+      "price_cents": 2499,
+      "weight_oz": 8,
+      "package": "one sleeve",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Knee support sleeve; one sleeve."
+    },
+    {
+      "id": "EXP-0139",
+      "name": "Arm sling",
+      "department": "Rehabilitation",
+      "price_cents": 1299,
+      "weight_oz": 5,
+      "package": "one sling",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Arm sling; one sling."
+    },
+    {
+      "id": "EXP-0140",
+      "name": "Finger splint",
+      "department": "Rehabilitation",
+      "price_cents": 699,
+      "weight_oz": 1,
+      "package": "one splint",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Finger splint; one splint."
+    },
+    {
+      "id": "EXP-0141",
+      "name": "Disposable bed underpads",
+      "department": "Patient care",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "pack of 25",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable bed underpads; pack of 25."
+    },
+    {
+      "id": "EXP-0142",
+      "name": "Wash basin",
+      "department": "Patient care",
+      "price_cents": 599,
+      "weight_oz": 8,
+      "package": "one basin",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wash basin; one basin."
+    },
+    {
+      "id": "EXP-0143",
+      "name": "Patient drinking cup",
+      "department": "Patient care",
+      "price_cents": 699,
+      "weight_oz": 4,
+      "package": "one lidded cup",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Patient drinking cup; one lidded cup."
+    },
+    {
+      "id": "EXP-0144",
+      "name": "Emesis basin",
+      "department": "Patient care",
+      "price_cents": 499,
+      "weight_oz": 3,
+      "package": "one basin",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Emesis basin; one basin."
+    },
+    {
+      "id": "EXP-0145",
+      "name": "Reusable bedpan",
+      "department": "Patient care",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "one bedpan",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reusable bedpan; one bedpan."
+    },
+    {
+      "id": "EXP-0146",
+      "name": "Disposable washcloths",
+      "department": "Patient care",
+      "price_cents": 999,
+      "weight_oz": 12,
+      "package": "pack of 50",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable washcloths; pack of 50."
+    },
+    {
+      "id": "EXP-0147",
+      "name": "Pill organizer",
+      "department": "Patient care",
+      "price_cents": 699,
+      "weight_oz": 4,
+      "package": "one seven-day organizer",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pill organizer; one seven-day organizer."
+    },
+    {
+      "id": "EXP-0148",
+      "name": "Pill splitter",
+      "department": "Patient care",
+      "price_cents": 599,
+      "weight_oz": 2,
+      "package": "one splitter",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pill splitter; one splitter."
+    },
+    {
+      "id": "EXP-0149",
+      "name": "Pill crusher",
+      "department": "Patient care",
+      "price_cents": 899,
+      "weight_oz": 4,
+      "package": "one crusher",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pill crusher; one crusher."
+    },
+    {
+      "id": "EXP-0150",
+      "name": "Medical identification bracelet",
+      "department": "Patient care",
+      "price_cents": 999,
+      "weight_oz": 2,
+      "package": "one bracelet",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical identification bracelet; one bracelet."
+    },
+    {
+      "id": "EXP-0151",
+      "name": "Patient positioning wedge",
+      "department": "Patient care",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one foam wedge",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Patient positioning wedge; one foam wedge."
+    },
+    {
+      "id": "EXP-0152",
+      "name": "Waterproof mattress protector",
+      "department": "Patient care",
+      "price_cents": 2999,
+      "weight_oz": 32,
+      "package": "one twin-size cover",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Waterproof mattress protector; one twin-size cover."
+    },
+    {
+      "id": "EXP-0153",
+      "name": "CPR face shield",
+      "department": "Emergency care",
+      "price_cents": 499,
+      "weight_oz": 1,
+      "package": "one sealed shield",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "CPR face shield; one sealed shield."
+    },
+    {
+      "id": "EXP-0154",
+      "name": "CPR pocket mask",
+      "department": "Emergency care",
+      "price_cents": 1299,
+      "weight_oz": 4,
+      "package": "one mask with case",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "CPR pocket mask; one mask with case."
+    },
+    {
+      "id": "EXP-0155",
+      "name": "Emergency blanket",
+      "department": "Emergency care",
+      "price_cents": 399,
+      "weight_oz": 2,
+      "package": "one foil blanket",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Emergency blanket; one foil blanket."
+    },
+    {
+      "id": "EXP-0156",
+      "name": "Trauma shears",
+      "department": "Emergency care",
+      "price_cents": 899,
+      "weight_oz": 3,
+      "package": "one pair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trauma shears; one pair."
+    },
+    {
+      "id": "EXP-0157",
+      "name": "Emergency stretcher",
+      "department": "Emergency care",
+      "price_cents": 18999,
+      "weight_oz": 256,
+      "package": "one folding stretcher",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Emergency stretcher; one folding stretcher."
+    },
+    {
+      "id": "EXP-0158",
+      "name": "Rescue litter",
+      "department": "Emergency care",
+      "price_cents": 49999,
+      "weight_oz": 480,
+      "package": "one basket litter",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rescue litter; one basket litter."
+    },
+    {
+      "id": "EXP-0159",
+      "name": "Emergency eyewash bottle",
+      "department": "Emergency care",
+      "price_cents": 1299,
+      "weight_oz": 20,
+      "package": "one 16-fluid-ounce bottle",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Emergency eyewash bottle; one 16-fluid-ounce bottle."
+    },
+    {
+      "id": "EXP-0160",
+      "name": "Instant cold pack",
+      "department": "Emergency care",
+      "price_cents": 399,
+      "weight_oz": 6,
+      "package": "one pack",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Instant cold pack; one pack."
+    },
+    {
+      "id": "EXP-0161",
+      "name": "Burn dressing",
+      "department": "Emergency care",
+      "price_cents": 999,
+      "weight_oz": 5,
+      "package": "one sealed dressing",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Burn dressing; one sealed dressing."
+    },
+    {
+      "id": "EXP-0162",
+      "name": "First aid cabinet",
+      "department": "Emergency care",
+      "price_cents": 8999,
+      "weight_oz": 128,
+      "package": "one empty cabinet",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "First aid cabinet; one empty cabinet."
+    },
+    {
+      "id": "EXP-0163",
+      "name": "First aid refill pouch",
+      "department": "Emergency care",
+      "price_cents": 2499,
+      "weight_oz": 20,
+      "package": "one assorted dressing pouch",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "First aid refill pouch; one assorted dressing pouch."
+    },
+    {
+      "id": "EXP-0164",
+      "name": "Emergency equipment bag",
+      "department": "Emergency care",
+      "price_cents": 5999,
+      "weight_oz": 48,
+      "package": "one empty bag",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Emergency equipment bag; one empty bag."
+    },
+    {
+      "id": "EXP-0165",
+      "name": "Disposable examination table paper",
+      "department": "Clinical consumables",
+      "price_cents": 1499,
+      "weight_oz": 48,
+      "package": "pack of 3 rolls",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable examination table paper; pack of 3 rolls."
+    },
+    {
+      "id": "EXP-0166",
+      "name": "Specimen collection cup",
+      "department": "Clinical consumables",
+      "price_cents": 999,
+      "weight_oz": 12,
+      "package": "pack of 25",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Specimen collection cup; pack of 25."
+    },
+    {
+      "id": "EXP-0167",
+      "name": "Disposable measuring cup",
+      "department": "Clinical consumables",
+      "price_cents": 799,
+      "weight_oz": 8,
+      "package": "pack of 50",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable measuring cup; pack of 50."
+    },
+    {
+      "id": "EXP-0168",
+      "name": "Tongue depressors",
+      "department": "Clinical consumables",
+      "price_cents": 699,
+      "weight_oz": 16,
+      "package": "box of 100",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tongue depressors; box of 100."
+    },
+    {
+      "id": "EXP-0169",
+      "name": "Disposable medicine cups",
+      "department": "Clinical consumables",
+      "price_cents": 699,
+      "weight_oz": 6,
+      "package": "pack of 100",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable medicine cups; pack of 100."
+    },
+    {
+      "id": "EXP-0170",
+      "name": "Medical instrument tray",
+      "department": "Clinical consumables",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "one stainless tray",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical instrument tray; one stainless tray."
+    },
+    {
+      "id": "EXP-0171",
+      "name": "Dressing forceps",
+      "department": "Clinical consumables",
+      "price_cents": 799,
+      "weight_oz": 2,
+      "package": "one instrument",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dressing forceps; one instrument."
+    },
+    {
+      "id": "EXP-0172",
+      "name": "Bandage scissors",
+      "department": "Clinical consumables",
+      "price_cents": 899,
+      "weight_oz": 3,
+      "package": "one pair",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bandage scissors; one pair."
+    },
+    {
+      "id": "EXP-0173",
+      "name": "Disposable examination drape",
+      "department": "Clinical consumables",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "pack of 10",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Disposable examination drape; pack of 10."
+    },
+    {
+      "id": "EXP-0174",
+      "name": "Clinical labels",
+      "department": "Clinical consumables",
+      "price_cents": 699,
+      "weight_oz": 5,
+      "package": "roll of 250",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clinical labels; roll of 250."
+    },
+    {
+      "id": "EXP-0175",
+      "name": "Patient record clipboard",
+      "department": "Clinical consumables",
+      "price_cents": 999,
+      "weight_oz": 12,
+      "package": "one clipboard",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Patient record clipboard; one clipboard."
+    },
+    {
+      "id": "EXP-0176",
+      "name": "Medical storage bin",
+      "department": "Clinical consumables",
+      "price_cents": 1299,
+      "weight_oz": 16,
+      "package": "one bin",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical storage bin; one bin."
+    },
+    {
+      "id": "EXP-0177",
+      "name": "Humidifier",
+      "department": "Home health",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one tabletop unit",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Humidifier; one tabletop unit."
+    },
+    {
+      "id": "EXP-0178",
+      "name": "Medication lockbox",
+      "department": "Home health",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one locking box",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medication lockbox; one locking box."
+    },
+    {
+      "id": "EXP-0179",
+      "name": "Bed assist rail",
+      "department": "Home health",
+      "price_cents": 5999,
+      "weight_oz": 96,
+      "package": "one rail",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bed assist rail; one rail."
+    },
+    {
+      "id": "EXP-0180",
+      "name": "Reaching aid",
+      "department": "Home health",
+      "price_cents": 1499,
+      "weight_oz": 12,
+      "package": "one grabber",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reaching aid; one grabber."
+    },
+    {
+      "id": "EXP-0181",
+      "name": "Sock dressing aid",
+      "department": "Home health",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one aid",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sock dressing aid; one aid."
+    },
+    {
+      "id": "EXP-0182",
+      "name": "Long-handled shoehorn",
+      "department": "Home health",
+      "price_cents": 899,
+      "weight_oz": 6,
+      "package": "one shoehorn",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Long-handled shoehorn; one shoehorn."
+    },
+    {
+      "id": "EXP-0183",
+      "name": "Non-slip bath mat",
+      "department": "Home health",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "one mat",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Non-slip bath mat; one mat."
+    },
+    {
+      "id": "EXP-0184",
+      "name": "Pill reminder timer",
+      "department": "Home health",
+      "price_cents": 1299,
+      "weight_oz": 3,
+      "package": "one timer",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pill reminder timer; one timer."
+    },
+    {
+      "id": "EXP-0185",
+      "name": "Medical alert pendant",
+      "department": "Home health",
+      "price_cents": 3999,
+      "weight_oz": 3,
+      "package": "one local alarm pendant",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medical alert pendant; one local alarm pendant."
+    },
+    {
+      "id": "EXP-0186",
+      "name": "Reusable protective bib",
+      "department": "Home health",
+      "price_cents": 999,
+      "weight_oz": 6,
+      "package": "one bib",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reusable protective bib; one bib."
+    },
+    {
+      "id": "EXP-0187",
+      "name": "Adjustable bed tray",
+      "department": "Home health",
+      "price_cents": 3499,
+      "weight_oz": 80,
+      "package": "one tray",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Adjustable bed tray; one tray."
+    },
+    {
+      "id": "EXP-0188",
+      "name": "Reading magnifier",
+      "department": "Home health",
+      "price_cents": 1299,
+      "weight_oz": 5,
+      "package": "one handheld magnifier",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reading magnifier; one handheld magnifier."
+    },
+    {
+      "id": "EXP-0189",
+      "name": "Insulated specimen carrier",
+      "department": "Clinical storage",
+      "price_cents": 3999,
+      "weight_oz": 32,
+      "package": "one carrier",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Insulated specimen carrier; one carrier."
+    },
+    {
+      "id": "EXP-0190",
+      "name": "Lockable medical transport case",
+      "department": "Clinical storage",
+      "price_cents": 6999,
+      "weight_oz": 80,
+      "package": "one empty case",
+      "archetype": null,
+      "manufacturer": "Vitalis Medical Supply",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lockable medical transport case; one empty case."
     }
   ],
   "listings": [
@@ -1631,6 +3339,494 @@
     {
       "retailer_id": "meridian-foodservice-supply",
       "product_id": "EXP-0068"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0069"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0070"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0071"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0072"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0073"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0074"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0075"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0076"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0077"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0078"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0079"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0080"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0081"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0082"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0083"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0084"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0085"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0086"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0087"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0088"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0089"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0090"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0091"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0092"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0093"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0094"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0095"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0096"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0097"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0098"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0099"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0100"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0101"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0102"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0103"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0104"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0105"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0106"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0107"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0108"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0109"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0110"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0111"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0112"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0113"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0114"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0115"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0116"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0117"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0118"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0119"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0120"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0121"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0122"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0123"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0124"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0125"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0126"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0127"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0128"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0129"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0130"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0131"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0132"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0133"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0134"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0135"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0136"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0137"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0138"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0139"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0140"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0141"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0142"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0143"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0144"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0145"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0146"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0147"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0148"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0149"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0150"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0151"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0152"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0153"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0154"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0155"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0156"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0157"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0158"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0159"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0160"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0161"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0162"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0163"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0164"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0165"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0166"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0167"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0168"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0169"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0170"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0171"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0172"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0173"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0174"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0175"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0176"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0177"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0178"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0179"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0180"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0181"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0182"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0183"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0184"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0185"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0186"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0187"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0188"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0189"
+    },
+    {
+      "retailer_id": "vitalis-medical-supply",
+      "product_id": "EXP-0190"
     }
   ]
 }
