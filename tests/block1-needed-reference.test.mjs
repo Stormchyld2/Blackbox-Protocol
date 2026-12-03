@@ -9,7 +9,7 @@ const F28A=rd('docs/rules/publishing-and-tools/F28A-Hero-Resource-and-Shared-Res
 const F15A=rd('docs/rules/world-systems/F15A-Physical-Security-and-Entry.md');
 const F15B=rd('docs/rules/world-systems/F15B-Technology-Intrusion.md');
 for(const [n,t] of Object.entries({F11A,F14A,F28A,F15A,F15B})){
-  ok(/Proposed/.test(t),n+' marked Proposed');
+  ok(n==='F15A'?/Stage 1 task scope and retention of existing skills and competencies are owner-approved/.test(t)&&/granular procedures remain proposed/.test(t):n==='F15B'?/three-state alert scope and fictional causality are owner-approved/.test(t)&&/granular procedures remain proposed/.test(t):/Proposed/.test(t),n+' approval boundary');
   ok(/judgment-call register/i.test(t),n+' has a judgment-call register');
   ok(/\(P\)/.test(t),n+' marks judgment calls');
 }
