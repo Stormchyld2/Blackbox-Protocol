@@ -1,6 +1,6 @@
 # F07A — Personal Identity, Age and Succession
 
-Fictional tabletop reference. Companion to F07.1 (creation sequence), F10 (advancement), F13 (death) and the Session Zero worksheet (`notes/CANON-AND-SESSION-ZERO.md`). **Status: Proposed, playtest required, except section 2.4 (starting age bands), which Jason approved as standard on 2026-12-01.** It covers three things the game had no written answer for: prompts for who a character is, what age does and does not do, and what happens after a character dies or retires.
+Fictional tabletop reference. Companion to F07.1 (creation sequence), F10 (advancement), F13 (death) and the Session Zero worksheet (`notes/CANON-AND-SESSION-ZERO.md`). **Status: Proposed, playtest required, except section 2.4 (starting age bands, approved as standard) and the Gentle and No death variants (approved optional rules), all approved by Jason on 2026-12-01.** It covers three things the game had no written answer for: prompts for who a character is, what age does and does not do, and what happens after a character dies or retires.
 
 Canon kept: Blackbox Protocol is human-only, creation is point-based, advancement is competency-based, and stress is fully recoverable. **Marking.** *(P)* marks a new number or judgment call; section 5 lists them.
 
