@@ -154,3 +154,6 @@ Cindrix Corporation (ORG-04) is the 1984 family-origin commercial parent, not th
 
 ## Cindrix Financial — global banking and finance
 Cindrix Financial is a global leader in banking and finance, including lending and insurance. Its in-universe purchase financing is available across all retailers for eligible purchases irrespective of ownership, subject to local service and access. This is not exclusive sector control or a change to other corporations' established roles. See F18B.
+
+
+**CircuitPoint commercial scope:** See the approved commercial scope in `lore/history-expansion/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`. That section owns the detailed scope; independent retail and institutional procurement do not confer Northreach ownership, exclusivity or preferential treatment.
