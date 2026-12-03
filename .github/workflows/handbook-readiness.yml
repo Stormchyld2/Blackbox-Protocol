@@ -1,0 +1,53 @@
+name: Handbook publication readiness
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/handbook-readiness.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inventory rule status and local references
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, json
+          out=Path('handbook-audit'); out.mkdir()
+          roots=[Path('docs/rules'),Path('docs/foundation'),Path('docs/gm-support'),Path('docs/publications')]
+          files=sorted({p for root in roots for p in root.rglob('*.md') if 'audits' not in p.parts})
+          records=[]; broken=[]
+          pattern=re.compile(r'\b(approved|proposed|provisional|superseded|historical|optional|pending|playtest|required|not canon)\b',re.I)
+          for p in files:
+              lines=p.read_text(encoding='utf-8').splitlines()
+              hits=[{'line':i,'text':l} for i,l in enumerate(lines,1) if pattern.search(l)]
+              records.append({'path':str(p),'status_lines':hits})
+              for i,l in enumerate(lines,1):
+                  for m in re.finditer(r'\]\(([^)\s]+)\)',l):
+                      link=m.group(1).split('#')[0]
+                      if not link or ':' in link or link.startswith('/'): continue
+                      if not (p.parent/link).exists(): broken.append({'path':str(p),'line':i,'target':link})
+          (out/'status-inventory.json').write_text(json.dumps(records,indent=2),encoding='utf-8')
+          (out/'broken-links.json').write_text(json.dumps(broken,indent=2),encoding='utf-8')
+          print(f'Files inventoried: {len(records)}; status-bearing lines: {sum(len(x["status_lines"]) for x in records)}; candidate broken local links: {len(broken)}')
+          for rec in records:
+              hits=rec['status_lines']
+              print(rec['path'],len(hits),'status lines')
+              for h in hits:
+                  if re.search(r'\bstatus\s*:|superseded|not approved|not operational',h['text'],re.I):
+                      print(f"  {h['line']}: {h['text'][:350]}")
+          for b in broken: print('LINK REVIEW',b)
+          print('Discovery only: mixed statuses require section-level editorial classification; no approval inferred.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: handbook-readiness-evidence
+          path: handbook-audit/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run reference suite
+        run: node --test tests/*.test.mjs
