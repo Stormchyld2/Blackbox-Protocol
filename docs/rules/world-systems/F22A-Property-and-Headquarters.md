@@ -1,6 +1,6 @@
 # F22A — Property, businesses and headquarters
 
-Status: scope approved by Jason; working procedure proposed, playtest required. An application of F17, F18, F21, F22, F23A and F24; no independent construction, income, resource or facility mechanics.
+Status: scope and optional business demand generation (2026-11-30) approved by Jason; other working procedures remain proposed, playtest required. An application of F17, F18, F21, F22, F23A and F24; no independent construction, income, resource or facility mechanics.
 
 ## 1. Establish the premises
 
