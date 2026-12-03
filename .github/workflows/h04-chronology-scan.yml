@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install PDF text extractor
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
       - name: Scan tracked text for chronology conflicts
         shell: bash
         run: |
@@ -24,6 +26,8 @@ jobs:
           ]
           files = subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
           findings = []
+          inventory = []
+          import zipfile, xml.etree.ElementTree as ET
           for name in filter(None, files):
               if name == '.github/workflows/h04-chronology-scan.yml':
                   continue
@@ -31,19 +35,44 @@ jobs:
               if not p.is_file() or p.is_symlink():
                   continue
               data = p.read_bytes()
-              if b'\0' in data:
-                  continue
-              try:
-                  lines = data.decode('utf-8-sig').splitlines()
-              except UnicodeDecodeError:
-                  continue
+              suffix = p.suffix.lower()
+              if suffix == '.pdf' or suffix in ('.docx', '.pptx', '.xlsx', '.odt', '.ods', '.odp'):
+                  try:
+                      if suffix == '.pdf':
+                          result = subprocess.run(['pdftotext', '-layout', str(p), '-'], capture_output=True, check=True)
+                          content = result.stdout.decode('utf-8')
+                      else:
+                          chunks = []
+                          with zipfile.ZipFile(p) as z:
+                              for member in z.namelist():
+                                  if member.endswith('.xml') and member.startswith(('word/', 'ppt/slides/', 'xl/sharedStrings', 'xl/worksheets/', 'content.xml')):
+                                      root = ET.fromstring(z.read(member))
+                                      chunks.append(' '.join(t.strip() for t in root.itertext() if t.strip()))
+                          content = '\n'.join(chunks)
+                      inventory.append(f'{name}\t' + ('extracted-text' if content.strip() else 'manual-review:no-text'))
+                      lines = content.splitlines()
+                  except Exception as exc:
+                      inventory.append(f'{name}\tmanual-review:extraction-error:{type(exc).__name__}')
+                      continue
+              else:
+                  try:
+                      if b'\0' in data:
+                          raise UnicodeError('binary')
+                      lines = data.decode('utf-8-sig').splitlines()
+                  except UnicodeError:
+                      inventory.append(f'{name}\tmanual-review:unsupported-binary')
+                      continue
               for n, line in enumerate(lines, 1):
                   if any(x.search(line) for x in patterns):
                       findings.append(f'{name}:{n}: {line[:1000]}')
+          pathlib.Path('h04-binary-inventory.tsv').write_text('path\tstatus\n' + '\n'.join(inventory) + '\n', encoding='utf-8')
+          print(f'{len(inventory)} binary/document files inventoried; {sum("manual-review:" in x for x in inventory)} require manual review.')
           pathlib.Path('h04-findings.txt').write_text('\n'.join(findings), encoding='utf-8')
           print(f'{len(findings)} candidate references require review against Core 2026–2030; Signal Lost 2031–2045; Dead Zone 2046 onward.')
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: h04-chronology-findings
-          path: h04-findings.txt
+          path: |
+            h04-findings.txt
+            h04-binary-inventory.tsv
