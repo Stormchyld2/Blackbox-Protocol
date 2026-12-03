@@ -19,7 +19,7 @@ Detailed chapter structure, mechanics, artwork, research, examples and playtesti
 
 ## Established foundation requirements
 
-Contemporary starter adventure, 2026 default, teaches through briefing, evidence, interviews, deduction, danger and resolution; multiple clue paths and optional pregen characters. No mandatory collapse or metaplot. Printable and eventual digital evidence; plot and mechanics pending.
+Contemporary starter adventure, 2026 default, teaches through briefing, evidence, interviews, deduction, danger and resolution; multiple clue paths and optional pregen characters. No mandatory collapse or metaplot. Printable and eventual digital evidence; approved Dead Air brief and proposed manuscript below use existing mechanics. Final scenario acceptance remains pending.
 
 See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md). Initial publication scope is locked to twelve; specialized expansions deferred. These requirements are design inputs, not finished manuscript rules.
 
