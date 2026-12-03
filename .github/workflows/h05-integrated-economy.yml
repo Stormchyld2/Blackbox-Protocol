@@ -1,0 +1,87 @@
+name: H05 integrated economic verification
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-integrated-economy.yml'
+      - 'data/dead-zone/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cross-system verification and economic exception report
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,collections,subprocess
+          root=pathlib.Path('data/dead-zone')
+          def load(n):return json.loads((root/n).read_text())
+          b=load('supplier-branches.json')
+          i=load('supplier-master-inventories.json')
+          c=load('equipment-catalogue.proposed.json')
+          p=load('settlement-payments.proposed.json')
+          q=load('settlement-pricing.proposed.json')
+          o=load('supplier-operations.proposed.json')
+          for d in (q,o):
+              for path,sha in d['sources'].items():
+                  assert subprocess.check_output(['git','hash-object',path],text=True).strip()==sha, path
+          chains={x['id']:x['masterInventoryId'] for x in b['chains']}
+          inventories={x['inventoryId']:x for x in i['inventories']}
+          aliases={x['id']:x['canonicalId'] for x in c['localItems']}
+          items={x['id']:x for x in c['legacyItems']+c['localItems'] if x.get('canonicalId',x['id'])==x['id']}
+          prices={x['itemId']:x for x in q['items']}
+          payments={x['settlementId']:x for x in p['settlements']}
+          profiles={x['settlementId']:x for x in q['settlementProfiles']}
+          operations={x['branchId']:x for x in o['branches']}
+          assert len(chains)==len(inventories)==15 and set(chains.values())==set(inventories)
+          assert len(items)==len(prices)==804 and set(items)==set(prices)
+          assert len(payments)==len(profiles)==78 and set(payments)==set(profiles)
+          assert len(operations)==len(o['branches'])==283
+          assert all(d['policy']['universalExchangeRate'] is None for d in (p,q))
+          assert not q['policy']['stockGuaranteed']
+          counts=collections.Counter(); issues=[]; seen=set()
+          for s in b['settlements']:
+              sid=s['settlementId']; pr=profiles[sid]; pay=payments[sid]; union=set()
+              assert pr['currencyId']==(pay['currency']['id'] if pay['currency'] else None)
+              for br in s['branches']:
+                  bid=br['id']; assert bid not in seen; seen.add(bid)
+                  op=operations[bid]; assert op['settlementId']==op['pricingProfileId']==op['paymentProfileId']==sid
+                  assert op['masterInventoryId']==br['masterInventoryId']==chains[br['chainId']]
+                  assert op['stock']=={'mode':'gm_controlled','quantity':None}
+                  inv=inventories[br['masterInventoryId']]
+                  ids=[x['sku'] for x in inv['items']]+[aliases[x] for x in inv['localItemIds']]
+                  assert len(ids)==len(set(ids))
+                  union.update(ids)
+                  for id in ids:
+                      item=items[id]; price=prices[id]; counts['listings']+=1
+                      assert price['saleUnit']==item['saleUnit']
+                      if id in {x['id'] for x in c['legacyItems']}:
+                          counts['legacy']+=1
+                          assert item['routineRetail'] is False and price['gmReview']
+                          assert price['quoteMode']=='exceptional_gm_quote'
+                      if price['basePoints'] is None:
+                          counts['lot_holds']+=1
+                          assert price['quoteMode']=='lot_definition_required'
+                      else: counts['conditional']+=1
+                      if id==pr['barterTenderId']:
+                          counts['same_item_tender']+=1
+                          issues.append(dict(type='same_item_tender',branch=bid,item=id))
+              if pr['barterTenderId'] and pr['barterTenderId'] not in union:
+                  counts['unlisted_tender']+=1
+                  issues.append(dict(type='unlisted_tender',settlement=sid,item=pr['barterTenderId']))
+          assert seen==set(operations)
+          assert counts['listings']==q['totals']['branchListings']
+          assert counts['conditional']==q['totals']['conditionalQuotes']
+          assert counts['lot_holds']==q['totals']['lotHolds']
+          assert counts['legacy']==62356
+          report=dict(counts=dict(counts),issues=issues,releaseReady=False)
+          pathlib.Path('economy-integration-report.json').write_text(json.dumps(report,indent=2))
+          print('STRUCTURAL PASS',json.dumps(dict(counts)))
+          print('RELEASE HOLD: barter exceptions, balance, lot definitions, approvals, named proprietors and application integration remain open.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economy-integration-report
+          path: economy-integration-report.json
