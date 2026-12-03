@@ -1,8 +1,10 @@
-# Block 2 — Provisional items awaiting Jason's ruling
+# Block 2 — Historical provisional-item decision sheet
 
 **Status: Rulings 1 to 6 approved by Jason 2026-11-30 as drafted (survival counter with the Standard whole-day lookup, stacked armor cap 3, workmanship thresholds, lifestyle costs, travel numbers, lethality dial). All numbers still need playtest.** The Rules Completeness Benchmark listed three provisional items to decide before the books are final (survival counter correction, stacked armor cap, workmanship thresholds). Each has a recommendation, the arithmetic behind it and the one thing Jason must say. Tests: `tests/block2-calibration-reference.test.mjs`.
 
-## 1. Survival counter correction (DESIGN-NOTES 7.3)
+## 1. Survival counter correction (historical; current lookup supersedes this section)
+
+**Authoring exclusion:** the whole-day lookup below is historical. Use the later integer half-day tick lookup in F20 and DESIGN-NOTES 7.3: partial supply at least half adds one tick and costs 3 stamina; below half adds two ticks and costs 5. Four consecutive full days remove two ticks. Do not copy the historical whole-day or flat-cost shortcut.
 
 **Existing text.** Per category (water, food) a nonnegative shortage counter in quarter-ration steps. Add the missing fraction of the day's demand each day; a fully met day subtracts 0.25. Conditions: Deprived at water 2 / food 4, Severely deprived at 3 / 7, Critical at 5 / 21, effects −10, −20, −30 or infeasible through the 4.3 scale, with unrecovered shortage stamina loss. DESIGN-NOTES 7.2a requires that **Standard** play need no fractions, so the exact Standard thresholds were left unapproved.
 
