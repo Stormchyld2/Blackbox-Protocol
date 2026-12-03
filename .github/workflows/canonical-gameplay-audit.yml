@@ -1,0 +1,92 @@
+name: Cross-repository gameplay source audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/canonical-gameplay-audit.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Collect rule-bearing sources and branch differences
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, subprocess, json, re
+          out=pathlib.Path('gameplay-audit')
+          out.mkdir()
+          repos=['Blackbox-Protocol','Blackbox-GM-Command','Blackbox-Character-Creator','blackboxprotocol-ttrpg','Blackbox-Publisher','dice-tray-standalone']
+          report=[]
+          def git(repo,*args):
+              return subprocess.check_output(['git','--git-dir',str(repo),*args],stderr=subprocess.STDOUT)
+          def relevant(path):
+              p=path.lower()
+              if any(x in p for x in ('node_modules/','vendor/','static/','assets/','fonts/')): return False
+              if p.endswith(('.md','.ts','.mjs','.js','.rs','.svelte','.html','.json','.py','.yaml','.yml')):
+                  return not p.endswith(('package-lock.json','cargo.lock','tsconfig.json'))
+              return False
+          terms=re.compile(r'\b(rule|mechanic|approved|proposed|threshold|penalty|bonus|condition|difficulty|stress|damage|inventory|encumbrance|financing|barter|compensation|skill|occupation|competency|training|dice|roll|currency|scarcity|recovery|mission|employment|attribute|reputation|initiative|capacity|requisition)\b',re.I)
+          for name in repos:
+              dest=pathlib.Path(name+'.git')
+              row={'repository':name,'branches':[],'errors':[]}
+              report.append(row)
+              try:
+                  subprocess.run(['git','clone','--mirror','https://github.com/Stormchyld2/'+name+'.git',str(dest)],check=True,timeout=180)
+                  refs=git(dest,'for-each-ref','--format=%(refname) %(objectname)','refs/heads').decode().splitlines()
+                  if not refs:
+                      row['status']='empty'; continue
+                  main=next((s.split()[0] for s in refs if s.startswith('refs/heads/main ')),None)
+                  if not main:
+                      main=git(dest,'symbolic-ref','HEAD').decode().strip()
+                  for line in refs:
+                      ref,sha=line.split()
+                      branch=ref.removeprefix('refs/heads/')
+                      entry={'branch':branch,'sha':sha,'candidates':[]}
+                      row['branches'].append(entry)
+                      try:
+                          if ref==main:
+                              paths=git(dest,'ls-tree','-r','--name-only',ref).decode().splitlines()
+                          else:
+                              # Compare snapshots, including branches that predate current main.
+                              paths=git(dest,'diff','--name-only','--diff-filter=ACMR',main,ref).decode().splitlines()
+                          for p in paths:
+                              if not relevant(p): continue
+                              raw=git(dest,'show',ref+':'+p)
+                              if len(raw)>2_000_000:
+                                  entry['candidates'].append({'path':p,'status':'large file; manual inspection required','bytes':len(raw)})
+                                  continue
+                              txt=raw.decode('utf-8',errors='replace')
+                              hits=[{'line':i,'text':s[:500]} for i,s in enumerate(txt.splitlines(),1) if terms.search(s)]
+                              if not hits: continue
+                              entry['candidates'].append({'path':p,'hits':len(hits),'excerpts':hits[:20],'excerpt_limit':20})
+                              # Capture full rule-bearing text once per unique blob; no branch code is executed.
+                              blob=git(dest,'rev-parse',ref+':'+p).decode().strip()
+                              folder=out/'sources'/name
+                              folder.mkdir(parents=True,exist_ok=True)
+                              (folder/(blob+'.txt')).write_text(txt,encoding='utf-8')
+                              entry['candidates'][-1]['source_blob']=blob
+                      except Exception as e:
+                          row['errors'].append({'branch':branch,'error':str(e)})
+              except Exception as e:
+                  row['errors'].append(str(e))
+          (out/'manifest.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+          lines=['# Gameplay source audit','Candidate discovery only; human classification and canonical reconciliation required. No branch code executed.','']
+          for r in report:
+              lines.append('## '+r['repository'])
+              for b in r['branches']:
+                  lines.append(f"- {b['branch']} @ {b['sha']}: {len(b['candidates'])} candidate files")
+              if r.get('status'): lines.append('- '+r['status'])
+              for e in r['errors']: lines.append('- ERROR: '+str(e))
+          (out/'summary.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+          print('\n'.join(lines))
+          PY
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gameplay-source-audit
+          path: gameplay-audit/
+          retention-days: 14
