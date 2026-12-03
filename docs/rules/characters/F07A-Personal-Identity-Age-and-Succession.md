@@ -68,12 +68,12 @@ The trade is the same size in both directions, so no band is worth more. Moving 
 ## 3. Death, retirement and the successor
 
 ### 3.1 Defaults
-F13 governs death: unstable at zero HP, three deterioration boxes. F13 allows a less lethal variant chosen **before play**; Session Zero already asks the question. The campaign agreement records the choice.
+F13 governs instability at zero HP; three deterioration boxes by default, with the configured F28B limit applying when a different lethality setting is selected. F13 allows a less lethal variant chosen **before play**; Session Zero already asks the question. The campaign agreement records the choice.
 
 | Variant | What it means |
 |---|---|
-| **Standard** | A character who reaches three boxes dies. The player creates a successor. |
-| **Gentle** *(optional rule, approved 2026-12-01)* | At the third box the GM may offer **taken out** instead: the character is captured, lost, left for dead or forced to withdraw. They are out of the scene and may return as an NPC contact or in a later scene by agreement. If the table prefers consequence, they return with a lingering injury (F13A) instead of dying. |
+| **Standard** | A character who reaches the configured deterioration limit (three boxes by default) dies. The player creates a successor. |
+| **Gentle** *(optional rule, approved 2026-12-01)* | At the configured deterioration limit the GM may offer **taken out** instead: the character is captured, lost, left for dead or forced to withdraw. They are out of the scene and may return as an NPC contact or in a later scene by agreement. If the table prefers consequence, they return with an agreed lingering injury instead of dying; F13A's detailed optional procedure remains proposed. |
 | **No death** *(optional rule, approved 2026-12-01)* | Characters cannot die from harm. They are taken out as above. Death only by the player's choice. |
 
 ### 3.2 Making the successor *(P)*
