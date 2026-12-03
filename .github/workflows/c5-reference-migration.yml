@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   migrate:
-    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'C5 install controlled reference migration'
+    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'C5 separate workflow updates from source migration'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -25,8 +25,13 @@ jobs:
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -u
-          git add Publications/README.md
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          paths=subprocess.check_output(['git','diff','--name-only','--','.github/workflows'],text=True).splitlines()
+          pathlib.Path('tools/c5-workflow-updates.json').write_text(json.dumps({p:pathlib.Path(p).read_text() for p in paths},ensure_ascii=False,indent=2)+'\n')
+          PY
+          git add -u -- . ':!.github/workflows'
+          git add Publications/README.md tools/c5-workflow-updates.json
           git diff --cached --stat
           git commit -m 'C5 reconcile relocated source references and authoring index'
           git push origin HEAD:main
