@@ -35,3 +35,6 @@ Support assigned missions, public contracts, targeted/private assignments, group
 
 ## Open-world campaign creation procedure
 [GM-18](../../gm-support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md) operationalizes this foundation through Quick Start and Guided Creation, ongoing continuity and optional worksheet sources. The Shared Workshop walkthrough is instructional, not required canon. Existing rule owners remain authoritative; no mandatory adventure, investigation, combat, collapse or software. Human and physical print acceptance remain open.
+
+## Optional campaign overlays
+The creator-approved [Collapse Scenario Overlay Framework](../../../lore/history-expansion/expanding-history/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md) supplies campaign-specific initiating pressures and preparation guidance without new mechanics. F02 and DESIGN-NOTES §§8.1–8.2 govern eligibility and chronology; F24 owns actual consequences. Never require collapse or import campaign outcomes into official canon.
