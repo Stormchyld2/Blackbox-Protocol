@@ -1,6 +1,6 @@
 # F20A — Disease Catalogue
 
-Fictional game mechanics, not clinical descriptions and not medical advice. Companion to F13 (poison, toxins and illness), F20 (survival and resources), F25 and `notes/HAZARDS-AND-ANIMALS.md` (H-07, H-20, H-21, AN-11). **Status: Proposed, playtest required.** Hazard H-21 says disease exposure is a condition per scenario, not a die. This file supplies the scenarios: twelve generic fictional illnesses written as game classes with a route, a potency, an incubation, a length and a treatment. Names are generic descriptions, not real diseases, and no entry implies real-world prevalence, symptoms, treatment or prevention.
+Fictional game mechanics, not clinical descriptions and not medical advice. Companion to F13 (poison, toxins and illness), F20 (survival and resources), F25 and `notes/HAZARDS-AND-ANIMALS.md` (H-07, H-20, H-21, AN-11). **Status: retention of the twelve fictional disease profiles owner-approved (Block 4, decision 13); granular unreviewed parameters remain proposed, playtest required. Normal F14 stress recovery whenever rest qualifies is separately approved.** Hazard H-21 says disease exposure is a condition per scenario, not a die. This file supplies the scenarios: twelve generic fictional illnesses written as game classes with a route, a potency, an incubation, a length and a treatment. Names are generic descriptions, not real diseases, and no entry implies real-world prevalence, symptoms, treatment or prevention.
 
 It uses only the F13 exposure and resistance procedure (one D100 CON check per interval, D20 environmental harm with no degree bonus), the F13 injury-penalty sizes and the F20 supply lots. It adds no die, track or pool.
 
@@ -38,7 +38,7 @@ An illness entry gives these fields:
 | **Unwell** | −10 on physical and concentration tasks the illness plausibly affects | Moderate injury penalty size |
 | **Ill** | −20 on those tasks; the character cannot do strenuous activity | Severe injury penalty size |
 | **Weakened** | Stamina recovery per hour is reduced by 1 (minimum 1) | |
-| **Sleepless** | An adequate eight-hour sleep restores only half the usual stress and stamina: the F14 full-sleep stress reduction becomes **10** instead of 20, and eight-hour stamina recovery is halved. Stress stays fully recoverable, only slower: quiet-hour recovery (5 per hour) and support (5 per day) are unchanged, and the character can still reach 0 stress over more rest. | F14 |
+| **Sleepless** | Illness may prevent adequate rest; determine eligibility under the existing recovery rules. Eight-hour stamina recovery is halved when otherwise eligible (existing proposed physical effect). Whenever rest qualifies, stress recovery follows F14 normally: 20 for adequate eight-hour sleep, 5 per eligible quiet hour or 5 for qualifying support under existing limits. No illness-specific stress recovery rate. Psychological ruling approved by Jason. | F13/F14 |
 
 An illness penalty counts as the character's **one** injury penalty for those tasks (F13: apply the highest once, no stacking with injuries).
 
