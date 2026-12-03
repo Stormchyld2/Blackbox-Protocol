@@ -1,7 +1,7 @@
 # H05 geographic assignment register
 
 Status: approved G01/G02 assignments and open geographic verification register.
-Source: lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md (blob b11a68557bc5413bf1c885c00529a1d05b8e707e).
+Source: History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md (blob b11a68557bc5413bf1c885c00529a1d05b8e707e).
 Baseline: 2051 retrospective atlas. Core 2026–2030; Signal Lost 2031–2045; Dead Zone 2046 onward.
 
 ## Existing geographic assignments
@@ -33,7 +33,7 @@ Baseline: 2051 retrospective atlas. Core 2026–2030; Signal Lost 2031–2045; D
 
 ## Approved overseas and disputed geographic assignments (G02)
 
-These assignments supplement the former-territory descriptions above and take precedence over administering-country geography for the listed areas. They do not establish sovereignty or faction control. See `notes/H05-G02-OVERSEAS-TERRITORY-PROPOSAL.md` for the approved decision.
+These assignments supplement the former-territory descriptions above and take precedence over administering-country geography for the listed areas. They do not establish sovereignty or faction control. See `Development/Audits/H05-G02-OVERSEAS-TERRITORY-PROPOSAL.md` for the approved decision.
 
 | Region | Geographic assignments |
 |---|---|

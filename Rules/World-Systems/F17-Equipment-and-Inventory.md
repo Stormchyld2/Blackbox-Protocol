@@ -10,7 +10,7 @@ Reference carrying load STR×0.5 kg using effective STR; not hard maximum. **Uni
 Standard counts relevant items/uses; Advanced mass, compatibility and maintenance; Simulation component lots, reservations and logistics. Starting kit per F07/F08; no duplicate secondary kit or transition refill. Example owned device with depleted power remains owned but unavailable for use. Inventory sheet, item cards, maintenance and shared stores ledger. F18 price basis, F20 consumables, F21 repairs. Catalogue statistics and price research remain production work.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md, Outstanding work 7.1. That section is authoritative where it fills values this file left to calibration.
+User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.1. That section is authoritative where it fills values this file left to calibration.
 
 ## Combat statistics (approved 2026-11-30, playtest required)
 Per-entry combat numbers (harm profile, range-band modifiers, capacity, reload and rapid-fire tags, armor ratings and coverage) are owned by F12A; vehicle Hull values by F12B. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.

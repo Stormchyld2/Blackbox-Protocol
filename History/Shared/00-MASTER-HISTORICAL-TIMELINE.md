@@ -125,7 +125,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2008 | Elias Mercer purchases 135-acre cattle ranch and establishes Heritage Ranch — Established | Notable historical people — public biographical chronology |
 | 2008 | Heritage Ranch — 135-acre cattle ranch acquired for compound — Established | Historical locations — dated site development |
 | 2008 | Financial crisis shapes careers and household security; Heritage Ranch established (see authoritative Heritage chronology). | Everyday life and cultural history (Block 7) |
-| 2008 | DZ-SET-006 — The Heritage Settlement — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2008 | DZ-SET-006 — The Heritage Settlement — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2008 | Northreach acquires Herefordshire property | Northreach and Axiom historical chronology — GM/editorial |
 | 2009 | Okafor model retention schedule — Proposed | Notable historical people — public biographical chronology |
 | 2009 | Graham Keene joins Holdings board — Proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
@@ -174,7 +174,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2018 | Adrian Renshaw appointed Cindrix CEO — Officeholder adopted; appointment date proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2018–19 | Legitimacy Debate — Ongoing politics | Conflicts and incidents — chronological register |
 | 2018 | Isabelle Renée Caron joins Northreach board; Grace Whitaker joins CircuitPoint board | Northreach and Axiom historical chronology — GM/editorial |
-| 2019 | DZ-SET-033 — Wrenford — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2019 | DZ-SET-033 — Wrenford — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2020 | COVID-19 pandemic — Mixed performance of continuity systems | Global historical events and Core foundations (1962–2026) |
 | 2020 | Pandemic tests corporate continuity | Corporate and institutional history — public chronology (Block 6A) |
 | 2020 | Elena Ortiz joins Holdings board — Proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
@@ -227,118 +227,118 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2033–2035 | II. The Patchwork — Services survive in islands. Money weakens. Communities begin making their own arrangements. | Six overlapping phases (proposed labels and default trajectory) |
 | 2034 | **Working date:** Elias Mercer dies — Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap (proposed) — Islands of service; competing institutions emerge | Expanded chronology (source table) |
 | 2034–2037 | III. Competing Institutions — Utilities, councils, contractors, churches, cooperatives and private compounds compete to keep things running and to decide who gets what. | Six overlapping phases (proposed labels and default trajectory) |
-| 2035 | DZ-R11 — Nordic Shield — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2035 | DZ-R11 — Nordic Shield — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
 | 2035–2036 | Ring of affiliated properties; stewards and registries — ORG-01 crews and ORG-03 volunteers hold services together — Delivery-era commerce ends; Blackbox fragments surface publicly | Expanded chronology (source table) |
-| 2036 | DZ-R01 — Atlantic Compact — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2036 | DZ-R01 — Atlantic Compact — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
 | 2037 | First Steward Walkout (proposed) — Fenwick dual councils (proposed) — Legitimacy contests begin | Expanded chronology (source table) |
-| 2037 | DZ-R12 — Central European Belt — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2037 | DZ-SET-002 — Alder Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2037 | DZ-R12 — Central European Belt — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2037 | DZ-SET-002 — Alder Crossing — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2037–2039 | IV. Legitimacy Contests — The argument shifts from "who can fix it" to "who has the right to govern". | Six overlapping phases (proposed labels and default trajectory) |
 | 2038 | Rival accounts of agreements circulate — Fenwick ledger audit and merger; Aldane harbour board (proposed) — Councils diverge into democracies and patronage networks | Expanded chronology (source table) |
-| 2038 | DZ-R03 — Pacific Marches — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2038 | DZ-SET-037 — Fjord Relay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2039 | DZ-R09 — Southern Cone — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2039 | DZ-SET-070 — Han Relay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2038 | DZ-R03 — Pacific Marches — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2038 | DZ-SET-037 — Fjord Relay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2039 | DZ-R09 — Southern Cone — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2039 | DZ-SET-070 — Han Relay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2039–2042 | V. Routes and Reach — Roads, bridges, ports and passes become the arteries of power. Localised violence follows control of movement. | Six overlapping phases (proposed labels and default trajectory) |
 | 2039–2042 | County Road Conflicts (dates approved in 08A) — Hollis Gap trades power for food; Alder Crossing seed exchange — Routes and reach; guilds, escorts and raids | Expanded chronology (source table) |
-| 2040 | DZ-R10 — Western Atlantic Europe — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2040 | DZ-SET-060 — Steppe Relay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2041 | DZ-R05 — Isthmus Corridor — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2041 | DZ-SET-015 — Aurora Landing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2042 | DZ-R19 — Monsoon Heartland — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2043 | DZ-R04 — Boreal Reach — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2043 | DZ-R20 — Eastern Pacific Arc — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2040 | DZ-R10 — Western Atlantic Europe — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2040 | DZ-SET-060 — Steppe Relay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2041 | DZ-R05 — Isthmus Corridor — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2041 | DZ-SET-015 — Aurora Landing — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2042 | DZ-R19 — Monsoon Heartland — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2043 | DZ-R04 — Boreal Reach — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2043 | DZ-R20 — Eastern Pacific Arc — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
 | 2043–2045 | VI. Successor Authorities — New arrangements harden into the councils, cooperatives, guilds, enclaves and regimes that Dead Zone inherits. | Six overlapping phases (proposed labels and default trajectory) |
 | 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime — Example successor states settle — Successor authorities harden | Expanded chronology (source table) |
-| 2044 | DZ-R02 — Heartland Territories — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2044 | DZ-R17 — Levant and Gulf Corridor — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2045 | DZ-R06 — Antillean Waters — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2045 | DZ-R13 — Eastern Mediterranean Marches — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2044 | DZ-R02 — Heartland Territories — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2044 | DZ-R17 — Levant and Gulf Corridor — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2045 | DZ-R06 — Antillean Waters — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2045 | DZ-R13 — Eastern Mediterranean Marches — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
 | 2046 | Nathan (~61) and Rebecca (~57) rule most of the county — Dead Zone example states — **Dead Zone begins** | Expanded chronology (source table) |
-| 2046 | DZ-R07 — Equatorial Basin — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-R16 — Eastern and Southern African Reach — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-001 — Fenwick — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-003 — Port Aldane — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-008 — Prairie Junction — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-010 — Hollis Gap — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-019 — Canal Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-023 — Orinoco Landing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-030 — Pampa Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-036 — Polder Exchange — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-039 — Basalt Harbor — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-040 — Iron Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-045 — Dnieper Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-049 — Delta Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-052 — Mangrove Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-055 — Cape Breakwater — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-059 — Gulf Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-063 — Indus Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-064 — Deccan Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-068 — Jade Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-071 — Mekong Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-073 — Strait Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2046 | DZ-SET-076 — Southern Grain Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-R07 — Equatorial Basin — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-R16 — Eastern and Southern African Reach — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-001 — Fenwick — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-003 — Port Aldane — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-008 — Prairie Junction — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-010 — Hollis Gap — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-019 — Canal Haven — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-023 — Orinoco Landing — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-030 — Pampa Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-036 — Polder Exchange — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-039 — Basalt Harbor — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-040 — Iron Weir — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-045 — Dnieper Haven — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-049 — Delta Granary — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-052 — Mangrove Quay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-055 — Cape Breakwater — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-059 — Gulf Anchorage — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-063 — Indus Weir — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-064 — Deccan Granary — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-068 — Jade Weir — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-071 — Mekong Granary — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-073 — Strait Anchorage — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2046 | DZ-SET-076 — Southern Grain Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 | 2046 onward | Dead Zone: knowledge persists through apprenticeships, recipes, oral histories, schoolbooks and records; regional outcomes vary. | Everyday life and cultural history (Block 7) |
 | 2046 onward | Conditional Dead Zone scenario: Northreach and Axiom survive separately; restructuring details open | Northreach and Axiom historical chronology — GM/editorial |
-| 2047 | DZ-R14 — Saharan Rim — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-004 — Kestrel Bay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-007 — Red Fork — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-013 — Estuary Point — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-018 — Cayo Junction — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-020 — Cane Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-025 — Rio Claro Depot — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-027 — Piedra Alta — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-034 — Marais Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-041 — Vistula Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-043 — Reed Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-047 — Atlas Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-051 — Volta Granary — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-054 — Lake Reed — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-057 — Salt Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-061 — Orchard Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-066 — Delta Reed — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-069 — Cedar Harbor — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2047 | DZ-SET-077 — Kauri Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-R08 — Andean Spine — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-R15 — Western Equatorial Africa — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-005 — Saint-Laurent Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-014 — Tamarack Station — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-017 — Sierra Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-021 — Blue Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-026 — Magdalena Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-031 — Austral Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-035 — Ribeira Haven — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-044 — Stone Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-050 — Sahel Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-056 — Cedar Terrace — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-065 — Terai Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2048 | DZ-SET-075 — Red Earth Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-R18 — Inner Asian Steppe — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-011 — Rainward — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-016 — Copper Inlet — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-024 — Guiana Landing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-029 — Altiplano Forge — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-038 — Birch Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-053 — Rift Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-067 — Cinnamon Quay — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-072 — Teak Crossing — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2049 | DZ-SET-078 — Reef Anchorage — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2050 | DZ-SET-009 — Cedar Weir — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2050 | DZ-SET-022 — Windward Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2050 | DZ-SET-028 — Quebrada Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2050 | DZ-SET-042 — Alpine Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2050 | DZ-SET-046 — Apennine Wells — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2050 | DZ-SET-058 — Zagros Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2050 | DZ-SET-074 — Island Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2051 | DZ-R21 — Southern Ocean Reach — regional recognition — [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
-| 2051 | DZ-SET-012 — Juniper Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2051 | DZ-SET-032 — Willow Ferry — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2051 | DZ-SET-048 — Salt Gate — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
-| 2051 | DZ-SET-062 — Pamir Cistern — settlement founding or recognizable organizational formation — [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-R14 — Saharan Rim — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-004 — Kestrel Bay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-007 — Red Fork — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-013 — Estuary Point — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-018 — Cayo Junction — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-020 — Cane Quay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-025 — Rio Claro Depot — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-027 — Piedra Alta — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-034 — Marais Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-041 — Vistula Granary — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-043 — Reed Crossing — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-047 — Atlas Cistern — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-051 — Volta Granary — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-054 — Lake Reed — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-057 — Salt Cistern — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-061 — Orchard Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-066 — Delta Reed — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-069 — Cedar Harbor — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2047 | DZ-SET-077 — Kauri Haven — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-R08 — Andean Spine — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-R15 — Western Equatorial Africa — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-005 — Saint-Laurent Haven — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-014 — Tamarack Station — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-017 — Sierra Cistern — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-021 — Blue Anchorage — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-026 — Magdalena Crossing — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-031 — Austral Quay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-035 — Ribeira Haven — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-044 — Stone Quay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-050 — Sahel Wells — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-056 — Cedar Terrace — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-065 — Terai Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2048 | DZ-SET-075 — Red Earth Wells — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-R18 — Inner Asian Steppe — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-011 — Rainward — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-016 — Copper Inlet — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-024 — Guiana Landing — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-029 — Altiplano Forge — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-038 — Birch Weir — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-053 — Rift Cistern — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-067 — Cinnamon Quay — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-072 — Teak Crossing — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2049 | DZ-SET-078 — Reef Anchorage — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-009 — Cedar Weir — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-022 — Windward Cistern — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-028 — Quebrada Wells — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-042 — Alpine Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-046 — Apennine Wells — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-058 — Zagros Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2050 | DZ-SET-074 — Island Cistern — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-R21 — Southern Ocean Reach — regional recognition — [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-012 — Juniper Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-032 — Willow Ferry — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-048 — Salt Gate — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
+| 2051 | DZ-SET-062 — Pamir Cistern — settlement founding or recognizable organizational formation — [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) | Verified regional and settlement chronology |
 
 ## Northreach and Axiom historical chronology — GM/editorial
 
-Recovered from the approved Northreach section of [05E](05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md) on expanding-history and restored to main. Core chronology approved November 28, 2026; later-era split conditional, not compulsory.
+Recovered from the approved Northreach section of [05E](../Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md) on expanding-history and restored to main. Core chronology approved November 28, 2026; later-era split conditional, not compulsory.
 
 | Date | Development |
 |---|---|
@@ -360,7 +360,7 @@ Recovered from the approved Northreach section of [05E](05E-OTHER-CORPORATE-POWE
 
 ## Global historical events and Core foundations (1962–2026)
 
-Sources: [Global events](01-GLOBAL-EVENTS.md) and [In-depth public history](01A-GLOBAL-EVENTS-IN-DEPTH.md). The latter is an expanded draft; the [authoritative Core manuscript](../core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md) takes precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
+Sources: [Global events](01-GLOBAL-EVENTS.md) and [In-depth public history](01A-GLOBAL-EVENTS-IN-DEPTH.md). The latter is an expanded draft; the [authoritative Core manuscript](../Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md) takes precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
 
 | Year | Real event | Fictional divergence |
 |---|---|---|
@@ -558,7 +558,7 @@ Undated incidents and facilities remain in the gazetteer. Port Meridian requires
 
 ## Corporate and institutional history — public chronology (Block 6A)
 
-Sources: [Corporate history](05-CORPORATE-HISTORY.md), [Expanded history](05A-CORPORATE-HISTORY-IN-DEPTH.md), [Approved working corporate profiles](05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md). Later working canon takes precedence over earlier open questions. Proposed launch windows and draft details remain provisional. Fictional contractor participation does not imply causation of real conflicts.
+Sources: [Corporate history](../Core/05-CORPORATE-HISTORY.md), [Expanded history](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md), [Approved working corporate profiles](../Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md). Later working canon takes precedence over earlier open questions. Proposed launch windows and draft details remain provisional. Fictional contractor participation does not imply causation of real conflicts.
 
 | Year | Corporate event |
 |---|---|
@@ -606,7 +606,7 @@ Resolved in 9B: Veydran co-founder Dr. Martin Havelock is distinct from former c
 
 ## Corporate history — Halden family and Cindrix leadership (Block 6B)
 
-**GM reference section; not for wholesale player publication.** Sources: [Halden origins](05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md), [Family and governance dossier](05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md). Public facts may be adapted only according to the source firewall. The November 26 governance decision supersedes earlier provisional governance labels; biographical and appointment dates remain provisional where specified.
+**GM reference section; not for wholesale player publication.** Sources: [Halden origins](../GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md), [Family and governance dossier](../GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md). Public facts may be adapted only according to the source firewall. The November 26 governance decision supersedes earlier provisional governance labels; biographical and appointment dates remain provisional where specified.
 
 | Date | Milestone | Status |
 |---|---|---|
@@ -659,7 +659,7 @@ Classified research relationships and incidents remain in their GM sources and w
 
 ## Classified institutional chronology (Block 6C) — GM ONLY
 
-Sources: [Classified Cindrix dossier](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md), [Core GM Secret History](../core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md). Do not export this section to player-facing books or website. The Core GM manuscript governs conflicts; approved principal-contractor direction is already incorporated there. All individual operations and detailed relationship milestones in 05B remain proposed unless independently established.
+Sources: [Classified Cindrix dossier](../GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md), [Core GM Secret History](../GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md). Do not export this section to player-facing books or website. The Core GM manuscript governs conflicts; approved principal-contractor direction is already incorporated there. All individual operations and detailed relationship milestones in 05B remain proposed unless independently established.
 
 ### Established GM foundations
 
@@ -712,7 +712,7 @@ Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 201
 
 ## Corporate locations and facilities (Block 6D)
 
-Source: [Corporate locations and facilities](05G-CORPORATE-LOCATIONS-AND-FACILITIES.md), with 05E as authority for established headquarters. This is a **2026 snapshot**, not a dated facility-opening chronology. The source supplies no individual facility opening dates. Corporate founding dates remain in 6A.
+Source: [Corporate locations and facilities](../Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md), with 05E as authority for established headquarters. This is a **2026 snapshot**, not a dated facility-opening chronology. The source supplies no individual facility opening dates. Corporate founding dates remain in 6A.
 
 | Organization | Established 2026 headquarters city | Proposed facilities for setting development |
 |---|---|---|
@@ -748,7 +748,7 @@ Seven headquarters cities are working canon; Cindrix and Halden Institute headqu
 
 ## Corporate relationships and organizational integration (Block 6E)
 
-Sources: [Relationships](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), [Faction integration](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md), [Organization records](05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md), [Continuity audit](05J-CORPORATE-CONTINUITY-AUDIT.md). This is a 2026 relationship snapshot and conditional era reference, not a register of historical transactions.
+Sources: [Relationships](../Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), [Faction integration](../Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md), [Organization records](../Core/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md), [Continuity audit](../Reference/05J-CORPORATE-CONTINUITY-AUDIT.md). This is a 2026 relationship snapshot and conditional era reference, not a register of historical transactions.
 
 Cindrix supplies distribution and infrastructure, Veydran specialized science and medicine, and Vantrell financing and insurance. Their interdependence does not establish common ownership or command. The five specialist retailers retain independent identities. Illustrative disputes in 05F are scenario options, not dated events.
 
@@ -779,7 +779,7 @@ The source audit closes the corporate narrative milestone for its current phase,
 
 ## Everyday life and cultural history (Block 7)
 
-Sources: [Everyday life and culture](06-EVERYDAY-LIFE-AND-CULTURE.md), [Expanded social history](06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md). The latter is a player-safe expanded draft; new social details and vignettes remain proposed. Broad real-world trends are background, not new fictional divergence events.
+Sources: [Everyday life and culture](../Core/06-EVERYDAY-LIFE-AND-CULTURE.md), [Expanded social history](../Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md). The latter is a player-safe expanded draft; new social details and vignettes remain proposed. Broad real-world trends are background, not new fictional divergence events.
 
 | Period | Social and technological development |
 |---|---|
@@ -820,7 +820,7 @@ These are descriptive tendencies, not mechanical modifiers or universal characte
 
 ## Signal Lost expanded history (Block 8)
 
-Sources: [Era history](07-SIGNAL-LOST-HISTORY.md), [Expanded public history](07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md). Approved era boundaries: 2031–2045, Dead Zone begins 2046. Uneven persistent failures and attempted recovery are established patterns; no single global catalyst or inevitable Core collapse. Phase labels, detailed incidents and regional examples remain provisional. Core publication firewall applies.
+Sources: [Era history](../Signal-Lost/07-SIGNAL-LOST-HISTORY.md), [Expanded public history](../Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md). Approved era boundaries: 2031–2045, Dead Zone begins 2046. Uneven persistent failures and attempted recovery are established patterns; no single global catalyst or inevitable Core collapse. Phase labels, detailed incidents and regional examples remain provisional. Core publication firewall applies.
 
 ### Six overlapping phases (proposed labels and default trajectory)
 
@@ -874,110 +874,110 @@ Apprenticeship, mutual aid, education, faith and intergenerational knowledge are
 
 | Year | Event | Source |
 |---|---|---|
-| 2008 | DZ-SET-006 — The Heritage Settlement — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2019 | DZ-SET-033 — Wrenford — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2035 | DZ-R11 — Nordic Shield — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2036 | DZ-R01 — Atlantic Compact — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2037 | DZ-R12 — Central European Belt — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2037 | DZ-SET-002 — Alder Crossing — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2038 | DZ-R03 — Pacific Marches — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2038 | DZ-SET-037 — Fjord Relay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2039 | DZ-R09 — Southern Cone — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2039 | DZ-SET-070 — Han Relay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2040 | DZ-R10 — Western Atlantic Europe — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2040 | DZ-SET-060 — Steppe Relay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2041 | DZ-R05 — Isthmus Corridor — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2041 | DZ-SET-015 — Aurora Landing — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2042 | DZ-R19 — Monsoon Heartland — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2043 | DZ-R04 — Boreal Reach — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2043 | DZ-R20 — Eastern Pacific Arc — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2044 | DZ-R02 — Heartland Territories — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2044 | DZ-R17 — Levant and Gulf Corridor — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2045 | DZ-R06 — Antillean Waters — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2045 | DZ-R13 — Eastern Mediterranean Marches — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2046 | DZ-R07 — Equatorial Basin — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2046 | DZ-R16 — Eastern and Southern African Reach — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2046 | DZ-SET-001 — Fenwick — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-003 — Port Aldane — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-008 — Prairie Junction — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-010 — Hollis Gap — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-019 — Canal Haven — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-023 — Orinoco Landing — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-030 — Pampa Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-036 — Polder Exchange — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-039 — Basalt Harbor — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-040 — Iron Weir — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-045 — Dnieper Haven — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-049 — Delta Granary — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-052 — Mangrove Quay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-055 — Cape Breakwater — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-059 — Gulf Anchorage — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-063 — Indus Weir — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-064 — Deccan Granary — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-068 — Jade Weir — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-071 — Mekong Granary — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-073 — Strait Anchorage — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2046 | DZ-SET-076 — Southern Grain Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-R14 — Saharan Rim — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2047 | DZ-SET-004 — Kestrel Bay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-007 — Red Fork — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-013 — Estuary Point — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-018 — Cayo Junction — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-020 — Cane Quay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-025 — Rio Claro Depot — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-027 — Piedra Alta — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-034 — Marais Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-041 — Vistula Granary — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-043 — Reed Crossing — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-047 — Atlas Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-051 — Volta Granary — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-054 — Lake Reed — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-057 — Salt Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-061 — Orchard Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-066 — Delta Reed — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-069 — Cedar Harbor — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2047 | DZ-SET-077 — Kauri Haven — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-R08 — Andean Spine — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2048 | DZ-R15 — Western Equatorial Africa — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2048 | DZ-SET-005 — Saint-Laurent Haven — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-014 — Tamarack Station — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-017 — Sierra Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-021 — Blue Anchorage — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-026 — Magdalena Crossing — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-031 — Austral Quay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-035 — Ribeira Haven — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-044 — Stone Quay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-050 — Sahel Wells — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-056 — Cedar Terrace — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-065 — Terai Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2048 | DZ-SET-075 — Red Earth Wells — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-R18 — Inner Asian Steppe — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2049 | DZ-SET-011 — Rainward — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-016 — Copper Inlet — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-024 — Guiana Landing — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-029 — Altiplano Forge — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-038 — Birch Weir — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-053 — Rift Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-067 — Cinnamon Quay — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-072 — Teak Crossing — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2049 | DZ-SET-078 — Reef Anchorage — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2050 | DZ-SET-009 — Cedar Weir — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2050 | DZ-SET-022 — Windward Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2050 | DZ-SET-028 — Quebrada Wells — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2050 | DZ-SET-042 — Alpine Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2050 | DZ-SET-046 — Apennine Wells — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2050 | DZ-SET-058 — Zagros Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2050 | DZ-SET-074 — Island Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2051 | DZ-R21 — Southern Ocean Reach — regional recognition | [Source](08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
-| 2051 | DZ-SET-012 — Juniper Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2051 | DZ-SET-032 — Willow Ferry — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2051 | DZ-SET-048 — Salt Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
-| 2051 | DZ-SET-062 — Pamir Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2008 | DZ-SET-006 — The Heritage Settlement — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2019 | DZ-SET-033 — Wrenford — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2035 | DZ-R11 — Nordic Shield — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2036 | DZ-R01 — Atlantic Compact — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2037 | DZ-R12 — Central European Belt — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2037 | DZ-SET-002 — Alder Crossing — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2038 | DZ-R03 — Pacific Marches — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2038 | DZ-SET-037 — Fjord Relay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2039 | DZ-R09 — Southern Cone — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2039 | DZ-SET-070 — Han Relay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2040 | DZ-R10 — Western Atlantic Europe — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2040 | DZ-SET-060 — Steppe Relay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2041 | DZ-R05 — Isthmus Corridor — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2041 | DZ-SET-015 — Aurora Landing — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2042 | DZ-R19 — Monsoon Heartland — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2043 | DZ-R04 — Boreal Reach — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2043 | DZ-R20 — Eastern Pacific Arc — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2044 | DZ-R02 — Heartland Territories — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2044 | DZ-R17 — Levant and Gulf Corridor — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2045 | DZ-R06 — Antillean Waters — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2045 | DZ-R13 — Eastern Mediterranean Marches — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2046 | DZ-R07 — Equatorial Basin — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2046 | DZ-R16 — Eastern and Southern African Reach — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2046 | DZ-SET-001 — Fenwick — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-003 — Port Aldane — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-008 — Prairie Junction — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-010 — Hollis Gap — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-019 — Canal Haven — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-023 — Orinoco Landing — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-030 — Pampa Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-036 — Polder Exchange — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-039 — Basalt Harbor — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-040 — Iron Weir — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-045 — Dnieper Haven — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-049 — Delta Granary — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-052 — Mangrove Quay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-055 — Cape Breakwater — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-059 — Gulf Anchorage — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-063 — Indus Weir — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-064 — Deccan Granary — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-068 — Jade Weir — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-071 — Mekong Granary — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-073 — Strait Anchorage — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2046 | DZ-SET-076 — Southern Grain Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-R14 — Saharan Rim — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2047 | DZ-SET-004 — Kestrel Bay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-007 — Red Fork — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-013 — Estuary Point — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-018 — Cayo Junction — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-020 — Cane Quay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-025 — Rio Claro Depot — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-027 — Piedra Alta — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-034 — Marais Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-041 — Vistula Granary — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-043 — Reed Crossing — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-047 — Atlas Cistern — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-051 — Volta Granary — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-054 — Lake Reed — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-057 — Salt Cistern — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-061 — Orchard Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-066 — Delta Reed — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-069 — Cedar Harbor — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2047 | DZ-SET-077 — Kauri Haven — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-R08 — Andean Spine — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2048 | DZ-R15 — Western Equatorial Africa — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2048 | DZ-SET-005 — Saint-Laurent Haven — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-014 — Tamarack Station — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-017 — Sierra Cistern — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-021 — Blue Anchorage — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-026 — Magdalena Crossing — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-031 — Austral Quay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-035 — Ribeira Haven — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-044 — Stone Quay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-050 — Sahel Wells — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-056 — Cedar Terrace — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-065 — Terai Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2048 | DZ-SET-075 — Red Earth Wells — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-R18 — Inner Asian Steppe — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2049 | DZ-SET-011 — Rainward — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-016 — Copper Inlet — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-024 — Guiana Landing — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-029 — Altiplano Forge — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-038 — Birch Weir — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-053 — Rift Cistern — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-067 — Cinnamon Quay — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-072 — Teak Crossing — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2049 | DZ-SET-078 — Reef Anchorage — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-009 — Cedar Weir — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-022 — Windward Cistern — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-028 — Quebrada Wells — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-042 — Alpine Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-046 — Apennine Wells — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-058 — Zagros Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2050 | DZ-SET-074 — Island Cistern — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-R21 — Southern Ocean Reach — regional recognition | [Source](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) |
+| 2051 | DZ-SET-012 — Juniper Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-SET-032 — Willow Ferry — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-SET-048 — Salt Gate — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
+| 2051 | DZ-SET-062 — Pamir Cistern — settlement founding or recognizable organizational formation | [Source](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
 
 
 ## Approved faction founding chronology (G04)
 
-Formal founding is distinct from regional recognition, settlement formation and the opening of an administrative office. The 2051 leadership snapshot does not establish earlier accession dates. Source: [approved regional formation histories](08A-DEAD-ZONE-REGIONAL-FORMATION.md).
+Formal founding is distinct from regional recognition, settlement formation and the opening of an administrative office. The 2051 leadership snapshot does not establish earlier accession dates. Source: [approved regional formation histories](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md).
 
 | Year | Authority | Region |
 |---|---|---|
@@ -1009,7 +1009,7 @@ Formal founding is distinct from regional recognition, settlement formation and 
 
 ### 08-DEAD-ZONE-HISTORY.md
 
-[Detailed source](08-DEAD-ZONE-HISTORY.md)
+[Detailed source](../Dead-Zone/08-DEAD-ZONE-HISTORY.md)
 
 # Dead Zone historical development, 2046 onward
 **Status:** Baseline historical expansion. Dead Zone starts in 2046; exact global conditions and regional state must be reconciled with the era source documents. Outcomes vary by campaign.
@@ -1021,7 +1021,7 @@ Formal founding is distinct from regional recognition, settlement formation and 
 
 ### 07-SIGNAL-LOST-HISTORY.md
 
-[Detailed source](07-SIGNAL-LOST-HISTORY.md)
+[Detailed source](../Signal-Lost/07-SIGNAL-LOST-HISTORY.md)
 
 # Signal Lost historical development, 2031–2045
 ## 2031–2033: strain becomes persistent
@@ -1046,33 +1046,33 @@ Repository inventory checked 2026-12-02. All 27 history-expansion source files a
 - [03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - [04-HISTORICAL-LOCATIONS.md](04-HISTORICAL-LOCATIONS.md)
 - [04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
-- [05-CORPORATE-HISTORY.md](05-CORPORATE-HISTORY.md)
-- [05A-CORPORATE-HISTORY-IN-DEPTH.md](05A-CORPORATE-HISTORY-IN-DEPTH.md)
-- [05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
-- [05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
-- [05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
-- [05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md](05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md)
-- [05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md)
-- [05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
-- [05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
-- [05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md](05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md)
-- [05J-CORPORATE-CONTINUITY-AUDIT.md](05J-CORPORATE-CONTINUITY-AUDIT.md)
-- [06-EVERYDAY-LIFE-AND-CULTURE.md](06-EVERYDAY-LIFE-AND-CULTURE.md)
-- [06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
-- [07-SIGNAL-LOST-HISTORY.md](07-SIGNAL-LOST-HISTORY.md)
-- [07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
-- [08-DEAD-ZONE-HISTORY.md](08-DEAD-ZONE-HISTORY.md)
-- [08A-DEAD-ZONE-REGIONAL-FORMATION.md](08A-DEAD-ZONE-REGIONAL-FORMATION.md)
-- [08B-DEAD-ZONE-SETTLEMENT-FORMATION.md](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md)
-- [09-HISTORY-INTEGRATION-REGISTER.md](09-HISTORY-INTEGRATION-REGISTER.md)
+- [05-CORPORATE-HISTORY.md](../Core/05-CORPORATE-HISTORY.md)
+- [05A-CORPORATE-HISTORY-IN-DEPTH.md](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
+- [05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
+- [05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
+- [05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
+- [05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md](../Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md)
+- [05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md](../Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md)
+- [05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
+- [05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
+- [05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md](../Core/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md)
+- [05J-CORPORATE-CONTINUITY-AUDIT.md](../Reference/05J-CORPORATE-CONTINUITY-AUDIT.md)
+- [06-EVERYDAY-LIFE-AND-CULTURE.md](../Core/06-EVERYDAY-LIFE-AND-CULTURE.md)
+- [06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
+- [07-SIGNAL-LOST-HISTORY.md](../Signal-Lost/07-SIGNAL-LOST-HISTORY.md)
+- [07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
+- [08-DEAD-ZONE-HISTORY.md](../Dead-Zone/08-DEAD-ZONE-HISTORY.md)
+- [08A-DEAD-ZONE-REGIONAL-FORMATION.md](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md)
+- [08B-DEAD-ZONE-SETTLEMENT-FORMATION.md](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md)
+- [09-HISTORY-INTEGRATION-REGISTER.md](../Reference/09-HISTORY-INTEGRATION-REGISTER.md)
 
-The [integration register](09-HISTORY-INTEGRATION-REGISTER.md) establishes source precedence and publication boundaries. Authoritative companion records requiring comparison in 9B–9E: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, region and settlement register, and Core canon decisions. The register's earlier provisional governance wording is superseded where the later 05D/05J decision explicitly adopts working canon. The duplicate Part VIII heading in Core public history remains an editorial issue to verify before changing cross-references.
+The [integration register](../Reference/09-HISTORY-INTEGRATION-REGISTER.md) establishes source precedence and publication boundaries. Authoritative companion records requiring comparison in 9B–9E: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, region and settlement register, and Core canon decisions. The register's earlier provisional governance wording is superseded where the later 05D/05J decision explicitly adopts working canon. The duplicate Part VIII heading in Core public history remains an editorial issue to verify before changing cross-references.
 
 Verified master counts: 36 global summary entries; 21 regional recognition rows; 78 settlement formation rows. No dates changed. The 2051 atlas is retrospective for earlier campaigns.
 
 ## Source coverage audit (Block 9A)
 
-All 27 companion files in this directory are now referenced, including the [history integration and editorial register](09-HISTORY-INTEGRATION-REGISTER.md). Repository readback confirms the 36-row global chronology, all eight integration blocks and 99 unique formation identifiers (21 regions and 78 settlements). Coverage means indexed, not exhaustive transcription or canon approval.
+All 27 companion files in this directory are now referenced, including the [history integration and editorial register](../Reference/09-HISTORY-INTEGRATION-REGISTER.md). Repository readback confirms the 36-row global chronology, all eight integration blocks and 99 unique formation identifiers (21 regions and 78 settlements). Coverage means indexed, not exhaustive transcription or canon approval.
 
 Source authority: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, regions and settlements register, and Core canon decisions take precedence within their respective scopes. Later explicit approved decisions supersede older proposal wording. The editorial register contains superseded governance and principal-contractor caveats; the current 05D/05J decision and GM manuscript control. The duplicated Part VIII heading in the Core public manuscript requires cross-reference review before renumbering.
 
@@ -1090,7 +1090,7 @@ Northreach/Axiom: approved dossier recovered from expanding-history 05E, restore
 
 ## Regional and settlement audit (Block 9D)
 
-Direct source comparison confirms all 21 regional and 78 settlement identifiers, names and dates match the master table. Corrected obsolete allocation in notes/DEAD-ZONE-WORLD-EXPANSION.md (previous allocations summed to 82). Later approved 08A chronology establishes Heritage conflict and compact dates, not every incident detail. Regional recognition can postdate local settlement founding. Cape Breakwater's governing affiliation is reconciled in H03: local municipal council affiliated with Cape Port Authority, commercial relations with Great Lakes Mutual Council. The 2046 era start and 2051 retrospective atlas remain distinct. H04 fixes the canonical interval at fifteen years from Signal Lost onset in 2031, not from its end. Atlas workbook and detailed boundaries not independently verified in this pass.
+Direct source comparison confirms all 21 regional and 78 settlement identifiers, names and dates match the master table. Corrected obsolete allocation in World/Setting/DEAD-ZONE-WORLD-EXPANSION.md (previous allocations summed to 82). Later approved 08A chronology establishes Heritage conflict and compact dates, not every incident detail. Regional recognition can postdate local settlement founding. Cape Breakwater's governing affiliation is reconciled in H03: local municipal council affiliated with Cape Port Authority, commercial relations with Great Lakes Mutual Council. The 2046 era start and 2051 retrospective atlas remain distinct. H04 fixes the canonical interval at fifteen years from Signal Lost onset in 2031, not from its end. Atlas workbook and detailed boundaries not independently verified in this pass.
 
 ## Final verification and exceptions (Block 9E)
 

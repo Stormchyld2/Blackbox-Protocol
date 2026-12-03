@@ -16,4 +16,4 @@ test('F33-06 acceptance changes revision only after resolution',()=>{const s=ser
 test('F33-07 rejection leaves authoritative revision unchanged',()=>{const s=server(),t=join(s,'p1','char1');submit(s,t,'c1',2,'move');resolve(s,'c1','rejected');assert.equal(s.revision,2);});
 test('F33-08 duplicate command ID is rejected',()=>{const s=server(),t=join(s,'p1','char1');submit(s,t,'c1',2,'move');assert.throws(()=>submit(s,t,'c1',2,'move'));});
 test('F33-09 disconnected snapshot visibly stale and cannot commit',()=>{const s=server(),t=join(s,'p1','char1');const cached=offline(snapshot(s,t));assert.equal(cached.stale,true);assert.equal(cached.authoritativeCommitAllowed,false);});
-test('F33-10 private player notes are not included in evidence projection',()=>{const s=server(),t=join(s,'p1','char1');s.notes.set('p1',['personal note']);assert.equal(Object.hasOwn(snapshot(s,t),'notes'),false);});
+test('F33-10 private player notes are not included in evidence projection',()=>{const s=server(),t=join(s,'p1','char1');s.notes.set('p1',['personal note']);assert.equal(Object.hasOwn(snapshot(s,t),'Development'),false);});

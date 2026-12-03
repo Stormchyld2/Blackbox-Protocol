@@ -1,6 +1,6 @@
 # Blackbox Protocol — 550-record substantive competency review register (2026-11-26)
 
-Source: canonical `notes/SKILL-NOTES.md`, blob `84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df`. **This is a full-population record-level editorial triage, not a completed independent human adjudication of every discipline.** No rules, names or IDs are silently changed.
+Source: canonical `Mechanics/Characters/SKILL-NOTES.md`, blob `84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df`. **This is a full-population record-level editorial triage, not a completed independent human adjudication of every discipline.** No rules, names or IDs are silently changed.
 
 ## Method and limits
 Read all 550 full records and compare each record's name, scope, governing skill, complexity, supporting prerequisites, resources, assessment focus and revised I–V evidence against the intended discipline. Screen semantic boundary cases, cognitively oriented activities mapped to physical attributes, expansion management specialties without prerequisite gates, and management/planning assessments expressed solely as safety simulations. Each record below has an explicit disposition; **PROVISIONAL means no rule-based red flag was identified, not an approved semantic certification**. REVIEW requires discipline-specific adjudication and potential correction. No empirical task success data, occupational credential authority or playtesting is supplied.

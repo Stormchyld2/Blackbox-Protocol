@@ -1,6 +1,6 @@
 # Zero Day — Dead Air
 
-**Status: Proposed, playtest required.** GM manuscript, not player-facing. Fictional contemporary adventure in Calder County, March 2026. Based on the approved `notes/ZERO-DAY-BRIEF.md`, GM-13 handout kit and F26 teaching sequence. The brief's session length and group-size guidance are retained, not newly calibrated. No new mechanics, mandatory occupations, collapse, or supernatural truth.
+**Status: Proposed, playtest required.** GM manuscript, not player-facing. Fictional contemporary adventure in Calder County, March 2026. Based on the approved `Development/ZERO-DAY-BRIEF.md`, GM-13 handout kit and F26 teaching sequence. The brief's session length and group-size guidance are retained, not newly calibrated. No new mechanics, mandatory occupations, collapse, or supernatural truth.
 
 ## GM preparation
 

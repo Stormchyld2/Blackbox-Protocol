@@ -38,7 +38,7 @@ User authorizes recommended options and supporting principles consistent with es
 - F37: all twenty approved guardrails; authoritative mechanics, dependencies, research, versioning, no duplication or silent changes.
 Exact procedures, numerical balance, research, software implementation and publication manuscripts remain unfinished. No new specialized publications authorized.
 
-See [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md) for decisions, proposals, research and outstanding work.
+See [Design Notes and Decision Register](../../Development/DESIGN-NOTES.md) for decisions, proposals, research and outstanding work.
 
 ## Foundation review and standalone dice roller
 - User accepts consolidated sections I, III, V and VI; section IV accepted in direction, with publication content subject to user reading and feedback. Section II working defaults are established; audit items remain under delegated development.
@@ -51,12 +51,12 @@ See [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md) for decisi
 | Area | Current authority and state |
 |---|---|
 | Identity and eras | [F01](F01-GAME-IDENTITY.md), [F02](F02-SETTING-STRUCTURE.md): approved philosophy, optional forward-only BP → SL → DZ continuity; numeric transition thresholds still proposals |
-| Creation, occupation, skills | [F07–F10](../rules/characters/): working creation/occupation/competency/advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
-| Dice and action | [F11–F12](../rules/core-rules/): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice in active Blackbox rules |
-| Injury and psychology | [F13–F14](../rules/core-rules/): injury, recovery, environmental harm, illness and stress procedures; preserve player agency |
-| World systems | [F15–F26](../rules/world-systems/): working subject references; calibration, examples and integration are not uniformly complete |
-| Publication | [F29](../rules/publishing-and-tools/F29-Publication-Structure.md): twelve initial publication scopes locked; outlines and draft chapters do not equal finished books |
-| Digital and governance | [F27–F37](../rules/publishing-and-tools/): design/reference specifications and audits; no blanket claim of implemented software or full certification |
-| Verification | [Current roadmap](../roadmaps/POST-BRANCH-CLEANUP-OUTSTANDING-WORK-2026-11-27.md): targeted mathematical tests and earlier simulations exist; full CI, integration checks and human tabletop playtesting are not certified |
+| Creation, occupation, skills | [F07–F10](../Characters/): working creation/occupation/competency/advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
+| Dice and action | [F11–F12](../Combat-and-Health/): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice in active Blackbox rules |
+| Injury and psychology | [F13–F14](../Combat-and-Health/): injury, recovery, environmental harm, illness and stress procedures; preserve player agency |
+| World systems | [F15–F26](../World-Systems/): working subject references; calibration, examples and integration are not uniformly complete |
+| Publication | [F29](../../Publications/F29-Publication-Structure.md): twelve initial publication scopes locked; outlines and draft chapters do not equal finished books |
+| Digital and governance | [F27–F37](../Optional-and-Configuration/): design/reference specifications and audits; no blanket claim of implemented software or full certification |
+| Verification | [Current roadmap](../../Development/Roadmaps/POST-BRANCH-CLEANUP-OUTSTANDING-WORK-2026-11-27.md): targeted mathematical tests and earlier simulations exist; full CI, integration checks and human tabletop playtesting are not certified |
 
 **Interpretation:** Earlier statements below such as “numerical mechanics pending,” “fourteen occupations,” “CDR gate pending,” or “exact procedures unfinished” describe their historical drafting moment, not blanket current status. The relevant current F-rule and its latest approved addenda take precedence. Do not reinterpret the F01/F02 approvals as new numerical rules. The handbook is the next major editorial deliverable; full human playtesting follows a usable manuscript.

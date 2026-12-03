@@ -1,5 +1,5 @@
 # GM-07 — Social Interaction and Reputation GM Tables
-**Sources:** `docs/rules/world-systems/F16-Social-Interaction-and-Reputation.md`; `notes/DESIGN-NOTES.md` F16, R01–R03; F18, F23–F24. **Status:** Canonical-source-derived aid; faction standing −10 to +10 added 2026-11-29; no numeric attitude bonuses by default.
+**Sources:** `Rules/World-Systems/F16-Social-Interaction-and-Reputation.md`; `Development/DESIGN-NOTES.md` F16, R01–R03; F18, F23–F24. **Status:** Canonical-source-derived aid; faction standing −10 to +10 added 2026-11-29; no numeric attitude bonuses by default.
 
 ## Adjudicate social scenes
 | GM question | Rule-facing answer |

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "status": "proposed content; no new mechanics or prices",
   "source_refs": {
-    "competencies": "notes/SKILL-NOTES.md",
+    "competencies": "Mechanics/Characters/SKILL-NOTES.md",
     "competency_blob": "ae0330117c089369f6b0dc60b603da24bf483277",
-    "equipment": "notes/EQUIPMENT-CATALOGUE.md",
-    "tools": "notes/MARKET-TOOLS-PRODUCTS.json"
+    "equipment": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
+    "tools": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json"
   },
   "units": {
     "oz": "mass ounce; 16 oz = 1 lb",

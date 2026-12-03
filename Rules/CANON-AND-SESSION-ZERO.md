@@ -4,7 +4,7 @@
 
 Status: **Approved.** The original thirteen semicolon-separated clauses are preserved in meaning; the combined fourth clause is separated into three distinct principles. This resolves the historical fifteen-versus-thirteen discrepancy without adding new setting commitments.
 
-Source: DESIGN-NOTES.md, F02.02 (also docs/foundation/F02-SETTING-STRUCTURE.md). The original combined wording was: “no mandatory ideology, political outcome or global conspiracy.”
+Source: DESIGN-NOTES.md, F02.02 (also Rules/Foundation/F02-SETTING-STRUCTURE.md). The original combined wording was: “no mandatory ideology, political outcome or global conspiracy.”
 
 1. Flexible starting year.
 2. Real history as context.

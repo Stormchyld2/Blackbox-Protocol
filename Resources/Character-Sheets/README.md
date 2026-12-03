@@ -1,6 +1,6 @@
 # Character sheet and table trackers
 
-Status: **Regenerated, CI-validated and committed 2026-12-03** (Printable Sheet Validation #6, run 47188404930; output commit `afc5d37611ece5849a02ba99b2beb8077c8a87d9`). These are functional layout sources, not final publication artwork. Physical print testing, human gameplay review and final layout approval remain separate gates. Follow [Publication and Artwork Standards](../Approved-Book-Sizes.md).
+Status: **Regenerated, CI-validated and committed 2026-12-03** (Printable Sheet Validation #6, run 47188404930; output commit `afc5d37611ece5849a02ba99b2beb8077c8a87d9`). These are functional layout sources, not final publication artwork. Physical print testing, human gameplay review and final layout approval remain separate gates. Follow [Publication and Artwork Standards](../Publication-Standards/Approved-Book-Sizes.md).
 
 Files:
 - `character-sheet.html`: three-page character record (US Letter).

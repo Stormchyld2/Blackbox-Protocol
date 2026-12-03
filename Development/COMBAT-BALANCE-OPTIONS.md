@@ -1,10 +1,10 @@
-> **Historical balance study — superseded, not canonical.** This document evaluates an earlier combat model and records provisional decisions subsequently superseded by current `docs/rules/core-rules/F12-Combat.md` and `docs/rules/core-rules/F13-Damage-Injuries-and-Recovery.md`. Do not use its half-DEX evasion or critical-only instability as live rules. Refer to current F12/F13 and the D20 harm model.
+> **Historical balance study — superseded, not canonical.** This document evaluates an earlier combat model and records provisional decisions subsequently superseded by current `Rules/Combat-and-Health/F12-Combat.md` and `Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md`. Do not use its half-DEX evasion or critical-only instability as live rules. Refer to current F12/F13 and the D20 harm model.
 
 # Combat balance: candidate fixes (draft for decision)
 
 **Status:** decided 2026-11-25. Jason approved **option 1 + 3b** (half-DEX evasion; only a critical depleting hit leaves a character unstable), recorded in DESIGN-NOTES 4.1, 4.3 and the decision log, and mirrored in F12, F13 and the SRD draft. Options 2 and 3a were not adopted. The rule is provisional pending real playtests. Every number below comes from Monte Carlo simulation (`tools/playtest_sim/sim_balance.py`, fixed seed, 20,000 runs per cell; full tables in `tools/playtest_sim/out_sim_balance.md`) and is **provisional** until checked at a real table.
 
-Addresses findings #1, #2 and #3 of [PLAYTEST-SIMULATION-1.md](PLAYTEST-SIMULATION-1.md):
+Addresses findings #1, #2 and #3 of [PLAYTEST-SIMULATION-1.md](Playtesting/PLAYTEST-SIMULATION-1.md):
 
 1. Defense outclasses attack: DEX evasion uses the full attribute (45–65) while attack skills sit at about half an attribute (22–35), so pregen fights drag (median 8–10 rounds to a knockdown).
 2. Injury severity uses absolute HP loss and ignores the target: a landed punch (D4) is severe 42–43% of the time.

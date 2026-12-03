@@ -3,14 +3,14 @@ let checks=0;
 const eq=(a,b,m)=>{if(a!==b)throw Error('failure '+(m||'')+' got '+a+' want '+b);checks++};
 const ok=(c,m)=>{if(!c)throw Error('failure '+m);checks++};
 const rd=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const F09B=rd('docs/rules/characters/F09B-General-Skill-Examples.md');
-const F19B=rd('docs/rules/world-systems/F19B-Travel-Speed-and-Exertion-Calibration.md');
-const F18A=rd('docs/rules/world-systems/F18A-Lifestyle-and-Income-Calibration.md');
-const F28B=rd('docs/rules/publishing-and-tools/F28B-Tone-and-Lethality-Dials.md');
-const GM14=rd('docs/gm-support/GM-14-FIRST-SESSION-CHECKLIST.md');
-const GM15=rd('docs/gm-support/GM-15-RESOLUTION-DESK-REFERENCE-AND-EXAMPLE-OF-PLAY.md');
-const DEC=rd('notes/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md');
-const DN=rd('notes/DESIGN-NOTES.md');
+const F09B=rd('Rules/Characters/F09B-General-Skill-Examples.md');
+const F19B=rd('Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md');
+const F18A=rd('Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md');
+const F28B=rd('Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md');
+const GM14=rd('Resources/GM-Support/GM-14-FIRST-SESSION-CHECKLIST.md');
+const GM15=rd('Resources/GM-Support/GM-15-RESOLUTION-DESK-REFERENCE-AND-EXAMPLE-OF-PLAY.md');
+const DEC=rd('Development/Audits/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md');
+const DN=rd('Development/DESIGN-NOTES.md');
 for(const [n,t] of Object.entries({F09B,F19B,F18A,F28B,GM15})){ok(/Proposed/.test(t),n+' marked Proposed');ok(/judgment-call register/i.test(t),n+' has a register');}
 for(const [n,t] of Object.entries({F19B,F18A,F28B}))ok(/\(P\)/.test(t),n+' marks judgment calls');
 // R06 categories

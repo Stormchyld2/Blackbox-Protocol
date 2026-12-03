@@ -386,7 +386,7 @@ Shipping and aviation deterioration isolated Pacific communities. Local agricult
 
 ## Approved overseas and disputed geographic assignments (G02)
 
-These assignments supplement the former-territory descriptions above and take precedence over administering-country geography for the listed areas. They do not establish sovereignty or faction control. See `notes/H05-G02-OVERSEAS-TERRITORY-PROPOSAL.md` for the approved decision.
+These assignments supplement the former-territory descriptions above and take precedence over administering-country geography for the listed areas. They do not establish sovereignty or faction control. See `Development/Audits/H05-G02-OVERSEAS-TERRITORY-PROPOSAL.md` for the approved decision.
 
 | Region | Geographic assignments |
 |---|---|
@@ -407,7 +407,7 @@ Disputed labels: R14 Western Sahara; R07 Essequibo; R13 Crimea and Kosovo; R17 P
 
 ## Continuity and further development
 
-Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; formal founding years are approved under G04; administrative arrangements are recorded under G03. The 2051 administrative arrangements, named leadership and succession, and jurisdiction types are approved under G03–G06 and integrated above. Exact founding days, office opening dates, identity collision checks, rival factions, detailed political histories and precise political boundaries remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
+Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (Development/Audits/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; formal founding years are approved under G04; administrative arrangements are recorded under G03. The 2051 administrative arrangements, named leadership and succession, and jurisdiction types are approved under G03–G06 and integrated above. Exact founding days, office opening dates, identity collision checks, rival factions, detailed political histories and precise political boundaries remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
 
 ## Regional reorganization chronology
 

@@ -8,7 +8,7 @@
 - The owner reports a successful **small solo human playtest**. This is preliminary evidence, not independent multi-player acceptance.
 - The Core Rulebook manuscript is being written in a **separate workstream**. Do not edit its manuscript files or replace the other eleven publication outlines under this roadmap without explicit authorization.
 - The existing **GM Handbook** is one of the locked twelve books, not a thirteenth title. Shared mechanics remain authoritative in Core; GM Handbook provides adjudication, procedures, preparation tools and examples, without inventing alternate dice/combat/advancement systems.
-- Follow `AGENTS.md`, `notes/DESIGN-NOTES.md`, F29 ownership, the foundation guardrails and the approved editorial style rule. Never silently change approved numeric mechanics.
+- Follow `AGENTS.md`, `Development/DESIGN-NOTES.md`, F29 ownership, the foundation guardrails and the approved editorial style rule. Never silently change approved numeric mechanics.
 
 ## Phase 1 — Targeted mechanical completeness audit (first)
 **Goal:** Determine whether an unfamiliar GM and players can run the game without inventing missing procedures. Audit the **actual canonical rules**, not merely whether a document or reference test exists.
@@ -21,7 +21,7 @@ For **each actionable player/GM task**, capture:
 - **Severity:** BLOCKER (prevents core play), MAJOR (frequent GM invention/inconsistency), MINOR (rare edge case/clarity), or OPTIONAL (not required for core play). Do not call an optional specialty feature a core gap.
 - **Remediation:** exact owner file, minimal change, dependencies, regression or table test, and evidence required for closure.
 
-**Deliverable:** `docs/audits/TARGETED-COMPLETENESS-AUDIT.md` with a task-by-task matrix, cited source sections, concrete reproductions and a prioritized issue register. Audit must cover **actual rule text and interactions**; a list of section titles is insufficient. Compare functional capabilities—not page count, genre-specific magic, or content volume—with D&D 5e/2024, Pathfinder 2e and Call of Cthulhu 7e. Do not copy proprietary rules or text.
+**Deliverable:** `Development/Audits/TARGETED-COMPLETENESS-AUDIT.md` with a task-by-task matrix, cited source sections, concrete reproductions and a prioritized issue register. Audit must cover **actual rule text and interactions**; a list of section titles is insufficient. Compare functional capabilities—not page count, genre-specific magic, or content volume—with D&D 5e/2024, Pathfinder 2e and Call of Cthulhu 7e. Do not copy proprietary rules or text.
 
 **Exit gate:** All core-play blockers identified, no unsupported claim of full completeness, and a prioritized, bounded repair queue. Audit itself does not approve new mechanics.
 

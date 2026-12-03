@@ -1,6 +1,6 @@
 # GM-16 — Session Zero procedure and printable worksheet
 
-**Status: Proposed, playtest required.** The approved questions and campaign agreement are owned by notes/CANON-AND-SESSION-ZERO.md; this aid preserves them verbatim. F03 owns agency, F28 and F28B own modes and dials.
+**Status: Proposed, playtest required.** The approved questions and campaign agreement are owned by Rules/CANON-AND-SESSION-ZERO.md; this aid preserves them verbatim. F03 owns agency, F28 and F28B own modes and dials.
 
 ## GM Handbook procedure (P)
 

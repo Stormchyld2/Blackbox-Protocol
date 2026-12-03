@@ -38,14 +38,14 @@ Enumerated each pair of D100 attack/defense results (10,000 pairs), each D20 har
 **Interpretation:** The attack/defense system and armor materially reduce effective damage, but **HP 3 characters remain extremely vulnerable**, even to Low harm. At HP 8, Extreme attacks are still consequential. At HP 16 with armor 2, three independent Extreme attacks rarely incapacitate. Keep this spread under review; it is not sufficient evidence to retune dice, armor or HP. Further human sessions must examine reaction eligibility, multi-attacker pacing, cover, injury penalties, stabilization and retreat.
 
 ## Repository migration: verified changed files
-- `notes/DESIGN-NOTES.md` (dice lock, §4.2 combat, advancement references)
-- `docs/rules/core-rules/F12-Combat.md`, `docs/gm-support/GM-02-COMBAT-AND-ENCOUNTER-REFERENCE.md`
+- `Development/DESIGN-NOTES.md` (dice lock, §4.2 combat, advancement references)
+- `Rules/Combat-and-Health/F12-Combat.md`, `Resources/GM-Support/GM-02-COMBAT-AND-ENCOUNTER-REFERENCE.md`
 - `tests/f12-reference.test.mjs` (D20 harm fixtures)
-- `notes/EQUIPMENT-CATALOGUE.md`, `manuals/CORE-EQUIPMENT-DRAFT.md`
-- `notes/HAZARDS-AND-ANIMALS.md`, `notes/NPC-ARCHETYPES.md`
-- `notes/MANUAL-CHARTS.md`, `notes/GLOSSARY-AND-RULES-INDEX.md`
-- `docs/rules/characters/F10-Advancement-and-Career-Evolution.md`
-- `docs/licensing/BLACKBOX-SRD.md`
+- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`, `Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md`
+- `World/Setting/HAZARDS-AND-ANIMALS.md`, `World/Characters/NPC-ARCHETYPES.md`
+- `Resources/Reference/MANUAL-CHARTS.md`, `Rules/GLOSSARY-AND-RULES-INDEX.md`
+- `Rules/Characters/F10-Advancement-and-Career-Evolution.md`
+- `Development/Licensing/BLACKBOX-SRD.md`
 
 **Distinguish obsolete active instructions from history:** Historical superseded proposals may mention old dice as historical evidence. Generic `dice-tray/` software currently supports additional polyhedral dice, e.g. `dice-tray/src/lib/dice/types/dice.ts` and notation/UI/tests. **Owner decision (2026-11-27):** Keep the dice tray universal with all existing polyhedral dice and retain the already implemented D100/D20 quick-roll buttons. No proprietary restriction, separate mode or UI redesign is required. The tabletop rules engine remains D100/D20-only; generic dice rolling does not authorize additional Blackbox tabletop mechanics.
 

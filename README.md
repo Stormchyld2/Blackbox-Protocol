@@ -55,31 +55,31 @@ This is an **active development repository** containing design foundations, work
 
 | Start here | Purpose |
 |---|---|
-| [Current rules and publication index](docs/README.md) | Main-only navigation for rules, GM references and authoring |
-| [Player's Handbook](docs/publications/CORE-RULEBOOK.md) | Authoring specification and consolidated source handoff |
-| [Manuscript outline](docs/manuscripts/core-rulebook/00-OUTLINE.md) | Expanded 23-chapter production plan and draft links |
-| [Publication and artwork standards](docs/Approved-Book-Sizes.md) | Approved page, art and branding standards |
-| [Printable character sheets](docs/sheets/README.md) | Validated HTML and PDF source outputs |
-| [Game identity and design philosophy](docs/foundation/F01-GAME-IDENTITY.md) | Approved vision, play styles, modularity and development guardrails |
-| [Design Notes and Decision Register](notes/DESIGN-NOTES.md) | Decisions, proposals, unresolved work and development context |
-| [Core World and Campaign Foundation](notes/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md) | Starting locations, campaign approaches and contemporary worldbuilding |
-| [Public-facing alternate history](lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md) | The setting's historical divergence and discoverable background |
-| [Organizations](notes/ORGANIZATIONS.md) | Existing organization and faction records |
-| [Corporate and Retail Guide](notes/CORPORATE-AND-RETAIL-GUIDE.md) | Corporate identities, retailers and marketplace direction |
-| [Corporate relationships and rivalries](lore/history-expansion/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md) | How major institutions cooperate, compete and affect everyday life |
+| [Current rules and publication index](Rules/README.md) | Main-only navigation for rules, GM references and authoring |
+| [Player's Handbook](Publications/Players-Handbook/CORE-RULEBOOK.md) | Authoring specification and consolidated source handoff |
+| [Manuscript outline](Publications/Players-Handbook/00-OUTLINE.md) | Expanded 23-chapter production plan and draft links |
+| [Publication and artwork standards](Resources/Publication-Standards/Approved-Book-Sizes.md) | Approved page, art and branding standards |
+| [Printable character sheets](Resources/Character-Sheets/README.md) | Validated HTML and PDF source outputs |
+| [Game identity and design philosophy](Rules/Foundation/F01-GAME-IDENTITY.md) | Approved vision, play styles, modularity and development guardrails |
+| [Design Notes and Decision Register](Development/DESIGN-NOTES.md) | Decisions, proposals, unresolved work and development context |
+| [Core World and Campaign Foundation](World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md) | Starting locations, campaign approaches and contemporary worldbuilding |
+| [Public-facing alternate history](History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md) | The setting's historical divergence and discoverable background |
+| [Organizations](World/Setting/ORGANIZATIONS.md) | Existing organization and faction records |
+| [Corporate and Retail Guide](World/Setting/CORPORATE-AND-RETAIL-GUIDE.md) | Corporate identities, retailers and marketplace direction |
+| [Corporate relationships and rivalries](History/Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md) | How major institutions cooperate, compete and affect everyday life |
 | [Development instructions](AGENTS.md) | Continuity, editorial and implementation guardrails |
 
-**Game Master material:** [GM Secret History](lore/core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) and portions of the history-expansion dossiers contain information that characters and players are not presumed to know. Readers who want to experience the mysteries in play should avoid those documents.
+**Game Master material:** [GM Secret History](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) and portions of the history-expansion dossiers contain information that characters and players are not presumed to know. Readers who want to experience the mysteries in play should avoid those documents.
 
 ## Repository organization
 
-Main is the canonical source for tabletop rules, mechanics, approved decisions, setting history and publication source material. Use the rule index and the owning documents rather than old branches or test output. `docs/rules/` and `docs/foundation/` own rules and foundations; `docs/publications/` and `docs/manuscripts/` hold editorial specifications and editable drafts; `lore/` holds public, GM-only and working history; `notes/` holds decision provenance, source catalogues and historical reviews; `data/` holds structured records and disclosure policies; `docs/gm-support/` and `docs/sheets/` hold play aids; `images/`, `marketing/` and `manuals/` retain production assets and supporting drafts. `scripts/`, `tests/`, `tools/` and `.github/workflows/` provide verification; `dice-tray/` preserves the integrated software source snapshot, not an independent tabletop rule authority. `docs/archive/` preserves superseded work. See the [current authoring handoff](notes/HANDOFF-PROMPT.md).
+Main is the canonical source for tabletop rules, mechanics, approved decisions, setting history and publication source material. Start with [the rule index](Rules/README.md) and [the publication source index](Publications/README.md). The subject folders are History, Mechanics, Rules, World, Publications, Resources and Development. Technical directories remain at their established paths: data, scripts, tests, tools, .github and dice-tray. Historical archives are under Development/Archives; the previous directory layout is preserved on archive/pre-c5-layout-2026-12-03. See the [current authoring handoff](Development/HANDOFF-PROMPT.md).
 
 Public GitHub access does not enforce in-world or player/GM secrecy. Do not treat a source classification or a filename as permission to export raw lore to players or the website.
 
 ## Development direction
 
-The approved sequence prioritizes the foundation and core tabletop game, followed by setting materials, physical play aids, the **Zero Day** starter adventure, playtesting and refinement. Digital development follows the tabletop foundation rather than replacing it. The [thirteen-publication plan](docs/rules/publishing-and-tools/F29-Publication-Structure.md) includes the Player's Handbook, GM Handbook and the approved free adventure supplement. Inclusion in the plan does not mean a publication is complete.
+The approved sequence prioritizes the foundation and core tabletop game, followed by setting materials, physical play aids, the **Zero Day** starter adventure, playtesting and refinement. Digital development follows the tabletop foundation rather than replacing it. The [thirteen-publication plan](Publications/F29-Publication-Structure.md) includes the Player's Handbook, GM Handbook and the approved free adventure supplement. Inclusion in the plan does not mean a publication is complete.
 
 This repository is a working record of that process. New lore must respect established chronology and the separation between public knowledge and GM-only truth. New mechanics must consult existing authoritative systems, document dependencies and avoid duplicate rules. Approved decisions should not be silently rewritten to make a new document fit.
 

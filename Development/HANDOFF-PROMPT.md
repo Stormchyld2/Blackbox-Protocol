@@ -8,12 +8,12 @@ Blackbox Protocol is a classless, skill-based, open-world tabletop RPG using D10
 
 ## Read first
 
-1. [Development guardrails](../AGENTS.md) and [publication and artwork standards](../docs/Approved-Book-Sizes.md).
-2. [Current rule index](../docs/README.md), [foundation](../docs/foundation/FOUNDATION-SUMMARY.md), [Design Notes and Decision Register](DESIGN-NOTES.md) and the relevant owning F-documents. R01–R06 govern shared resolution; later dated approvals supersede historical proposals.
-3. [Player's Handbook specification and final authoring handoff](../docs/publications/CORE-RULEBOOK.md), [expanded 23-chapter outline](../docs/manuscripts/core-rulebook/00-OUTLINE.md) and [layout guidance](../docs/manuscripts/core-rulebook/layout-suggestions/README.md).
-4. [Publication ownership and thirteen-book plan](../docs/rules/publishing-and-tools/F29-Publication-Structure.md); other publication specifications are in docs/publications/.
-5. [Public alternate history](../lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md), [history integration register](../lore/history-expansion/09-HISTORY-INTEGRATION-REGISTER.md), and relevant lore sources. Classified 1991/2017 events and GM-only truth must not be disclosed in player-facing material; inspect source classification and actual in-world knowledge dates.
-6. [Competency catalogue](SKILL-NOTES.md), [occupation packages](OCCUPATION-PACKAGES.md), [occupation index](OCCUPATION-INDEX.json), [equipment catalogue](EQUIPMENT-CATALOGUE.md), [market product records](MARKET-PRODUCTS.json), [starting inventories](STARTING-INVENTORIES.md), [approved ten pregens](PREGENERATED-CHARACTERS.md), [GM support](../docs/gm-support/) and [printable sheets](../docs/sheets/README.md). Source status governs whether individual entries are approved.
+1. [Development guardrails](../AGENTS.md) and [publication and artwork standards](../Resources/Publication-Standards/Approved-Book-Sizes.md).
+2. [Current rule index](../Rules/README.md), [foundation](../Rules/Foundation/FOUNDATION-SUMMARY.md), [Design Notes and Decision Register](DESIGN-NOTES.md) and the relevant owning F-documents. R01–R06 govern shared resolution; later dated approvals supersede historical proposals.
+3. [Player's Handbook specification and final authoring handoff](../Publications/Players-Handbook/CORE-RULEBOOK.md), [expanded 23-chapter outline](../Publications/Players-Handbook/00-OUTLINE.md) and [layout guidance](../Publications/Players-Handbook/Layout/README.md).
+4. [Publication ownership and thirteen-book plan](../Publications/F29-Publication-Structure.md); other publication specifications are in Publications/.
+5. [Public alternate history](../History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md), [history integration register](../History/Reference/09-HISTORY-INTEGRATION-REGISTER.md), and relevant lore sources. Classified 1991/2017 events and GM-only truth must not be disclosed in player-facing material; inspect source classification and actual in-world knowledge dates.
+6. [Competency catalogue](../Mechanics/Characters/SKILL-NOTES.md), [occupation packages](../Mechanics/Characters/OCCUPATION-PACKAGES.md), [occupation index](../Mechanics/Characters/OCCUPATION-INDEX.json), [equipment catalogue](../World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md), [market product records](../World/Equipment-and-Commerce/MARKET-PRODUCTS.json), [starting inventories](../World/Equipment-and-Commerce/STARTING-INVENTORIES.md), [approved ten pregens](../World/Characters/PREGENERATED-CHARACTERS.md), [GM support](../Resources/GM-Support/) and [printable sheets](../Resources/Character-Sheets/README.md). Source status governs whether individual entries are approved.
 
 ## Authoring rules
 

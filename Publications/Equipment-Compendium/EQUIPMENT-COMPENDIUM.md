@@ -8,11 +8,11 @@ Equipment, tools, vehicles and resources across the Blackbox Protocol, Signal Lo
 
 ## Current source hierarchy
 
-- **Approved mechanics and calibration:** `notes/DESIGN-NOTES.md` §7.1 and `docs/rules/world-systems/F17-Equipment-and-Inventory.md`; adjacent F12, F18, F19, F20 and F21 retain their respective ownership.
-- **Working item definitions:** `notes/EQUIPMENT-CATALOGUE.md` (145 distinct EQ IDs; estimated contemporary price bands and US customary item masses, not verified market quotations).
-- **Core-facing editorial draft:** `manuals/CORE-EQUIPMENT-DRAFT.md` (playtest draft, not publication-certified).
-- **Proposed occupational packages:** `notes/STARTING-INVENTORIES.json` and `notes/STARTING-INVENTORIES.md` (352 occupation records, proposed rather than automatically approved).
-- **Reconciliation evidence:** `notes/PREGEN-STARTING-INVENTORY-AUDIT.md` (six current kit totals; all 352 ordinary kit reference masses and price totals cross-checked); `notes/F17-PREGEN-INSTANCE-CUSTODY-ACCEPTANCE-2026-11-26.md` (custody/consumables acceptance scenarios, not executed ledger tests).
+- **Approved mechanics and calibration:** `Development/DESIGN-NOTES.md` §7.1 and `Rules/World-Systems/F17-Equipment-and-Inventory.md`; adjacent F12, F18, F19, F20 and F21 retain their respective ownership.
+- **Working item definitions:** `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` (145 distinct EQ IDs; estimated contemporary price bands and US customary item masses, not verified market quotations).
+- **Core-facing editorial draft:** `Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md` (playtest draft, not publication-certified).
+- **Proposed occupational packages:** `World/Equipment-and-Commerce/STARTING-INVENTORIES.json` and `World/Equipment-and-Commerce/STARTING-INVENTORIES.md` (352 occupation records, proposed rather than automatically approved).
+- **Reconciliation evidence:** `Development/Audits/PREGEN-STARTING-INVENTORY-AUDIT.md` (six current kit totals; all 352 ordinary kit reference masses and price totals cross-checked); `Development/F17-PREGEN-INSTANCE-CUSTODY-ACCEPTANCE-2026-11-26.md` (custody/consumables acceptance scenarios, not executed ledger tests).
 
 ## Editorial and mechanical boundaries
 
@@ -28,4 +28,4 @@ Complete item descriptions, cross-references, layout-ready tables, example inven
 
 ## Shared requirements
 
-Tabletop-first with offline digital parity; preserve GM authority, homebrew flexibility and shared rules compatibility. Follow `docs/rules/publishing-and-tools/F29-Publication-Structure.md` for publication ownership and the manuscript review pipeline. The initial twelve-book publication scope remains unchanged.
+Tabletop-first with offline digital parity; preserve GM authority, homebrew flexibility and shared rules compatibility. Follow `Publications/F29-Publication-Structure.md` for publication ownership and the manuscript review pipeline. The initial twelve-book publication scope remains unchanged.

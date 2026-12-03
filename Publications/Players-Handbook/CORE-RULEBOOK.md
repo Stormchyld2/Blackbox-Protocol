@@ -15,13 +15,13 @@ Authoritative shared mechanics and contemporary 2026 setting; US research baseli
 
 ## Development status
 
-Core mechanics are now written in `docs/rules/` (F07 to F26 plus the Block 1 and Block 2 additions, with section-level approval boundaries: dated explicit approvals govern; unapproved proposals and superseded mechanics are excluded from established rule text). Chapter drafting is led by the Core author from `docs/manuscripts/core-rulebook/00-OUTLINE.md`. Artwork and human playtesting remain pending.
+Core mechanics are now written in `docs/rules/` (F07 to F26 plus the Block 1 and Block 2 additions, with section-level approval boundaries: dated explicit approvals govern; unapproved proposals and superseded mechanics are excluded from established rule text). Chapter drafting is led by the Core author from `Publications/Players-Handbook/00-OUTLINE.md`. Artwork and human playtesting remain pending.
 
 ## Established foundation requirements
 
 2026 US baseline with worldwide local adaptation and earlier prequels. Classless occupational backgrounds (14 families, 352 indexed occupation profiles across eras; F08), half governing attribute skill base before bonuses, D100 roll-under checks and D20 harm, initiative and optional independent circumstances according to their owning rules. Grounded optional genre modules; Standard/Advanced/Simulation independently configurable. Shared combat, investigation, social, health, inventory and advancement rules; exact procedures are in `docs/rules/` (provisional values marked there).
 
-See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md). F29 retains twelve original publication scopes plus the approved free thirteenth promotional supplement; other specialized expansions are deferred. These requirements are design inputs, not finished manuscript rules.
+See [Foundation Summary](../../Rules/Foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../Development/DESIGN-NOTES.md). F29 retains twelve original publication scopes plus the approved free thirteenth promotional supplement; other specialized expansions are deferred. These requirements are design inputs, not finished manuscript rules.
 
 ## Earlier Block 3 rules references (mixed approval; follow owning sections)
 Player-facing language capability: F07B (DESIGN-NOTES §3.3); environmental hazards: F19C (harm remains F12/F13); less-lethal agreement: F13 and F28B, referencing F07A's approved optional Gentle and No death alternatives. Session Zero summary points to GM-16; travel burden is already owned by F19B. No sample NPC decision or Core manuscript chapter changes made here.

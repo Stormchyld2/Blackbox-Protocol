@@ -1,8 +1,8 @@
 # GM-13 — Scenario Handouts and Props
 
-**Status: Proposed GM aid; no new mechanics.** Companion to F15 (clue routes), F26 (adventure design), `notes/ZERO-DAY-BRIEF.md` and GM-11. It says how to make and use handouts and props, gives fill-in templates, and supplies the first complete kit: the **Zero Day** handouts the brief calls for. All names and documents are fictional. Nothing here changes a rule.
+**Status: Proposed GM aid; no new mechanics.** Companion to F15 (clue routes), F26 (adventure design), `Development/ZERO-DAY-BRIEF.md` and GM-11. It says how to make and use handouts and props, gives fill-in templates, and supplies the first complete kit: the **Zero Day** handouts the brief calls for. All names and documents are fictional. Nothing here changes a rule.
 
-The Zero Day kit is written to match the approved brief and the Calder County setting (`notes/REGIONS-AND-SETTLEMENTS.md`: Fenwick is the county seat). Dates are in the default year 2026. If the manuscript revises the plot, update the handouts to match.
+The Zero Day kit is written to match the approved brief and the Calder County setting (`World/Setting/REGIONS-AND-SETTLEMENTS.md`: Fenwick is the county seat). Dates are in the default year 2026. If the manuscript revises the plot, update the handouts to match.
 
 ## 1. Principles
 

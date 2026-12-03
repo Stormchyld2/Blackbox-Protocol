@@ -27,4 +27,4 @@ Mechanical audit and reference regression checks are independent of semantic ass
 
 
 ## Current-rule notice — 2026-11-26
-This document contains historical pre-revision calculations and is **not** proof of the new open-learning training economy. Current approved parity and hours: `notes/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` and `notes/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. The catalogue and cross-era integration regression remain pending.
+This document contains historical pre-revision calculations and is **not** proof of the new open-learning training economy. Current approved parity and hours: `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` and `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. The catalogue and cross-era integration regression remain pending.

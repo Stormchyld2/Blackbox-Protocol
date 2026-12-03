@@ -2,7 +2,7 @@
 ## An in-depth player-facing gazetteer of the Core world, 1 January 2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. Supplements `04-HISTORICAL-LOCATIONS.md`, the places section of `lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `notes/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` and `notes/REGIONS-AND-SETTLEMENTS.md`; replaces none of them. Those sources win any conflict. Points of interest, residents and incidents marked **(proposed)** are new in this draft.
+**Status:** Expanded draft. Supplements `04-HISTORICAL-LOCATIONS.md`, the places section of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` and `World/Setting/REGIONS-AND-SETTLEMENTS.md`; replaces none of them. Those sources win any conflict. Points of interest, residents and incidents marked **(proposed)** are new in this draft.
 **Audience:** Player-safe, as of 1 January 2026.
 **Fiction notice:** Real cities, regions and installations are used as geography and public context only. No real institution, agency, military unit, company or community is implied to have taken part in fictional programs or wrongdoing. No coordinates are invented, and no fictional region is identified with a real county.
 **Rules notice:** Setting history only. Service ratings, where mentioned, come from the regions file and are not changed here.

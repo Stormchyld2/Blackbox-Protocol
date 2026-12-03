@@ -19,10 +19,10 @@ Status: initial source-backed audit, **not** a certified exhaustive repository s
 
 ## Verified source anchors
 
-- `docs/archive/CRJSWX-COMBAT-SUBSYSTEMS-DRAFT.md`: six proposals are noncanonical and depend on superseded mechanics; includes separate suppression/ammunition follow-up.
-- `docs/archive/wwa672/docs/sheets/README.md`: three-page character sheet, five trackers, generator; PDFs require regeneration and print verification.
-- `docs/audits/D20-COMBAT-BALANCE-AND-DICE-MIGRATION-2026-11-26.md`: exhaustive D20 outcome enumeration completed; full Node CI, runtime integration, encounter simulations and human sessions not certified complete.
-- `docs/manuscripts/core-rulebook/00-OUTLINE.md`: manuscript source map and unfinished chapters.
+- `Development/Archives/CRJSWX-COMBAT-SUBSYSTEMS-DRAFT.md`: six proposals are noncanonical and depend on superseded mechanics; includes separate suppression/ammunition follow-up.
+- `Development/Archives/wwa672/docs/sheets/README.md`: three-page character sheet, five trackers, generator; PDFs require regeneration and print verification.
+- `Development/Audits/D20-COMBAT-BALANCE-AND-DICE-MIGRATION-2026-11-26.md`: exhaustive D20 outcome enumeration completed; full Node CI, runtime integration, encounter simulations and human sessions not certified complete.
+- `Publications/Players-Handbook/00-OUTLINE.md`: manuscript source map and unfinished chapters.
 - `docs/archive/core-rulebook-manuscript-2026-11-27/`: six preserved manuscript/reference versions.
 
 ## Working rules

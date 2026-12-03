@@ -2,7 +2,7 @@
 
 # F36 — Competency progression and balance: analytical playtest pass 1 (2026-11-26)
 
-**Type:** deterministic rules simulation and balance stress test, not a human tabletop playtest. **Authority:** canonical SKILL-NOTES blob `a5720eabd1cbcd91c8014a7054652d7f14f8d263`, DESIGN-NOTES and F09/F10. Existing mechanics unchanged. Prior experiments in `notes/PLAYTEST-SIMPLIFIED-LEARNING-TEST.md` and `notes/PLAYTEST-CAREER-PROGRESSION-EXPERIMENT.md` are *unapproved variants*, not current rules.
+**Type:** deterministic rules simulation and balance stress test, not a human tabletop playtest. **Authority:** canonical SKILL-NOTES blob `a5720eabd1cbcd91c8014a7054652d7f14f8d263`, DESIGN-NOTES and F09/F10. Existing mechanics unchanged. Prior experiments in `Development/Playtesting/PLAYTEST-SIMPLIFIED-LEARNING-TEST.md` and `Development/Playtesting/PLAYTEST-CAREER-PROGRESSION-EXPERIMENT.md` are *unapproved variants*, not current rules.
 
 ## Executed coverage
 Parsed 550 canonical records, 2,750 level rows, 226 explicit prerequisite edges. Missing prerequisite targets: 0. Evaluated 7722 bounded D100 target scenarios (underlying skill 1–99, competency level 0–5, contextual modifier −30 to +30 by 5); target-range exceptions: 0. All costs, hours, gates and CDR values below derive from current catalogue. This is a reproducible deterministic analytical model, not a report of players completing sessions.

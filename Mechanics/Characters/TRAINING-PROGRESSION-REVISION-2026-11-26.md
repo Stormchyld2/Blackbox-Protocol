@@ -1,6 +1,6 @@
 # Approved training progression revision — 2026-11-26
 
-**Status: approved and migrated into the canonical 550-record/2,750-level `notes/SKILL-NOTES.md` catalogue.** This specification replaces conflicting historical training-time defaults in CCDD-19/20/22 and MC-03. Catalogue-level numerical verification and the 11 existing reference suites passed against the supplied repository ZIP; these checks do not establish exhaustive occupation/manuscript semantic parity, runtime integration or human playtest acceptance.
+**Status: approved and migrated into the canonical 550-record/2,750-level `Mechanics/Characters/SKILL-NOTES.md` catalogue.** This specification replaces conflicting historical training-time defaults in CCDD-19/20/22 and MC-03. Catalogue-level numerical verification and the 11 existing reference suites passed against the supplied repository ZIP; these checks do not establish exhaustive occupation/manuscript semantic parity, runtime integration or human playtest acceptance.
 
 ## Base hours
 Incremental training target at level t (I=1…V=5): U(c,t)=H(c) × 2^(t−1) for complexity 1–5. For complexity 6–7, levels I–IV use H(c) × 2^(t−2), while level V uses H(c) × 16, absent an explicit catalogue override. New H(c): complexity 1=4, 2=8, 3=16, 4=40, 5=80, 6=100, 7=180 hours. Level I–V cumulative: c1=124, c2=248, c3=496, c4=1240, c5=2480, c6=2350, c7=4230 hours. C6 levels I–V: 50/100/200/400/1600 hours. C7 levels I–V: 90/180/360/720/2880 hours. Complexity 7 full I–V requires 264.375 active days at eight actual hours/day and 2× credit (265 if rounded up). At complexity 7, level V alone is 2880 raw hours, or 1440 effective real hours with exceptional 200% credit. At 6–8 qualifying hours per active day this is 240–180 active days, not elapsed calendar days.
@@ -19,4 +19,4 @@ The 550 × five catalogue rows, MC-03, design notes and reference tests have bee
 
 
 ## Open-learning parity
-The same hour targets and credit multipliers apply to independently acquired competencies. Independent study earns 1.00×; documented qualifying independent field application may earn 1.50×. The 1.75× and 2.00× modes require the specified mentorship or intensive structure. See `notes/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md`.
+The same hour targets and credit multipliers apply to independently acquired competencies. Independent study earns 1.00×; documented qualifying independent field application may earn 1.50×. The 1.75× and 2.00× modes require the specified mentorship or intensive structure. See `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md`.

@@ -12,7 +12,7 @@ Stock balance opening+received+produced−consumed−lost−transferred; reserva
 Standard abstract rations and conditions; Advanced quantities, quality, expiry and seasonal needs; Simulation optional detailed yields, labor and supply balances. Resource tracker, seasonal calendar, production ledger and shortage event IDs. Research-backed physical quantities, yields, exposure and deprivation calibration remain production tasks; F36 tests resource pressure and agency.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md, Outstanding work 7.3. That section is authoritative where it fills values this file left to calibration.
+User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.3. That section is authoritative where it fills values this file left to calibration.
 
 ## Reference verification and integration boundaries (2026-11-26)
 

@@ -21,7 +21,7 @@ Detailed chapter structure, mechanics, artwork, research, examples and playtesti
 
 Optional original psychological, technological, biological, environmental and supernatural threats. Grounded campaigns remain complete without anomalies. No mandatory zombies; specialized zombie supplement deferred.
 
-See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md). Initial publication scope is locked to twelve; specialized expansions deferred. These requirements are design inputs, not finished manuscript rules.
+See [Foundation Summary](../../Rules/Foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../Development/DESIGN-NOTES.md). Initial publication scope is locked to twelve; specialized expansions deferred. These requirements are design inputs, not finished manuscript rules.
 
 ## Block 3 production notes (Proposed)
 Open with campaign opt-in, agreed boundaries and grounded/ambiguous/optional supernatural readings (F25). Organize the existing A-01–A-12 dossiers by their six catalogue categories; preserve original concepts. Each dossier separates observable player-facing information from GM truth and records triggers, limits, independent discovery routes, counterplay, exposure and resolution. Link F15, F12/F13, F14 and F24 for their respective procedures rather than reprinting alternate mechanics.

@@ -1,6 +1,6 @@
 # F08 — Occupational framework and structural audit
 
-Status: foundation working reference; individual profile editorial work remains separate. Canonical authority: notes/DESIGN-NOTES.md, OCCUPATION-PACKAGES.md, SKILL-NOTES.md, CAREER-INDEX.md and F07. No new mechanics.
+Status: foundation working reference; individual profile editorial work remains separate. Canonical authority: Development/DESIGN-NOTES.md, OCCUPATION-PACKAGES.md, SKILL-NOTES.md, CAREER-INDEX.md and F07. No new mechanics.
 
 ## Framework
 

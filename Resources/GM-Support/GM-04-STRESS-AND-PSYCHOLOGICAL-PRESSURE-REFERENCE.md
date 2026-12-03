@@ -1,5 +1,5 @@
 # GM-04 — Psychology: Stress, Resilience and Major Events
-**GM desk reference — approved rules.** Sources: `notes/DESIGN-NOTES.md` §§3.4, 4.4, 4.4a, R01–R05. No additional sanity pool, pressure die, insanity table or forced character behavior.
+**GM desk reference — approved rules.** Sources: `Development/DESIGN-NOTES.md` §§3.4, 4.4, 4.4a, R01–R05. No additional sanity pool, pressure die, insanity table or forced character behavior.
 
 ## 1. Set up once per character
 **Resilience P = floor((WIL + CON)/2).** Stress starts at **0/100**, unless established history says otherwise. Calculate these thresholds **once**, and only recalculate if P changes:

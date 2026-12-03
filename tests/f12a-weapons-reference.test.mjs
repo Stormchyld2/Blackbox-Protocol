@@ -1,9 +1,9 @@
 import fs from 'node:fs';
 let checks=0;
 const eq=(a,b,m)=>{if(a!==b)throw Error('failure '+(m||'')+' got '+a+' want '+b);checks++};
-const stats=JSON.parse(fs.readFileSync(new URL('../notes/FIREARM-COMBAT-STATS.json',import.meta.url),'utf8'));
-const f12a=fs.readFileSync(new URL('../docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md',import.meta.url),'utf8');
-const cat=fs.readFileSync(new URL('../notes/EQUIPMENT-CATALOGUE.md',import.meta.url),'utf8');
+const stats=JSON.parse(fs.readFileSync(new URL('../Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json',import.meta.url),'utf8'));
+const f12a=fs.readFileSync(new URL('../Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md',import.meta.url),'utf8');
+const cat=fs.readFileSync(new URL('../World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md',import.meta.url),'utf8');
 const profiles=['Low','Moderate','High','Extreme'];
 const mods=[0,-10,-20,-30];
 // roster

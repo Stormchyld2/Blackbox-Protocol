@@ -1,8 +1,8 @@
 # Corporate and Institutional Organization Records — 2026 and Three-Era Continuity
 
-**Status:** Working GM reference, companion to the existing ORG-04 Cindrix record in `notes/ORGANIZATIONS.md`. All eight remaining organizations from 05C–05H are covered. These are **companies and a nonprofit institution**, not automatically ideological factions. No additional ORG numbers are assigned pending a canonical identifier review. No new mechanical values, facilities, ownership stakes or inevitable collapse outcomes are established.
+**Status:** Working GM reference, companion to the existing ORG-04 Cindrix record in `World/Setting/ORGANIZATIONS.md`. All eight remaining organizations from 05C–05H are covered. These are **companies and a nonprofit institution**, not automatically ideological factions. No additional ORG numbers are assigned pending a canonical identifier review. No new mechanical values, facilities, ownership stakes or inevitable collapse outcomes are established.
 
-**Editorial and rules authority:** `AGENTS.md`, `05C`–`05H`, `notes/ORGANIZATIONS.md` and `notes/DESIGN-NOTES.md`. Existing F23 resource ledgers govern available people, labor, stock and facilities. Clocks, when needed in a specific adventure, use the existing 4/6/8/12 scale. No clocks are active merely because a company is described here.
+**Editorial and rules authority:** `AGENTS.md`, `05C`–`05H`, `World/Setting/ORGANIZATIONS.md` and `Development/DESIGN-NOTES.md`. Existing F23 resource ledgers govern available people, labor, stock and facilities. Clocks, when needed in a specific adventure, use the existing 4/6/8/12 scale. No clocks are active merely because a company is described here.
 
 ## Why these records exist
 
@@ -146,7 +146,7 @@ The Halden Institute is **not** a Cindrix division. Veydran and Vantrell are sep
 
 For any organization in a playable scene, the GM records the operating unit, the individual with authority, the current objective, accessible ledger assets, the relationships involved, and the evidence available to characters. If a separate entity acquires its own people, facilities and independent objectives, it may merit a distinct F23 record after identifier reconciliation. Otherwise, a department or branch remains part of its parent organization.
 
-**Completeness boundary:** Together with ORG-04 in `notes/ORGANIZATIONS.md`, this completes the **narrative three-era organization profiles for all nine named corporate/institutional powers** in the current development set: Cindrix, Halden Institute, Veydran, Vantrell, Ridgeline, Sentinel, Ironfield, Harvest & Homestead and CircuitPoint. It does **not** claim that every regional site has numerical staffing, stock or scenario clocks; those require later site-specific play records.
+**Completeness boundary:** Together with ORG-04 in `World/Setting/ORGANIZATIONS.md`, this completes the **narrative three-era organization profiles for all nine named corporate/institutional powers** in the current development set: Cindrix, Halden Institute, Veydran, Vantrell, Ridgeline, Sentinel, Ironfield, Harvest & Homestead and CircuitPoint. It does **not** claim that every regional site has numerical staffing, stock or scenario clocks; those require later site-specific play records.
 
 
 **CircuitPoint commercial scope:** See `05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`, approved commercial scope. Institutional procurement and supply relationships do not confer shared corporate ownership or control.

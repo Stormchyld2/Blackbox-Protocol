@@ -1,4 +1,4 @@
-"""Regenerate notes/OCCUPATION-REVIEW-CHECKPOINT.md from the index and batches.json."""
+"""Regenerate Development/Audits/OCCUPATION-REVIEW-CHECKPOINT.md from the index and batches.json."""
 import json, collections, subprocess, pathlib
 from common import ROOT, load_index
 REVIEWED = "individually reviewed: advantage, alternatives, resources, qualification and adaptation authored; mechanical grants unchanged"
@@ -29,5 +29,5 @@ for b in log["batches"]:
     lines.append(f"| {b['id']} | {b['profiles']} | {b['families']} | {b.get('commit', 'this commit')} |")
 lines += ["", "## Latest validation (`python3 tools/occupation_review/validate.py`)", "", "```"] + val[-6:] + ["```", "",
           "## Unresolved issues", ""] + [f"- {u}" for u in log.get("unresolved", [])] + ["", "## Exact next task", "", log["next"], ""]
-(ROOT / "notes" / "OCCUPATION-REVIEW-CHECKPOINT.md").write_text("\n".join(lines))
+(ROOT / "Development" / "Audits" / "OCCUPATION-REVIEW-CHECKPOINT.md").write_text("\n".join(lines))
 print("checkpoint written")

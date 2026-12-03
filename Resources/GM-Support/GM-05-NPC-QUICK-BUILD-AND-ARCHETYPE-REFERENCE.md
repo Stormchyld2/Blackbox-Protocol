@@ -1,9 +1,9 @@
 # GM-05 — NPC Quick-Build and Archetype Reference
-**Source:** `notes/NPC-ARCHETYPES.md` (36 provisional profiles), `notes/DESIGN-NOTES.md` §§3.4, 4.1–4.4, F07–F09. **Status:** Working GM aid; archetype numeric balance remains untested by independent human play.
+**Source:** `World/Characters/NPC-ARCHETYPES.md` (36 provisional profiles), `Development/DESIGN-NOTES.md` §§3.4, 4.1–4.4, F07–F09. **Status:** Working GM aid; archetype numeric balance remains untested by independent human play.
 
 ## Fast NPC preparation — use existing archetypes
 1. Pick a **role, motive, disposition and desired outcome**; hostility is not mandatory.
-2. Select the matching archetype from the **12 existing NPC families** in `notes/NPC-ARCHETYPES.md`.
+2. Select the matching archetype from the **12 existing NPC families** in `World/Characters/NPC-ARCHETYPES.md`.
 3. Select **Novice / Competent / Expert** skill tier; use the actual archetype's listed attributes, derived values and skill targets.
 4. Give only fictionally available equipment, harm profile and armor. Record a nonviolent resolution or withdrawal option.
 5. If a BP-trained NPC uses unfamiliar SL/DZ methods, apply the **archetype's existing contextual deficit**, never a blanket penalty to native-era NPCs.

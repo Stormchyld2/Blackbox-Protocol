@@ -2,7 +2,7 @@
 ## An in-depth public biographical register, Core baseline 1 January 2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. Supplements `02-NOTABLE-PEOPLE.md` and the people sections of `lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`; replaces neither. The manuscript wins any conflict. Birth years, home regions, relationships and contacts marked **(proposed)** are new in this draft and stay editable.
+**Status:** Expanded draft. Supplements `02-NOTABLE-PEOPLE.md` and the people sections of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`; replaces neither. The manuscript wins any conflict. Birth years, home regions, relationships and contacts marked **(proposed)** are new in this draft and stay editable.
 **Audience:** Player-safe. Each entry records only what a well-read resident could learn by January 2026. Where the GM Secret History holds more about a person, this register says only that the public record is incomplete.
 **Fiction notice:** Real historical figures appear only in their real public roles. They are not implicated in any fictional program, scandal or wrongdoing, and no private biography is invented for them. Every other person here is fictional.
 **Rules notice:** Setting history only. Contact entries describe who a character might talk to, not new mechanics.

@@ -7,7 +7,7 @@ Status labels used here:
 - **Owner-approved**: the owner explicitly approved it (already recorded elsewhere in the repository where noted).
 - **Proposed**: working value or software choice, not yet ratified as a rule. Needs explicit ratification or playtest.
 
-Already recorded elsewhere (not repeated in full): purchase financing, campaign finance dashboard and REPO, basic banking, and financial reconciliation are in `notes/DESIGN-NOTES.md` (sections dated 2026-12-03) and `notes/CINDRIX-FINANCIAL-SOFTWARE-HANDOFF.md`. The eleven Blackbox OS decisions D1 to D11 are mirrored in `notes/SOFTWARE-RULES-RECONCILIATION-2026-12-03.md`. This note adds only what those do not say.
+Already recorded elsewhere (not repeated in full): purchase financing, campaign finance dashboard and REPO, basic banking, and financial reconciliation are in `Development/DESIGN-NOTES.md` (sections dated 2026-12-03) and `Development/Software/CINDRIX-FINANCIAL-SOFTWARE-HANDOFF.md`. The eleven Blackbox OS decisions D1 to D11 are mirrored in `Development/Software/SOFTWARE-RULES-RECONCILIATION-2026-12-03.md`. This note adds only what those do not say.
 
 ## 1. GM Command v1 scope and test run (owner-directed, 2026-12-02)
 - GM Command v1 includes the GM-11 to GM-18 aids and the new GM-02 sections.
@@ -40,7 +40,7 @@ Software behaviour the owner directed. Rules authority stays with F18, F18A and 
 - The small Android app bundles the player page.
 
 ## 6. Blackbox OS approved decisions D1 to D11 (owner-approved, 2026-12-03)
-Full text: `docs/BLACKBOX-OS-APPROVED-DECISIONS.md` in https://github.com/Stormchyld2/Blackbox-GM-Command, mirrored in `notes/SOFTWARE-RULES-RECONCILIATION-2026-12-03.md`. Summary: F17 is the single inventory engine; one SKU per product; shared resale/barter engine; reuse of the existing creator, sheet, maps and Dice Tray; shared Svelte/Vite build for Android and browser; Condition Rating widget retained with the canonical mechanic to be located, not invented; mandatory offline guardrail. Approval is not proof of implementation.
+Full text: `docs/BLACKBOX-OS-APPROVED-DECISIONS.md` in https://github.com/Stormchyld2/Blackbox-GM-Command, mirrored in `Development/Software/SOFTWARE-RULES-RECONCILIATION-2026-12-03.md`. Summary: F17 is the single inventory engine; one SKU per product; shared resale/barter engine; reuse of the existing creator, sheet, maps and Dice Tray; shared Svelte/Vite build for Android and browser; Condition Rating widget retained with the canonical mechanic to be located, not invented; mandatory offline guardrail. Approval is not proof of implementation.
 
 ## 7. Mockup rulings (owner-directed, 2026-12-03)
 - The creator uses the canonical seven-attribute model (STR, CON, DEX, INT, PER, WIL, PRE; 350 total). Mockups change the interface only, never the rules.

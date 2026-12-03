@@ -6,8 +6,8 @@
 - Foundation docs F07–F37 and twelve publication outlines are present; the Core manuscript currently has an outline plus chapters 01 and 02 in `docs/manuscripts/core-rulebook/`. Presence does not mean a finished manuscript.
 - `tests/` contains dedicated reference fixtures through F37, including 20 each for F31–F37, plus larger synthetic cross-section files. Existing validation reports explicitly state equivalent-JavaScript reference assertions rather than CI execution. The only workflows observed under `.github/workflows/` target dice-tray Android/Windows; **no foundation Node-test workflow was found in the tree**.
 - `dice-tray/` is an application subtree. No corresponding F31 authoritative campaign-host, F32 GM Command, F33 BlackBox OS, F34 shared display or F35 transport implementation was established by the inspected files; do not infer implementation from fixture names.
-- Training evidence exists in `notes/F36-TRAINING-VERIFICATION-EXECUTION-MATRIX-2026-11-26.md` (FV-01 onward) and `notes/PLAYTEST-ISSUE-REGISTER.md`. Human tabletop acceptance and real device testing remain unverified.
-- F30's opening statement that no legal instrument was selected is **historical**: its later owner-directed checkpoint and `docs/licensing/SRD-LICENSE.md` identify CC BY 4.0 for a **future designated SRD only**. This is not an effective license grant. Update summaries to avoid treating the earlier statement as current.
+- Training evidence exists in `Development/Playtesting/F36-TRAINING-VERIFICATION-EXECUTION-MATRIX-2026-11-26.md` (FV-01 onward) and `Development/Playtesting/PLAYTEST-ISSUE-REGISTER.md`. Human tabletop acceptance and real device testing remain unverified.
+- F30's opening statement that no legal instrument was selected is **historical**: its later owner-directed checkpoint and `Development/Licensing/SRD-LICENSE.md` identify CC BY 4.0 for a **future designated SRD only**. This is not an effective license grant. Update summaries to avoid treating the earlier statement as current.
 
 ## Reconciliation register
 | ID | Priority | Evidence and finding | Required closure evidence | Status |

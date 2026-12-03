@@ -2,7 +2,7 @@
 ## An in-depth public history of global events and their consequences, 1962–2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. This document builds on `01-GLOBAL-EVENTS.md`, which it supplements and does not replace. It sits beside the full player-safe manuscript, `lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, which remains the authoritative Core public history. Where the two differ, the manuscript wins and the difference should be logged. Anything marked **(proposed)** is new in this draft and stays editable until reconciled.
+**Status:** Expanded draft. This document builds on `01-GLOBAL-EVENTS.md`, which it supplements and does not replace. It sits beside the full player-safe manuscript, `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, which remains the authoritative Core public history. Where the two differ, the manuscript wins and the difference should be logged. Anything marked **(proposed)** is new in this draft and stays editable until reconciled.
 **Audience:** Player-safe. Everything here is knowable by an informed resident on **1 January 2026** from reporting, archives, court records, memorials and scholarship. Classified material belongs only in `BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`.
 **Fiction notice:** Real events are labelled **(real)** and are described as they happened, as context. Invented events are labelled **(fictional)**. Every fictional company, agency, incident and person in this document did not cause, stage, worsen or secretly direct any real catastrophe, war, attack, disease or political event. No real person named here is implicated in any fictional wrongdoing.
 **Rules notice:** Setting history only. No mechanics are added or changed.

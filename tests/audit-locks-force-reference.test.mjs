@@ -1,7 +1,7 @@
 import {catDist,expectedIntervals,clashRound,winProb} from '../tools/audit/audit-numbers.mjs';
 let checks=0;const eq=(a,b,m)=>{if(a!==b)throw Error((m||'')+' expected '+b+' got '+a);checks++};const near=(a,b,t,m)=>{if(Math.abs(a-b)>t)throw Error((m||'')+' expected ~'+b+' got '+a);checks++};
 for(let t=1;t<=99;t++){const d=catDist(t);eq(Object.values(d).reduce((a,b)=>a+b,0),100,'dist '+t);eq(d.cs,1);eq(d.cf,1);eq(d.cs+d.ex+d.st+d.sd,t,'success count '+t);}
-// lock pace (R02 default setback), documented in notes/AUDIT-LOCKS-FORCE-PREGENS-2026-12-01.md
+// lock pace (R02 default setback), documented in Development/Audits/AUDIT-LOCKS-FORCE-PREGENS-2026-12-01.md
 const grades=[[0,3],[-10,6],[-20,6],[-30,10]];
 const table={30:[6.9,19.2,38.6,339.7],45:[4.6,11.1,15.6,42.2],60:[3.4,7.7,9.6,20.7],75:[2.8,5.9,7.0,13.9]};
 for(const [s,row] of Object.entries(table))grades.forEach(([m,N],i)=>near(expectedIntervals(Number(s)+m,N),row[i],0.06,'lock '+s+' g'+(i+1)));

@@ -1,7 +1,7 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
-const d=read('notes/MARKET-CATALOGUE-R6.json'),r7=read('notes/MARKET-RECONCILIATION-R7.json'),r9=read('notes/MARKET-VEHICLES-R9.json');
+const d=read('World/Equipment-and-Commerce/MARKET-CATALOGUE-R6.json'),r7=read('World/Equipment-and-Commerce/MARKET-RECONCILIATION-R7.json'),r9=read('World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json');
 const products=new Map(d.products.map(x=>[x.id,x])),retailers=new Set(d.retailers.map(x=>x.id)),over7=new Map(r7.records.map(x=>[x.id,x])),over9=new Map(r9.records.map(x=>[x.id,x]));
 assert.equal(products.size,2274);assert.equal(retailers.size,16);assert.equal(d.listings.length,2360);
 assert.equal(new Set(d.listings.map(x=>x.retailer_id+'|'+x.product_id)).size,d.listings.length);
@@ -19,6 +19,6 @@ assert.equal(new Set(records.map(x=>x.product_id)).size,products.size);
 const counts={products:products.size,listings:records.length,retailers:retailers.size,unknown_availability:records.filter(x=>x.era_availability===null).length,unknown_reference_stock:records.filter(x=>x.reference_stock===null).length,brand_review:records.filter(x=>x.brand_review).length};
 assert.equal(counts.brand_review,0,'House-brand exclusivity violation');
 const output=JSON.stringify({schema_version:1,status:'Authoring integration only; no live stock, checkout or new distribution approval',counts,records},null,2)+'\n';
-const path='notes/MARKET-RETAIL-ACCESS-R10.json';
+const path='World/Equipment-and-Commerce/MARKET-RETAIL-ACCESS-R10.json';
 if(process.argv.includes('--check'))assert.equal(readFileSync(path,'utf8'),output);else writeFileSync(path,output);
 console.log(counts);

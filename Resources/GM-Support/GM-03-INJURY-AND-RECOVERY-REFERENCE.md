@@ -1,5 +1,5 @@
 # GM-03 — Injury, Dying and Recovery Reference
-**Source:** `notes/DESIGN-NOTES.md` §§3.4, 4.3; F12–F13. **Status:** Working canonical quick reference; numeric calibration remains provisional pending playtest.
+**Source:** `Development/DESIGN-NOTES.md` §§3.4, 4.3; F12–F13. **Status:** Working canonical quick reference; numeric calibration remains provisional pending playtest.
 
 ## Injury from penetrating harm
 | Post-protection harm before HP clamp | Injury severity | Directly affected task penalty |

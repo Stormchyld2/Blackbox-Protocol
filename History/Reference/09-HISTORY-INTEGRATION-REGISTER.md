@@ -2,13 +2,13 @@
 Scope: Nine sequential historical expansion chapters written to supplement, not replace, existing manuscripts.
 
 ## Source authority
-Core player-facing history: lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md.
-Core GM-only secrets: lore/core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md.
-Heritage across eras: lore/factions/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md.
-Existing corporate identity: notes/CORPORATE-AND-RETAIL-GUIDE.md.
-Existing organizations: notes/ORGANIZATIONS.md.
-Existing fictional regions: notes/REGIONS-AND-SETTLEMENTS.md.
-Existing canon decisions: notes/CORE-SETTING-CANON-DECISIONS.md.
+Core player-facing history: History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md.
+Core GM-only secrets: History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md.
+Heritage across eras: History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md.
+Existing corporate identity: World/Setting/CORPORATE-AND-RETAIL-GUIDE.md.
+Existing organizations: World/Setting/ORGANIZATIONS.md.
+Existing fictional regions: World/Setting/REGIONS-AND-SETTLEMENTS.md.
+Existing canon decisions: History/Reference/CORE-SETTING-CANON-DECISIONS.md.
 
 ## New chapters
 01 Global events; 02 People of note; 03 Conflicts; 04 Historical locations; 05 Corporate history; 06 Everyday life and culture; 07 Signal Lost history; 08 Dead Zone history; 09 This register.
@@ -61,7 +61,7 @@ These chapters supply additional historical substance and links, but **do not** 
 
 - **Completed in 05D:** Thomas/Margaret co-chair seven-member Halden Holdings board; five other named directors; separate nine-member Cindrix board and institute trustees; 38% family equity / approximately 56% voting model; succession, recusals and deadlock procedures; extended profiles of Thomas, Margaret, Claire, Daniel, Calder, Renn, Vale, Shah and Larkin; institute school constituencies, resources, internal dissent and 2026 disputes; knowledge/clearance matrix and timeline validation.
 - **Name correction:** Dr. Miriam **Calder** throughout current 05D; not Miriam Solberg. Ingrid Solberg Halden is Malcolm's mother and Margaret's grandmother.
-- **Cross-references:** 05B classified corporate history; 05C institutional origin; Core GM Secret History; notes/CORPORATE-AND-RETAIL-GUIDE.md.
+- **Cross-references:** 05B classified corporate history; 05C institutional origin; Core GM Secret History; World/Setting/CORPORATE-AND-RETAIL-GUIDE.md.
 - **Scope:** Other retailers retain short merchandise-focused histories; no new connection to Looking Glass or the Blackbox Initiative.
 - **Editorial caution:** Family and board names, exact share percentages and institute leadership beyond Malcolm are newly developed working details, not previously established in earlier core canon. No major historical event or fixed-era outcome is rewritten.
 

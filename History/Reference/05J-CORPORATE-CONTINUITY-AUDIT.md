@@ -1,7 +1,7 @@
 # Corporate Continuity Audit — 05D–05I
 
 **Reviewed:** 2026-11-26  
-**Scope:** `05D`–`05I`, `05A`, `05-CORPORATE-HISTORY.md`, `notes/CORPORATE-AND-RETAIL-GUIDE.md`, and `notes/ORGANIZATIONS.md`.  
+**Scope:** `05D`–`05I`, `05A`, `05-CORPORATE-HISTORY.md`, `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md`, and `World/Setting/ORGANIZATIONS.md`.  
 **Disposition (reconciled 2026-11-26):** Founding-date caveats and downstream governance-status wording corrected and verified in repository. Halden governance model has been adopted as working canon (see closing decision); facility locations and site ledgers remain intentionally open. This report does not approve proposed canon or alter gameplay mechanics.
 
 ## Confirmed alignments

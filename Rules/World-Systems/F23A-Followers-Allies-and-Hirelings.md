@@ -1,6 +1,6 @@
 # F23A — Followers, Allies and Hirelings
 
-Fictional tabletop reference. Companion to F23 (factions), F16 (standing and obligations), F18 (economics), F11 (action economy) and the NPC archetypes (`notes/NPC-ARCHETYPES.md`). **Status: Proposed, playtest required.** It covers the non-player characters who work with a party: who they are, what they do in a scene, what they cost, and how their loyalty is recorded. It adds no new die or track; loyalty is F16 standing.
+Fictional tabletop reference. Companion to F23 (factions), F16 (standing and obligations), F18 (economics), F11 (action economy) and the NPC archetypes (`World/Characters/NPC-ARCHETYPES.md`). **Status: Proposed, playtest required.** It covers the non-player characters who work with a party: who they are, what they do in a scene, what they cost, and how their loyalty is recorded. It adds no new die or track; loyalty is F16 standing.
 
 **Marking.** *(P)* marks a new number or judgment call; section 7 lists them.
 

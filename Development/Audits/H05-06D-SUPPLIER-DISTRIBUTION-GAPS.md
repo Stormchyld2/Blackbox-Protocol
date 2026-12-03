@@ -1,6 +1,6 @@
 # H05.06D — Supplier distribution gap register
 
-Status: audit finding, 2026-12-02; implementation required. Approved scope in notes/DEAD-ZONE-WORLD-EXPANSION.md: 15 existing chains, 78 settlements, 2–12 distinct chain branches per settlement; one master inventory per chain; local price and payment per settlement. No new brand approved.
+Status: audit finding, 2026-12-02; implementation required. Approved scope in World/Setting/DEAD-ZONE-WORLD-EXPANSION.md: 15 existing chains, 78 settlements, 2–12 distinct chain branches per settlement; one master inventory per chain; local price and payment per settlement. No new brand approved.
 
 Evidence: canonical repository main tree inspected; no dedicated supplier branch dataset identified. Website repository Stormchyld2/blackboxprotocol-ttrpg main is a placeholder; website-block-3 commit ca037dabf642bf50b55d4a047c64f9500fb80e0a contains dead-zone-suppliers.html blob 70f635e207eb72dba4f1527af519a164b132168c. Other listed website branches 1 and 2 lack that page. Website page has 15 supplier-name entries, five location options, no canonical DZ-SET IDs, no region filter. JS derives each location from the supplier name prefix, which cannot support chains outside founding settlements. Its item index uses displayed text rather than stable SKU. Intro uses outdated 10–15 years after Signal Lost phrasing. These are implementation gaps, not new canon.
 

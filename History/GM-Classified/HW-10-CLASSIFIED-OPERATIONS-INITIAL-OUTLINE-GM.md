@@ -68,12 +68,12 @@
 - Preserve all existing historical passages; integrate additions into the owning narratives as appropriate.
 
 ## Governing references
-- [Blackbox Field Operations Standard](BLACKBOX-FIELD-OPERATIONS-STANDARD.md)
-- [Limited Interventions and Blowback](LIMITED-INTERVENTIONS-AND-BLOWBACK.md)
-- [Post-2001 Divergence and Global Antagonists](POST-2001-DIVERGENCE-AND-ANTAGONISTS.md)
-- [Moderate Divergence Standard](MODERATE-DIVERGENCE-STANDARD.md)
-- [Encyclopedic Historical Editorial Standard](ENCYCLOPEDIC-HISTORY-STANDARD.md)
-- [Historical roadmap](00-ROADMAP.md)
+- [Blackbox Field Operations Standard](../Reference/BLACKBOX-FIELD-OPERATIONS-STANDARD.md)
+- [Limited Interventions and Blowback](../Shared/LIMITED-INTERVENTIONS-AND-BLOWBACK.md)
+- [Post-2001 Divergence and Global Antagonists](../Shared/POST-2001-DIVERGENCE-AND-ANTAGONISTS.md)
+- [Moderate Divergence Standard](../Reference/MODERATE-DIVERGENCE-STANDARD.md)
+- [Encyclopedic Historical Editorial Standard](../Reference/ENCYCLOPEDIC-HISTORY-STANDARD.md)
+- [Historical roadmap](../Reference/00-ROADMAP.md)
 
 ## Open-world balance — approved creator direction
 

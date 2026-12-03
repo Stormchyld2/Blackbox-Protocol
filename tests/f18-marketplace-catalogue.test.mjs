@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-const data=JSON.parse(readFileSync('notes/MARKET-PRODUCTS.json','utf8'));
+const data=JSON.parse(readFileSync('World/Equipment-and-Commerce/MARKET-PRODUCTS.json','utf8'));
 const products=data.products;
 const eq=new Set(Array.from({length:145},(_,i)=>'EQ-'+String(i+1).padStart(3,'0')));
 test('F18-08 current catalogue contains 945 unique products',()=>{

@@ -1,6 +1,6 @@
 # Occupation profile review tools (Section 6.5)
 
-These scripts author and check the `sourcebook` layer of `notes/OCCUPATION-INDEX.json`. The top-level profile fields are a generated skeleton derived from `notes/OCCUPATION-PACKAGES.md` and `notes/SKILL-NOTES.md`, and the scripts never change them.
+These scripts author and check the `sourcebook` layer of `Mechanics/Characters/OCCUPATION-INDEX.json`. The top-level profile fields are a generated skeleton derived from `Mechanics/Characters/OCCUPATION-PACKAGES.md` and `Mechanics/Characters/SKILL-NOTES.md`, and the scripts never change them.
 
 ## Scripts
 
@@ -11,7 +11,7 @@ These scripts author and check the `sourcebook` layer of `notes/OCCUPATION-INDEX
 | `apply_batch.py BATCH_ID FILE` | Applies an authored text file (one `@O-xxx` block per profile) to the index. Running it again with the same input gives the same result. Computes reference deficits from the Section 5 table and rejects mismatches. |
 | `validate.py [--baseline REV] [--ids ...] [--final]` | Full validation, described below. `--final` also fails if any profile is not individually reviewed. |
 | `log_batch.py` | Records a batch in `batches.json` and fills in the previous batch's commit. |
-| `checkpoint.py` | Regenerates `notes/OCCUPATION-REVIEW-CHECKPOINT.md` from the index, `batches.json` and a validation run. |
+| `checkpoint.py` | Regenerates `Development/Audits/OCCUPATION-REVIEW-CHECKPOINT.md` from the index, `batches.json` and a validation run. |
 
 ## Authoring format
 
@@ -46,7 +46,7 @@ am: <milestone>
 
 ## Final result (2026-11-25)
 
-`python3 tools/occupation_review/validate.py --final`: 352 profiles, 352 individually reviewed, 0 near-duplicate pairs, 0 errors, 0 warnings. The batch log and the open mechanical review candidates are in `notes/OCCUPATION-REVIEW-CHECKPOINT.md`.
+`python3 tools/occupation_review/validate.py --final`: 352 profiles, 352 individually reviewed, 0 near-duplicate pairs, 0 errors, 0 warnings. The batch log and the open mechanical review candidates are in `Development/Audits/OCCUPATION-REVIEW-CHECKPOINT.md`.
 
 ## Independent math audit (`audit_math.py`)
 

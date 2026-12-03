@@ -1,6 +1,6 @@
 # Playtest simulation scripts
 
-Monte Carlo and scripted-session tools used for [notes/PLAYTEST-SIMULATION-1.md](../../notes/PLAYTEST-SIMULATION-1.md).
+Monte Carlo and scripted-session tools used for [Development/Playtesting/PLAYTEST-SIMULATION-1.md](../../Development/Playtesting/PLAYTEST-SIMULATION-1.md).
 They encode the rules as written (R01–R06, Sections 3.4, 4.1–4.4, 5.x, 7.3–7.4, CCDD-12/19/20) and are not a rules
 authority. Where a rule is ambiguous, the reading used is noted in the script docstring and in the report.
 

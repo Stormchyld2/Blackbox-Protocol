@@ -7,8 +7,8 @@ profiles report an empty allocation by design. Lines starting "note:" are releva
 """
 import re,json,sys,collections
 sys.path.insert(0,__import__('os').path.dirname(__file__)); import common
-SK=open('notes/SKILL-NOTES.md',encoding='utf-8').read()
-PK=open('notes/OCCUPATION-PACKAGES.md',encoding='utf-8').read()
+SK=open('Mechanics/Characters/SKILL-NOTES.md',encoding='utf-8').read()
+PK=open('Mechanics/Characters/OCCUPATION-PACKAGES.md',encoding='utf-8').read()
 CANON=set(common.CANONICAL_SKILLS)
 ROM={'I':1,'II':2,'III':3,'IV':4,'V':5}
 Q=[0,1,3,7,15,31]
@@ -75,7 +75,7 @@ for b in blocks:
         top=[g for g,l in grants if l==3]
         if not top: issues[pid].append('note: no level III grant')
 # index adaptation math
-d=json.load(open('notes/OCCUPATION-INDEX.json')); tab=common.parse_deficits()
+d=json.load(open('Mechanics/Characters/OCCUPATION-INDEX.json')); tab=common.parse_deficits()
 idx={}
 def w(x):
     if isinstance(x,dict):

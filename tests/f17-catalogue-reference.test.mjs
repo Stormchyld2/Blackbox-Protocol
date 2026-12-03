@@ -3,8 +3,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-const inventory=JSON.parse(readFileSync('notes/STARTING-INVENTORIES.json','utf8'));
-const catalogue=readFileSync('notes/EQUIPMENT-CATALOGUE.md','utf8');
+const inventory=JSON.parse(readFileSync('World/Equipment-and-Commerce/STARTING-INVENTORIES.json','utf8'));
+const catalogue=readFileSync('World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md','utf8');
 const items=new Map();
 for(const line of catalogue.split(/\r?\n/)){
   const m=line.match(/^\|\s*(EQ-\d{3})\s*\|\s*([^|]+)\|\s*([^|]*)\|\s*([^|]*)\|\s*([^|]*)\|\s*([^|]*)\|/);

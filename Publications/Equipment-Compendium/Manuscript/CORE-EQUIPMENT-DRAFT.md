@@ -262,7 +262,7 @@ The following 24 models are fictional game products. Each listed capacity is its
 | FW-023 | Rook SAW | 5.56mm squad automatic support weapon | Belt-fed; 100-load box | 17 lb | $6,000–$12,000 restricted |
 | FW-024 | Rook GPMG | 7.62mm general-purpose machine gun | Belt-fed; 100-load box | 24 lb | $9,000–$18,000 restricted |
 
-**Combat numbers (approved by Jason 2026-11-30, playtest required):** harm profile, range-band modifiers, reload cost and rapid-fire tags for FW-001 to FW-024 are now in `docs/rules/core-rules/F12A-Weapons-Ranges-and-Armor.md` (machine-readable copy `notes/FIREARM-COMBAT-STATS.json`). They are owner-approved and still need playtesting; price, mass and availability remain the values in this table.
+**Combat numbers (approved by Jason 2026-11-30, playtest required):** harm profile, range-band modifiers, reload cost and rapid-fire tags for FW-001 to FW-024 are now in `Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md` (machine-readable copy `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json`). They are owner-approved and still need playtesting; price, mass and availability remain the values in this table.
 
 ## Accessories and compatibility
 
@@ -385,7 +385,7 @@ This is the first Core chapter extraction from the approved equipment ledger. Be
 
 ## Validation notes — 2026-11-25
 
-Cross-checked against `notes/DESIGN-NOTES.md` F17–F18 and §§4.2, 7.1–7.2. Reconciled authoritative US customary lb/oz equipment mass with the owner's unit convention; F17 three-state condition versus the approved projectile-specific four-tier exception; F17 load tracking; §7.1 tool and degraded-item penalties; §4.2 harm/armor once; §7.2 currency/Means. Remaining editorial work: audit item-specific harm assignments and price/era data, and review full source tables for missing fields and truncation before publication. No assertion of publication certification.
+Cross-checked against `Development/DESIGN-NOTES.md` F17–F18 and §§4.2, 7.1–7.2. Reconciled authoritative US customary lb/oz equipment mass with the owner's unit convention; F17 three-state condition versus the approved projectile-specific four-tier exception; F17 load tracking; §7.1 tool and degraded-item penalties; §4.2 harm/armor once; §7.2 currency/Means. Remaining editorial work: audit item-specific harm assignments and price/era data, and review full source tables for missing fields and truncation before publication. No assertion of publication certification.
 
 
 ### Roster and harm-profile audit — 2026-11-25

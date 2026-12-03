@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-const read=p=>readFileSync(new URL('../docs/gm-support/'+p,import.meta.url),'utf8');
+const read=p=>readFileSync(new URL('../Resources/GM-Support/'+p,import.meta.url),'utf8');
 test('GM references preserve current canonical rulings',()=>{
  const checks=[
  ['GM-02-COMBAT-AND-ENCOUNTER-REFERENCE.md',/Stacked armor \(approved 2026-11-30/],

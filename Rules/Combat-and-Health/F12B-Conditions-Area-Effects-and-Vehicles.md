@@ -66,7 +66,7 @@ Called shots do not exist. The Advanced functional objective option (F12, −20)
 
 ## 4. Vehicle combat
 
-Vehicles reuse the chase subsystem (F12), the collision hazard H-12 and the ordinary action economy. Vehicle Operation is the skill for driving; passengers use their own skills. Animals and riders use the animal's Health (notes/HAZARDS-AND-ANIMALS.md) and the same rules where applicable.
+Vehicles reuse the chase subsystem (F12), the collision hazard H-12 and the ordinary action economy. Vehicle Operation is the skill for driving; passengers use their own skills. Animals and riders use the animal's Health (World/Setting/HAZARDS-AND-ANIMALS.md) and the same rules where applicable.
 
 **Vehicle record.** A vehicle has a **Hull** pool (integer, like HP), a **Hull armor** 0–3 (against Projectile and Impact only), a **speed class** (Slow = Low, Urban = Moderate, Road = High, Highway = Extreme, used for collision harm), and whether it is **enclosed** or **open**.
 
@@ -114,4 +114,4 @@ Vehicle damage never double-counts: harm to Hull and harm to occupants are separ
 
 ## 6. Dependencies and tests
 
-F12 owns the chase subsystem and the harm formula. F13 owns injury, stability and exposure. F14 owns pressure. H-11, H-12 and H-22 in `notes/HAZARDS-AND-ANIMALS.md` are consistent with this file. `tests/f12a-weapons-reference.test.mjs` also checks the area-effect balance figures and the collision profile ladder by enumeration.
+F12 owns the chase subsystem and the harm formula. F13 owns injury, stability and exposure. F14 owns pressure. H-11, H-12 and H-22 in `World/Setting/HAZARDS-AND-ANIMALS.md` are consistent with this file. `tests/f12a-weapons-reference.test.mjs` also checks the area-effect balance figures and the collision profile ladder by enumeration.

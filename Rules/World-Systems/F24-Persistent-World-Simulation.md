@@ -10,7 +10,7 @@ GM authorizes elapsed interval; stop at next meaningful due event; evaluate prer
 Standard relevant event list; Advanced regional clocks/indicators; Simulation linked resource flows only where relevant. GM-directed, scheduled and triggered events coexist. No real-world wall-clock advancement or simulation of irrelevant regions. Example transport restoration enables market reopening only when access and stock prerequisites hold. Snapshot and history preserve continuity; corrections audited. Dashboard, event queue and history specified. Era thresholds now approved in DESIGN-NOTES 8.1; three independent collapse scenario concepts and the modular overlay framework are approved directions; detailed scenario content remains production work, and no universal collapse cause is mandatory; F36 tests causal consistency and workload.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md, Outstanding work 8.1 (era thresholds) and 8.2 (Dead Zone timeframe). That section is authoritative where it fills values this file left to calibration.
+User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 8.1 (era thresholds) and 8.2 (Dead Zone timeframe). That section is authoritative where it fills values this file left to calibration.
 
 ## Initial reference verification (2026-11-26)
 

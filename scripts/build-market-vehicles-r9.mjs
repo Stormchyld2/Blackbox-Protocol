@@ -1,9 +1,9 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
-const data=read('notes/MARKET-CATALOGUE-R6.json');
-const r7=read('notes/MARKET-RECONCILIATION-R7.json');
-const rules=readFileSync('docs/rules/core-rules/F12B-Conditions-Area-Effects-and-Vehicles.md','utf8');
+const data=read('World/Equipment-and-Commerce/MARKET-CATALOGUE-R6.json');
+const r7=read('World/Equipment-and-Commerce/MARKET-RECONCILIATION-R7.json');
+const rules=readFileSync('Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md','utf8');
 const profiles=new Set([...rules.matchAll(/^\| [^|]+ \| (EQ-\d+) \| \d+ \| \d+ \| (?:Slow|Urban|Road|Highway) \| (?:Open|Enclosed) \|$/gm)].map(m=>m[1]));
 assert.equal(profiles.size,9);
 const products=new Map(data.products.map(x=>[x.id,x]));
@@ -22,6 +22,6 @@ const records=r7.records.filter(x=>x.inventory_kind==='vehicle_asset').map(x=>{
 assert.equal(records.length,130);assert.equal(new Set(records.map(x=>x.id)).size,130);
 const counts={};for(const x of records)counts[x.profile_status]=(counts[x.profile_status]??0)+1;
 const output=JSON.stringify({schema_version:1,status:'Proposed R9 overlay; existing F12B profiles only, no new mechanics or automatic approval',counts,records},null,2)+'\n';
-const path='notes/MARKET-VEHICLES-R9.json';
+const path='World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json';
 if(process.argv.includes('--check'))assert.equal(readFileSync(path,'utf8'),output);else writeFileSync(path,output);
 console.log(counts);

@@ -2,7 +2,7 @@
 Date: 2026-11-25. **Analytical test, not human playtest or approved rules change.**
 
 ## Source examined
-Read the working `notes/OCCUPATION-PACKAGES.md` from this branch. Parsed **352 occupation blocks** and **1,165 listed competency career targets** (target entries, not necessarily unique competencies). These are package-level observations, not 1,165 independently validated advancement paths. The full competency catalogue and level-specific prerequisite graph were not available in this pass, so this is **not** a complete catalogue audit.
+Read the working `Mechanics/Characters/OCCUPATION-PACKAGES.md` from this branch. Parsed **352 occupation blocks** and **1,165 listed competency career targets** (target entries, not necessarily unique competencies). These are package-level observations, not 1,165 independently validated advancement paths. The full competency catalogue and level-specific prerequisite graph were not available in this pass, so this is **not** a complete catalogue audit.
 
 ## Two rules compared
 - Existing CCDD-19: direct prerequisites **plus** a global CDR minimum for each complexity/level.

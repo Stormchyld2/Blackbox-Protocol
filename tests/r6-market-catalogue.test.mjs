@@ -5,7 +5,7 @@ test('R6 canonical catalogue matches validated source inputs',()=>{execFileSync(
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 test('R8 catalogue identity, package and unit consistency',()=>{
- const d=JSON.parse(readFileSync('notes/MARKET-CATALOGUE-R6.json','utf8'));
+ const d=JSON.parse(readFileSync('World/Equipment-and-Commerce/MARKET-CATALOGUE-R6.json','utf8'));
  const exp=d.products.filter(x=>x.id.startsWith('EXP-'));
  const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[–—]/g,'-').replace(/\s+/g,' ').trim();
  assert.equal(exp.length,1329);
@@ -19,7 +19,7 @@ test('R7 reconciliation overlay matches integrated catalogue',()=>{execFileSync(
 
 
 test('R8 explicit package mass and comparable product review',()=>{
- const d=JSON.parse(readFileSync('notes/RETAIL-EXPANSION-DRAFT.json','utf8'));
+ const d=JSON.parse(readFileSync('World/Equipment-and-Commerce/RETAIL-EXPANSION-DRAFT.json','utf8'));
  const groups=new Map();
  for(const x of d.products){
   const m=x.package.match(/(\d+).*?(\d+(?:\.\d+)?)\s*oz net each/i);

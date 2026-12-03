@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 test('F12C preserves optional force-clash approval and publication boundaries',()=>{
- const s=readFileSync(new URL('../docs/rules/core-rules/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md',import.meta.url),'utf8');
+ const s=readFileSync(new URL('../Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md',import.meta.url),'utf8');
  assert.match(s,/Stage 1 owner approval retains the existing optional force-clash numerical values without expansion/);
  assert.match(s,/balance remains subject to playtesting/);
  assert.match(s,/future supplement after the initial twelve planned books/);

@@ -1,6 +1,6 @@
 # Psychology mechanics — tabletop usability review
 **Status:** Review and proposed decisions only. **No approved mechanic changed.**
-**Sources:** `notes/DESIGN-NOTES.md` §§3.4, 4.4, R01–R05; `docs/gm-support/GM-04-STRESS-AND-PSYCHOLOGICAL-PRESSURE-REFERENCE.md`.
+**Sources:** `Development/DESIGN-NOTES.md` §§3.4, 4.4, R01–R05; `Resources/GM-Support/GM-04-STRESS-AND-PSYCHOLOGICAL-PRESSURE-REFERENCE.md`.
 
 ## What works
 - One existing D100/WIL check for meaningful pressure; no second pressure die.

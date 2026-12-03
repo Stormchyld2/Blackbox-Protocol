@@ -33,7 +33,7 @@ Core sections are player-facing candidates; the 2051 roster is era-restricted. A
 
 ## Dead Zone regional leadership — 2051 atlas snapshot
 
-**Era restriction:** These approved officeholders are recorded as of 2051, not as Core knowledge or as automatic officeholders in earlier Dead Zone campaigns. Birth dates, prior careers, accession dates and personal biographies are unspecified unless independently established. Public visibility is local and campaign-date dependent. Source: [approved regional formation histories](08A-DEAD-ZONE-REGIONAL-FORMATION.md).
+**Era restriction:** These approved officeholders are recorded as of 2051, not as Core knowledge or as automatic officeholders in earlier Dead Zone campaigns. Birth dates, prior careers, accession dates and personal biographies are unspecified unless independently established. Public visibility is local and campaign-date dependent. Source: [approved regional formation histories](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md).
 
 | Person | Authority | Region | Office in 2051 |
 |---|---|---|---|

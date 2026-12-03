@@ -3,7 +3,7 @@
 
 **Setting:** Blackbox Protocol (Core)
 **Audience:** **GM only.** Nothing in this file is public knowledge on 1 January 2026. Players learn of it only through play.
-**Status:** Approved direction from Jason (2026-11-26): Cindrix's security and contracting arm took part in classified operations, including fictional conflicts that resolved serious global threats before the public ever heard of them. **Every operation, name, date and detail below is proposed** and must be reconciled with `lore/core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md` before it is treated as canon.
+**Status:** Approved direction from Jason (2026-11-26): Cindrix's security and contracting arm took part in classified operations, including fictional conflicts that resolved serious global threats before the public ever heard of them. **Every operation, name, date and detail below is proposed** and must be reconciled with `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md` before it is treated as canon.
 **Fiction notice:** All operations, places marked fictional, and people are invented. Real countries appear only as broad geography where unavoidable, and no real government, military unit, service member, agency or company is implicated in any fictional wrongdoing. Where a real state would otherwise be implied, the location is left as an unnamed fictional or "successor" state.
 **Rules notice:** Setting history only.
 

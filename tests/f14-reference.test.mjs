@@ -14,8 +14,8 @@ console.log(checks+' F14 reference assertions passed');
 // Regression: owner-approved Stage 1 ruling supersedes illness-specific stress recovery.
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
-const f14=readFileSync(new URL('../docs/rules/core-rules/F14-Psychological-Mechanics.md',import.meta.url),'utf8');
-const f20a=readFileSync(new URL('../docs/rules/world-systems/F20A-Disease-Catalogue.md',import.meta.url),'utf8');
+const f14=readFileSync(new URL('../Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md',import.meta.url),'utf8');
+const f20a=readFileSync(new URL('../Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md',import.meta.url),'utf8');
 const sleepless=f20a.split('\n').find(line=>line.startsWith('| **Sleepless**'));
 assert.match(f14,/whenever rest qualifies, apply the normal F14 recovery amount/i);
 assert.match(f14,/No illness-specific stress recovery rate/);

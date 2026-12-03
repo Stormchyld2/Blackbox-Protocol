@@ -14557,7 +14557,7 @@
       "description": "Hardline Tools 16 oz claw hammer: 16 oz claw hammer. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -14607,7 +14607,7 @@
       "description": "Hardline Tools 24 oz framing hammer: 24 oz framing hammer. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -14657,7 +14657,7 @@
       "description": "Hardline Tools 16 oz ball-peen hammer: 16 oz ball-peen hammer. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -14707,7 +14707,7 @@
       "description": "Hardline Tools 24 oz rubber mallet: 24 oz rubber mallet. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -14757,7 +14757,7 @@
       "description": "Hardline Tools 12-piece screwdriver set: 12-piece screwdriver set. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "multi-component kit",
@@ -14807,7 +14807,7 @@
       "description": "Hardline Tools 32-piece driver-bit set: 32-piece driver-bit set. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "multi-component kit",
@@ -14857,7 +14857,7 @@
       "description": "Hardline Tools 8-inch needle-nose pliers: 8-inch needle-nose pliers. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -14907,7 +14907,7 @@
       "description": "Hardline Tools 8-inch diagonal cutters: 8-inch diagonal cutters. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -14957,7 +14957,7 @@
       "description": "Hardline Tools 10-inch locking pliers: 10-inch locking pliers. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15007,7 +15007,7 @@
       "description": "Hardline Tools 10-inch adjustable wrench: 10-inch adjustable wrench. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15057,7 +15057,7 @@
       "description": "Hardline Tools 14-piece combination wrench set: 14-piece combination wrench set. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "multi-component kit",
@@ -15107,7 +15107,7 @@
       "description": "Hardline Tools 40-piece socket and ratchet set: 40-piece socket and ratchet set. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "multi-component kit",
@@ -15157,7 +15157,7 @@
       "description": "Hardline Tools 1/2-inch torque wrench: 1/2-inch torque wrench. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15207,7 +15207,7 @@
       "description": "Hardline Tools 25 ft tape measure: 25 ft tape measure. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15257,7 +15257,7 @@
       "description": "Hardline Tools 48-inch box level: 48-inch box level. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15307,7 +15307,7 @@
       "description": "Hardline Tools 12-inch combination square: 12-inch combination square. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15357,7 +15357,7 @@
       "description": "Hardline Tools 24-inch bar clamp: 24-inch bar clamp. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15407,7 +15407,7 @@
       "description": "Hardline Tools 6-inch bench vise: 6-inch bench vise. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15457,7 +15457,7 @@
       "description": "Hardline Tools 12-inch flat file: 12-inch flat file. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15507,7 +15507,7 @@
       "description": "Hardline Tools 1-inch wood chisel set: 1-inch wood chisel set. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "multi-component kit",
@@ -15557,7 +15557,7 @@
       "description": "Hardline Tools 24-inch pry bar: 24-inch pry bar. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15607,7 +15607,7 @@
       "description": "Hardline Tools 18-inch hand saw: 18-inch hand saw. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15657,7 +15657,7 @@
       "description": "Hardline Tools 12-inch hacksaw frame: 12-inch hacksaw frame. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15707,7 +15707,7 @@
       "description": "Hardline Tools 6-inch utility knife: 6-inch utility knife. Hand Tools equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Hand Tools",
       "durability": {
         "class": "durable equipment",
@@ -15757,7 +15757,7 @@
       "description": "Forgewell 20 V cordless drill kit: 20 V cordless drill kit. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "electromechanical",
@@ -15807,7 +15807,7 @@
       "description": "Forgewell 20 V impact driver kit: 20 V impact driver kit. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "multi-component kit",
@@ -15857,7 +15857,7 @@
       "description": "Forgewell 20 V spare battery pack: 20 V spare battery pack. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "electromechanical",
@@ -15907,7 +15907,7 @@
       "description": "Forgewell 7-1/4-inch circular saw: 7-1/4-inch circular saw. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "durable equipment",
@@ -15957,7 +15957,7 @@
       "description": "Forgewell reciprocating saw kit: reciprocating saw kit. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "electromechanical",
@@ -16007,7 +16007,7 @@
       "description": "Forgewell 5-inch orbital sander: 5-inch orbital sander. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "durable equipment",
@@ -16057,7 +16057,7 @@
       "description": "Forgewell 4-1/2-inch angle grinder: 4-1/2-inch angle grinder. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "electromechanical",
@@ -16107,7 +16107,7 @@
       "description": "Forgewell 8-inch bench grinder: 8-inch bench grinder. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "electromechanical",
@@ -16157,7 +16157,7 @@
       "description": "Forgewell 6-gallon air compressor: 6-gallon air compressor. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "electromechanical",
@@ -16207,7 +16207,7 @@
       "description": "Forgewell portable welding machine: portable welding machine. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "durable equipment",
@@ -16257,7 +16257,7 @@
       "description": "Forgewell welding helmet: welding helmet. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "durable equipment",
@@ -16307,7 +16307,7 @@
       "description": "Forgewell steel welding clamp set: steel welding clamp set. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "multi-component kit",
@@ -16357,7 +16357,7 @@
       "description": "Forgewell 48-inch portable workbench: 48-inch portable workbench. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "durable equipment",
@@ -16407,7 +16407,7 @@
       "description": "Forgewell 10-piece drill-bit set: 10-piece drill-bit set. Power & Workshop equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Power & Workshop",
       "durability": {
         "class": "electromechanical",
@@ -16457,7 +16457,7 @@
       "description": "Axleford 2-ton hydraulic floor jack: 2-ton hydraulic floor jack. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "durable equipment",
@@ -16507,7 +16507,7 @@
       "description": "Axleford 3-ton jack stand pair: 3-ton jack stand pair. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "durable equipment",
@@ -16557,7 +16557,7 @@
       "description": "Axleford 4-ton bottle jack: 4-ton bottle jack. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "durable equipment",
@@ -16607,7 +16607,7 @@
       "description": "Axleford 4-way lug wrench: 4-way lug wrench. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "durable equipment",
@@ -16657,7 +16657,7 @@
       "description": "Axleford 12 V tire inflator: 12 V tire inflator. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "electromechanical",
@@ -16707,7 +16707,7 @@
       "description": "Axleford tire plug repair kit: tire plug repair kit. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "multi-component kit",
@@ -16757,7 +16757,7 @@
       "description": "Axleford portable jump starter: portable jump starter. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "electromechanical",
@@ -16807,7 +16807,7 @@
       "description": "Axleford OBD-II diagnostic scanner: OBD-II diagnostic scanner. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "electromechanical",
@@ -16857,7 +16857,7 @@
       "description": "Axleford automotive funnel set: automotive funnel set. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "multi-component kit",
@@ -16907,7 +16907,7 @@
       "description": "Axleford oil filter wrench set: oil filter wrench set. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "multi-component kit",
@@ -16957,7 +16957,7 @@
       "description": "Axleford mechanic creeper: mechanic creeper. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "durable equipment",
@@ -17007,7 +17007,7 @@
       "description": "Axleford 12-inch breaker bar: 12-inch breaker bar. Vehicle & Repair equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Vehicle & Repair",
       "durability": {
         "class": "durable equipment",
@@ -17057,7 +17057,7 @@
       "description": "Hearthroot round-point shovel: round-point shovel. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17107,7 +17107,7 @@
       "description": "Hearthroot square-point spade: square-point spade. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17157,7 +17157,7 @@
       "description": "Hearthroot garden hoe: garden hoe. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17207,7 +17207,7 @@
       "description": "Hearthroot 14-tine bow rake: 14-tine bow rake. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17257,7 +17257,7 @@
       "description": "Hearthroot 4-tine digging fork: 4-tine digging fork. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17307,7 +17307,7 @@
       "description": "Hearthroot 8-inch pruning shears: 8-inch pruning shears. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17357,7 +17357,7 @@
       "description": "Hearthroot 28-inch bypass loppers: 28-inch bypass loppers. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17407,7 +17407,7 @@
       "description": "Hearthroot manual post-hole digger: manual post-hole digger. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17457,7 +17457,7 @@
       "description": "Hearthroot fencing pliers: fencing pliers. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17507,7 +17507,7 @@
       "description": "Hearthroot 50 ft irrigation repair kit: 50 ft irrigation repair kit. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "multi-component kit",
@@ -17557,7 +17557,7 @@
       "description": "Hearthroot hand seed spreader: hand seed spreader. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "consumable",
@@ -17606,7 +17606,7 @@
       "description": "Hearthroot soil moisture and pH tester: soil moisture and pH tester. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "electromechanical",
@@ -17656,7 +17656,7 @@
       "description": "Hearthroot 6-cubic-foot wheelbarrow: 6-cubic-foot wheelbarrow. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17706,7 +17706,7 @@
       "description": "Hearthroot manual grain scoop: manual grain scoop. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17756,7 +17756,7 @@
       "description": "Hearthroot canning jar lifter and funnel kit: canning jar lifter and funnel kit. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "multi-component kit",
@@ -17806,7 +17806,7 @@
       "description": "Hearthroot 12-inch livestock hoof trimmer: 12-inch livestock hoof trimmer. Farm & Garden equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Farm & Garden",
       "durability": {
         "class": "durable equipment",
@@ -17856,7 +17856,7 @@
       "description": "Trailforge 1-1/2 lb camp hatchet: 1-1/2 lb camp hatchet. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -17906,7 +17906,7 @@
       "description": "Trailforge 3-1/2 lb felling axe: 3-1/2 lb felling axe. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -17956,7 +17956,7 @@
       "description": "Trailforge 8-inch folding pruning saw: 8-inch folding pruning saw. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -18006,7 +18006,7 @@
       "description": "Trailforge 21-inch bow saw: 21-inch bow saw. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -18056,7 +18056,7 @@
       "description": "Trailforge compact entrenching shovel: compact entrenching shovel. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -18106,7 +18106,7 @@
       "description": "Trailforge outdoor multitool: outdoor multitool. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -18156,7 +18156,7 @@
       "description": "Trailforge camp knife sharpening kit: camp knife sharpening kit. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "multi-component kit",
@@ -18206,7 +18206,7 @@
       "description": "Trailforge field sewing repair kit: field sewing repair kit. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "multi-component kit",
@@ -18256,7 +18256,7 @@
       "description": "Trailforge camp cordage repair kit: camp cordage repair kit. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "multi-component kit",
@@ -18306,7 +18306,7 @@
       "description": "Trailforge hand-crank wood auger: hand-crank wood auger. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -18356,7 +18356,7 @@
       "description": "Trailforge 24-inch splitting maul: 24-inch splitting maul. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "durable equipment",
@@ -18406,7 +18406,7 @@
       "description": "Trailforge folding camp tool roll: folding camp tool roll. Outdoor & Off-grid equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Outdoor & Off-grid",
       "durability": {
         "class": "multi-component kit",
@@ -18456,7 +18456,7 @@
       "description": "Voltaris Technologies 32-bit precision driver kit: 32-bit precision driver kit. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "multi-component kit",
@@ -18506,7 +18506,7 @@
       "description": "Voltaris Technologies plastic spudger set: plastic spudger set. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "multi-component kit",
@@ -18556,7 +18556,7 @@
       "description": "Voltaris Technologies 60 W soldering station: 60 W soldering station. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "electromechanical",
@@ -18606,7 +18606,7 @@
       "description": "Voltaris Technologies desoldering pump and braid kit: desoldering pump and braid kit. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "multi-component kit",
@@ -18656,7 +18656,7 @@
       "description": "Voltaris Technologies digital multimeter: digital multimeter. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "electromechanical",
@@ -18706,7 +18706,7 @@
       "description": "Voltaris Technologies network cable tester: network cable tester. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "electromechanical",
@@ -18756,7 +18756,7 @@
       "description": "Voltaris Technologies wire stripper and cutter: wire stripper and cutter. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "durable equipment",
@@ -18806,7 +18806,7 @@
       "description": "Voltaris Technologies ratcheting crimp tool: ratcheting crimp tool. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "durable equipment",
@@ -18856,7 +18856,7 @@
       "description": "Voltaris Technologies RJ45 termination kit: RJ45 termination kit. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "multi-component kit",
@@ -18906,7 +18906,7 @@
       "description": "Voltaris Technologies 24-inch ESD work mat: 24-inch ESD work mat. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "durable equipment",
@@ -18956,7 +18956,7 @@
       "description": "Voltaris Technologies LED inspection magnifier: LED inspection magnifier. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "durable equipment",
@@ -19006,7 +19006,7 @@
       "description": "Voltaris Technologies small-parts organizer: small-parts organizer. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "durable equipment",
@@ -19056,7 +19056,7 @@
       "description": "Voltaris Technologies USB power diagnostic meter: USB power diagnostic meter. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "durable equipment",
@@ -19106,7 +19106,7 @@
       "description": "Voltaris Technologies precision tweezer set: precision tweezer set. Electronics & Computing equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Electronics & Computing",
       "durability": {
         "class": "multi-component kit",
@@ -19156,7 +19156,7 @@
       "description": "Vanguard Field Systems rescue seatbelt cutter: rescue seatbelt cutter. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "durable equipment",
@@ -19206,7 +19206,7 @@
       "description": "Vanguard Field Systems emergency window breaker: emergency window breaker. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "durable equipment",
@@ -19256,7 +19256,7 @@
       "description": "Vanguard Field Systems 24-inch rescue pry bar: 24-inch rescue pry bar. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "durable equipment",
@@ -19306,7 +19306,7 @@
       "description": "Vanguard Field Systems 18-inch compact bolt cutters: 18-inch compact bolt cutters. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "durable equipment",
@@ -19356,7 +19356,7 @@
       "description": "Vanguard Field Systems portable scene light: portable scene light. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "electromechanical",
@@ -19406,7 +19406,7 @@
       "description": "Vanguard Field Systems first-response tool roll: first-response tool roll. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "multi-component kit",
@@ -19456,7 +19456,7 @@
       "description": "Vanguard Field Systems 100 ft barrier tape roll: 100 ft barrier tape roll. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "consumable",
@@ -19505,7 +19505,7 @@
       "description": "Vanguard Field Systems telescoping inspection mirror: telescoping inspection mirror. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "durable equipment",
@@ -19555,7 +19555,7 @@
       "description": "Vanguard Field Systems vehicle emergency tool kit: vehicle emergency tool kit. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "multi-component kit",
@@ -19605,7 +19605,7 @@
       "description": "Vanguard Field Systems folding rescue shovel: folding rescue shovel. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "durable equipment",
@@ -19655,7 +19655,7 @@
       "description": "Vanguard Field Systems field repair multitool kit: field repair multitool kit. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "multi-component kit",
@@ -19705,7 +19705,7 @@
       "description": "Vanguard Field Systems industrial cable shear: industrial cable shear. Emergency & Field equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Emergency & Field",
       "durability": {
         "class": "durable equipment",
@@ -19755,7 +19755,7 @@
       "description": "Hartwell universal cleaning rod kit: universal cleaning rod kit. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "multi-component kit",
@@ -19805,7 +19805,7 @@
       "description": "Hartwell caliber brush assortment: caliber brush assortment. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "multi-component kit",
@@ -19855,7 +19855,7 @@
       "description": "Hartwell bore-cleaning patch pack: bore-cleaning patch pack. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "consumable",
@@ -19904,7 +19904,7 @@
       "description": "Hartwell padded firearm bench vise: padded firearm bench vise. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "durable equipment",
@@ -19954,7 +19954,7 @@
       "description": "Hartwell 36-inch protective bench mat: 36-inch protective bench mat. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "durable equipment",
@@ -20004,7 +20004,7 @@
       "description": "Hartwell non-marring punch set: non-marring punch set. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "multi-component kit",
@@ -20054,7 +20054,7 @@
       "description": "Hartwell precision gunsmith driver set: precision gunsmith driver set. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "multi-component kit",
@@ -20104,7 +20104,7 @@
       "description": "Hartwell flexible inspection light: flexible inspection light. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "durable equipment",
@@ -20154,7 +20154,7 @@
       "description": "Hartwell lockable maintenance tool case: lockable maintenance tool case. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "durable equipment",
@@ -20204,7 +20204,7 @@
       "description": "Hartwell silicone cleaning cloth pack: silicone cleaning cloth pack. Firearm Care & Bench equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Firearm Care & Bench",
       "durability": {
         "class": "consumable",
@@ -20253,7 +20253,7 @@
       "description": "Cindrix Essentials household 32-piece tool kit: household 32-piece tool kit. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "multi-component kit",
@@ -20303,7 +20303,7 @@
       "description": "Cindrix Essentials 16 oz homeowner hammer: 16 oz homeowner hammer. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "durable equipment",
@@ -20353,7 +20353,7 @@
       "description": "Cindrix Essentials 6-piece basic screwdriver set: 6-piece basic screwdriver set. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "multi-component kit",
@@ -20403,7 +20403,7 @@
       "description": "Cindrix Essentials 16 ft tape measure: 16 ft tape measure. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "durable equipment",
@@ -20453,7 +20453,7 @@
       "description": "Cindrix Essentials compact utility knife: compact utility knife. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "durable equipment",
@@ -20503,7 +20503,7 @@
       "description": "Cindrix Essentials 12 V household drill kit: 12 V household drill kit. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "electromechanical",
@@ -20553,7 +20553,7 @@
       "description": "Cindrix Essentials 4 ft step ladder: 4 ft step ladder. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "durable equipment",
@@ -20603,7 +20603,7 @@
       "description": "Cindrix Essentials 12-bin hardware organizer: 12-bin hardware organizer. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "durable equipment",
@@ -20653,7 +20653,7 @@
       "description": "Cindrix Essentials picture hanging tool kit: picture hanging tool kit. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "multi-component kit",
@@ -20703,7 +20703,7 @@
       "description": "Cindrix Essentials home plumbing wrench kit: home plumbing wrench kit. Homeowner Basics equipment for appropriate maintenance, repair or field tasks; use only where the existing rules recognize a suitable tool. Includes the named unit or set only; power, supplies and attachments are separate unless expressly listed. No automatic skill or combat bonus.",
       "listing_policy": "one SKU; store-specific stock and checkout; cross-listing must reference this ID",
       "archetype": null,
-      "source_catalog": "notes/MARKET-TOOLS-PRODUCTS.json",
+      "source_catalog": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
       "department": "Homeowner Basics",
       "durability": {
         "class": "multi-component kit",
@@ -20776,7 +20776,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-002",
@@ -20826,7 +20826,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-003",
@@ -20876,7 +20876,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-004",
@@ -20926,7 +20926,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-005",
@@ -20976,7 +20976,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-006",
@@ -21026,7 +21026,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-007",
@@ -21076,7 +21076,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-008",
@@ -21126,7 +21126,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-009",
@@ -21176,7 +21176,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-010",
@@ -21226,7 +21226,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-011",
@@ -21276,7 +21276,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-012",
@@ -21326,7 +21326,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-013",
@@ -21376,7 +21376,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-014",
@@ -21426,7 +21426,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-015",
@@ -21476,7 +21476,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-016",
@@ -21525,7 +21525,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-017",
@@ -21575,7 +21575,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-018",
@@ -21625,7 +21625,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-019",
@@ -21675,7 +21675,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-020",
@@ -21725,7 +21725,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-021",
@@ -21775,7 +21775,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-022",
@@ -21825,7 +21825,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-023",
@@ -21875,7 +21875,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-024",
@@ -21925,7 +21925,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-025",
@@ -21975,7 +21975,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-026",
@@ -22025,7 +22025,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-027",
@@ -22075,7 +22075,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-028",
@@ -22125,7 +22125,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-029",
@@ -22175,7 +22175,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-030",
@@ -22225,7 +22225,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-031",
@@ -22275,7 +22275,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-032",
@@ -22325,7 +22325,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-033",
@@ -22375,7 +22375,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-034",
@@ -22425,7 +22425,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-035",
@@ -22475,7 +22475,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-036",
@@ -22525,7 +22525,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-037",
@@ -22575,7 +22575,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-038",
@@ -22625,7 +22625,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-039",
@@ -22675,7 +22675,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-040",
@@ -22725,7 +22725,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-041",
@@ -22775,7 +22775,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-042",
@@ -22825,7 +22825,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-043",
@@ -22875,7 +22875,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-044",
@@ -22925,7 +22925,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-045",
@@ -22975,7 +22975,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-046",
@@ -23025,7 +23025,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-047",
@@ -23075,7 +23075,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-048",
@@ -23125,7 +23125,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-049",
@@ -23175,7 +23175,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-050",
@@ -23225,7 +23225,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-051",
@@ -23275,7 +23275,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-052",
@@ -23325,7 +23325,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-053",
@@ -23375,7 +23375,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-054",
@@ -23425,7 +23425,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-055",
@@ -23475,7 +23475,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-056",
@@ -23525,7 +23525,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-057",
@@ -23574,7 +23574,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-058",
@@ -23624,7 +23624,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-059",
@@ -23674,7 +23674,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-060",
@@ -23724,7 +23724,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-061",
@@ -23774,7 +23774,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-062",
@@ -23824,7 +23824,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-063",
@@ -23874,7 +23874,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-064",
@@ -23924,7 +23924,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-065",
@@ -23974,7 +23974,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-066",
@@ -24024,7 +24024,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-067",
@@ -24074,7 +24074,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-068",
@@ -24124,7 +24124,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-069",
@@ -24174,7 +24174,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-070",
@@ -24224,7 +24224,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-071",
@@ -24274,7 +24274,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-072",
@@ -24324,7 +24324,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-073",
@@ -24374,7 +24374,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-074",
@@ -24424,7 +24424,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-075",
@@ -24473,7 +24473,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-076",
@@ -24523,7 +24523,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-077",
@@ -24573,7 +24573,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-078",
@@ -24623,7 +24623,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-079",
@@ -24673,7 +24673,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-080",
@@ -24723,7 +24723,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-081",
@@ -24773,7 +24773,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-082",
@@ -24823,7 +24823,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-083",
@@ -24873,7 +24873,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-084",
@@ -24923,7 +24923,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-085",
@@ -24973,7 +24973,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-086",
@@ -25023,7 +25023,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-087",
@@ -25073,7 +25073,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-088",
@@ -25123,7 +25123,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-089",
@@ -25172,7 +25172,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-090",
@@ -25222,7 +25222,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-091",
@@ -25272,7 +25272,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-092",
@@ -25322,7 +25322,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-093",
@@ -25372,7 +25372,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-094",
@@ -25422,7 +25422,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-095",
@@ -25472,7 +25472,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-096",
@@ -25522,7 +25522,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-097",
@@ -25572,7 +25572,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-098",
@@ -25622,7 +25622,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-099",
@@ -25672,7 +25672,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-100",
@@ -25722,7 +25722,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-101",
@@ -25772,7 +25772,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-102",
@@ -25822,7 +25822,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-103",
@@ -25872,7 +25872,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-104",
@@ -25922,7 +25922,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-105",
@@ -25971,7 +25971,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-106",
@@ -26021,7 +26021,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-107",
@@ -26071,7 +26071,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-108",
@@ -26121,7 +26121,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-109",
@@ -26171,7 +26171,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-110",
@@ -26221,7 +26221,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "mechanics_status": "profile_required",
       "weight_basis": "estimated curb weight; vehicle profile pending"
     },
@@ -26273,7 +26273,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "mechanics_status": "profile_required",
       "weight_basis": "estimated curb weight; vehicle profile pending"
     },
@@ -26325,7 +26325,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "mechanics_status": "profile_required",
       "weight_basis": "estimated curb weight; vehicle profile pending"
     },
@@ -26377,7 +26377,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "mechanics_status": "profile_required",
       "weight_basis": "estimated curb weight; vehicle profile pending"
     },
@@ -26429,7 +26429,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-115",
@@ -26479,7 +26479,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-116",
@@ -26529,7 +26529,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-117",
@@ -26579,7 +26579,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-118",
@@ -26629,7 +26629,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-119",
@@ -26679,7 +26679,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-120",
@@ -26729,7 +26729,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-121",
@@ -26779,7 +26779,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-122",
@@ -26829,7 +26829,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-123",
@@ -26879,7 +26879,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-124",
@@ -26929,7 +26929,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-125",
@@ -26979,7 +26979,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-126",
@@ -27029,7 +27029,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-127",
@@ -27079,7 +27079,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-128",
@@ -27129,7 +27129,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-129",
@@ -27179,7 +27179,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-130",
@@ -27229,7 +27229,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-131",
@@ -27279,7 +27279,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-132",
@@ -27329,7 +27329,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-133",
@@ -27379,7 +27379,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-134",
@@ -27429,7 +27429,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-135",
@@ -27479,7 +27479,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-136",
@@ -27529,7 +27529,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-137",
@@ -27579,7 +27579,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-138",
@@ -27629,7 +27629,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-139",
@@ -27679,7 +27679,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-140",
@@ -27729,7 +27729,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-141",
@@ -27779,7 +27779,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-142",
@@ -27829,7 +27829,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-143",
@@ -27879,7 +27879,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-144",
@@ -27929,7 +27929,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-EQ-145",
@@ -27978,7 +27978,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-001",
@@ -28028,7 +28028,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-002",
@@ -28078,7 +28078,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-003",
@@ -28128,7 +28128,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-004",
@@ -28178,7 +28178,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-005",
@@ -28228,7 +28228,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-006",
@@ -28278,7 +28278,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-007",
@@ -28328,7 +28328,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-008",
@@ -28378,7 +28378,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-009",
@@ -28428,7 +28428,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-010",
@@ -28478,7 +28478,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-011",
@@ -28528,7 +28528,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-012",
@@ -28578,7 +28578,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-013",
@@ -28628,7 +28628,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-014",
@@ -28678,7 +28678,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-015",
@@ -28728,7 +28728,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-016",
@@ -28778,7 +28778,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-017",
@@ -28828,7 +28828,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-018",
@@ -28878,7 +28878,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-019",
@@ -28928,7 +28928,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-020",
@@ -28978,7 +28978,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-021",
@@ -29028,7 +29028,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-022",
@@ -29078,7 +29078,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-023",
@@ -29128,7 +29128,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-FW-024",
@@ -29178,7 +29178,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-AX-001",
@@ -29228,7 +29228,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "AR-pattern"
     },
     {
@@ -29279,7 +29279,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "AR-pattern; included with FW-006"
     },
     {
@@ -29330,7 +29330,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "AR-pattern"
     },
     {
@@ -29381,7 +29381,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "P308 only"
     },
     {
@@ -29432,7 +29432,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "DMR only"
     },
     {
@@ -29483,7 +29483,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "pistol-V9 only"
     },
     {
@@ -29534,7 +29534,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "pistol-C9 only"
     },
     {
@@ -29585,7 +29585,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "pistol-H45 only"
     },
     {
@@ -29636,7 +29636,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "K9 only"
     },
     {
@@ -29687,7 +29687,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "S9 only"
     },
     {
@@ -29738,7 +29738,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "PDW only"
     },
     {
@@ -29789,7 +29789,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "revolver-M38/M357, if cylinder profile matches"
     },
     {
@@ -29840,7 +29840,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "revolver-M38/M357"
     },
     {
@@ -29891,7 +29891,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "FW-023 or FW-024 **with matching feed type**"
     },
     {
@@ -29942,7 +29942,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "FW-020 only"
     },
     {
@@ -29993,7 +29993,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "FW-011 only"
     },
     {
@@ -30044,7 +30044,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "optic-rail"
     },
     {
@@ -30095,7 +30095,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "optic-rail"
     },
     {
@@ -30146,7 +30146,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "optic-rail"
     },
     {
@@ -30197,7 +30197,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "optic-rail"
     },
     {
@@ -30248,7 +30248,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible scope mounting profile"
     },
     {
@@ -30299,7 +30299,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible scope mounting profile"
     },
     {
@@ -30350,7 +30350,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible sight mounting profile"
     },
     {
@@ -30401,7 +30401,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible sight mounting profile"
     },
     {
@@ -30452,7 +30452,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "front-rail, compatible handguard"
     },
     {
@@ -30503,7 +30503,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "front-rail, compatible handguard"
     },
     {
@@ -30554,7 +30554,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "front-rail, compatible handguard"
     },
     {
@@ -30605,7 +30605,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible accessory rail"
     },
     {
@@ -30656,7 +30656,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible accessory rail; restricted"
     },
     {
@@ -30707,7 +30707,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible accessory rail"
     },
     {
@@ -30758,7 +30758,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible accessory rail"
     },
     {
@@ -30809,7 +30809,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible support mount"
     },
     {
@@ -30860,7 +30860,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "sling-point"
     },
     {
@@ -30911,7 +30911,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "sling-point"
     },
     {
@@ -30962,7 +30962,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible stock profile"
     },
     {
@@ -31013,7 +31013,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "AR-pattern with supported stock interface"
     },
     {
@@ -31064,7 +31064,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "AR-pattern with supported interface"
     },
     {
@@ -31115,7 +31115,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "supported rifle/pistol profile only"
     },
     {
@@ -31166,7 +31166,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "length class compatible"
     },
     {
@@ -31217,7 +31217,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "weapon-family appropriate"
     },
     {
@@ -31268,7 +31268,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "matching powered accessory"
     },
     {
@@ -31319,7 +31319,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "matching optic size"
     },
     {
@@ -31370,7 +31370,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "only weapon entries permitting an adapter"
     },
     {
@@ -31421,7 +31421,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatibility": "compatible shotgun stock/receiver profile"
     },
     {
@@ -31471,7 +31471,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-001/002/017/018"
     },
     {
@@ -31521,7 +31521,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-003"
     },
     {
@@ -31571,7 +31571,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-004"
     },
     {
@@ -31621,7 +31621,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-005"
     },
     {
@@ -31671,7 +31671,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-006/007; FW-023 uses separately supplied compatible linked ammunition"
     },
     {
@@ -31721,7 +31721,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-008/009; no automatic 7.62×51 compatibility"
     },
     {
@@ -31771,7 +31771,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-010"
     },
     {
@@ -31821,7 +31821,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-011/021"
     },
     {
@@ -31871,7 +31871,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-012"
     },
     {
@@ -31921,7 +31921,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-013/016; shell type is scenario-specific"
     },
     {
@@ -31971,7 +31971,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-014"
     },
     {
@@ -32021,7 +32021,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-015"
     },
     {
@@ -32071,7 +32071,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-019"
     },
     {
@@ -32121,7 +32121,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-020 only; fictional cartridge inspired by .338 Lapua Magnum, no assumed real-world interchange"
     },
     {
@@ -32171,7 +32171,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-022; game supply abstraction, not a real loading recipe"
     },
     {
@@ -32221,7 +32221,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-023 only, matching fictional feed"
     },
     {
@@ -32271,7 +32271,7 @@
         ],
         "state_semantics": "sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md",
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
       "compatible_firearms": "FW-024 only, matching fictional feed"
     },
     {
@@ -32322,7 +32322,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-002",
@@ -32372,7 +32372,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-003",
@@ -32422,7 +32422,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-004",
@@ -32472,7 +32472,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-005",
@@ -32522,7 +32522,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-006",
@@ -32572,7 +32572,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-007",
@@ -32622,7 +32622,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-008",
@@ -32672,7 +32672,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-009",
@@ -32722,7 +32722,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-010",
@@ -32772,7 +32772,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-011",
@@ -32822,7 +32822,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-012",
@@ -32872,7 +32872,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-013",
@@ -32922,7 +32922,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-014",
@@ -32972,7 +32972,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-015",
@@ -33022,7 +33022,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "SKU-KN-016",
@@ -33072,7 +33072,7 @@
         ],
         "state_semantics": "serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable"
       },
-      "source_document": "manuals/CORE-EQUIPMENT-DRAFT.md"
+      "source_document": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md"
     },
     {
       "id": "EXP-0001",

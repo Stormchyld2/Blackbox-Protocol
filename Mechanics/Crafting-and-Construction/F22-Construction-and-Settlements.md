@@ -10,7 +10,7 @@ Use F21 project contract with land/access, dependencies, labor, materials, tools
 Leadership/authority F16, factions F23, markets F18, world events F24. Standard summary and project queue; Advanced capacity, labor and upkeep; Simulation linked production and population trends. Example clinic installed capacity10, staffing6, supplies4 delivers at most4 service units; construction alone does not create care. Settlement sheet, map, facility and population tracker. Provisional capacity abstraction requires F36 calibration; actual construction and service tables remain production content.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md, Outstanding work 7.4 (construction). That section is authoritative where it fills values this file left to calibration.
+User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.4 (construction). That section is authoritative where it fills values this file left to calibration.
 
 ## Reference verification (2026-11-26)
 

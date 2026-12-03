@@ -3,11 +3,11 @@ let checks=0;
 const eq=(a,b,m)=>{if(a!==b)throw Error('failure '+(m||'')+' got '+a+' want '+b);checks++};
 const ok=(c,m)=>{if(!c)throw Error('failure '+m);checks++};
 const rd=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const F11A=rd('docs/rules/core-rules/F11A-Standard-Actions.md');
-const F14A=rd('docs/rules/core-rules/F14A-Fear-and-Pressure-Examples.md');
-const F28A=rd('docs/rules/publishing-and-tools/F28A-Hero-Resource-and-Shared-Resolve.md');
-const F15A=rd('docs/rules/world-systems/F15A-Physical-Security-and-Entry.md');
-const F15B=rd('docs/rules/world-systems/F15B-Technology-Intrusion.md');
+const F11A=rd('Rules/Combat-and-Health/F11A-Standard-Actions.md');
+const F14A=rd('Rules/Combat-and-Health/F14A-Fear-and-Pressure-Examples.md');
+const F28A=rd('Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md');
+const F15A=rd('Rules/World-Systems/F15A-Physical-Security-and-Entry.md');
+const F15B=rd('Rules/World-Systems/F15B-Technology-Intrusion.md');
 for(const [n,t] of Object.entries({F11A,F14A,F28A,F15A,F15B})){
   ok(n==='F15A'?/Stage 1 task scope and retention of existing skills and competencies are owner-approved/.test(t)&&/granular procedures remain proposed/.test(t):n==='F15B'?/three-state alert scope and fictional causality are owner-approved/.test(t)&&/granular procedures remain proposed/.test(t):/Proposed/.test(t),n+' approval boundary');
   ok(/judgment-call register/i.test(t),n+' has a judgment-call register');

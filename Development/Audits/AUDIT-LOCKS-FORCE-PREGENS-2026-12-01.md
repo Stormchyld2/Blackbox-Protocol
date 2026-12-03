@@ -1,6 +1,6 @@
 # Audit: lock and security grades, force-clash numbers, six pregenerated characters
 
-Date: 2026-12-01. Status: **review, nothing approved.** Sources: F15A, F12C, `notes/PREGENERATED-CHARACTERS.md`. The numbers below are exact enumerations (`tools/audit/audit-numbers.mjs`, asserted by `tests/audit-locks-force-reference.test.mjs`). They show what the Proposed values *do*; they do not decide whether that is right. Jason's ruling is needed on each flagged item.
+Date: 2026-12-01. Status: **review, nothing approved.** Sources: F15A, F12C, `World/Characters/PREGENERATED-CHARACTERS.md`. The numbers below are exact enumerations (`tools/audit/audit-numbers.mjs`, asserted by `tests/audit-locks-force-reference.test.mjs`). They show what the Proposed values *do*; they do not decide whether that is right. Jason's ruling is needed on each flagged item.
 
 ## 1. Lock and security grades (F15A section 3)
 
@@ -47,7 +47,7 @@ For Jason: **C1** Keep +10 per step, or reduce to +5 so skill and ground matter 
 
 `tests/pregen-canon-reference.test.mjs` (989 assertions) re-derives all six from canon: seven attributes (350, 15 to 80), every derived stat, 30-skill base, occupational and personal points, occupation profile match, baseline grants, competency costs, CDR, kits against the starting-inventory data and catalogue, and the six-field background standard. **No inconsistency found and nothing was changed**; the old five-attribute model is absent and Initiative is floor((DEX+PER)/2) for all six.
 
-The header of `notes/PREGENERATED-CHARACTERS.md` previously said "pre-revision, awaiting review"; it now records this re-check. Review 2 in `notes/PREGEN-APPROVAL-REVIEW.md` lists what only Jason can settle: approval of the six as written, the unspent competency points (Elena 2, Priya 6, Samuel 2), default funds/contacts/access versus GM-set, and the sheet print test and PT-08.
+The header of `World/Characters/PREGENERATED-CHARACTERS.md` previously said "pre-revision, awaiting review"; it now records this re-check. Review 2 in `Development/Audits/PREGEN-APPROVAL-REVIEW.md` lists what only Jason can settle: approval of the six as written, the unspent competency points (Elena 2, Priya 6, Samuel 2), default funds/contacts/access versus GM-set, and the sheet print test and PT-08.
 
 ## 4. Jason's rulings needed
 

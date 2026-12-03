@@ -1,5 +1,5 @@
 # GM-09 — Survival and Resource Reference
-**Sources:** `notes/DESIGN-NOTES.md` F17, F19–F20, §7.3; §§4.3–4.4. **Status:** Deprivation correction and Standard lookup approved 2026-11-30 (Block 2 decision sheet); human playtest required.
+**Sources:** `Development/DESIGN-NOTES.md` F17, F19–F20, §7.3; §§4.3–4.4. **Status:** Deprivation correction and Standard lookup approved 2026-11-30 (Block 2 decision sheet); human playtest required.
 
 ## Daily baseline (approved)
 | Resource | Default demand |

@@ -49,4 +49,4 @@ Incremental CDR per hour is constant across levels for a given complexity, becau
 
 ## Subsequent approved revision
 
-The user subsequently approved accelerated, practical and downtime-blended learning and a lower c6/c7 base-hour scale. See `notes/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. The analysis above is a historical pre-revision baseline; its prior recommendation to retain unchanged hours is superseded. Catalogue migration has since been completed; updated balance and cross-source testing remain separate work.
+The user subsequently approved accelerated, practical and downtime-blended learning and a lower c6/c7 base-hour scale. See `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. The analysis above is a historical pre-revision baseline; its prior recommendation to retain unchanged hours is superseded. Catalogue migration has since been completed; updated balance and cross-source testing remain separate work.

@@ -1,5 +1,5 @@
 # GM-01 — Difficulty and Checks Quick Reference
-**Status:** Canonical-source-derived printable GM aid; no new mechanics. **Sources:** `notes/DESIGN-NOTES.md` R01–R06; F11, F15–F16. Use alongside the complete rules.
+**Status:** Canonical-source-derived printable GM aid; no new mechanics. **Sources:** `Development/DESIGN-NOTES.md` R01–R06; F11, F15–F16. Use alongside the complete rules.
 
 ## Before the roll
 1. Is the attempt feasible? If impossible, explain the barrier; if routine and uncontested, resolve without rolling.

@@ -14,7 +14,7 @@ In 2026, continental travel, trade and public institutions remain functional. So
 ## Dossiers
 - [United States](G01-US-PUBLIC-HISTORY.md)
 - [Canada](G01-CA-PUBLIC-HISTORY.md)
-- [Restricted companion](G01-GM-COMPANION.md) — editorial/GM reference only, not for player publication.
+- [Restricted companion](../../GM-Classified/G01-GM-COMPANION.md) — editorial/GM reference only, not for player publication.
 
 ## Coverage limits
 Initial national narratives and event entries only. State, province, territory, Indigenous nation, city and fictional locality profiles remain staged work. Detailed thematic histories, cultural and scientific milestones, military histories and verified source notes require further development in HW-09–15. No new borders, real political culpability, nationwide civil war or predetermined collapse established.

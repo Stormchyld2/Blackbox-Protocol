@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const d=read('docs/rules/characters/F10A-Everyday-Life-and-Personal-Development.md');
-const p=read('docs/rules/world-systems/F22A-Property-and-Headquarters.md');
-const e=read('docs/rules/world-systems/F19D-Exploration-and-Extended-Activities.md');
-const g=read('docs/gm-support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md');
-const s=read('docs/manuscripts/solo-introduction/THE-LATE-RETURN.md');
-const r=read('notes/BLOCKS-5-7-COMPLETION-REVIEW.md');
+const d=read('Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md');
+const p=read('Rules/World-Systems/F22A-Property-and-Headquarters.md');
+const e=read('Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md');
+const g=read('Resources/GM-Support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md');
+const s=read('Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md');
+const r=read('Development/Audits/BLOCKS-5-7-COMPLETION-REVIEW.md');
 assert.equal(r.split('\n').filter(l=>/^\| [567]\.\d /.test(l)).length,15);
 assert.equal([2,0,3,1].reduce((a,b)=>a+b,0),6);
 assert.equal(55+Math.min(2,2)*5-20,45);

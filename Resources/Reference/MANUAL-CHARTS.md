@@ -289,4 +289,4 @@ Remove the retired CDR gate column entirely when typesetting competency examples
 
 ## MC-03 approved training confirmation (2026-11-26)
 
-Complexities 1–5 retain the prior approved values. Complexity 6 levels I–V: **50, 100, 200, 400, 1600** (total **2350**). Complexity 7 levels I–V: **90, 180, 360, 720, 2880** (total **4230**). Early tiers I–IV are halved for complexity 6–7; level V remains apex-tier. The definitive algorithm is in `notes/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. The MC-03 table near the top of this document now contains the final approved values; no alternative MC-03 training table remains.
+Complexities 1–5 retain the prior approved values. Complexity 6 levels I–V: **50, 100, 200, 400, 1600** (total **2350**). Complexity 7 levels I–V: **90, 180, 360, 720, 2880** (total **4230**). Early tiers I–IV are halved for complexity 6–7; level V remains apex-tier. The definitive algorithm is in `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. The MC-03 table near the top of this document now contains the final approved values; no alternative MC-03 training table remains.

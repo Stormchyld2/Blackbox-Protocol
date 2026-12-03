@@ -45,7 +45,7 @@ The entire Dead Zone world is divided into exactly 21 geographical regions. This
 | DZ-R21 | Southern Ocean Reach | 4 |
 | | Total | 78 |
 
-Authority: `lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md` and `08B-DEAD-ZONE-SETTLEMENT-FORMATION.md`. Existing fictional regions remain local subregions.
+Authority: `History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md` and `08B-DEAD-ZONE-SETTLEMENT-FORMATION.md`. Existing fictional regions remain local subregions.
 
 ## Website filtering
 Dead Zone Suppliers uses cascading Region → Settlement → Supplier branch filters, with an optional item search across the selected scope. Changing region clears incompatible settlement selections. All-regions and all-settlements views remain available. Chain identity determines the shared inventory; settlement identity determines local price and payment. Existing 15 chain brands are preserved; no additional chain brands without owner approval.
@@ -54,4 +54,4 @@ Dead Zone Suppliers uses cascading Region → Settlement → Supplier branch fil
 DZ-01 worldwide settlement register; DZ-02 regional factions; DZ-03 settlement profiles and histories; DZ-04 currencies, economies and trade routes; DZ-05 dedicated equipment catalogue; DZ-06 named suppliers and proprietors; DZ-07 inventories and prices; DZ-08 website integration; DZ-09 application integration; DZ-10 continuity, balance and technical verification.
 
 ## Source relationships
-Preserve notes/REGIONS-AND-SETTLEMENTS.md, notes/ORGANIZATIONS.md, lore/factions/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md, lore/history-expansion/08-DEAD-ZONE-HISTORY.md and F18/F22/F23 rules. Audit for additional established settlements before finalizing the 78. Do not duplicate identities or invent universal currency. This record establishes scope, not completion of the work blocks.
+Preserve World/Setting/REGIONS-AND-SETTLEMENTS.md, World/Setting/ORGANIZATIONS.md, History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md, History/Dead-Zone/08-DEAD-ZONE-HISTORY.md and F18/F22/F23 rules. Audit for additional established settlements before finalizing the 78. Do not duplicate identities or invent universal currency. This record establishes scope, not completion of the work blocks.

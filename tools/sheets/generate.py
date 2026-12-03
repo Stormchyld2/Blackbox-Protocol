@@ -1,7 +1,7 @@
 """Generate printable Blackbox character sheet and trackers from approved fields.
 
-Every field, formula and threshold printed here is copied from notes/DESIGN-NOTES.md
-(Sections 3, 4, 5, 7, R01-R04, CCDD-12/19/20), notes/MANUAL-CHARTS.md and the F11/F11A/F12A/F12B
+Every field, formula and threshold printed here is copied from Development/DESIGN-NOTES.md
+(Sections 3, 4, 5, 7, R01-R04, CCDD-12/19/20), Resources/Reference/MANUAL-CHARTS.md and the F11/F11A/F12A/F12B
 rules files (2026-11-30 canon: rolled D20 initiative, stacked armor cap 3, conditions). Nothing new.
 """
 import sys, pathlib

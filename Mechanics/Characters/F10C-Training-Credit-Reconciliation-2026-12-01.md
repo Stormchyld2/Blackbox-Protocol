@@ -1,6 +1,6 @@
 # F10C: Competencies page reconciled with the training rules (2026-12-01)
 
-Review only: no rule here is new and no canon changes. Compares the mockup's page 2 (Competencies & Advancement) with F09, F10, F10B and notes/SKILL-NOTES.md (approved training progression 2026-11-26).
+Review only: no rule here is new and no canon changes. Compares the mockup's page 2 (Competencies & Advancement) with F09, F10, F10B and Mechanics/Characters/SKILL-NOTES.md (approved training progression 2026-11-26).
 
 ## What the mockup shows and what canon says
 | Mockup | Canon | Verdict |

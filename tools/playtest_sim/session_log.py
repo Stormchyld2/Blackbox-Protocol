@@ -1,5 +1,5 @@
 """5. Narrative sample sessions: the dice for every check, seeded so the log is reproducible.
-The prose write-up is in notes/PLAYTEST-SIMULATION-1.md; this prints the raw roll log."""
+The prose write-up is in Development/Playtesting/PLAYTEST-SIMULATION-1.md; this prints the raw roll log."""
 import random, sys
 from rules import check, opposed, harm, severity, NAMES, clamp, pressure_event, stress_band, STD, STRONG, CFAIL
 rng = random.Random(int(sys.argv[1]) if len(sys.argv) > 1 else 25)

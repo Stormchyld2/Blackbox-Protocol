@@ -13,7 +13,7 @@
 > | Combat numbers pack marked approved by Jason (all 12 judgment calls, including bows no penalty near and -20 far, crossbow the same) | 24 | **merged** |
 > | Block 4, optional rules and Minor NPC / NPC Group terminology | 25 | **merged** |
 >
-> **Approved since this handoff was first written:** the Block 2 rulings (survival counter, stacked armor cap 3, workmanship thresholds, and the Block 2 numbers); the 12 combat-pack judgment calls (PR 24); the 15 Block 4 review decisions (`notes/BLOCK4-COMPLETION-REVIEW.md`); the terminology Minor NPC and NPC Group; the fifteen canon principles confirmed (PR 23); A-02 and A-05 recovery correction; horses as riding animals. The creator apps are reported built outside this repository.
+> **Approved since this handoff was first written:** the Block 2 rulings (survival counter, stacked armor cap 3, workmanship thresholds, and the Block 2 numbers); the 12 combat-pack judgment calls (PR 24); the 15 Block 4 review decisions (`Development/Audits/BLOCK4-COMPLETION-REVIEW.md`); the terminology Minor NPC and NPC Group; the fifteen canon principles confirmed (PR 23); A-02 and A-05 recovery correction; horses as riding animals. The creator apps are reported built outside this repository.
 >
 > **Still open, and only Jason can close them:** the unreviewed Block 1 numerical proposals (15 judgment calls in PR 20); the F20A Sleepless recovery interaction with F14 (flagged, no automatic exception); sample NPCs in Core (L11); whether to add Lock and Security specialization tags; approval of the six pregenerated characters; the physical print test of the sheets and trackers; the human tabletop playtest PT-08; Dead Zone history (deferred); the Signal Lost and Dead Zone era chapters; and the strategic-play supplement (approved for the roadmap after the first twelve books only).
 >
@@ -29,9 +29,9 @@ Repository: https://github.com/Stormchyld2/Blackbox-Protocol (default branch `ma
 
 ## 0. Paste-ready prompt for ChatGPT
 
-> You are taking over rules-writing for **Blackbox Protocol**, a tabletop role-playing game designed by Jason. Repository: https://github.com/Stormchyld2/Blackbox-Protocol. Read `notes/CHATGPT-HANDOFF-BLOCKS-3-4.md` in that repository (on branch `main` once its pull request is merged, otherwise on the branch of the pull request that adds it) and follow it exactly. It tells you the canon you must never change, what is already written, exactly which items remain (Block 3, then Block 4), and how to write, test and submit them.
+> You are taking over rules-writing for **Blackbox Protocol**, a tabletop role-playing game designed by Jason. Repository: https://github.com/Stormchyld2/Blackbox-Protocol. Read `Development/Software/CHATGPT-HANDOFF-BLOCKS-3-4.md` in that repository (on branch `main` once its pull request is merged, otherwise on the branch of the pull request that adds it) and follow it exactly. It tells you the canon you must never change, what is already written, exactly which items remain (Block 3, then Block 4), and how to write, test and submit them.
 >
-> Work in this order: (1) read `AGENTS.md`, `notes/DESIGN-NOTES.md` and the files named in section 4.1 of the handoff; (2) tell Jason which branch you are starting from and list the Block 3 items you will do; (3) write Block 3 as one pull request into `main`; (4) stop and report to Jason before starting Block 4.
+> Work in this order: (1) read `AGENTS.md`, `Development/DESIGN-NOTES.md` and the files named in section 4.1 of the handoff; (2) tell Jason which branch you are starting from and list the Block 3 items you will do; (3) write Block 3 as one pull request into `main`; (4) stop and report to Jason before starting Block 4.
 >
 > Non-negotiable rules: never overturn canon; never invent anything and present it as approved: every new number or judgment call is marked **(P)** for Proposed and listed in the file's judgment-call register and in the pull request description; never copy text, tables or wording from other games; commit often; run the repository test suite before every push; when something needs a ruling from Jason, stop and ask him a plain question instead of guessing.
 
@@ -71,9 +71,9 @@ All of the following were merged unless marked open at the time. Everything new 
 | D20 initiative, surprise, delay/ready, joiners | 16 | merged |
 | Starting inventories approved | 17 | merged |
 | Stacked armor (sum, cap 3), provisional | 18 | merged |
-| **Combat numbers pack**: F12A weapons, ranges, armor; F12B conditions, area effects, vehicles; `notes/FIREARM-COMBAT-STATS.json` | 19 | merged |
-| **Block 1**: all 20 items the benchmark found missing (F07A, F11A, F12C, F13A, F14A, F15A, F15B, F15C, F16A, F19A, F20A, F23A, F28A, GM-11, GM-12, GM-13, `notes/RANDOM-TABLES.json`) | 20 | merged |
-| **Block 2**: F09B skill examples, F18A lifestyle costs, F19B travel and exertion, F28B tone and lethality dials, GM-14 first-session checklist, GM-15 desk reference and example of play, regenerated sheets and trackers, decision sheet `notes/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md`, stale-text cleanup | 21 | open (since merged) |
+| **Combat numbers pack**: F12A weapons, ranges, armor; F12B conditions, area effects, vehicles; `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` | 19 | merged |
+| **Block 1**: all 20 items the benchmark found missing (F07A, F11A, F12C, F13A, F14A, F15A, F15B, F15C, F16A, F19A, F20A, F23A, F28A, GM-11, GM-12, GM-13, `Resources/Reference/RANDOM-TABLES.json`) | 20 | merged |
+| **Block 2**: F09B skill examples, F18A lifestyle costs, F19B travel and exertion, F28B tone and lethality dials, GM-14 first-session checklist, GM-15 desk reference and example of play, regenerated sheets and trackers, decision sheet `Development/Audits/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md`, stale-text cleanup | 21 | open (since merged) |
 
 **Which branch to start from (original instruction).** If PR 21 has merged, branch from `main`. If it has not, branch from PR 21's branch (`claude/project-thread-nqqwnb`), say so at the top of your pull request, and note that your PR sits on PR 21. Ask Jason which he wants if unsure. PR 21 has now merged, so branch from `main`.
 
@@ -97,17 +97,17 @@ None of these gates the books, but each is a half-built thing. Check each one on
 
 | # | Item | What exists | What is left to write |
 |---|---|---|---|
-| 1 | Hazards | 22 hazards H-01 to H-22 in `notes/HAZARDS-AND-ANIMALS.md`, provisional | Core hazard rules (a Core-level section using the existing D20 harm roll: fire, drowning, suffocation, electricity, radiation, heat and cold) and the Survival Handbook catalogue outline |
+| 1 | Hazards | 22 hazards H-01 to H-22 in `World/Setting/HAZARDS-AND-ANIMALS.md`, provisional | Core hazard rules (a Core-level section using the existing D20 harm roll: fire, drowning, suffocation, electricity, radiation, heat and cold) and the Survival Handbook catalogue outline |
 | 2 | Animals | 12 entries AN-01 to AN-12, provisional; mounts and animal travel are in F19A | More wildlife only if Dead Zone needs it; cross-check that animal entries match F19A. Ask Jason before adding creatures |
 | 3 | NPC archetypes | 12 archetypes, 36 profiles at Novice, Competent, Expert, provisional | An NPC template page and a plain encounter-danger guide with no challenge ratings (extend GM-02's short scaling section). Sample NPCs in Core is **Jason's decision (L11): do not decide it** |
 | 4 | Anomalies | F25 framework, 12 catalogue entries, 20 reference tests | Anomaly Compendium production notes; reconcile anomalies A-02 and A-05 recovery with F14 (stress fully recoverable) and document the result |
-| 5 | Glossary and rules index | `notes/GLOSSARY-AND-RULES-INDEX.md` | Add the terms and conditions from F12A, F12B, Block 1 and Block 2; give every mechanic exactly one owning book |
-| 6 | Session Zero | Approved worksheet and one-page campaign agreement in `notes/CANON-AND-SESSION-ZERO.md` | A printable one-page Session Zero sheet and the full procedure for the GM Handbook. Do not change the approved worksheet's questions |
+| 5 | Glossary and rules index | `Rules/GLOSSARY-AND-RULES-INDEX.md` | Add the terms and conditions from F12A, F12B, Block 1 and Block 2; give every mechanic exactly one owning book |
+| 6 | Session Zero | Approved worksheet and one-page campaign agreement in `Rules/CANON-AND-SESSION-ZERO.md` | A printable one-page Session Zero sheet and the full procedure for the GM Handbook. Do not change the approved worksheet's questions |
 | 7 | Encumbrance | F17 load bands (normal, burdened, heavily burdened), provisional | The travel effect of each band, tied to F19B (speed and stamina). All new numbers marked (P) |
 | 8 | Languages | 0-5 capability record per modality in DESIGN-NOTES | A short player-facing section and a character sheet field description (do not regenerate PDFs without Jason; describe the field) |
 | 9 | Less-lethal variant | F12 noninjurious effects use stamina | One variant statement in F13 for a table that wants non-lethal play, consistent with the F28B lethality dials |
 | 10 | Post-play corrections | The advancement ledger says corrections are recorded | One short paragraph in F10 on fixing a wrongly marked skill or a wrongly recorded roll |
-| 11 | Zero Day adventure | 6 KB brief (`notes/ZERO-DAY-BRIEF.md`), F26 teaching sequence, GM-13 handout kit | A written scenario with handouts. Use the names and dates in GM-13 unless Jason changes them |
+| 11 | Zero Day adventure | 6 KB brief (`Development/ZERO-DAY-BRIEF.md`), F26 teaching sequence, GM-13 handout kit | A written scenario with handouts. Use the names and dates in GM-13 unless Jason changes them |
 | 12 | Dead Zone history | Deferred by Jason's decision (history file 08) | **Do not start.** Leave deferred. Say "deferred by Jason" in your report |
 
 ### 3.2 Block 4: "nice to have" (15 items) — done in PR 25
@@ -122,7 +122,7 @@ The benchmark listed 15 optional topics. **Block 1 (PR 20) already wrote a first
 | 4 | Followers, allies, hirelings | F23A | GM Handbook chapter outline and examples |
 | 5 | Law and legal consequences | F16A | Core summary paragraph plus GM Handbook chapter outline |
 | 6 | Group, strategic and mass play | F12C force clashes cover the minimum | Probably does not fit Core; write a one-page proposal for a later book and **ask Jason** whether to proceed |
-| 7 | Random tables and generators | GM-11 and `notes/RANDOM-TABLES.json` | Add tables only where the GM Handbook outline calls for them; keep the JSON valid and in sync |
+| 7 | Random tables and generators | GM-11 and `Resources/Reference/RANDOM-TABLES.json` | Add tables only where the GM Handbook outline calls for them; keep the JSON valid and in sync |
 | 8 | Treasure and reward guidance | GM-12 | Recalibrate sizes against F18A lifestyle costs (GM-12 used percentages of starting funds because lifestyle was pending); mark changes (P) |
 | 9 | Permanent injury list | F13A (lingering injuries) | Cross-reference; no new mechanic |
 | 10 | Minion and mob rule | F12C | Add worked examples to the GM Handbook outline |
@@ -135,10 +135,10 @@ The benchmark listed 15 optional topics. **Block 1 (PR 20) already wrote a first
 ### 3.3 Not ChatGPT's: these needed Jason (see the status update for what is still open)
 
 1. **Review of the combat numbers pack's 12 judgment calls** (F12A, F12B). *Approved in PR 24.*
-2. **The three provisional rulings** in `notes/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md`: the survival counter (Standard whole-day lookup), the stacked armor cap (recommended: approve, cap 3), and the workmanship thresholds (0.35, 0.15, Exceptional at 6, 11, 16). *Approved.*
+2. **The three provisional rulings** in `Development/Audits/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md`: the survival counter (Standard whole-day lookup), the stacked armor cap (recommended: approve, cap 3), and the workmanship thresholds (0.35, 0.15, Exceptional at 6, 11, 16). *Approved.*
 3. **The Block 2 numbers:** lifestyle $1,400 / $2,600 / $4,200 / $7,500 / $15,000 per month; foot speed 4 km/h, terrain x1 / 0.75 / 0.5 / 0.25, pace stamina 1 / 2 / 5 / 10 per hour, 8-hour day; lethality dial boxes 4 / 3 / 2. *Approved.*
 4. **Print test of the regenerated character sheet and trackers** (`docs/sheets/`). He must print and check them. *Still open.*
-5. **Approval of the six pregenerated characters** (`notes/PREGENERATED-CHARACTERS.md`, `notes/PREGEN-APPROVAL-REVIEW.md`). *Still open.*
+5. **Approval of the six pregenerated characters** (`World/Characters/PREGENERATED-CHARACTERS.md`, `Development/Audits/PREGEN-APPROVAL-REVIEW.md`). *Still open.*
 6. **Human tabletop playtest PT-08.** Simulations do not count as playtests. Nothing in the rules has been playtested by humans, so never claim balance has been verified. *Still open.*
 7. **The Block 1 judgment calls**, 15 of them, listed in PR 20's description. *Still open, except where PR 25 recorded decisions.*
 8. **Open canon questions:** sample NPCs in Core (L11) and Lock and Security specialization tags are *still open*; the canon principles count was *confirmed at fifteen*; Dead Zone history is *deferred*.
@@ -151,10 +151,10 @@ The benchmark listed 15 optional topics. **Block 1 (PR 20) already wrote a first
 ### 4.1 Read first, in this order
 
 1. `AGENTS.md` (development rules; includes the standing editorial rule that narrative text must match the voice of the existing approved prose, so read the real source before writing story text).
-2. `notes/DESIGN-NOTES.md`, especially the decision records near section 4.2 and the Outstanding work list.
-3. `notes/GAP-REGISTER.md`, `notes/GLOSSARY-AND-RULES-INDEX.md`.
-4. The F-file or GM-file you are about to extend, in full, plus one sibling Proposed file as a style model: `docs/rules/core-rules/F13A-Lingering-Injuries.md` is a good one.
-5. `notes/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md` (shows how a recommendation is laid out for Jason).
+2. `Development/DESIGN-NOTES.md`, especially the decision records near section 4.2 and the Outstanding work list.
+3. `Development/GAP-REGISTER.md`, `Rules/GLOSSARY-AND-RULES-INDEX.md`.
+4. The F-file or GM-file you are about to extend, in full, plus one sibling Proposed file as a style model: `Rules/Combat-and-Health/F13A-Lingering-Injuries.md` is a good one.
+5. `Development/Audits/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md` (shows how a recommendation is laid out for Jason).
 
 ### 4.2 File and numbering conventions
 
@@ -162,7 +162,7 @@ The benchmark listed 15 optional topics. **Block 1 (PR 20) already wrote a first
 - **Top of every new file:** title line, a one-sentence "fictional game mechanics only" notice where relevant, then `**Status: Proposed, playtest required.**` and the canon you kept.
 - **Marking:** put **(P)** beside every new number, threshold, cost, interval or judgment call.
 - **End of every new file:** a numbered "Judgment-call register" listing every (P) item, then an "Acceptance" section naming the test file and what it checks, and "Not playtested; F36 must test ..." wording.
-- **Decision records:** add a record in `notes/DESIGN-NOTES.md` following the 4.2B, 4.2C pattern. Do not edit older approved text except to add a pointer.
+- **Decision records:** add a record in `Development/DESIGN-NOTES.md` following the 4.2B, 4.2C pattern. Do not edit older approved text except to add a pointer.
 - **Docs index and pointers:** add the new file to the docs index and add a one-line pointer in the file it extends. Do not duplicate a mechanic: each mechanic has one owning file; cross-reference it.
 - **Wording:** plain and playable: a rule, why it exists, a worked example. Express every bonus and penalty on the existing ladder (+30, +20, +10, 0, -10, -20, -30, -40) wherever a D100 check is involved. Harm uses the F12 and F13 arithmetic.
 

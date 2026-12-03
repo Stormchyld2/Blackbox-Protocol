@@ -1,5 +1,5 @@
 # GM-08 — Travel and Exertion Reference
-**Sources:** `notes/DESIGN-NOTES.md` F11, F19, §§3.4, 4.1, 7.3. **Status:** GM procedure and printable worksheet. F19B travel speed and exertion approved 2026-11-30; playtest required. Fuel and exposure use their governing sources or scenario declarations.
+**Sources:** `Development/DESIGN-NOTES.md` F11, F19, §§3.4, 4.1, 7.3. **Status:** GM procedure and printable worksheet. F19B travel speed and exertion approved 2026-11-30; playtest required. Fuel and exposure use their governing sources or scenario declarations.
 
 ## Travel resolution
 | Step | GM decision |

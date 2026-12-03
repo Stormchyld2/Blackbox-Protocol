@@ -2,7 +2,7 @@
 ## An in-depth public corporate and institutional history, 1956–2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. Supplements `05-CORPORATE-HISTORY.md`, `notes/CORPORATE-AND-RETAIL-GUIDE.md` and `notes/ORGANIZATIONS.md`; replaces none of them. Those sources win any conflict, and this draft does not change any established division, founding date, ownership or mechanic. Items marked **(proposed)** are new and editable.
+**Status:** Expanded draft. Supplements `05-CORPORATE-HISTORY.md`, `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` and `World/Setting/ORGANIZATIONS.md`; replaces none of them. Those sources win any conflict, and this draft does not change any established division, founding date, ownership or mechanic. Items marked **(proposed)** are new and editable.
 **Audience:** Player-safe, as of 1 January 2026. Confidential programs that the corporate guide mentions are referred to only as things the public knows exist, never described.
 **Fiction notice:** Every company here is fictional. No founder, executive or real company is named or implied. Established founding dates are used; later working-canon decisions in 05C–05E supersede this draft's earlier open questions.
 **Rules notice:** Setting history only. Nothing here sets prices, stock, delivery times, membership benefits, faction statistics or clocks.

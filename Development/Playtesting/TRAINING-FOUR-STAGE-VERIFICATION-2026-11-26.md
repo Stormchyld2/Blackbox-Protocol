@@ -5,7 +5,7 @@
 **Status: partial verification, not end-to-end acceptance.** Approved rules frozen. No mechanical revisions authorized by this report.
 
 ## 1. Catalogue migration — HISTORICAL BLOCKER (RESOLVED)
-The canonical `notes/SKILL-NOTES.md` exists on main and is approximately 1,249,504 bytes, but the connected GitHub file reader returned empty content even for lines 1–80. Do not claim it is missing. The 550-record / 2750-row catalogue has **not** been migrated. `scripts/migrate-training-hours.mjs` is a conservative JSON utility and cannot yet parse the markdown source; schema discovery and a tested conversion are required. No original record IDs, assessments, prerequisites, governing skills, CDR awards or occupation ties were modified.
+The canonical `Mechanics/Characters/SKILL-NOTES.md` exists on main and is approximately 1,249,504 bytes, but the connected GitHub file reader returned empty content even for lines 1–80. Do not claim it is missing. The 550-record / 2750-row catalogue has **not** been migrated. `scripts/migrate-training-hours.mjs` is a conservative JSON utility and cannot yet parse the markdown source; schema discovery and a tested conversion are required. No original record IDs, assessments, prerequisites, governing skills, CDR awards or occupation ties were modified.
 
 ## 2. Regression — PARTIAL PASS
 The revised `tests/f09-reference.test.mjs` returned 82 assertions passed in an isolated JS execution in the previous step; this is a reference test, not a dataset regression. A separate deterministic analytical check returned 49 assertions over 35 level targets, 10 parity cases and four milestones. No complete negative/prerequisite/CDR suite was run against migrated records, because none were available.

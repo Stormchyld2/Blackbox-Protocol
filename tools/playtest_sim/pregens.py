@@ -1,4 +1,4 @@
-"""The six pregens from notes/PREGENERATED-CHARACTERS.md (PR 5 branch). Skills listed are underlying;
+"""The six pregens from World/Characters/PREGENERATED-CHARACTERS.md (PR 5 branch). Skills listed are underlying;
 'comp' maps a skill to the best competency bonus the character has for a typical in-field task."""
 P = {
  "Dana":   dict(occ="Private Investigator", a=dict(STR=45,CON=50,DEX=45,INT=60,PER=60,WIL=50,PRE=40),

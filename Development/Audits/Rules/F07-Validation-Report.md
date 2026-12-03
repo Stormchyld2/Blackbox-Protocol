@@ -1,6 +1,6 @@
 # F07 validation report
 
-Source: notes/OCCUPATION-PACKAGES.md (O-291, O-317, O-329), notes/MANUAL-CHARTS.md MC-08, notes/DESIGN-NOTES.md CCDD-12/19/20/22. General-skill examples are catalogue-backed; competency catalogue retrieved successfully via Git blob 84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df; historical access and evidence remain conditional. No claim of full character acceptance.
+Source: Mechanics/Characters/OCCUPATION-PACKAGES.md (O-291, O-317, O-329), Resources/Reference/MANUAL-CHARTS.md MC-08, Development/DESIGN-NOTES.md CCDD-12/19/20/22. General-skill examples are catalogue-backed; competency catalogue retrieved successfully via Git blob 84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df; historical access and evidence remain conditional. No claim of full character acceptance.
 
 ## Worked allocation examples
 

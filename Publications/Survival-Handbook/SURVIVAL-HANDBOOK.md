@@ -21,7 +21,7 @@ Detailed chapter structure, mechanics, artwork, research, examples and playtesti
 
 Research-informed food, water, sanitation, shelter, agriculture, livestock, preservation, energy, travel, exposure, repair and sustainable production. CindrixOps research candidate, verify sources; gameplay abstractions not professional training. Complexity adjustable.
 
-See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md). Initial publication scope is locked to twelve; specialized expansions deferred. These requirements are design inputs, not finished manuscript rules.
+See [Foundation Summary](../../Rules/Foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../Development/DESIGN-NOTES.md). Initial publication scope is locked to twelve; specialized expansions deferred. These requirements are design inputs, not finished manuscript rules.
 
 ## Hazard and animal catalogue outline (Proposed)
 - Exposure and environmental dangers: introduce the F19C Core procedure by reference. Catalogue H-01–H-06 and H-13–H-18 for weather, terrain, fire, water and movement; H-07–H-12 and H-19–H-22 for contamination, infrastructure, machinery, disease and visibility. Each entry records signs, feasible avoidance, existing harm profile, interval declaration and mitigation. Include suffocation and radiation as F19C references, not new numbered catalogue entries or real-world exposure tables.

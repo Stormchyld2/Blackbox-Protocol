@@ -1,6 +1,6 @@
 {
  "status": "Proposed",
- "source": "docs/gm-support/GM-11-RANDOM-TABLES-AND-GENERATORS.md",
+ "source": "Resources/GM-Support/GM-11-RANDOM-TABLES-AND-GENERATORS.md",
  "tables": {
   "RT-01": {
    "title": "Scene complication",
@@ -238,7 +238,7 @@
   },
   "RT-10": {
    "title": "Hazard picker",
-   "use": "Roll D20 for H-01 to H-20 in `notes/HAZARDS-AND-ANIMALS.md`; use H-21 (disease) or H-22 (darkness) by choice. Warn first (a clue, a sign) as the hazards file requires.",
+   "use": "Roll D20 for H-01 to H-20 in `World/Setting/HAZARDS-AND-ANIMALS.md`; use H-21 (disease) or H-22 (darkness) by choice. Warn first (a clue, a sign) as the hazards file requires.",
    "rows": [
     "H-01 Structure fire",
     "H-02 Flooding",

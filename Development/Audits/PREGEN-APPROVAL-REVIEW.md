@@ -1,5 +1,5 @@
 # Six pregenerated characters — editorial approval review 1
-Date: 2026-11-25. Status: **reviewed, not yet approved**. Source: notes/PREGENERATED-CHARACTERS.md.
+Date: 2026-11-25. Status: **reviewed, not yet approved**. Source: World/Characters/PREGENERATED-CHARACTERS.md.
 
 ## Character roster and baseline
 | Character | Occupation | CDR | Personal competency points | Primary strength | Open record |
@@ -42,7 +42,7 @@ Every published ready-to-play pregen must include, at minimum:
 # Review 2 — re-check against current canon (2026-12-01)
 Status: **checked, still not approved by Jason.** No character statistic, kit or sheet was changed.
 
-Automated: `tests/pregen-canon-reference.test.mjs` parses `notes/PREGENERATED-CHARACTERS.md` and checks, for all six: seven attributes 15–80 totalling 350; every derived value against DESIGN-NOTES 3.x (Health floor((STR+CON)/10), Stamina floor((CON+WIL)/2), Resilience floor((WIL+CON)/2), Initiative floor((DEX+PER)/2), Movement index, Recovery floor((2×CON+WIL)/3), Walk max(1, floor(M/5)), Carry STR×0.5); all 30 skills present with half-governing-attribute base; stated skills equal base + occupational + personal points; occupational 100 (max 30 each) and personal 100 (max 20 each); skills ≤ 85; occupational allocation equal to the profile in `notes/OCCUPATION-INDEX.json`; baseline grants equal to the profile; competency costs c×[M(L)−M(O)], bonuses +0/+5/+10/+15/+20, personal spend ≤ 10 and CDR 100×c×(2^L−1) summed; kit equal to `notes/STARTING-INVENTORIES.json` and every EQ id in the catalogue; all six background fields present.
+Automated: `tests/pregen-canon-reference.test.mjs` parses `World/Characters/PREGENERATED-CHARACTERS.md` and checks, for all six: seven attributes 15–80 totalling 350; every derived value against DESIGN-NOTES 3.x (Health floor((STR+CON)/10), Stamina floor((CON+WIL)/2), Resilience floor((WIL+CON)/2), Initiative floor((DEX+PER)/2), Movement index, Recovery floor((2×CON+WIL)/3), Walk max(1, floor(M/5)), Carry STR×0.5); all 30 skills present with half-governing-attribute base; stated skills equal base + occupational + personal points; occupational 100 (max 30 each) and personal 100 (max 20 each); skills ≤ 85; occupational allocation equal to the profile in `Mechanics/Characters/OCCUPATION-INDEX.json`; baseline grants equal to the profile; competency costs c×[M(L)−M(O)], bonuses +0/+5/+10/+15/+20, personal spend ≤ 10 and CDR 100×c×(2^L−1) summed; kit equal to `World/Equipment-and-Commerce/STARTING-INVENTORIES.json` and every EQ id in the catalogue; all six background fields present.
 
 Result: **no inconsistencies found.** The old five-attribute model does not appear. The earlier script report is now independently reproduced.
 

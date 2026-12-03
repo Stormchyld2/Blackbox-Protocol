@@ -8,7 +8,7 @@ Terminology follows DESIGN-NOTES 9.1–9.2: "Blackbox" is the game, "BlackBox" i
 
 ## Current authoring authority — 2026-12-03
 
-The 23-chapter structure is the retained editorial plan. The earlier 13-chapter manuscript map is superseded for numbering only; existing chapter 12 creation text (`12-creating-a-character.md`) is a working source for new chapter 3, not the combat chapter. Retain chapters 1 and 2 and their expanded sections; reconcile overlapping prose at assembly. Follow the current [Player's Handbook publication specification](../../publications/CORE-RULEBOOK.md), its final authoring handoff, and [Publication & Artwork Standards](../../Approved-Book-Sizes.md). Dated approvals in the owning F-docs supersede old readiness labels, benchmark questions and historical PR references below. Do not reopen settled mechanics or publish proposed material as approved. Use F17A pounds/ounces, F09 no global CDR gate, F07A age exception, F11 rolled initiative, F13/F28B/F07A configured mortality, F20 approved deprivation and F21 approved workmanship. Core 2026–2030, Signal Lost 2031–2045, Dead Zone 2046 onward; no mandatory transition. Keep classified 1991/2017 history out of player-facing accounts. Older outline observations remain editorial history, not a design mandate.
+The 23-chapter structure is the retained editorial plan. The earlier 13-chapter manuscript map is superseded for numbering only; existing chapter 12 creation text (`12-creating-a-character.md`) is a working source for new chapter 3, not the combat chapter. Retain chapters 1 and 2 and their expanded sections; reconcile overlapping prose at assembly. Follow the current [Player's Handbook publication specification](CORE-RULEBOOK.md), its final authoring handoff, and [Publication & Artwork Standards](../../Resources/Publication-Standards/Approved-Book-Sizes.md). Dated approvals in the owning F-docs supersede old readiness labels, benchmark questions and historical PR references below. Do not reopen settled mechanics or publish proposed material as approved. Use F17A pounds/ounces, F09 no global CDR gate, F07A age exception, F11 rolled initiative, F13/F28B/F07A configured mortality, F20 approved deprivation and F21 approved workmanship. Core 2026–2030, Signal Lost 2031–2045, Dead Zone 2046 onward; no mandatory transition. Keep classified 1991/2017 history out of player-facing accounts. Older outline observations remain editorial history, not a design mandate.
 
 ## How to read this outline
 
@@ -21,7 +21,7 @@ The 23-chapter structure is the retained editorial plan. The earlier 13-chapter 
 | **CONTENT NEEDED** | The rules are settled, but the book needs material that doesn't exist yet: examples, tables compiled from several sources, illustrations, or an example of play. |
 | † | Subheading added from the D&D / Call of Cthulhu / Pathfinder comparison. |
 
-Source abbreviations: **DN** = notes/DESIGN-NOTES.md section (DN 4.1, DN R03, DN CCDD-12). **F##** = docs/F##-*.md. **PR #n** = historical pull-request references; their status must be checked against `main`. PR #3, #5, #6 and #8 were merged; PR #4 and #7 were closed as superseded. PR #8's proposals are historical/noncanonical, not approved mechanics. Other names are files in notes/ or docs/.
+Source abbreviations: **DN** = Development/DESIGN-NOTES.md section (DN 4.1, DN R03, DN CCDD-12). **F##** = docs/F##-*.md. **PR #n** = historical pull-request references; their status must be checked against `main`. PR #3, #5, #6 and #8 were merged; PR #4 and #7 were closed as superseded. PR #8's proposals are historical/noncanonical, not approved mechanics. Other names are files in notes/ or docs/.
 
 Approved numeric rules are the current drafting baseline. Playtesting may identify defects, but does not automatically reopen locked mechanics. Check current `main` before treating any older branch note as authoritative.
 
@@ -61,7 +61,7 @@ Approved numeric rules are the current drafting baseline. Playtesting may identi
 
 ## Layout and artwork production notes
 
-Maintain all layout, typography, page-budget and artwork suggestions in the separate [Layout Suggestions](layout-suggestions/README.md) folder, organized by front matter, book part and back matter. Add section-specific guidance there as drafting proceeds; production notes are not reader-facing manuscript text. Creator-approved visual specifications supersede earlier proposals.
+Maintain all layout, typography, page-budget and artwork suggestions in the separate [Layout Suggestions](Layout/README.md) folder, organized by front matter, book part and back matter. Add section-specific guidance there as drafting proceeds; production notes are not reader-facing manuscript text. Creator-approved visual specifications supersede earlier proposals.
 
 ## Front matter
 
@@ -69,14 +69,14 @@ Maintain all layout, typography, page-budget and artwork suggestions in the sepa
 
 | § | Page | Side | Content | Source / status |
 |---|---|---|---|---|
-| F.1 | i | Right | In-universe classified document concerning the Blackbox Protocol | DRAFTED — creator authorized commit; [recovered Halden Institute memorandum](F01-recovered-classified-document.md), October 17, 2005, HI-BP-2005-017. Player-facing text; artwork and layout pending. |
+| F.1 | i | Right | In-universe classified document concerning the Blackbox Protocol | DRAFTED — creator authorized commit; [recovered Halden Institute memorandum](Front-Matter/F01-recovered-classified-document.md), October 17, 2005, HI-BP-2005-017. Player-facing text; artwork and layout pending. |
 | F.2 | ii | Left | Full title page — Blackbox Protocol: Player's Handbook | Creator reports existing artwork completed; asset not yet supplied for layout verification. Do not redesign or duplicate with a half-title. |
-| F.3 | iii | Right | Credits, copyright, edition/version and publication information | DRAFTED — creator authorized commit; [credits, copyright and publication information](F03-credits-copyright-publication.md). Jason Williams credited as creator, writer and designer; Cindrix Gaming designated publisher and copyright holder. Cindrix Gaming logo and layout pending; legal holder designation, copyright year and SRD release wording require final verification. ISBN, website and external playtester credits omitted until available. Faces the title page. |
+| F.3 | iii | Right | Credits, copyright, edition/version and publication information | DRAFTED — creator authorized commit; [credits, copyright and publication information](Front-Matter/F03-credits-copyright-publication.md). Jason Williams credited as creator, writer and designer; Cindrix Gaming designated publisher and copyright holder. Cindrix Gaming logo and layout pending; legal holder designation, copyright year and SRD release wording require final verification. ISBN, website and external playtester credits omitted until available. Faces the title page. |
 | F.4 | iv | Left | Full-page atmospheric interior artwork | ART NEEDED; player-safe contemporary setting. |
-| F.5 | v | Right | Creator's foreword | DRAFTED — creator approved; [A Word from the Creator](F05-creators-foreword.md). Signed Jason Williams, Creator, Blackbox Protocol, Cindrix Gaming; final layout pending. |
+| F.5 | v | Right | Creator's foreword | DRAFTED — creator approved; [A Word from the Creator](Front-Matter/F05-creators-foreword.md). Signed Jason Williams, Creator, Blackbox Protocol, Cindrix Gaming; final layout pending. |
 | F.6 | vi–vii | Left–right | Table of contents | Generate from approved outline; final page numbers after layout. |
-| F.7 | viii | Left | How to Use This Book | DRAFTED — creator approved; [How to Use This Book](F07-how-to-use-this-book.md). Seven-part reader guide, complexity conventions, cross-references and companion publications; final layout and chapter-order reconciliation pending. |
-| F.8 | ix | Right | What You Need to Play | DRAFTED — creator approved; [What You Need to Play](F08-what-you-need-to-play.md). DN 1.4, DN 9.7; D100 and D20, sheets, writing materials, players/GM, optional trackers and digital tools. No software dependency; printable sheets require verification. Final layout and illustrations pending. |
+| F.7 | viii | Left | How to Use This Book | DRAFTED — creator approved; [How to Use This Book](Front-Matter/F07-how-to-use-this-book.md). Seven-part reader guide, complexity conventions, cross-references and companion publications; final layout and chapter-order reconciliation pending. |
+| F.8 | ix | Right | What You Need to Play | DRAFTED — creator approved; [What You Need to Play](Front-Matter/F08-what-you-need-to-play.md). DN 1.4, DN 9.7; D100 and D20, sheets, writing materials, players/GM, optional trackers and digital tools. No software dependency; printable sheets require verification. Final layout and illustrations pending. |
 | F.9 | x | Left | Part I opening artwork | ART NEEDED; faces Chapter 1, which begins Arabic page 1. |
 
 ### Opening fictional document — editorial and visual brief
@@ -93,12 +93,12 @@ The introductory example of play belongs in Chapter 1, with a provisional two-pa
 
 ### Chapter 1 — Introduction to Blackbox Protocol
 
-The original [chapter draft](01-what-this-game-is.md) is retained as a source for the expanded manuscript. Sections 1.1–1.2 are creator-approved; the remaining section plan is a working editorial outline. Reconcile overlapping material during chapter assembly.
+The original [chapter draft](Chapters/01-what-this-game-is.md) is retained as a source for the expanded manuscript. Sections 1.1–1.2 are creator-approved; the remaining section plan is a working editorial outline. Reconcile overlapping material during chapter assembly.
 
 | § | Subheading | Source | Status |
 |---|---|---|---|
-| 1.1 | Welcome to Blackbox Protocol | F01, F02, public alternate history | DRAFTED — creator approved; [manuscript](01.01-welcome-to-blackbox-protocol.md) |
-| 1.2 | What Is a Tabletop Roleplaying Game? | F01, existing chapter draft | DRAFTED — creator approved; [manuscript](01.02-what-is-a-tabletop-roleplaying-game.md) |
+| 1.1 | Welcome to Blackbox Protocol | F01, F02, public alternate history | DRAFTED — creator approved; [manuscript](Chapters/01.01-welcome-to-blackbox-protocol.md) |
+| 1.2 | What Is a Tabletop Roleplaying Game? | F01, existing chapter draft | DRAFTED — creator approved; [manuscript](Chapters/01.02-what-is-a-tabletop-roleplaying-game.md) |
 | 1.3 | The World of Blackbox Protocol | F02, public alternate history | CONTENT NEEDED |
 | 1.4 | Three Eras, One World | F02.01; DN 9.1 | Expand existing draft |
 | 1.5 | One Unified Rules System | F01.06; DN CCDD-15 | Expand existing draft |
@@ -368,7 +368,7 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 
 | § | Subheading | Source | Status |
 |---|---|---|---|
-| 17.1 | Strategic travel vs tactical movement | docs/CORE-TRAVEL-AND-TRANSPORTATION.md Scope | Ready |
+| 17.1 | Strategic travel vs tactical movement | World/Travel/CORE-TRAVEL-AND-TRANSPORTATION.md Scope | Ready |
 | 17.2 | Journey time procedure | CORE-TRAVEL Using the table | Ready |
 | 17.3 | Foot, bicycle and road speeds | CORE-TRAVEL baseline table (owner-approved 2026-11-25) | Ready |
 | 17.4 | Expanded transport: rail, air, water | CORE-TRAVEL expanded table | Ready |

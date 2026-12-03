@@ -4,7 +4,7 @@
 **Setting:** Blackbox Protocol (Core)  
 **Status:** Founder, family origins, institute survival, and Cindrix parentage approved by Jason, 26 November 2026. Malcolm's 1926 Minneapolis birth, early-1920s parental immigration, education, career sequence, 1960 institute founding and 2001 death are **approved after timeline review**. Family members' names, exact ownership vehicles, unrecorded incidents and named ideological schools remain open.  
 **Audience:** **GM-only master history.** The public-facing biographical material in Part I may be adapted into Core player material; Parts III–VI contain classified institutional history.  
-**Authority:** Supplements, does not replace, `lore/core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`, `lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `lore/history-expansion/05A-CORPORATE-HISTORY-IN-DEPTH.md`, and `05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`. Existing fixed chronology and the Core player/GM firewall govern any conflict.  
+**Authority:** Supplements, does not replace, `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`, `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`, and `05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`. Existing fixed chronology and the Core player/GM firewall govern any conflict.  
 **Fiction notice:** Malcolm Halden, his family, the Halden Institute, Cindrix, and the institute's classified conduct are fictional. Historical crises and wars remain real events; fictional institutions did not cause them.
 
 ---

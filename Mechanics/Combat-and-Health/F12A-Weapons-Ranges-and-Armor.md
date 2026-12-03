@@ -2,7 +2,7 @@
 
 Fictional tabletop reference. Companion to F12 (combat procedure and harm formula) and F17 (equipment records). **Status: Approved by Jason 2026-11-30 (all judgment calls, as drafted); numbers still need playtesting.** Every number here sits on the existing scales: D100 attack checks, the R03 modifier ladder (±10 steps), the D20 harm conversion with Low/Moderate/High/Extreme profiles (+0/+1/+2/+3), degree bonuses and armor 0–3 with the approved stacking cap of 3 (playtest required). Nothing here adds a die, a roll or a pool. Profiles and modifiers are game abstractions, not real-world weapon performance.
 
-**Authority.** F12 owns the harm formula and range-band procedure. This file owns the *numbers* that equipment entries point to: harm profile per weapon class, the range-band modifier table, per-entry firearm statistics for FW-001 to FW-024, ammunition and reload costs, and armor ratings and coverage. `notes/FIREARM-COMBAT-STATS.json` is the machine-readable copy of the firearm table (checked against this file by `tests/f12a-weapons-reference.test.mjs`). The catalogue rows (EQ-xxx, FW-xxx) keep price, mass and availability and point here for combat numbers.
+**Authority.** F12 owns the harm formula and range-band procedure. This file owns the *numbers* that equipment entries point to: harm profile per weapon class, the range-band modifier table, per-entry firearm statistics for FW-001 to FW-024, ammunition and reload costs, and armor ratings and coverage. `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` is the machine-readable copy of the firearm table (checked against this file by `tests/f12a-weapons-reference.test.mjs`). The catalogue rows (EQ-xxx, FW-xxx) keep price, mass and availability and point here for combat numbers.
 
 **Marking.** *Canon* means it restates an approved rule (DESIGN-NOTES 4.1, 4.2, 7.1 and the catalogue's generic EQ-098 to EQ-104 entries). *(P)* marks a judgment call that is not restated canon; Jason approved every (P) as drafted on 2026-11-30 (Section 9). The marker stays so playtests know which values were design choices.
 
@@ -152,7 +152,7 @@ Stacking examples. Work clothing (1) plus vest (2) plus helmet (1) is 4, capped 
 
 ## 8. Analytical balance (exact enumeration, not playtest)
 
-Per-attack figures for attack target 50 against defense target 50 (hit chance 37.2%), defender HP 8, enumerated over all D100 pairs, 20 D20 faces and degree bonuses. Same method as `docs/audits/D20-COMBAT-BALANCE-AND-DICE-MIGRATION-2026-11-26.md`.
+Per-attack figures for attack target 50 against defense target 50 (hit chance 37.2%), defender HP 8, enumerated over all D100 pairs, 20 D20 faces and degree bonuses. Same method as `Development/Audits/D20-COMBAT-BALANCE-AND-DICE-MIGRATION-2026-11-26.md`.
 
 | Profile | Armor | Hit % | Expected HP loss per attack | Chance of ≥8 loss in one hit |
 |---|---:|---:|---:|---:|
@@ -183,4 +183,4 @@ Range effect: a High handgun at far (−20) with attack target 50 hits a defende
 
 ## 10. Dependencies and tests
 
-Owner of the harm formula: F12. Injury classification: F13. Equipment records: F17 and `notes/EQUIPMENT-CATALOGUE.md`. Conditions, area effects and vehicles: F12B. `tests/f12a-weapons-reference.test.mjs` checks that all 24 firearms are present once, profiles and band modifiers are on the allowed scales, capacities match the catalogue, the markdown table matches the JSON copy, and the Section 8 figures reproduce by enumeration.
+Owner of the harm formula: F12. Injury classification: F13. Equipment records: F17 and `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`. Conditions, area effects and vehicles: F12B. `tests/f12a-weapons-reference.test.mjs` checks that all 24 firearms are present once, profiles and band modifiers are on the allowed scales, capacities match the catalogue, the markdown table matches the JSON copy, and the Section 8 figures reproduce by enumeration.

@@ -2,9 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const json=p=>JSON.parse(read('notes/'+p+'.json'));
+const json=p=>JSON.parse(read('Development/'+p+'.json'));
 test('F21 distinguishes approved roll-under rules from historical roll-high calibration',()=>{
- const s=read('docs/rules/world-systems/F21-Crafting-and-Manufacturing.md');
+ const s=read('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md');
  assert.match(s,/Historical D100 roll-high quality table \(not operational\)/);
  assert.match(s,/Approved roll-under workmanship thresholds/);
  assert.match(s,/35% and 15% margin boundaries were owner-approved/);

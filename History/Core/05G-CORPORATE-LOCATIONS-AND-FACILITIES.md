@@ -4,7 +4,7 @@
 **Setting:** Core (2026), with conditional Signal Lost and Dead Zone continuities.  
 **Status:** Location-development dossier. The seven headquarters cities recorded in 05E are **established working canon**. Other sites, addresses, site names and local operating arrangements described below are **proposed setting locations**, available for future adoption or individual campaigns; they are not retroactive historical facts.  
 **Audience:** GM reference with player-facing descriptions that may be used openly. No new Looking Glass or Blackbox classified facilities are established.  
-**Companions:** `05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`, `05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`, `05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`, `05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md`, `notes/CORPORATE-AND-RETAIL-GUIDE.md`, `notes/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` and `notes/ORGANIZATIONS.md`.
+**Companions:** `05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`, `05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`, `05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`, `05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md`, `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md`, `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` and `World/Setting/ORGANIZATIONS.md`.
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "Structured sourcebook profiles for all 352 occupations, individually reviewed under Section 6.5 (batches 6.5-B01 to 6.5-B14, validated with tools/occupation_review/validate.py --final). Mechanical grants unchanged and derived from OCCUPATION-PACKAGES.md. Tag equivalence remains unconfirmed.",
-  "source": "notes/OCCUPATION-PACKAGES.md",
+  "source": "Mechanics/Characters/OCCUPATION-PACKAGES.md",
   "careers": [
     {
       "id": "CAREER-001",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "approved",
   "baselineYear": 2051,
-  "source": "notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md",
+  "source": "Development/Audits/H05-06B-REGIONAL-PRODUCTION-REGISTER.md",
   "chains": [
     {
       "id": "DZ-CHAIN-01",

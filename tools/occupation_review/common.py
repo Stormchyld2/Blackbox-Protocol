@@ -7,7 +7,7 @@ Standard library only; offline.
 import json, re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-NOTES = ROOT / "notes"
+NOTES = ROOT / "Mechanics" / "Characters"
 INDEX = NOTES / "OCCUPATION-INDEX.json"
 
 CANONICAL_SKILLS = [
@@ -83,7 +83,7 @@ def parse_packages():
 
 def parse_deficits():
     """Return {skill: (SL, DZ)} BP-trained reference deficits from DESIGN-NOTES."""
-    text = (NOTES / "DESIGN-NOTES.md").read_text()
+    text = (ROOT / "Development" / "DESIGN-NOTES.md").read_text()
     sec = text.split("## Transitional Skill Deficit System", 1)[1]
     out = {}
     for m in re.finditer(r"^\| ([A-Za-z ]+?) \| [A-Z]{3} \| (-?\d+) \| (-?\d+) \|", sec, re.M):

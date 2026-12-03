@@ -4,7 +4,7 @@
 
 Nothing here changes the design. Where the rules could be read two ways, the simulation picked one reading and says so. Every issue below is a finding for Jason to rule on, not a proposed rule.
 
-**Sources simulated:** `main` plus the PR 3, PR 4 and PR 5 branches (PR 5 contains PR 4). Rules used: R01–R06 and the Chapter 2 manuscript draft, Sections 3.4, 4.1–4.4, 5.1–5.6, 7.1–7.4, CCDD-11/12/19/20, the transitional deficit table, the six pregens, the NPC archetypes, hazards and animals, the equipment catalogue, the Dead Air brief and mission board S-05. The scripts are in [tools/playtest_sim/](../tools/playtest_sim/README.md), so every number can be re-run.
+**Sources simulated:** `main` plus the PR 3, PR 4 and PR 5 branches (PR 5 contains PR 4). Rules used: R01–R06 and the Chapter 2 manuscript draft, Sections 3.4, 4.1–4.4, 5.1–5.6, 7.1–7.4, CCDD-11/12/19/20, the transitional deficit table, the six pregens, the NPC archetypes, hazards and animals, the equipment catalogue, the Dead Air brief and mission board S-05. The scripts are in [tools/playtest_sim/](../../tools/playtest_sim/README.md), so every number can be re-run.
 
 ## Summary
 

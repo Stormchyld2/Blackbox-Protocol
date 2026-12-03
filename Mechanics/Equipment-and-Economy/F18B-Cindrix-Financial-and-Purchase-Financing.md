@@ -18,7 +18,7 @@ Add scheduled installments to existing flat monthly expenses, once per in-game f
 At confirmation atomically validate and record down payment, lender-funded portion, agreement and stock/order reservation using the existing F18 checkout transaction. Transfer ownership/custody only on delivery or collection per F17; cancellation before dispatch unwinds agreement and applicable payments once; later returns/refunds require GM adjudication against agreement and actual amounts. No free wallet cash or duplicate inventory. Core: services normally available subject to local access; Signal Lost: existing obligations persist, GM controls surviving banking, payment and collection service; Dead Zone: conventional financing and automatic collection disabled by default, surviving obligations remain historical records, local credit/barter at GM discretion. No new era grant, no automatic USD/barter conversion.
 
 ## 6. Software and verification
-See notes/CINDRIX-FINANCIAL-SOFTWARE-HANDOFF.md for implementation, state, synchronization, tests and acceptance gates. Rules recorded; software, native CI and human playtest not certified by this document.
+See Development/Software/CINDRIX-FINANCIAL-SOFTWARE-HANDOFF.md for implementation, state, synchronization, tests and acceptance gates. Rules recorded; software, native CI and human playtest not certified by this document.
 
 ## 7. Repossession and campaign-scoped financial history (owner direction, 2026-12-03)
 

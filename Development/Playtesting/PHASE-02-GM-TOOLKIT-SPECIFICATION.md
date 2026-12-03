@@ -1,6 +1,6 @@
 # Blackbox Protocol — Phase 02 GM Toolkit Specification
 **Status:** Development specification; not a manuscript or new rules approval.
-**Authority:** `notes/DESIGN-NOTES.md`, F07–F29 foundations, `docs/audits/TARGETED-COMPLETENESS-AUDIT.md`, and `docs/ROADMAP-COMPLETENESS-AND-GM-SUPPORT-2026-11-26.md`.
+**Authority:** `Development/DESIGN-NOTES.md`, F07–F29 foundations, `Development/Audits/TARGETED-COMPLETENESS-AUDIT.md`, and `Development/Audits/ROADMAP-COMPLETENESS-AND-GM-SUPPORT-2026-11-26.md`.
 **Scope:** A GM-facing toolkit for running tabletop sessions. Player's Handbook manuscript remains owned by its separate author. No changes to dice, CDR, training, injury, economy or other approved mechanics.
 
 ## Operating principle

@@ -1,6 +1,6 @@
 # Competency catalogue — complete-record semantic screening (2026-11-26)
 
-Source: `notes/SKILL-NOTES.md` at blob `84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df`. This report covers **every one of the 550 records** in the source, not a sample. It is a machine-assisted editorial screening, **not** a claim of human playtesting or independently judged adequacy of every assessment.
+Source: `Mechanics/Characters/SKILL-NOTES.md` at blob `84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df`. This report covers **every one of the 550 records** in the source, not a sample. It is a machine-assisted editorial screening, **not** a claim of human playtesting or independently judged adequacy of every assessment.
 
 ## Population
 | Set | General | Occupational | Total |

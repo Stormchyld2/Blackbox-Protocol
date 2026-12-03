@@ -1,6 +1,6 @@
 # F36 — Training verification execution matrix (2026-11-26)
 
-**Status:** executable test specification / pending observed runs. Derived from approved `notes/TRAINING-PROGRESSION-REVISION-2026-11-26.md`, `notes/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md`, and `notes/PLAYTEST-ISSUE-REGISTER.md`. This file does not change approved mechanics or claim human testing.
+**Status:** executable test specification / pending observed runs. Derived from approved `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md`, `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md`, and `Development/Playtesting/PLAYTEST-ISSUE-REGISTER.md`. This file does not change approved mechanics or claim human testing.
 
 ## Canonical numeric oracles
 - C6 incremental effective hours I–V: 50, 100, 200, 400, 1600; cumulative 2350.
@@ -41,4 +41,4 @@ The FV-10 scan plus schema probe [45922261956](https://github.com/Stormchyld2/Bl
 
 ## Correction to earlier stateful-fixture entry
 
-The preceding entry describing `tests/f36-training-ledger-stateful.test.mjs` is **historical only**. The redundant synthetic fixture was deleted in commit `5343123a` after comparison with the already established F09 training regressions. Do not count it as active test coverage or a pending new acceptance milestone. Source-backed FV-10 migration scan and schema probe passed in [45922261956](https://github.com/Stormchyld2/Blackbox-Protocol/actions/runs/45922261956). See `docs/FOUNDATION-RECONCILIATION-2026-11-26.md` status correction; do not rerun approved catalogue validation without a specific regression trigger.
+The preceding entry describing `tests/f36-training-ledger-stateful.test.mjs` is **historical only**. The redundant synthetic fixture was deleted in commit `5343123a` after comparison with the already established F09 training regressions. Do not count it as active test coverage or a pending new acceptance milestone. Source-backed FV-10 migration scan and schema probe passed in [45922261956](https://github.com/Stormchyld2/Blackbox-Protocol/actions/runs/45922261956). See `Development/Audits/FOUNDATION-RECONCILIATION-2026-11-26.md` status correction; do not rerun approved catalogue validation without a specific regression trigger.

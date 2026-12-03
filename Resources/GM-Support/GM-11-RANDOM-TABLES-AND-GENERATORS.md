@@ -1,12 +1,12 @@
 # GM-11 — Random Tables and Generators
 
-**Status: Proposed GM aid; no new mechanics.** Original tables for the GM, using one D20 each (the same die the game already uses for harm and initiative). Rolls are inspiration: the GM decides what is true. Tables never override a clue route (F15), a standing (F16) or a player's choice. A machine-readable copy for GM Command lookup is `notes/RANDOM-TABLES.json`; the Markdown below and the JSON must match (a test checks it).
+**Status: Proposed GM aid; no new mechanics.** Original tables for the GM, using one D20 each (the same die the game already uses for harm and initiative). Rolls are inspiration: the GM decides what is true. Tables never override a clue route (F15), a standing (F16) or a player's choice. A machine-readable copy for GM Command lookup is `Resources/Reference/RANDOM-TABLES.json`; the Markdown below and the JSON must match (a test checks it).
 
 ## How to use
 - **Roll when you need a prompt, not when you have an answer.** A result is a seed, not a rule.
 - **Combine two rolls** for a richer idea: a demeanor (RT-02) and a want (RT-03) make an NPC in seconds.
 - **Ignore or reroll** anything that does not fit the table's agreed boundaries (Session Zero).
-- **Warn before harm.** For RT-10, give the warning clue first, as `notes/HAZARDS-AND-ANIMALS.md` requires.
+- **Warn before harm.** For RT-10, give the warning clue first, as `World/Setting/HAZARDS-AND-ANIMALS.md` requires.
 
 ## RT-01 — Scene complication
 
@@ -253,7 +253,7 @@ A change that complicates a job without ending it (F26).
 
 ## RT-10 — Hazard picker
 
-Roll D20 for H-01 to H-20 in `notes/HAZARDS-AND-ANIMALS.md`; use H-21 (disease) or H-22 (darkness) by choice. Warn first (a clue, a sign) as the hazards file requires.
+Roll D20 for H-01 to H-20 in `World/Setting/HAZARDS-AND-ANIMALS.md`; use H-21 (disease) or H-22 (darkness) by choice. Warn first (a clue, a sign) as the hazards file requires.
 
 | D20 | Result |
 |---:|---|
@@ -280,7 +280,7 @@ Roll D20 for H-01 to H-20 in `notes/HAZARDS-AND-ANIMALS.md`; use H-21 (disease) 
 
 ## Quick generators
 
-**NPC in three rolls.** RT-02 demeanor, RT-03 want, then pick a role from the NPC archetypes (`notes/NPC-ARCHETYPES.md`) and a tier. Name from your own list; do not reuse names from the repository's existing cast.
+**NPC in three rolls.** RT-02 demeanor, RT-03 want, then pick a role from the NPC archetypes (`World/Characters/NPC-ARCHETYPES.md`) and a tier. Name from your own list; do not reuse names from the repository's existing cast.
 
 **A small mission.** RT-03 for the client's want, RT-09 for the twist, RT-07 or RT-04 for the setting. Stakes and a deadline come from the F26 mission board pattern.
 

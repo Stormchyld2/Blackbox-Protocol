@@ -3,7 +3,7 @@
 
 **Status:** Working organizational dossier and F23 integration plan. Existing corporate leadership, governance, ownership and ORG-01 through ORG-04 identities are preserved. Proposed internal departments, disputes and campaign examples are not new binding faction records or mechanical rules.  
 **Audience:** GM reference. Public organizational facts may be adapted for player-facing material; Halden Institute's classified history remains GM-only.  
-**Continuity:** `05C`–`05G` corporate history dossiers; `notes/ORGANIZATIONS.md`; `notes/CORPORATE-AND-RETAIL-GUIDE.md`; `notes/DESIGN-NOTES.md`; `docs/foundation/F01-GAME-IDENTITY.md`.
+**Continuity:** `05C`–`05G` corporate history dossiers; `World/Setting/ORGANIZATIONS.md`; `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md`; `Development/DESIGN-NOTES.md`; `Rules/Foundation/F01-GAME-IDENTITY.md`.
 
 ---
 

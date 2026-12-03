@@ -1,6 +1,6 @@
 # H05.06B — Regional resources and production register
 
-Status: source-derived audit register, 2051 baseline; no new lore. Source: lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md, blob 259877130c72cb48889ec311d44d756abc3ac4f6; compared with the 21 regional narratives in 08A. Capabilities include services, storage, production, historical assets and trade. They do not imply current inventory, surplus, export volumes, continuous operation, or universal access. Ranch origins, stored reserves and repair/restoration are not automatically current output. No new resource, SKU, price or supplier is established.
+Status: source-derived audit register, 2051 baseline; no new lore. Source: History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md, blob 259877130c72cb48889ec311d44d756abc3ac4f6; compared with the 21 regional narratives in 08A. Capabilities include services, storage, production, historical assets and trade. They do not imply current inventory, surplus, export volumes, continuous operation, or universal access. Ranch origins, stored reserves and repair/restoration are not automatically current output. No new resource, SKU, price or supplier is established.
 
 | Region | Settlement ID | Settlement | Documented economic capability |
 |---|---|---|---|

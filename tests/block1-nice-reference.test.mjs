@@ -4,17 +4,17 @@ const eq=(a,b,m)=>{if(a!==b)throw Error('failure '+(m||'')+' got '+a+' want '+b)
 const ok=(c,m)=>{if(!c)throw Error('failure '+m);checks++};
 const rd=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const files={
- F07A:'docs/rules/characters/F07A-Personal-Identity-Age-and-Succession.md',
- F12C:'docs/rules/core-rules/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md',
- F13A:'docs/rules/core-rules/F13A-Lingering-Injuries.md',
- F15C:'docs/rules/world-systems/F15C-Infiltration-and-Heist.md',
- F16A:'docs/rules/world-systems/F16A-Law-and-Legal-Consequences.md',
- F19A:'docs/rules/world-systems/F19A-Mounts-and-Animal-Travel.md',
- F20A:'docs/rules/world-systems/F20A-Disease-Catalogue.md',
- F23A:'docs/rules/world-systems/F23A-Followers-Allies-and-Hirelings.md',
- GM12:'docs/gm-support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md',
- GM13:'docs/gm-support/GM-13-HANDOUTS-AND-PROPS.md',
- GM11:'docs/gm-support/GM-11-RANDOM-TABLES-AND-GENERATORS.md'};
+ F07A:'Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md',
+ F12C:'Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md',
+ F13A:'Rules/Combat-and-Health/F13A-Lingering-Injuries.md',
+ F15C:'Rules/World-Systems/F15C-Infiltration-and-Heist.md',
+ F16A:'Rules/World-Systems/F16A-Law-and-Legal-Consequences.md',
+ F19A:'Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md',
+ F20A:'Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md',
+ F23A:'Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md',
+ GM12:'Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md',
+ GM13:'Resources/GM-Support/GM-13-HANDOUTS-AND-PROPS.md',
+ GM11:'Resources/GM-Support/GM-11-RANDOM-TABLES-AND-GENERATORS.md'};
 const T={};for(const [k,p] of Object.entries(files)){T[k]=rd(p);ok(k==='F12C'?/owner-approved/.test(T[k]):k==='F20A'?/twelve fictional disease profiles owner-approved/.test(T[k])&&/granular unreviewed parameters remain proposed/.test(T[k]):k==='F16A'?/six-step fictional legal procedure and era adaptation owner-approved/.test(T[k])&&/granular numeric subproposals not expressly reviewed remain proposed/.test(T[k]):k==='F15C'?/optional working procedure, proposed and playtest required/.test(T[k])&&/alert-state causality are owner-approved/.test(T[k]):k==='F19A'?/horses-only riding-animal restriction owner-approved/.test(T[k])&&/detailed mounted and animal travel mechanics remain proposed/.test(T[k]):/Proposed/.test(T[k]),k+(k==='F12C'?' approved':' Proposed'));ok(/Judgment-call register/i.test(T[k])||k==='GM11',k+' register');}
 // F07A: standing carry-over half absolute value toward zero
 const carry=s=>Math.sign(s)*Math.floor(Math.abs(s)/2);
@@ -70,9 +70,9 @@ for(const [p,d] of [[2,52],[5,130],[20,520],[60,1560],[150,3900]]){eq(2600*p/100
 for(let i=1;i<=7;i++)ok(T.GM13.includes('### H-'+i+' '),'H-'+i);
 for(const c of ['C1','C2','C3']){const row=T.GM13.split('\n').find(l=>l.startsWith('| '+c+' |'));ok(!!row,c+' row');ok((row.match(/route|H-\d|engineer|family|gas-station|junior/g)||[]).length>=2,c+' two routes');}
 // GM-11 tables and JSON
-const json=JSON.parse(rd('notes/RANDOM-TABLES.json'));const ids=Object.keys(json.tables);eq(ids.length,10);
+const json=JSON.parse(rd('Resources/Reference/RANDOM-TABLES.json'));const ids=Object.keys(json.tables);eq(ids.length,10);
 for(const id of ids){eq(json.tables[id].rows.length,20,id+' rows');ok(T.GM11.includes('## '+id+' — '+json.tables[id].title),id+' in md');
  const md=T.GM11.split('## '+id+' — ')[1].split('\n## ')[0].split('\n').filter(l=>/^\| \d+ \|/.test(l)).map(l=>l.replace(/^\| \d+ \| /,'').replace(/ \|$/,''));
  eq(md.length,20,id+' md rows');md.forEach((r,i)=>eq(r,json.tables[id].rows[i],id+' row '+i));}
-{const hz=rd('notes/HAZARDS-AND-ANIMALS.md');json.tables['RT-10'].rows.forEach((r,i)=>{const id='H-'+String(i+1).padStart(2,'0');eq(r.slice(0,4),id,'RT-10 id');ok(hz.includes('| '+id+' |'),id+' exists in hazards');});}
+{const hz=rd('World/Setting/HAZARDS-AND-ANIMALS.md');json.tables['RT-10'].rows.forEach((r,i)=>{const id='H-'+String(i+1).padStart(2,'0');eq(r.slice(0,4),id,'RT-10 id');ok(hz.includes('| '+id+' |'),id+' exists in hazards');});}
 console.log('block1 nice: '+checks+' checks passed');

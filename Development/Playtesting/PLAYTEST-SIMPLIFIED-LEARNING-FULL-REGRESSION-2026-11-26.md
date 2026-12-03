@@ -8,7 +8,7 @@
 Remove global cumulative CDR minimum from **individual competency training eligibility only**. Retain sequential I–V advancement, supporting prerequisites, professional qualification/access, active training hours, resource and supervision requirements, assessment evidence and approval, shared learning-slot capacity, cumulative CDR awards and CDR-based extra-slot thresholds. Do not award automatic levels, hours, qualification or retroactive CDR. Compare current canon to this candidate without mixing their gates.
 
 ## Source snapshot and executed checks
-- Canonical `notes/SKILL-NOTES.md` blob `a5720eabd1cbcd91c8014a7054652d7f14f8d263`; occupation index blob `132d9ba23b268e29c30905fe13566564d8adc9ec`; six pregens from `notes/PREGENERATED-CHARACTERS.md`.
+- Canonical `Mechanics/Characters/SKILL-NOTES.md` blob `a5720eabd1cbcd91c8014a7054652d7f14f8d263`; occupation index blob `132d9ba23b268e29c30905fe13566564d8adc9ec`; six pregens from `World/Characters/PREGENERATED-CHARACTERS.md`.
 - **550** competency records, **2,750** level rows, **226** explicit supporting prerequisite references; **0** missing references, **0** cycles detected, **0** training-hour/CDR-gain formula mismatches.
 - **352** occupation profiles and **1,370** occupational baseline grants; previous cross-source audit found zero baseline prerequisite deficits. This pass verified the full graph and six starting sheets against their listed competency levels.
 - **Six pregenerated characters:** zero missing competency IDs and zero supporting-prerequisite violations in the recorded starting levels. This is a static sheet check, not six played scenarios.

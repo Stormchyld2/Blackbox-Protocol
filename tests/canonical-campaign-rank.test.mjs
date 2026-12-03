@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-const s=readFileSync(new URL('../docs/gm-support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md',import.meta.url),'utf8');
+const s=readFileSync(new URL('../Resources/GM-Support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md',import.meta.url),'utf8');
 test('Optional starting rank covers all twenty outcomes once and preserves agency',()=>{
  const section=s.split('## Optional starting rank assignment')[1].split('## Concurrent activities')[0];
  const rows=[...section.matchAll(/^\| (\d+)(?:–(\d+))? \| ([^|]+) \| (\d+)% \|$/gm)];
