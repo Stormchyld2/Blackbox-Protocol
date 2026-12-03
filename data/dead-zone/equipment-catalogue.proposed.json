@@ -7600,21 +7600,35 @@
    "id": "DZ-LOCAL-002",
    "name": "Antiseptic",
    "canonicalId": "DZ-LOCAL-002",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 fl oz",
    "sourceClass": "specialist_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "fl oz",
+    "contents": "identified antiseptic, sealed or verified preparation; concentration and expiry recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-003",
    "name": "Assorted bolts",
    "canonicalId": "DZ-LOCAL-003",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 10 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 10,
+    "unit": "each",
+    "contents": "matched or assorted bolts; diameter, length, thread and material listed",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-004",
@@ -7640,11 +7654,18 @@
    "id": "DZ-LOCAL-006",
    "name": "Batteries",
    "canonicalId": "DZ-LOCAL-006",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 4 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 4,
+    "unit": "each",
+    "contents": "same battery chemistry, size and voltage; measured usable condition",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-007",
@@ -7680,11 +7701,18 @@
    "id": "DZ-LOCAL-010",
    "name": "Boat patch materials",
    "canonicalId": "DZ-LOCAL-010",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "kit",
+    "contents": "canvas patch 1 sq ft, caulking fiber 3 ft, compatible sealant 2 oz; substrate specified",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-011",
@@ -7870,11 +7898,18 @@
    "id": "DZ-LOCAL-029",
    "name": "Connectors",
    "canonicalId": "DZ-LOCAL-029",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 5 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 5,
+    "unit": "each",
+    "contents": "compatible connectors; type and ratings recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-030",
@@ -7980,21 +8015,35 @@
    "id": "DZ-LOCAL-040",
    "name": "Dried food",
    "canonicalId": "DZ-LOCAL-040",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 lb",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "lb",
+    "contents": "identified dried edible food; ingredients and storage condition recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-041",
    "name": "Dried fruit",
    "canonicalId": "DZ-LOCAL-041",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 lb",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "lb",
+    "contents": "identified dried fruit; moisture and spoilage inspected",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-042",
@@ -8020,11 +8069,18 @@
    "id": "DZ-LOCAL-044",
    "name": "Drive belts",
    "canonicalId": "DZ-LOCAL-044",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "drive belt; profile, length and condition specified",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-045",
@@ -8070,11 +8126,18 @@
    "id": "DZ-LOCAL-049",
    "name": "Fasteners",
    "canonicalId": "DZ-LOCAL-049",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 10 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 10,
+    "unit": "each",
+    "contents": "fasteners of recorded types, sizes and materials",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-050",
@@ -8090,11 +8153,18 @@
    "id": "DZ-LOCAL-051",
    "name": "Filters",
    "canonicalId": "DZ-LOCAL-051",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "filter element; application, dimensions and verified condition specified",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-052",
@@ -8200,11 +8270,18 @@
    "id": "DZ-LOCAL-062",
    "name": "Gaskets",
    "canonicalId": "DZ-LOCAL-062",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 2,
+    "unit": "each",
+    "contents": "compatible gaskets; material and dimensions specified",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-063",
@@ -8260,41 +8337,69 @@
    "id": "DZ-LOCAL-068",
    "name": "Hand pump parts",
    "canonicalId": "DZ-LOCAL-068",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "kit",
+    "contents": "one identified hand pump repair set; component list and compatibility required",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-069",
    "name": "Hand tools",
    "canonicalId": "DZ-LOCAL-069",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 3 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 3,
+    "unit": "each",
+    "contents": "three identified serviceable hand tools; sizes and function recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-070",
    "name": "Hand-forged fasteners",
    "canonicalId": "DZ-LOCAL-070",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 10 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 10,
+    "unit": "each",
+    "contents": "hand-forged fasteners; dimensions and material recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-071",
    "name": "Hand-forged nails",
    "canonicalId": "DZ-LOCAL-071",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 20 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 20,
+    "unit": "each",
+    "contents": "hand-forged nails; length and condition recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-072",
@@ -8340,11 +8445,18 @@
    "id": "DZ-LOCAL-076",
    "name": "Herbal preparations (GM adjudicated)",
    "canonicalId": "DZ-LOCAL-076",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 package",
    "sourceClass": "specialist_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "package",
+    "contents": "identified herbal preparation; contents, mass or volume and GM adjudication required; no assumed efficacy",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-077",
@@ -8370,31 +8482,52 @@
    "id": "DZ-LOCAL-079",
    "name": "Hooks",
    "canonicalId": "DZ-LOCAL-079",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 5 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 5,
+    "unit": "each",
+    "contents": "hooks of identified type, size and intended use",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-080",
    "name": "Horse tack",
    "canonicalId": "DZ-LOCAL-080",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 set",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "set",
+    "contents": "one identified horse tack set; component list, fit and condition recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-081",
    "name": "Hose clamps",
    "canonicalId": "DZ-LOCAL-081",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 4 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 4,
+    "unit": "each",
+    "contents": "hose clamps; sizes and corrosion inspected",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-082",
@@ -8480,21 +8613,35 @@
    "id": "DZ-LOCAL-090",
    "name": "Mechanical bearings",
    "canonicalId": "DZ-LOCAL-090",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 2,
+    "unit": "each",
+    "contents": "mechanical bearings; dimensions, type and tested condition",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-091",
    "name": "Medical kits",
    "canonicalId": "DZ-LOCAL-091",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "sourceClass": "specialist_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "kit",
+    "contents": "basic dressing kit: 4 clean dressings, 2 bandages, 1 roll of tape; contents and cleanliness verified; no automatic healing benefit",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-092",
@@ -8510,11 +8657,18 @@
    "id": "DZ-LOCAL-093",
    "name": "Needles and thread",
    "canonicalId": "DZ-LOCAL-093",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 kit",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "kit",
+    "contents": "three sewing needles and 30 ft thread; condition checked",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-094",
@@ -8530,11 +8684,18 @@
    "id": "DZ-LOCAL-095",
    "name": "Nets",
    "canonicalId": "DZ-LOCAL-095",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "one net; length, width, mesh and intended use recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-096",
@@ -8640,11 +8801,18 @@
    "id": "DZ-LOCAL-106",
    "name": "Pipe fittings",
    "canonicalId": "DZ-LOCAL-106",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 4 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 4,
+    "unit": "each",
+    "contents": "pipe fittings; material, dimensions and compatibility recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-107",
@@ -8740,31 +8908,52 @@
    "id": "DZ-LOCAL-116",
    "name": "Repair materials",
    "canonicalId": "DZ-LOCAL-116",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 lb",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "lb",
+    "contents": "identified repair materials; composition and condition specified",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-117",
    "name": "Repaired hand tools",
    "canonicalId": "DZ-LOCAL-117",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "one identified repaired hand tool; function tested",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-118",
    "name": "Reusable medical instruments",
    "canonicalId": "DZ-LOCAL-118",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "specialist_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "one identified reusable medical instrument; cleanliness and function verified by specialist",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-119",
@@ -8830,41 +9019,69 @@
    "id": "DZ-LOCAL-125",
    "name": "Salvaged bearings",
    "canonicalId": "DZ-LOCAL-125",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 2,
+    "unit": "each",
+    "contents": "salvaged bearings; type, dimensions and tested condition",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-126",
    "name": "Salvaged fuses",
    "canonicalId": "DZ-LOCAL-126",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 5 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 5,
+    "unit": "each",
+    "contents": "salvaged fuses; ratings and tested continuity recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-127",
    "name": "Salvaged hinges",
    "canonicalId": "DZ-LOCAL-127",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 2,
+    "unit": "each",
+    "contents": "salvaged hinges; dimensions and condition recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-128",
    "name": "Salvaged switches",
    "canonicalId": "DZ-LOCAL-128",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 2 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 2,
+    "unit": "each",
+    "contents": "salvaged switches; ratings and tested function recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-129",
@@ -8960,11 +9177,18 @@
    "id": "DZ-LOCAL-138",
    "name": "Seeds",
    "canonicalId": "DZ-LOCAL-138",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 oz",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "oz",
+    "contents": "identified crop seed; variety and viability recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-139",
@@ -9030,11 +9254,18 @@
    "id": "DZ-LOCAL-145",
    "name": "Spare mechanical parts",
    "canonicalId": "DZ-LOCAL-145",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "one identified mechanical part; compatibility and condition recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-146",
@@ -9120,11 +9351,18 @@
    "id": "DZ-LOCAL-154",
    "name": "Used nails",
    "canonicalId": "DZ-LOCAL-154",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 20 each",
    "sourceClass": "salvage_or_repair",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 20,
+    "unit": "each",
+    "contents": "used nails; dimensions and condition recorded",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-155",
@@ -9170,21 +9408,35 @@
    "id": "DZ-LOCAL-159",
    "name": "Water containers",
    "canonicalId": "DZ-LOCAL-159",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "one water container, 1 US gal reference capacity; material and cleanliness verified",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-160",
    "name": "Water storage vessels",
    "canonicalId": "DZ-LOCAL-160",
-   "saleUnit": "specified lot",
+   "saleUnit": "lot of 1 each",
    "sourceClass": "specified_lot_gm_review",
    "status": "proposed",
    "gmReview": true,
-   "notes": null
+   "notes": null,
+   "lotDefinition": {
+    "quantity": 1,
+    "unit": "each",
+    "contents": "one water storage vessel, 5 US gal reference capacity; material and cleanliness verified",
+    "conditionRequired": true,
+    "referenceOnly": true
+   }
   },
   {
    "id": "DZ-LOCAL-161",
