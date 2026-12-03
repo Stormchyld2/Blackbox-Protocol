@@ -36,3 +36,7 @@ The first parent (2bfe6cbcbcde602878fedc1fc1c3b002e3027849) is current main. All
 | retail-expansion | `2a6f721e483acd0597c92f6676f7c6cd9126f10c` | Previously verified ancestor or matching changed files |
 
 Verification: confirm every listed tip is an ancestor of main, check current branch heads before deleting, verify no open PR references, and run final CI. If a branch moves, reassess that branch. Automated checks and Git reachability are not a complete semantic comparison of every historical sentence or proof of publication readiness. Human gameplay, physical print, source disclosure and release gates remain independent.
+
+## Post-consolidation verification
+
+Archival commit `77c8be2631a2e114ed4a737d38268c36f230291e` has been checked against the branch inventory and prior main tree. All 28 development tips are direct parents; no prior main files were removed, and the only changed paths are this register, the new F29-derived publication scope, and six verification workflows. No open pull requests remained at the inventory check. This follow-up commit triggers verification on an ordinary single-parent revision. Branch deletion remains gated on final CI.
