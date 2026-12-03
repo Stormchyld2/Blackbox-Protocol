@@ -100,7 +100,7 @@ Forestry railway station became an independent woodland community producing char
 
 **Location:** Yukon, Canada. **Founded:** 2041 (Signal Lost).
 
-Emergency supply and communications station became a permanent Northern Relay Council participant.
+Emergency supply and communications station developed into a permanent settlement in 2041. Its later status is participation in the Northern Relay Council; the exact affiliation date is not established.
 
 ### DZ-SET-016 — Copper Inlet
 
@@ -398,7 +398,7 @@ Harbor workers and fishing families organized cargo, vessel maintenance and coas
 
 **Location:** Kazakhstan. **Founded:** 2040 (Signal Lost).
 
-Emergency transport and communications station evolved into a permanent caravan settlement within Steppe Transit Compact.
+Emergency transport and communications station developed into a permanent caravan settlement in 2040. Its later status is within the Steppe Transit Compact; the exact affiliation date is not established.
 
 ### DZ-SET-061 — Orchard Gate
 
@@ -462,7 +462,7 @@ Fishing district restored boats and preservation workshops; affiliated with East
 
 **Location:** South Korea. **Founded:** 2039 (Signal Lost).
 
-Emergency technical and communications center maintained power and repairs, becoming a permanent Exchange settlement.
+Emergency technical and communications center maintained power and repairs, developing into a permanent settlement in 2039. Its later status is affiliation with the Eastern Harbor Exchange; the exact affiliation date is not established.
 
 ### DZ-SET-071 — Mekong Granary
 
@@ -516,7 +516,7 @@ Fishing families and traders established sheltered landing, preservation and boa
 
 ## Continuity notes
 
-Cape Breakwater's governing affiliation is reconciled to the Cape Port Authority (H03). Exact regional boundaries and era chronology remain subject to reconciliation. No new supplier prices or faction leadership are established by this record.
+Cape Breakwater's governing affiliation is reconciled to the Cape Port Authority (H03). Exact regional boundaries remain subject to reconciliation. Canonical era boundaries are established by H04. Settlement formation, regional recognition and political affiliation are distinct events; an undated affiliation does not imply that the authority existed on the settlement's founding date. No new supplier prices or faction leadership are established by this record.
 
 ## Founding counts
 
