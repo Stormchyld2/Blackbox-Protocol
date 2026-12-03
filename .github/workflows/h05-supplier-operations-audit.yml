@@ -1,0 +1,53 @@
+name: H05 supplier operations audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-supplier-operations-audit.yml'
+      - 'data/dead-zone/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  operations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify branch operations, access and stock boundaries
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess,collections
+          def load(p): return json.loads(pathlib.Path(p).read_text())
+          d=load('data/dead-zone/supplier-operations.proposed.json')
+          assert d['schemaVersion']==1 and d['status']=='proposed'
+          for p,sha in d['sources'].items():
+              assert subprocess.check_output(['git','hash-object',p],text=True).strip()==sha, 'Source changed: '+p
+          b=load('data/dead-zone/supplier-branches.json')
+          p=load('data/dead-zone/settlement-payments.proposed.json')
+          q=load('data/dead-zone/settlement-pricing.proposed.json')
+          i=load('data/dead-zone/supplier-master-inventories.json')
+          expected={x['id']:(s,x) for s in b['settlements'] for x in s['branches']}
+          assert len(expected)==283
+          pay={s['settlementId'] for s in p['settlements']}
+          prices={s['settlementId'] for s in q['settlementProfiles']}
+          inv={x['inventoryId'] for x in i['inventories']}
+          seen=set(); props=set(); forms=collections.Counter()
+          for x in d['branches']:
+              bid=x['branchId']; assert bid in expected and bid not in seen
+              seen.add(bid); s,branch=expected[bid]
+              for k in ('settlementId','regionId'): assert x[k]==s[k]
+              for k in ('chainId','masterInventoryId'): assert x[k]==branch[k]
+              assert x['masterInventoryId'] in inv
+              assert x['paymentProfileId']==s['settlementId'] and x['paymentProfileId'] in pay
+              assert x['pricingProfileId']==s['settlementId'] and x['pricingProfileId'] in prices
+              assert x['specialty'].strip() and x['status']=='proposed'
+              a=x['proprietor']; assert a['id']=='DZ-PROP-'+bid[6:] and a['id'] not in props
+              props.add(a['id']); forms[a['operatingForm']]+=1
+              assert a['role'].strip() and a['name'] is None and a['identityStatus']=='unestablished' and a['politicalAffiliation'] is None
+              assert x['stock']=={'mode':'gm_controlled','quantity':None}
+              assert x['access']['requiresUniversalPermit'] is False
+              assert x['access']['localRestrictionsStatus']=='unestablished'
+              assert x['access']['restrictedGoods']=='item-specific GM and local authorization'
+          assert len(d['branches'])==len(seen)==len(props)==283 and seen==set(expected)
+          print('OPERATIONS PASS',json.dumps(dict(branches=len(seen),proprietor_slots=len(props),forms=dict(forms))))
+          print('LIMIT: proposed operating roles only; named proprietors, actual stock and specific local law remain unestablished.')
+          PY
