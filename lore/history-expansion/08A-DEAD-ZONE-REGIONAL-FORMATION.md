@@ -2,7 +2,7 @@
 
 **Status: Canon approved by Jason, 2026-12-02.**
 
-The 21 regions are geographical divisions of the entire Dead Zone world, not necessarily unified nations or universally recognized borders. Formation occurred unevenly during Signal Lost and the transition to Dead Zone, 10–15 years after Signal Lost. Regional recognition dates below are approved working canon; detailed boundaries remain pending. Recognition is not a universal declaration of independence or a single worldwide partition treaty. Modern country references describe geography, not a claim about present-day sovereignty or surviving statehood.
+The 21 regions are geographical divisions of the entire Dead Zone world, not necessarily unified nations or universally recognized borders. Formation occurred unevenly during Signal Lost (2031–2045) and the transition to Dead Zone, which begins in 2046, fifteen years after Signal Lost onset. Regional recognition dates below are approved working canon; detailed boundaries remain pending. Recognition is not a universal declaration of independence or a single worldwide partition treaty. Modern country references describe geography, not a claim about present-day sovereignty or surviving statehood.
 
 ## DZ-R01 — Atlantic Compact
 
