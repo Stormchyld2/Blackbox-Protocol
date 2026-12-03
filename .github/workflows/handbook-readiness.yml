@@ -40,12 +40,24 @@ jobs:
                   if re.search(r'\bstatus\s*:|superseded|not approved|not operational',h['text'],re.I):
                       print(f"  {h['line']}: {h['text'][:350]}")
           for b in broken: print('LINK REVIEW',b)
-          print('Discovery only: mixed statuses require section-level editorial classification; no approval inferred.')
+          print('Status inventory is discovery evidence; section-level approval boundaries are recorded in the handbook source map. No approval inferred.')
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: handbook-readiness-evidence
           path: handbook-audit/
+      - name: Require valid local references and authoring handoff
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          broken=json.loads(Path('handbook-audit/broken-links.json').read_text())
+          if broken: raise SystemExit(f'Broken local references: {broken}')
+          source=Path('docs/publications/CORE-RULEBOOK.md').read_text()
+          for marker in ['Final authoring handoff', 'no global CDR eligibility gate', 'numerical Condition Rating', 'separate acceptance gates']:
+              if marker not in source: raise SystemExit(f'Missing handoff marker: {marker}')
+          print('Local references and authoring handoff gate passed; not release certification.')
+          PY
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
