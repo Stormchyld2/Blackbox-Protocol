@@ -1,0 +1,54 @@
+name: H05 settlement payment audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-settlement-payments-audit.yml'
+      - 'data/dead-zone/settlement-payments.proposed.json'
+      - 'data/dead-zone/supplier-branches.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  payments:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify local payment identities and settlement coverage
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess,collections
+          bp='data/dead-zone/supplier-branches.json'
+          b=json.loads(pathlib.Path(bp).read_text())
+          d=json.loads(pathlib.Path('data/dead-zone/settlement-payments.proposed.json').read_text())
+          assert d['schemaVersion']==1 and d['status']=='proposed'
+          assert d['sourceBlob']==subprocess.check_output(['git','hash-object',bp],text=True).strip()
+          assert d['policy']['localOnly'] is True and d['policy']['universalExchangeRate'] is None
+          expected={s['settlementId']:s for s in b['settlements']}
+          seen=set(); currencies=set(); modes=collections.Counter()
+          for s in d['settlements']:
+              sid=s['settlementId']
+              assert sid in expected and sid not in seen
+              seen.add(sid)
+              for key in ['regionId','name','economicAnchor']: assert s[key]==expected[sid][key]
+              mode=s['primaryMode']; modes[mode]+=1
+              assert mode in {'scrip','cooperative','chits','labor','barter'}
+              assert s['status']=='proposed'
+              methods={x['type']:x for x in s['paymentMethods']}
+              assert len(methods)==len(s['paymentMethods'])
+              assert all(x['requiresConsent'] is True for x in methods.values())
+              assert s['externalCurrencyAcceptance']=='explicit quote only'
+              if mode=='barter':
+                  assert s['currency'] is None and set(methods)=={'barter','labor_agreement'}
+              else:
+                  c=s['currency']; cid=c['id']
+                  assert cid==f'DZ-CUR-{sid[-3:]}' and cid not in currencies
+                  currencies.add(cid)
+                  assert c['issuerScope']==sid and c['type']==mode and c['smallestUnit']=='one local accounting unit'
+                  assert set(methods)=={'local_account','barter','labor_agreement'}
+                  assert methods['local_account']['currencyId']==cid
+          assert seen==set(expected) and len(seen)==78 and len(currencies)==55
+          assert modes=={'scrip':2,'cooperative':18,'chits':24,'barter':23,'labor':11}
+          assert sum(len(s['branches']) for s in expected.values())==283
+          print('PAYMENTS PASS',json.dumps(dict(settlements=len(seen),currencies=len(currencies),modes=dict(modes),branches=283)))
+          print('LIMIT: proposed payment systems only; prices, issuer capacity, merchant acceptance and actual balances not verified.')
+          PY
