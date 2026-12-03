@@ -1,0 +1,3638 @@
+{
+  "schema_version": 1,
+  "status": "proposed Core recipe draft; 49 proposed, one blocked; no new mechanics; not production or playtest certified",
+  "authority": [
+    "F11",
+    "F17",
+    "F18",
+    "F20",
+    "F21",
+    "F22",
+    "R01-R03",
+    "CCDD-20"
+  ],
+  "source_refs": [
+    "CRAFTING-MATERIALS-AND-DISCIPLINES.json",
+    "CRAFTING-PURCHASE-REFERENCES.json",
+    "SKILL-NOTES.md"
+  ],
+  "allocation": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    2,
+    5,
+    2,
+    4,
+    2,
+    2,
+    2,
+    3,
+    2,
+    0
+  ],
+  "recipe_count": 50,
+  "output_definitions": [
+    {
+      "id": "CO-BP-001",
+      "name": "Small storage crate",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-002",
+      "name": "Desktop organizer",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-003",
+      "name": "Low shelf",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-004",
+      "name": "Drawer pull",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-005",
+      "name": "Document tray",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-006",
+      "name": "Decorative hook",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-007",
+      "name": "Decorative ring",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-008",
+      "name": "Cabinet pull",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-009",
+      "name": "Nameplate blank",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-010",
+      "name": "Cabinet bracket",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-011",
+      "name": "Cable guide",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-012",
+      "name": "Parts tray",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-013",
+      "name": "Label plate",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-014",
+      "name": "Document sleeve",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-015",
+      "name": "Accessory pouch",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-016",
+      "name": "Luggage tag",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-020",
+      "name": "Fabric pouch",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-029",
+      "name": "Prepared grain meal batch",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    },
+    {
+      "id": "CO-BP-030",
+      "name": "Bread batch",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    },
+    {
+      "id": "CO-BP-031",
+      "name": "Bean and vegetable meal batch",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    },
+    {
+      "id": "CO-BP-032",
+      "name": "Vegetable meal batch",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    },
+    {
+      "id": "CO-BP-033",
+      "name": "Bulk meal batch",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    },
+    {
+      "id": "CO-BP-034",
+      "name": "Fermented vegetable batch",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    },
+    {
+      "id": "CO-BP-035",
+      "name": "Fermented dairy batch",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    },
+    {
+      "id": "CO-BP-042",
+      "name": "Decorative clay dish",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-043",
+      "name": "Ceramic planter",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-044",
+      "name": "Prepared-base soap batch",
+      "unit": "count",
+      "quantity": 4,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-045",
+      "name": "Two decorative candles",
+      "unit": "count",
+      "quantity": 2,
+      "status": "blocked; not available as inventory definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-046",
+      "name": "Spacer set",
+      "unit": "count",
+      "quantity": 4,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-047",
+      "name": "Masonry sample",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-048",
+      "name": "Decorative edging sample",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-049",
+      "name": "Storage basket",
+      "unit": "count",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating"
+    },
+    {
+      "id": "CO-BP-050",
+      "name": "Decorative cord bundle",
+      "unit": "batch",
+      "quantity": 1,
+      "status": "proposed output definition",
+      "mass_oz": null,
+      "rule": "actual measured mass and quantity contents required where tracked; no automatic ration, combat, structural, sale or durability rating A batch is one labeled project lot; contents and actual measured quantity must be declared before start. No fixed ration credit."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "CR-BP-001",
+      "version": 1,
+      "name": "Small wooden storage crate",
+      "discipline_id": "CRD-01",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-055",
+        "name": "Woodworking",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-048 Hand tool use (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0022",
+        "TL-0014",
+        "TL-0017",
+        "EQ-029",
+        "TL-0005"
+      ],
+      "workspace": "Woodworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-001",
+          "quantity": 48,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-012",
+          "quantity": 16,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 120,
+      "minimum_elapsed_minutes": 120,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-001",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Small storage crate"
+      },
+      "quality_acceptance": "Stable joints, no exposed sharp fasteners",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 641,
+      "estimated_full_package_cost_cents": 2098,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-002",
+      "version": 1,
+      "name": "Desktop organizer",
+      "discipline_id": "CRD-01",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-055",
+        "name": "Woodworking",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-048 Hand tool use (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0022",
+        "TL-0016",
+        "TL-0017"
+      ],
+      "workspace": "Woodworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-003",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-032",
+          "quantity": 2,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 360,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-002",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Desktop organizer"
+      },
+      "quality_acceptance": "Square compartments; adhesive cured per actual product",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 350,
+      "estimated_full_package_cost_cents": 2598,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-003",
+      "version": 1,
+      "name": "Freestanding low shelf",
+      "discipline_id": "CRD-01",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-055",
+        "name": "Woodworking",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-048 Hand tool use (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0022",
+        "TL-0014",
+        "TL-0017",
+        "TL-0005"
+      ],
+      "workspace": "Woodworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-001",
+          "quantity": 96,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-012",
+          "quantity": 24,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 180,
+      "minimum_elapsed_minutes": 180,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-003",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Low shelf"
+      },
+      "quality_acceptance": "Stable on level surface, intended light storage only",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 45,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 1187,
+      "estimated_full_package_cost_cents": 2098,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-004",
+      "version": 1,
+      "name": "Replacement non-load-rated drawer pull",
+      "discipline_id": "CRD-01",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-055",
+        "name": "Woodworking",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-048 Hand tool use (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0020",
+        "TL-0017",
+        "TL-0005"
+      ],
+      "workspace": "Woodworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-002",
+          "quantity": 4,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-012",
+          "quantity": 2,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-004",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Drawer pull"
+      },
+      "quality_acceptance": "Fits declared drawer; smooth grip",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 114,
+      "estimated_full_package_cost_cents": 2398,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-005",
+      "version": 1,
+      "name": "Wooden document tray",
+      "discipline_id": "CRD-01",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-055",
+        "name": "Woodworking",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-048 Hand tool use (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0022",
+        "TL-0016",
+        "TL-0017"
+      ],
+      "workspace": "Woodworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-003",
+          "quantity": 24,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-032",
+          "quantity": 2,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 360,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-005",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Document tray"
+      },
+      "quality_acceptance": "Flat base and smooth edges",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 450,
+      "estimated_full_package_cost_cents": 2598,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-006",
+      "version": 1,
+      "name": "Decorative wall hook",
+      "discipline_id": "CRD-02",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-052",
+        "name": "Blacksmithing fundamentals",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-051 Metalworking fundamentals; G-060 Workshop safety (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0003",
+        "TL-0018",
+        "CT-016"
+      ],
+      "workspace": "Qualified forge; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-006",
+          "quantity": 4,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 90,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-006",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Decorative hook"
+      },
+      "quality_acceptance": "No cracks or sharp edges; no load rating",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 95,
+      "estimated_full_package_cost_cents": 1899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-007",
+      "version": 1,
+      "name": "Decorative metal ring",
+      "discipline_id": "CRD-02",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-052",
+        "name": "Blacksmithing fundamentals",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-051 Metalworking fundamentals; G-060 Workshop safety (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0003",
+        "CT-016"
+      ],
+      "workspace": "Qualified forge; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-006",
+          "quantity": 3,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 90,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-007",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Decorative ring"
+      },
+      "quality_acceptance": "Closed shape; non-load-bearing use",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 71,
+      "estimated_full_package_cost_cents": 1899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-008",
+      "version": 1,
+      "name": "Decorative forged cabinet pull",
+      "discipline_id": "CRD-02",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-052",
+        "name": "Blacksmithing fundamentals",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-051 Metalworking fundamentals; G-060 Workshop safety (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0003",
+        "CT-016"
+      ],
+      "workspace": "Qualified forge; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-006",
+          "quantity": 5,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 120,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-008",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Cabinet pull"
+      },
+      "quality_acceptance": "Smooth grip; fits specified furniture",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 119,
+      "estimated_full_package_cost_cents": 1899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-009",
+      "version": 1,
+      "name": "Decorative forged nameplate blank",
+      "discipline_id": "CRD-02",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-052",
+        "name": "Blacksmithing fundamentals",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-051 Metalworking fundamentals; G-060 Workshop safety (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0003",
+        "CT-016"
+      ],
+      "workspace": "Qualified forge; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-006",
+          "quantity": 6,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 120,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-009",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Nameplate blank"
+      },
+      "quality_acceptance": "Flat decorative surface; edges finished",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 142,
+      "estimated_full_package_cost_cents": 1899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-010",
+      "version": 1,
+      "name": "Light-duty cabinet bracket",
+      "discipline_id": "CRD-03",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-054",
+        "name": "Sheet metal fabrication",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-051 Metalworking fundamentals (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0018",
+        "TL-0019",
+        "TL-0023"
+      ],
+      "workspace": "Metalworking bench; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-007",
+          "quantity": 6,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 60,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-010",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Cabinet bracket"
+      },
+      "quality_acceptance": "Fits nonstructural cabinet; edges deburred",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 200,
+      "estimated_full_package_cost_cents": 1599,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-011",
+      "version": 1,
+      "name": "Desk cable guide",
+      "discipline_id": "CRD-03",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-054",
+        "name": "Sheet metal fabrication",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-051 Metalworking fundamentals (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0018",
+        "TL-0019"
+      ],
+      "workspace": "Metalworking bench; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-009",
+          "quantity": 3,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-011",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Cable guide"
+      },
+      "quality_acceptance": "Smooth edges and no cable pinch",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 159,
+      "estimated_full_package_cost_cents": 1699,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-012",
+      "version": 1,
+      "name": "Metal parts sorting tray",
+      "discipline_id": "CRD-03",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-054",
+        "name": "Sheet metal fabrication",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-051 Metalworking fundamentals (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0018",
+        "TL-0019"
+      ],
+      "workspace": "Metalworking bench; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-007",
+          "quantity": 12,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 90,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-012",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Parts tray"
+      },
+      "quality_acceptance": "Stable base; safe edges",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 400,
+      "estimated_full_package_cost_cents": 1599,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-013",
+      "version": 1,
+      "name": "Decorative aluminum label plate",
+      "discipline_id": "CRD-03",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-051",
+        "name": "Metalworking fundamentals",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0018",
+        "TL-0019"
+      ],
+      "workspace": "Metalworking bench; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-008",
+          "quantity": 2,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-013",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Label plate"
+      },
+      "quality_acceptance": "Legible marked surface; safe edges",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 119,
+      "estimated_full_package_cost_cents": 1899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-014",
+      "version": 1,
+      "name": "Leather document sleeve",
+      "discipline_id": "CRD-04",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-057",
+        "name": "Leatherworking",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-001",
+        "TL-0014"
+      ],
+      "workspace": "Leatherworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-026",
+          "quantity": 6,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-028",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 120,
+      "minimum_elapsed_minutes": 120,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-014",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Document sleeve"
+      },
+      "quality_acceptance": "Secure seams; fits intended documents",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 1137,
+      "estimated_full_package_cost_cents": 2898,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-015",
+      "version": 1,
+      "name": "Leather accessory pouch",
+      "discipline_id": "CRD-04",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-057",
+        "name": "Leatherworking",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-001"
+      ],
+      "workspace": "Leatherworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-026",
+          "quantity": 5,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-028",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 90,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-015",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Accessory pouch"
+      },
+      "quality_acceptance": "Secure seams and closure; nonprotective",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 980,
+      "estimated_full_package_cost_cents": 2898,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-016",
+      "version": 1,
+      "name": "Leather luggage tag",
+      "discipline_id": "CRD-04",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-057",
+        "name": "Leatherworking",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-001"
+      ],
+      "workspace": "Leatherworking bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-026",
+          "quantity": 2,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-028",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-016",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Luggage tag"
+      },
+      "quality_acceptance": "Secure tag attachment; legible identification",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 512,
+      "estimated_full_package_cost_cents": 2898,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-017",
+      "version": 1,
+      "name": "Patch a torn canvas bag",
+      "discipline_id": "CRD-05",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-056",
+        "name": "Sewing and textile repair",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0074",
+        "CT-002"
+      ],
+      "workspace": "Clean sewing bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-023",
+          "quantity": 3,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-028",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing canvas bag",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Tear closed; non-load-bearing seam; original item retained",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 368,
+      "estimated_full_package_cost_cents": 2198,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-018",
+      "version": 1,
+      "name": "Replace a worn clothing patch",
+      "discipline_id": "CRD-05",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-056",
+        "name": "Sewing and textile repair",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0074",
+        "CT-002"
+      ],
+      "workspace": "Clean sewing bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-022",
+          "quantity": 2,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-028",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing ordinary garment",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Patch secure; no protective rating claimed",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 324,
+      "estimated_full_package_cost_cents": 1398,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-019",
+      "version": 1,
+      "name": "Repair a blanket seam",
+      "discipline_id": "CRD-05",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-056",
+        "name": "Sewing and textile repair",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0074"
+      ],
+      "workspace": "Clean sewing bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-028",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing blanket",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Seam closed without fabric distortion",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 200,
+      "estimated_full_package_cost_cents": 399,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-020",
+      "version": 1,
+      "name": "Simple fabric storage pouch",
+      "discipline_id": "CRD-05",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-038",
+        "name": "Clothing manufacture",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-056 Sewing and textile repair (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-002",
+        "CT-003"
+      ],
+      "workspace": "Sewing workspace; power if required",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-022",
+          "quantity": 5,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-028",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 60,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-020",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Fabric pouch"
+      },
+      "quality_acceptance": "Seams and closure hold ordinary light contents",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 512,
+      "estimated_full_package_cost_cents": 1398,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-021",
+      "version": 1,
+      "name": "Replace external device enclosure",
+      "discipline_id": "CRD-06",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-075",
+        "name": "Electrical troubleshooting fundamentals",
+        "min_level": 2,
+        "governing_skill": "Electronics (INT)",
+        "canonical_supporting_prerequisites": "G-071 Electrical fundamentals (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0079",
+        "TL-0088"
+      ],
+      "workspace": "De-energized electronics bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-038",
+          "quantity": 1,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing compatible low-voltage device",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Enclosure fits; external operation verified; no energized work",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 899,
+      "estimated_full_package_cost_cents": 899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-022",
+      "version": 1,
+      "name": "Replace detachable device cable",
+      "discipline_id": "CRD-06",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-071",
+        "name": "Electrical fundamentals",
+        "min_level": 1,
+        "governing_skill": "Electronics (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0091"
+      ],
+      "workspace": "Safe external accessory workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-040",
+          "quantity": 1,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 15,
+      "minimum_elapsed_minutes": 15,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing compatible device",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Approved detachable cable fits; ordinary function restored",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 699,
+      "estimated_full_package_cost_cents": 699,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-023",
+      "version": 1,
+      "name": "Replace compatible external service module",
+      "discipline_id": "CRD-06",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-075",
+        "name": "Electrical troubleshooting fundamentals",
+        "min_level": 2,
+        "governing_skill": "Electronics (INT)",
+        "canonical_supporting_prerequisites": "G-071 Electrical fundamentals (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0079",
+        "TL-0088"
+      ],
+      "workspace": "De-energized electronics bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-041",
+          "quantity": 1,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 60,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing serviceable low-voltage device",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Manufacturer-compatible external module; function checked",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 2499,
+      "estimated_full_package_cost_cents": 2499,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-024",
+      "version": 1,
+      "name": "Replace noncritical tool handle",
+      "discipline_id": "CRD-07",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-197",
+        "name": "Consumer product repair",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-053",
+        "TL-0018"
+      ],
+      "workspace": "Workshop bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-083",
+          "quantity": 1,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing nonpowered household tool",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Handle secure; non-impact, non-load-rated scope",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 899,
+      "estimated_full_package_cost_cents": 899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-025",
+      "version": 1,
+      "name": "Service manual drawer mechanism",
+      "discipline_id": "CRD-07",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-197",
+        "name": "Consumer product repair",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-053",
+        "TL-0011"
+      ],
+      "workspace": "Workshop bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-045",
+          "quantity": 1,
+          "unit": "count"
+        },
+        {
+          "material_id": "MAT-078",
+          "quantity": 1,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing furniture drawer mechanism",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Smooth ordinary movement; compatible component",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 899,
+      "estimated_full_package_cost_cents": 1598,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-026",
+      "version": 1,
+      "name": "Restore noncritical hand-crank appliance",
+      "discipline_id": "CRD-07",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-064",
+        "name": "Mechanical troubleshooting",
+        "min_level": 2,
+        "governing_skill": "Mechanics (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-053",
+        "TL-0012"
+      ],
+      "workspace": "Workshop bench",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-045",
+          "quantity": 1,
+          "unit": "count"
+        },
+        {
+          "material_id": "MAT-078",
+          "quantity": 1,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 90,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing nonpowered appliance",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Ordinary function restored; no safety-critical application",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 899,
+      "estimated_full_package_cost_cents": 1598,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-027",
+      "version": 1,
+      "name": "Replace vehicle cabin filter",
+      "discipline_id": "CRD-08",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-061",
+        "name": "Automotive maintenance",
+        "min_level": 1,
+        "governing_skill": "Mechanics (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-053"
+      ],
+      "workspace": "Safe parked vehicle; service reference",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-042",
+          "quantity": 1,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing vehicle cabin filtration",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Compatible filter installed; no safety-critical system altered",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 1299,
+      "estimated_full_package_cost_cents": 1299,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-028",
+      "version": 1,
+      "name": "Replace noncritical vehicle interior trim fasteners",
+      "discipline_id": "CRD-08",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-061",
+        "name": "Automotive maintenance",
+        "min_level": 1,
+        "governing_skill": "Mechanics (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-053"
+      ],
+      "workspace": "Safe parked vehicle; service reference",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-021",
+          "quantity": 6,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "repair",
+        "description": "Existing cosmetic trim",
+        "identity_policy": "update exact preexisting instance; no new instance"
+      },
+      "quality_acceptance": "Trim secure; no airbag, control or restraint involvement",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 299,
+      "estimated_full_package_cost_cents": 499,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-029",
+      "version": 1,
+      "name": "Prepared grain meal batch",
+      "discipline_id": "CRD-09",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-001",
+        "name": "Culinary fundamentals",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [
+        {
+          "id": "G-003",
+          "min_level": 1,
+          "reason": "Food safety gate"
+        }
+      ],
+      "tools": [
+        "EQ-076",
+        "CT-009"
+      ],
+      "workspace": "Suitable kitchen; potable water; energy",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-052",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-076",
+          "quantity": 32,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 60,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-029",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Prepared grain meal batch"
+      },
+      "quality_acceptance": "Declared portions; GM verifies fictional food suitability",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 230,
+      "estimated_full_package_cost_cents": 1098,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-030",
+      "version": 1,
+      "name": "Bread batch",
+      "discipline_id": "CRD-09",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-002",
+        "name": "Baking",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-001 Culinary fundamentals (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [
+        {
+          "id": "G-003",
+          "min_level": 1,
+          "reason": "Food safety gate"
+        }
+      ],
+      "tools": [
+        "CT-009",
+        "EQ-076"
+      ],
+      "workspace": "Suitable baking kitchen; energy",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-053",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-057",
+          "quantity": 1,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-062",
+          "quantity": 1,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-076",
+          "quantity": 12,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 180,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-030",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Bread batch"
+      },
+      "quality_acceptance": "Declared edible batch; no automatic ration conversion Appropriate bread starter must be identified; generic fermentation starter not automatically suitable.",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 376,
+      "estimated_full_package_cost_cents": 1396,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-031",
+      "version": 1,
+      "name": "Bean and vegetable meal batch",
+      "discipline_id": "CRD-09",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-001",
+        "name": "Culinary fundamentals",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [
+        {
+          "id": "G-003",
+          "min_level": 1,
+          "reason": "Food safety gate"
+        }
+      ],
+      "tools": [
+        "EQ-076",
+        "CT-009"
+      ],
+      "workspace": "Suitable kitchen; energy",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-054",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-055",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-076",
+          "quantity": 48,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 120,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-031",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Bean and vegetable meal batch"
+      },
+      "quality_acceptance": "Declared edible batch; suitable food handling",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 673,
+      "estimated_full_package_cost_cents": 997,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-032",
+      "version": 1,
+      "name": "Fresh vegetable meal batch",
+      "discipline_id": "CRD-09",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-001",
+        "name": "Culinary fundamentals",
+        "min_level": 1,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [
+        {
+          "id": "G-003",
+          "min_level": 1,
+          "reason": "Food safety gate"
+        }
+      ],
+      "tools": [
+        "EQ-076",
+        "CT-009"
+      ],
+      "workspace": "Suitable kitchen; energy",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-055",
+          "quantity": 24,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-059",
+          "quantity": 2,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-032",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Vegetable meal batch"
+      },
+      "quality_acceptance": "Declared edible batch; no shelf-life guarantee",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 661,
+      "estimated_full_package_cost_cents": 1297,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-033",
+      "version": 1,
+      "name": "Bulk prepared meal batch",
+      "discipline_id": "CRD-09",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-008",
+        "name": "Bulk meal preparation",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-001 Culinary fundamentals; G-003 Food safety (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [
+        {
+          "id": "G-003",
+          "min_level": 1,
+          "reason": "Food safety gate"
+        }
+      ],
+      "tools": [
+        "EQ-076",
+        "CT-009"
+      ],
+      "workspace": "Suitable bulk kitchen; adequate capacity and energy",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-052",
+          "quantity": 32,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-055",
+          "quantity": 32,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-056",
+          "quantity": 32,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-076",
+          "quantity": 64,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 120,
+      "minimum_elapsed_minutes": 120,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-033",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Bulk meal batch"
+      },
+      "quality_acceptance": "Declared edible portions; suitable storage and handling",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 2455,
+      "estimated_full_package_cost_cents": 3094,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-034",
+      "version": 1,
+      "name": "Fermented vegetable batch",
+      "discipline_id": "CRD-10",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-007",
+        "name": "Traditional fermentation",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-005 Food preservation (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [
+        {
+          "id": "G-003",
+          "min_level": 1,
+          "reason": "Food safety gate"
+        }
+      ],
+      "tools": [
+        "CT-010",
+        "CT-009"
+      ],
+      "workspace": "Suitable food-production workspace; validated process",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-055",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-057",
+          "quantity": 1,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-076",
+          "quantity": 8,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 10080,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-034",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Fermented vegetable batch"
+      },
+      "quality_acceptance": "Fictional process acceptance; qualified food safety; no real preservation directions",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 419,
+      "estimated_full_package_cost_cents": 797,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-035",
+      "version": 1,
+      "name": "Fermented dairy batch",
+      "discipline_id": "CRD-10",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-007",
+        "name": "Traditional fermentation",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "G-005 Food preservation (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [
+        {
+          "id": "G-003",
+          "min_level": 1,
+          "reason": "Food safety gate"
+        }
+      ],
+      "tools": [
+        "CT-010",
+        "CT-009"
+      ],
+      "workspace": "Suitable dairy workspace; validated process and storage",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-060",
+          "quantity": 32,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-062",
+          "quantity": 1,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 1440,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-035",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Fermented dairy batch"
+      },
+      "quality_acceptance": "Fictional food safety acceptance; no real preservation directions",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 649,
+      "estimated_full_package_cost_cents": 898,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-036",
+      "version": 1,
+      "name": "Prepare container growing medium",
+      "discipline_id": "CRD-11",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-011",
+        "name": "Vegetable gardening",
+        "min_level": 1,
+        "governing_skill": "Agriculture (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-120",
+        "CT-012"
+      ],
+      "workspace": "Garden workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-070",
+          "quantity": 64,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-071",
+          "quantity": 16,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "existing_stock_transform",
+        "quantity": 80,
+        "unit": "oz",
+        "description": "One prepared medium lot, up to 80 oz of usable combined stock; actual usable mass and waste recorded",
+        "quantity_policy": "maximum before actual loss, not guaranteed",
+        "identity_policy": "transform two actual input lots once into a linked output lot; no duplicate source stock"
+      },
+      "quality_acceptance": "Compatible medium for selected plants",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 355,
+      "estimated_full_package_cost_cents": 1498,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Input value is referenced stock value; actual transaction determines expense."
+    },
+    {
+      "id": "CR-BP-037",
+      "version": 1,
+      "name": "Prepare seedling containers",
+      "discipline_id": "CRD-11",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-014",
+        "name": "Plant propagation",
+        "min_level": 2,
+        "governing_skill": "Agriculture (INT)",
+        "canonical_supporting_prerequisites": "G-011 Vegetable gardening (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-120"
+      ],
+      "workspace": "Garden workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-065",
+          "quantity": 4,
+          "unit": "count"
+        },
+        {
+          "material_id": "MAT-070",
+          "quantity": 32,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "existing_stock_transform",
+        "quantity": 4,
+        "unit": "count",
+        "description": "Four prepared planting pots",
+        "identity_policy": "retain four existing pot instances and allocate actual medium to each; no new pot instances"
+      },
+      "quality_acceptance": "Usable containers; no crop yield granted",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 559,
+      "estimated_full_package_cost_cents": 1398,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-038",
+      "version": 1,
+      "name": "Sort seed lot for planting",
+      "discipline_id": "CRD-11",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-001",
+        "name": "Seed saving and seed banking",
+        "min_level": 2,
+        "governing_skill": "Agriculture (INT)",
+        "canonical_supporting_prerequisites": "G-014 Plant propagation (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-120"
+      ],
+      "workspace": "Clean dry seed workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-067",
+          "quantity": 1,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 30,
+      "minimum_elapsed_minutes": 30,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "existing_stock_transform",
+        "description": "Assessed seed lot",
+        "identity_policy": "Assess actual packet and document verified seed counts. Do not consume packet stock and also retain it as unopened; no automatic seed yield."
+      },
+      "quality_acceptance": "Actual verified seed quantity only; no assumed viability",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 299,
+      "estimated_full_package_cost_cents": 299,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
+    },
+    {
+      "id": "CR-BP-039",
+      "version": 1,
+      "name": "Pot up existing seedlings",
+      "discipline_id": "CRD-11",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-014",
+        "name": "Plant propagation",
+        "min_level": 2,
+        "governing_skill": "Agriculture (INT)",
+        "canonical_supporting_prerequisites": "G-011 Vegetable gardening (I/I/II/III/IV by target level)"
+      },
+      "additional_gates": [],
+      "tools": [
+        "EQ-120"
+      ],
+      "workspace": "Garden workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-069",
+          "quantity": 4,
+          "unit": "count"
+        },
+        {
+          "material_id": "MAT-065",
+          "quantity": 4,
+          "unit": "count"
+        },
+        {
+          "material_id": "MAT-070",
+          "quantity": 32,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "existing_stock_transform",
+        "description": "Four potted existing seedlings",
+        "identity_policy": "Retain four existing plants and four pot identities; transfer actual medium into their associated stock; no new plants."
+      },
+      "quality_acceptance": "Existing plants transferred; no extra seedlings or harvest",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 1955,
+      "estimated_full_package_cost_cents": 2794,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
+    },
+    {
+      "id": "CR-BP-040",
+      "version": 1,
+      "name": "Prepare livestock feed portion lot",
+      "discipline_id": "CRD-12",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-019",
+        "name": "Livestock care",
+        "min_level": 1,
+        "governing_skill": "Animal Husbandry (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-013"
+      ],
+      "workspace": "Clean feed workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-073",
+          "quantity": 32,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 15,
+      "minimum_elapsed_minutes": 15,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "existing_stock_transform",
+        "description": "Measured feed lot",
+        "identity_policy": "Split or relabel exactly 32 oz from actual input stock; do not create additional feed or bedding."
+      },
+      "quality_acceptance": "Species suitability verified; no new feed created",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 120,
+      "estimated_full_package_cost_cents": 1199,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
+    },
+    {
+      "id": "CR-BP-041",
+      "version": 1,
+      "name": "Prepare poultry bedding lot",
+      "discipline_id": "CRD-12",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-018",
+        "name": "Poultry keeping",
+        "min_level": 1,
+        "governing_skill": "Animal Husbandry (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-013"
+      ],
+      "workspace": "Clean husbandry workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-074",
+          "quantity": 32,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 20,
+      "minimum_elapsed_minutes": 20,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "existing_stock_transform",
+        "description": "Measured bedding lot",
+        "identity_policy": "Split or relabel exactly 32 oz from actual input stock; do not create additional feed or bedding."
+      },
+      "quality_acceptance": "Appropriate bedding; no automatic animal production",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 200,
+      "estimated_full_package_cost_cents": 999,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "F17/F20 source identity/quantity retained; no production or yield counted.",
+      "cost_status_note": "Input value is referenced stock value, not necessarily a consumed expense; charge only actual consumption or purchase."
+    },
+    {
+      "id": "CR-BP-042",
+      "version": 1,
+      "name": "Decorative clay dish",
+      "discipline_id": "CRD-13",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-027",
+        "name": "Ceramics and pottery",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-005"
+      ],
+      "workspace": "Qualified ceramics workspace; kiln and PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-046",
+          "quantity": 12,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 90,
+      "minimum_elapsed_minutes": 2880,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-042",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Decorative clay dish"
+      },
+      "quality_acceptance": "Stable shape; decorative only, no food-contact claim",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 195,
+      "estimated_full_package_cost_cents": 1299,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-043",
+      "version": 1,
+      "name": "Small ceramic planter",
+      "discipline_id": "CRD-13",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-027",
+        "name": "Ceramics and pottery",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-005"
+      ],
+      "workspace": "Qualified ceramics workspace; kiln and PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-046",
+          "quantity": 24,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 120,
+      "minimum_elapsed_minutes": 4320,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-043",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Ceramic planter"
+      },
+      "quality_acceptance": "Stable vessel; intended planting use",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 390,
+      "estimated_full_package_cost_cents": 1299,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-044",
+      "version": 1,
+      "name": "Prepared-base soap bar batch",
+      "discipline_id": "CRD-14",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-096",
+        "name": "Traditional soap making",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-015"
+      ],
+      "workspace": "Suitable supervised craft workspace; prepared base only",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-036",
+          "quantity": 16,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 240,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-044",
+        "quantity": 4,
+        "unit": "count",
+        "description": "Prepared-base soap batch"
+      },
+      "quality_acceptance": "Fictional usable hygiene product; no chemical process directions",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 650,
+      "estimated_full_package_cost_cents": 1299,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-045",
+      "version": 1,
+      "name": "Prepared-wax candle batch",
+      "discipline_id": "CRD-14",
+      "status": "blocked_owner_ruling",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": null,
+      "additional_gates": [
+        {
+          "id": "G-060",
+          "min_level": 1,
+          "reason": "Workshop safety only; does not establish candle-making qualification"
+        }
+      ],
+      "tools": [
+        "CT-015"
+      ],
+      "workspace": "Suitable supervised craft workspace; prepared wax only",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-037",
+          "quantity": 8,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-084",
+          "quantity": 2,
+          "unit": "count"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 240,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-045",
+        "quantity": 2,
+        "unit": "count",
+        "description": "Two decorative candles"
+      },
+      "quality_acceptance": "Candidate only; candle-making qualification requires owner ruling",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 400,
+      "estimated_full_package_cost_cents": 1698,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No governing competency is approved for this task; blocked pending owner ruling. Workshop safety is not a substitute.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-046",
+      "version": 1,
+      "name": "Nonstructural wooden spacer set",
+      "discipline_id": "CRD-15",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-041",
+        "name": "Carpentry",
+        "min_level": 1,
+        "governing_skill": "Construction (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0014",
+        "TL-0022",
+        "TL-0016"
+      ],
+      "workspace": "Construction bench; no installed facility",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-001",
+          "quantity": 16,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 45,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-046",
+        "quantity": 4,
+        "unit": "count",
+        "description": "Spacer set"
+      },
+      "quality_acceptance": "Specified dimensions; no structural rating",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 150,
+      "estimated_full_package_cost_cents": 1499,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-047",
+      "version": 1,
+      "name": "Decorative masonry sample",
+      "discipline_id": "CRD-15",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-042",
+        "name": "Masonry",
+        "min_level": 2,
+        "governing_skill": "Construction (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-014",
+        "TL-0015"
+      ],
+      "workspace": "Suitable masonry workspace; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-049",
+          "quantity": 32,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-077",
+          "quantity": 8,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 45,
+      "minimum_elapsed_minutes": 1440,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-047",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Masonry sample"
+      },
+      "quality_acceptance": "Stable decorative specimen; no structural use",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 109,
+      "estimated_full_package_cost_cents": 1148,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-048",
+      "version": 1,
+      "name": "Nonstructural stone edging sample",
+      "discipline_id": "CRD-15",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "G-042",
+        "name": "Masonry",
+        "min_level": 2,
+        "governing_skill": "Construction (INT)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-014",
+        "TL-0015"
+      ],
+      "workspace": "Suitable masonry workspace; PPE",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-050",
+          "quantity": 48,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-049",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "material_id": "MAT-077",
+          "quantity": 4,
+          "unit": "fl_oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 1440,
+      "difficulty_modifier": -10,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-048",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Decorative edging sample"
+      },
+      "quality_acceptance": "Matches declared dimensions; no facility activation",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 294,
+      "estimated_full_package_cost_cents": 1947,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-049",
+      "version": 1,
+      "name": "Small woven storage basket",
+      "discipline_id": "CRD-16",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-031",
+        "name": "Basketry",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "CT-007"
+      ],
+      "workspace": "Basketry workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-031",
+          "quantity": 8,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 120,
+      "minimum_elapsed_minutes": 120,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-049",
+        "quantity": 1,
+        "unit": "count",
+        "description": "Storage basket"
+      },
+      "quality_acceptance": "Stable weave; ordinary light storage",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 30,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 450,
+      "estimated_full_package_cost_cents": 899,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    },
+    {
+      "id": "CR-BP-050",
+      "version": 1,
+      "name": "Decorative cord bundle",
+      "discipline_id": "CRD-16",
+      "status": "proposed",
+      "publication": "Core",
+      "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
+      "lead_competency": {
+        "id": "DZ-G-094",
+        "name": "Natural fiber cordage production",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
+      "tools": [
+        "TL-0075"
+      ],
+      "workspace": "Cordage workspace",
+      "capacity": {
+        "max_workers": 1,
+        "stations": 1
+      },
+      "inputs": [
+        {
+          "material_id": "MAT-029",
+          "quantity": 8,
+          "unit": "oz"
+        }
+      ],
+      "consumption_stage": "Reserve all inputs before start; record irreversible material use at actual work stages as declared by GM before start. On success consume only still-unspent required inputs; on failure or cancellation retain/release only unspent reservations. Spent stock remains spent. No universal recovery rate.",
+      "labor_minutes": 60,
+      "minimum_elapsed_minutes": 60,
+      "difficulty_modifier": 0,
+      "resolution": "F21 canonical; routine only when GM establishes qualified feasible routine; otherwise one D100; no separate quality roll",
+      "output": {
+        "mode": "manufacture",
+        "definition_id": "CO-BP-050",
+        "quantity": 1,
+        "unit": "batch",
+        "description": "Decorative cord bundle"
+      },
+      "quality_acceptance": "Consistent finished stock; no load or life-safety rating",
+      "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
+      "failure": {
+        "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
+        "critical": "pause incomplete; inspection required; no automatic destruction or injury",
+        "rework_minutes": 15,
+        "additional_materials": [],
+        "waste": "no automatic material loss in this proposed recipe; any scenario-specific loss must be declared before resolution and debited once",
+        "rework_policy": "Before retry, complete declared extra labor and revalidate material availability; use existing F21 adjudication, no free reroll or automatic material refund."
+      },
+      "substitutions": "GM validates actual compatible grade, dimensions, use and revised cost before start; no automatic equivalence",
+      "estimated_consumed_cost_cents": 400,
+      "estimated_full_package_cost_cents": 799,
+      "price_status": "planning estimates only; actual F18 quotes govern",
+      "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
+      "notes": "No real-world fabrication instructions; numerical content proposed.",
+      "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
+    }
+  ],
+  "validation": {
+    "method": "in-memory JavaScript structural checks; not CI or runtime",
+    "checks": {
+      "count": 1,
+      "unique": 1,
+      "competency": 50,
+      "level": 50,
+      "time": 50,
+      "difficulty": 50,
+      "cost": 50,
+      "failure": 50,
+      "material": 84,
+      "quantity": 84,
+      "tool": 94,
+      "gate": 7,
+      "allocation": 1
+    },
+    "total": 572,
+    "followup": "Read-back output and ledger semantics review; 2 proposed output definitions removed in favor of existing-stock transformations; blocked candle no longer assigned safety competency as lead.",
+    "followup_checks": 103
+  }
+}
