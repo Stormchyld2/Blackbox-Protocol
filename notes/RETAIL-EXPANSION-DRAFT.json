@@ -56,7 +56,7 @@
       "weight_oz": 16,
       "package": "1 box of 100 gloves",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Clearwatch",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -148,7 +148,7 @@
       "weight_oz": 640,
       "package": "1 clinical cabinet",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Fieldhaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -447,7 +447,7 @@
       "weight_oz": 17,
       "package": "1 can, 14.5 oz net",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -539,7 +539,7 @@
       "weight_oz": 17,
       "package": "1 bag, 1 lb net",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -746,7 +746,7 @@
       "weight_oz": 40,
       "package": "1 yoga mat",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -815,7 +815,7 @@
       "weight_oz": 160,
       "package": "1 dumbbell, 10 lb nominal",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -884,7 +884,7 @@
       "weight_oz": 480,
       "package": "1 exercise bench",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -1137,7 +1137,7 @@
       "weight_oz": 64,
       "package": "1 portable solar panel stand",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -1206,7 +1206,7 @@
       "weight_oz": 8,
       "package": "1 power monitoring meter",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -1781,7 +1781,7 @@
       "weight_oz": 5,
       "package": "box of 10",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Meridian Field",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -1873,7 +1873,7 @@
       "weight_oz": 10,
       "package": "pack of 10",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Clearwatch",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -1965,7 +1965,7 @@
       "weight_oz": 4,
       "package": "one roll",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Fieldhaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -2057,7 +2057,7 @@
       "weight_oz": 4,
       "package": "one pair",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Meridian Field",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -2149,7 +2149,7 @@
       "weight_oz": 24,
       "package": "one 75-count tub",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Clearwatch",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -2241,7 +2241,7 @@
       "weight_oz": 2,
       "package": "one brush",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Fieldhaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -2885,7 +2885,7 @@
       "weight_oz": 4,
       "package": "one ball",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Meridian Field",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -2977,7 +2977,7 @@
       "weight_oz": 24,
       "package": "one pack",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Clearwatch",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3069,7 +3069,7 @@
       "weight_oz": 5,
       "package": "one sling",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Fieldhaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3161,7 +3161,7 @@
       "weight_oz": 4,
       "package": "one lidded cup",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Meridian Field",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3253,7 +3253,7 @@
       "weight_oz": 4,
       "package": "one seven-day organizer",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Clearwatch",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3345,7 +3345,7 @@
       "weight_oz": 48,
       "package": "one foam wedge",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Fieldhaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3437,7 +3437,7 @@
       "weight_oz": 2,
       "package": "one foil blanket",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Meridian Field",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3529,7 +3529,7 @@
       "weight_oz": 20,
       "package": "one 16-fluid-ounce bottle",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Clearwatch",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3621,7 +3621,7 @@
       "weight_oz": 20,
       "package": "one assorted dressing pouch",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Fieldhaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3713,7 +3713,7 @@
       "weight_oz": 8,
       "package": "pack of 50",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Meridian Field",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3805,7 +3805,7 @@
       "weight_oz": 2,
       "package": "one instrument",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Clearwatch",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -3897,7 +3897,7 @@
       "weight_oz": 12,
       "package": "one clipboard",
       "archetype": null,
-      "manufacturer": "Vanguard Field Systems",
+      "manufacturer": "Fieldhaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -7370,7 +7370,7 @@
       "package": "one jack",
       "id": "EXP-0333",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Rivetmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -7439,7 +7439,7 @@
       "package": "pair",
       "id": "EXP-0336",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Forgewell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -7508,7 +7508,7 @@
       "package": "one set",
       "id": "EXP-0339",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Rivetmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -7577,7 +7577,7 @@
       "package": "one charger",
       "id": "EXP-0342",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Forgewell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -7646,7 +7646,7 @@
       "package": "one pack",
       "id": "EXP-0345",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Rivetmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -8060,7 +8060,7 @@
       "package": "pack of 6",
       "id": "EXP-0363",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Rivetmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -8106,7 +8106,7 @@
       "package": "one bottle",
       "id": "EXP-0369",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Rivetmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -8198,7 +8198,7 @@
       "package": "set of three",
       "id": "EXP-0375",
       "archetype": null,
-      "manufacturer": "Hardline Tools",
+      "manufacturer": "Rivetmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -9785,7 +9785,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0444",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -9877,7 +9877,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0448",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -9969,7 +9969,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0452",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10061,7 +10061,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0456",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10153,7 +10153,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0460",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10245,7 +10245,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0464",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10337,7 +10337,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0468",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10429,7 +10429,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0472",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10521,7 +10521,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0476",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10613,7 +10613,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0480",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10707,7 +10707,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0484",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10803,7 +10803,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0488",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10899,7 +10899,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0492",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -10995,7 +10995,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0496",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11091,7 +11091,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0500",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11187,7 +11187,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0504",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11283,7 +11283,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0508",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11379,7 +11379,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0512",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11475,7 +11475,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0516",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11571,7 +11571,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0520",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11667,7 +11667,7 @@
       "package": "1 sealed can, 13.5 oz net each",
       "id": "EXP-0524",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11763,7 +11763,7 @@
       "package": "1 sealed can, 15 oz net each",
       "id": "EXP-0528",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11859,7 +11859,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0532",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11905,7 +11905,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0534",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11951,7 +11951,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0536",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -11997,7 +11997,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0538",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12043,7 +12043,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0540",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12089,7 +12089,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0542",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12135,7 +12135,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0544",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12181,7 +12181,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0546",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12227,7 +12227,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0548",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12273,7 +12273,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0550",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12319,7 +12319,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0552",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12365,7 +12365,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0554",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12411,7 +12411,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0556",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12457,7 +12457,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0558",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -12503,7 +12503,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0560",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13262,7 +13262,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0593",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13308,7 +13308,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0595",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13354,7 +13354,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0597",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13400,7 +13400,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0599",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13446,7 +13446,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0601",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13492,7 +13492,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0603",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13538,7 +13538,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0605",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13584,7 +13584,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0607",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13630,7 +13630,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0609",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13676,7 +13676,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0611",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13722,7 +13722,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0613",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13768,7 +13768,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0615",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13814,7 +13814,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0617",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13860,7 +13860,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0619",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13906,7 +13906,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0621",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13952,7 +13952,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0623",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -13998,7 +13998,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0625",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14044,7 +14044,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0627",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14090,7 +14090,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0629",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14136,7 +14136,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0631",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14182,7 +14182,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0633",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14228,7 +14228,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0635",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14274,7 +14274,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0637",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14320,7 +14320,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0639",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14366,7 +14366,7 @@
       "package": "16 oz retail unit",
       "id": "EXP-0641",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14435,7 +14435,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0644",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14527,7 +14527,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0648",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14619,7 +14619,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0652",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14711,7 +14711,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0656",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -14803,7 +14803,7 @@
       "package": "16 fl oz retail unit",
       "id": "EXP-0660",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Daymere Goods",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17218,7 +17218,7 @@
       "package": "one unit",
       "id": "EXP-0853",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17287,7 +17287,7 @@
       "package": "one retail set",
       "id": "EXP-0856",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17356,7 +17356,7 @@
       "package": "one unit",
       "id": "EXP-0859",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17425,7 +17425,7 @@
       "package": "one unit",
       "id": "EXP-0862",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17494,7 +17494,7 @@
       "package": "one unit",
       "id": "EXP-0865",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17563,7 +17563,7 @@
       "package": "one unit",
       "id": "EXP-0868",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17632,7 +17632,7 @@
       "package": "one unit",
       "id": "EXP-0871",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17701,7 +17701,7 @@
       "package": "one retail set",
       "id": "EXP-0874",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17770,7 +17770,7 @@
       "package": "one unit",
       "id": "EXP-0877",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17839,7 +17839,7 @@
       "package": "one unit",
       "id": "EXP-0880",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17908,7 +17908,7 @@
       "package": "one unit",
       "id": "EXP-0883",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -17931,7 +17931,7 @@
       "package": "one unit",
       "id": "EXP-0886",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18046,7 +18046,7 @@
       "package": "one unit",
       "id": "EXP-0895",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18092,7 +18092,7 @@
       "package": "one unit",
       "id": "EXP-0897",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18161,7 +18161,7 @@
       "package": "one unit",
       "id": "EXP-0900",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Summitmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18230,7 +18230,7 @@
       "package": "one unit",
       "id": "EXP-0903",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18299,7 +18299,7 @@
       "package": "one unit",
       "id": "EXP-0906",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Summitmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18368,7 +18368,7 @@
       "package": "one unit",
       "id": "EXP-0909",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18437,7 +18437,7 @@
       "package": "one unit",
       "id": "EXP-0912",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Summitmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18506,7 +18506,7 @@
       "package": "one unit",
       "id": "EXP-0915",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -18989,7 +18989,7 @@
       "package": "one retail set",
       "id": "EXP-0936",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19058,7 +19058,7 @@
       "package": "one unit",
       "id": "EXP-0939",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Summitmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19127,7 +19127,7 @@
       "package": "one unit",
       "id": "EXP-0942",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19196,7 +19196,7 @@
       "package": "one unit",
       "id": "EXP-0945",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Summitmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19265,7 +19265,7 @@
       "package": "one unit",
       "id": "EXP-0948",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19334,7 +19334,7 @@
       "package": "one unit",
       "id": "EXP-0951",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Summitmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19403,7 +19403,7 @@
       "package": "one unit",
       "id": "EXP-0954",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Pineward",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19495,7 +19495,7 @@
       "package": "one unit",
       "id": "EXP-0958",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19564,7 +19564,7 @@
       "package": "one unit",
       "id": "EXP-0961",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19633,7 +19633,7 @@
       "package": "one unit",
       "id": "EXP-0964",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19702,7 +19702,7 @@
       "package": "one retail set",
       "id": "EXP-0967",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19725,7 +19725,7 @@
       "package": "one retail set",
       "id": "EXP-0970",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19794,7 +19794,7 @@
       "package": "one unit",
       "id": "EXP-0973",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19863,7 +19863,7 @@
       "package": "one unit",
       "id": "EXP-0976",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -19932,7 +19932,7 @@
       "package": "one unit",
       "id": "EXP-0979",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Cairnwell",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -20001,7 +20001,7 @@
       "package": "one unit",
       "id": "EXP-0982",
       "archetype": null,
-      "manufacturer": "Trailforge",
+      "manufacturer": "Northvale Consumer",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -21036,7 +21036,7 @@
       "package": "one unit",
       "id": "EXP-1027",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Nexmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -21128,7 +21128,7 @@
       "package": "one unit",
       "id": "EXP-1031",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -21220,7 +21220,7 @@
       "package": "one stated retail pack",
       "id": "EXP-1035",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Bytehaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -21312,7 +21312,7 @@
       "package": "one unit",
       "id": "EXP-1039",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Nexmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -21404,7 +21404,7 @@
       "package": "one stated retail pack",
       "id": "EXP-1043",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -21956,7 +21956,7 @@
       "package": "one stated retail pack",
       "id": "EXP-1067",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Nexmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22048,7 +22048,7 @@
       "package": "one unit",
       "id": "EXP-1071",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22094,7 +22094,7 @@
       "package": "one unit",
       "id": "EXP-1075",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Bytehaven",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22186,7 +22186,7 @@
       "package": "one unit",
       "id": "EXP-1079",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Nexmere",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22232,7 +22232,7 @@
       "package": "one unit",
       "id": "EXP-1083",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22738,7 +22738,7 @@
       "package": "one unit",
       "id": "EXP-1107",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22807,7 +22807,7 @@
       "package": "one unit",
       "id": "EXP-1110",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22876,7 +22876,7 @@
       "package": "one unit",
       "id": "EXP-1113",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -22945,7 +22945,7 @@
       "package": "one stated retail set",
       "id": "EXP-1116",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23014,7 +23014,7 @@
       "package": "one unit",
       "id": "EXP-1119",
       "archetype": "EQ-017",
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -23083,7 +23083,7 @@
       "package": "one unit",
       "id": "EXP-1122",
       "archetype": "EQ-017",
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -23152,7 +23152,7 @@
       "package": "one unit",
       "id": "EXP-1125",
       "archetype": "EQ-013",
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -23221,7 +23221,7 @@
       "package": "one stated retail set",
       "id": "EXP-1128",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23290,7 +23290,7 @@
       "package": "one unit",
       "id": "EXP-1131",
       "archetype": "EQ-015",
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Stonebridge Industrial",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -23359,7 +23359,7 @@
       "package": "one unit",
       "id": "EXP-1134",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Greenacre Works",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23428,7 +23428,7 @@
       "package": "one unit",
       "id": "EXP-1137",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Stonebridge Industrial",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23497,7 +23497,7 @@
       "package": "one unit",
       "id": "EXP-1140",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23566,7 +23566,7 @@
       "package": "one unit",
       "id": "EXP-1143",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23635,7 +23635,7 @@
       "package": "one unit",
       "id": "EXP-1146",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -23704,7 +23704,7 @@
       "package": "one unit",
       "id": "EXP-1149",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23773,7 +23773,7 @@
       "package": "one unit",
       "id": "EXP-1152",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23842,7 +23842,7 @@
       "package": "one unit",
       "id": "EXP-1155",
       "archetype": "EQ-020",
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -23911,7 +23911,7 @@
       "package": "one unit",
       "id": "EXP-1158",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -23980,7 +23980,7 @@
       "package": "one unit",
       "id": "EXP-1161",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -24049,7 +24049,7 @@
       "package": "one stated retail set",
       "id": "EXP-1164",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -24118,7 +24118,7 @@
       "package": "one unit",
       "id": "EXP-1167",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -24187,7 +24187,7 @@
       "package": "one stated retail set",
       "id": "EXP-1170",
       "archetype": "EQ-037",
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -24256,7 +24256,7 @@
       "package": "one stated retail set",
       "id": "EXP-1173",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Signalbrook",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -24325,7 +24325,7 @@
       "package": "one stated retail set",
       "id": "EXP-1176",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Copperwave",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -24394,7 +24394,7 @@
       "package": "one unit",
       "id": "EXP-1179",
       "archetype": null,
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Stonebridge Industrial",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -24463,7 +24463,7 @@
       "package": "one unit",
       "id": "EXP-1182",
       "archetype": "EQ-019",
-      "manufacturer": "Voltaris Technologies",
+      "manufacturer": "Greenacre Works",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -26524,7 +26524,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1268",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -26620,7 +26620,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1272",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -26716,7 +26716,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1276",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -26812,7 +26812,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1280",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -26908,7 +26908,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1284",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27004,7 +27004,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1288",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27100,7 +27100,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1292",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27196,7 +27196,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1296",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27292,7 +27292,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1300",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27388,7 +27388,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1304",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27484,7 +27484,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1308",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27580,7 +27580,7 @@
       "package": "one 25 lb bulk package",
       "id": "EXP-1312",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27676,7 +27676,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1316",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27772,7 +27772,7 @@
       "package": "case of 6 institutional cans, 96 oz net each",
       "id": "EXP-1320",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27868,7 +27868,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1324",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -27964,7 +27964,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1328",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -28060,7 +28060,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1332",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -28156,7 +28156,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1336",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -28252,7 +28252,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1340",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -28348,7 +28348,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1344",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -28444,7 +28444,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1348",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -28540,7 +28540,7 @@
       "package": "case of 6 institutional cans, 106 oz net each",
       "id": "EXP-1352",
       "archetype": null,
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Meadowstead",
       "estimate": true,
       "mechanics": "No independent mechanical bonus; use existing applicable rules and GM adjudication.",
       "status": "proposed",
@@ -30751,7 +30751,7 @@
       "package": "one stated bulk package",
       "id": "EXP-1448",
       "archetype": "EQ-141",
-      "manufacturer": "Hearthroot",
+      "manufacturer": "Oakfurrow",
       "estimate": true,
       "mechanics": "inherit",
       "status": "proposed",
@@ -30793,10 +30793,6 @@
   "listings": [
     {
       "retailer_id": "vitalis-medical-supply",
-      "product_id": "SKU-0217"
-    },
-    {
-      "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0218"
     },
     {
@@ -30834,10 +30830,6 @@
     {
       "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0227"
-    },
-    {
-      "retailer_id": "vitalis-medical-supply",
-      "product_id": "SKU-0237"
     },
     {
       "retailer_id": "vitalis-medical-supply",
@@ -30957,10 +30949,6 @@
     },
     {
       "retailer_id": "freshfield-market",
-      "product_id": "SKU-0311"
-    },
-    {
-      "retailer_id": "freshfield-market",
       "product_id": "SKU-0312"
     },
     {
@@ -31045,19 +31033,11 @@
     },
     {
       "retailer_id": "stride-athletics",
-      "product_id": "SKU-0430"
-    },
-    {
-      "retailer_id": "stride-athletics",
       "product_id": "SKU-0431"
     },
     {
       "retailer_id": "stride-athletics",
       "product_id": "SKU-0432"
-    },
-    {
-      "retailer_id": "stride-athletics",
-      "product_id": "SKU-0433"
     },
     {
       "retailer_id": "stride-athletics",
@@ -31125,10 +31105,6 @@
     },
     {
       "retailer_id": "officepoint",
-      "product_id": "SKU-0515"
-    },
-    {
-      "retailer_id": "officepoint",
       "product_id": "SKU-0516"
     },
     {
@@ -31162,10 +31138,6 @@
     {
       "retailer_id": "officepoint",
       "product_id": "SKU-0548"
-    },
-    {
-      "retailer_id": "officepoint",
-      "product_id": "SKU-0549"
     },
     {
       "retailer_id": "officepoint",
@@ -31229,10 +31201,6 @@
     },
     {
       "retailer_id": "gridline-energy",
-      "product_id": "SKU-0051"
-    },
-    {
-      "retailer_id": "gridline-energy",
       "product_id": "SKU-0052"
     },
     {
@@ -31241,19 +31209,11 @@
     },
     {
       "retailer_id": "gridline-energy",
-      "product_id": "SKU-0054"
-    },
-    {
-      "retailer_id": "gridline-energy",
       "product_id": "SKU-0055"
     },
     {
       "retailer_id": "gridline-energy",
       "product_id": "SKU-0056"
-    },
-    {
-      "retailer_id": "gridline-energy",
-      "product_id": "SKU-0057"
     },
     {
       "retailer_id": "gridline-energy",
@@ -31305,10 +31265,6 @@
     },
     {
       "retailer_id": "motorway-direct",
-      "product_id": "SKU-0436"
-    },
-    {
-      "retailer_id": "motorway-direct",
       "product_id": "SKU-0437"
     },
     {
@@ -31349,19 +31305,11 @@
     },
     {
       "retailer_id": "motorway-direct",
-      "product_id": "SKU-0447"
-    },
-    {
-      "retailer_id": "motorway-direct",
       "product_id": "SKU-0448"
     },
     {
       "retailer_id": "motorway-direct",
       "product_id": "SKU-0449"
-    },
-    {
-      "retailer_id": "motorway-direct",
-      "product_id": "SKU-0450"
     },
     {
       "retailer_id": "motorway-direct",
@@ -31386,10 +31334,6 @@
     {
       "retailer_id": "meridian-foodservice-supply",
       "product_id": "SKU-0293"
-    },
-    {
-      "retailer_id": "meridian-foodservice-supply",
-      "product_id": "SKU-0294"
     },
     {
       "retailer_id": "meridian-foodservice-supply",
@@ -39493,12 +39437,1019 @@
         "id": "EXP-1103",
         "from": "Cindrix Essentials",
         "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0003",
+        "from": "Vanguard Field Systems",
+        "to": "Clearwatch"
+      },
+      {
+        "id": "EXP-0007",
+        "from": "Vanguard Field Systems",
+        "to": "Fieldhaven"
+      },
+      {
+        "id": "EXP-0020",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0024",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0037",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0040",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0043",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0054",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-0057",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-0083",
+        "from": "Vanguard Field Systems",
+        "to": "Meridian Field"
+      },
+      {
+        "id": "EXP-0087",
+        "from": "Vanguard Field Systems",
+        "to": "Clearwatch"
+      },
+      {
+        "id": "EXP-0091",
+        "from": "Vanguard Field Systems",
+        "to": "Fieldhaven"
+      },
+      {
+        "id": "EXP-0095",
+        "from": "Vanguard Field Systems",
+        "to": "Meridian Field"
+      },
+      {
+        "id": "EXP-0099",
+        "from": "Vanguard Field Systems",
+        "to": "Clearwatch"
+      },
+      {
+        "id": "EXP-0103",
+        "from": "Vanguard Field Systems",
+        "to": "Fieldhaven"
+      },
+      {
+        "id": "EXP-0131",
+        "from": "Vanguard Field Systems",
+        "to": "Meridian Field"
+      },
+      {
+        "id": "EXP-0135",
+        "from": "Vanguard Field Systems",
+        "to": "Clearwatch"
+      },
+      {
+        "id": "EXP-0139",
+        "from": "Vanguard Field Systems",
+        "to": "Fieldhaven"
+      },
+      {
+        "id": "EXP-0143",
+        "from": "Vanguard Field Systems",
+        "to": "Meridian Field"
+      },
+      {
+        "id": "EXP-0147",
+        "from": "Vanguard Field Systems",
+        "to": "Clearwatch"
+      },
+      {
+        "id": "EXP-0151",
+        "from": "Vanguard Field Systems",
+        "to": "Fieldhaven"
+      },
+      {
+        "id": "EXP-0155",
+        "from": "Vanguard Field Systems",
+        "to": "Meridian Field"
+      },
+      {
+        "id": "EXP-0159",
+        "from": "Vanguard Field Systems",
+        "to": "Clearwatch"
+      },
+      {
+        "id": "EXP-0163",
+        "from": "Vanguard Field Systems",
+        "to": "Fieldhaven"
+      },
+      {
+        "id": "EXP-0167",
+        "from": "Vanguard Field Systems",
+        "to": "Meridian Field"
+      },
+      {
+        "id": "EXP-0171",
+        "from": "Vanguard Field Systems",
+        "to": "Clearwatch"
+      },
+      {
+        "id": "EXP-0175",
+        "from": "Vanguard Field Systems",
+        "to": "Fieldhaven"
+      },
+      {
+        "id": "EXP-0333",
+        "from": "Hardline Tools",
+        "to": "Rivetmere"
+      },
+      {
+        "id": "EXP-0336",
+        "from": "Hardline Tools",
+        "to": "Forgewell"
+      },
+      {
+        "id": "EXP-0339",
+        "from": "Hardline Tools",
+        "to": "Rivetmere"
+      },
+      {
+        "id": "EXP-0342",
+        "from": "Hardline Tools",
+        "to": "Forgewell"
+      },
+      {
+        "id": "EXP-0345",
+        "from": "Hardline Tools",
+        "to": "Rivetmere"
+      },
+      {
+        "id": "EXP-0363",
+        "from": "Hardline Tools",
+        "to": "Rivetmere"
+      },
+      {
+        "id": "EXP-0369",
+        "from": "Hardline Tools",
+        "to": "Rivetmere"
+      },
+      {
+        "id": "EXP-0375",
+        "from": "Hardline Tools",
+        "to": "Rivetmere"
+      },
+      {
+        "id": "EXP-0444",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0448",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0452",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0456",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0460",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0464",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0468",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0472",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0476",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0480",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0484",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0488",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0492",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0496",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0500",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0504",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0508",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0512",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0516",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0520",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0524",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0528",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0532",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0534",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0536",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0538",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0540",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0542",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0544",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0546",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0548",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0550",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0552",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0554",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0556",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0558",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0560",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
+      },
+      {
+        "id": "EXP-0593",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0595",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0597",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0599",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0601",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0603",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0605",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0607",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0609",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0611",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0613",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0615",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0617",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0619",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0621",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0623",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0625",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0627",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0629",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0631",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0633",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0635",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0637",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0639",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0641",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-0644",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0648",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0652",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0656",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0660",
+        "from": "Hearthroot",
+        "to": "Daymere Goods"
+      },
+      {
+        "id": "EXP-0853",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0856",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0859",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0862",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0865",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0868",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0871",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0874",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0877",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0880",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0883",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0886",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0895",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0897",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0900",
+        "from": "Trailforge",
+        "to": "Summitmere"
+      },
+      {
+        "id": "EXP-0903",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0906",
+        "from": "Trailforge",
+        "to": "Summitmere"
+      },
+      {
+        "id": "EXP-0909",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0912",
+        "from": "Trailforge",
+        "to": "Summitmere"
+      },
+      {
+        "id": "EXP-0915",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0936",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0939",
+        "from": "Trailforge",
+        "to": "Summitmere"
+      },
+      {
+        "id": "EXP-0942",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0945",
+        "from": "Trailforge",
+        "to": "Summitmere"
+      },
+      {
+        "id": "EXP-0948",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0951",
+        "from": "Trailforge",
+        "to": "Summitmere"
+      },
+      {
+        "id": "EXP-0954",
+        "from": "Trailforge",
+        "to": "Pineward"
+      },
+      {
+        "id": "EXP-0958",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0961",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0964",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0967",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0970",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0973",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0976",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-0979",
+        "from": "Trailforge",
+        "to": "Cairnwell"
+      },
+      {
+        "id": "EXP-0982",
+        "from": "Trailforge",
+        "to": "Northvale Consumer"
+      },
+      {
+        "id": "EXP-1027",
+        "from": "Voltaris Technologies",
+        "to": "Nexmere"
+      },
+      {
+        "id": "EXP-1031",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1035",
+        "from": "Voltaris Technologies",
+        "to": "Bytehaven"
+      },
+      {
+        "id": "EXP-1039",
+        "from": "Voltaris Technologies",
+        "to": "Nexmere"
+      },
+      {
+        "id": "EXP-1043",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1067",
+        "from": "Voltaris Technologies",
+        "to": "Nexmere"
+      },
+      {
+        "id": "EXP-1071",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1075",
+        "from": "Voltaris Technologies",
+        "to": "Bytehaven"
+      },
+      {
+        "id": "EXP-1079",
+        "from": "Voltaris Technologies",
+        "to": "Nexmere"
+      },
+      {
+        "id": "EXP-1083",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1107",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1110",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1113",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1116",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1119",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1122",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1125",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1128",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1131",
+        "from": "Voltaris Technologies",
+        "to": "Stonebridge Industrial"
+      },
+      {
+        "id": "EXP-1134",
+        "from": "Voltaris Technologies",
+        "to": "Greenacre Works"
+      },
+      {
+        "id": "EXP-1137",
+        "from": "Voltaris Technologies",
+        "to": "Stonebridge Industrial"
+      },
+      {
+        "id": "EXP-1140",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1143",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1146",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1149",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1152",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1155",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1158",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1161",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1164",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1167",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1170",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1173",
+        "from": "Voltaris Technologies",
+        "to": "Signalbrook"
+      },
+      {
+        "id": "EXP-1176",
+        "from": "Voltaris Technologies",
+        "to": "Copperwave"
+      },
+      {
+        "id": "EXP-1179",
+        "from": "Voltaris Technologies",
+        "to": "Stonebridge Industrial"
+      },
+      {
+        "id": "EXP-1182",
+        "from": "Voltaris Technologies",
+        "to": "Greenacre Works"
+      },
+      {
+        "id": "EXP-1268",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1272",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1276",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1280",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1284",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1288",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1292",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1296",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1300",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1304",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1308",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1312",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1316",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1320",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1324",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1328",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1332",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1336",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1340",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1344",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1348",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1352",
+        "from": "Hearthroot",
+        "to": "Meadowstead"
+      },
+      {
+        "id": "EXP-1448",
+        "from": "Hearthroot",
+        "to": "Oakfurrow"
       }
     ],
     "removed_cross_listings": [
       "vitalis-medical-supply|SKU-0228",
-      "freshfield-market|SKU-0308"
+      "freshfield-market|SKU-0308",
+      "vitalis-medical-supply|SKU-0217",
+      "vitalis-medical-supply|SKU-0237",
+      "freshfield-market|SKU-0311",
+      "stride-athletics|SKU-0430",
+      "stride-athletics|SKU-0433",
+      "officepoint|SKU-0515",
+      "officepoint|SKU-0549",
+      "gridline-energy|SKU-0051",
+      "gridline-energy|SKU-0054",
+      "gridline-energy|SKU-0057",
+      "motorway-direct|SKU-0436",
+      "motorway-direct|SKU-0447",
+      "motorway-direct|SKU-0450",
+      "meridian-foodservice-supply|SKU-0294"
     ],
-    "policy": "Existing department-appropriate manufacturer pools; no new ownership or licensing. Stable product IDs retained."
+    "policy": "Existing department-appropriate manufacturer pools; no new ownership or licensing. Stable product IDs retained.",
+    "house_brand_owners": {
+      "Cindrix Essentials": "cindrix-market",
+      "Trailforge": "ridgeline-outfitters",
+      "Vanguard Field Systems": "sentinel-supply-co",
+      "Hardline Tools": "ironfield-supply",
+      "Hearthroot": "harvest-homestead",
+      "Voltaris Technologies": "circuitpoint"
+    }
   }
 }
