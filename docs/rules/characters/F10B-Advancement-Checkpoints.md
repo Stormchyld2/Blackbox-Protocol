@@ -2,7 +2,7 @@
 
 Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Proposed, playtest required; the three rulings of 2026-12-01 in section 7 are approved.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
 
-**Marking.** *(P)* marks a new number or judgment call. Everything not marked *(P)* restates approved F10 and DESIGN-NOTES text.
+**Marking.** *(P)* marks an originally proposed number or judgment call. The dated approvals and §7 disposition take precedence over historical *(P)* labels. Everything not marked *(P)* restates approved F10 and DESIGN-NOTES text.
 
 ## 1. Three checkpoints
 
