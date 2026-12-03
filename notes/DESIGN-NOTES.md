@@ -1800,3 +1800,6 @@ Approved deposits, withdrawals, character-to-character transfers, debit purchase
 
 ## Financial mechanics reconciliation (2026-12-03)
 F18 Unified financial procedure reconciles basic banking, F18A monthly income/lifestyle, F18B financing and approved repossession. Two owned balances; one journal and monthly cycle; planned remainder is derived; actual receipts/payments only; no overdraft/cash sweep; transfers not income; explicit service access; first installment next cycle and suspension deferral are working operational defaults, no new dice or banking subsystem. Financing numerical defaults remain proposed; approved repossession closure unchanged.
+
+## Owner decision log, 2026-12-02 to 03
+GM Command v1 scope, sequencing of the Quick-Start and Player Handbook, Blackbox OS player-app decisions, Cindrix Financial software behaviour and the mockup rulings are recorded with their status (owner-directed, owner-approved or Proposed) in `notes/OWNER-DECISION-LOG-2026-12-02-03.md`. No rules text changed.
