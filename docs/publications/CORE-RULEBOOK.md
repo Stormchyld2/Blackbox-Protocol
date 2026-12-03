@@ -15,11 +15,11 @@ Authoritative shared mechanics and contemporary 2026 setting; US research baseli
 
 ## Development status
 
-Core mechanics are now written in `docs/rules/` (F07 to F26 plus the Block 1 and Block 2 additions, all marked Proposed where their files say so). Chapter drafting is led by the Core author from `docs/manuscripts/core-rulebook/00-OUTLINE.md`. Artwork and human playtesting remain pending.
+Core mechanics are now written in `docs/rules/` (F07 to F26 plus the Block 1 and Block 2 additions, with section-level approval boundaries: dated explicit approvals govern; unapproved proposals and superseded mechanics are excluded from established rule text). Chapter drafting is led by the Core author from `docs/manuscripts/core-rulebook/00-OUTLINE.md`. Artwork and human playtesting remain pending.
 
 ## Established foundation requirements
 
-2026 US baseline with worldwide local adaptation and earlier prequels. Classless occupational backgrounds (14 families, 352 indexed occupation profiles across eras; F08), half governing attribute skill base before bonuses, D100 competency and D20 secondary circumstances. Grounded optional genre modules; Standard/Advanced/Simulation independently configurable. Shared combat, investigation, social, health, inventory and advancement rules; exact procedures are in `docs/rules/` (provisional values marked there).
+2026 US baseline with worldwide local adaptation and earlier prequels. Classless occupational backgrounds (14 families, 352 indexed occupation profiles across eras; F08), half governing attribute skill base before bonuses, D100 roll-under checks and D20 harm, initiative and optional independent circumstances according to their owning rules. Grounded optional genre modules; Standard/Advanced/Simulation independently configurable. Shared combat, investigation, social, health, inventory and advancement rules; exact procedures are in `docs/rules/` (provisional values marked there).
 
 See [Foundation Summary](../foundation/FOUNDATION-SUMMARY.md) and [Design Notes and Decision Register](../../notes/DESIGN-NOTES.md). F29 retains twelve original publication scopes plus the approved free thirteenth promotional supplement; other specialized expansions are deferred. These requirements are design inputs, not finished manuscript rules.
 
@@ -29,13 +29,13 @@ Player-facing language capability: F07B (DESIGN-NOTES §3.3); environmental haza
 ## Block 4 author handoff (mixed approval; follow owning sections)
 The manuscript is paused for the Core author. Insert this optional box in the character/skills material (chapter 4 per benchmark; final placement with the Core author), and reference it from character creation (chapter 12 in the current outline).
 
-> **Who is your character?** Your occupation tells us what you have done, not who you are. Choose a mannerism, a principle you will not abandon, someone you owe, an unresolved problem, or something you hope to accomplish. These are invitations to roleplay, not modifiers or compulsory behavior. F07A provides the full prompt list. Resolve remains optional (F28A).
+> **Who is your character?** Your occupation tells us what you have done, not who you are. Choose a mannerism, a principle you will not abandon, someone you owe, an unresolved problem, or something you hope to accomplish. These are invitations to roleplay, not modifiers or compulsory behavior. F07A provides the full prompt list. Resolve is an approved optional module concept (F28A); its numerical procedures remain proposed.
 
 Creation chapter: F07A §2.4 is approved as standard (2026-12-01): the player may take the recorded starting-age trade, within the existing 350-point total and creation bounds; no automatic roll penalty. Its optional long-campaign review at age 50+ retains the existing thresholds and remains Proposed. Point to F07A for succession and retirement, F10 for advancement, and GM-16 for the campaign agreement. Do not grant inherited CDR or free levels.
 
 Social consequences summary: characters operate within the institutions and rules of their setting. The GM establishes the applicable authority, evidence and likely response before adjudication. A violation does not automatically establish guilt or compel a particular punishment. Refer to F16A and the GM Handbook for the approved six-step procedure and separately proposed granular values; this summary is fictional gameplay, not legal advice.
 
-Injury chapter: link optional lingering injuries to F13A; lasting effects require agreement. Optional appendix: link F28A Team Resolve, which replaces rather than adds to individual Resolve. No default hero resource. No new numbers or Core manuscript edits.
+Injury chapter: label F13A lingering injuries as proposed optional content; lasting effects require agreement. Optional appendix: F28A Resolve is approved in concept only; its numerical procedures including Team Resolve (instead of individual Resolve, never in addition) remain proposed. No default hero resource. No new numbers or Core manuscript edits.
 
 ## Blocks 5–7 player-facing source map (approved scope; draft procedures)
 Character creation: F10A objectives, connections and credentials build on F07A/F10; no new character statistics. Advancement and time: F10A downtime and obligations, preserving existing learning and recovery. World and gear: F22A property and F19D exploration, research, negotiation, team assistance, regional maps, competition and gatherings. Core should introduce the shared intent/time/check/consequence procedure and brief examples, leaving detailed activity cards to GM Handbook. GM-17 supports R04 examples. Optional self-guided tutorial The Late Return may be an appendix or a free teaching handout; author chooses placement. No paused chapter revised, no new mandatory mechanic.
