@@ -57,3 +57,6 @@ Current counts computed from actual product `retailer` fields (and repaired in J
 
 ## Cindrix Financial purchase financing (2026-12-03)
 F18B governs cross-retailer financing and supersedes any implication that checkout must be entirely wallet-funded. Eligible durable purchases only; quote/confirm through the existing transaction and stock flow; down payment and nonfinanced costs from wallet, lender-funded remainder recorded against seller order, no player cash grant. GM Command is authoritative; OS requests and displays through mailbox. Monthly in-game installment processing is idempotent and feeds existing expense totals. No new character-sheet section. See notes/CINDRIX-FINANCIAL-SOFTWARE-HANDOFF.md.
+
+## Repossession history and subsequent financing
+Under F18B §7, a completed repossession within the active campaign and character requires discretionary GM review of later financed orders even if ordinary affordability passes. No cross-campaign or global player credit flags, no automated surcharge, no impact on cash purchases. Repossession is performed by GM Command through existing F17 asset custody, not through public storefront checkout.
