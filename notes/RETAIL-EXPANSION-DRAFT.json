@@ -2661,6 +2661,2680 @@
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
       "description": "Lockable medical transport case; one empty case."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Synthetic engine oil — 0W-20",
+      "price_cents": 3299,
+      "weight_oz": 160,
+      "package": "5-quart jug",
+      "id": "EXP-0191",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Synthetic engine oil — 0W-20; 5-quart jug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Synthetic engine oil — 5W-30",
+      "price_cents": 3699,
+      "weight_oz": 176,
+      "package": "5-quart jug",
+      "id": "EXP-0192",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Synthetic engine oil — 5W-30; 5-quart jug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Synthetic engine oil — 10W-30",
+      "price_cents": 4099,
+      "weight_oz": 192,
+      "package": "5-quart jug",
+      "id": "EXP-0193",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Synthetic engine oil — 10W-30; 5-quart jug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Automatic transmission fluid — Dexron-type",
+      "price_cents": 1099,
+      "weight_oz": 32,
+      "package": "1-quart bottle",
+      "id": "EXP-0194",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automatic transmission fluid — Dexron-type; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Automatic transmission fluid — Mercon-type",
+      "price_cents": 1199,
+      "weight_oz": 35,
+      "package": "1-quart bottle",
+      "id": "EXP-0195",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automatic transmission fluid — Mercon-type; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Automatic transmission fluid — Multi-vehicle",
+      "price_cents": 1399,
+      "weight_oz": 38,
+      "package": "1-quart bottle",
+      "id": "EXP-0196",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automatic transmission fluid — Multi-vehicle; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Gear oil — 75W-90",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "1-quart bottle",
+      "id": "EXP-0197",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Gear oil — 75W-90; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Gear oil — 80W-90",
+      "price_cents": 1699,
+      "weight_oz": 35,
+      "package": "1-quart bottle",
+      "id": "EXP-0198",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Gear oil — 80W-90; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Gear oil — 75W-140",
+      "price_cents": 1899,
+      "weight_oz": 38,
+      "package": "1-quart bottle",
+      "id": "EXP-0199",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Gear oil — 75W-140; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Windshield washer fluid — Summer",
+      "price_cents": 499,
+      "weight_oz": 144,
+      "package": "1-gallon jug",
+      "id": "EXP-0200",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Windshield washer fluid — Summer; 1-gallon jug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Windshield washer fluid — Winter",
+      "price_cents": 599,
+      "weight_oz": 158,
+      "package": "1-gallon jug",
+      "id": "EXP-0201",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Windshield washer fluid — Winter; 1-gallon jug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Power steering fluid — Conventional",
+      "price_cents": 899,
+      "weight_oz": 32,
+      "package": "1-quart bottle",
+      "id": "EXP-0202",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Power steering fluid — Conventional; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Power steering fluid — Synthetic",
+      "price_cents": 999,
+      "weight_oz": 35,
+      "package": "1-quart bottle",
+      "id": "EXP-0203",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Power steering fluid — Synthetic; 1-quart bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Multipurpose grease — Lithium",
+      "price_cents": 799,
+      "weight_oz": 16,
+      "package": "14-ounce cartridge",
+      "id": "EXP-0204",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Multipurpose grease — Lithium; 14-ounce cartridge. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Lubricants and fluids",
+      "name": "Multipurpose grease — Marine",
+      "price_cents": 899,
+      "weight_oz": 18,
+      "package": "14-ounce cartridge",
+      "id": "EXP-0205",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Multipurpose grease — Marine; 14-ounce cartridge. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Engine air filter — Compact",
+      "price_cents": 1999,
+      "weight_oz": 12,
+      "package": "one filter",
+      "id": "EXP-0206",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Engine air filter — Compact; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Engine air filter — Midsize",
+      "price_cents": 2199,
+      "weight_oz": 13,
+      "package": "one filter",
+      "id": "EXP-0207",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Engine air filter — Midsize; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Engine air filter — Truck",
+      "price_cents": 2499,
+      "weight_oz": 14,
+      "package": "one filter",
+      "id": "EXP-0208",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Engine air filter — Truck; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Oil filter — Spin-on compact",
+      "price_cents": 899,
+      "weight_oz": 12,
+      "package": "one filter",
+      "id": "EXP-0209",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oil filter — Spin-on compact; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Oil filter — Spin-on truck",
+      "price_cents": 999,
+      "weight_oz": 13,
+      "package": "one filter",
+      "id": "EXP-0210",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oil filter — Spin-on truck; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Oil filter — Cartridge",
+      "price_cents": 1099,
+      "weight_oz": 14,
+      "package": "one filter",
+      "id": "EXP-0211",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oil filter — Cartridge; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Cabin filter — Standard particulate",
+      "price_cents": 1799,
+      "weight_oz": 8,
+      "package": "one filter",
+      "id": "EXP-0212",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cabin filter — Standard particulate; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Cabin filter — Activated carbon",
+      "price_cents": 1999,
+      "weight_oz": 9,
+      "package": "one filter",
+      "id": "EXP-0213",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cabin filter — Activated carbon; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Cabin filter — High-efficiency",
+      "price_cents": 2199,
+      "weight_oz": 10,
+      "package": "one filter",
+      "id": "EXP-0214",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cabin filter — High-efficiency; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Fuel filter — Inline gasoline",
+      "price_cents": 2499,
+      "weight_oz": 12,
+      "package": "one filter",
+      "id": "EXP-0215",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fuel filter — Inline gasoline; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Fuel filter — Diesel cartridge",
+      "price_cents": 2799,
+      "weight_oz": 13,
+      "package": "one filter",
+      "id": "EXP-0216",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fuel filter — Diesel cartridge; one filter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Spark plug — Copper",
+      "price_cents": 899,
+      "weight_oz": 3,
+      "package": "one plug",
+      "id": "EXP-0217",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Spark plug — Copper; one plug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Spark plug — Platinum",
+      "price_cents": 999,
+      "weight_oz": 3,
+      "package": "one plug",
+      "id": "EXP-0218",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Spark plug — Platinum; one plug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Spark plug — Iridium",
+      "price_cents": 1099,
+      "weight_oz": 4,
+      "package": "one plug",
+      "id": "EXP-0219",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Spark plug — Iridium; one plug. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Ignition coil — Coil-on-plug",
+      "price_cents": 4999,
+      "weight_oz": 16,
+      "package": "one coil",
+      "id": "EXP-0220",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ignition coil — Coil-on-plug; one coil. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Filters and ignition",
+      "name": "Ignition coil — Remote coil",
+      "price_cents": 5599,
+      "weight_oz": 18,
+      "package": "one coil",
+      "id": "EXP-0221",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ignition coil — Remote coil; one coil. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake pad set — Compact front",
+      "price_cents": 4499,
+      "weight_oz": 64,
+      "package": "one axle set",
+      "id": "EXP-0222",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake pad set — Compact front; one axle set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake pad set — Midsize front",
+      "price_cents": 4999,
+      "weight_oz": 70,
+      "package": "one axle set",
+      "id": "EXP-0223",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake pad set — Midsize front; one axle set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake pad set — Truck front",
+      "price_cents": 5599,
+      "weight_oz": 77,
+      "package": "one axle set",
+      "id": "EXP-0224",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake pad set — Truck front; one axle set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake pad set — Compact rear",
+      "price_cents": 4499,
+      "weight_oz": 64,
+      "package": "one axle set",
+      "id": "EXP-0225",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake pad set — Compact rear; one axle set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake pad set — Midsize rear",
+      "price_cents": 4999,
+      "weight_oz": 70,
+      "package": "one axle set",
+      "id": "EXP-0226",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake pad set — Midsize rear; one axle set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake pad set — Truck rear",
+      "price_cents": 5599,
+      "weight_oz": 77,
+      "package": "one axle set",
+      "id": "EXP-0227",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake pad set — Truck rear; one axle set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake rotor — Compact solid",
+      "price_cents": 6999,
+      "weight_oz": 224,
+      "package": "one rotor",
+      "id": "EXP-0228",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake rotor — Compact solid; one rotor. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake rotor — Midsize vented",
+      "price_cents": 7799,
+      "weight_oz": 246,
+      "package": "one rotor",
+      "id": "EXP-0229",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake rotor — Midsize vented; one rotor. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake rotor — Truck vented",
+      "price_cents": 8699,
+      "weight_oz": 269,
+      "package": "one rotor",
+      "id": "EXP-0230",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake rotor — Truck vented; one rotor. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake caliper — Compact front",
+      "price_cents": 9999,
+      "weight_oz": 128,
+      "package": "one caliper",
+      "id": "EXP-0231",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake caliper — Compact front; one caliper. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake caliper — Midsize front",
+      "price_cents": 11199,
+      "weight_oz": 141,
+      "package": "one caliper",
+      "id": "EXP-0232",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake caliper — Midsize front; one caliper. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake caliper — Truck front",
+      "price_cents": 12399,
+      "weight_oz": 154,
+      "package": "one caliper",
+      "id": "EXP-0233",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake caliper — Truck front; one caliper. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake hose — Front",
+      "price_cents": 1999,
+      "weight_oz": 8,
+      "package": "one hose",
+      "id": "EXP-0234",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake hose — Front; one hose. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake hose — Rear",
+      "price_cents": 2199,
+      "weight_oz": 9,
+      "package": "one hose",
+      "id": "EXP-0235",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake hose — Rear; one hose. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake hardware kit — Disc",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one axle kit",
+      "id": "EXP-0236",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake hardware kit — Disc; one axle kit. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Braking",
+      "name": "Brake hardware kit — Drum",
+      "price_cents": 1499,
+      "weight_oz": 9,
+      "package": "one axle kit",
+      "id": "EXP-0237",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Brake hardware kit — Drum; one axle kit. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Automotive battery — Group 24",
+      "price_cents": 13999,
+      "weight_oz": 640,
+      "package": "one battery",
+      "id": "EXP-0238",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive battery — Group 24; one battery. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Automotive battery — Group 35",
+      "price_cents": 15699,
+      "weight_oz": 704,
+      "package": "one battery",
+      "id": "EXP-0239",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive battery — Group 35; one battery. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Automotive battery — Group 48",
+      "price_cents": 17399,
+      "weight_oz": 768,
+      "package": "one battery",
+      "id": "EXP-0240",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive battery — Group 48; one battery. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Automotive battery — Group 65",
+      "price_cents": 13999,
+      "weight_oz": 640,
+      "package": "one battery",
+      "id": "EXP-0241",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive battery — Group 65; one battery. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Alternator — 90 A",
+      "price_cents": 17999,
+      "weight_oz": 176,
+      "package": "one alternator",
+      "id": "EXP-0242",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Alternator — 90 A; one alternator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Alternator — 120 A",
+      "price_cents": 20199,
+      "weight_oz": 194,
+      "package": "one alternator",
+      "id": "EXP-0243",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Alternator — 120 A; one alternator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Alternator — 160 A",
+      "price_cents": 22299,
+      "weight_oz": 211,
+      "package": "one alternator",
+      "id": "EXP-0244",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Alternator — 160 A; one alternator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Starter motor — Compact",
+      "price_cents": 14999,
+      "weight_oz": 144,
+      "package": "one starter",
+      "id": "EXP-0245",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Starter motor — Compact; one starter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Starter motor — Midsize",
+      "price_cents": 16799,
+      "weight_oz": 158,
+      "package": "one starter",
+      "id": "EXP-0246",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Starter motor — Midsize; one starter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Starter motor — Truck",
+      "price_cents": 18599,
+      "weight_oz": 173,
+      "package": "one starter",
+      "id": "EXP-0247",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Starter motor — Truck; one starter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Headlamp bulb — H4",
+      "price_cents": 1999,
+      "weight_oz": 4,
+      "package": "one bulb",
+      "id": "EXP-0248",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Headlamp bulb — H4; one bulb. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Headlamp bulb — H7",
+      "price_cents": 2199,
+      "weight_oz": 4,
+      "package": "one bulb",
+      "id": "EXP-0249",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Headlamp bulb — H7; one bulb. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Headlamp bulb — H11",
+      "price_cents": 2499,
+      "weight_oz": 5,
+      "package": "one bulb",
+      "id": "EXP-0250",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Headlamp bulb — H11; one bulb. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Headlamp bulb — 9005",
+      "price_cents": 1999,
+      "weight_oz": 4,
+      "package": "one bulb",
+      "id": "EXP-0251",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Headlamp bulb — 9005; one bulb. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Automotive relay — 4-pin",
+      "price_cents": 999,
+      "weight_oz": 2,
+      "package": "one relay",
+      "id": "EXP-0252",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive relay — 4-pin; one relay. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Automotive relay — 5-pin",
+      "price_cents": 1099,
+      "weight_oz": 2,
+      "package": "one relay",
+      "id": "EXP-0253",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive relay — 5-pin; one relay. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Battery terminal — Positive",
+      "price_cents": 699,
+      "weight_oz": 4,
+      "package": "one terminal",
+      "id": "EXP-0254",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery terminal — Positive; one terminal. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Battery terminal — Negative",
+      "price_cents": 799,
+      "weight_oz": 4,
+      "package": "one terminal",
+      "id": "EXP-0255",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery terminal — Negative; one terminal. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Radiator — Compact",
+      "price_cents": 15999,
+      "weight_oz": 192,
+      "package": "one radiator",
+      "id": "EXP-0256",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Radiator — Compact; one radiator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Radiator — Midsize",
+      "price_cents": 17899,
+      "weight_oz": 211,
+      "package": "one radiator",
+      "id": "EXP-0257",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Radiator — Midsize; one radiator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Radiator — Truck",
+      "price_cents": 19799,
+      "weight_oz": 230,
+      "package": "one radiator",
+      "id": "EXP-0258",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Radiator — Truck; one radiator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Water pump — Compact",
+      "price_cents": 6999,
+      "weight_oz": 48,
+      "package": "one pump",
+      "id": "EXP-0259",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Water pump — Compact; one pump. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Water pump — Midsize",
+      "price_cents": 7799,
+      "weight_oz": 53,
+      "package": "one pump",
+      "id": "EXP-0260",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Water pump — Midsize; one pump. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Water pump — Truck",
+      "price_cents": 8699,
+      "weight_oz": 58,
+      "package": "one pump",
+      "id": "EXP-0261",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Water pump — Truck; one pump. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Thermostat — 82 C",
+      "price_cents": 1999,
+      "weight_oz": 6,
+      "package": "one thermostat",
+      "id": "EXP-0262",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Thermostat — 82 C; one thermostat. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Thermostat — 88 C",
+      "price_cents": 2199,
+      "weight_oz": 7,
+      "package": "one thermostat",
+      "id": "EXP-0263",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Thermostat — 88 C; one thermostat. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Thermostat — 92 C",
+      "price_cents": 2499,
+      "weight_oz": 7,
+      "package": "one thermostat",
+      "id": "EXP-0264",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Thermostat — 92 C; one thermostat. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Radiator hose — Upper",
+      "price_cents": 2499,
+      "weight_oz": 16,
+      "package": "one hose",
+      "id": "EXP-0265",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Radiator hose — Upper; one hose. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Radiator hose — Lower",
+      "price_cents": 2799,
+      "weight_oz": 18,
+      "package": "one hose",
+      "id": "EXP-0266",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Radiator hose — Lower; one hose. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Serpentine belt — Short",
+      "price_cents": 2999,
+      "weight_oz": 10,
+      "package": "one belt",
+      "id": "EXP-0267",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Serpentine belt — Short; one belt. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Serpentine belt — Medium",
+      "price_cents": 3399,
+      "weight_oz": 11,
+      "package": "one belt",
+      "id": "EXP-0268",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Serpentine belt — Medium; one belt. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Serpentine belt — Long",
+      "price_cents": 3699,
+      "weight_oz": 12,
+      "package": "one belt",
+      "id": "EXP-0269",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Serpentine belt — Long; one belt. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Radiator cap — 13 psi",
+      "price_cents": 999,
+      "weight_oz": 4,
+      "package": "one cap",
+      "id": "EXP-0270",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Radiator cap — 13 psi; one cap. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cooling and belts",
+      "name": "Radiator cap — 16 psi",
+      "price_cents": 1099,
+      "weight_oz": 4,
+      "package": "one cap",
+      "id": "EXP-0271",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Radiator cap — 16 psi; one cap. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Shock absorber — Compact rear",
+      "price_cents": 5999,
+      "weight_oz": 80,
+      "package": "one shock",
+      "id": "EXP-0272",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shock absorber — Compact rear; one shock. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Shock absorber — Midsize rear",
+      "price_cents": 6699,
+      "weight_oz": 88,
+      "package": "one shock",
+      "id": "EXP-0273",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shock absorber — Midsize rear; one shock. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Shock absorber — Truck rear",
+      "price_cents": 7399,
+      "weight_oz": 96,
+      "package": "one shock",
+      "id": "EXP-0274",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shock absorber — Truck rear; one shock. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Strut assembly — Compact front",
+      "price_cents": 13999,
+      "weight_oz": 256,
+      "package": "one assembly",
+      "id": "EXP-0275",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Strut assembly — Compact front; one assembly. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Strut assembly — Midsize front",
+      "price_cents": 15699,
+      "weight_oz": 282,
+      "package": "one assembly",
+      "id": "EXP-0276",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Strut assembly — Midsize front; one assembly. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Strut assembly — Truck front",
+      "price_cents": 17399,
+      "weight_oz": 307,
+      "package": "one assembly",
+      "id": "EXP-0277",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Strut assembly — Truck front; one assembly. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Ball joint — Upper",
+      "price_cents": 3999,
+      "weight_oz": 24,
+      "package": "one joint",
+      "id": "EXP-0278",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ball joint — Upper; one joint. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Ball joint — Lower",
+      "price_cents": 4499,
+      "weight_oz": 26,
+      "package": "one joint",
+      "id": "EXP-0279",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ball joint — Lower; one joint. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Tie rod end — Inner",
+      "price_cents": 2999,
+      "weight_oz": 24,
+      "package": "one end",
+      "id": "EXP-0280",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tie rod end — Inner; one end. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Tie rod end — Outer",
+      "price_cents": 3399,
+      "weight_oz": 26,
+      "package": "one end",
+      "id": "EXP-0281",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tie rod end — Outer; one end. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Sway bar link — Front",
+      "price_cents": 2499,
+      "weight_oz": 16,
+      "package": "one link",
+      "id": "EXP-0282",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sway bar link — Front; one link. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Sway bar link — Rear",
+      "price_cents": 2799,
+      "weight_oz": 18,
+      "package": "one link",
+      "id": "EXP-0283",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sway bar link — Rear; one link. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Wheel bearing hub — Compact",
+      "price_cents": 9999,
+      "weight_oz": 128,
+      "package": "one hub",
+      "id": "EXP-0284",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wheel bearing hub — Compact; one hub. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Wheel bearing hub — Midsize",
+      "price_cents": 11199,
+      "weight_oz": 141,
+      "package": "one hub",
+      "id": "EXP-0285",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wheel bearing hub — Midsize; one hub. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Suspension and steering",
+      "name": "Wheel bearing hub — Truck",
+      "price_cents": 12399,
+      "weight_oz": 154,
+      "package": "one hub",
+      "id": "EXP-0286",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wheel bearing hub — Truck; one hub. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "All-season tire — 195/65R15",
+      "price_cents": 10999,
+      "weight_oz": 320,
+      "package": "one tire",
+      "id": "EXP-0287",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-season tire — 195/65R15; one tire. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "All-season tire — 205/55R16",
+      "price_cents": 12299,
+      "weight_oz": 352,
+      "package": "one tire",
+      "id": "EXP-0288",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-season tire — 205/55R16; one tire. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "All-season tire — 225/60R17",
+      "price_cents": 13599,
+      "weight_oz": 384,
+      "package": "one tire",
+      "id": "EXP-0289",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-season tire — 225/60R17; one tire. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "All-season tire — 235/65R18",
+      "price_cents": 10999,
+      "weight_oz": 320,
+      "package": "one tire",
+      "id": "EXP-0290",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-season tire — 235/65R18; one tire. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "All-terrain tire — 265/70R16",
+      "price_cents": 18999,
+      "weight_oz": 560,
+      "package": "one tire",
+      "id": "EXP-0291",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-terrain tire — 265/70R16; one tire. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "All-terrain tire — 265/70R17",
+      "price_cents": 21299,
+      "weight_oz": 616,
+      "package": "one tire",
+      "id": "EXP-0292",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-terrain tire — 265/70R17; one tire. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "All-terrain tire — 275/65R18",
+      "price_cents": 23599,
+      "weight_oz": 672,
+      "package": "one tire",
+      "id": "EXP-0293",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "All-terrain tire — 275/65R18; one tire. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Steel wheel — 15 inch",
+      "price_cents": 7999,
+      "weight_oz": 320,
+      "package": "one wheel",
+      "id": "EXP-0294",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Steel wheel — 15 inch; one wheel. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Steel wheel — 16 inch",
+      "price_cents": 8999,
+      "weight_oz": 352,
+      "package": "one wheel",
+      "id": "EXP-0295",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Steel wheel — 16 inch; one wheel. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Steel wheel — 17 inch",
+      "price_cents": 9899,
+      "weight_oz": 384,
+      "package": "one wheel",
+      "id": "EXP-0296",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Steel wheel — 17 inch; one wheel. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Valve stem — Standard rubber",
+      "price_cents": 399,
+      "weight_oz": 1,
+      "package": "one stem",
+      "id": "EXP-0297",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Valve stem — Standard rubber; one stem. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Valve stem — High-pressure",
+      "price_cents": 399,
+      "weight_oz": 1,
+      "package": "one stem",
+      "id": "EXP-0298",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Valve stem — High-pressure; one stem. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Lug nut set — M12x1.5",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "set of 20",
+      "id": "EXP-0299",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lug nut set — M12x1.5; set of 20. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Lug nut set — M14x1.5",
+      "price_cents": 2199,
+      "weight_oz": 18,
+      "package": "set of 20",
+      "id": "EXP-0300",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lug nut set — M14x1.5; set of 20. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Wheel chock — Rubber",
+      "price_cents": 1299,
+      "weight_oz": 24,
+      "package": "one chock",
+      "id": "EXP-0301",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wheel chock — Rubber; one chock. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Tires and wheels",
+      "name": "Wheel chock — Plastic",
+      "price_cents": 1499,
+      "weight_oz": 26,
+      "package": "one chock",
+      "id": "EXP-0302",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wheel chock — Plastic; one chock. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Wiper blade — 16 inch",
+      "price_cents": 1499,
+      "weight_oz": 8,
+      "package": "one blade",
+      "id": "EXP-0303",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wiper blade — 16 inch; one blade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Wiper blade — 18 inch",
+      "price_cents": 1699,
+      "weight_oz": 9,
+      "package": "one blade",
+      "id": "EXP-0304",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wiper blade — 18 inch; one blade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Wiper blade — 20 inch",
+      "price_cents": 1899,
+      "weight_oz": 10,
+      "package": "one blade",
+      "id": "EXP-0305",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wiper blade — 20 inch; one blade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Wiper blade — 22 inch",
+      "price_cents": 1499,
+      "weight_oz": 8,
+      "package": "one blade",
+      "id": "EXP-0306",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wiper blade — 22 inch; one blade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Wiper blade — 24 inch",
+      "price_cents": 1699,
+      "weight_oz": 9,
+      "package": "one blade",
+      "id": "EXP-0307",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wiper blade — 24 inch; one blade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Wiper blade — 26 inch",
+      "price_cents": 1899,
+      "weight_oz": 10,
+      "package": "one blade",
+      "id": "EXP-0308",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wiper blade — 26 inch; one blade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Side mirror glass — Left",
+      "price_cents": 2499,
+      "weight_oz": 8,
+      "package": "one glass",
+      "id": "EXP-0309",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Side mirror glass — Left; one glass. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Side mirror glass — Right",
+      "price_cents": 2799,
+      "weight_oz": 9,
+      "package": "one glass",
+      "id": "EXP-0310",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Side mirror glass — Right; one glass. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Mud flap set — Car",
+      "price_cents": 2999,
+      "weight_oz": 32,
+      "package": "pair",
+      "id": "EXP-0311",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mud flap set — Car; pair. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Mud flap set — Truck",
+      "price_cents": 3399,
+      "weight_oz": 35,
+      "package": "pair",
+      "id": "EXP-0312",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mud flap set — Truck; pair. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "License plate frame — Black",
+      "price_cents": 999,
+      "weight_oz": 6,
+      "package": "one frame",
+      "id": "EXP-0313",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "License plate frame — Black; one frame. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "License plate frame — Stainless",
+      "price_cents": 1099,
+      "weight_oz": 7,
+      "package": "one frame",
+      "id": "EXP-0314",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "License plate frame — Stainless; one frame. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Vehicle cover — Sedan",
+      "price_cents": 5999,
+      "weight_oz": 96,
+      "package": "one cover",
+      "id": "EXP-0315",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vehicle cover — Sedan; one cover. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Vehicle cover — SUV",
+      "price_cents": 6699,
+      "weight_oz": 106,
+      "package": "one cover",
+      "id": "EXP-0316",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vehicle cover — SUV; one cover. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Vehicle cover — Pickup",
+      "price_cents": 7399,
+      "weight_oz": 115,
+      "package": "one cover",
+      "id": "EXP-0317",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vehicle cover — Pickup; one cover. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Seat cover set — Front cloth",
+      "price_cents": 4999,
+      "weight_oz": 64,
+      "package": "one set",
+      "id": "EXP-0318",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Seat cover set — Front cloth; one set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Seat cover set — Front waterproof",
+      "price_cents": 5599,
+      "weight_oz": 70,
+      "package": "one set",
+      "id": "EXP-0319",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Seat cover set — Front waterproof; one set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Seat cover set — Rear bench",
+      "price_cents": 6199,
+      "weight_oz": 77,
+      "package": "one set",
+      "id": "EXP-0320",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Seat cover set — Rear bench; one set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Cargo liner — Sedan",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "one liner",
+      "id": "EXP-0321",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cargo liner — Sedan; one liner. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Cargo liner — SUV",
+      "price_cents": 4499,
+      "weight_oz": 70,
+      "package": "one liner",
+      "id": "EXP-0322",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cargo liner — SUV; one liner. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Cargo liner — Pickup",
+      "price_cents": 4999,
+      "weight_oz": 77,
+      "package": "one liner",
+      "id": "EXP-0323",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cargo liner — Pickup; one liner. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Steering wheel cover — Standard",
+      "price_cents": 1499,
+      "weight_oz": 12,
+      "package": "one cover",
+      "id": "EXP-0324",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Steering wheel cover — Standard; one cover. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Steering wheel cover — Large",
+      "price_cents": 1699,
+      "weight_oz": 13,
+      "package": "one cover",
+      "id": "EXP-0325",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Steering wheel cover — Large; one cover. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Cargo organizer — Compact",
+      "price_cents": 2499,
+      "weight_oz": 32,
+      "package": "one organizer",
+      "id": "EXP-0326",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cargo organizer — Compact; one organizer. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Cargo organizer — Large",
+      "price_cents": 2799,
+      "weight_oz": 35,
+      "package": "one organizer",
+      "id": "EXP-0327",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cargo organizer — Large; one organizer. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Tie-down strap — 6 foot",
+      "price_cents": 999,
+      "weight_oz": 12,
+      "package": "one strap",
+      "id": "EXP-0328",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tie-down strap — 6 foot; one strap. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Tie-down strap — 12 foot",
+      "price_cents": 1099,
+      "weight_oz": 13,
+      "package": "one strap",
+      "id": "EXP-0329",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tie-down strap — 12 foot; one strap. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Tie-down strap — 16 foot",
+      "price_cents": 1199,
+      "weight_oz": 14,
+      "package": "one strap",
+      "id": "EXP-0330",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tie-down strap — 16 foot; one strap. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Sunshade — Compact",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one shade",
+      "id": "EXP-0331",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sunshade — Compact; one shade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Sunshade — Full-size",
+      "price_cents": 1499,
+      "weight_oz": 9,
+      "package": "one shade",
+      "id": "EXP-0332",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sunshade — Full-size; one shade. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Floor jack — 2 ton",
+      "price_cents": 11999,
+      "weight_oz": 640,
+      "package": "one jack",
+      "id": "EXP-0333",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Floor jack — 2 ton; one jack. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Floor jack — 3 ton",
+      "price_cents": 13399,
+      "weight_oz": 704,
+      "package": "one jack",
+      "id": "EXP-0334",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Floor jack — 3 ton; one jack. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Jack stand set — 2 ton",
+      "price_cents": 4999,
+      "weight_oz": 192,
+      "package": "pair",
+      "id": "EXP-0335",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jack stand set — 2 ton; pair. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Jack stand set — 3 ton",
+      "price_cents": 5599,
+      "weight_oz": 211,
+      "package": "pair",
+      "id": "EXP-0336",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jack stand set — 3 ton; pair. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Jack stand set — 6 ton",
+      "price_cents": 6199,
+      "weight_oz": 230,
+      "package": "pair",
+      "id": "EXP-0337",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jack stand set — 6 ton; pair. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Socket set — Metric",
+      "price_cents": 4999,
+      "weight_oz": 96,
+      "package": "one set",
+      "id": "EXP-0338",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Socket set — Metric; one set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Socket set — SAE",
+      "price_cents": 5599,
+      "weight_oz": 106,
+      "package": "one set",
+      "id": "EXP-0339",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Socket set — SAE; one set. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Torque wrench — 3/8 inch",
+      "price_cents": 5999,
+      "weight_oz": 48,
+      "package": "one wrench",
+      "id": "EXP-0340",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Torque wrench — 3/8 inch; one wrench. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Torque wrench — 1/2 inch",
+      "price_cents": 6699,
+      "weight_oz": 53,
+      "package": "one wrench",
+      "id": "EXP-0341",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Torque wrench — 1/2 inch; one wrench. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Battery charger — 6 A",
+      "price_cents": 6999,
+      "weight_oz": 64,
+      "package": "one charger",
+      "id": "EXP-0342",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery charger — 6 A; one charger. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Battery charger — 10 A",
+      "price_cents": 7799,
+      "weight_oz": 70,
+      "package": "one charger",
+      "id": "EXP-0343",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery charger — 10 A; one charger. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Jump starter — Compact",
+      "price_cents": 9999,
+      "weight_oz": 48,
+      "package": "one pack",
+      "id": "EXP-0344",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jump starter — Compact; one pack. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Jump starter — Heavy-duty",
+      "price_cents": 11199,
+      "weight_oz": 53,
+      "package": "one pack",
+      "id": "EXP-0345",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jump starter — Heavy-duty; one pack. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Tire inflator — 12 V",
+      "price_cents": 3999,
+      "weight_oz": 32,
+      "package": "one inflator",
+      "id": "EXP-0346",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tire inflator — 12 V; one inflator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Tire inflator — Rechargeable",
+      "price_cents": 4499,
+      "weight_oz": 35,
+      "package": "one inflator",
+      "id": "EXP-0347",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tire inflator — Rechargeable; one inflator. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Fuel pump module — Compact",
+      "price_cents": 12999,
+      "weight_oz": 48,
+      "package": "one module",
+      "id": "EXP-0348",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fuel pump module — Compact; one module. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Fuel pump module — Midsize",
+      "price_cents": 14599,
+      "weight_oz": 53,
+      "package": "one module",
+      "id": "EXP-0349",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fuel pump module — Midsize; one module. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Fuel pump module — Truck",
+      "price_cents": 16099,
+      "weight_oz": 58,
+      "package": "one module",
+      "id": "EXP-0350",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fuel pump module — Truck; one module. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Oxygen sensor — Upstream",
+      "price_cents": 5999,
+      "weight_oz": 8,
+      "package": "one sensor",
+      "id": "EXP-0351",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oxygen sensor — Upstream; one sensor. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Oxygen sensor — Downstream",
+      "price_cents": 6699,
+      "weight_oz": 9,
+      "package": "one sensor",
+      "id": "EXP-0352",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oxygen sensor — Downstream; one sensor. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Exhaust clamp — 2 inch",
+      "price_cents": 999,
+      "weight_oz": 8,
+      "package": "one clamp",
+      "id": "EXP-0353",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exhaust clamp — 2 inch; one clamp. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Exhaust clamp — 2.5 inch",
+      "price_cents": 1099,
+      "weight_oz": 9,
+      "package": "one clamp",
+      "id": "EXP-0354",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exhaust clamp — 2.5 inch; one clamp. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Exhaust clamp — 3 inch",
+      "price_cents": 1199,
+      "weight_oz": 10,
+      "package": "one clamp",
+      "id": "EXP-0355",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exhaust clamp — 3 inch; one clamp. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Muffler — Compact",
+      "price_cents": 7999,
+      "weight_oz": 160,
+      "package": "one muffler",
+      "id": "EXP-0356",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Muffler — Compact; one muffler. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Muffler — Midsize",
+      "price_cents": 8999,
+      "weight_oz": 176,
+      "package": "one muffler",
+      "id": "EXP-0357",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Muffler — Midsize; one muffler. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Muffler — Truck",
+      "price_cents": 9899,
+      "weight_oz": 192,
+      "package": "one muffler",
+      "id": "EXP-0358",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Muffler — Truck; one muffler. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Fuel cap — Threaded",
+      "price_cents": 1499,
+      "weight_oz": 5,
+      "package": "one cap",
+      "id": "EXP-0359",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fuel cap — Threaded; one cap. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Fuel and exhaust",
+      "name": "Fuel cap — Locking",
+      "price_cents": 1699,
+      "weight_oz": 6,
+      "package": "one cap",
+      "id": "EXP-0360",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fuel cap — Locking; one cap. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Car wash concentrate — Standard",
+      "price_cents": 999,
+      "weight_oz": 24,
+      "package": "one bottle",
+      "id": "EXP-0361",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Car wash concentrate — Standard; one bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Car wash concentrate — Wash and wax",
+      "price_cents": 1099,
+      "weight_oz": 26,
+      "package": "one bottle",
+      "id": "EXP-0362",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Car wash concentrate — Wash and wax; one bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Microfiber towel pack — General",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "pack of 6",
+      "id": "EXP-0363",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Microfiber towel pack — General; pack of 6. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Microfiber towel pack — Glass",
+      "price_cents": 1499,
+      "weight_oz": 13,
+      "package": "pack of 6",
+      "id": "EXP-0364",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Microfiber towel pack — Glass; pack of 6. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Detailing brush — Interior",
+      "price_cents": 799,
+      "weight_oz": 4,
+      "package": "one brush",
+      "id": "EXP-0365",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Detailing brush — Interior; one brush. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Detailing brush — Wheel",
+      "price_cents": 899,
+      "weight_oz": 4,
+      "package": "one brush",
+      "id": "EXP-0366",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Detailing brush — Wheel; one brush. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Automotive wax — Paste",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "one container",
+      "id": "EXP-0367",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive wax — Paste; one container. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Automotive wax — Liquid",
+      "price_cents": 1699,
+      "weight_oz": 18,
+      "package": "one container",
+      "id": "EXP-0368",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Automotive wax — Liquid; one container. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Glass cleaner — Standard",
+      "price_cents": 699,
+      "weight_oz": 20,
+      "package": "one bottle",
+      "id": "EXP-0369",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Glass cleaner — Standard; one bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Glass cleaner — Ammonia-free",
+      "price_cents": 799,
+      "weight_oz": 22,
+      "package": "one bottle",
+      "id": "EXP-0370",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Glass cleaner — Ammonia-free; one bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Trim restorer — Exterior plastic",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "one bottle",
+      "id": "EXP-0371",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trim restorer — Exterior plastic; one bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Cleaning and maintenance",
+      "name": "Trim restorer — Rubber",
+      "price_cents": 1499,
+      "weight_oz": 13,
+      "package": "one bottle",
+      "id": "EXP-0372",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trim restorer — Rubber; one bottle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Oil drain pan",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "one 8-quart pan",
+      "id": "EXP-0373",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oil drain pan; one 8-quart pan. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Oil filter wrench",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "one adjustable wrench",
+      "id": "EXP-0374",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Oil filter wrench; one adjustable wrench. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Funnel set",
+      "price_cents": 699,
+      "weight_oz": 6,
+      "package": "set of three",
+      "id": "EXP-0375",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Funnel set; set of three. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Mechanic creeper",
+      "price_cents": 4999,
+      "weight_oz": 144,
+      "package": "one rolling creeper",
+      "id": "EXP-0376",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mechanic creeper; one rolling creeper. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Workshop and recovery",
+      "name": "Inspection mirror",
+      "price_cents": 899,
+      "weight_oz": 4,
+      "package": "one telescoping mirror",
+      "id": "EXP-0377",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Inspection mirror; one telescoping mirror. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Battery hold-down kit",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "one kit",
+      "id": "EXP-0378",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery hold-down kit; one kit. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Electrical",
+      "name": "Trailer wiring adapter",
+      "price_cents": 1499,
+      "weight_oz": 8,
+      "package": "one adapter",
+      "id": "EXP-0379",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trailer wiring adapter; one adapter. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Exterior and visibility",
+      "name": "Reflective warning triangle",
+      "price_cents": 1299,
+      "weight_oz": 16,
+      "package": "one triangle",
+      "id": "EXP-0380",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reflective warning triangle; one triangle. Vehicle fitment must be verified where applicable."
+    },
+    {
+      "department": "Interior and cargo",
+      "name": "Trunk cargo net",
+      "price_cents": 1499,
+      "weight_oz": 12,
+      "package": "one net",
+      "id": "EXP-0381",
+      "archetype": null,
+      "manufacturer": "Redline Auto Parts",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trunk cargo net; one net. Vehicle fitment must be verified where applicable."
     }
   ],
   "listings": [
@@ -3827,6 +6501,770 @@
     {
       "retailer_id": "vitalis-medical-supply",
       "product_id": "EXP-0190"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0191"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0192"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0193"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0194"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0195"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0196"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0197"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0198"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0199"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0200"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0201"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0202"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0203"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0204"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0205"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0206"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0207"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0208"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0209"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0210"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0211"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0212"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0213"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0214"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0215"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0216"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0217"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0218"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0219"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0220"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0221"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0222"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0223"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0224"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0225"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0226"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0227"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0228"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0229"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0230"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0231"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0232"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0233"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0234"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0235"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0236"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0237"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0238"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0239"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0240"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0241"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0242"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0243"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0244"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0245"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0246"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0247"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0248"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0249"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0250"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0251"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0252"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0253"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0254"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0255"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0256"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0257"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0258"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0259"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0260"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0261"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0262"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0263"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0264"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0265"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0266"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0267"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0268"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0269"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0270"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0271"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0272"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0273"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0274"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0275"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0276"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0277"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0278"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0279"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0280"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0281"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0282"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0283"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0284"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0285"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0286"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0287"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0288"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0289"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0290"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0291"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0292"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0293"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0294"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0295"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0296"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0297"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0298"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0299"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0300"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0301"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0302"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0303"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0304"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0305"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0306"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0307"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0308"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0309"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0310"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0311"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0312"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0313"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0314"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0315"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0316"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0317"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0318"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0319"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0320"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0321"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0322"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0323"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0324"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0325"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0326"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0327"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0328"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0329"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0330"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0331"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0332"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0333"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0334"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0335"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0336"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0337"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0338"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0339"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0340"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0341"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0342"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0343"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0344"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0345"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0346"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0347"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0348"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0349"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0350"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0351"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0352"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0353"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0354"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0355"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0356"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0357"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0358"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0359"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0360"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0361"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0362"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0363"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0364"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0365"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0366"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0367"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0368"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0369"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0370"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0371"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0372"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0373"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0374"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0375"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0376"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0377"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0378"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0379"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0380"
+    },
+    {
+      "retailer_id": "redline-auto-parts",
+      "product_id": "EXP-0381"
     }
   ]
 }
