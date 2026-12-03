@@ -16,3 +16,6 @@ User-approved numbers for this foundation are recorded in notes/DESIGN-NOTES.md,
 Per-entry combat numbers (harm profile, range-band modifiers, capacity, reload and rapid-fire tags, armor ratings and coverage) are owned by F12A; vehicle Hull values by F12B. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.
 
 **Travel effects:** F19B already owns the approved foot-travel speed and stamina consequences of the F17 load bands. No second burden modifier or new load threshold is added by Block 3.
+
+## Cross-application inventory authority (owner-approved D1/D10, 2026-12-03)
+F17 is the single authoritative inventory system for GM Command, Blackbox OS, character creation and commerce. Migrate existing holdings and character equipment without loss. Finance agreements, storefront listings and character-sheet views must not create separate stock ledgers. One canonical SKU per product across retailers; seller-specific stock, offers and prices are separate. GM controls campaign price, stock and availability. Checkout requires released canonical data. F17A owns carry capacity; F18 trade and compensation; F18B financing; F12 combat use; F20 consumption.
