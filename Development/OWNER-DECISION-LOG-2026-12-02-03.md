@@ -51,3 +51,15 @@ Full text: `docs/BLACKBOX-OS-APPROVED-DECISIONS.md` in https://github.com/Stormc
 
 ## Already present before this note
 Seven-attribute canon, rolled D20 initiative, $2,500 default funds, age bands, and the other 2026-12-01 creation rulings are in DESIGN-NOTES ("Jason's creation rulings"). Financing, REPO, banking and reconciliation sections are in DESIGN-NOTES and the handoff.
+
+## Addendum — later decisions of 2026-12-03 (Blackbox OS companion app)
+All owner-directed by Jason. They govern the software, not tabletop rules; no rules text changed. Items marked Proposed are wording or defaults not yet ratified.
+
+1. **Start and profiles.** The app opens to the home screen first. The character sheet is the sign-in and profile; creating or importing one creates the profile. A device holds several profiles, and the GM link attaches to the character. Creation works standalone and syncs to GM Command on first link, where the GM accepts or declines.
+2. **Standalone sections:** Characters, Dice Tray, Notes, Settings.
+3. **Missions and jobs.** Created by the GM only, including the Dead Zone board. Two optional weekly jobs by default, drawn from F26 and the sample boards (default is **Proposed**; individual Dead Zone entries remain Proposed).
+4. **Mailbox.** Messages between characters arrive without GM approval unless the GM switches on a hold. Player-to-player mail stays hidden from the GM screen. No extra era delivery limits. Attachments can be viewed or saved to the phone. System notifications (orders, financial statements) are wanted; wording is written by the software thread and is **Proposed**.
+5. **Maps.** Fog-of-war reveal only. Players can share their own map. Tokens and the tactical grid belong to GM Command only, not the companion app.
+6. **Clues.** A player-facing clue type is wanted.
+7. **Era switching.** The companion app shows the Dead Zone Suppliers interface only when the character sheet or GM Command says the selected character is in the Dead Zone era.
+8. **Inventory engine.** Still being built by Jason; the F17-based engine is not yet delivered, and inventory features wait on it.
