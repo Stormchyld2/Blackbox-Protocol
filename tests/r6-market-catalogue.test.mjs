@@ -38,3 +38,5 @@ test('R8 explicit package mass and comparable product review',()=>{
  }
  console.log('R8 comparable variant review flags (not automatic failures):',JSON.stringify(flags));
 });
+
+test('R9 vehicle reconciliation matches approved profile references',()=>{execFileSync(process.execPath,['scripts/build-market-vehicles-r9.mjs','--check'],{stdio:'inherit'});});
