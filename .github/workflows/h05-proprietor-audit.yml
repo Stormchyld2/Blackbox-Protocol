@@ -1,0 +1,67 @@
+name: H05 proprietor identity audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-proprietor-audit.yml'
+      - 'data/dead-zone/**'
+      - 'lore/**'
+      - 'notes/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proprietors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify proprietor links and scan existing character names
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess,unicodedata,re,collections
+          root=pathlib.Path('data/dead-zone')
+          target=root/'proprietor-identities.proposed.json'
+          source=root/'supplier-operations.proposed.json'
+          d=json.loads(target.read_text())
+          ops=json.loads(source.read_text())
+          assert d['schemaVersion']==1 and d['status']=='proposed'
+          assert d['sourceBlob']==subprocess.check_output(['git','hash-object',str(source)],text=True).strip()
+          def norm(s):return unicodedata.normalize('NFC',s).casefold()
+          expected={x['branchId']:x for x in ops['branches']}
+          seen=set(); ids=set(); names=set(); regions=collections.Counter()
+          for p in d['proprietors']:
+              bid=p['branchId']; assert bid in expected and bid not in seen
+              seen.add(bid); b=expected[bid]
+              assert p['proprietorId']==b['proprietor']['id'] and p['proprietorId'] not in ids
+              ids.add(p['proprietorId'])
+              for key in ('settlementId','regionId','chainId'):assert p[key]==b[key]
+              for key in ('role','operatingForm'):assert p[key]==b['proprietor'][key]
+              name=norm(p['name']);assert name.strip() and name not in names
+              names.add(name);regions[p['regionId']]+=1
+              assert p['status']=='proposed' and p['politicalAffiliation'] is None and p['biography'] is None
+          assert seen==set(expected) and len(seen)==len(ids)==len(names)==283 and len(regions)==21
+          patterns={n:re.compile(r'(?<!\w)'+re.escape(n)+r'(?!\w)') for n in names}
+          hits=[]; skipped=[]; scanned=0
+          allowed={'.md','.txt','.json','.yaml','.yml','.csv','.ts','.tsx','.js','.mjs','.py','.toml','.html','.xml','.rs','.svelte','.rst','.adoc'}
+          for raw in subprocess.check_output(['git','ls-files','-z']).split(b'\0'):
+              if not raw:continue
+              path=pathlib.Path(raw.decode('utf-8'))
+              if path==target:continue
+              if path.suffix.lower() not in allowed:
+                  skipped.append(str(path));continue
+              try: body=norm(path.read_text(encoding='utf-8'))
+              except (UnicodeError,OSError):
+                  skipped.append(str(path));continue
+              scanned+=1
+              for name,pattern in patterns.items():
+                  if pattern.search(body):hits.append({'name':name,'path':str(path)})
+          report={'identities':len(names),'scanned':scanned,'excluded':skipped,'candidate_collisions':hits,'regions':dict(regions)}
+          pathlib.Path('proprietor-identity-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('IDENTITY REPORT',json.dumps(report,ensure_ascii=False))
+          assert not hits,'Existing full-name matches require contextual reconciliation'
+          print('PASS: exact normalized full-name collision scan; aliases and excluded assets not certified.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: proprietor-identity-report
+          path: proprietor-identity-report.json
