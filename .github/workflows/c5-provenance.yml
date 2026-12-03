@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   reconcile:
-    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'C5 reconcile active provenance and remaining source readers'
+    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'C5 converge dependent source fingerprints'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -10,6 +10,7 @@ for row in subprocess.check_output(['git','ls-tree','-r','-z',m['base']]).decode
 def hash_file(p):return subprocess.check_output(['git','hash-object',str(p)],text=True).strip()
 # Only active source-derived records carry current-source fingerprints. Archived attestations stay unchanged.
 targets=sorted(P('data/dead-zone').glob('*.json'))+sorted(P('Development/Audits').glob('H05-*.md'))
+original={p:p.read_bytes().decode('utf-8') for p in targets}
 for iteration in range(12):
     hashes={}
     for p,sha in old.items():
@@ -20,7 +21,7 @@ for iteration in range(12):
     changes=[]
     for p in targets:
         raw=p.read_bytes().decode('utf-8')
-        text=re.sub(r'\b[0-9a-f]{40}\b',lambda x:hashes.get(x[0],x[0]),raw)
+        text=re.sub(r'\b[0-9a-f]{40}\b',lambda x:hashes.get(x[0],x[0]),original[p])
         if text!=raw:
             p.write_bytes(text.encode('utf-8'));changes.append(str(p))
     print('Provenance pass',iteration+1,changes,flush=True)
