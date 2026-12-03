@@ -15471,6 +15471,1112 @@
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
       "description": "Portable power strip — 6 outlet; one unit."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Rigid solar panel — 100 W",
+      "price_cents": 8999,
+      "weight_oz": 256,
+      "package": "one unit",
+      "id": "EXP-1106",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rigid solar panel — 100 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Rigid solar panel — 200 W",
+      "price_cents": 15999,
+      "weight_oz": 416,
+      "package": "one unit",
+      "id": "EXP-1107",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rigid solar panel — 200 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Rigid solar panel — 400 W",
+      "price_cents": 27999,
+      "weight_oz": 768,
+      "package": "one unit",
+      "id": "EXP-1108",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rigid solar panel — 400 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Folding solar panel — 60 W",
+      "price_cents": 9999,
+      "weight_oz": 96,
+      "package": "one unit",
+      "id": "EXP-1109",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding solar panel — 60 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Folding solar panel — 120 W",
+      "price_cents": 19999,
+      "weight_oz": 176,
+      "package": "one unit",
+      "id": "EXP-1110",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding solar panel — 120 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Folding solar panel — 200 W",
+      "price_cents": 29999,
+      "weight_oz": 256,
+      "package": "one unit",
+      "id": "EXP-1111",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding solar panel — 200 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Roof mounting rail kit — Two panels",
+      "price_cents": 8999,
+      "weight_oz": 192,
+      "package": "one stated retail set",
+      "id": "EXP-1112",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Roof mounting rail kit — Two panels; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Ground mounting frame — Four panels",
+      "price_cents": 24999,
+      "weight_oz": 640,
+      "package": "one unit",
+      "id": "EXP-1113",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ground mounting frame — Four panels; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Solar extension cable pair — 10 ft",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "one stated retail set",
+      "id": "EXP-1114",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Solar extension cable pair — 10 ft; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Solar extension cable pair — 30 ft",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one stated retail set",
+      "id": "EXP-1115",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Solar extension cable pair — 30 ft; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Solar connector pair — Weather-resistant",
+      "price_cents": 899,
+      "weight_oz": 2,
+      "package": "one stated retail set",
+      "id": "EXP-1116",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Solar connector pair — Weather-resistant; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Solar generation",
+      "name": "Solar combiner enclosure — Four inputs",
+      "price_cents": 7999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1117",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Solar combiner enclosure — Four inputs; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "AGM deep-cycle battery — 12 V 35 Ah",
+      "price_cents": 9999,
+      "weight_oz": 384,
+      "package": "one unit",
+      "id": "EXP-1118",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "AGM deep-cycle battery — 12 V 35 Ah; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "AGM deep-cycle battery — 12 V 100 Ah",
+      "price_cents": 22999,
+      "weight_oz": 1024,
+      "package": "one unit",
+      "id": "EXP-1119",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "AGM deep-cycle battery — 12 V 100 Ah; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "LiFePO4 battery — 12 V 50 Ah",
+      "price_cents": 24999,
+      "weight_oz": 224,
+      "package": "one unit",
+      "id": "EXP-1120",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "LiFePO4 battery — 12 V 50 Ah; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "LiFePO4 battery — 12 V 100 Ah",
+      "price_cents": 44999,
+      "weight_oz": 416,
+      "package": "one unit",
+      "id": "EXP-1121",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "LiFePO4 battery — 12 V 100 Ah; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "LiFePO4 battery — 24 V 100 Ah",
+      "price_cents": 89999,
+      "weight_oz": 832,
+      "package": "one unit",
+      "id": "EXP-1122",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "LiFePO4 battery — 24 V 100 Ah; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "Portable power station — 300 Wh",
+      "price_cents": 24999,
+      "weight_oz": 128,
+      "package": "one unit",
+      "id": "EXP-1123",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable power station — 300 Wh; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "Portable power station — 1000 Wh",
+      "price_cents": 79999,
+      "weight_oz": 384,
+      "package": "one unit",
+      "id": "EXP-1124",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable power station — 1000 Wh; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "Portable power station — 2000 Wh",
+      "price_cents": 149999,
+      "weight_oz": 640,
+      "package": "one unit",
+      "id": "EXP-1125",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable power station — 2000 Wh; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "Battery monitor — Shunt display",
+      "price_cents": 5999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1126",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery monitor — Shunt display; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "Battery disconnect switch — DC rated",
+      "price_cents": 2999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1127",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery disconnect switch — DC rated; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "Battery terminal cover set — Insulated pair",
+      "price_cents": 899,
+      "weight_oz": 3,
+      "package": "one stated retail set",
+      "id": "EXP-1128",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery terminal cover set — Insulated pair; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Energy storage",
+      "name": "Battery carrying box — Group 24",
+      "price_cents": 1999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-1129",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Battery carrying box — Group 24; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Portable inverter generator — 2000 W",
+      "price_cents": 54999,
+      "weight_oz": 768,
+      "package": "one unit",
+      "id": "EXP-1130",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable inverter generator — 2000 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Portable inverter generator — 3500 W",
+      "price_cents": 89999,
+      "weight_oz": 1440,
+      "package": "one unit",
+      "id": "EXP-1131",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable inverter generator — 3500 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Portable dual-fuel generator — 4500 W",
+      "price_cents": 79999,
+      "weight_oz": 1600,
+      "package": "one unit",
+      "id": "EXP-1132",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable dual-fuel generator — 4500 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Portable dual-fuel generator — 7500 W",
+      "price_cents": 119999,
+      "weight_oz": 3200,
+      "package": "one unit",
+      "id": "EXP-1133",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable dual-fuel generator — 7500 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Diesel generator — 5000 W",
+      "price_cents": 249999,
+      "weight_oz": 4800,
+      "package": "one unit",
+      "id": "EXP-1134",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Diesel generator — 5000 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Standby generator — 10 kW",
+      "price_cents": 349999,
+      "weight_oz": 5600,
+      "package": "one unit",
+      "id": "EXP-1135",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Standby generator — 10 kW; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Generator wheel kit — Universal fitment pending",
+      "price_cents": 6999,
+      "weight_oz": 128,
+      "package": "one stated retail set",
+      "id": "EXP-1136",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Generator wheel kit — Universal fitment pending; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Generator weather cover — Small",
+      "price_cents": 2999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-1137",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Generator weather cover — Small; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Generator weather cover — Large",
+      "price_cents": 4999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1138",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Generator weather cover — Large; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Generators",
+      "name": "Generator maintenance kit — Oil and filter service",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one stated retail set",
+      "id": "EXP-1139",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Generator maintenance kit — Oil and filter service; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "Pure sine wave inverter — 300 W",
+      "price_cents": 6999,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-1140",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pure sine wave inverter — 300 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "Pure sine wave inverter — 1000 W",
+      "price_cents": 19999,
+      "weight_oz": 128,
+      "package": "one unit",
+      "id": "EXP-1141",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pure sine wave inverter — 1000 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "Pure sine wave inverter — 2000 W",
+      "price_cents": 34999,
+      "weight_oz": 224,
+      "package": "one unit",
+      "id": "EXP-1142",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pure sine wave inverter — 2000 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "MPPT charge controller — 20 A",
+      "price_cents": 7999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-1143",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "MPPT charge controller — 20 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "MPPT charge controller — 40 A",
+      "price_cents": 14999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1144",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "MPPT charge controller — 40 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "MPPT charge controller — 60 A",
+      "price_cents": 24999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-1145",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "MPPT charge controller — 60 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "AC battery charger — 12 V 10 A",
+      "price_cents": 6999,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-1146",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "AC battery charger — 12 V 10 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "AC battery charger — 12 V 30 A",
+      "price_cents": 15999,
+      "weight_oz": 96,
+      "package": "one unit",
+      "id": "EXP-1147",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "AC battery charger — 12 V 30 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "DC-to-DC charger — 12 V 20 A",
+      "price_cents": 12999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1148",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "DC-to-DC charger — 12 V 20 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "DC-to-DC charger — 12 V 40 A",
+      "price_cents": 22999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-1149",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "DC-to-DC charger — 12 V 40 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "USB charging hub — 60 W",
+      "price_cents": 2999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1150",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "USB charging hub — 60 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Conversion and charging",
+      "name": "USB charging hub — 100 W",
+      "price_cents": 4999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1151",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "USB charging hub — 100 W; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Uninterruptible power supply — 600 VA",
+      "price_cents": 7999,
+      "weight_oz": 144,
+      "package": "one unit",
+      "id": "EXP-1152",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Uninterruptible power supply — 600 VA; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Uninterruptible power supply — 1500 VA",
+      "price_cents": 19999,
+      "weight_oz": 384,
+      "package": "one unit",
+      "id": "EXP-1153",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Uninterruptible power supply — 1500 VA; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Surge protector — Six outlets",
+      "price_cents": 2499,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-1154",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Surge protector — Six outlets; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Outdoor extension cord — 25 ft 12 AWG",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-1155",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Outdoor extension cord — 25 ft 12 AWG; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Outdoor extension cord — 50 ft 12 AWG",
+      "price_cents": 6999,
+      "weight_oz": 128,
+      "package": "one unit",
+      "id": "EXP-1156",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Outdoor extension cord — 50 ft 12 AWG; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Outdoor extension cord — 100 ft 12 AWG",
+      "price_cents": 11999,
+      "weight_oz": 256,
+      "package": "one unit",
+      "id": "EXP-1157",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Outdoor extension cord — 100 ft 12 AWG; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Portable distribution box — Weather-resistant",
+      "price_cents": 14999,
+      "weight_oz": 160,
+      "package": "one unit",
+      "id": "EXP-1158",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable distribution box — Weather-resistant; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Manual transfer switch — 30 A",
+      "price_cents": 24999,
+      "weight_oz": 144,
+      "package": "one unit",
+      "id": "EXP-1159",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Manual transfer switch — 30 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "Generator inlet box — 30 A",
+      "price_cents": 5999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-1160",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Generator inlet box — 30 A; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "DC fuse block — Six circuits",
+      "price_cents": 2999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1161",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "DC fuse block — Six circuits; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "DC fuse block — Twelve circuits",
+      "price_cents": 4999,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-1162",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "DC fuse block — Twelve circuits; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "DC busbar pair — 100 A",
+      "price_cents": 2999,
+      "weight_oz": 16,
+      "package": "one stated retail set",
+      "id": "EXP-1163",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "DC busbar pair — 100 A; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Distribution and backup",
+      "name": "DC busbar pair — 250 A",
+      "price_cents": 5999,
+      "weight_oz": 32,
+      "package": "one stated retail set",
+      "id": "EXP-1164",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "DC busbar pair — 250 A; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Digital multimeter — General electrical",
+      "price_cents": 3999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1165",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Digital multimeter — General electrical; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Clamp meter — AC/DC",
+      "price_cents": 8999,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-1166",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clamp meter — AC/DC; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Plug-in energy meter — 120 V",
+      "price_cents": 2499,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-1167",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Plug-in energy meter — 120 V; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Outlet tester — GFCI test",
+      "price_cents": 1499,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-1168",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Outlet tester — GFCI test; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Noncontact voltage tester — Pocket",
+      "price_cents": 1999,
+      "weight_oz": 3,
+      "package": "one unit",
+      "id": "EXP-1169",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Noncontact voltage tester — Pocket; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Insulated screwdriver set — Six pieces",
+      "price_cents": 3999,
+      "weight_oz": 24,
+      "package": "one stated retail set",
+      "id": "EXP-1170",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Insulated screwdriver set — Six pieces; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Cable crimper — Terminal type",
+      "price_cents": 4999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-1171",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cable crimper — Terminal type; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Wire stripper — Adjustable",
+      "price_cents": 1999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1172",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wire stripper — Adjustable; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Heat-shrink assortment — 100 pieces",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one stated retail set",
+      "id": "EXP-1173",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Heat-shrink assortment — 100 pieces; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Electrical tape pack — Six rolls",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "one stated retail set",
+      "id": "EXP-1174",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electrical tape pack — Six rolls; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Cable lug assortment — Copper",
+      "price_cents": 2999,
+      "weight_oz": 24,
+      "package": "one stated retail set",
+      "id": "EXP-1175",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cable lug assortment — Copper; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Testing and maintenance",
+      "name": "Weatherproof cable gland pack — Ten pieces",
+      "price_cents": 1999,
+      "weight_oz": 12,
+      "package": "one stated retail set",
+      "id": "EXP-1176",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Weatherproof cable gland pack — Ten pieces; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Small wind turbine kit — 400 W rated",
+      "price_cents": 49999,
+      "weight_oz": 384,
+      "package": "one stated retail set",
+      "id": "EXP-1177",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Small wind turbine kit — 400 W rated; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Small wind turbine kit — 1000 W rated",
+      "price_cents": 119999,
+      "weight_oz": 960,
+      "package": "one stated retail set",
+      "id": "EXP-1178",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Small wind turbine kit — 1000 W rated; one stated retail set. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Wind turbine mounting mast — 20 ft sectional",
+      "price_cents": 39999,
+      "weight_oz": 1280,
+      "package": "one unit",
+      "id": "EXP-1179",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wind turbine mounting mast — 20 ft sectional; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Micro-hydro generator — 300 W rated",
+      "price_cents": 59999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-1180",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Micro-hydro generator — 300 W rated; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Micro-hydro generator — 1000 W rated",
+      "price_cents": 149999,
+      "weight_oz": 960,
+      "package": "one unit",
+      "id": "EXP-1181",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Micro-hydro generator — 1000 W rated; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Hand-crank USB charger — Portable",
+      "price_cents": 3999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1182",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand-crank USB charger — Portable; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Pedal generator — 100 W rated",
+      "price_cents": 39999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-1183",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pedal generator — 100 W rated; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
+    },
+    {
+      "department": "Alternative power",
+      "name": "Solar rechargeable work light — Portable",
+      "price_cents": 3999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-1184",
+      "archetype": null,
+      "manufacturer": "Gridline Energy",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Solar rechargeable work light — Portable; one unit. Rated capacity is nominal; compatibility and operating conditions require verification."
     }
   ],
   "listings": [
@@ -20297,6 +21403,322 @@
     {
       "retailer_id": "officepoint",
       "product_id": "EXP-1105"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1106"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1107"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1108"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1109"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1110"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1111"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1112"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1113"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1114"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1115"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1116"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1117"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1118"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1119"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1120"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1121"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1122"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1123"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1124"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1125"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1126"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1127"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1128"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1129"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1130"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1131"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1132"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1133"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1134"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1135"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1136"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1137"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1138"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1139"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1140"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1141"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1142"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1143"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1144"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1145"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1146"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1147"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1148"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1149"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1150"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1151"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1152"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1153"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1154"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1155"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1156"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1157"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1158"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1159"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1160"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1161"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1162"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1163"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1164"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1165"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1166"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1167"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1168"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1169"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1170"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1171"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1172"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1173"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1174"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1175"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1176"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1177"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1178"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1179"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1180"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1181"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1182"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1183"
+    },
+    {
+      "retailer_id": "gridline-energy",
+      "product_id": "EXP-1184"
     }
   ],
   "scope_review": "Prioritize gameplay utility over exhaustive household retail; review Haven Home furniture and decorative variants before canonical approval."
