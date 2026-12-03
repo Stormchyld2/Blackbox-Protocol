@@ -17937,6 +17937,2596 @@
       "mechanics": "Use existing vehicle rules; archetype suitability and vehicle statistics pending verification. Not carried inventory.",
       "status": "proposed",
       "description": "Mobile medical clinic van. Estimated empty weight; payload, range and operating costs pending vehicle rules reconciliation."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Long grain rice — 10 lb",
+      "price_cents": 1050,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1265",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Long grain rice — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Long grain rice — 25 lb",
+      "price_cents": 2625,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1266",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Long grain rice — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Brown rice — 10 lb",
+      "price_cents": 1350,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1267",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Brown rice — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Brown rice — 25 lb",
+      "price_cents": 3375,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1268",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Brown rice — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Pinto beans — 10 lb",
+      "price_cents": 1250,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1269",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pinto beans — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Pinto beans — 25 lb",
+      "price_cents": 3125,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1270",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pinto beans — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Black beans — 10 lb",
+      "price_cents": 1350,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1271",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Black beans — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Black beans — 25 lb",
+      "price_cents": 3375,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1272",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Black beans — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Lentils — 10 lb",
+      "price_cents": 1450,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1273",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Lentils — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Lentils — 25 lb",
+      "price_cents": 3625,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1274",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Lentils — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Chickpeas — 10 lb",
+      "price_cents": 1450,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1275",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Chickpeas — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Chickpeas — 25 lb",
+      "price_cents": 3625,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1276",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Chickpeas — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Rolled oats — 10 lb",
+      "price_cents": 1250,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1277",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Rolled oats — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Rolled oats — 25 lb",
+      "price_cents": 3125,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1278",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Rolled oats — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "All-purpose flour — 10 lb",
+      "price_cents": 750,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1279",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "All-purpose flour — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "All-purpose flour — 25 lb",
+      "price_cents": 1875,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1280",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "All-purpose flour — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Whole wheat flour — 10 lb",
+      "price_cents": 950,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1281",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Whole wheat flour — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Whole wheat flour — 25 lb",
+      "price_cents": 2375,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1282",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Whole wheat flour — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Cornmeal — 10 lb",
+      "price_cents": 950,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1283",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Cornmeal — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Cornmeal — 25 lb",
+      "price_cents": 2375,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1284",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Cornmeal — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Granulated sugar — 10 lb",
+      "price_cents": 850,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1285",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Granulated sugar — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Granulated sugar — 25 lb",
+      "price_cents": 2125,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1286",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Granulated sugar — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Brown sugar — 10 lb",
+      "price_cents": 1100,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1287",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Brown sugar — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Brown sugar — 25 lb",
+      "price_cents": 2750,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1288",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Brown sugar — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Table salt — 10 lb",
+      "price_cents": 550,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1289",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Table salt — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Table salt — 25 lb",
+      "price_cents": 1375,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1290",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Table salt — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry spaghetti — 10 lb",
+      "price_cents": 1400,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1291",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry spaghetti — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry spaghetti — 25 lb",
+      "price_cents": 3500,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1292",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry spaghetti — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Elbow macaroni — 10 lb",
+      "price_cents": 1400,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1293",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Elbow macaroni — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Elbow macaroni — 25 lb",
+      "price_cents": 3500,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1294",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Elbow macaroni — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Pearled barley — 10 lb",
+      "price_cents": 1300,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1295",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pearled barley — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Pearled barley — 25 lb",
+      "price_cents": 3250,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1296",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pearled barley — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry split peas — 10 lb",
+      "price_cents": 1200,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1297",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry split peas — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry split peas — 25 lb",
+      "price_cents": 3000,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1298",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry split peas — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Powdered milk — 10 lb",
+      "price_cents": 4500,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1299",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Powdered milk — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Powdered milk — 25 lb",
+      "price_cents": 11250,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1300",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Powdered milk — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Potato flakes — 10 lb",
+      "price_cents": 3200,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1301",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Potato flakes — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Potato flakes — 25 lb",
+      "price_cents": 8000,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1302",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Potato flakes — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry soup mix — 10 lb",
+      "price_cents": 3800,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1303",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry soup mix — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry soup mix — 25 lb",
+      "price_cents": 9500,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1304",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry soup mix — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Baking powder — 10 lb",
+      "price_cents": 3500,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1305",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Baking powder — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Baking powder — 25 lb",
+      "price_cents": 8750,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1306",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Baking powder — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Baking soda — 10 lb",
+      "price_cents": 1250,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1307",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Baking soda — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Baking soda — 25 lb",
+      "price_cents": 3125,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1308",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Baking soda — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Cornstarch — 10 lb",
+      "price_cents": 1600,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1309",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Cornstarch — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Cornstarch — 25 lb",
+      "price_cents": 4000,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1310",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Cornstarch — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry yeast — 10 lb",
+      "price_cents": 8500,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1311",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry yeast — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Dry yeast — 25 lb",
+      "price_cents": 21250,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1312",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dry yeast — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Textured vegetable protein — 10 lb",
+      "price_cents": 3500,
+      "weight_oz": 160,
+      "package": "one 10 lb bulk package",
+      "id": "EXP-1313",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Textured vegetable protein — 10 lb; one 10 lb bulk package."
+    },
+    {
+      "department": "Bulk dry ingredients",
+      "name": "Textured vegetable protein — 25 lb",
+      "price_cents": 8750,
+      "weight_oz": 400,
+      "package": "one 25 lb bulk package",
+      "id": "EXP-1314",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Textured vegetable protein — 25 lb; one 25 lb bulk package."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Diced tomatoes — case of 3 institutional cans",
+      "price_cents": 2100,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1315",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Diced tomatoes — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Diced tomatoes — case of 6 institutional cans",
+      "price_cents": 4200,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1316",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Diced tomatoes — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Tomato sauce — case of 3 institutional cans",
+      "price_cents": 1800,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1317",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Tomato sauce — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Tomato sauce — case of 6 institutional cans",
+      "price_cents": 3600,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1318",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Tomato sauce — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Tomato paste — case of 3 institutional cans",
+      "price_cents": 2700,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1319",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Tomato paste — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Tomato paste — case of 6 institutional cans",
+      "price_cents": 5400,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1320",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Tomato paste — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Sweet corn — case of 3 institutional cans",
+      "price_cents": 2100,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1321",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Sweet corn — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Sweet corn — case of 6 institutional cans",
+      "price_cents": 4200,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1322",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Sweet corn — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Green beans — case of 3 institutional cans",
+      "price_cents": 2100,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1323",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Green beans — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Green beans — case of 6 institutional cans",
+      "price_cents": 4200,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1324",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Green beans — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Peas — case of 3 institutional cans",
+      "price_cents": 2400,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1325",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Peas — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Peas — case of 6 institutional cans",
+      "price_cents": 4800,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1326",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Peas — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Carrots — case of 3 institutional cans",
+      "price_cents": 2100,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1327",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Carrots — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Carrots — case of 6 institutional cans",
+      "price_cents": 4200,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1328",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Carrots — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pinto beans — case of 3 institutional cans",
+      "price_cents": 2400,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1329",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pinto beans — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pinto beans — case of 6 institutional cans",
+      "price_cents": 4800,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1330",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pinto beans — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Black beans — case of 3 institutional cans",
+      "price_cents": 2400,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1331",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Black beans — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Black beans — case of 6 institutional cans",
+      "price_cents": 4800,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1332",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Black beans — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Chickpeas — case of 3 institutional cans",
+      "price_cents": 2400,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1333",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Chickpeas — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Chickpeas — case of 6 institutional cans",
+      "price_cents": 4800,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1334",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Chickpeas — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Peaches — case of 3 institutional cans",
+      "price_cents": 3000,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1335",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Peaches — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Peaches — case of 6 institutional cans",
+      "price_cents": 6000,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1336",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Peaches — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pears — case of 3 institutional cans",
+      "price_cents": 3000,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1337",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pears — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pears — case of 6 institutional cans",
+      "price_cents": 6000,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1338",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pears — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pineapple — case of 3 institutional cans",
+      "price_cents": 3300,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1339",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pineapple — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pineapple — case of 6 institutional cans",
+      "price_cents": 6600,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1340",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pineapple — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Applesauce — case of 3 institutional cans",
+      "price_cents": 2400,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1341",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Applesauce — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Applesauce — case of 6 institutional cans",
+      "price_cents": 4800,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1342",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Applesauce — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Chicken broth — case of 3 institutional cans",
+      "price_cents": 1800,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1343",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Chicken broth — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Chicken broth — case of 6 institutional cans",
+      "price_cents": 3600,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1344",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Chicken broth — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Beef broth — case of 3 institutional cans",
+      "price_cents": 2100,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1345",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Beef broth — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Beef broth — case of 6 institutional cans",
+      "price_cents": 4200,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1346",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Beef broth — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Vegetable broth — case of 3 institutional cans",
+      "price_cents": 1800,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1347",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Vegetable broth — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Vegetable broth — case of 6 institutional cans",
+      "price_cents": 3600,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1348",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Vegetable broth — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Coconut milk — case of 3 institutional cans",
+      "price_cents": 3600,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1349",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Coconut milk — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Coconut milk — case of 6 institutional cans",
+      "price_cents": 7200,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1350",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Coconut milk — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pumpkin puree — case of 3 institutional cans",
+      "price_cents": 2700,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1351",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pumpkin puree — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Pumpkin puree — case of 6 institutional cans",
+      "price_cents": 5400,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1352",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pumpkin puree — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Sliced mushrooms — case of 3 institutional cans",
+      "price_cents": 3600,
+      "weight_oz": 336,
+      "package": "case of 3 cans; nominal 6–7 lb net each",
+      "id": "EXP-1353",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Sliced mushrooms — case of 3 institutional cans; case of 3 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Institutional canned foods",
+      "name": "Sliced mushrooms — case of 6 institutional cans",
+      "price_cents": 7200,
+      "weight_oz": 672,
+      "package": "case of 6 cans; nominal 6–7 lb net each",
+      "id": "EXP-1354",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Sliced mushrooms — case of 6 institutional cans; case of 6 cans; nominal 6–7 lb net each."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial gas range, six burner",
+      "price_cents": 249999,
+      "weight_oz": 4800,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1355",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial gas range, six burner; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial electric range, four burner",
+      "price_cents": 199999,
+      "weight_oz": 4000,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1356",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial electric range, four burner; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Countertop induction cooktop",
+      "price_cents": 24999,
+      "weight_oz": 224,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1357",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Countertop induction cooktop; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial flat-top griddle",
+      "price_cents": 89999,
+      "weight_oz": 1600,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1358",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial flat-top griddle; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial charbroiler",
+      "price_cents": 119999,
+      "weight_oz": 1920,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1359",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial charbroiler; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial countertop fryer",
+      "price_cents": 39999,
+      "weight_oz": 640,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1360",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial countertop fryer; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial steam kettle",
+      "price_cents": 599999,
+      "weight_oz": 4800,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1361",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial steam kettle; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial tilting skillet",
+      "price_cents": 699999,
+      "weight_oz": 5600,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1362",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial tilting skillet; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial rice cooker",
+      "price_cents": 19999,
+      "weight_oz": 320,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1363",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial rice cooker; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial food steamer",
+      "price_cents": 69999,
+      "weight_oz": 960,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1364",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial food steamer; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial pressure cooker, 23 qt",
+      "price_cents": 18999,
+      "weight_oz": 240,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1365",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial pressure cooker, 23 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Portable propane cooking burner",
+      "price_cents": 8999,
+      "weight_oz": 192,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1366",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Portable propane cooking burner; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial hot plate",
+      "price_cents": 14999,
+      "weight_oz": 240,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1367",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial hot plate; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial soup warmer",
+      "price_cents": 12999,
+      "weight_oz": 192,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1368",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial soup warmer; one stated retail unit or set."
+    },
+    {
+      "department": "Cooking equipment",
+      "name": "Commercial holding cabinet",
+      "price_cents": 149999,
+      "weight_oz": 2400,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1369",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial holding cabinet; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial food processor",
+      "price_cents": 69999,
+      "weight_oz": 640,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1370",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial food processor; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial immersion blender",
+      "price_cents": 29999,
+      "weight_oz": 144,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1371",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial immersion blender; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial countertop blender",
+      "price_cents": 39999,
+      "weight_oz": 240,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1372",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial countertop blender; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial meat grinder",
+      "price_cents": 59999,
+      "weight_oz": 640,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1373",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial meat grinder; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial vegetable slicer",
+      "price_cents": 24999,
+      "weight_oz": 320,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1374",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial vegetable slicer; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial dough sheeter",
+      "price_cents": 149999,
+      "weight_oz": 1920,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1375",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial dough sheeter; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial digital portion scale",
+      "price_cents": 8999,
+      "weight_oz": 64,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1376",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial digital portion scale; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Platform receiving scale",
+      "price_cents": 24999,
+      "weight_oz": 320,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1377",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Platform receiving scale; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Stainless cutting board rack",
+      "price_cents": 6999,
+      "weight_oz": 96,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1378",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Stainless cutting board rack; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Color-coded cutting board set",
+      "price_cents": 7999,
+      "weight_oz": 160,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1379",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Color-coded cutting board set; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial mixing bowl set",
+      "price_cents": 8999,
+      "weight_oz": 160,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1380",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial mixing bowl set; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial colander, 16 qt",
+      "price_cents": 4999,
+      "weight_oz": 64,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1381",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial colander, 16 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial food mill",
+      "price_cents": 6999,
+      "weight_oz": 96,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1382",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial food mill; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial potato masher",
+      "price_cents": 2499,
+      "weight_oz": 24,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1383",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial potato masher; one stated retail unit or set."
+    },
+    {
+      "department": "Preparation equipment",
+      "name": "Commercial dough scraper set",
+      "price_cents": 1999,
+      "weight_oz": 12,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1384",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial dough scraper set; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Stockpot, 40 qt",
+      "price_cents": 12999,
+      "weight_oz": 240,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1385",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Stockpot, 40 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Stockpot, 80 qt",
+      "price_cents": 24999,
+      "weight_oz": 480,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1386",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Stockpot, 80 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Brazier, 20 qt",
+      "price_cents": 14999,
+      "weight_oz": 240,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1387",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Brazier, 20 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Saucepan, 8 qt",
+      "price_cents": 5999,
+      "weight_oz": 96,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1388",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Saucepan, 8 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Frying pan, 14 inch",
+      "price_cents": 4999,
+      "weight_oz": 64,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1389",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Frying pan, 14 inch; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Cast iron skillet, 12 inch",
+      "price_cents": 3999,
+      "weight_oz": 128,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1390",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Cast iron skillet, 12 inch; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Dutch oven, 8 qt",
+      "price_cents": 8999,
+      "weight_oz": 240,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1391",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dutch oven, 8 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Full-size hotel pan, 4 inch deep",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1392",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Full-size hotel pan, 4 inch deep; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Half-size hotel pan, 4 inch deep",
+      "price_cents": 1999,
+      "weight_oz": 32,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1393",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Half-size hotel pan, 4 inch deep; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Hotel pan lid, full size",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1394",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Hotel pan lid, full size; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Commercial roasting pan",
+      "price_cents": 6999,
+      "weight_oz": 112,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1395",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial roasting pan; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Commercial wire cooling rack",
+      "price_cents": 1999,
+      "weight_oz": 24,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1396",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial wire cooling rack; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Commercial ladle set",
+      "price_cents": 2999,
+      "weight_oz": 32,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1397",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial ladle set; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Commercial serving tong set",
+      "price_cents": 2499,
+      "weight_oz": 24,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1398",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial serving tong set; one stated retail unit or set."
+    },
+    {
+      "department": "Cookware and utensils",
+      "name": "Commercial whisk set",
+      "price_cents": 2499,
+      "weight_oz": 20,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1399",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial whisk set; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Commercial reach-in freezer",
+      "price_cents": 249999,
+      "weight_oz": 4800,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1400",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial reach-in freezer; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Commercial chest freezer",
+      "price_cents": 99999,
+      "weight_oz": 2400,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1401",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial chest freezer; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Undercounter refrigerator",
+      "price_cents": 129999,
+      "weight_oz": 1920,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1402",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Undercounter refrigerator; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Walk-in cooler kit",
+      "price_cents": 899999,
+      "weight_oz": 16000,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1403",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Walk-in cooler kit; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Commercial ice machine",
+      "price_cents": 199999,
+      "weight_oz": 2400,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1404",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial ice machine; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Insulated food transport carrier",
+      "price_cents": 24999,
+      "weight_oz": 320,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1405",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Insulated food transport carrier; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Insulated beverage dispenser, 5 gal",
+      "price_cents": 12999,
+      "weight_oz": 160,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1406",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Insulated beverage dispenser, 5 gal; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Commercial vacuum sealer",
+      "price_cents": 59999,
+      "weight_oz": 640,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1407",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial vacuum sealer; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Vacuum sealing bag roll pack",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1408",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Vacuum sealing bag roll pack; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Commercial food dehydrator",
+      "price_cents": 39999,
+      "weight_oz": 480,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1409",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial food dehydrator; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Pressure canner, 16 qt",
+      "price_cents": 14999,
+      "weight_oz": 192,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1410",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Pressure canner, 16 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Canning jar case, 12 pint jars",
+      "price_cents": 2499,
+      "weight_oz": 160,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1411",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Canning jar case, 12 pint jars; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Canning lid pack, 24 count",
+      "price_cents": 999,
+      "weight_oz": 8,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1412",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Canning lid pack, 24 count; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Refrigerator temperature logger",
+      "price_cents": 5999,
+      "weight_oz": 6,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1413",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Refrigerator temperature logger; one stated retail unit or set."
+    },
+    {
+      "department": "Cold chain and preservation",
+      "name": "Commercial probe thermometer",
+      "price_cents": 3999,
+      "weight_oz": 5,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1414",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial probe thermometer; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Three-compartment sink",
+      "price_cents": 89999,
+      "weight_oz": 1920,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1415",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Three-compartment sink; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Handwashing station",
+      "price_cents": 39999,
+      "weight_oz": 640,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1416",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Handwashing station; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Portable handwashing station",
+      "price_cents": 24999,
+      "weight_oz": 480,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1417",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Portable handwashing station; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Commercial undercounter dishwasher",
+      "price_cents": 299999,
+      "weight_oz": 3200,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1418",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial undercounter dishwasher; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Dishwashing detergent, 5 gal",
+      "price_cents": 6999,
+      "weight_oz": 720,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1419",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dishwashing detergent, 5 gal; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Food-contact sanitizer concentrate, 1 gal",
+      "price_cents": 2999,
+      "weight_oz": 144,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1420",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Food-contact sanitizer concentrate, 1 gal; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Sanitizer test strip pack",
+      "price_cents": 1499,
+      "weight_oz": 3,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1421",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Sanitizer test strip pack; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Commercial degreaser, 1 gal",
+      "price_cents": 1999,
+      "weight_oz": 144,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1422",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial degreaser, 1 gal; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Disposable foodservice gloves, 100 count",
+      "price_cents": 999,
+      "weight_oz": 16,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1423",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Disposable foodservice gloves, 100 count; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Disposable hairnet pack, 100 count",
+      "price_cents": 899,
+      "weight_oz": 8,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1424",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Disposable hairnet pack, 100 count; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Washable kitchen apron",
+      "price_cents": 1499,
+      "weight_oz": 12,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1425",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Washable kitchen apron; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Heat-resistant oven mitt pair",
+      "price_cents": 2499,
+      "weight_oz": 16,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1426",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Heat-resistant oven mitt pair; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Cut-resistant kitchen glove",
+      "price_cents": 1999,
+      "weight_oz": 4,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1427",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Cut-resistant kitchen glove; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Commercial floor squeegee",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1428",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial floor squeegee; one stated retail unit or set."
+    },
+    {
+      "department": "Sanitation and safety",
+      "name": "Commercial mop bucket and wringer",
+      "price_cents": 7999,
+      "weight_oz": 160,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1429",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial mop bucket and wringer; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Food-grade storage bucket, 5 gal",
+      "price_cents": 1299,
+      "weight_oz": 40,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1430",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Food-grade storage bucket, 5 gal; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Food-grade bucket lid",
+      "price_cents": 499,
+      "weight_oz": 8,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1431",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Food-grade bucket lid; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Ingredient storage bin, 25 gal",
+      "price_cents": 14999,
+      "weight_oz": 192,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1432",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Ingredient storage bin, 25 gal; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Ingredient storage bin, 40 gal",
+      "price_cents": 19999,
+      "weight_oz": 256,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1433",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Ingredient storage bin, 40 gal; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Food storage container, 22 qt",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1434",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Food storage container, 22 qt; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Commercial wire shelving unit",
+      "price_cents": 19999,
+      "weight_oz": 640,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1435",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial wire shelving unit; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Dunnage rack",
+      "price_cents": 9999,
+      "weight_oz": 240,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1436",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Dunnage rack; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Sheet pan transport rack",
+      "price_cents": 19999,
+      "weight_oz": 480,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1437",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Sheet pan transport rack; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Commercial utility cart",
+      "price_cents": 14999,
+      "weight_oz": 480,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1438",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Commercial utility cart; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Insulated delivery bag",
+      "price_cents": 4999,
+      "weight_oz": 48,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1439",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Insulated delivery bag; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Disposable meal container case, 100 count",
+      "price_cents": 3999,
+      "weight_oz": 96,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1440",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Disposable meal container case, 100 count; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Disposable cup case, 500 count",
+      "price_cents": 4999,
+      "weight_oz": 160,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1441",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Disposable cup case, 500 count; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Disposable cutlery case, 500 count",
+      "price_cents": 2999,
+      "weight_oz": 96,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1442",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Disposable cutlery case, 500 count; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Aluminum foil roll, 500 ft",
+      "price_cents": 3999,
+      "weight_oz": 80,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1443",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Aluminum foil roll, 500 ft; one stated retail unit or set."
+    },
+    {
+      "department": "Storage and distribution",
+      "name": "Foodservice plastic wrap roll, 1000 ft",
+      "price_cents": 2999,
+      "weight_oz": 64,
+      "package": "one stated retail unit or set",
+      "id": "EXP-1444",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Foodservice plastic wrap roll, 1000 ft; one stated retail unit or set."
+    },
+    {
+      "department": "Bulk cooking essentials",
+      "name": "Bulk cooking oil, 5 gal",
+      "price_cents": 4999,
+      "weight_oz": 640,
+      "package": "one stated bulk package",
+      "id": "EXP-1445",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Bulk cooking oil, 5 gal; one stated bulk package."
+    },
+    {
+      "department": "Bulk cooking essentials",
+      "name": "Bulk white vinegar, 4 gallon case",
+      "price_cents": 1999,
+      "weight_oz": 576,
+      "package": "one stated bulk package",
+      "id": "EXP-1446",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Bulk white vinegar, 4 gallon case; one stated bulk package."
+    },
+    {
+      "department": "Bulk cooking essentials",
+      "name": "Bulk soy sauce, 1 gal",
+      "price_cents": 1799,
+      "weight_oz": 160,
+      "package": "one stated bulk package",
+      "id": "EXP-1447",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Bulk soy sauce, 1 gal; one stated bulk package."
+    },
+    {
+      "department": "Bulk cooking essentials",
+      "name": "Bulk ground black pepper, 1 lb",
+      "price_cents": 1699,
+      "weight_oz": 16,
+      "package": "one stated bulk package",
+      "id": "EXP-1448",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Bulk ground black pepper, 1 lb; one stated bulk package."
+    },
+    {
+      "department": "Bulk cooking essentials",
+      "name": "Bulk iodized salt, 25 lb",
+      "price_cents": 1399,
+      "weight_oz": 400,
+      "package": "one stated bulk package",
+      "id": "EXP-1449",
+      "archetype": null,
+      "manufacturer": null,
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; use existing food, business and crafting rules where applicable.",
+      "status": "proposed",
+      "description": "Bulk iodized salt, 25 lb; one stated bulk package."
     }
   ],
   "listings": [
@@ -23399,6 +25989,746 @@
     {
       "retailer_id": "motorway-direct",
       "product_id": "EXP-1264"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1265"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1266"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1267"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1268"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1269"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1270"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1271"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1272"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1273"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1274"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1275"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1276"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1277"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1278"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1279"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1280"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1281"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1282"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1283"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1284"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1285"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1286"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1287"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1288"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1289"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1290"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1291"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1292"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1293"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1294"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1295"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1296"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1297"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1298"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1299"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1300"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1301"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1302"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1303"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1304"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1305"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1306"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1307"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1308"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1309"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1310"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1311"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1312"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1313"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1314"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1315"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1316"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1317"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1318"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1319"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1320"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1321"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1322"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1323"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1324"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1325"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1326"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1327"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1328"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1329"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1330"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1331"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1332"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1333"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1334"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1335"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1336"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1337"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1338"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1339"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1340"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1341"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1342"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1343"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1344"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1345"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1346"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1347"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1348"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1349"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1350"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1351"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1352"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1353"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1354"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1355"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1356"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1357"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1358"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1359"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1360"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1361"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1362"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1363"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1364"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1365"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1366"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1367"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1368"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1369"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1370"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1371"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1372"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1373"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1374"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1375"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1376"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1377"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1378"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1379"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1380"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1381"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1382"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1383"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1384"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1385"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1386"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1387"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1388"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1389"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1390"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1391"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1392"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1393"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1394"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1395"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1396"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1397"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1398"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1399"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1400"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1401"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1402"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1403"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1404"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1405"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1406"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1407"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1408"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1409"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1410"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1411"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1412"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1413"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1414"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1415"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1416"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1417"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1418"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1419"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1420"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1421"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1422"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1423"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1424"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1425"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1426"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1427"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1428"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1429"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1430"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1431"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1432"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1433"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1434"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1435"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1436"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1437"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1438"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1439"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1440"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1441"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1442"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1443"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1444"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1445"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1446"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1447"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1448"
+    },
+    {
+      "retailer_id": "meridian-foodservice-supply",
+      "product_id": "EXP-1449"
     }
   ],
   "scope_review": "Prioritize gameplay utility over exhaustive household retail; review Haven Home furniture and decorative variants before canonical approval."
