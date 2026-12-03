@@ -514,6 +514,35 @@ Forestry communities restored woodworking facilities and regulated harvesting un
 
 Fishing families and traders established sheltered landing, preservation and boat repair facilities; trades with Southern Maritime Accord.
 
+## G03–G06 settlement administrative cross-reference (2051)
+
+Administrative offices do not establish host settlement membership or political subordination. Office dates must not precede the existence of the authority or the host settlement. The following approved arrangements are cross-references, not new settlement affiliations. Liaison offices require local consent; no opening date or consent history is invented. Rotating authorities have no fixed settlement assignment.
+
+| Settlement | Authority | Administrative function |
+|---|---|---|
+| DZ-SET-003 — Port Aldane | Atlantic Municipal Compact | Council secretariat |
+| DZ-SET-006 — The Heritage Settlement | Heritage Territory | Established seat |
+| DZ-SET-008 — Prairie Junction | Prairie Mutual League | Liaison only |
+| DZ-SET-013 — Estuary Point | Pacific Watershed Assembly | Infrastructure office |
+| DZ-SET-015 — Aurora Landing | Northern Relay Council | Relay office; no capital |
+| DZ-SET-019 — Canal Haven | Isthmus Transit League | Transit office |
+| DZ-SET-025 — Rio Claro Depot | River Basin Exchange | Commercial secretariat |
+| DZ-SET-030 — Pampa Gate | Southern Granary Union | Distribution secretariat |
+| DZ-SET-036 — Polder Exchange | Atlantic Civic League | Municipal secretariat |
+| DZ-SET-037 — Fjord Relay | Northern Utilities Accord | Utility coordination |
+| DZ-SET-040 — Iron Weir | Central Works Federation | Industrial secretariat |
+| DZ-SET-045 — Dnieper Haven | Danube Passage Council | Liaison only |
+| DZ-SET-049 — Delta Granary | Oasis Passage Accord | Water coordination |
+| DZ-SET-052 — Mangrove Quay | West River Exchange | Market secretariat |
+| DZ-SET-054 — Lake Reed | Great Lakes Mutual Council | Liaison only |
+| DZ-SET-055 — Cape Breakwater | Cape Port Authority | Port office; local council retained |
+| DZ-SET-060 — Steppe Relay | Steppe Transit Compact | Transit coordination |
+| DZ-SET-063 — Indus Weir | Monsoon Basin Councils | Distributed offices |
+| DZ-SET-064 — Deccan Granary | Monsoon Basin Councils | Distributed offices |
+| DZ-SET-073 — Strait Anchorage | Eastern Harbor Exchange | Commercial secretariat |
+
+Political relationships remain as established by the individual histories. Explicit membership, participation, trade, oversight and local government are not interchangeable. Unknown status remains unestablished. Cape Breakwater retains its local municipal council and Cape Port Authority affiliation; its Great Lakes Mutual Council connection is commercial. Heritage retains established county-scale territorial limits. Consult 08A and the approved G03–G06 registers for authority founding, leadership, succession and jurisdiction; do not backdate the 2051 officeholders or office arrangements.
+
 ## Continuity notes
 
 Cape Breakwater's governing affiliation is reconciled to the Cape Port Authority (H03). Exact regional boundaries remain subject to reconciliation. Canonical era boundaries are established by H04. Settlement formation, regional recognition and political affiliation are distinct events; an undated affiliation does not imply that the authority existed on the settlement's founding date. No new supplier prices or faction leadership are established by this record.
