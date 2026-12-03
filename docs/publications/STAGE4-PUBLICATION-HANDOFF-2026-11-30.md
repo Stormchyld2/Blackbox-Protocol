@@ -11,7 +11,7 @@ Player Handbook is the owner-approved reader-facing name for the shared Core pub
 - Skill 40 expected 53.42/68.14/83.08/95.08 at 10/25/50/100 eligible marks. Retain mechanics pending human trial.
 - Automated tests do not certify all rule interactions, actual GM workload, independent playability or release. Historical exploratory alternatives and legacy simulator assumptions are not canon. Some progression report CDR example and R02 calculations require reconciliation before reuse; use DESIGN-NOTES, not simulation prose, for manuscript numbers.
 
-## Player Handbook author checklist (current outline chapter numbers; editorial placement may change)
+## Player Handbook author checklist (historical 13-chapter numbering; use current 23-chapter outline)
 | Chapter | Required integration and acceptance | Authority / audit |
 |---|---|---|
 | 1 Game and table | Classless premise, three eras, configurable modes, GM authority, session-zero summary | F01/F28, GM-16; CA-16/19 |
@@ -43,8 +43,8 @@ All entries are editorial acceptance tasks, not completed manuscript checks.
 | 10 Preparation toolkit | Existing random tables, props, NPC and campaign forms, example of play; no new tracking pool (GM-11/13/15/17) | 05/08/18/19 |
 Each chapter uses existing rules and aids; no duplicated authoritative tables unless clearly labeled sourced reference. F29 governs final ownership.
 
-## Twelve-book ownership routing
-Player Handbook (shared rules); GM Handbook (adjudication and GM tools); Quick Start Rules (condensed teaching); Zero Day (starter scenario, separate authorization); Signal Lost and Dead Zone (era-specific content); Transition Handbook (continuity); Equipment Compendium (item catalogue); Survival Handbook (specialized resource, crafting and settlement content); Investigation Handbook (specialized cases); Anomaly Compendium (optional anomalies); Homebrew Creators Guide (compatible extension). Existing publication files remain intact. No thirteenth book.
+## Original twelve-book ownership routing (historical; superseded by F29's approved thirteenth supplement)
+Player Handbook (shared rules); GM Handbook (adjudication and GM tools); Quick Start Rules (condensed teaching); Zero Day (starter scenario, separate authorization); Signal Lost and Dead Zone (era-specific content); Transition Handbook (continuity); Equipment Compendium (item catalogue); Survival Handbook (specialized resource, crafting and settlement content); Investigation Handbook (specialized cases); Anomaly Compendium (optional anomalies); Homebrew Creators Guide (compatible extension). Existing publication files remain intact. F29's later approved free thirteenth supplement is additional to these twelve.
 
 ## Exit gates
 1. Verify every CA-01–21 row against actual reader-facing handoff and source status, including proposed legal/environmental content; avoid presenting proposals as approved.
@@ -52,3 +52,6 @@ Player Handbook (shared rules); GM Handbook (adjudication and GM tools); Quick S
 3. Reconcile current GM aids and chart labels with latest rules; keep printable outputs versioned and physical tests pending.
 4. Record unresolved editorial items and owner decisions; Stage 5 independent GM/player trial, actual print, scenario acceptance and final release approval remain open.
 No manuscript edited; no new mechanic introduced. No claim of Stage 4 completion.
+
+## Consolidation update — 2026-12-03
+The authoritative manuscript source is main's expanded 23-chapter outline and CORE-RULEBOOK final authoring handoff. PR #29's historical acceptance evidence and runtime tools are preserved on main; later dated decisions govern. Python gameplay simulator #64 and printable sheet validation #4 passed; the later sheet generator correction requires fresh runtime verification. Earlier stage status is historical, not a new design mandate. Human trials, print and release remain separate gates.
