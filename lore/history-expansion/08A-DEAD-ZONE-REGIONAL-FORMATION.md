@@ -256,9 +256,30 @@ Industrial and maritime assets supported recovery despite supply-chain vulnerabi
 
 Shipping and aviation deterioration isolated Pacific communities. Local agriculture, fishing, rainwater and maritime transport supported recovery; larger ports maintained repair facilities. Mutual assistance and trade agreements formed the Accord without centralized territorial control. Australia and New Zealand retain multiple administrations; islands vary in autonomy. Antarctica is geographically assigned but not Accord territory; research station survival remains unestablished.
 
+## Approved overseas and disputed geographic assignments (G02)
+
+These assignments supplement the former-territory descriptions above and take precedence over administering-country geography for the listed areas. They do not establish sovereignty or faction control. See `notes/H05-G02-OVERSEAS-TERRITORY-PROPOSAL.md` for the approved decision.
+
+| Region | Geographic assignments |
+|---|---|
+| DZ-R01 | Bermuda; Saint Pierre and Miquelon |
+| DZ-R06 | Puerto Rico; US Virgin Islands; British Virgin Islands; Anguilla; Cayman Islands; Montserrat; Turks and Caicos; Aruba; Curaçao; Bonaire; Saba; Sint Eustatius; Sint Maarten; Saint Martin; Saint Barthélemy; Guadeloupe; Martinique; Navassa Island |
+| DZ-R07 | French Guiana |
+| DZ-R09 | Falkland Islands; South Georgia and South Sandwich Islands; Saint Helena; Ascension; Tristan da Cunha |
+| DZ-R10 | Gibraltar; Jersey; Guernsey; Isle of Man; Azores; Madeira |
+| DZ-R11 | Greenland; Faroe Islands; Svalbard; Jan Mayen |
+| DZ-R14 | Canary Islands; Ceuta; Melilla |
+| DZ-R16 | Réunion; Mayotte; Scattered Islands |
+| DZ-R17 | Akrotiri and Dhekelia |
+| DZ-R19 | Chagos Archipelago |
+| DZ-R20 | Hong Kong; Macao; Christmas Island; Cocos (Keeling) Islands |
+| DZ-R21 | Guam; Northern Mariana Islands; American Samoa; New Caledonia; French Polynesia; Wallis and Futuna; Tokelau; Pitcairn Islands; Cook Islands; Niue; Clipperton Island; US Pacific minor outlying islands (Baker, Howland, Jarvis, Johnston, Kingman Reef, Midway, Palmyra, Wake); subantarctic islands; Antarctica |
+
+Disputed labels: R14 Western Sahara; R07 Essequibo; R13 Crimea and Kosovo; R17 Palestine and Cyprus including its northern portion; R19 Kashmir; R20 Taiwan, disputed South China Sea islands and Kuril Islands; R21 Antarctic territorial claims. These labels refer to geography only and must not duplicate geographic polygons. Exact smaller-island, maritime and polygon boundaries remain open.
+
 ## Continuity and further development
 
-Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); overseas dependencies and detailed map polygons remain pending; exact faction founding dates, capitals, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
+Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; exact faction founding dates, capitals, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
 
 ## Regional reorganization chronology
 
