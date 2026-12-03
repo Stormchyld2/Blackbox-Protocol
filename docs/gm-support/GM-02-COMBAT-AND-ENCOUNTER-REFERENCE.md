@@ -47,7 +47,7 @@
 | High | +2 | Exceptional | +2 |
 | Extreme | +3 | Critical | +3 |
 
-**HP loss = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (provisional):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury and stability.
+**HP loss = max(0, D20 base + profile + degree − armor).** Armor **0–3** applies once. **Stacked armor (approved 2026-11-30; playtest required):** several worn armor pieces add together, capped at **3**; subtract the total once per hit. Environmental harm normally has no success-degree bonus. No additional dice, no armor roll and no minimum penetrating harm. F13 determines injury from penetrating harm before the current-HP clamp, not merely the actual HP decrement.
 
 **Example:** D20 **12** gives base harm **3**; Moderate +1, Strong +1, armor 2 ⇒ **3 HP lost**. The previous D6 example is superseded. Profiles are abstract, not real-world weapon specifications.
 
@@ -113,3 +113,42 @@ These are descriptions, not ratings, encounter budgets or modifiers. Reassess wh
 **Judgment-call register (Block 3):** (P) qualitative danger labels and preparation questions only. Existing mechanics and NPC profiles unchanged; Core sample NPC decision L11 remains with Jason.
 
 **Acceptance:** `tests/block3-reference.test.mjs` checks the example. Not playtested; F36 must test whether the advice communicates danger without forcing combat.
+
+## Minor NPC and NPC Group quick reference (F12C)
+A designated Minor NPC leaves the fight on the first point of penetrating harm; this need not mean death. An NPC Group consists of 2–8 identical Minor NPCs, one initiative slot and one opposed attack check per distinct target per round. Successful strict wins produce 1/2/3/4 hits for Standard/Strong/Exceptional/Critical, capped by remaining group members and those able to reach the target (default four in open space). Each hit uses its own D20 harm; only the first receives the degree bonus. Armor applies per hit. Each penetrating hit against the group removes one Minor NPC; named leaders retain full records. Track current group size on the existing encounter record. No new mechanics.
+
+## Optional force-clash desk reference (F12C)
+For fictional group conflicts beyond personal-scale scenes. Keep player characters at personal scale. A clash round spans roughly one to fifteen minutes as established by the GM.
+
+| Rating | Approximate people |
+|---:|---:|
+| 1 | 4–8 |
+| 2 | 9–20 |
+| 3 | 21–50 |
+| 4 | 51–120 |
+| 5 | 121+ |
+
+| Existing F12C modifier | Value |
+|---|---|
+| Rating difference | +10 per step for larger force; rating adjustment capped at ±30 |
+| Ground | ±10 or ±20 |
+| Supply and morale | +10 fresh/well supplied; −10 short/exhausted |
+| Surprise | +10 first round only |
+| Player scene contribution | Up to ±10 total on next check |
+
+Each leader makes an opposed Leadership D100 check (Resource Management for a logistics-driven clash). Use R03 distinct modifiers and normal category-then-margin comparison; ties and both-fail leave the situation unchanged. Do not double-count circumstances.
+
+| Winning degree | Losing force outcome |
+|---|---|
+| Standard | −1 rating if winner's margin exceeds loser's by at least 20; otherwise position shifts |
+| Strong | −1 rating |
+| Exceptional | −1 rating and withdraw or surrender |
+| Critical | −2 ratings |
+
+Rating cannot fall below zero. Zero means routed or destroyed in the fiction, not automatic death of every participant; regrouping follows F24 where appropriate. Resolve PC harm only through their personal scenes. Strategic expansion is reserved for the later supplement.
+
+**Worked example — fictional settlement dispute:** Two equal rating-2 forces have Leadership targets of 60 and 50, with no situational modifiers. The first leader rolls 25 (strong success); the second rolls 40 (standard success). Strong beats standard, so the second force falls from rating 2 to rating 1. The GM narrates reduced effective cohesion and people leaving the confrontation, not a fixed casualty count. The PCs continue their own scene; a successful contribution can affect the next clash check within the existing F12C limit. The GM reassesses whether the conflict continues.
+
+**Table record:** Round ___ | Force A rating ___ | Force B rating ___ | Effective targets ___ / ___ | Rolls ___ / ___ | Outcome ___ | PC scene consequence ___ | Continue? ___
+
+**Verification:** Source-derived reference only; no new numerical mechanics. Playtest rating loss, withdrawal and meaningful PC participation. F12C is the rule owner.
