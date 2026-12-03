@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "default": "deny",
+  "audiences": [
+    "public",
+    "player",
+    "gm"
+  ],
+  "policy": {
+    "approvedContentOnly": true,
+    "explicitFieldsOnly": true,
+    "rawSourceExport": false,
+    "knowledgeDateRequired": true,
+    "unknownFields": "deny",
+    "campaignState": "never export to public; player receives only explicitly revealed session-scoped facts",
+    "exceptionalAcquisition": "GM only unless individually authorized and revealed",
+    "referencePrices": "nonbinding; no implied availability",
+    "proprietors": "approved public trading name and role only; private biography or affiliation excluded"
+  },
+  "records": [
+    {
+      "source": "supplier-branches.json",
+      "fields": [
+        "branchId",
+        "chainId",
+        "settlementId",
+        "regionId",
+        "approvedDisplayName"
+      ]
+    },
+    {
+      "source": "supplier-master-inventories.json",
+      "fields": [
+        "itemId",
+        "branchId"
+      ],
+      "requires": [
+        "approvedCommerceChannel",
+        "approvedItem"
+      ]
+    },
+    {
+      "source": "equipment-catalogue.proposed.json",
+      "fields": [
+        "itemId",
+        "name",
+        "saleUnit",
+        "approvedDescription",
+        "approvedLotDefinition"
+      ],
+      "requires": [
+        "contentApproval"
+      ]
+    },
+    {
+      "source": "settlement-payments.proposed.json",
+      "fields": [
+        "settlementId",
+        "currencyId",
+        "currencyName",
+        "currencyType",
+        "approvedPaymentMethods"
+      ],
+      "requires": [
+        "contentApproval"
+      ]
+    },
+    {
+      "source": "settlement-pricing.proposed.json",
+      "fields": [
+        "branchId",
+        "itemId",
+        "referenceQuote",
+        "quoteUnit",
+        "currencyId",
+        "quoteStatus"
+      ],
+      "requires": [
+        "contentApproval",
+        "approvedCommerceChannel"
+      ]
+    },
+    {
+      "source": "supplier-operations.proposed.json",
+      "fields": [
+        "branchId",
+        "specialty",
+        "approvedPublicAccessConditions"
+      ],
+      "requires": [
+        "contentApproval"
+      ]
+    },
+    {
+      "source": "commerce-channels.proposed.json",
+      "fields": [
+        "itemId",
+        "approvedCommerceChannel"
+      ],
+      "requires": [
+        "contentApproval"
+      ],
+      "excludedValues": [
+        "exceptional_acquisition"
+      ]
+    },
+    {
+      "source": "proprietor-identities.proposed.json",
+      "fields": [
+        "proprietorId",
+        "branchId",
+        "name",
+        "role"
+      ],
+      "requires": [
+        "contentApproval"
+      ]
+    }
+  ],
+  "neverPublic": [
+    "actualStock",
+    "stock",
+    "quantityOnHand",
+    "gmNotes",
+    "politicalAffiliation",
+    "biography",
+    "transactions",
+    "privateIdentity",
+    "basePoints",
+    "localScale",
+    "factors",
+    "sources",
+    "sourceBlob",
+    "negotiatedBarterHolds",
+    "privateAccessConditions",
+    "unrevealedEvidence"
+  ],
+  "release": {
+    "approvedProjectionExists": false,
+    "websiteIntegrationVerified": false,
+    "applicationIntegrationVerified": false
+  }
+}
