@@ -139,3 +139,6 @@ Keep publicly discoverable corporate history separate from GM-only Halden and Bl
 **Editorial boundary:** The founder and executive biographies adopted in 05E govern the named businesses. Earlier overview language that treated Veydran or Vantrell leadership as undecided has now been reconciled in 05 and 05A. The adopted working biographies in 05E remain authoritative for those details.
 
 **Next development:** 05G — Corporate Locations and Facilities. The next dossier should distinguish established headquarters from proposed regional sites, and should explain what people do at each location before assigning it any story significance.
+
+
+**CircuitPoint commercial scope:** See `05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`, approved commercial scope. Institutional procurement and supply relationships do not confer shared corporate ownership or control.
