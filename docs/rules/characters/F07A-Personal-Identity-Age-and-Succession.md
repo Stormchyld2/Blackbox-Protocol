@@ -94,7 +94,7 @@ The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a
 
 | Question | Answer |
 |---|---|
-| Does age change my numbers? | Not by default (optional aging review at 50+ every ten years: shift up to 5 points between physical and mental). **Standard (approved 2026-12-01), section 2.4:** a one-time trade of up to 5 points at creation by starting age band |
+| Does age change my numbers? | **Standard (approved 2026-12-01), section 2.4:** a player may choose a one-time trade of up to 5 points at creation by starting age band. Long-campaign aging review in section 2.3 remains proposed. |
 | Do I get free skills if I make a new character? | No; up to 14 days of training before the first session |
 | Do I keep my old character's friends? | Only if the fiction connects them, at half standing |
 | Can I retire a character? | Yes, any time |
@@ -103,7 +103,7 @@ The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a
 ## 5. Judgment-call register
 
 1. Prompts have no mechanical effect; the optional link to Resolve is only via F28A.
-2. **Age has no mechanical effect by default.** **Approved 2026-12-01:** age has a small mechanical effect through the 2.4 starting-age trade.
+2. **Approved 2026-12-01:** age has a small mechanical effect through the 2.4 starting-age trade; the earlier no-effect statement is superseded in this respect.
 3. Optional long-campaign aging review: every 10 years at 50+, move up to 5 attribute points, total stays 350.
 3A. Starting age bands (2.4): one trade of up to 5 attribute points at creation, 350 unchanged, 15 to 80 unchanged; 50+ may take one personal skill to 25. **Standard, approved by Jason 2026-12-01**; numbers still need playtest.
 4. The three death variants (Standard, Gentle, No death), with Standard the default under F13. **Gentle and No death approved by Jason 2026-12-01 as optional rules** a table chooses at Session Zero; the wording and the Standard default are unchanged.
