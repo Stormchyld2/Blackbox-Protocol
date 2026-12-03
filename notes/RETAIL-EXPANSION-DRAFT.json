@@ -11915,6 +11915,1854 @@
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
       "description": "Monitor stand — Dual; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Dumbbell — 20 lb",
+      "price_cents": 3999,
+      "weight_oz": 320,
+      "package": "one unit",
+      "id": "EXP-0852",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dumbbell — 20 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Dumbbell — 35 lb",
+      "price_cents": 4799,
+      "weight_oz": 384,
+      "package": "one unit",
+      "id": "EXP-0853",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dumbbell — 35 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Kettlebell — 20 lb",
+      "price_cents": 3999,
+      "weight_oz": 320,
+      "package": "one unit",
+      "id": "EXP-0854",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Kettlebell — 20 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Kettlebell — 35 lb",
+      "price_cents": 4799,
+      "weight_oz": 384,
+      "package": "one unit",
+      "id": "EXP-0855",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Kettlebell — 35 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Resistance band set — Light",
+      "price_cents": 2499,
+      "weight_oz": 24,
+      "package": "one retail set",
+      "id": "EXP-0856",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Resistance band set — Light; one retail set."
+    },
+    {
+      "department": "Training",
+      "name": "Resistance band set — Heavy",
+      "price_cents": 2999,
+      "weight_oz": 29,
+      "package": "one retail set",
+      "id": "EXP-0857",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Resistance band set — Heavy; one retail set."
+    },
+    {
+      "department": "Training",
+      "name": "Weighted vest — 20 lb",
+      "price_cents": 6999,
+      "weight_oz": 320,
+      "package": "one unit",
+      "id": "EXP-0858",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Weighted vest — 20 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Weighted vest — 40 lb",
+      "price_cents": 8399,
+      "weight_oz": 384,
+      "package": "one unit",
+      "id": "EXP-0859",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Weighted vest — 40 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Pull-up bar — Doorway",
+      "price_cents": 3999,
+      "weight_oz": 96,
+      "package": "one unit",
+      "id": "EXP-0860",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pull-up bar — Doorway; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Pull-up bar — Wall-mounted",
+      "price_cents": 4799,
+      "weight_oz": 115,
+      "package": "one unit",
+      "id": "EXP-0861",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pull-up bar — Wall-mounted; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Jump rope — Speed",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0862",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jump rope — Speed; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Jump rope — Weighted",
+      "price_cents": 1599,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0863",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Jump rope — Weighted; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Exercise mat — Standard",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0864",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exercise mat — Standard; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Exercise mat — Thick",
+      "price_cents": 2999,
+      "weight_oz": 58,
+      "package": "one unit",
+      "id": "EXP-0865",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exercise mat — Thick; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Training sandbag — 40 lb capacity",
+      "price_cents": 3999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0866",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training sandbag — 40 lb capacity; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Training sandbag — 80 lb capacity",
+      "price_cents": 4799,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-0867",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training sandbag — 80 lb capacity; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Medicine ball — 10 lb",
+      "price_cents": 2999,
+      "weight_oz": 160,
+      "package": "one unit",
+      "id": "EXP-0868",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medicine ball — 10 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Medicine ball — 15 lb",
+      "price_cents": 3599,
+      "weight_oz": 192,
+      "package": "one unit",
+      "id": "EXP-0869",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Medicine ball — 15 lb; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Exercise bench — Flat",
+      "price_cents": 12999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-0870",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exercise bench — Flat; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Exercise bench — Adjustable",
+      "price_cents": 15599,
+      "weight_oz": 576,
+      "package": "one unit",
+      "id": "EXP-0871",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Exercise bench — Adjustable; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Barbell — Standard",
+      "price_cents": 9999,
+      "weight_oz": 560,
+      "package": "one unit",
+      "id": "EXP-0872",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Barbell — Standard; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Barbell — Olympic",
+      "price_cents": 11999,
+      "weight_oz": 672,
+      "package": "one unit",
+      "id": "EXP-0873",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Barbell — Olympic; one unit."
+    },
+    {
+      "department": "Training",
+      "name": "Weight plate pair — 10 lb each",
+      "price_cents": 4999,
+      "weight_oz": 320,
+      "package": "one retail set",
+      "id": "EXP-0874",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Weight plate pair — 10 lb each; one retail set."
+    },
+    {
+      "department": "Training",
+      "name": "Weight plate pair — 25 lb each",
+      "price_cents": 5999,
+      "weight_oz": 384,
+      "package": "one retail set",
+      "id": "EXP-0875",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Weight plate pair — 25 lb each; one retail set."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running shoes — Road",
+      "price_cents": 6999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0876",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running shoes — Road; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running shoes — Trail",
+      "price_cents": 8399,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-0877",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running shoes — Trail; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Hydration vest — 1 L",
+      "price_cents": 4999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0878",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hydration vest — 1 L; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Hydration vest — 2 L",
+      "price_cents": 5999,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-0879",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hydration vest — 2 L; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running belt — Single pocket",
+      "price_cents": 1999,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-0880",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running belt — Single pocket; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running belt — Multi-pocket",
+      "price_cents": 2399,
+      "weight_oz": 7,
+      "package": "one unit",
+      "id": "EXP-0881",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running belt — Multi-pocket; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Sports watch — Timer",
+      "price_cents": 5999,
+      "weight_oz": 3,
+      "package": "one unit",
+      "id": "EXP-0882",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports watch — Timer; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Sports watch — GPS",
+      "price_cents": 7199,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0883",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports watch — GPS; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running socks — Ankle",
+      "price_cents": 1299,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0884",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running socks — Ankle; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running socks — Crew",
+      "price_cents": 1599,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-0885",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running socks — Crew; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Reflective vest — Mesh",
+      "price_cents": 1499,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-0886",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reflective vest — Mesh; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Reflective vest — Weather resistant",
+      "price_cents": 1799,
+      "weight_oz": 7,
+      "package": "one unit",
+      "id": "EXP-0887",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Reflective vest — Weather resistant; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running cap — Mesh",
+      "price_cents": 1499,
+      "weight_oz": 3,
+      "package": "one unit",
+      "id": "EXP-0888",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running cap — Mesh; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running cap — Water resistant",
+      "price_cents": 1799,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0889",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running cap — Water resistant; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Hydration bottle — 500 mL",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0890",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hydration bottle — 500 mL; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Hydration bottle — 1 L",
+      "price_cents": 1599,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0891",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hydration bottle — 1 L; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Training shorts — Lightweight",
+      "price_cents": 2499,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0892",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training shorts — Lightweight; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Training shorts — Compression",
+      "price_cents": 2999,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0893",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training shorts — Compression; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running jacket — Wind resistant",
+      "price_cents": 4999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0894",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running jacket — Wind resistant; one unit."
+    },
+    {
+      "department": "Endurance",
+      "name": "Running jacket — Rain resistant",
+      "price_cents": 5999,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-0895",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Running jacket — Rain resistant; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Boxing gloves — 12 oz pair",
+      "price_cents": 3999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0896",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Boxing gloves — 12 oz pair; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Boxing gloves — 16 oz pair",
+      "price_cents": 4799,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-0897",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Boxing gloves — 16 oz pair; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Training headguard — Open face",
+      "price_cents": 3999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0898",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training headguard — Open face; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Training headguard — Full cheek",
+      "price_cents": 4799,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-0899",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training headguard — Full cheek; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Mouthguard — Single layer",
+      "price_cents": 999,
+      "weight_oz": 2,
+      "package": "one unit",
+      "id": "EXP-0900",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mouthguard — Single layer; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Mouthguard — Dual layer",
+      "price_cents": 1199,
+      "weight_oz": 2,
+      "package": "one unit",
+      "id": "EXP-0901",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mouthguard — Dual layer; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Shin guards — Slip-on",
+      "price_cents": 2999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0902",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shin guards — Slip-on; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Shin guards — Strap",
+      "price_cents": 3599,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-0903",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shin guards — Strap; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Knee pads — Soft shell",
+      "price_cents": 2499,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-0904",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Knee pads — Soft shell; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Knee pads — Hard shell",
+      "price_cents": 2999,
+      "weight_oz": 14,
+      "package": "one unit",
+      "id": "EXP-0905",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Knee pads — Hard shell; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Elbow pads — Soft shell",
+      "price_cents": 1999,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0906",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Elbow pads — Soft shell; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Elbow pads — Hard shell",
+      "price_cents": 2399,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-0907",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Elbow pads — Hard shell; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Sports helmet — Cycling",
+      "price_cents": 4999,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0908",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports helmet — Cycling; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Sports helmet — Skating",
+      "price_cents": 5999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0909",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports helmet — Skating; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Athletic support brace — Ankle",
+      "price_cents": 1999,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-0910",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Athletic support brace — Ankle; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Athletic support brace — Wrist",
+      "price_cents": 2399,
+      "weight_oz": 7,
+      "package": "one unit",
+      "id": "EXP-0911",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Athletic support brace — Wrist; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Training gloves — Fingerless",
+      "price_cents": 1999,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0912",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training gloves — Fingerless; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Training gloves — Full finger",
+      "price_cents": 2399,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0913",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training gloves — Full finger; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Sports eyewear — Clear",
+      "price_cents": 2499,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0914",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports eyewear — Clear; one unit."
+    },
+    {
+      "department": "Protection",
+      "name": "Sports eyewear — Tinted",
+      "price_cents": 2999,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-0915",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports eyewear — Tinted; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle — Hybrid",
+      "price_cents": 39999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-0916",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle — Hybrid; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle — Mountain",
+      "price_cents": 47999,
+      "weight_oz": 576,
+      "package": "one unit",
+      "id": "EXP-0917",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle — Mountain; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle pump — Hand",
+      "price_cents": 2499,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0918",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle pump — Hand; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle pump — Floor",
+      "price_cents": 2999,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-0919",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle pump — Floor; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle repair kit — Road",
+      "price_cents": 1999,
+      "weight_oz": 12,
+      "package": "one retail set",
+      "id": "EXP-0920",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle repair kit — Road; one retail set."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle repair kit — Trail",
+      "price_cents": 2399,
+      "weight_oz": 14,
+      "package": "one retail set",
+      "id": "EXP-0921",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle repair kit — Trail; one retail set."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle lock — Cable",
+      "price_cents": 2999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0922",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle lock — Cable; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle lock — U-lock",
+      "price_cents": 3599,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-0923",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle lock — U-lock; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle light set — Battery",
+      "price_cents": 2499,
+      "weight_oz": 8,
+      "package": "one retail set",
+      "id": "EXP-0924",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle light set — Battery; one retail set."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle light set — Rechargeable",
+      "price_cents": 2999,
+      "weight_oz": 10,
+      "package": "one retail set",
+      "id": "EXP-0925",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle light set — Rechargeable; one retail set."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle inner tube — 26 inch",
+      "price_cents": 999,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0926",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle inner tube — 26 inch; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle inner tube — 700C",
+      "price_cents": 1199,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0927",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle inner tube — 700C; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle tire — Road",
+      "price_cents": 2999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0928",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle tire — Road; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle tire — Trail",
+      "price_cents": 3599,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-0929",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle tire — Trail; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle cargo rack — Front",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0930",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle cargo rack — Front; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle cargo rack — Rear",
+      "price_cents": 4799,
+      "weight_oz": 58,
+      "package": "one unit",
+      "id": "EXP-0931",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle cargo rack — Rear; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle pannier — Single",
+      "price_cents": 4999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0932",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle pannier — Single; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Bicycle pannier — Pair",
+      "price_cents": 5999,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-0933",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bicycle pannier — Pair; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Cycling multitool — Compact",
+      "price_cents": 1999,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0934",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cycling multitool — Compact; one unit."
+    },
+    {
+      "department": "Cycling",
+      "name": "Cycling multitool — Extended",
+      "price_cents": 2399,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0935",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cycling multitool — Extended; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Trekking pole pair — Aluminum",
+      "price_cents": 3999,
+      "weight_oz": 24,
+      "package": "one retail set",
+      "id": "EXP-0936",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trekking pole pair — Aluminum; one retail set."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Trekking pole pair — Carbon fiber",
+      "price_cents": 4799,
+      "weight_oz": 29,
+      "package": "one retail set",
+      "id": "EXP-0937",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trekking pole pair — Carbon fiber; one retail set."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Daypack — 15 L",
+      "price_cents": 3999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0938",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Daypack — 15 L; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Daypack — 25 L",
+      "price_cents": 4799,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-0939",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Daypack — 25 L; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Dry bag — 10 L",
+      "price_cents": 1999,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0940",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dry bag — 10 L; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Dry bag — 20 L",
+      "price_cents": 2399,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0941",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dry bag — 20 L; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Swim goggles — Clear",
+      "price_cents": 1499,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0942",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Swim goggles — Clear; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Swim goggles — Tinted",
+      "price_cents": 1799,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-0943",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Swim goggles — Tinted; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Swim fins — Short",
+      "price_cents": 2999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0944",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Swim fins — Short; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Swim fins — Long",
+      "price_cents": 3599,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-0945",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Swim fins — Long; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Personal flotation vest — Adult small",
+      "price_cents": 4999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0946",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Personal flotation vest — Adult small; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Personal flotation vest — Adult large",
+      "price_cents": 5999,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-0947",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Personal flotation vest — Adult large; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Paddle — Kayak",
+      "price_cents": 3999,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0948",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Paddle — Kayak; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Paddle — Canoe",
+      "price_cents": 4799,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0949",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Paddle — Canoe; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Recreational kayak — Sit-on-top",
+      "price_cents": 39999,
+      "weight_oz": 640,
+      "package": "one unit",
+      "id": "EXP-0950",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Recreational kayak — Sit-on-top; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Recreational kayak — Sit-in",
+      "price_cents": 47999,
+      "weight_oz": 768,
+      "package": "one unit",
+      "id": "EXP-0951",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Recreational kayak — Sit-in; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Sports duffel — 30 L",
+      "price_cents": 2999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0952",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports duffel — 30 L; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Sports duffel — 60 L",
+      "price_cents": 3599,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-0953",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports duffel — 60 L; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Waterproof phone pouch — Standard",
+      "price_cents": 999,
+      "weight_oz": 3,
+      "package": "one unit",
+      "id": "EXP-0954",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Waterproof phone pouch — Standard; one unit."
+    },
+    {
+      "department": "Outdoor recreation",
+      "name": "Waterproof phone pouch — Large",
+      "price_cents": 1199,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0955",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Waterproof phone pouch — Large; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Foam roller — Smooth",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0956",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Foam roller — Smooth; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Foam roller — Textured",
+      "price_cents": 2399,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-0957",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Foam roller — Textured; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Massage ball — Single",
+      "price_cents": 999,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-0958",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Massage ball — Single; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Massage ball — Double",
+      "price_cents": 1199,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-0959",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Massage ball — Double; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Stretch strap — Standard",
+      "price_cents": 1299,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0960",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stretch strap — Standard; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Stretch strap — Looped",
+      "price_cents": 1599,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-0961",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stretch strap — Looped; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Cold therapy wrap — Knee",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0962",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cold therapy wrap — Knee; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Cold therapy wrap — Shoulder",
+      "price_cents": 2399,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-0963",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cold therapy wrap — Shoulder; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Athletic tape — Rigid",
+      "price_cents": 899,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-0964",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Athletic tape — Rigid; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Athletic tape — Elastic",
+      "price_cents": 1099,
+      "weight_oz": 7,
+      "package": "one unit",
+      "id": "EXP-0965",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Athletic tape — Elastic; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Compression sleeve pair — Calf",
+      "price_cents": 1999,
+      "weight_oz": 8,
+      "package": "one retail set",
+      "id": "EXP-0966",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Compression sleeve pair — Calf; one retail set."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Compression sleeve pair — Arm",
+      "price_cents": 2399,
+      "weight_oz": 10,
+      "package": "one retail set",
+      "id": "EXP-0967",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Compression sleeve pair — Arm; one retail set."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Sports towel — Small",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0968",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports towel — Small; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Sports towel — Large",
+      "price_cents": 1599,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0969",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sports towel — Large; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Training cone set — 10 piece",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "one retail set",
+      "id": "EXP-0970",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training cone set — 10 piece; one retail set."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Training cone set — 20 piece",
+      "price_cents": 1799,
+      "weight_oz": 29,
+      "package": "one retail set",
+      "id": "EXP-0971",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Training cone set — 20 piece; one retail set."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Agility ladder — 10 ft",
+      "price_cents": 2499,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0972",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Agility ladder — 10 ft; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Agility ladder — 20 ft",
+      "price_cents": 2999,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-0973",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Agility ladder — 20 ft; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Stopwatch — Basic",
+      "price_cents": 1499,
+      "weight_oz": 3,
+      "package": "one unit",
+      "id": "EXP-0974",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stopwatch — Basic; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Stopwatch — Lap memory",
+      "price_cents": 1799,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-0975",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stopwatch — Lap memory; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Whistle — Pealess",
+      "price_cents": 699,
+      "weight_oz": 2,
+      "package": "one unit",
+      "id": "EXP-0976",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whistle — Pealess; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Whistle — Traditional",
+      "price_cents": 799,
+      "weight_oz": 2,
+      "package": "one unit",
+      "id": "EXP-0977",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Whistle — Traditional; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Equipment carry bag — Mesh",
+      "price_cents": 2999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0978",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Equipment carry bag — Mesh; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Equipment carry bag — Heavy canvas",
+      "price_cents": 3599,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-0979",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Equipment carry bag — Heavy canvas; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Balance board — Round",
+      "price_cents": 3999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0980",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Balance board — Round; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Balance board — Rocker",
+      "price_cents": 4799,
+      "weight_oz": 96,
+      "package": "one unit",
+      "id": "EXP-0981",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Balance board — Rocker; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Grip trainer — Adjustable",
+      "price_cents": 1499,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0982",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Grip trainer — Adjustable; one unit."
+    },
+    {
+      "department": "Recovery and field fitness",
+      "name": "Grip trainer — Fixed",
+      "price_cents": 1799,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0983",
+      "archetype": null,
+      "manufacturer": "Stride Athletics",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Grip trainer — Fixed; one unit."
     }
   ],
   "listings": [
@@ -15725,6 +17573,535 @@
     {
       "retailer_id": "haven-home",
       "product_id": "EXP-0851"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0852"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0853"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0854"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0855"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0856"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0857"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0858"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0859"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0860"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0861"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0862"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0863"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0864"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0865"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0866"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0867"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0868"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0869"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0870"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0871"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0872"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0873"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0874"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0875"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0876"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0877"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0878"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0879"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0880"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0881"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0882"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0883"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0884"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0885"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0886"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0887"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0888"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0889"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0890"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0891"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0892"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0893"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0894"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0895"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0896"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0897"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0898"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0899"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0900"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0901"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0902"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0903"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0904"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0905"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0906"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0907"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0908"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0909"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0910"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0911"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0912"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0913"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0914"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0915"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0916"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0917"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0918"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0919"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0920"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0921"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0922"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0923"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0924"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0925"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0926"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0927"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0928"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0929"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0930"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0931"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0932"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0933"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0934"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0935"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0936"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0937"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0938"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0939"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0940"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0941"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0942"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0943"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0944"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0945"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0946"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0947"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0948"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0949"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0950"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0951"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0952"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0953"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0954"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0955"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0956"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0957"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0958"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0959"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0960"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0961"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0962"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0963"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0964"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0965"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0966"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0967"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0968"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0969"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0970"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0971"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0972"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0973"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0974"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0975"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0976"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0977"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0978"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0979"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0980"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0981"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0982"
+    },
+    {
+      "retailer_id": "stride-athletics",
+      "product_id": "EXP-0983"
     }
-  ]
+  ],
+  "scope_review": "Prioritize gameplay utility over exhaustive household retail; review Haven Home furniture and decorative variants before canonical approval."
 }
