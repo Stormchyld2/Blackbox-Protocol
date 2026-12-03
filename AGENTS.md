@@ -9,3 +9,22 @@ Consult the foundation summary, notes/DESIGN-NOTES.md (combined design notes and
 Preserve continuity and approved canon, but also match the quality of the source prose: grounded human causality, credible institutional detail, historically plausible development, meaningful internal disagreement, and nuanced motives. Favor coherent narrative paragraphs over repetitive template language, generic corporate boilerplate, slogan-driven prose, or mechanical lists where storytelling is needed. Use headings and tables when they genuinely improve a reference document; do not let a checklist replace a developed explanation. Avoid recycled character names, accidental family connections, invented certainty, omniscient organizations, and treating ordinary commercial relationships as proof of conspiracy.
 
 For each substantial narrative addition, check the result against the source writing and revise passages that sound generic, repetitive, thin, or tonally inconsistent **before committing**. Follow any more specific project editorial instructions and preserve player-facing versus GM-only information boundaries. This is a standing rule; the user does not need to repeat it.
+
+## Standing guardrail — Simplicity and scope control
+
+**Creator-approved, 2026-12-02. Applies to all development, worldbuilding, writing, auditing, testing, and software implementation.** Accomplish the objective using the simplest reliable method. Do not create additional work merely to demonstrate thoroughness.
+
+1. Stay within the requested scope and acceptance criteria.
+2. Reuse existing systems, rules, documents, workflows, and infrastructure whenever sufficient.
+3. Correct actual problems; do not introduce frameworks, registers, classifications, or procedures for hypothetical problems.
+4. Verify what matters. Do not repeat successful audits without relevant changes, evidence of a problem, or an explicit verification requirement.
+5. Minimize documentation overhead. Record necessary decisions and results in existing authoritative sources rather than duplicating them.
+6. Maintain forward momentum. Do not split straightforward work into unnecessary blocks or approval stages.
+7. Recognize completion. Once acceptance criteria are satisfied and verified, close the task and move on.
+8. Preserve correctness, security, established canon, and functional reliability. Simplicity is not permission to skip necessary safeguards.
+9. Resolve routine implementation decisions independently within delegated authority. Preserve creator approval for actual canon or scope decisions.
+10. Before introducing additional complexity, establish why it is necessary to the requested objective.
+
+Before expanding a task, check whether the expansion is necessary, whether an existing solution suffices, whether it addresses an actual problem, whether a simpler reliable approach exists, and whether it delays completion unnecessarily. If the complexity cannot be justified, omit it.
+
+**Build what is needed. Fix what is broken. Verify what matters. Finish and move on.**
