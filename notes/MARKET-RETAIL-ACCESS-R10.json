@@ -3,10 +3,10 @@
   "status": "Authoring integration only; no live stock, checkout or new distribution approval",
   "counts": {
     "products": 2274,
-    "listings": 2374,
+    "listings": 2360,
     "retailers": 16,
     "unknown_availability": 1244,
-    "unknown_reference_stock": 1429,
+    "unknown_reference_stock": 1415,
     "brand_review": 0
   },
   "records": [
@@ -12297,19 +12297,6 @@
     },
     {
       "retailer_id": "vitalis-medical-supply",
-      "product_id": "SKU-0217",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0218",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
@@ -12429,19 +12416,6 @@
       "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0227",
       "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "vitalis-medical-supply",
-      "product_id": "SKU-0237",
-      "era_availability": "R/R/Ra",
       "reference_stock": null,
       "live_stock": null,
       "brand_review": false,
@@ -12830,19 +12804,6 @@
     },
     {
       "retailer_id": "freshfield-market",
-      "product_id": "SKU-0311",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "freshfield-market",
       "product_id": "SKU-0312",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
@@ -13116,19 +13077,6 @@
     },
     {
       "retailer_id": "stride-athletics",
-      "product_id": "SKU-0430",
-      "era_availability": "C/C/C",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "stride-athletics",
       "product_id": "SKU-0431",
       "era_availability": "C/C/C",
       "reference_stock": null,
@@ -13143,19 +13091,6 @@
     {
       "retailer_id": "stride-athletics",
       "product_id": "SKU-0432",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "stride-athletics",
-      "product_id": "SKU-0433",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
       "live_stock": null,
@@ -13376,19 +13311,6 @@
     },
     {
       "retailer_id": "officepoint",
-      "product_id": "SKU-0515",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "officepoint",
       "product_id": "SKU-0516",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
@@ -13494,19 +13416,6 @@
     {
       "retailer_id": "officepoint",
       "product_id": "SKU-0548",
-      "era_availability": "C/C/C",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "officepoint",
-      "product_id": "SKU-0549",
       "era_availability": "C/C/C",
       "reference_stock": null,
       "live_stock": null,
@@ -13714,19 +13623,6 @@
     },
     {
       "retailer_id": "gridline-energy",
-      "product_id": "SKU-0051",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "gridline-energy",
       "product_id": "SKU-0052",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
@@ -13753,19 +13649,6 @@
     },
     {
       "retailer_id": "gridline-energy",
-      "product_id": "SKU-0054",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "gridline-energy",
       "product_id": "SKU-0055",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
@@ -13780,19 +13663,6 @@
     {
       "retailer_id": "gridline-energy",
       "product_id": "SKU-0056",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "gridline-energy",
-      "product_id": "SKU-0057",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
       "live_stock": null,
@@ -13961,19 +13831,6 @@
     },
     {
       "retailer_id": "motorway-direct",
-      "product_id": "SKU-0436",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "motorway-direct",
       "product_id": "SKU-0437",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
@@ -14104,19 +13961,6 @@
     },
     {
       "retailer_id": "motorway-direct",
-      "product_id": "SKU-0447",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "motorway-direct",
       "product_id": "SKU-0448",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
@@ -14131,19 +13975,6 @@
     {
       "retailer_id": "motorway-direct",
       "product_id": "SKU-0449",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "motorway-direct",
-      "product_id": "SKU-0450",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
       "live_stock": null,
@@ -14222,19 +14053,6 @@
     {
       "retailer_id": "meridian-foodservice-supply",
       "product_id": "SKU-0293",
-      "era_availability": "C/R/Ra",
-      "reference_stock": null,
-      "live_stock": null,
-      "brand_review": false,
-      "listing_status": "reference_only",
-      "core_access": "confirm_local_stock_and_access",
-      "signal_lost_access": "confirm_surviving_service_and_access",
-      "dead_zone_access": "archive_only_not_supplier_inventory",
-      "public_checkout": false
-    },
-    {
-      "retailer_id": "meridian-foodservice-supply",
-      "product_id": "SKU-0294",
       "era_availability": "C/R/Ra",
       "reference_stock": null,
       "live_stock": null,
