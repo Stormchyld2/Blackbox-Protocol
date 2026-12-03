@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "proposed",
-  "scope": "Targeted semantic review of 19 documents; not full 31-document clearance",
+  "scope": "Targeted semantic review of 23 documents; no automatic public export",
   "default": "deny",
   "documents": [
     {
@@ -220,139 +220,43 @@
     },
     {
       "path": "lore/history-expansion/02A-NOTABLE-PEOPLE-IN-DEPTH.md",
-      "sourceBlob": "7d1cf91643de6ab775e989b1729db4da8dcd855c",
+      "sourceBlob": "5b2fa0de01b3375c094824a96328b649b606c6f9",
       "decisions": [
         {
           "lines": [
-            24,
-            43
-          ],
-          "classification": "public_candidate",
-          "rule": "Real figures remain in actual public roles."
-        },
-        {
-          "lines": [
-            48,
-            217
+            1,
+            315
           ],
           "classification": "mixed",
-          "rule": "Public career and public records only; remove private opinions, GM pointers and proposed dates, contacts or affiliations until approved. Ward reference to 1991 Initiative must not establish its existence publicly."
-        },
-        {
-          "lines": [
-            220,
-            286
-          ],
-          "classification": "mixed",
-          "rule": "Core roles only; unproved motives remain allegations; proposed biography fields withheld."
-        },
-        {
-          "lines": [
-            287,
-            316
-          ],
-          "classification": "editorial_guidance",
-          "rule": "Relationship and reconciliation material requires individual approval; no raw export."
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
         }
       ]
     },
     {
       "path": "lore/history-expansion/03-CONFLICTS-AND-INCIDENTS.md",
-      "sourceBlob": "4fb4ae987216b0e1ef760e803963da002831220b",
+      "sourceBlob": "2a23b67d3b1525174e6edb5dd73a365d54de335a",
       "decisions": [
         {
           "lines": [
-            4,
-            15
+            1,
+            33
           ],
           "classification": "mixed",
-          "rule": "Public dispute and proceedings only, not hidden decision chain or classified annexes."
-        },
-        {
-          "lines": [
-            16,
-            18
-          ],
-          "classification": "restricted_review_required",
-          "rule": "Fragmentation Audit existence, findings and remediation require explicit public disclosure provenance; authoritative history controls."
-        },
-        {
-          "lines": [
-            19,
-            24
-          ],
-          "classification": "public_candidate",
-          "rule": "Documented hearings and contested ranch accounts, preserve attribution."
-        },
-        {
-          "lines": [
-            25,
-            31
-          ],
-          "classification": "mixed",
-          "rule": "Later-era incidents require approval and event-specific knowledge dates."
-        },
-        {
-          "lines": [
-            32,
-            34
-          ],
-          "classification": "editorial_guidance",
-          "rule": "Design standard, not player fact."
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
         }
       ]
     },
     {
       "path": "lore/history-expansion/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md",
-      "sourceBlob": "f91d5737ab0e93ce944d2b3da6d9f4c7516ddbe8",
+      "sourceBlob": "05cf3d1bf381426980845b5bec5099e0c7ccede4",
       "decisions": [
         {
           "lines": [
-            42,
-            59
+            1,
+            401
           ],
           "classification": "mixed",
-          "rule": "Only documented declassified fragments, not full schism; proposed sources withheld."
-        },
-        {
-          "lines": [
-            62,
-            114
-          ],
-          "classification": "mixed",
-          "rule": "Public boundary debate and Port Meridian litigation; internal knowledge of Initiative and hidden decision chain withheld."
-        },
-        {
-          "lines": [
-            117,
-            229
-          ],
-          "classification": "mixed",
-          "rule": "Public Accord text, public campaigns and findings; annex contents and unproved allegations withheld; proposed details require approval."
-        },
-        {
-          "lines": [
-            230,
-            247
-          ],
-          "classification": "restricted_review_required",
-          "rule": "Conflict with master history: claim of public headline finding and explicit audit conclusion not cleared. Withhold pending approved declassification."
-        },
-        {
-          "lines": [
-            248,
-            367
-          ],
-          "classification": "mixed",
-          "rule": "Public controversies only as known at Core baseline; proposed details and evidence leads require approval or revelation."
-        },
-        {
-          "lines": [
-            368,
-            416
-          ],
-          "classification": "editorial_guidance",
-          "rule": "Chronology requires date and claim filtering; reconciliation notes not raw public content."
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
         }
       ]
     },
@@ -380,55 +284,15 @@
     },
     {
       "path": "lore/history-expansion/05A-CORPORATE-HISTORY-IN-DEPTH.md",
-      "sourceBlob": "31d3828591cfadaf88fdc50fb67001f4fe2c502c",
+      "sourceBlob": "fcf095f77bc7dc7ea461d097818ddd27149c55af",
       "decisions": [
         {
           "lines": [
-            32,
-            73
+            1,
+            318
           ],
           "classification": "mixed",
-          "rule": "Approved Halden founding and ordinary Cindrix commerce public candidates; remove classified-program pointers and proposed details."
-        },
-        {
-          "lines": [
-            74,
-            95
-          ],
-          "classification": "mixed",
-          "rule": "Public outsourcing and retail expansion only; Looking Glass, Architecture and Initiative relationship withheld."
-        },
-        {
-          "lines": [
-            96,
-            158
-          ],
-          "classification": "mixed",
-          "rule": "Approved commercial histories and public reviews only; proposed launch dates and wartime review details remain drafts."
-        },
-        {
-          "lines": [
-            159,
-            166
-          ],
-          "classification": "restricted_review_required",
-          "rule": "Public Harrowgate findings separated from classified Fragmentation Audit and corporate custody; no inferred declassification."
-        },
-        {
-          "lines": [
-            167,
-            265
-          ],
-          "classification": "mixed",
-          "rule": "Approved public operations and current corporate identity; do not expose confidential contracts or proposed details."
-        },
-        {
-          "lines": [
-            266,
-            319
-          ],
-          "classification": "editorial_guidance",
-          "rule": "Scenario suggestions and chronology require separate fact/date approval."
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
         }
       ]
     },
@@ -707,6 +571,62 @@
           ],
           "classification": "editorial_guidance",
           "rule": "Entire audit internal; working governance approval does not approve proposed biographies, sites or later outcomes."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/01-GLOBAL-EVENTS.md",
+      "sourceBlob": "273062198e003f7ac625d368a73ad8527ee33df8",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            53
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/01A-GLOBAL-EVENTS-IN-DEPTH.md",
+      "sourceBlob": "df12bcb3c15774359f857a4a2c2b4e21e9676317",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            389
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md",
+      "sourceBlob": "7375fb1350a1da2ca95efc87b792c7adcffb68f4",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            305
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md",
+      "sourceBlob": "08b2028a894252c52f85cdab1d10f795b946ff10",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            392
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
         }
       ]
     }
