@@ -60,3 +60,6 @@ F18B governs cross-retailer financing and supersedes any implication that checko
 
 ## Repossession history and subsequent financing
 Under F18B §7, a completed repossession within the active campaign and character requires discretionary GM review of later financed orders even if ordinary affordability passes. No cross-campaign or global player credit flags, no automated surcharge, no impact on cash purchases. Repossession is performed by GM Command through existing F17 asset custody, not through public storefront checkout.
+
+## Basic banking checkout
+Use F18 existing physical cash and bank balances for cash/debit purchases and eligible financed down payments. Validate correct balance and authorized access; record once in shared ledger. No extra wallet or duplicate monthly direct deposit. Banking is part of authenticated campaign companion, not public site.

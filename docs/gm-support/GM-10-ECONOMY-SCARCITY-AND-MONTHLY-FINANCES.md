@@ -63,3 +63,6 @@ Cindrix Financial is available across eligible retailers in Core. Working defaul
 
 ## Exceptional repossession (F18B §7)
 After three currently unpaid monthly installments, the GM may choose REPO on the individual agreement in the character's financial modal; two unpaid installments suspend new financing but do not permit repossession. Confirm actual recovery and use existing custody rules; record REPO history, settle the agreement and stop installments under the owner-approved simple closure default (2026-12-03), or explicitly agree any residual obligation. No automatic seizure or credit score. Future financing requires discretionary GM review; larger down payment, normal approval or refusal are options. History is campaign + character scoped, not player scoped. Fresh campaigns/characters do not inherit it.
+
+## Basic banking quick reference
+Deposit: subtract cash, add bank. Withdraw: subtract bank, add cash. Transfer: debit sender bank and credit recipient bank atomically within campaign. Debit purchases use bank where accepted. Direct deposit already included in monthly accounting. Verify access, authorization and funds; no savings account or extra interest. See F18.
