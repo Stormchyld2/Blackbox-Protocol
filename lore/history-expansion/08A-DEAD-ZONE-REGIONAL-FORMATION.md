@@ -12,6 +12,8 @@ The 21 regions are geographical divisions of the entire Dead Zone world, not nec
 
 **Principal authority:** Atlantic Municipal Compact.
 
+**Formal faction founding (G04):** Atlantic Municipal Compact: 2035.
+
 **Government:** Federation of municipal councils.
 
 Municipal governments assumed national and provincial service responsibilities during Signal Lost. Coastal agreements sharing food, medicine, transport and emergency personnel became the Compact. Members retained local leadership and coordinated commerce, infrastructure and mutual assistance. Influence follows rivers and coastal corridors; inland communities remain independent.
@@ -23,6 +25,8 @@ Municipal governments assumed national and provincial service responsibilities d
 **Former territories:** US: Ohio, Michigan, Indiana, Illinois, Wisconsin, Minnesota, Iowa, Missouri, Kentucky, Tennessee, Alabama, Mississippi, Louisiana, Arkansas, Texas, Oklahoma, Kansas, Nebraska, South Dakota and North Dakota. Canada: Alberta, Saskatchewan and Manitoba south of 55° N.
 
 **Principal authority:** Heritage Territory; Prairie Mutual League.
+
+**Formal faction founding (G04):** Heritage Territory: 2043–2045; Prairie Mutual League: 2042.
 
 **Government:** Competing territorial regime and cooperative federation.
 
@@ -36,6 +40,8 @@ Agricultural communities gained influence as national distribution failed. Farmi
 
 **Principal authority:** Pacific Watershed Assembly.
 
+**Formal faction founding (G04):** Pacific Watershed Assembly: 2037.
+
 **Government:** Municipal confederation.
 
 Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transport led municipal authorities and infrastructure personnel to establish watershed agreements. These became the Assembly, whose influence follows functioning water systems and coastal settlements. Interior communities negotiate access independently.
@@ -47,6 +53,8 @@ Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transpo
 **Former territories:** US: Alaska. Canada: Yukon, Northwest Territories, Nunavut, Ontario, Labrador and portions of Alberta, Saskatchewan and Manitoba at or north of 55° N.
 
 **Principal authority:** Northern Relay Council.
+
+**Formal faction founding (G04):** Northern Relay Council: 2042.
 
 **Government:** Loose mutual-aid network.
 
@@ -60,6 +68,8 @@ Isolation from fuel, transport and communications encouraged hunting, fishing, f
 
 **Principal authority:** Isthmus Transit League.
 
+**Formal faction founding (G04):** Isthmus Transit League: 2040.
+
 **Government:** Trade federation.
 
 Fragmented international transport increased the importance of roads, ports and canal approaches. Merchants, surviving transport companies and municipalities agreed on passage, cargo protection and maintenance, forming the League. Its influence is commercial; agricultural, mountain and former military authorities remain independent.
@@ -71,6 +81,8 @@ Fragmented international transport increased the importance of roads, ports and 
 **Former territories:** Cuba, Haiti, Dominican Republic, Jamaica, Bahamas, Antigua and Barbuda, Barbados, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago, and Caribbean dependencies.
 
 **Principal authority:** Island Harbor Accord.
+
+**Formal faction founding (G04):** Island Harbor Accord: 2044.
 
 **Government:** Port council alliance.
 
@@ -84,6 +96,8 @@ Import disruption encouraged fishing, agriculture, rainwater collection and loca
 
 **Principal authority:** River Basin Exchange.
 
+**Formal faction founding (G04):** River Basin Exchange: 2045.
+
 **Government:** Merchant and river council alliance.
 
 As roads deteriorated, river communities, farmers and merchants built waterway trading networks. The Exchange regulates participating markets, landing facilities and commercial passage. Its influence follows waterways; former governments, independent communities, criminal organizations and territorial factions compete inland.
@@ -95,6 +109,8 @@ As roads deteriorated, river communities, farmers and merchants built waterway t
 **Former territories:** Ecuador, Peru and Bolivia.
 
 **Principal authority:** Highland Water Compact.
+
+**Formal faction founding (G04):** Highland Water Compact: 2046.
 
 **Government:** Confederation of agricultural and irrigation councils.
 
@@ -108,6 +124,8 @@ Mountain isolation elevated reliable water, terraces and adapted farming. Agreem
 
 **Principal authority:** Southern Granary Union.
 
+**Formal faction founding (G04):** Southern Granary Union: 2038.
+
 **Government:** Agrarian federation.
 
 Agricultural producers, livestock farmers, grain storage operators and port administrations organized cooperative food distribution and commerce. The Union emerged from these arrangements. Authority is strongest in productive districts and selected ports; remote, mountain and independent coastal communities remain outside it.
@@ -119,6 +137,8 @@ Agricultural producers, livestock farmers, grain storage operators and port admi
 **Former territories:** United Kingdom, Ireland, France, Belgium, Netherlands, Luxembourg, Spain, Portugal, Monaco and Andorra.
 
 **Principal authority:** Atlantic Civic League.
+
+**Formal faction founding (G04):** Atlantic Civic League: 2039.
 
 **Government:** Federation of municipal republics.
 
@@ -132,6 +152,8 @@ Municipal administrations assumed food, healthcare, security and infrastructure 
 
 **Principal authority:** Northern Utilities Accord.
 
+**Formal faction founding (G04):** Northern Utilities Accord: 2034.
+
 **Government:** Municipal technocratic alliance.
 
 Heating, electricity, water and winter preparedness drove cooperation between engineers, utilities and municipalities. The Accord coordinates infrastructure, energy and seasonal resources; technical expertise brings influence. Local governments remain, and disconnected communities frequently operate independently.
@@ -143,6 +165,8 @@ Heating, electricity, water and winter preparedness drove cooperation between en
 **Former territories:** Germany, Poland, Czechia, Slovakia, Austria, Switzerland, Liechtenstein and Hungary.
 
 **Principal authority:** Central Works Federation.
+
+**Formal faction founding (G04):** Central Works Federation: 2036.
 
 **Government:** Industrial municipal federation.
 
@@ -156,6 +180,8 @@ Workshops, factories, rail depots and technical schools supported recovery. Muni
 
 **Principal authority:** Danube Passage Council; independent successor administrations.
 
+**Formal faction founding (G04):** Danube Passage Council: 2044.
+
 **Government:** Fragmented councils and successor states.
 
 Political divisions and uneven failures prevented unified authority. Former governments, municipalities, military remnants and councils established separate jurisdictions. Danube agreements on river transport, passage and agricultural distribution formed the Council, a commercial authority amid independent and contested territories.
@@ -167,6 +193,8 @@ Political divisions and uneven failures prevented unified authority. Former gove
 **Former territories:** Morocco, Algeria, Tunisia, Libya, Egypt, Sudan and Western Sahara.
 
 **Principal authority:** Oasis Passage Accord.
+
+**Formal faction founding (G04):** Oasis Passage Accord: 2046.
 
 **Government:** Water and caravan councils.
 
@@ -180,6 +208,8 @@ Fuel, water and transport failures reorganized communities around reliable water
 
 **Principal authority:** West River Exchange.
 
+**Formal faction founding (G04):** West River Exchange: 2047.
+
 **Government:** Market-town confederation.
 
 Commerce shifted toward local markets, farms, waterways and ports. Merchant and municipal agreements protecting trade and transport formed the Exchange. Its economic influence does not supersede independent governments, traditional authorities or competing factions.
@@ -191,6 +221,8 @@ Commerce shifted toward local markets, farms, waterways and ports. Merchant and 
 **Former territories:** Eritrea, Djibouti, Ethiopia, Somalia, South Sudan, Kenya, Uganda, Rwanda, Burundi, Tanzania, Angola, Zambia, Malawi, Mozambique, Zimbabwe, Botswana, Namibia, South Africa, Lesotho, Eswatini, Madagascar, Comoros, Mauritius and Seychelles.
 
 **Principal authority:** Great Lakes Mutual Council; Cape Port Authority.
+
+**Formal faction founding (G04):** Great Lakes Mutual Council: 2044; Cape Port Authority: 2045.
 
 **Government:** Competing cooperative and port administrations.
 
@@ -204,6 +236,8 @@ Great Lakes farming, fishing and municipal communities formed the Mutual Council
 
 **Principal authority:** Caravan Water Accord; local successor authorities.
 
+**Formal faction founding (G04):** Caravan Water Accord: 2043.
+
 **Government:** Treaty network and fragmented administrations.
 
 Supply and infrastructure deterioration pressured water, agriculture and transport. Some governments retained capacity while others fragmented. Authorities controlling water, farmland and corridors negotiated trade and resource sharing, forming the Accord without resolving historical political, cultural or religious divisions.
@@ -215,6 +249,8 @@ Supply and infrastructure deterioration pressured water, agriculture and transpo
 **Former territories:** Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, Mongolia and Asian Russia east of the Urals.
 
 **Principal authority:** Steppe Transit Compact.
+
+**Formal faction founding (G04):** Steppe Transit Compact: 2047.
 
 **Government:** Caravan confederation.
 
@@ -228,6 +264,8 @@ Fuel and mechanized transport decline increased isolation. Livestock, seasonal m
 
 **Principal authority:** Monsoon Basin Councils.
 
+**Formal faction founding (G04):** Monsoon Basin Councils: 2040.
+
 **Government:** Watershed federations and independent municipal governments.
 
 Population and agricultural and transport dependencies created severe pressures. Communities organized around irrigation, rivers, farmland and coastal trade. Municipal, cooperative and water-administration agreements formed cooperating Basin Councils, not a centralized state. Successor administrations and rival organizations persist.
@@ -240,6 +278,8 @@ Population and agricultural and transport dependencies created severe pressures.
 
 **Principal authority:** Eastern Harbor Exchange; inland successor administrations.
 
+**Formal faction founding (G04):** Eastern Harbor Exchange: 2042.
+
 **Government:** Maritime trade alliance and fragmented governments.
 
 Industrial and maritime assets supported recovery despite supply-chain vulnerability. Coastal harbors, shipyards, workshops and farms renewed trade; the Exchange coordinates ports and commercial standards. Inland governments followed distinct paths, retaining national institutions or forming independent administrations and factions.
@@ -251,6 +291,8 @@ Industrial and maritime assets supported recovery despite supply-chain vulnerabi
 **Former territories:** Australia, New Zealand, Papua New Guinea, Fiji, Solomon Islands, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Palau, Marshall Islands, Federated States of Micronesia, Hawaii, Pacific dependencies and Antarctica.
 
 **Principal authority:** Southern Maritime Accord.
+
+**Formal faction founding (G04):** Southern Maritime Accord: 2048.
 
 **Government:** Port and island council alliance.
 
@@ -279,7 +321,7 @@ Disputed labels: R14 Western Sahara; R07 Essequibo; R13 Crimea and Kosovo; R17 P
 
 ## Continuity and further development
 
-Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; exact faction founding dates, capitals, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
+Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; formal founding years are approved under G04; administrative arrangements are recorded under G03. Exact founding days, office opening dates, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
 
 ## Regional reorganization chronology
 
