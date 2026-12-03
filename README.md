@@ -11,9 +11,9 @@ The game is not built around the certainty of collapse. Players might uncover a 
 
 ## Three eras, one world
 
-### Blackbox Protocol — Core, beginning in 2026
+### Blackbox Protocol — Core, 2026–2030
 
-The contemporary setting is grounded in real geography, recognizable institutions and a fictional alternate history. A classified continuity-research effort that began during the Cold War eventually contributed to the Blackbox Initiative of 1991. Its legacy is not common knowledge. Public records, disputed testimony, legitimate research and private agendas intersect in ways that investigators may never fully untangle.
+The contemporary setting is grounded in real geography, recognizable institutions and a fictional alternate history. Decades of continuity research and emergency preparedness form part of its historical background. The details of restricted programmes are not assumed to be public knowledge. Public records, disputed testimony, legitimate research and private agendas intersect in ways that investigators may never fully untangle.
 
 Core supports civilian and professional stories as readily as intelligence, political or corporate thrillers. A municipal engineer, journalist, physician, tradesperson, investigator or ordinary resident can become central to events without belonging to a special class or secret organization.
 
@@ -55,6 +55,11 @@ This is an **active development repository** containing design foundations, work
 
 | Start here | Purpose |
 |---|---|
+| [Current rules and publication index](docs/README.md) | Main-only navigation for rules, GM references and authoring |
+| [Player's Handbook](docs/publications/CORE-RULEBOOK.md) | Authoring specification and consolidated source handoff |
+| [Manuscript outline](docs/manuscripts/core-rulebook/00-OUTLINE.md) | Expanded 23-chapter production plan and draft links |
+| [Publication and artwork standards](docs/Approved-Book-Sizes.md) | Approved page, art and branding standards |
+| [Printable character sheets](docs/sheets/README.md) | Validated HTML and PDF source outputs |
 | [Game identity and design philosophy](docs/foundation/F01-GAME-IDENTITY.md) | Approved vision, play styles, modularity and development guardrails |
 | [Design Notes and Decision Register](notes/DESIGN-NOTES.md) | Decisions, proposals, unresolved work and development context |
 | [Core World and Campaign Foundation](notes/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md) | Starting locations, campaign approaches and contemporary worldbuilding |
@@ -66,9 +71,15 @@ This is an **active development repository** containing design foundations, work
 
 **Game Master material:** [GM Secret History](lore/core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) and portions of the history-expansion dossiers contain information that characters and players are not presumed to know. Readers who want to experience the mysteries in play should avoid those documents.
 
+## Repository organization
+
+Main is the canonical source for tabletop rules, mechanics, approved decisions, setting history and publication source material. Use the rule index and the owning documents rather than old branches or test output. `docs/rules/` and `docs/foundation/` own rules and foundations; `docs/publications/` and `docs/manuscripts/` hold editorial specifications and editable drafts; `lore/` holds public, GM-only and working history; `notes/` holds decision provenance, source catalogues and historical reviews; `data/` holds structured records and disclosure policies; `docs/gm-support/` and `docs/sheets/` hold play aids; `images/`, `marketing/` and `manuals/` retain production assets and supporting drafts. `scripts/`, `tests/`, `tools/` and `.github/workflows/` provide verification; `dice-tray/` preserves the integrated software source snapshot, not an independent tabletop rule authority. `docs/archive/` preserves superseded work. See the [current authoring handoff](notes/HANDOFF-PROMPT.md).
+
+Public GitHub access does not enforce in-world or player/GM secrecy. Do not treat a source classification or a filename as permission to export raw lore to players or the website.
+
 ## Development direction
 
-The approved sequence prioritizes the foundation and core tabletop game, followed by setting materials, physical play aids, the **Zero Day** starter adventure, playtesting and refinement. Digital development follows the tabletop foundation rather than replacing it. Planned publication families include quick-start rules, a core rulebook, GM and player resources, setting books, field manuals, case files, adventures and creator tools; inclusion in the plan does not mean a publication is complete.
+The approved sequence prioritizes the foundation and core tabletop game, followed by setting materials, physical play aids, the **Zero Day** starter adventure, playtesting and refinement. Digital development follows the tabletop foundation rather than replacing it. The [thirteen-publication plan](docs/rules/publishing-and-tools/F29-Publication-Structure.md) includes the Player's Handbook, GM Handbook and the approved free adventure supplement. Inclusion in the plan does not mean a publication is complete.
 
 This repository is a working record of that process. New lore must respect established chronology and the separation between public knowledge and GM-only truth. New mechanics must consult existing authoritative systems, document dependencies and avoid duplicate rules. Approved decisions should not be silently rewritten to make a new document fit.
 
