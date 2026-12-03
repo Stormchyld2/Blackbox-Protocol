@@ -1,6 +1,6 @@
 # F15A — Physical Security and Entry
 
-Fictional tabletop reference. Companion to F15 (investigation and evidence), R02 (extended tasks), R03 (difficulty) and R04 (circumstance D20). **Status: Proposed, playtest required.** This is the procedure for getting past locks, alarms, guards and walls in the game. It is an abstraction for storytelling. It describes no real lock, alarm or building system, gives no technical method, and implies nothing about real-world security.
+Fictional tabletop reference. Companion to F15 (investigation and evidence), R02 (extended tasks), R03 (difficulty) and R04 (circumstance D20). **Status: mixed approval. Stage 1 task scope and retention of existing skills and competencies are owner-approved; detailed security grades, intervals, response values and other granular procedures remain proposed, playtest required.** This is the procedure for getting past locks, alarms, guards and walls in the game. It is an abstraction for storytelling. It describes no real lock, alarm or building system, gives no technical method, and implies nothing about real-world security.
 
 It adds no new die, pool or track. It uses D100 checks, the R03 ladder, R02 extended tasks and the optional R04 circumstance die. The one new idea is a short **security grade** scale that tells the GM which difficulty, progress target and response to use.
 
@@ -95,7 +95,7 @@ A character in a rural county office needs a records cabinet (grade 2, challengi
 ## 8. Judgment-call register
 
 1. The five-step security grade scale (0 to 4) and its mapping to R03 difficulty, R02 progress targets and intervals.
-2. Using Mechanics or Streetwise (the higher) for mechanical bypass, because the existing lock pick entry (EQ-052) names both. No new skill.
+2. Historical proposal: using Mechanics or Streetwise (the higher) for mechanical bypass. The approved Stage 1 task-scope ruling below governs; EQ-052 alternative-skill concordance remains unresolved. No new skill.
 3. **Owner-approved Stage 1:** retain existing general skills and competencies; descriptive security scope labels are not new purchasable specializations. F09 governs applicability and nonstacking.
 4. −20 for missing tools; −10 or more for rushing.
 5. Response times by type (10 to 20, 8 to 15, 2 to 5 minutes; none in Dead Zone settings).
