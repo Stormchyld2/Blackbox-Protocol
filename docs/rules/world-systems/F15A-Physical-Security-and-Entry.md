@@ -96,7 +96,7 @@ A character in a rural county office needs a records cabinet (grade 2, challengi
 
 1. The five-step security grade scale (0 to 4) and its mapping to R03 difficulty, R02 progress targets and intervals.
 2. Using Mechanics or Streetwise (the higher) for mechanical bypass, because the existing lock pick entry (EQ-052) names both. No new skill.
-3. **Follow-up for Jason:** whether to add specialization tags (lockwork, alarm and access systems) to the competency catalogue. The default here works without them; a tagged specialization would simply count as a distinct R03 modifier.
+3. **Owner-approved Stage 1:** retain existing general skills and competencies; descriptive security scope labels are not new purchasable specializations. F09 governs applicability and nonstacking.
 4. −20 for missing tools; −10 or more for rushing.
 5. Response times by type (10 to 20, 8 to 15, 2 to 5 minutes; none in Dead Zone settings).
 6. Breaching table: STR attribute difficulties and progress targets.
@@ -105,3 +105,6 @@ A character in a rural county office needs a records cabinet (grade 2, challengi
 ## 9. Acceptance
 
 `tests/block1-reference.test.mjs` checks the grade table for monotonic difficulty and targets, that a grade 0 barrier needs no roll in calm conditions, and the R02 extended-task completion for the worked example. Not playtested; F36 must test whether the intervals are tedious and whether non-lockpicking characters have real options.
+
+## Stage 1 owner ruling
+Use Mechanics for mechanical systems, Electronics for physical electronic systems, Computing for software authorization, Search for observable inspection, Surveillance for monitoring, Research for risk evaluation, Leadership for protective-service coordination and Resource Management for contracted resources and administration. Select by actual task, not highest percentage. Existing EQ-052 alternative-skill wording is a separate unresolved equipment concordance question; this scope ruling does not silently change it. Existing professional competencies P-045–P-050 and P-105–P-106 retain their catalogue scopes, prerequisites and governing skills. P-046 clearance administration remains Research. No new skill, competency ID or bonus. Authorization remains separate from ability. Detailed grade values and other granular numerical proposals remain subject to their existing review status.
