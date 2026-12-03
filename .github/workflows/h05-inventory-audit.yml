@@ -1,0 +1,63 @@
+name: H05 master inventory reconciliation
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-inventory-audit.yml'
+      - 'data/dead-zone/supplier-master-inventories.json'
+      - 'data/dead-zone/supplier-branches.json'
+      - 'notes/MARKET-PRODUCTS.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify shared master inventories and item identity
+        run: |
+          python3 - <<'PY'
+          import pathlib,json,subprocess
+          def load(p): return json.loads(pathlib.Path(p).read_text())
+          corepath='notes/MARKET-PRODUCTS.json'
+          core=load(corepath)
+          branches=load('data/dead-zone/supplier-branches.json')
+          data=load('data/dead-zone/supplier-master-inventories.json')
+          assert data['schemaVersion']==1 and branches['status']=='approved'
+          assert subprocess.check_output(['git','hash-object',corepath],text=True).strip()==data['source']['coreCatalogueBlob'], 'Core source changed; reconcile again'
+          products={p['id']:p for p in core['products']}
+          assert len(products)==len(core['products'])
+          chains={c['id']:c['masterInventoryId'] for c in branches['chains']}
+          local={p['id']:p for p in data['localItems']}
+          assert len(local)==len(data['localItems'])==176
+          assert len({p['name'] for p in local.values()})==len(local)
+          assert not set(local)&set(products)
+          inventories={}
+          sku_rows=local_rows=salvage=0
+          skus=set(); used_local=set()
+          for inv in data['inventories']:
+              cid=inv['chainId']
+              assert cid not in inventories and cid in chains
+              assert inv['inventoryId']==chains[cid]
+              inventories[cid]=inv['inventoryId']
+              ids=[p['sku'] for p in inv['items']]
+              assert len(ids)==len(set(ids))
+              for item in inv['items']:
+                  p=products[item['sku']]
+                  assert item['availability']==p['availability'].split('/')[2]
+                  assert isinstance(item['limitedSalvage'],bool)
+                  assert item['category'].strip()
+                  salvage+=int(item['limitedSalvage'])
+              ls=inv['localItemIds']
+              assert len(ls)==len(set(ls)) and set(ls)<=set(local)
+              sku_rows+=len(ids);local_rows+=len(ls)
+              skus.update(ids);used_local.update(ls)
+          assert inventories==chains and len(chains)==15
+          assert used_local==set(local)
+          allbranches=[b for s in branches['settlements'] for b in s['branches']]
+          assert len(allbranches)==283
+          assert all(inventories[b['chainId']]==b['masterInventoryId'] for b in allbranches)
+          assert (sku_rows,len(skus),local_rows,salvage)==(2966,631,265,130)
+          print('INVENTORY PASS',json.dumps(dict(chains=len(chains),branches=len(allbranches),sku_rows=sku_rows,unique_skus=len(skus),local_rows=local_rows,local_items=len(local),limited_salvage=salvage)))
+          print('LIMIT: source import identity only; local equivalence, units, sustainable production, price and actual stock not certified.')
+          PY
