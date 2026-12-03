@@ -2,7 +2,7 @@
 
 Status: Owner-approved scope, 2026-12-02. New individual content remains proposed until reviewed.
 
-Dead Zone setting baseline: 10–15 years after Signal Lost. Reconcile earlier timeline references without silently changing established historical dates.
+Dead Zone setting baseline: 2046 onward, fifteen years after Signal Lost begins in 2031. Reconcile earlier timeline references without silently changing established historical dates.
 
 The Blackbox-Protocol repository is authoritative for world lore, factions, settlements, economies, equipment and suppliers. The website, Dead Zone sourcebook, GM Command, Character Creator and Blackbox OS consume the same canonical records.
 
