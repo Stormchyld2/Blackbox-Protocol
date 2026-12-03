@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/handbook-readiness.yml'
       - 'lore/**'
+      - 'docs/manuscripts/core-rulebook/**'
+      - 'docs/Approved-Book-Sizes.md'
       - 'data/visibility/h05-source-register.proposed.json'
 permissions:
   contents: read
@@ -65,6 +67,14 @@ jobs:
           assert len(records)==len(lore), 'Duplicate history source registration'
           assert all(x['rawPublicExport'] is False for x in records), 'Unapproved raw lore export'
           print(f'History source coverage: {len(lore)} files, no raw export permission.')
+          manuscript=Path('docs/manuscripts/core-rulebook')
+          required=['00-OUTLINE.md','01-what-this-game-is.md','01.01-welcome-to-blackbox-protocol.md','01.02-what-is-a-tabletop-roleplaying-game.md','02-resolution.md','12-creating-a-character.md','F01-recovered-classified-document.md','F03-credits-copyright-publication.md','F05-creators-foreword.md','F07-how-to-use-this-book.md','F08-what-you-need-to-play.md','layout-suggestions/README.md']
+          assert all((manuscript/p).is_file() for p in required), 'Missing handbook source material'
+          assert len(list((manuscript/'layout-suggestions').glob('*.md')))==10, 'Incomplete layout guidance'
+          assert Path('docs/Approved-Book-Sizes.md').is_file(), 'Missing approved publication standards'
+          assert 'Standing publication and artwork rule' in Path('AGENTS.md').read_text(), 'Missing publication guardrail'
+          assert '23-chapter structure' in (manuscript/'00-OUTLINE.md').read_text(), 'Missing expanded authoring outline'
+          print('Handbook source and production standards coverage passed.')
           print('Local references and authoring handoff gate passed; not release certification.')
           PY
       - uses: actions/setup-node@v4
