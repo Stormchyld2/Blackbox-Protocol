@@ -2,9 +2,9 @@ name: Printable sheet validation
 on:
   push:
     paths:
-      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
+      - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - 'tools/sheets/**'
-      - 'docs/sheets/**'
+      - 'Resources/Character-Sheets/**'
       - '.github/workflows/printable-sheet-validation.yml'
   workflow_dispatch:
 permissions:
@@ -33,7 +33,7 @@ jobs:
           from pathlib import Path
           from playwright.sync_api import sync_playwright
           from pypdf import PdfReader
-          root = Path('docs/sheets').resolve()
+          root = Path('Resources/Character-Sheets').resolve()
           with sync_playwright() as p:
               browser = p.chromium.launch()
               for stem, expected in [('character-sheet', 3), ('trackers', 5)]:

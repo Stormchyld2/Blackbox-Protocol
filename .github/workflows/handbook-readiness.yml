@@ -3,11 +3,17 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
+      - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - '.github/workflows/handbook-readiness.yml'
-      - 'lore/**'
-      - 'docs/manuscripts/core-rulebook/**'
-      - 'docs/Approved-Book-Sizes.md'
+      - 'History/**'
+      - 'Mechanics/**'
+      - 'Rules/**'
+      - 'World/**'
+      - 'Publications/**'
+      - 'Resources/**'
+      - 'Development/**'
+      - 'Publications/Players-Handbook/**'
+      - 'Resources/Publication-Standards/Approved-Book-Sizes.md'
       - 'data/visibility/h05-source-register.proposed.json'
 permissions:
   contents: read
@@ -22,8 +28,8 @@ jobs:
           from pathlib import Path
           import re, json
           out=Path('handbook-audit'); out.mkdir()
-          roots=[Path('docs/rules'),Path('docs/foundation'),Path('docs/gm-support'),Path('docs/publications')]
-          files=sorted({p for root in roots for p in root.rglob('*.md') if 'audits' not in p.parts})
+          roots=[Path('Rules'),Path('Mechanics'),Path('Resources/GM-Support'),Path('Publications')]
+          files=sorted({p for root in roots for p in root.rglob('*.md') if 'audits' not in p.parts and 'Chapters' not in p.parts and 'Front-Matter' not in p.parts and 'Layout' not in p.parts and 'Manuscript' not in p.parts})
           records=[]; broken=[]
           pattern=re.compile(r'\b(approved|proposed|provisional|superseded|historical|optional|pending|playtest|required|not canon)\b',re.I)
           for p in files:
@@ -58,21 +64,21 @@ jobs:
           import json
           broken=json.loads(Path('handbook-audit/broken-links.json').read_text())
           if broken: raise SystemExit(f'Broken local references: {broken}')
-          source=Path('docs/publications/CORE-RULEBOOK.md').read_text()
+          source=Path('Publications/Players-Handbook/CORE-RULEBOOK.md').read_text()
           for marker in ['Final authoring handoff', 'no global CDR eligibility gate', 'numerical Condition Rating', 'separate acceptance gates']:
               if marker not in source: raise SystemExit(f'Missing handoff marker: {marker}')
           register=json.loads(Path('data/visibility/h05-source-register.proposed.json').read_text())
-          lore={str(p) for p in Path('lore').rglob('*.md')}
-          records=[x for x in register['records'] if x['path'].startswith('lore/')]
+          lore={str(p) for p in Path('History').rglob('*.md')}
+          records=[x for x in register['records'] if x['path'].startswith('History/')]
           assert {x['path'] for x in records}==lore, 'History disclosure source coverage mismatch'
           assert len(records)==len(lore), 'Duplicate history source registration'
           assert all(x['rawPublicExport'] is False for x in records), 'Unapproved raw lore export'
           print(f'History source coverage: {len(lore)} files, no raw export permission.')
-          manuscript=Path('docs/manuscripts/core-rulebook')
-          required=['00-OUTLINE.md','01-what-this-game-is.md','01.01-welcome-to-blackbox-protocol.md','01.02-what-is-a-tabletop-roleplaying-game.md','02-resolution.md','12-creating-a-character.md','F01-recovered-classified-document.md','F03-credits-copyright-publication.md','F05-creators-foreword.md','F07-how-to-use-this-book.md','F08-what-you-need-to-play.md','layout-suggestions/README.md']
+          manuscript=Path('Publications/Players-Handbook')
+          required=['00-OUTLINE.md','Chapters/01-what-this-game-is.md','Chapters/01.01-welcome-to-blackbox-protocol.md','Chapters/01.02-what-is-a-tabletop-roleplaying-game.md','Chapters/02-resolution.md','Chapters/12-creating-a-character.md','Front-Matter/F01-recovered-classified-document.md','Front-Matter/F03-credits-copyright-publication.md','Front-Matter/F05-creators-foreword.md','Front-Matter/F07-how-to-use-this-book.md','Front-Matter/F08-what-you-need-to-play.md','Layout/README.md']
           assert all((manuscript/p).is_file() for p in required), 'Missing handbook source material'
-          assert len(list((manuscript/'layout-suggestions').glob('*.md')))==10, 'Incomplete layout guidance'
-          assert Path('docs/Approved-Book-Sizes.md').is_file(), 'Missing approved publication standards'
+          assert len(list((manuscript/'Layout').glob('*.md')))==10, 'Incomplete layout guidance'
+          assert Path('Resources/Publication-Standards/Approved-Book-Sizes.md').is_file(), 'Missing approved publication standards'
           assert 'Standing publication and artwork rule' in Path('AGENTS.md').read_text(), 'Missing publication guardrail'
           assert '23-chapter structure' in (manuscript/'00-OUTLINE.md').read_text(), 'Missing expanded authoring outline'
           print('Handbook source and production standards coverage passed.')

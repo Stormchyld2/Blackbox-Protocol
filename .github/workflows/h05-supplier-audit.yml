@@ -4,8 +4,8 @@ on:
     paths:
       - '.github/workflows/h05-supplier-audit.yml'
       - 'data/dead-zone/supplier-branches.json'
-      - 'notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md'
-      - 'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
+      - 'Development/Audits/H05-06B-REGIONAL-PRODUCTION-REGISTER.md'
+      - 'History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,7 +19,7 @@ jobs:
           python3 - <<'PY'
           import json,pathlib,re,collections
           d=json.loads(pathlib.Path('data/dead-zone/supplier-branches.json').read_text())
-          source=pathlib.Path('notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md').read_text()
+          source=pathlib.Path('Development/Audits/H05-06B-REGIONAL-PRODUCTION-REGISTER.md').read_text()
           expected={m[2]:(m[1],m[3],m[4]) for m in re.finditer(r'^\| (DZ-R\d+) \| (DZ-SET-\d+) \| ([^|]+?) \| ([^|]+?) \|$',source,re.M)}
           assert len(expected)==78
           assert d['schemaVersion']==1 and d['status']=='approved' and d['baselineYear']==2051

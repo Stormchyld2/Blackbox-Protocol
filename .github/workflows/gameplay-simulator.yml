@@ -2,7 +2,7 @@ name: Gameplay simulator execution
 on:
   push:
     paths:
-      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
+      - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - 'tools/playtest_sim/**'
       - '.github/workflows/gameplay-simulator.yml'
   pull_request:

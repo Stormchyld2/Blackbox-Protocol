@@ -38,7 +38,7 @@ jobs:
           patterns = {n:re.compile(r'(?<!\w)'+re.escape(norm(n))+r'(?!\w)') for n in names}
           report = {n:[] for n in names}
           skipped=[]; scanned=0
-          known = {'notes/H05-G05-FACTION-LEADERSHIP-PROPOSAL.md','lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md'}
+          known = {'Development/Audits/H05-G05-FACTION-LEADERSHIP-PROPOSAL.md','History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md'}
           def scan(path, body):
               for i,line in enumerate(body.splitlines(),1):
                   normalized=norm(line)

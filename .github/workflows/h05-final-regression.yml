@@ -2,11 +2,11 @@ name: H05 final comprehensive regression
 on:
   push:
     paths:
-      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
+      - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - '.github/workflows/h05-final-regression.yml'
       - 'data/visibility/**'
-      - 'lore/history-expansion/00-MASTER-HISTORICAL-TIMELINE.md'
-      - 'lore/history-expansion/02-NOTABLE-PEOPLE.md'
+      - 'History/Shared/00-MASTER-HISTORICAL-TIMELINE.md'
+      - 'History/Shared/02-NOTABLE-PEOPLE.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -66,10 +66,14 @@ jobs:
         run: |
           python3 - <<'PY'
           import pathlib,re
-          root=pathlib.Path('lore/history-expansion')
-          atlas=(root/'08A-DEAD-ZONE-REGIONAL-FORMATION.md').read_text()
-          people=(root/'02-NOTABLE-PEOPLE.md').read_text()
-          timeline=(root/'00-MASTER-HISTORICAL-TIMELINE.md').read_text()
+          root=pathlib.Path('History')
+          def history_file(name):
+              matches=list(root.rglob(name))
+              assert len(matches)==1,name
+              return matches[0]
+          atlas=history_file('08A-DEAD-ZONE-REGIONAL-FORMATION.md').read_text()
+          people=history_file('02-NOTABLE-PEOPLE.md').read_text()
+          timeline=history_file('00-MASTER-HISTORICAL-TIMELINE.md').read_text()
           region=None
           rows=[]
           for line in atlas.splitlines():
@@ -85,7 +89,7 @@ jobs:
               assert f'| {year} | {authority} | {reg} |' in timeline, authority
           assert 'as of 2051, not as Core knowledge' in people
           for name in ['01-GLOBAL-EVENTS.md','01A-GLOBAL-EVENTS-IN-DEPTH.md','02A-NOTABLE-PEOPLE-IN-DEPTH.md','03-CONFLICTS-AND-INCIDENTS.md','03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md','04A-HISTORICAL-LOCATIONS-IN-DEPTH.md','05A-CORPORATE-HISTORY-IN-DEPTH.md','07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md']:
-              body=(root/name).read_text()
+              body=history_file(name).read_text()
               assert not re.search(r'Fragmentation Audit|1991 Initiative|Blackbox Initiative|original Initiative',body,re.I),name
           print('Verified 23 authorities, 24 officeholders across 21 regions, and eight corrected historical sources.')
           PY
@@ -101,7 +105,7 @@ jobs:
           editorial=json.loads((base/'h05-editorial-decisions.proposed.json').read_text())
           source=json.loads((base/'h05-source-register.proposed.json').read_text())
           contract=json.loads((base/'h05-cross-application-contract.proposed.json').read_text())
-          lore={x['path'] for x in source['records'] if x['path'].startswith('lore/')}
+          lore={x['path'] for x in source['records'] if x['path'].startswith('History/')}
           reviewed={x['path'] for x in editorial['documents']}
           assert reviewed<=lore
           for x in editorial['documents']:

@@ -2,9 +2,15 @@ name: Blackbox automated assurance
 on:
   push:
     paths:
-      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
+      - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - 'tests/**'
-      - 'notes/**'
+      - 'History/**'
+      - 'Mechanics/**'
+      - 'Rules/**'
+      - 'World/**'
+      - 'Publications/**'
+      - 'Resources/**'
+      - 'Development/**'
       - 'docs/F*.md'
       - '.github/workflows/automated-assurance.yml'
   workflow_dispatch:
@@ -24,8 +30,8 @@ jobs:
           node --input-type=module <<'JS'
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
-          const occupations=JSON.parse(fs.readFileSync('notes/OCCUPATION-INDEX.json','utf8')).profiles;
-          const kits=JSON.parse(fs.readFileSync('notes/STARTING-INVENTORIES.json','utf8')).byOccupation;
+          const occupations=JSON.parse(fs.readFileSync('Mechanics/Characters/OCCUPATION-INDEX.json','utf8')).profiles;
+          const kits=JSON.parse(fs.readFileSync('World/Equipment-and-Commerce/STARTING-INVENTORIES.json','utf8')).byOccupation;
           assert.equal(occupations.length,352);
           const ids=occupations.map(p=>p.id);
           assert.equal(new Set(ids).size,ids.length);

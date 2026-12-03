@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-const read=p=>readFileSync(new URL('../Rules/World-Systems/'+p+'.md',import.meta.url),'utf8');
+const read=p=>readFileSync(new URL('../'+(p==='F17A-Carry-Capacity-and-Encumbrance'?'Mechanics/Equipment-and-Economy/':'Rules/World-Systems/')+p+'.md',import.meta.url),'utf8');
 const cases=[
  ['F15A-Physical-Security-and-Entry',[/Stage 1 task scope and retention of existing skills and competencies are owner-approved/,/granular procedures remain proposed/,/EQ-052 alternative-skill concordance remains unresolved/]],
  ['F15B-Technology-Intrusion',[/three-state alert scope and fictional causality are owner-approved/,/granular procedures remain proposed/,/Quiet, Noticed and Locked down/,/failed check alone does not establish detection/]],

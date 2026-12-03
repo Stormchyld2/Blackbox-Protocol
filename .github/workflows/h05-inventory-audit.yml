@@ -5,7 +5,7 @@ on:
       - '.github/workflows/h05-inventory-audit.yml'
       - 'data/dead-zone/supplier-master-inventories.json'
       - 'data/dead-zone/supplier-branches.json'
-      - 'notes/MARKET-PRODUCTS.json'
+      - 'World/Equipment-and-Commerce/MARKET-PRODUCTS.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,7 +19,7 @@ jobs:
           python3 - <<'PY'
           import pathlib,json,subprocess
           def load(p): return json.loads(pathlib.Path(p).read_text())
-          corepath='notes/MARKET-PRODUCTS.json'
+          corepath='World/Equipment-and-Commerce/MARKET-PRODUCTS.json'
           core=load(corepath)
           branches=load('data/dead-zone/supplier-branches.json')
           data=load('data/dead-zone/supplier-master-inventories.json')

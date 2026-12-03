@@ -3,7 +3,13 @@ on:
   push:
     paths:
       - '.github/workflows/h05-historical-disclosure.yml'
-      - 'lore/**'
+      - 'History/**'
+      - 'Mechanics/**'
+      - 'Rules/**'
+      - 'World/**'
+      - 'Publications/**'
+      - 'Resources/**'
+      - 'Development/**'
       - 'data/visibility/**'
   workflow_dispatch:
 permissions:
@@ -19,8 +25,8 @@ jobs:
           import json,pathlib,re,subprocess,collections
           source=pathlib.Path('data/visibility/h05-source-register.proposed.json')
           d=json.loads(source.read_text())
-          records=[x for x in d['records'] if x['path'].startswith('lore/')]
-          assert set(x['path'] for x in records)==set(str(p) for p in pathlib.Path('lore').rglob('*.md'))
+          records=[x for x in d['records'] if x['path'].startswith('History/')]
+          assert set(x['path'] for x in records)==set(str(p) for p in pathlib.Path('History').rglob('*.md'))
           docs=[]; totals=collections.Counter()
           for x in records:
               p=pathlib.Path(x['path']); lines=p.read_text().splitlines()

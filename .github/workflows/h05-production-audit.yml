@@ -3,8 +3,8 @@ on:
   push:
     paths:
       - '.github/workflows/h05-production-audit.yml'
-      - 'notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md'
-      - 'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
+      - 'Development/Audits/H05-06B-REGIONAL-PRODUCTION-REGISTER.md'
+      - 'History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,8 +17,8 @@ jobs:
         run: |
           python3 - <<'PY'
           import pathlib,re,collections,subprocess
-          atlas=pathlib.Path('lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md')
-          register=pathlib.Path('notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md')
+          atlas=pathlib.Path('History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md')
+          register=pathlib.Path('Development/Audits/H05-06B-REGIONAL-PRODUCTION-REGISTER.md')
           source=atlas.read_text()
           text=register.read_text()
           expected={}

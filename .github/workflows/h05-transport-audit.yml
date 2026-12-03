@@ -3,9 +3,9 @@ on:
   push:
     paths:
       - '.github/workflows/h05-transport-audit.yml'
-      - 'notes/H05-06C-TRADE-AND-TRANSPORT-REGISTER.md'
-      - 'lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md'
-      - 'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
+      - 'Development/Audits/H05-06C-TRADE-AND-TRANSPORT-REGISTER.md'
+      - 'History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md'
+      - 'History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,9 +18,9 @@ jobs:
         run: |
           python3 - <<'PY'
           import pathlib,re,subprocess
-          a=pathlib.Path('lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md')
-          b=pathlib.Path('lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md')
-          t=pathlib.Path('notes/H05-06C-TRADE-AND-TRANSPORT-REGISTER.md').read_text()
+          a=pathlib.Path('History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md')
+          b=pathlib.Path('History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md')
+          t=pathlib.Path('Development/Audits/H05-06C-TRADE-AND-TRANSPORT-REGISTER.md').read_text()
           regions=re.findall(r'^## (DZ-R\d+) — ',a.read_text(),re.M)
           region_rows=re.findall(r'^\| (DZ-R\d+) \| ([^|]+) \|$',t,re.M)
           assert len(regions)==len(set(regions))==len(region_rows)==21

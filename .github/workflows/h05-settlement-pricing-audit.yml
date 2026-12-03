@@ -4,7 +4,7 @@ on:
     paths:
       - '.github/workflows/h05-settlement-pricing-audit.yml'
       - 'data/dead-zone/**'
-      - 'notes/MARKET-PRODUCTS.json'
+      - 'World/Equipment-and-Commerce/MARKET-PRODUCTS.json'
   workflow_dispatch:
 permissions:
   contents: read

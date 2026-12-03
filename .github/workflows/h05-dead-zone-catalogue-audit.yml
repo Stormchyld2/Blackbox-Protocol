@@ -5,7 +5,7 @@ on:
       - '.github/workflows/h05-dead-zone-catalogue-audit.yml'
       - 'data/dead-zone/equipment-catalogue.proposed.json'
       - 'data/dead-zone/supplier-master-inventories.json'
-      - 'notes/MARKET-PRODUCTS.json'
+      - 'World/Equipment-and-Commerce/MARKET-PRODUCTS.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,7 +19,7 @@ jobs:
           python3 - <<'PY'
           import json,pathlib,subprocess,collections
           def load(p): return json.loads(pathlib.Path(p).read_text())
-          cp='notes/MARKET-PRODUCTS.json'
+          cp='World/Equipment-and-Commerce/MARKET-PRODUCTS.json'
           ip='data/dead-zone/supplier-master-inventories.json'
           d=load('data/dead-zone/equipment-catalogue.proposed.json')
           core=load(cp); inv=load(ip)

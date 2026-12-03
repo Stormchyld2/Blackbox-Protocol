@@ -95,7 +95,7 @@ jobs:
               for b in r['branches']:
                   lines.append(f"- {b['branch']} @ {b['sha']}: {len(b['candidates'])} candidate files; {len(b['unique_commits'])} patch-unique commits; {len(b['added_rule_lines'])} files with unmatched rule-bearing additions")
                   for x in b['added_rule_lines']:
-                      if x['path'].startswith(('docs/rules/','docs/gm-support/','notes/')) and x['path'].endswith('.md'):
+                      if x['path'].startswith(('Rules/','Mechanics/','Resources/GM-Support/','Development/','World/','docs/rules/','docs/gm-support/','notes/')) and x['path'].endswith('.md'):
                           lines.append(f"  REVIEW {x['path']}: {len(x['lines'])} unmatched lines")
               if r.get('status'): lines.append('- '+r['status'])
               for e in r['errors']: lines.append('- ERROR: '+str(e))

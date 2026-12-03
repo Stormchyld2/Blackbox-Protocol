@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-const read=p=>readFileSync(new URL('../Resources/GM-Support/'+p+'.md',import.meta.url),'utf8');
+const read=p=>readFileSync(new URL('../'+(p==='PHASE-02-GM-TOOLKIT-SPECIFICATION'?'Development/Playtesting/':'Resources/GM-Support/')+p+'.md',import.meta.url),'utf8');
 const checks=[
 ['GM-02-COMBAT-AND-ENCOUNTER-REFERENCE',[/Penetrating harm before the current-HP clamp = max/,/Rolled initiative is approved \(2026-12-01\)/,/joiner procedures remain provisional/]],
 ['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE',[/Travel load class \(F17\/F17A approved, playtest required\)/]],

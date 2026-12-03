@@ -3,7 +3,7 @@ name: Foundation reference tests
 on:
   push:
     paths:
-      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
+      - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - "tests/**"
       - ".github/workflows/foundation-reference-tests.yml"
   pull_request:

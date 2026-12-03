@@ -4,8 +4,13 @@ on:
     paths:
       - '.github/workflows/h05-proprietor-audit.yml'
       - 'data/dead-zone/**'
-      - 'lore/**'
-      - 'notes/**'
+      - 'History/**'
+      - 'Mechanics/**'
+      - 'Rules/**'
+      - 'World/**'
+      - 'Publications/**'
+      - 'Resources/**'
+      - 'Development/**'
   workflow_dispatch:
 permissions:
   contents: read

@@ -5,11 +5,15 @@ on:
   push:
     paths:
       - "scripts/fv10-training-migration-scan.mjs"
-      - "notes/SKILL-NOTES.md"
-      - "notes/OCCUPATION-INDEX.json"
-      - "docs/**"
-      - "notes/**"
-      - "manuals/**"
+      - "Mechanics/Characters/SKILL-NOTES.md"
+      - "Mechanics/Characters/OCCUPATION-INDEX.json"
+      - 'History/**'
+      - 'Mechanics/**'
+      - 'Rules/**'
+      - 'World/**'
+      - 'Publications/**'
+      - 'Resources/**'
+      - 'Development/**'
       - "dice-tray/src/**"
       - ".github/workflows/fv10-training-migration-scan.yml"
 

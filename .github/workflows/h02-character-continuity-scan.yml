@@ -7,9 +7,13 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/h02-character-continuity-scan.yml"
-      - "lore/**"
-      - "docs/**"
-      - "notes/**"
+      - 'History/**'
+      - 'Mechanics/**'
+      - 'Rules/**'
+      - 'World/**'
+      - 'Publications/**'
+      - 'Resources/**'
+      - 'Development/**'
 permissions:
   contents: read
 jobs:
