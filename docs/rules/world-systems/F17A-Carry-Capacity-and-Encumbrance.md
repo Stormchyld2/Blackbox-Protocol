@@ -4,7 +4,7 @@ Fictional tabletop reference. Companion to F17 (load reference), F19B (approved 
 
 ## 1. What already exists (kept)
 - Carry capacity C = effective STR x 0.5 kg, recorded in pounds as **C = STR x 1.10231 lb** (F17, approved unit reconciliation). The sheet prints C to the ounce, rounded down. STR 30 gives 33 lb 1 oz, STR 50 gives 55 lb 1 oz, STR 80 gives 88 lb 2 oz (each rounded down, never up).
-- Load L = mass carried, containers and contents counted once, remote stock not counted (F17). Ratio R = L / C.
+- Load L = mass carried, containers and contents counted once, remote stock not counted (F17). Ratio R = L / C′, where C′ is the Athletics-adjusted capacity defined in section 4 (equal to C when no bonus applies).
 - F17 derived travel load classes (retained in the approved F17A rules): R <= 1 normal, > 1 burdened, > 1.5 heavily burdened. F19B (approved 2026-11-30) applies burdened x0.75 and heavily burdened x0.5 to foot-travel speed, once.
 - Modes: Standard counts items, not pounds; Advanced and Simulation track mass. Encumbrance is an **Advanced and Simulation** rule. In Standard the GM calls a load heavy only when it is plainly beyond what the character could carry (F17). Optional item bulk (0 to 3) stays as written in F17 and is not added to mass here.
 
@@ -41,7 +41,7 @@ Jason asked that capacity be tied to a skill so a character can train to carry m
 | 70 to 84 | +15% |
 | 85 and over | +20% (cap) |
 
-Round C' down to the ounce. The bonus is a multiplier on STR-based capacity, so STR stays the base and the largest effect is +20% (STR 50: 55 lb 1 oz becomes at most 66 lb 1 oz).
+Calculate C′ from the STR-based capacity and applicable Athletics multiplier; round the resulting capacity down to the ounce for the sheet. Use the same recorded total capacity for all load classifications. The bonus is a multiplier on STR-based capacity, so STR stays the base and the largest effect is +20% (STR 50: 55 lb 1 oz becomes at most 66 lb 1 oz).
 
 Interaction:
 - C' replaces C everywhere the ratio R = L / C' is used: the four bands in section 2, the F17 burdened (over 100%) and heavily burdened (over 150%) lines, the F19B travel factors (x0.75, x0.5) and the 200% no-movement line. The factors themselves do not change, only where the thresholds fall, so F19B stays untouched and the bonus is not a second burden modifier.
