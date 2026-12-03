@@ -2,6 +2,7 @@ name: H05 final comprehensive regression
 on:
   push:
     paths:
+      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - '.github/workflows/h05-final-regression.yml'
       - 'data/visibility/**'
       - 'lore/history-expansion/00-MASTER-HISTORICAL-TIMELINE.md'

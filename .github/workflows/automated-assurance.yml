@@ -2,6 +2,7 @@ name: Blackbox automated assurance
 on:
   push:
     paths:
+      - 'docs/archive/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - 'tests/**'
       - 'notes/**'
       - 'docs/F*.md'
