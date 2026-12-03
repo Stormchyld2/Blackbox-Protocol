@@ -10,3 +10,21 @@ for(let s=0;s<=100;s++)for(let h of [0,1,7,8])for(let e of [false,true])eq(recov
 const events=new Set(),days=new Set();function once(set,id){if(set.has(id))return false;set.add(id);return true;}
 eq(once(events,'event1'),true);eq(once(events,'event1'),false);eq(once(days,'day1'),true);eq(once(days,'day1'),false);
 console.log(checks+' F14 reference assertions passed');
+
+// Regression: owner-approved Stage 1 ruling supersedes illness-specific stress recovery.
+import { readFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+const f14=readFileSync(new URL('../docs/rules/core-rules/F14-Psychological-Mechanics.md',import.meta.url),'utf8');
+const f20a=readFileSync(new URL('../docs/rules/world-systems/F20A-Disease-Catalogue.md',import.meta.url),'utf8');
+const sleepless=f20a.split('\n').find(line=>line.startsWith('| **Sleepless**'));
+assert.match(f14,/whenever rest qualifies, apply the normal F14 recovery amount/i);
+assert.match(f14,/No illness-specific stress recovery rate/);
+assert.ok(sleepless);
+assert.match(sleepless,/stress recovery follows F14 normally: 20 for adequate eight-hour sleep/);
+assert.match(sleepless,/No illness-specific stress recovery rate/);
+assert.doesNotMatch(f14,/Sleepless condition reduces10/);
+for(const ill of [false,true]){
+  // Illness changes eligibility, never the rate once eligible.
+  assert.equal(recover(50,8,true,true),30, 'eligible rest: '+ill);
+  assert.equal(recover(50,8,true,false),50, 'ineligible rest: '+ill);
+}
