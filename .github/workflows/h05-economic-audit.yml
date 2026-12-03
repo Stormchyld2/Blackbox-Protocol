@@ -1,0 +1,66 @@
+name: H05 economic geography audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-economic-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inventory economic sources and verify atlas allocations
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, subprocess, json, collections
+          root=pathlib.Path('.')
+          atlas=root/'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
+          scope=root/'notes/DEAD-ZONE-WORLD-EXPANSION.md'
+          expected={m[1]:int(m[2]) for m in re.finditer(r'^\| (DZ-R\d+) \| [^|]+ \| (\d+) \|$',scope.read_text(),re.M)}
+          region=None; settlements=[]; current=None
+          for line in atlas.read_text().splitlines():
+              m=re.match(r'^## (DZ-R\d+) — (.+)',line)
+              if m: region=m[1]; current=None
+              elif line.startswith('## '): current=None
+              m=re.match(r'^### (DZ-SET-\d+) — (.+)',line)
+              if m:
+                  current={'id':m[1],'name':m[2],'region':region,'history':[]}
+                  settlements.append(current)
+              elif current and line.strip(): current['history'].append(line)
+          counts=collections.Counter(s['region'] for s in settlements)
+          assert len(expected)==21 and sum(expected.values())==78
+          assert len(settlements)==78 and len({s['id'] for s in settlements})==78
+          assert dict(counts)==expected
+          assert all(any('**Founded:**' in h for h in s['history']) and len(s['history'])>=2 for s in settlements)
+          files=subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
+          candidates=[]
+          for name in files:
+              p=pathlib.Path(name)
+              if not name or not p.is_file() or p.suffix.lower() not in {'.md','.json','.csv','.yaml','.yml','.ts','.js','.py','.toml'}: continue
+              if name=='.github/workflows/h05-economic-audit.yml': continue
+              try: t=p.read_text(encoding='utf-8')
+              except (UnicodeError,OSError): continue
+              hits={k:len(re.findall(v,t,re.I)) for k,v in {
+                  'settlement_ids':r'DZ-SET-\d+',
+                  'supplier_terms':r'\b(?:supplier|supplier chain|supplier branch)\b',
+                  'economic_terms':r'\b(?:barter|scrip|asking price|labor credits|trade routes?)\b',
+                  'dead_zone':r'dead[ -]zone|DZ-SET-',
+              }.items()}
+              if hits['dead_zone'] and (hits['supplier_terms'] or hits['economic_terms']):
+                  candidates.append({'path':name,**hits})
+          candidates.sort(key=lambda x: (-x['settlement_ids'],-x['supplier_terms'],x['path']))
+          for x in candidates: print('SOURCE',json.dumps(x))
+          for s in settlements: print('SETTLEMENT',json.dumps(s,ensure_ascii=False))
+          print('ATLAS',json.dumps({'regions':len(counts),'settlements':len(settlements),'candidate_sources':len(candidates)}))
+          pathlib.Path('audit-output').mkdir(exist_ok=True)
+          pathlib.Path('audit-output/economy.json').write_text(json.dumps({'settlements':settlements,'sources':candidates},ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: h05-economic-source-inventory
+          path: audit-output/economy.json
+          if-no-files-found: error
