@@ -1,0 +1,61 @@
+name: H05 commerce channel audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-commerce-channel-audit.yml'
+      - 'data/dead-zone/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  commerce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate routine and exceptional commerce separation
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess,collections
+          root=pathlib.Path('data/dead-zone')
+          def load(n):return json.loads((root/n).read_text())
+          d=load('commerce-channels.proposed.json')
+          assert d['schemaVersion']==1 and d['status']=='proposed'
+          for path,sha in d['sources'].items():
+              assert subprocess.check_output(['git','hash-object',path],text=True).strip()==sha,path
+          c=load('equipment-catalogue.proposed.json')
+          b=load('supplier-branches.json')
+          i=load('supplier-master-inventories.json')
+          q=load('settlement-pricing.proposed.json')
+          items={x['itemId']:x for x in d['items']}
+          assert len(items)==len(d['items'])==804
+          assert set(items)=={x['itemId'] for x in q['items']}
+          assert all(x['requiresGMReview'] and not x['stockGuaranteed'] for x in items.values())
+          assert d['policy']['exceptionalVisibleByDefault'] is False
+          assert set(d['policy']['defaultChannels'])=={'local_trade','practical_equipment','repair_salvage','specialist_trade'}
+          for x in c['legacyItems']:
+              channel=items[x['id']]['channel']
+              assert channel in ('practical_equipment','exceptional_acquisition')
+              if channel=='practical_equipment':
+                  assert x['sourceClass']=='generic_reference_review' and x['id'].startswith('SKU-EQ-')
+          alias={x['id']:x['canonicalId'] for x in c['localItems']}
+          for x in c['localItems']:
+              if x['id']!=x['canonicalId']:continue
+              channel=items[x['id']]['channel']
+              expected='local_trade' if x['sourceClass'] in ('local_production_candidate','seasonal_local_candidate') else 'repair_salvage' if x['sourceClass']=='salvage_or_repair' else 'specialist_trade'
+              assert channel==expected
+          inv={x['inventoryId']:x for x in i['inventories']}
+          totals=collections.Counter(); coverage=[]
+          for s in b['settlements']:
+              for br in s['branches']:
+                  v=inv[br['masterInventoryId']]
+                  ids={x['sku'] for x in v['items']}|{alias[x] for x in v['localItemIds']}
+                  counts=collections.Counter(items[id]['channel'] for id in ids)
+                  assert counts['local_trade']>0
+                  totals.update(counts)
+                  coverage.append(dict(branchId=br['id'],settlementId=s['settlementId'],channels=dict(counts)))
+          assert coverage==d['coverage'] and len(coverage)==283
+          assert dict(totals)==d['totals'] and sum(totals.values())==q['totals']['branchListings']
+          assert totals['exceptional_acquisition']==58506 and sum(totals.values())-totals['exceptional_acquisition']==9080
+          print('COMMERCE PASS',json.dumps(dict(totals)))
+          print('LIMIT: channel classification and catalogue coverage only; no storefront implementation, actual supply or economic play balance certified.')
+          PY
