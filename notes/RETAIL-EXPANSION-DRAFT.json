@@ -13763,6 +13763,1714 @@
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
       "description": "Grip trainer — Fixed; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Field notebook — Pocket",
+      "price_cents": 599,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-0984",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Field notebook — Pocket; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Field notebook — Water-resistant",
+      "price_cents": 699,
+      "weight_oz": 7,
+      "package": "one unit",
+      "id": "EXP-0985",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Field notebook — Water-resistant; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Bound ledger — 100 pages",
+      "price_cents": 1299,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0986",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bound ledger — 100 pages; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Bound ledger — 200 pages",
+      "price_cents": 1599,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0987",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bound ledger — 200 pages; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Clipboard — Standard",
+      "price_cents": 799,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-0988",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clipboard — Standard; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Clipboard — Storage compartment",
+      "price_cents": 999,
+      "weight_oz": 14,
+      "package": "one unit",
+      "id": "EXP-0989",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clipboard — Storage compartment; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Ballpoint pen pack — Black 10-pack",
+      "price_cents": 499,
+      "weight_oz": 3,
+      "package": "one stated retail pack",
+      "id": "EXP-0990",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ballpoint pen pack — Black 10-pack; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Ballpoint pen pack — Blue 10-pack",
+      "price_cents": 599,
+      "weight_oz": 4,
+      "package": "one stated retail pack",
+      "id": "EXP-0991",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ballpoint pen pack — Blue 10-pack; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Permanent marker pack — Fine 4-pack",
+      "price_cents": 699,
+      "weight_oz": 4,
+      "package": "one stated retail pack",
+      "id": "EXP-0992",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Permanent marker pack — Fine 4-pack; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Permanent marker pack — Broad 4-pack",
+      "price_cents": 799,
+      "weight_oz": 5,
+      "package": "one stated retail pack",
+      "id": "EXP-0993",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Permanent marker pack — Broad 4-pack; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Mechanical pencil set — 0.5 mm",
+      "price_cents": 699,
+      "weight_oz": 3,
+      "package": "one stated retail pack",
+      "id": "EXP-0994",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mechanical pencil set — 0.5 mm; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Mechanical pencil set — 0.7 mm",
+      "price_cents": 799,
+      "weight_oz": 4,
+      "package": "one stated retail pack",
+      "id": "EXP-0995",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mechanical pencil set — 0.7 mm; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Graph paper pad — Letter",
+      "price_cents": 599,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-0996",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Graph paper pad — Letter; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Graph paper pad — Legal",
+      "price_cents": 699,
+      "weight_oz": 14,
+      "package": "one unit",
+      "id": "EXP-0997",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Graph paper pad — Legal; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Index card pack — 3×5 inch",
+      "price_cents": 399,
+      "weight_oz": 8,
+      "package": "one stated retail pack",
+      "id": "EXP-0998",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Index card pack — 3×5 inch; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Index card pack — 4×6 inch",
+      "price_cents": 499,
+      "weight_oz": 10,
+      "package": "one stated retail pack",
+      "id": "EXP-0999",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Index card pack — 4×6 inch; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Document envelope pack — Letter 25-pack",
+      "price_cents": 899,
+      "weight_oz": 12,
+      "package": "one stated retail pack",
+      "id": "EXP-1000",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document envelope pack — Letter 25-pack; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Document envelope pack — Legal 25-pack",
+      "price_cents": 1099,
+      "weight_oz": 14,
+      "package": "one stated retail pack",
+      "id": "EXP-1001",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document envelope pack — Legal 25-pack; one stated retail pack."
+    },
+    {
+      "department": "Documentation",
+      "name": "Carbonless receipt book — Duplicate",
+      "price_cents": 699,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-1002",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Carbonless receipt book — Duplicate; one unit."
+    },
+    {
+      "department": "Documentation",
+      "name": "Carbonless receipt book — Triplicate",
+      "price_cents": 799,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-1003",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Carbonless receipt book — Triplicate; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Document archive box — Letter",
+      "price_cents": 999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-1004",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document archive box — Letter; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Document archive box — Legal",
+      "price_cents": 1199,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-1005",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document archive box — Legal; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "File folder pack — Letter 25-pack",
+      "price_cents": 1299,
+      "weight_oz": 24,
+      "package": "one stated retail pack",
+      "id": "EXP-1006",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "File folder pack — Letter 25-pack; one stated retail pack."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "File folder pack — Legal 25-pack",
+      "price_cents": 1599,
+      "weight_oz": 29,
+      "package": "one stated retail pack",
+      "id": "EXP-1007",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "File folder pack — Legal 25-pack; one stated retail pack."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Ring binder — 1 inch",
+      "price_cents": 699,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1008",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ring binder — 1 inch; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Ring binder — 3 inch",
+      "price_cents": 799,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-1009",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ring binder — 3 inch; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Document sleeve pack — 25-pack",
+      "price_cents": 899,
+      "weight_oz": 8,
+      "package": "one stated retail pack",
+      "id": "EXP-1010",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document sleeve pack — 25-pack; one stated retail pack."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Document sleeve pack — 50-pack",
+      "price_cents": 1099,
+      "weight_oz": 10,
+      "package": "one stated retail pack",
+      "id": "EXP-1011",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document sleeve pack — 50-pack; one stated retail pack."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Tamper-evident document bag — Small 10-pack",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-1012",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tamper-evident document bag — Small 10-pack; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Tamper-evident document bag — Large 10-pack",
+      "price_cents": 1599,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-1013",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tamper-evident document bag — Large 10-pack; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Numbered inventory tag pack — 50-pack",
+      "price_cents": 999,
+      "weight_oz": 6,
+      "package": "one stated retail pack",
+      "id": "EXP-1014",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Numbered inventory tag pack — 50-pack; one stated retail pack."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Numbered inventory tag pack — 100-pack",
+      "price_cents": 1199,
+      "weight_oz": 7,
+      "package": "one stated retail pack",
+      "id": "EXP-1015",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Numbered inventory tag pack — 100-pack; one stated retail pack."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Evidence label roll — 100 labels",
+      "price_cents": 999,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-1016",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Evidence label roll — 100 labels; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Evidence label roll — 250 labels",
+      "price_cents": 1199,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-1017",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Evidence label roll — 250 labels; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Lockable document case — Letter",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-1018",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lockable document case — Letter; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Lockable document case — Legal",
+      "price_cents": 4799,
+      "weight_oz": 77,
+      "package": "one unit",
+      "id": "EXP-1019",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Lockable document case — Legal; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Fire-resistant document pouch — Letter",
+      "price_cents": 2499,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1020",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fire-resistant document pouch — Letter; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Fire-resistant document pouch — Legal",
+      "price_cents": 2999,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-1021",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Fire-resistant document pouch — Legal; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Portable file organizer — 13 pockets",
+      "price_cents": 1999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-1022",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable file organizer — 13 pockets; one unit."
+    },
+    {
+      "department": "Evidence and records",
+      "name": "Portable file organizer — 26 pockets",
+      "price_cents": 2399,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-1023",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable file organizer — 26 pockets; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laser printer — Monochrome",
+      "price_cents": 14999,
+      "weight_oz": 288,
+      "package": "one unit",
+      "id": "EXP-1024",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laser printer — Monochrome; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laser printer — Duplex monochrome",
+      "price_cents": 17999,
+      "weight_oz": 346,
+      "package": "one unit",
+      "id": "EXP-1025",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laser printer — Duplex monochrome; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Inkjet printer — Basic color",
+      "price_cents": 8999,
+      "weight_oz": 176,
+      "package": "one unit",
+      "id": "EXP-1026",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Inkjet printer — Basic color; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Inkjet printer — Multifunction",
+      "price_cents": 10799,
+      "weight_oz": 211,
+      "package": "one unit",
+      "id": "EXP-1027",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Inkjet printer — Multifunction; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Document scanner — Portable",
+      "price_cents": 12999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-1028",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document scanner — Portable; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Document scanner — Sheet-fed",
+      "price_cents": 15599,
+      "weight_oz": 77,
+      "package": "one unit",
+      "id": "EXP-1029",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document scanner — Sheet-fed; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Printer paper ream — Letter 500 sheets",
+      "price_cents": 699,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-1030",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Printer paper ream — Letter 500 sheets; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Printer paper ream — Legal 500 sheets",
+      "price_cents": 799,
+      "weight_oz": 96,
+      "package": "one unit",
+      "id": "EXP-1031",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Printer paper ream — Legal 500 sheets; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laser toner cartridge — Standard yield",
+      "price_cents": 4999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-1032",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laser toner cartridge — Standard yield; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laser toner cartridge — High yield",
+      "price_cents": 5999,
+      "weight_oz": 29,
+      "package": "one unit",
+      "id": "EXP-1033",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laser toner cartridge — High yield; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Ink cartridge set — Black",
+      "price_cents": 3999,
+      "weight_oz": 8,
+      "package": "one stated retail pack",
+      "id": "EXP-1034",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ink cartridge set — Black; one stated retail pack."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Ink cartridge set — Color",
+      "price_cents": 4799,
+      "weight_oz": 10,
+      "package": "one stated retail pack",
+      "id": "EXP-1035",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ink cartridge set — Color; one stated retail pack."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Thermal label printer — Desktop",
+      "price_cents": 6999,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-1036",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Thermal label printer — Desktop; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Thermal label printer — Portable",
+      "price_cents": 8399,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1037",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Thermal label printer — Portable; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Thermal label roll — Address",
+      "price_cents": 999,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-1038",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Thermal label roll — Address; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Thermal label roll — Inventory",
+      "price_cents": 1199,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-1039",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Thermal label roll — Inventory; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laminator — 9 inch",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1040",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laminator — 9 inch; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laminator — 12 inch",
+      "price_cents": 4799,
+      "weight_oz": 58,
+      "package": "one unit",
+      "id": "EXP-1041",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laminator — 12 inch; one unit."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laminating pouch pack — Letter 25-pack",
+      "price_cents": 1299,
+      "weight_oz": 16,
+      "package": "one stated retail pack",
+      "id": "EXP-1042",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laminating pouch pack — Letter 25-pack; one stated retail pack."
+    },
+    {
+      "department": "Printing and scanning",
+      "name": "Laminating pouch pack — Legal 25-pack",
+      "price_cents": 1599,
+      "weight_oz": 19,
+      "package": "one stated retail pack",
+      "id": "EXP-1043",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laminating pouch pack — Legal 25-pack; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Cash box — Small",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1044",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cash box — Small; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Cash box — Large",
+      "price_cents": 2999,
+      "weight_oz": 58,
+      "package": "one unit",
+      "id": "EXP-1045",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cash box — Large; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Receipt printer — USB",
+      "price_cents": 8999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1046",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Receipt printer — USB; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Receipt printer — Network",
+      "price_cents": 10799,
+      "weight_oz": 58,
+      "package": "one unit",
+      "id": "EXP-1047",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Receipt printer — Network; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Barcode reader — Wired",
+      "price_cents": 4999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1048",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Barcode reader — Wired; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Barcode reader — Wireless",
+      "price_cents": 5999,
+      "weight_oz": 14,
+      "package": "one unit",
+      "id": "EXP-1049",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Barcode reader — Wireless; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Desktop calculator — Basic",
+      "price_cents": 1299,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-1050",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desktop calculator — Basic; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Desktop calculator — Printing",
+      "price_cents": 1599,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-1051",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desktop calculator — Printing; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Shipping scale — 25 lb capacity",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1052",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shipping scale — 25 lb capacity; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Shipping scale — 100 lb capacity",
+      "price_cents": 4799,
+      "weight_oz": 58,
+      "package": "one unit",
+      "id": "EXP-1053",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shipping scale — 100 lb capacity; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Packing tape dispenser — Handheld",
+      "price_cents": 1299,
+      "weight_oz": 16,
+      "package": "one stated retail pack",
+      "id": "EXP-1054",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Packing tape dispenser — Handheld; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Packing tape dispenser — Desktop",
+      "price_cents": 1599,
+      "weight_oz": 19,
+      "package": "one stated retail pack",
+      "id": "EXP-1055",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Packing tape dispenser — Desktop; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Shipping label pack — 100 labels",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "one stated retail pack",
+      "id": "EXP-1056",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shipping label pack — 100 labels; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Shipping label pack — 250 labels",
+      "price_cents": 1599,
+      "weight_oz": 14,
+      "package": "one stated retail pack",
+      "id": "EXP-1057",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shipping label pack — 250 labels; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Padded mailing envelope pack — Small 10-pack",
+      "price_cents": 999,
+      "weight_oz": 12,
+      "package": "one stated retail pack",
+      "id": "EXP-1058",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Padded mailing envelope pack — Small 10-pack; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Padded mailing envelope pack — Large 10-pack",
+      "price_cents": 1199,
+      "weight_oz": 14,
+      "package": "one stated retail pack",
+      "id": "EXP-1059",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Padded mailing envelope pack — Large 10-pack; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Corrugated shipping carton pack — Small 10-pack",
+      "price_cents": 1999,
+      "weight_oz": 80,
+      "package": "one stated retail pack",
+      "id": "EXP-1060",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Corrugated shipping carton pack — Small 10-pack; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Corrugated shipping carton pack — Medium 10-pack",
+      "price_cents": 2399,
+      "weight_oz": 96,
+      "package": "one stated retail pack",
+      "id": "EXP-1061",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Corrugated shipping carton pack — Medium 10-pack; one stated retail pack."
+    },
+    {
+      "department": "Business operations",
+      "name": "Inventory count sheet pad — 50 sheets",
+      "price_cents": 699,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1062",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Inventory count sheet pad — 50 sheets; one unit."
+    },
+    {
+      "department": "Business operations",
+      "name": "Inventory count sheet pad — 100 sheets",
+      "price_cents": 799,
+      "weight_oz": 14,
+      "package": "one unit",
+      "id": "EXP-1063",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Inventory count sheet pad — 100 sheets; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Desk telephone — Corded",
+      "price_cents": 2999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-1064",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desk telephone — Corded; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Desk telephone — Cordless",
+      "price_cents": 3599,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-1065",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desk telephone — Cordless; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "USB headset — Single ear",
+      "price_cents": 2999,
+      "weight_oz": 8,
+      "package": "one stated retail pack",
+      "id": "EXP-1066",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "USB headset — Single ear; one stated retail pack."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "USB headset — Dual ear",
+      "price_cents": 3599,
+      "weight_oz": 10,
+      "package": "one stated retail pack",
+      "id": "EXP-1067",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "USB headset — Dual ear; one stated retail pack."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Conference speakerphone — USB",
+      "price_cents": 6999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1068",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Conference speakerphone — USB; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Conference speakerphone — Bluetooth",
+      "price_cents": 8399,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-1069",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Conference speakerphone — Bluetooth; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Webcam — 720p",
+      "price_cents": 3999,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-1070",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Webcam — 720p; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Webcam — 1080p",
+      "price_cents": 4799,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-1071",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Webcam — 1080p; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Presentation remote — Basic",
+      "price_cents": 1999,
+      "weight_oz": 3,
+      "package": "one unit",
+      "id": "EXP-1072",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Presentation remote — Basic; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Presentation remote — Rechargeable",
+      "price_cents": 2399,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-1073",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Presentation remote — Rechargeable; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Portable whiteboard — 18×24 inch",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-1074",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable whiteboard — 18×24 inch; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Portable whiteboard — 24×36 inch",
+      "price_cents": 4799,
+      "weight_oz": 77,
+      "package": "one unit",
+      "id": "EXP-1075",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable whiteboard — 24×36 inch; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Dry erase marker set — 4-pack",
+      "price_cents": 899,
+      "weight_oz": 5,
+      "package": "one stated retail pack",
+      "id": "EXP-1076",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dry erase marker set — 4-pack; one stated retail pack."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Dry erase marker set — 8-pack",
+      "price_cents": 1099,
+      "weight_oz": 6,
+      "package": "one stated retail pack",
+      "id": "EXP-1077",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dry erase marker set — 8-pack; one stated retail pack."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Bulletin board — Cork",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-1078",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bulletin board — Cork; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Bulletin board — Fabric",
+      "price_cents": 2999,
+      "weight_oz": 58,
+      "package": "one unit",
+      "id": "EXP-1079",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bulletin board — Fabric; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Meeting flip chart pad — Plain",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-1080",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Meeting flip chart pad — Plain; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Meeting flip chart pad — Grid",
+      "price_cents": 1799,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-1081",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Meeting flip chart pad — Grid; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Desktop microphone — USB",
+      "price_cents": 3999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1082",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desktop microphone — USB; one unit."
+    },
+    {
+      "department": "Communications and presentation",
+      "name": "Desktop microphone — USB with stand",
+      "price_cents": 4799,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-1083",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desktop microphone — USB with stand; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Paper shredder — Cross-cut",
+      "price_cents": 5999,
+      "weight_oz": 160,
+      "package": "one unit",
+      "id": "EXP-1084",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Paper shredder — Cross-cut; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Paper shredder — Micro-cut",
+      "price_cents": 7199,
+      "weight_oz": 192,
+      "package": "one unit",
+      "id": "EXP-1085",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Paper shredder — Micro-cut; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Stapler — Standard",
+      "price_cents": 999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-1086",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stapler — Standard; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Stapler — Heavy duty",
+      "price_cents": 1199,
+      "weight_oz": 14,
+      "package": "one unit",
+      "id": "EXP-1087",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stapler — Heavy duty; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Staple pack — Standard 5000",
+      "price_cents": 499,
+      "weight_oz": 6,
+      "package": "one stated retail pack",
+      "id": "EXP-1088",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Staple pack — Standard 5000; one stated retail pack."
+    },
+    {
+      "department": "Office utility",
+      "name": "Staple pack — Heavy duty 1000",
+      "price_cents": 599,
+      "weight_oz": 7,
+      "package": "one stated retail pack",
+      "id": "EXP-1089",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Staple pack — Heavy duty 1000; one stated retail pack."
+    },
+    {
+      "department": "Office utility",
+      "name": "Hole punch — Two-hole",
+      "price_cents": 1299,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1090",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hole punch — Two-hole; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Hole punch — Three-hole",
+      "price_cents": 1599,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-1091",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hole punch — Three-hole; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Scissors — 7 inch",
+      "price_cents": 699,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-1092",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Scissors — 7 inch; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Scissors — 9 inch",
+      "price_cents": 799,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-1093",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Scissors — 9 inch; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Paper trimmer — 12 inch",
+      "price_cents": 2499,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-1094",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Paper trimmer — 12 inch; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Paper trimmer — 15 inch",
+      "price_cents": 2999,
+      "weight_oz": 38,
+      "package": "one unit",
+      "id": "EXP-1095",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Paper trimmer — 15 inch; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Rubber stamp — Received",
+      "price_cents": 1299,
+      "weight_oz": 4,
+      "package": "one unit",
+      "id": "EXP-1096",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rubber stamp — Received; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Rubber stamp — Paid",
+      "price_cents": 1599,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-1097",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rubber stamp — Paid; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Date stamp — Manual",
+      "price_cents": 1499,
+      "weight_oz": 5,
+      "package": "one unit",
+      "id": "EXP-1098",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Date stamp — Manual; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Date stamp — Self-inking",
+      "price_cents": 1799,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-1099",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Date stamp — Self-inking; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Desktop tape dispenser — Standard",
+      "price_cents": 899,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1100",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desktop tape dispenser — Standard; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Desktop tape dispenser — Weighted",
+      "price_cents": 1099,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-1101",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desktop tape dispenser — Weighted; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Document magnifier — Handheld",
+      "price_cents": 1299,
+      "weight_oz": 6,
+      "package": "one unit",
+      "id": "EXP-1102",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document magnifier — Handheld; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Document magnifier — Page size",
+      "price_cents": 1599,
+      "weight_oz": 7,
+      "package": "one unit",
+      "id": "EXP-1103",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Document magnifier — Page size; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Portable power strip — 4 outlet",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-1104",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable power strip — 4 outlet; one unit."
+    },
+    {
+      "department": "Office utility",
+      "name": "Portable power strip — 6 outlet",
+      "price_cents": 2399,
+      "weight_oz": 19,
+      "package": "one unit",
+      "id": "EXP-1105",
+      "archetype": null,
+      "manufacturer": "OfficePoint",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Portable power strip — 6 outlet; one unit."
     }
   ],
   "listings": [
@@ -18101,6 +19809,494 @@
     {
       "retailer_id": "stride-athletics",
       "product_id": "EXP-0983"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0984"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0985"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0986"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0987"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0988"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0989"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0990"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0991"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0992"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0993"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0994"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0995"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0996"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0997"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0998"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-0999"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1000"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1001"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1002"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1003"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1004"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1005"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1006"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1007"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1008"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1009"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1010"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1011"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1012"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1013"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1014"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1015"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1016"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1017"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1018"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1019"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1020"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1021"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1022"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1023"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1024"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1025"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1026"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1027"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1028"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1029"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1030"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1031"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1032"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1033"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1034"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1035"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1036"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1037"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1038"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1039"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1040"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1041"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1042"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1043"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1044"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1045"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1046"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1047"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1048"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1049"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1050"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1051"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1052"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1053"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1054"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1055"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1056"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1057"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1058"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1059"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1060"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1061"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1062"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1063"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1064"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1065"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1066"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1067"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1068"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1069"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1070"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1071"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1072"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1073"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1074"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1075"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1076"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1077"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1078"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1079"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1080"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1081"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1082"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1083"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1084"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1085"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1086"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1087"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1088"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1089"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1090"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1091"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1092"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1093"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1094"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1095"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1096"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1097"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1098"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1099"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1100"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1101"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1102"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1103"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1104"
+    },
+    {
+      "retailer_id": "officepoint",
+      "product_id": "EXP-1105"
     }
   ],
   "scope_review": "Prioritize gameplay utility over exhaustive household retail; review Haven Home furniture and decorative variants before canonical approval."
