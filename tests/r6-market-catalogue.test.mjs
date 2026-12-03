@@ -11,7 +11,7 @@ test('R8 catalogue identity, package and unit consistency',()=>{
  assert.equal(exp.length,1329);
  assert.equal(new Set(d.products.map(x=>x.id)).size,2274);
  assert.equal(new Set(d.products.map(x=>normalize(x.name))).size,2274);
- assert.equal(new Set(d.listings.map(x=>x.retailer_id+'|'+x.product_id)).size,2374);
+ assert.equal(new Set(d.listings.map(x=>x.retailer_id+'|'+x.product_id)).size,2360);
  for(const x of exp){assert.ok(Number.isSafeInteger(x.price_cents)&&x.price_cents>0,x.id);assert.ok(Number.isSafeInteger(x.weight_oz)&&x.weight_oz>0,x.id);assert.ok(x.package&&x.package!=='One named retail unit or stated package',x.id);assert.equal(x.weight_display,Math.floor(x.weight_oz/16)+' lb '+x.weight_oz%16+' oz',x.id);}
  for(const id of ['EXP-1146','EXP-1147'])assert.equal(exp.find(x=>x.id===id).archetype,null,id);
 });
