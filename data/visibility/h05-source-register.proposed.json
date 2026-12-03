@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "policy": {
+    "default": "deny",
+    "classification": [
+      "public",
+      "player_safe_candidate",
+      "gm_only",
+      "mixed_review_required",
+      "proposed_internal",
+      "internal_source"
+    ],
+    "eraWindows": {
+      "core": [
+        2026,
+        2030
+      ],
+      "signalLost": [
+        2031,
+        2045
+      ],
+      "deadZone": [
+        2046,
+        null
+      ]
+    },
+    "publication": "Only approved explicit field or excerpt projections; source file classification never grants raw export.",
+    "dateGate": "Use actual in-world knowledge availability date, not document creation date; unknown dates deny automatic publication. 2051 atlas is not automatic player knowledge in 2046.",
+    "audiences": {
+      "website": "public only",
+      "playerHandbook": "approved public/player material for edition era",
+      "gmHandbook": "authorized GM material",
+      "gmCommand": "GM session scope; player export uses explicit allowlist",
+      "characterCreator": "approved character-facing rules and records",
+      "blackboxOS": "player-specific authorized projection; no GM payload in cache or transport"
+    },
+    "privateFields": [
+      "actualStock",
+      "gmNotes",
+      "privateIdentity",
+      "transactions",
+      "secretAffiliation",
+      "unrevealedEvidence",
+      "futureEvents"
+    ],
+    "publicFields": [
+      "id",
+      "name",
+      "regionId",
+      "settlementId",
+      "chainId",
+      "specialty",
+      "approvedPublicDescription"
+    ],
+    "sourceRepository": "Public repository is not a confidentiality boundary. Secret lore in public Git history is already accessible; projection gates prevent redistribution, not access to source."
+  },
+  "records": [
+    {
+      "path": "data/dead-zone/commerce-channels.proposed.json",
+      "classification": "proposed_internal",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "data/dead-zone/equipment-catalogue.proposed.json",
+      "classification": "proposed_internal",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "data/dead-zone/proprietor-identities.proposed.json",
+      "classification": "proposed_internal",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "data/dead-zone/settlement-payments.proposed.json",
+      "classification": "proposed_internal",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "data/dead-zone/settlement-pricing.proposed.json",
+      "classification": "proposed_internal",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "data/dead-zone/supplier-branches.json",
+      "classification": "internal_source",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "data/dead-zone/supplier-master-inventories.json",
+      "classification": "internal_source",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "data/dead-zone/supplier-operations.proposed.json",
+      "classification": "proposed_internal",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Structured source only; approved field-level projection required."
+    },
+    {
+      "path": "lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/core/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit classified or GM source."
+    },
+    {
+      "path": "lore/factions/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/00-MASTER-HISTORICAL-TIMELINE.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/01-GLOBAL-EVENTS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/01A-GLOBAL-EVENTS-IN-DEPTH.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/02-NOTABLE-PEOPLE.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Public biographical register; verify approval and campaign date before projection."
+    },
+    {
+      "path": "lore/history-expansion/02A-NOTABLE-PEOPLE-IN-DEPTH.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Public biographical register; verify approval and campaign date before projection."
+    },
+    {
+      "path": "lore/history-expansion/03-CONFLICTS-AND-INCIDENTS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/04-HISTORICAL-LOCATIONS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05-CORPORATE-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05A-CORPORATE-HISTORY-IN-DEPTH.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit classified or GM source."
+    },
+    {
+      "path": "lore/history-expansion/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit classified or GM source."
+    },
+    {
+      "path": "lore/history-expansion/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit classified or GM source."
+    },
+    {
+      "path": "lore/history-expansion/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/05J-CORPORATE-CONTINUITY-AUDIT.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/06-EVERYDAY-LIFE-AND-CULTURE.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/07-SIGNAL-LOST-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/08-DEAD-ZONE-HISTORY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    },
+    {
+      "path": "lore/history-expansion/09-HISTORY-INTEGRATION-REGISTER.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Requires section-level disclosure review; no raw publication."
+    }
+  ]
+}
