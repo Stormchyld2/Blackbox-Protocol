@@ -573,3 +573,5 @@ Read all 550 full records and compare each record's name, scope, governing skill
 | DZ-P-028 | Regional disaster recovery administration | Leadership (PRE); C6 | SL-P-004 Disaster logistics administration (I/I/II/III/IV by target le | PROVISIONAL |  |
 | DZ-P-029 | Reconstruction workforce development | Leadership (PRE); C6 | P-146 Human resources administration (I/I/II/III/IV by target level). | PROVISIONAL |  |
 | DZ-P-030 | Intersettlement treaty administration | Leadership (PRE); C6 | DZ-P-013 Regional intersettlement diplomacy (I/I/II/III/IV by target l | PROVISIONAL |  |
+
+**Historical snapshot:** all 43 REVIEW rows below have since been individually reconciled against the current catalogue in [Stage 1 reconciliation](STAGE1-COMPETENCY-RECONCILIATION.md). Preserve these original findings as audit history, not an active backlog. F09 records the intervening corrections. Human validation and the broader assessment-quality gate remain open.
