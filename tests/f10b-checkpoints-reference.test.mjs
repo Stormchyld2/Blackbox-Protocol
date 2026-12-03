@@ -39,5 +39,5 @@ console.log('F10B ruling assertions passed');
 const f07a=fs.readFileSync('docs/rules/characters/F07A-Personal-Identity-Age-and-Succession.md','utf8');
 eq(/\*\*Gentle\*\* \*\(optional rule, approved 2026-12-01\)\*/.test(f07a),true);
 eq(/\*\*No death\*\* \*\(optional rule, approved 2026-12-01\)\*/.test(f07a),true);
-eq(/\| \*\*Standard\*\* \| A character who reaches three boxes dies/.test(f07a),true);
+eq(/\| \*\*Standard\*\* \| A character who reaches the configured deterioration limit \(three boxes by default\) dies/.test(f07a),true);
 console.log('F07A death variant assertions passed');
