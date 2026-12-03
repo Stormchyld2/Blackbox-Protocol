@@ -3,10 +3,10 @@
  "status": "proposed",
  "baselineYear": 2051,
  "sources": {
-  "data/dead-zone/supplier-branches.json": "3ccc91585de520bc9edad9cc75476d591c29a06b",
-  "data/dead-zone/supplier-master-inventories.json": "d558803d9b1a1c39bbb03e99e940441f341ea78b",
-  "data/dead-zone/settlement-payments.proposed.json": "ffe21734c60fe6d005f846320df4c41f81d6c8a8",
-  "data/dead-zone/settlement-pricing.proposed.json": "52a4c4c6f8399027d2375697cc59e44c23048518"
+  "data/dead-zone/supplier-branches.json": "ac00c186144cf35e1258ee41bfe8bbb4a62abe2e",
+  "data/dead-zone/supplier-master-inventories.json": "98cc1d9bff52c6cc0621048828521dc96491b463",
+  "data/dead-zone/settlement-payments.proposed.json": "bc19802979c2d7b2c57fdfa92b519ed4be39c8ae",
+  "data/dead-zone/settlement-pricing.proposed.json": "beec288ab767ad84f2c381861c0dbe82a41d728e"
  },
  "policy": {
   "ownership": "Proposed operating arrangements only; no new faction membership, chain central ownership, named individual or legal rights inferred. Proprietor identity must be established in play or separately approved.",

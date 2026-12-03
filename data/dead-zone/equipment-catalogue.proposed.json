@@ -3,8 +3,8 @@
  "status": "proposed",
  "baselineYear": 2051,
  "sources": {
-  "inventoryBlob": "d558803d9b1a1c39bbb03e99e940441f341ea78b",
-  "coreCatalogueBlob": "f4ffc6f4a0df6e74616364078bb0ce438b0dc5f8"
+  "inventoryBlob": "98cc1d9bff52c6cc0621048828521dc96491b463",
+  "coreCatalogueBlob": "041afb654700838fcb08e54516ca785b0e3d1792"
  },
  "policy": {
   "legacy": "No Core listing is guaranteed routine retail; preserve exact SKU and package. Generic references need production review; branded or specialized goods are finite salvage or exceptional unless separately justified.",

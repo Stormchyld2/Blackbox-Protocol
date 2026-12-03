@@ -1,6 +1,6 @@
 # H05.06C — Trade and transportation evidence register
 
-Status: source-derived audit, 2051 baseline; no new lore. Settlement source blob 259877130c72cb48889ec311d44d756abc3ac4f6; regional source blob 1709389a4a8caf6a974747f563a91345a02f2403. Infrastructure, commercial relationships and geographic corridors are not verified operational point-to-point routes. No distance, travel duration, frequency, volume, safe passage, fuel availability or political control is implied. Use F18/F19/F22/F23 and GM-controlled campaign conditions for transactions and travel.
+Status: source-derived audit, 2051 baseline; no new lore. Settlement source blob 259877130c72cb48889ec311d44d756abc3ac4f6; regional source blob 6f2d7752d682f7daa7ced0b3fba544bb67a14f76. Infrastructure, commercial relationships and geographic corridors are not verified operational point-to-point routes. No distance, travel duration, frequency, volume, safe passage, fuel availability or political control is implied. Use F18/F19/F22/F23 and GM-controlled campaign conditions for transactions and travel.
 
 ## Regional corridor evidence
 

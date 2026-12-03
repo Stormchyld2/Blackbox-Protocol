@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "proposed",
   "baselineYear": 2051,
-  "sourceBlob": "3ccc91585de520bc9edad9cc75476d591c29a06b",
+  "sourceBlob": "ac00c186144cf35e1258ee41bfe8bbb4a62abe2e",
   "policy": {
     "localOnly": true,
     "universalExchangeRate": null,
