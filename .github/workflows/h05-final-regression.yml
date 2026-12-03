@@ -3,6 +3,9 @@ on:
   push:
     paths:
       - '.github/workflows/h05-final-regression.yml'
+      - 'data/visibility/**'
+      - 'lore/history-expansion/00-MASTER-HISTORICAL-TIMELINE.md'
+      - 'lore/history-expansion/02-NOTABLE-PEOPLE.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -54,6 +57,37 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/*.test.mjs
+  historical-registers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify approved leadership, founding dates and classified event corrections
+        run: |
+          python3 - <<'PY'
+          import pathlib,re
+          root=pathlib.Path('lore/history-expansion')
+          atlas=(root/'08A-DEAD-ZONE-REGIONAL-FORMATION.md').read_text()
+          people=(root/'02-NOTABLE-PEOPLE.md').read_text()
+          timeline=(root/'00-MASTER-HISTORICAL-TIMELINE.md').read_text()
+          region=None
+          rows=[]
+          for line in atlas.splitlines():
+              h=re.match(r'^## (DZ-R\d+) — ',line)
+              if h: region=h[1]
+              m=re.match(r'^- \*\*(.+?):\*\* Administrative center — (.+?)\. Formal founding — (.+?)\. 2051 leadership — (.+?), (.+?)\. Selection and vacancy — ',line)
+              if m: rows.append((region,m[1],m[3],m[4],m[5]))
+          assert len(rows)==23 and len({x[0] for x in rows})==21
+          assert len({x[1] for x in rows})==23
+          assert len([x for x in rows if 'Mercer' not in x[3]])==22
+          for reg,authority,year,name,role in rows:
+              assert f'| {name} | {authority} | {reg} | {role} |' in people, name
+              assert f'| {year} | {authority} | {reg} |' in timeline, authority
+          assert 'as of 2051, not as Core knowledge' in people
+          for name in ['01-GLOBAL-EVENTS.md','01A-GLOBAL-EVENTS-IN-DEPTH.md','02A-NOTABLE-PEOPLE-IN-DEPTH.md','03-CONFLICTS-AND-INCIDENTS.md','03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md','04A-HISTORICAL-LOCATIONS-IN-DEPTH.md','05A-CORPORATE-HISTORY-IN-DEPTH.md','07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md']:
+              body=(root/name).read_text()
+              assert not re.search(r'Fragmentation Audit|1991 Initiative|Blackbox Initiative|original Initiative',body,re.I),name
+          print('Verified 23 authorities, 24 officeholders across 21 regions, and eight corrected historical sources.')
+          PY
   release-gates:
     runs-on: ubuntu-latest
     steps:
