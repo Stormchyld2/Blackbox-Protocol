@@ -136,11 +136,7 @@ Completion order: A (equipment and economy) → B (survival and crafting) → C1
 - One region can be Signal Lost while another stays Blackbox Protocol. Recovery raises local indicators but never moves a campaign back an era.
 
 ### C2 Dead Zone timeframe
-**Ruling.** Approved as revised (2026-11-25). Default Dead Zone is 2–15 years after onset. Adults raised during the collapse are distinct from children born after it. Recorded in DESIGN-NOTES 8.2:
-- *Early (2–4 years):* most adults are transitional survivors; Refugee and Retired Specialist are natural; stores are still partly usable.
-- *Mid (5–9 years):* native trades emerge among people who were teenagers or young adults at onset; scarcity settles.
-- *Late (10–15 years):* adults raised during the collapse, who were children or teenagers at onset, have learned their trades entirely afterwards. Anyone born after onset is at most 15, a child or teenager, and not a default adult character. Settlements are rebuilding and old consumables are rare.
-- *Beyond 15 years:* GM variant. Adult characters born after onset become possible from about 18 years.
+**Ruling.** Superseded by H04 (2026-12-02), recorded in DESIGN-NOTES 8.2. Canonical Core spans 2026–2030; Signal Lost spans 2031–2045; Dead Zone begins in 2046, fifteen years after Signal Lost begins. The approved 10–15-year interval is measured from Signal Lost onset; 2046 is the canonical default boundary. Earlier transitional survival and emerging trades belong to Signal Lost rather than default Dead Zone bands. Adults raised during the crisis are distinct from children born after onset; at the canonical boundary the latter are at most 15 and are not default adult characters. Settlements may be rebuilding and old consumables rare. Alternate GM dates remain possible under F02.05.
 
 ### C3 Official collapse scenarios and canon
 **Ruling.** Develop three official collapse scenarios as independent alternatives. None is the mandatory explanation for every campaign. Recurring organizations, regions and the CindrixOps decision are developed together with them.

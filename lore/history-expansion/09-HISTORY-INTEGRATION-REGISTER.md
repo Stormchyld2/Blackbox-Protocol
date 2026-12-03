@@ -64,3 +64,7 @@ These chapters supply additional historical substance and links, but **do not** 
 - **Cross-references:** 05B classified corporate history; 05C institutional origin; Core GM Secret History; notes/CORPORATE-AND-RETAIL-GUIDE.md.
 - **Scope:** Other retailers retain short merchandise-focused histories; no new connection to Looking Glass or the Blackbox Initiative.
 - **Editorial caution:** Family and board names, exact share percentages and institute leadership beyond Malcolm are newly developed working details, not previously established in earlier core canon. No major historical event or fixed-era outcome is rewritten.
+
+## H05 disclosure ruling — 2026-12-02
+
+Creator-approved: the 1991 Blackbox Initiative and the 2017 Fragmentation Audit are classified. Their existence, authorization, internal relationships, findings and recommendations are not established public knowledge. Public accounts may describe ordinary contracting, documented scandals and oversight debates without identifying either classified event or confirming its conclusions. Later eras do not automatically declassify these records; discovery requires campaign-specific evidence or an explicitly approved disclosure. This ruling supersedes contradictory player-safe labels and claims in earlier drafts; historical event dates and GM canon remain unchanged.

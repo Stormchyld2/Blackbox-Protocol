@@ -29,7 +29,7 @@ The historical trajectory is a baseline for linked three-era campaigns, not a ma
 
 Ages are approximate until birthdays are fixed. **Proposed canonical founder death: 2034**, age 69–70, with 2033–2035 as a permissible editorial adjustment if Signal Lost's detailed chronology requires it. Elias does not need to survive into Dead Zone; his memory does.
 
-## Core: 2008–2026 — a ranch, not a state
+## Pre-Core history and January 2026 Core baseline — a ranch, not a state
 
 **2008 — Establishment.** Elias purchases an existing **135-acre cattle ranch** and develops a community around the ongoing cattle operation. The property was already a cattle ranch before Mercer acquired it, but **his explicit purpose in buying it was to construct a survivalist compound**. He plans the community, housing, workshops, storage, security, and preparedness infrastructure from the outset; construction and expansion occur in phases. The cattle herd provides both **food self-reliance and income to fund the compound**, alongside any other legitimate sources of revenue. Early operations combine livestock, food cultivation, maintenance, religious gatherings, and practical emergency instruction. The ranch's name reflects his belief that families preserve skills and responsibility by practicing them. He rejects public claims that the property is a sovereign enclave.
 
@@ -52,7 +52,7 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 - **Caleb Voss:** Local agricultural cooperative organizer who resists attempts to control access across independent properties.
 - **Sofia Valdez:** Regional emergency-management professional who distinguishes legitimate volunteer preparedness from unaccountable private enforcement.
 
-## The Mercer Succession: proposed 2027–2035 sequence
+## The Mercer Succession: proposed 2027–2035 sequence (late Core 2027–2030; Signal Lost 2031–2035)
 
 **2027 — The charter dispute.** Nathan and Rebecca push for a written governing covenant that ties residence, work assignments, community schooling, and security obligations more closely to membership. Elias favors a simpler voluntary association. Members divide over whether formal rules protect families or restrict their ability to leave.
 
@@ -116,7 +116,7 @@ Some older residents still say **Heritage Ranch** rather than **The Heritage Set
 
 **Core player history (2026):** Founding in 2008; voluntary agricultural and religious mission; public growth and controversies; Elias, Nathan, Rebecca and their current roles; no future outcomes. Public sources do not know that the ranch will become a territorial regime.
 
-**Signal Lost player history (2031–2045):** The succession, 2029 renaming, contested membership code, relief operations, regional expansion, and documented conflicts as they become known. Rumors, official accounts, and independent witnesses may disagree on specific incidents.
+**Signal Lost player history (2031–2045):** Late-Core background (2027–2030): the succession, 2029 renaming and contested membership code; Signal Lost developments (2031 onward): relief operations, regional expansion and documented conflicts as they become known. Rumors, official accounts, and independent witnesses may disagree on specific incidents.
 
 **Dead Zone player history (2046 onward):** The Heritage Settlement is an established territorial authority with Nathan and Rebecca as joint rulers. Its administrative reach, coercive practices, economic competence, resistance movements, and conflicting accounts of Elias's legacy are publicly observable to those in or near its territory.
 

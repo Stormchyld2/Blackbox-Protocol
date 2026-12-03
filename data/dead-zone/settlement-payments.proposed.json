@@ -1,0 +1,2237 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "baselineYear": 2051,
+  "sourceBlob": "3ccc91585de520bc9edad9cc75476d591c29a06b",
+  "policy": {
+    "localOnly": true,
+    "universalExchangeRate": null,
+    "foreignCurrency": "Only by explicit transaction-specific consent; no automatic conversion.",
+    "barter": "Both parties specify item identity, quantity, unit, condition and consent before exchange.",
+    "labor": "Accepted only by prior agreement; record task, duration, completion and compensation; no automatic conversion between hours and accounting units.",
+    "issuer": "Proposed local market accounting arrangement, not a new faction or political jurisdiction. No guaranteed redemption in goods or universal acceptance.",
+    "pricing": "Integer local units or explicit barter quote; prices not established in this register."
+  },
+  "settlements": [
+    {
+      "settlementId": "DZ-SET-001",
+      "regionId": "DZ-R01",
+      "name": "Fenwick",
+      "economicAnchor": "Rail salvage; repair",
+      "primaryMode": "scrip",
+      "currency": {
+        "id": "DZ-CUR-001",
+        "name": "Fenwick market scrip",
+        "type": "scrip",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-001",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-001",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-002",
+      "regionId": "DZ-R01",
+      "name": "Alder Crossing",
+      "economicAnchor": "Grain; seeds",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-002",
+        "name": "Alder Crossing cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-002",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-002",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-003",
+      "regionId": "DZ-R01",
+      "name": "Port Aldane",
+      "economicAnchor": "Dock and warehouse services",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-003",
+        "name": "Port Aldane market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-003",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-003",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-004",
+      "regionId": "DZ-R01",
+      "name": "Kestrel Bay",
+      "economicAnchor": "Dried fish; rope; boat repair",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-005",
+      "regionId": "DZ-R01",
+      "name": "Saint-Laurent Haven",
+      "economicAnchor": "River loading; workshops",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-005",
+        "name": "Saint-Laurent Haven market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-005",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-005",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-006",
+      "regionId": "DZ-R02",
+      "name": "The Heritage Settlement",
+      "economicAnchor": "Cattle ranch origins; distribution services",
+      "primaryMode": "scrip",
+      "currency": {
+        "id": "DZ-CUR-006",
+        "name": "The Heritage Settlement market scrip",
+        "type": "scrip",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-006",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-006",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-007",
+      "regionId": "DZ-R02",
+      "name": "Red Fork",
+      "economicAnchor": "Grain storage",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-007",
+        "name": "Red Fork cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-007",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-007",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-008",
+      "regionId": "DZ-R02",
+      "name": "Prairie Junction",
+      "economicAnchor": "Rail junction; grain handling",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-008",
+        "name": "Prairie Junction market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-008",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-008",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-009",
+      "regionId": "DZ-R02",
+      "name": "Cedar Weir",
+      "economicAnchor": "Treated water; filtration materials",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-009",
+        "name": "Cedar Weir market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-009",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-009",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-010",
+      "regionId": "DZ-R03",
+      "name": "Hollis Gap",
+      "economicAnchor": "Hydroelectric power; repairs",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-010",
+        "name": "Hollis Gap labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-010",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-010",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-011",
+      "regionId": "DZ-R03",
+      "name": "Rainward",
+      "economicAnchor": "Timber harvest; sawmills",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-012",
+      "regionId": "DZ-R03",
+      "name": "Juniper Gate",
+      "economicAnchor": "Caravan passage; well access",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-013",
+      "regionId": "DZ-R03",
+      "name": "Estuary Point",
+      "economicAnchor": "River docks; infrastructure services",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-013",
+        "name": "Estuary Point market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-013",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-013",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-014",
+      "regionId": "DZ-R04",
+      "name": "Tamarack Station",
+      "economicAnchor": "Charcoal; timber; tool handles",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-015",
+      "regionId": "DZ-R04",
+      "name": "Aurora Landing",
+      "economicAnchor": "Emergency supply and communications",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-015",
+        "name": "Aurora Landing labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-015",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-015",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-016",
+      "regionId": "DZ-R04",
+      "name": "Copper Inlet",
+      "economicAnchor": "Fish drying; vessel repair; winter storage",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-017",
+      "regionId": "DZ-R05",
+      "name": "Sierra Cistern",
+      "economicAnchor": "Water collection; filtration; ceramics",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-017",
+        "name": "Sierra Cistern market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-017",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-017",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-018",
+      "regionId": "DZ-R05",
+      "name": "Cayo Junction",
+      "economicAnchor": "Farming; seed exchange",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-018",
+        "name": "Cayo Junction cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-018",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-018",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-019",
+      "regionId": "DZ-R05",
+      "name": "Canal Haven",
+      "economicAnchor": "Canal maintenance; warehousing",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-019",
+        "name": "Canal Haven market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-019",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-019",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-020",
+      "regionId": "DZ-R06",
+      "name": "Cane Quay",
+      "economicAnchor": "Diversified food production; storage",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-020",
+        "name": "Cane Quay cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-020",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-020",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-021",
+      "regionId": "DZ-R06",
+      "name": "Blue Anchorage",
+      "economicAnchor": "Fishing; repair; preservation",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-022",
+      "regionId": "DZ-R06",
+      "name": "Windward Cistern",
+      "economicAnchor": "Rainwater collection; filtration; maritime trade",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-022",
+        "name": "Windward Cistern market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-022",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-022",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-023",
+      "regionId": "DZ-R07",
+      "name": "Orinoco Landing",
+      "economicAnchor": "River terminal; agricultural trade",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-023",
+        "name": "Orinoco Landing market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-023",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-023",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-024",
+      "regionId": "DZ-R07",
+      "name": "Guiana Landing",
+      "economicAnchor": "Timber harvest; coastal trade",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-025",
+      "regionId": "DZ-R07",
+      "name": "Rio Claro Depot",
+      "economicAnchor": "River freight; warehousing",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-025",
+        "name": "Rio Claro Depot market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-025",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-025",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-026",
+      "regionId": "DZ-R07",
+      "name": "Magdalena Crossing",
+      "economicAnchor": "Agricultural market; river crossing",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-027",
+      "regionId": "DZ-R08",
+      "name": "Piedra Alta",
+      "economicAnchor": "Terrace farming; seeds; irrigation",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-027",
+        "name": "Piedra Alta cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-027",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-027",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-028",
+      "regionId": "DZ-R08",
+      "name": "Quebrada Wells",
+      "economicAnchor": "Spring access; irrigation repair",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-028",
+        "name": "Quebrada Wells labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-028",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-028",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-029",
+      "regionId": "DZ-R08",
+      "name": "Altiplano Forge",
+      "economicAnchor": "Agricultural tools; hardware workshops",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-029",
+        "name": "Altiplano Forge labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-029",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-029",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-030",
+      "regionId": "DZ-R09",
+      "name": "Pampa Gate",
+      "economicAnchor": "Grain distribution",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-030",
+        "name": "Pampa Gate cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-030",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-030",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-031",
+      "regionId": "DZ-R09",
+      "name": "Austral Quay",
+      "economicAnchor": "Fishing; preservation; vessel restoration",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-032",
+      "regionId": "DZ-R09",
+      "name": "Willow Ferry",
+      "economicAnchor": "Ferry passage; storage; repair workers",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-032",
+        "name": "Willow Ferry market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-032",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-032",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-033",
+      "regionId": "DZ-R10",
+      "name": "Wrenford",
+      "economicAnchor": "Agriculture; food distribution",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-033",
+        "name": "Wrenford cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-033",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-033",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-034",
+      "regionId": "DZ-R10",
+      "name": "Marais Gate",
+      "economicAnchor": "Drainage; water system restoration",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-034",
+        "name": "Marais Gate labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-034",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-034",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-035",
+      "regionId": "DZ-R10",
+      "name": "Ribeira Haven",
+      "economicAnchor": "Fishing; harbor preservation workshops",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-036",
+      "regionId": "DZ-R10",
+      "name": "Polder Exchange",
+      "economicAnchor": "Drainage; cargo handling",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-036",
+        "name": "Polder Exchange market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-036",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-036",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-037",
+      "regionId": "DZ-R11",
+      "name": "Fjord Relay",
+      "economicAnchor": "Utility and communications services; workshops",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-037",
+        "name": "Fjord Relay labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-037",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-037",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-038",
+      "regionId": "DZ-R11",
+      "name": "Birch Weir",
+      "economicAnchor": "Woodworking; winter fuel reserves",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-039",
+      "regionId": "DZ-R11",
+      "name": "Basalt Harbor",
+      "economicAnchor": "Fishing; preservation; repairs",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-040",
+      "regionId": "DZ-R12",
+      "name": "Iron Weir",
+      "economicAnchor": "Industrial and water-powered workshops",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-040",
+        "name": "Iron Weir labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-040",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-040",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-041",
+      "regionId": "DZ-R12",
+      "name": "Vistula Granary",
+      "economicAnchor": "Grain storage; harvesting; seed protection",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-041",
+        "name": "Vistula Granary cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-041",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-041",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-042",
+      "regionId": "DZ-R12",
+      "name": "Alpine Gate",
+      "economicAnchor": "Mountain transit; shelter; storage; repair",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-042",
+        "name": "Alpine Gate market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-042",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-042",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-043",
+      "regionId": "DZ-R13",
+      "name": "Reed Crossing",
+      "economicAnchor": "Grain storage; merchant passage",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-044",
+      "regionId": "DZ-R13",
+      "name": "Stone Quay",
+      "economicAnchor": "Fishing; harbor warehousing; preservation",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-045",
+      "regionId": "DZ-R13",
+      "name": "Dnieper Haven",
+      "economicAnchor": "Industrial workshops; river transport",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-045",
+        "name": "Dnieper Haven market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-045",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-045",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-046",
+      "regionId": "DZ-R13",
+      "name": "Apennine Wells",
+      "economicAnchor": "Water conservation; filtration",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-046",
+        "name": "Apennine Wells market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-046",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-046",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-047",
+      "regionId": "DZ-R14",
+      "name": "Atlas Cistern",
+      "economicAnchor": "Water collection; farming; filtration",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-047",
+        "name": "Atlas Cistern cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-047",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-047",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-048",
+      "regionId": "DZ-R14",
+      "name": "Salt Gate",
+      "economicAnchor": "Caravan market; storage; shelter",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-049",
+      "regionId": "DZ-R14",
+      "name": "Delta Granary",
+      "economicAnchor": "Irrigation; grain distribution",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-049",
+        "name": "Delta Granary cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-049",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-049",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-050",
+      "regionId": "DZ-R15",
+      "name": "Sahel Wells",
+      "economicAnchor": "Well access; water infrastructure",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-050",
+        "name": "Sahel Wells market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-050",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-050",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-051",
+      "regionId": "DZ-R15",
+      "name": "Volta Granary",
+      "economicAnchor": "Seed and food reserves; workshops; markets",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-051",
+        "name": "Volta Granary cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-051",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-051",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-052",
+      "regionId": "DZ-R15",
+      "name": "Mangrove Quay",
+      "economicAnchor": "Coastal cargo; repair services",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-052",
+        "name": "Mangrove Quay market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-052",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-052",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-053",
+      "regionId": "DZ-R16",
+      "name": "Rift Cistern",
+      "economicAnchor": "Water infrastructure; technical training",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-053",
+        "name": "Rift Cistern labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-053",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-053",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-054",
+      "regionId": "DZ-R16",
+      "name": "Lake Reed",
+      "economicAnchor": "Fishing; preservation; boat workshops",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-055",
+      "regionId": "DZ-R16",
+      "name": "Cape Breakwater",
+      "economicAnchor": "Harbor services; industrial repair",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-055",
+        "name": "Cape Breakwater market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-055",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-055",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-056",
+      "regionId": "DZ-R17",
+      "name": "Cedar Terrace",
+      "economicAnchor": "Terrace agriculture; irrigation; pooled equipment",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-056",
+        "name": "Cedar Terrace cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-056",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-056",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-057",
+      "regionId": "DZ-R17",
+      "name": "Salt Cistern",
+      "economicAnchor": "Water storage; filtration",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-057",
+        "name": "Salt Cistern market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-057",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-057",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-058",
+      "regionId": "DZ-R17",
+      "name": "Zagros Gate",
+      "economicAnchor": "Caravan market; storage; workshops",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-059",
+      "regionId": "DZ-R17",
+      "name": "Gulf Anchorage",
+      "economicAnchor": "Fishing; cargo; vessel maintenance",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-059",
+        "name": "Gulf Anchorage market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-059",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-059",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-060",
+      "regionId": "DZ-R18",
+      "name": "Steppe Relay",
+      "economicAnchor": "Transport and communications; caravan services",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-060",
+        "name": "Steppe Relay market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-060",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-060",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-061",
+      "regionId": "DZ-R18",
+      "name": "Orchard Gate",
+      "economicAnchor": "Orchard agriculture; produce storage and trade",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-061",
+        "name": "Orchard Gate cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-061",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-061",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-062",
+      "regionId": "DZ-R18",
+      "name": "Pamir Cistern",
+      "economicAnchor": "Water channels; storage maintenance",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-062",
+        "name": "Pamir Cistern labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-062",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-062",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-063",
+      "regionId": "DZ-R19",
+      "name": "Indus Weir",
+      "economicAnchor": "Irrigation; water access; farming",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-063",
+        "name": "Indus Weir cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-063",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-063",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-064",
+      "regionId": "DZ-R19",
+      "name": "Deccan Granary",
+      "economicAnchor": "Grain processing; seed reserves",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-064",
+        "name": "Deccan Granary cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-064",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-064",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-065",
+      "regionId": "DZ-R19",
+      "name": "Terai Gate",
+      "economicAnchor": "Agricultural market; transport junction",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-066",
+      "regionId": "DZ-R19",
+      "name": "Delta Reed",
+      "economicAnchor": "Fishing; farming; elevated storage; preservation",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-066",
+        "name": "Delta Reed cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-066",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-066",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-067",
+      "regionId": "DZ-R19",
+      "name": "Cinnamon Quay",
+      "economicAnchor": "Agricultural storage; small-scale shipping",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-067",
+        "name": "Cinnamon Quay market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-067",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-067",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-068",
+      "regionId": "DZ-R20",
+      "name": "Jade Weir",
+      "economicAnchor": "Industrial and water infrastructure; hardware supply",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-068",
+        "name": "Jade Weir labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-068",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-068",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-069",
+      "regionId": "DZ-R20",
+      "name": "Cedar Harbor",
+      "economicAnchor": "Fishing; boat restoration; preservation",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-070",
+      "regionId": "DZ-R20",
+      "name": "Han Relay",
+      "economicAnchor": "Power maintenance; communications; repairs",
+      "primaryMode": "labor",
+      "currency": {
+        "id": "DZ-CUR-070",
+        "name": "Han Relay labor credit",
+        "type": "labor",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-070",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-070",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-071",
+      "regionId": "DZ-R20",
+      "name": "Mekong Granary",
+      "economicAnchor": "Crops; seeds; storage",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-071",
+        "name": "Mekong Granary cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-071",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-071",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-072",
+      "regionId": "DZ-R20",
+      "name": "Teak Crossing",
+      "economicAnchor": "Timber; charcoal",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-073",
+      "regionId": "DZ-R20",
+      "name": "Strait Anchorage",
+      "economicAnchor": "Cargo storage; harbor repairs",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-073",
+        "name": "Strait Anchorage market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-073",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-073",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-074",
+      "regionId": "DZ-R20",
+      "name": "Island Cistern",
+      "economicAnchor": "Reservoirs; rainwater supply",
+      "primaryMode": "chits",
+      "currency": {
+        "id": "DZ-CUR-074",
+        "name": "Island Cistern market chit",
+        "type": "chits",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-074",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-074",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-075",
+      "regionId": "DZ-R21",
+      "name": "Red Earth Wells",
+      "economicAnchor": "Water pumping and storage; pastoral trade",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-076",
+      "regionId": "DZ-R21",
+      "name": "Southern Grain Gate",
+      "economicAnchor": "Grain storage; agricultural equipment; distribution",
+      "primaryMode": "cooperative",
+      "currency": {
+        "id": "DZ-CUR-076",
+        "name": "Southern Grain Gate cooperative credit",
+        "type": "cooperative",
+        "smallestUnit": "one local accounting unit",
+        "issuerScope": "DZ-SET-076",
+        "redemption": "subject to local terms; no guaranteed commodity backing"
+      },
+      "paymentMethods": [
+        {
+          "type": "local_account",
+          "currencyId": "DZ-CUR-076",
+          "requiresConsent": true
+        },
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-077",
+      "regionId": "DZ-R21",
+      "name": "Kauri Haven",
+      "economicAnchor": "Woodworking; regulated timber harvest",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    },
+    {
+      "settlementId": "DZ-SET-078",
+      "regionId": "DZ-R21",
+      "name": "Reef Anchorage",
+      "economicAnchor": "Fishing; preservation; boat repair",
+      "primaryMode": "barter",
+      "currency": null,
+      "paymentMethods": [
+        {
+          "type": "barter",
+          "requiresConsent": true
+        },
+        {
+          "type": "labor_agreement",
+          "requiresConsent": true
+        }
+      ],
+      "externalCurrencyAcceptance": "explicit quote only",
+      "status": "proposed"
+    }
+  ]
+}

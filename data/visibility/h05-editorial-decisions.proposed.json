@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "scope": "Targeted historical review; no automatic public export",
+  "default": "deny",
+  "documents": [
+    {
+      "path": "lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md",
+      "sourceBlob": "21d020aea6f8ed9829bb100ad1af611b50a9657d",
+      "decisions": [
+        {
+          "lines": [
+            34,
+            59
+          ],
+          "classification": "restricted",
+          "rule": "Looking Glass designation and classified research history withheld; shared public historical context can be separately excerpted."
+        },
+        {
+          "lines": [
+            82,
+            91
+          ],
+          "classification": "restricted",
+          "rule": "1991 authorization and structure withheld."
+        },
+        {
+          "lines": [
+            118,
+            127
+          ],
+          "classification": "mixed",
+          "rule": "Public procurement dispute only; internal diversion and restricted escalation investigation-dependent."
+        },
+        {
+          "lines": [
+            156,
+            173
+          ],
+          "classification": "mixed",
+          "rule": "Public Accord purpose may be excerpted; annexes and internal protocol naming withheld."
+        },
+        {
+          "lines": [
+            220,
+            229
+          ],
+          "classification": "mixed",
+          "rule": "Public hearings, proceedings, misconduct findings and dismissed allegations distinguished; internal links and personnel divisions withheld."
+        },
+        {
+          "lines": [
+            230,
+            235
+          ],
+          "classification": "restricted",
+          "rule": "2017 audit conclusions not public."
+        },
+        {
+          "lines": [
+            388,
+            407
+          ],
+          "classification": "mixed",
+          "rule": "Do not disclose restricted audit; public research leads may be separately approved without confirming hidden connections."
+        },
+        {
+          "lines": [
+            478,
+            483
+          ],
+          "classification": "gm_only",
+          "rule": "Reserved GM material; no public export."
+        },
+        {
+          "lines": [
+            609,
+            648
+          ],
+          "classification": "mixed",
+          "rule": "Public ranch history candidate at Core baseline; preserve disputed allegations and omit future name or regime information."
+        }
+      ]
+    },
+    {
+      "path": "lore/factions/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md",
+      "sourceBlob": "cc89d55dbd8674081d79c5684b4d6adec1ec5aef",
+      "decisions": [
+        {
+          "lines": [
+            8,
+            15
+          ],
+          "classification": "mixed",
+          "rule": "Founding history public candidate; later authority and succession withheld in Core."
+        },
+        {
+          "lines": [
+            55,
+            68
+          ],
+          "classification": "proposed_internal",
+          "rule": "Proposed succession not automatically approved; each later public event requires explicit date and approval."
+        },
+        {
+          "lines": [
+            69,
+            78
+          ],
+          "classification": "mixed",
+          "rule": "Public relief, documented conflicts and authority arrangements only as known; internal motives withheld."
+        },
+        {
+          "lines": [
+            89,
+            114
+          ],
+          "classification": "mixed",
+          "rule": "Public territorial authority and observable practices separated from private motives, unestablished descendants and evidence requiring discovery."
+        },
+        {
+          "lines": [
+            115,
+            122
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Use explicit era-facing knowledge limits; do not publish guidance as historical facts."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md",
+      "sourceBlob": "1709389a4a8caf6a974747f563a91345a02f2403",
+      "decisions": [
+        {
+          "lines": [
+            7,
+            386
+          ],
+          "classification": "mixed",
+          "rule": "Regional recognition dates gate public identity; 2051 authority profiles never backdated; geography distinct from political jurisdiction."
+        },
+        {
+          "lines": [
+            387,
+            411
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Approved atlas assignments are not sovereignty claims; pending polygons and editorial notes withheld."
+        },
+        {
+          "lines": [
+            412,
+            414
+          ],
+          "classification": "retrospective_candidate",
+          "rule": "Complete regional configuration is 2051 baseline; no automatic earlier knowledge."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md",
+      "sourceBlob": "259877130c72cb48889ec311d44d756abc3ac4f6",
+      "decisions": [
+        {
+          "lines": [
+            9,
+            516
+          ],
+          "classification": "mixed",
+          "rule": "Founding date gates settlement form, not later political or economic developments. Heritage 2008 founding not authority date. Public retrospective candidates require separate approval and knowledge dates."
+        },
+        {
+          "lines": [
+            517,
+            517
+          ],
+          "classification": "retrospective_candidate",
+          "rule": "2051 administrative cross-references require explicit knowledge date; liaison office does not imply membership."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/02-NOTABLE-PEOPLE.md",
+      "sourceBlob": "2200641be9f0e96a5af384b48e0582a477db8a2d",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            65
+          ],
+          "classification": "mixed",
+          "rule": "Core public biographies and separate 2051 roster; never disclose future officeholders in earlier eras."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/02A-NOTABLE-PEOPLE-IN-DEPTH.md",
+      "sourceBlob": "5b2fa0de01b3375c094824a96328b649b606c6f9",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            315
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/03-CONFLICTS-AND-INCIDENTS.md",
+      "sourceBlob": "2a23b67d3b1525174e6edb5dd73a365d54de335a",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            33
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md",
+      "sourceBlob": "05cf3d1bf381426980845b5bec5099e0c7ccede4",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            401
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05-CORPORATE-HISTORY.md",
+      "sourceBlob": "cdcbed63cf74de7288bf55aa66efeb91828559c2",
+      "decisions": [
+        {
+          "lines": [
+            4,
+            35
+          ],
+          "classification": "public_candidate",
+          "rule": "Approved parent, marketplace, retailer identities and ordinary commercial rivalry; distinguish 1984 parent from 1998 marketplace; no implied classified affiliation."
+        },
+        {
+          "lines": [
+            36,
+            38
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Development requirements not public facts."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05A-CORPORATE-HISTORY-IN-DEPTH.md",
+      "sourceBlob": "fcf095f77bc7dc7ea461d097818ddd27149c55af",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            318
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md",
+      "sourceBlob": "68c81df6a2c577913a761eb77f9ecf21ced98a95",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            198
+          ],
+          "classification": "gm_only",
+          "rule": "Entire classified operations dossier restricted; approved direction does not approve individual proposed operations. Public contracting facts must come from separate public sources."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md",
+      "sourceBlob": "d9ca5c9e3eb6c74143f12c5ce36ff69a02ed08ce",
+      "decisions": [
+        {
+          "lines": [
+            12,
+            50
+          ],
+          "classification": "gm_only",
+          "rule": "Source remains GM-only; approved founder biography and public mission may be separately adapted, never raw exported."
+        },
+        {
+          "lines": [
+            51,
+            185
+          ],
+          "classification": "gm_only",
+          "rule": "Classified research lineage, ideological divisions, institutional relationships and private investigation paths withheld; later governance decisions supersede stale proposals."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md",
+      "sourceBlob": "2978a79d0616e071d126faa3ee577636a1deab61",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            38
+          ],
+          "classification": "gm_only",
+          "rule": "Publicly documentable family facts may be separately projected if approved; correspondence, motives and proposed biographies restricted."
+        },
+        {
+          "lines": [
+            39,
+            72
+          ],
+          "classification": "gm_only",
+          "rule": "Approved working ownership model is distinct from private trust details and proposed formation dates; public projection requires documentary visibility."
+        },
+        {
+          "lines": [
+            73,
+            157
+          ],
+          "classification": "gm_only",
+          "rule": "Institute factions, private disputes and classified history withheld."
+        },
+        {
+          "lines": [
+            158,
+            258
+          ],
+          "classification": "gm_only",
+          "rule": "Approved board appointments may be separately projected; private character conflicts, coalition access and internal governance records restricted."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md",
+      "sourceBlob": "622f2d0207a375b0d1e3bfa4e9682045a45ea0c3",
+      "decisions": [
+        {
+          "lines": [
+            8,
+            134
+          ],
+          "classification": "public_candidate",
+          "rule": "Approved 2026 corporate identities, leaders, headquarters and ordinary public commercial specialties; no automatic secret connections."
+        },
+        {
+          "lines": [
+            135,
+            360
+          ],
+          "classification": "mixed",
+          "rule": "Northreach approved public company and career facts only; private family information and operational histories require documentary access; no raw export."
+        },
+        {
+          "lines": [
+            361,
+            504
+          ],
+          "classification": "mixed",
+          "rule": "Core chronology and approved officeholders only; working capital allocation and private succession details require review; future split withheld from Core."
+        },
+        {
+          "lines": [
+            505,
+            522
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Marketplace implementation boundaries not in-world facts."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md",
+      "sourceBlob": "f540c8d9ab6dce35cf229b4d633d329754c326bf",
+      "decisions": [
+        {
+          "lines": [
+            11,
+            80
+          ],
+          "classification": "mixed",
+          "rule": "Ordinary observable commercial relations only; development labels, private motives and hypothetical contracts not established public facts."
+        },
+        {
+          "lines": [
+            81,
+            112
+          ],
+          "classification": "scenario_only",
+          "rule": "Illustrative disputes are not historical events."
+        },
+        {
+          "lines": [
+            113,
+            130
+          ],
+          "classification": "scenario_only",
+          "rule": "Conditional future-era continuities not guaranteed or known in Core."
+        },
+        {
+          "lines": [
+            131,
+            142
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Internal continuity requirements."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md",
+      "sourceBlob": "16827a49d65420d46b5b7d12b82c94d841186dce",
+      "decisions": [
+        {
+          "lines": [
+            11,
+            36
+          ],
+          "classification": "mixed",
+          "rule": "Established headquarters cities only; proposed facilities and addresses remain unapproved."
+        },
+        {
+          "lines": [
+            37,
+            170
+          ],
+          "classification": "proposed_internal",
+          "rule": "Facility archetypes and regional sites are campaign proposals, not established locations; no inferred classified facilities."
+        },
+        {
+          "lines": [
+            171,
+            190
+          ],
+          "classification": "scenario_only",
+          "rule": "Access depends on play and later conditions."
+        },
+        {
+          "lines": [
+            191,
+            200
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Internal location continuity register."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md",
+      "sourceBlob": "a00c6d2c6bd945058b21a4393500c252c8d84b6e",
+      "decisions": [
+        {
+          "lines": [
+            10,
+            27
+          ],
+          "classification": "mixed",
+          "rule": "Public company authority and approved governance only; internal departmental tensions not public by default."
+        },
+        {
+          "lines": [
+            28,
+            37
+          ],
+          "classification": "gm_only",
+          "rule": "Institute schools and classified relationships restricted."
+        },
+        {
+          "lines": [
+            38,
+            69
+          ],
+          "classification": "mixed",
+          "rule": "Approved public leadership and legal authority only; examples not historical facts."
+        },
+        {
+          "lines": [
+            70,
+            99
+          ],
+          "classification": "editorial_guidance",
+          "rule": "F23 records, relationship design and scenario examples; no raw public export."
+        },
+        {
+          "lines": [
+            100,
+            121
+          ],
+          "classification": "scenario_only",
+          "rule": "Future outcomes conditional; implementation notes withheld."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md",
+      "sourceBlob": "1e1495955493414f1597c30eb4b8e6bcd07e0ca7",
+      "decisions": [
+        {
+          "lines": [
+            13,
+            28
+          ],
+          "classification": "mixed",
+          "rule": "Public institute mission may be adapted; internal schools and restricted history withheld."
+        },
+        {
+          "lines": [
+            29,
+            140
+          ],
+          "classification": "mixed",
+          "rule": "Approved 2026 identities and public leadership separately projectable; GM objectives, internal resources and future continuity not public."
+        },
+        {
+          "lines": [
+            141,
+            150
+          ],
+          "classification": "editorial_guidance",
+          "rule": "No new ORG identifiers or automatic faction membership."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/05J-CORPORATE-CONTINUITY-AUDIT.md",
+      "sourceBlob": "81db733873c5fbc27b20c09a8fd6cbba7526bfca",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            61
+          ],
+          "classification": "editorial_guidance",
+          "rule": "Entire audit internal; working governance approval does not approve proposed biographies, sites or later outcomes."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/01-GLOBAL-EVENTS.md",
+      "sourceBlob": "273062198e003f7ac625d368a73ad8527ee33df8",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            53
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/01A-GLOBAL-EVENTS-IN-DEPTH.md",
+      "sourceBlob": "df12bcb3c15774359f857a4a2c2b4e21e9676317",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            389
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md",
+      "sourceBlob": "7375fb1350a1da2ca95efc87b792c7adcffb68f4",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            305
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md",
+      "sourceBlob": "08b2028a894252c52f85cdab1d10f795b946ff10",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            392
+          ],
+          "classification": "mixed",
+          "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
+        }
+      ]
+    },
+    {
+      "path": "lore/history-expansion/00-MASTER-HISTORICAL-TIMELINE.md",
+      "sourceBlob": "e2b90a1afa522f4c9fc328e1308556e30d17681a",
+      "decisions": [
+        {
+          "lines": [
+            1,
+            1101
+          ],
+          "classification": "gm_only",
+          "rule": "Entire timeline is GM/editorial; formal founding distinct from regional recognition and officeholder dates."
+        }
+      ]
+    }
+  ],
+  "release": {
+    "publicExcerptsApproved": false,
+    "fullSemanticReviewComplete": false
+  }
+}

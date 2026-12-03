@@ -1,0 +1,103 @@
+name: H05 settlement pricing audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-settlement-pricing-audit.yml'
+      - 'data/dead-zone/**'
+      - 'notes/MARKET-PRODUCTS.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pricing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate local quote coverage and barter units
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess,math,collections
+          def load(p):return json.loads(pathlib.Path(p).read_text())
+          d=load('data/dead-zone/settlement-pricing.proposed.json')
+          assert d['schemaVersion']==1 and d['status']=='proposed'
+          for p,sha in d['sources'].items():
+              assert subprocess.check_output(['git','hash-object',p],text=True).strip()==sha, 'Source changed: '+p
+          c=load('data/dead-zone/equipment-catalogue.proposed.json')
+          p=load('data/dead-zone/settlement-payments.proposed.json')
+          b=load('data/dead-zone/supplier-branches.json')
+          v=load('data/dead-zone/supplier-master-inventories.json')
+          aliases={x['id']:x['canonicalId'] for x in c['localItems']}
+          catalogue={x['id']:x for x in c['legacyItems']+c['localItems'] if x.get('canonicalId',x['id'])==x['id']}
+          items={x['itemId']:x for x in d['items']}
+          assert len(items)==len(d['items'])==804 and set(items)==set(catalogue)
+          assert d['policy']['universalExchangeRate'] is None and not d['policy']['stockGuaranteed']
+          for id,x in items.items():
+              assert x['saleUnit']==catalogue[id]['saleUnit']
+              assert x['category'] in ('food','water','materials','general')
+              if x['basePoints'] is None:
+                  assert x['quoteMode']=='lot_definition_required' and x['saleUnit']=='specified lot'
+              else:
+                  assert type(x['basePoints']) is int and x['basePoints']>0
+              if id in {z['id'] for z in c['legacyItems']}:
+                  assert x['gmReview'] and x['quoteMode']=='exceptional_gm_quote'
+          profiles={x['settlementId']:x for x in d['settlementProfiles']}
+          payments={x['settlementId']:x for x in p['settlements']}
+          assert len(profiles)==len(d['settlementProfiles'])==78 and set(profiles)==set(payments)
+          inventories={x['inventoryId']:x for x in v['inventories']}
+          totals=collections.Counter(dict.fromkeys(['branchListings','conditionalQuotes','lotHolds','localCurrencyQuotes','barterQuotes','negotiatedBarterHolds'],0))
+          holds=[]
+          coverage=[]
+          for s in b['settlements']:
+              sid=s['settlementId']; pr=profiles[sid]; pay=payments[sid]
+              assert set(pr['factors'])=={'food','water','materials','general'}
+              assert all(type(f) is int and f>0 for f in pr['factors'].values())
+              currency=pay['currency']
+              if currency:
+                  assert pr['currencyId']==currency['id'] and pr['barterTenderId'] is None
+                  assert type(pr['localScale']) is int and pr['localScale']>0
+              else:
+                  assert pr['currencyId'] is None and pr['localScale'] is None
+                  tender=items[pr['barterTenderId']]
+                  assert tender['basePoints']>0 and tender['saleUnit'] in ('lb','US qt')
+              distinct=set()
+              for branch in s['branches']:
+                  inv=inventories[branch['masterInventoryId']]
+                  ids={x['sku'] for x in inv['items']}|{aliases[x] for x in inv['localItemIds']}
+                  distinct.update(ids)
+                  for id in ids:
+                      x=items[id]; totals['branchListings']+=1
+                      if x['basePoints'] is None:
+                          totals['lotHolds']+=1
+                          continue
+                      if id==pr['barterTenderId']:
+                          totals['negotiatedBarterHolds']+=1
+                          holds.append(dict(branchId=branch['id'],itemId=id))
+                          continue
+                      totals['conditionalQuotes']+=1
+                      numerator=x['basePoints']*pr['factors'][x['category']]
+                      if currency:
+                          amount=(numerator*pr['localScale']+99)//100
+                          totals['localCurrencyQuotes']+=1
+                      else:
+                          tender=items[pr['barterTenderId']]
+                          units=32 if tender['saleUnit']=='US qt' else 16
+                          denominator=100*tender['basePoints']
+                          amount=(numerator*units+denominator-1)//denominator
+                          totals['barterQuotes']+=1
+                      assert type(amount) is int and amount>=1
+              if pr['barterTenderId']: assert pr['barterTenderId'] in distinct
+              coverage.append(dict(settlementId=sid,distinctItems=len(distinct),branchCount=len(s['branches'])))
+          assert coverage==d['coverage']
+          assert dict(totals)==d['totals']
+          assert totals['branchListings']==totals['conditionalQuotes']+totals['lotHolds']+totals['negotiatedBarterHolds']
+          assert totals['lotHolds']==0 and totals['negotiatedBarterHolds']==40
+          assert sorted(holds,key=lambda x:(x['branchId'],x['itemId']))==sorted(d['negotiatedBarterHolds'],key=lambda x:(x['branchId'],x['itemId']))
+          lots=[x for x in items.values() if x['quoteMode']=='defined_lot_gm_quote']
+          assert len(lots)==36
+          for x in lots:
+              lot=catalogue[x['itemId']]['lotDefinition']
+              assert lot['quantity']>0 and lot['unit'] and lot['contents'] and lot['conditionRequired'] and x['gmReview']
+          assert totals['conditionalQuotes']==totals['localCurrencyQuotes']+totals['barterQuotes']
+          print('PRICING PASS',json.dumps(dict(totals)))
+          print('LIMIT: conditional reference quotes only; undefined lots are blocked; actual supply, merchant consent, calibration and owner approval remain separate.')
+          PY

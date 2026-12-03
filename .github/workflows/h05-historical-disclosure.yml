@@ -1,0 +1,66 @@
+name: H05 historical disclosure inventory
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-historical-disclosure.yml'
+      - 'lore/**'
+      - 'data/visibility/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  disclosure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate section-level disclosure triage
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,re,subprocess,collections
+          source=pathlib.Path('data/visibility/h05-source-register.proposed.json')
+          d=json.loads(source.read_text())
+          records=[x for x in d['records'] if x['path'].startswith('lore/')]
+          assert set(x['path'] for x in records)==set(str(p) for p in pathlib.Path('lore').rglob('*.md'))
+          docs=[]; totals=collections.Counter()
+          for x in records:
+              p=pathlib.Path(x['path']); lines=p.read_text().splitlines()
+              heads=[(1,'Document preamble')]; fence=False
+              for j,line in enumerate(lines,1):
+                  if re.match(r'^\s*(```|~~~)',line):
+                      fence=not fence;continue
+                  m=re.match(r'^#{1,6}\s+(.+)$',line)
+                  if m and not fence:
+                      if j==1:heads[0]=(1,m.group(1))
+                      else:heads.append((j,m.group(1)))
+              sections=[]
+              for k,(start,title) in enumerate(heads):
+                  end=heads[k+1][0]-1 if k+1<len(heads) else len(lines)
+                  body='\n'.join(lines[start-1:end])
+                  signals=[]
+                  for label,pattern in [
+                    ('restricted_language',r'\b(GM.only|GM secret|classified|secret|covert|hidden|private motive|unrevealed|not publicly|not known to the public)\b'),
+                    ('uncertain_claim',r'\b(allegations?|alleged|rumou?rs?|unconfirmed|disputed|suspected)\b'),
+                    ('investigation_or_access',r'\b(evidence|investigat\w*|discover\w*|clearance|restricted access)\b')]:
+                      if re.search(pattern,body,re.I):signals.append(label)
+                  classification='mixed_review_required'
+                  if x['classification']=='gm_only':classification='gm_only'
+                  elif 'restricted_language' in signals:classification='restricted_review_required'
+                  elif 'uncertain_claim' in signals:classification='allegation_review_required'
+                  elif 'investigation_or_access' in signals:classification='discoverability_review_required'
+                  elif x['classification']=='player_safe_candidate':classification='player_safe_candidate'
+                  years=sorted(set(map(int,re.findall(r'\b20(?:2[6-9]|[3-5]\d)\b',body))))
+                  sections.append(dict(startLine=start,endLine=end,heading=title,classification=classification,signals=signals,mentionedYears=years,knowledgeAvailableFrom=None,approvedPublicExport=False))
+                  totals[classification]+=1
+              assert sections[0]['startLine']==1 and sections[-1]['endLine']==len(lines)
+              assert all(a['endLine']+1==b['startLine'] for a,b in zip(sections,sections[1:]))
+              assert all(s['endLine']>=s['startLine'] and not s['approvedPublicExport'] for s in sections)
+              if x['classification']=='gm_only':assert all(s['classification']=='gm_only' for s in sections)
+              docs.append(dict(path=str(p),sourceBlob=subprocess.check_output(['git','hash-object',str(p)],text=True).strip(),lineCount=len(lines),sections=sections))
+          report=dict(schemaVersion=1,status='proposed',sourceRegisterBlob=subprocess.check_output(['git','hash-object',str(source)],text=True).strip(),method='Lexical triage only; manual semantic review and actual disclosure date required; no section approved for export.',documents=docs,totals=dict(totals))
+          pathlib.Path('historical-disclosure-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('DISCLOSURE INVENTORY',len(docs),sum(totals.values()),json.dumps(dict(totals)))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-disclosure-report
+          path: historical-disclosure-report.json

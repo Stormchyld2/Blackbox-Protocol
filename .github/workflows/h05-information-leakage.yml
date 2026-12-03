@@ -1,0 +1,20 @@
+name: H05 information leakage regression
+on:
+  push:
+    paths:
+      - 'tools/visibility/**'
+      - 'tests/h05-visibility-projection.test.mjs'
+      - 'data/visibility/**'
+      - '.github/workflows/h05-information-leakage.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  disclosure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/h05-visibility-projection.test.mjs

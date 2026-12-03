@@ -178,9 +178,9 @@ Cindrix, the retail corporation whose slogan was *Everything. Within reach.*, is
 
 ### The Blackbox legacy in the open
 
-The Blackbox Initiative, activated in 1991 and later associated with the designation Blackbox Protocol, was built to protect essential continuity during geopolitical emergencies. In the Signal Lost era, its legacy surfaces in fragments: hardened communication sites that still work when nothing else does, emergency stockpiles whose inventories no one can fully reconcile, archived procedures that local officials discover in safes and server rooms, and personnel trained under old continuity plans who now find themselves in charge of a pumping station or a relay tower.
+In the Signal Lost era, older continuity infrastructure surfaces in fragments: hardened communication sites that still work when nothing else does, emergency stockpiles whose inventories no one can fully reconcile, archived procedures that local officials discover in safes and server rooms, and personnel trained under old continuity plans who now find themselves in charge of a pumping station or a relay tower.
 
-Public knowledge of these fragments grows during Phase III, because people stumble across them. Public understanding does not grow nearly as fast. A 2017 classified audit had already concluded that no one could reliably inventory the whole legacy, and in Signal Lost that is felt on the ground: a council finds a sealed facility it has no records for; a radio operator picks up a scheduled transmission in an old format; a former contractor claims to know where a stockpile is. **The legacy is infrastructure and archives, not a hidden government.** It does not dictate the era's political future, and treating it as an omnipotent explanation is one of the era's most common and most dangerous rumours. GM-only details belong in the GM Secret History.
+Public knowledge of these fragments grows during Phase III, because people stumble across them. Public understanding does not grow nearly as fast. The extent and origins of these systems remain unclear: a council finds a sealed facility it has no records for; a radio operator picks up a scheduled transmission in an old format; a former contractor claims to know where a stockpile is. **The legacy is infrastructure and archives, not a hidden government.** It does not dictate the era's political future, and treating it as an omnipotent explanation is one of the era's most common and most dangerous rumours. GM-only details belong in the GM Secret History.
 
 ### Heritage: from refuge to ring
 
@@ -304,7 +304,7 @@ In the Heritage region, the Settlement leadership imposes a common system of obl
 
 The Compact's terms are unequal and its enforcement is often coercive. It is also, for many households, the most reliable source of food and protection they have known in a decade. Some communities sign willingly, some sign under pressure and some refuse and live with the consequences. Surviving copies differ, and the question of what the Compact actually promised becomes a political issue in the Dead Zone era.
 
-By 2045, the Heritage Settlement has become a **territorial regime**, though its borders remain contested. Nathan Mercer, about sixty, commands its security; Rebecca Mercer, about fifty-six, governs its doctrine, schools, membership and tribunals. The original 135-acre ranch remains its capital and the seat of the Mercer family. The regime is not confined to that parcel, and its authority does not extend across Texas. It is not a secret arm of the Blackbox Initiative, Cindrix, ORG-01 or any real church.
+By 2045, the Heritage Settlement has become a **territorial regime**, though its borders remain contested. Nathan Mercer, about sixty, commands its security; Rebecca Mercer, about fifty-six, governs its doctrine, schools, membership and tribunals. The original 135-acre ranch remains its capital and the seat of the Mercer family. The regime is not confined to that parcel, and its authority does not extend across Texas. No relationship with a wider secret organization is established by its public history.
 
 ### Calder, Aldane and Ridgeback at the threshold (example states)
 

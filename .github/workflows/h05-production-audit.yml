@@ -1,0 +1,48 @@
+name: H05 regional production audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-production-audit.yml'
+      - 'notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md'
+      - 'lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify settlement capability register
+        run: |
+          python3 - <<'PY'
+          import pathlib,re,collections,subprocess
+          atlas=pathlib.Path('lore/history-expansion/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md')
+          register=pathlib.Path('notes/H05-06B-REGIONAL-PRODUCTION-REGISTER.md')
+          source=atlas.read_text()
+          text=register.read_text()
+          expected={}
+          region=None
+          for line in source.splitlines():
+              m=re.match(r'^## (DZ-R\d+) — ',line)
+              if m: region=m[1]
+              elif line.startswith('## '): region=None
+              m=re.match(r'^### (DZ-SET-\d+) — (.+)$',line)
+              if m:
+                  assert region and m[1] not in expected
+                  expected[m[1]]=(region,m[2])
+          rows=re.findall(r'^\| (DZ-R\d+) \| (DZ-SET-\d+) \| ([^|]+?) \| ([^|]+?) \|$',text,re.M)
+          actual={}
+          for region,ident,name,capability in rows:
+              assert ident not in actual, 'duplicate '+ident
+              assert capability.strip(), 'empty '+ident
+              actual[ident]=(region,name)
+          assert len(expected)==len(rows)==78
+          assert actual==expected
+          counts=collections.Counter(region for region,name in actual.values())
+          assert len(counts)==21
+          blob=subprocess.check_output(['git','hash-object',str(atlas)],text=True).strip()
+          assert 'blob '+blob in text, 'source changed; re-review capability register'
+          print('PRODUCTION PASS: 78 unique settlement capabilities, 21 regions; exact source identity and blob match.')
+          print('LIMIT: structural verification only; narrative interpretation reviewed separately.')
+          PY

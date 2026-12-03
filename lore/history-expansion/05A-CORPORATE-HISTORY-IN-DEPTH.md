@@ -49,7 +49,7 @@ Two of the setting's established retailers date from this period:
 
 The Halden family remains influential in both the institute and Cindrix. The institute's public research reputation predates the corporation, but Cindrix's founding in 1984 was a genuine commercial undertaking, not a paper-only front. It supplied communications and electrical components to real customers and subsequently grew through distribution, service work and acquisitions. The exact family shareholding structure and the identity of current trustees are not yet fixed.
 
-**Public-information boundary:** The institute's classified connection to Project Looking Glass, its internal ideological divisions, and its role in the Blackbox Initiative are **not** part of this player-safe account. They are documented in the GM-only `05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`. The public can recognize the family and institute connection without knowing the full purpose of particular government contracts.
+**Public-information boundary:** The public can recognize the family and institute connection without knowing the undisclosed purpose of particular government contracts.
 
 ### Cindrix before Cindrix Market, about 1984–1997
 
@@ -81,7 +81,7 @@ Through the Looking Glass years and the dormant Blackbox Architecture, emergency
 
 ### Demobilisation and a new market
 
-The end of the Cold War releases engineers, analysts, logistics officers and security professionals into civilian markets. New companies form; established firms buy specialist divisions; investors move money into dual-use technology. Governments and allied programs, including the classified Blackbox Initiative, begin awarding long-term responsibilities to private firms that would once have stayed inside agencies.
+The end of the Cold War releases engineers, analysts, logistics officers and security professionals into civilian markets. New companies form; established firms buy specialist divisions; investors move money into dual-use technology. Governments and allied programs, begin awarding long-term responsibilities to private firms that would once have stayed inside agencies.
 
 The public sees this as a boom in outsourcing. It does not see the classified frameworks behind some of the contracts.
 
@@ -160,9 +160,9 @@ The same company can be a trusted employer in one town and a troubling political
 
 The 2016 Harrowgate Affair centres on a contractor operating a Blackbox-related system. The public record identifies that contractor and the individuals prosecuted; it does not implicate Cindrix, Veydran or Vantrell, and this history does not either. The affair nonetheless changes the whole industry. New audit-trail requirements, access restrictions and independent reporting duties raise compliance costs for every firm in the sector. Compliance departments grow. Professionals like **Leena Okafor** and **Nadia Serrano** become consultants to firms trying to avoid being the next Harrowgate.
 
-### The Fragmentation Audit and corporate custody
+### Corporate custody and public accountability
 
-The 2017 audit finds that some systems descended from the original Initiative passed through corporate acquisitions and could no longer be traced. For companies, this means awkward questions: did a division acquired in 2008 inherit obligations its new owner never knew about? Several firms quietly commission their own internal reviews (proposed). Results are not public.
+Public accountability debates raise questions about records and obligations transferred through acquisitions. Internal reviews, if any, are not public facts.
 
 ### The independent retailers hold their ground
 
@@ -284,7 +284,7 @@ Characters in Core may work for these companies, compete with them, investigate 
 | 1984 | Cindrix founded as a communications and electrical components supplier (approved) |
 | 1987–88 | Cindrix enters security and independent contracting during Operation Earnest Will |
 | 1990–91 | Cindrix expands sharply in the Gulf War |
-| 1991 | Blackbox Initiative; private firms receive long-term continuity responsibilities |
+| 1991 | Growth of private contracting |
 | 1992 | CircuitPoint founded |
 | 1993–94 | Contractor economy; Cindrix, Veydran and Vantrell rise |
 | 1998 | Cindrix Market founded; Port Meridian dispute |
@@ -297,7 +297,7 @@ Characters in Core may work for these companies, compete with them, investigate 
 | 2009–10 | Accountability wave |
 | 2014–15 | Corporate rivalries intensify |
 | 2016 | Harrowgate Affair (an unnamed contractor, not one of the majors) |
-| 2017 | Fragmentation Audit raises acquisition-custody questions |
+| 2017 | Public accountability debates continue |
 | 2020 | Pandemic tests corporate continuity |
 | 2023 | Sovereignty Reviews |
 | 2024 | Greybridge Hearings |
@@ -313,6 +313,6 @@ Characters in Core may work for these companies, compete with them, investigate 
 
 **New and proposed:** Ironfield's listing in the 1990s; 2007–2015 launch window for Cloud, Logistics, Business and Pay; launch window for Plus, Fresh and Health in the 2010s; all three majors appearing in accountability-wave hearings without being defendants; internal post-audit reviews; pandemic effects on each retailer; the Orion contractor being separate from every named company.
 
-**Added 2026-11-26 (Jason's direction):** Cindrix entered private security and independent contracting in a late-1980s conflict, established before Desert Storm (placed in Operation Earnest Will, 1987–88), and was prominent in the 1990–91 Gulf War and Operation Iraqi Freedom. Proposed detail: the mid-2000s legislative review. Classified Cindrix operations, and Cindrix's role as the Blackbox Initiative's principal contractor (Jason, 2026-11-26), are GM-only and live in `05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`.
+**Added 2026-11-26 (Jason's direction):** Cindrix entered private security and independent contracting in a late-1980s conflict, established before Desert Storm (placed in Operation Earnest Will, 1987–88), and was prominent in the 1990–91 Gulf War and Operation Iraqi Freedom. Proposed detail: the mid-2000s legislative review.
 
 **Firewall checks:** No confidential program contents; no later-era outcomes beyond the corporate guide's own "possibility" language.

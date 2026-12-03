@@ -77,7 +77,7 @@ These places exist. Characters can walk their real streets, visit their real arc
 **Economic role:** Government, culture, technology, tourism.
 **Historical incidents:**
 - **1989 (real):** The Wall opens; the end of division changes every security assumption.
-- **Early 1990s (fictional):** Planners worry about inherited infrastructure, archives and displaced technical staff, part of the climate in which the Blackbox Initiative is proposed.
+- **Early 1990s (fictional):** Planners worry about inherited infrastructure, archives and displaced technical staff, amid changing public institutions.
 **Sources:** Real public archives of the divided city; museums; fictional memoirs of continuity planners who visited (proposed).
 **At the table:** Archival research, heritage tourism, and the physical texture of Cold War continuity planning.
 

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "sources": {
+    "data/visibility/h05-source-register.proposed.json": "0b3be1f0d323ae90817fd01689e0ffc1871355b7",
+    "data/visibility/h05-economic-projection.proposed.json": "9f7ff79f14153a3f4dce24fcbd531ba17148ba67"
+  },
+  "policy": {
+    "default": "deny",
+    "trustedContext": "Server or authorized local GM process establishes audience, subject, campaign, date and permissions; never trust client claims.",
+    "dateFormat": "YYYY-MM-DD",
+    "unknownKnowledgeDate": "deny",
+    "approval": "approved records and approved field projections only; draft and mixed content denied until reviewed",
+    "rawSource": "never export raw internal source",
+    "revocation": "Remove unauthorized cached content on next authenticated synchronization; offline previously disclosed information cannot reliably be recalled.",
+    "publicRepository": "Projection controls do not secure public Git history."
+  },
+  "consumers": [
+    {
+      "id": "website",
+      "audience": "public",
+      "sessionRequired": false,
+      "campaignState": false
+    },
+    {
+      "id": "player_handbook",
+      "audience": "public",
+      "sessionRequired": false,
+      "campaignState": false
+    },
+    {
+      "id": "gm_handbook",
+      "audience": "gm",
+      "sessionRequired": false,
+      "campaignState": false
+    },
+    {
+      "id": "gm_command",
+      "audience": "gm",
+      "sessionRequired": true,
+      "campaignState": true
+    },
+    {
+      "id": "gm_command_player_export",
+      "audience": "player",
+      "sessionRequired": true,
+      "campaignState": true
+    },
+    {
+      "id": "character_creator",
+      "audience": "player",
+      "sessionRequired": true,
+      "campaignState": true
+    },
+    {
+      "id": "character_creator_public_rules",
+      "audience": "public",
+      "sessionRequired": false,
+      "campaignState": false
+    },
+    {
+      "id": "blackbox_os",
+      "audience": "player",
+      "sessionRequired": true,
+      "campaignState": true
+    }
+  ],
+  "recordEnvelope": {
+    "required": [
+      "id",
+      "status",
+      "classification",
+      "knowledgeAvailableFrom",
+      "fields"
+    ],
+    "classification": [
+      "public",
+      "player_revealed",
+      "gm_only"
+    ],
+    "fieldEnvelope": [
+      "value",
+      "classification",
+      "approved",
+      "knowledgeAvailableFrom"
+    ],
+    "playerScope": [
+      "campaignId",
+      "recipientIds"
+    ],
+    "publicScope": "No recipient or campaign-specific payload; campaign records cannot be published.",
+    "gmScope": "Authenticated authorized GM and matching campaign when session data; GM publication uses approved GM editorial context.",
+    "output": "Rebuild from explicit allowlist; never serialize source then redact; reject unknown record types; no metadata leaks from denied records."
+  },
+  "transport": {
+    "public": "Static approved projections only, no restricted data in bundles or assets.",
+    "session": "Authenticated recipient-bound delivery, campaign isolation, no client-only filtering, mailbox recipient check at enqueue and delivery.",
+    "offline": "Separate player caches by campaign and recipient; no GM payload copied into player cache; recheck authorization during sync.",
+    "logs": "No denied content, private payload or tokens in player-facing errors, telemetry or manifests."
+  },
+  "release": {
+    "referenceImplementation": false,
+    "consumerIntegrationVerified": false,
+    "publicReleaseAuthorized": false
+  }
+}

@@ -74,7 +74,7 @@ These are the people most associated in the public mind with the Blackbox legacy
 
 **What people say.** Admired as the model of verification-first reporting. Criticised by some activists as too cautious, and by some officials as a man who made a career out of their worst day.
 
-**What the record shows.** His published corrections, four in thirty years (proposed), are a matter of public record, and he discusses them openly. He has never published a claim about the 1991 Initiative that he could not support, which is why he has published so little about it.
+**What the record shows.** His published corrections, four in thirty years (proposed), are a matter of public record, and he discusses them openly. He does not publish claims about undisclosed continuity arrangements without supporting evidence.
 
 **Not to be confused with** Elias Mercer of Heritage Ranch. The shared first name is a coincidence.
 

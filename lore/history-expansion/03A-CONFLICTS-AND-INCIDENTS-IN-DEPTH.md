@@ -65,7 +65,7 @@ Following F15, this register separates:
 
 **Parties.** Legislators, inspectors general, civil-liberties advocates; security officials; contractors who preferred discretion.
 
-**Trigger.** Inspectors general found secret contracts that transferred public responsibilities to private firms with little review. None of them knew about the Blackbox Initiative, but they had found real problems in programs adjacent to it.
+**Trigger.** Inspectors general found secret contracts that transferred public responsibilities to private firms with little review. Their findings concerned specific contracts and did not establish a wider classified structure.
 
 **Public course.** Committee hearings, critical reports, a handful of press exposés and a series of procedural reforms in some jurisdictions.
 
@@ -215,7 +215,7 @@ Following F15, this register separates:
 - **2017:** Reforms restrict access, require better audit trails and create independent reporting obligations.
 - **2017 onward:** Fabricated "Harrowgate documents" circulate; Ward publishes a guide to spotting them.
 
-**Outcome.** Documented: the contractor's misconduct, several convictions, the existence of several classified continuity arrangements. Some accusations dismissed. Not documented publicly: the full structure linking those arrangements to the 1991 Initiative.
+**Outcome.** Documented: the contractor's misconduct, several convictions, the existence of several classified continuity arrangements. Some accusations dismissed. Not documented publicly: the undisclosed origins and full structure of those arrangements.
 
 **Competing accounts.**
 - **Reformers:** Proof that oversight works when someone is brave enough.
@@ -227,23 +227,9 @@ Following F15, this register separates:
 
 **At the table.** The most famous fictional scandal of the Core era. Almost every adult has an opinion. A fair distinction between careful reporting and fabrication is built into it.
 
-### The Fragmentation Audit, 2017 (fictional)
+### Post-Harrowgate oversight debates, 2017 (fictional)
 
-**Background.** After Harrowgate, oversight bodies wanted a complete inventory of what had been built under the old continuity arrangements.
-
-**Parties.** Auditors; archival custodians; technical operators; oversight bodies; reformers; continuity professionals.
-
-**Trigger.** Inconsistent record custody and inherited emergency permissions discovered during Harrowgate remediation.
-
-**Public course.** A classified multi-agency audit. Its headline finding became public through official summaries: no single authority could produce a complete inventory of systems descended from the original Initiative.
-
-**Outcome.** Some remediation and decommissioning. Disputed residual risks. The audit explicitly rejected the idea that one hidden organisation commands the network.
-
-**Competing accounts.** Reformers want everything disclosed and retired. Technical staff fear that hasty decommissioning will break services people need. Conspiracy theorists say the audit's denial proves the opposite.
-
-**What survives.** Public summaries; later hearing references; decommissioning notices.
-
-**At the table.** An institutional mystery with mundane explanations and real misconduct side by side. Characters who find an unlisted facility in 2026 may simply have found a forgotten one.
+Public discussion continues about accountability, records preservation and continuity of essential services. Specific undisclosed reviews and findings are not established by public reporting.
 
 ### The Legitimacy Debate, 2018–2019 (fictional, set against real trends)
 
@@ -392,7 +378,7 @@ Across every entry, the same six fault lines repeat. They are listed in the Core
 | 2013 | Contractor-Access Investigations | Mixed findings |
 | 2016–18 | Harrowgate Affair | Adjudicated; forgeries circulate |
 | 2016–19 | Heritage road and boundary dispute | Partly settled |
-| 2017 | Fragmentation Audit | Residual risks disputed |
+| 2017 | Post-Harrowgate oversight debates | Accountability and service continuity |
 | 2018–19 | Legitimacy Debate | Ongoing politics |
 | 2020–22 | Heritage pandemic recruitment debate | Unresolved |
 | 2022 | Strait Lantern Disruption | Cause unknown |

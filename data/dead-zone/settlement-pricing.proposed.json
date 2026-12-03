@@ -1,0 +1,7957 @@
+{
+ "schemaVersion": 1,
+ "status": "proposed",
+ "baselineYear": 2051,
+ "sources": {
+  "data/dead-zone/equipment-catalogue.proposed.json": "4e8ad58cb4067b3ad55717aebdad89010d868b8e",
+  "data/dead-zone/settlement-payments.proposed.json": "ffe21734c60fe6d005f846320df4c41f81d6c8a8",
+  "data/dead-zone/supplier-branches.json": "3ccc91585de520bc9edad9cc75476d591c29a06b",
+  "data/dead-zone/supplier-master-inventories.json": "d558803d9b1a1c39bbb03e99e940441f341ea78b",
+  "notes/MARKET-PRODUCTS.json": "f4ffc6f4a0df6e74616364078bb0ce438b0dc5f8"
+ },
+ "policy": {
+  "referenceOnly": true,
+  "stockGuaranteed": false,
+  "universalExchangeRate": null,
+  "basePoints": "Abstract authoring effort/value bands, not currency or a convertible asset. Legacy bands use relative Core price brackets only to approximate complexity; no USD exchange rate.",
+  "localQuote": "ceil(basePoints * settlement category factor / 100 * localScale), in the settlement's integer accounting units; minimum 1. Supplier-specific changes require merchant agreement.",
+  "barterQuote": "ceil(basePoints * settlement category factor / 100 * 16 / barter tender basePoints), minimum 1, in ounces of the named tender, except clean water measured in fluid ounces (32 per US qt). For water use 32 in place of 16. This is one proposed merchant asking quote, not a general commodity exchange rate. Confirm tender condition and merchant consent. If the item is itself the reference tender, suppress the calculated quotation; require a separately negotiated alternative item or labor agreement.",
+  "lotHold": "Defined reference lots require GM verification of actual contents, compatibility, grade and condition before a binding quote; unspecified variants require a new explicit quote. Exceptional legacy goods require GM authorization.",
+  "conditions": "Confirm condition, actual stock, access and both parties' consent; no automatic transactions. Labor and foreign currency require separately negotiated explicit terms.",
+  "sameTenderHold": "No automatic same-item barter quotation; no implied conversion or arbitrage. Alternative tender requires explicit GM/merchant quote."
+ },
+ "items": [
+  {
+   "itemId": "DZ-LOCAL-001",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-002",
+   "saleUnit": "lot of 1 fl oz",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-003",
+   "saleUnit": "lot of 10 each",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-004",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-005",
+   "saleUnit": "each (capacity specified)",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-006",
+   "saleUnit": "lot of 4 each",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-007",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-008",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-009",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-010",
+   "saleUnit": "lot of 1 kit",
+   "category": "general",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-011",
+   "saleUnit": "each",
+   "category": "materials",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-012",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 18,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-013",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-014",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-015",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-016",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-017",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-018",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-019",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-020",
+   "saleUnit": "each",
+   "category": "water",
+   "basePoints": 18,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-021",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-022",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-023",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-024",
+   "saleUnit": "lb",
+   "category": "water",
+   "basePoints": 7,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-025",
+   "saleUnit": "ft",
+   "category": "food",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-026",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-027",
+   "saleUnit": "US qt",
+   "category": "water",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-028",
+   "saleUnit": "lb",
+   "category": "general",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-029",
+   "saleUnit": "lot of 5 each",
+   "category": "general",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-031",
+   "saleUnit": "ft",
+   "category": "materials",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-032",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-033",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-034",
+   "saleUnit": "each (capacity specified)",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-035",
+   "saleUnit": "each (capacity specified)",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-036",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 9,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-037",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-038",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-039",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-040",
+   "saleUnit": "lot of 1 lb",
+   "category": "food",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-041",
+   "saleUnit": "lot of 1 lb",
+   "category": "food",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-042",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 14,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-043",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-044",
+   "saleUnit": "lot of 1 each",
+   "category": "general",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-045",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-046",
+   "saleUnit": "dozen",
+   "category": "food",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-047",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-048",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-049",
+   "saleUnit": "lot of 10 each",
+   "category": "materials",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-050",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-051",
+   "saleUnit": "lot of 1 each",
+   "category": "water",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-052",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-053",
+   "saleUnit": "US qt",
+   "category": "food",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-054",
+   "saleUnit": "each",
+   "category": "food",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-055",
+   "saleUnit": "ft",
+   "category": "food",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-056",
+   "saleUnit": "each",
+   "category": "food",
+   "basePoints": 32,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-057",
+   "saleUnit": "each",
+   "category": "food",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-058",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-059",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 6,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-060",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-061",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-062",
+   "saleUnit": "lot of 2 each",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-063",
+   "saleUnit": "each (capacity specified)",
+   "category": "general",
+   "basePoints": 6,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-064",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 15,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-065",
+   "saleUnit": "US qt",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-066",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-067",
+   "saleUnit": "lb",
+   "category": "water",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-068",
+   "saleUnit": "lot of 1 kit",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-069",
+   "saleUnit": "lot of 3 each",
+   "category": "general",
+   "basePoints": 36,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-070",
+   "saleUnit": "lot of 10 each",
+   "category": "materials",
+   "basePoints": 12,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-071",
+   "saleUnit": "lot of 20 each",
+   "category": "general",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-072",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-073",
+   "saleUnit": "each",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-074",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-075",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-076",
+   "saleUnit": "lot of 1 package",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-077",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 6,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-078",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-079",
+   "saleUnit": "lot of 5 each",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-080",
+   "saleUnit": "lot of 1 set",
+   "category": "general",
+   "basePoints": 65,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-081",
+   "saleUnit": "lot of 4 each",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-082",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 6,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-083",
+   "saleUnit": "each",
+   "category": "food",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-084",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-085",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-086",
+   "saleUnit": "pair",
+   "category": "general",
+   "basePoints": 70,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-087",
+   "saleUnit": "lb",
+   "category": "general",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-088",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-089",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-090",
+   "saleUnit": "lot of 2 each",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-091",
+   "saleUnit": "lot of 1 kit",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-092",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 14,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-093",
+   "saleUnit": "lot of 1 kit",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-094",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-095",
+   "saleUnit": "lot of 1 each",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-096",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-097",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-098",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-099",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-100",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-101",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-102",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 6,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-103",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-104",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-105",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-106",
+   "saleUnit": "lot of 4 each",
+   "category": "general",
+   "basePoints": 14,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-107",
+   "saleUnit": "lb",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-108",
+   "saleUnit": "board or timber piece (dimensions specified)",
+   "category": "materials",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-109",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-110",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-111",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-113",
+   "saleUnit": "board or timber piece (dimensions specified)",
+   "category": "materials",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-114",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-115",
+   "saleUnit": "board or timber piece (dimensions specified)",
+   "category": "materials",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-116",
+   "saleUnit": "lot of 1 lb",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-117",
+   "saleUnit": "lot of 1 each",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-118",
+   "saleUnit": "lot of 1 each",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-119",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-120",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-121",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-122",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-123",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-124",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-125",
+   "saleUnit": "lot of 2 each",
+   "category": "general",
+   "basePoints": 14,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-126",
+   "saleUnit": "lot of 5 each",
+   "category": "general",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-127",
+   "saleUnit": "lot of 2 each",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-128",
+   "saleUnit": "lot of 2 each",
+   "category": "general",
+   "basePoints": 10,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-129",
+   "saleUnit": "lb",
+   "category": "water",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-130",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-131",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-132",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-133",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-134",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-135",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-136",
+   "saleUnit": "each",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-137",
+   "saleUnit": "each",
+   "category": "food",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-138",
+   "saleUnit": "lot of 1 oz",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-139",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-140",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 7,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-141",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-142",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 11,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-143",
+   "saleUnit": "lb",
+   "category": "materials",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-144",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-145",
+   "saleUnit": "lot of 1 each",
+   "category": "general",
+   "basePoints": 18,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-146",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-148",
+   "saleUnit": "each (capacity specified)",
+   "category": "general",
+   "basePoints": 6,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-149",
+   "saleUnit": "lb",
+   "category": "general",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-150",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-151",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 28,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-152",
+   "saleUnit": "ft",
+   "category": "general",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-153",
+   "saleUnit": "board or timber piece (dimensions specified)",
+   "category": "materials",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-154",
+   "saleUnit": "lot of 20 each",
+   "category": "general",
+   "basePoints": 5,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-155",
+   "saleUnit": "US qt",
+   "category": "food",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-156",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 6,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-157",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-158",
+   "saleUnit": "each (capacity specified)",
+   "category": "water",
+   "basePoints": 35,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-159",
+   "saleUnit": "lot of 1 each",
+   "category": "water",
+   "basePoints": 12,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-160",
+   "saleUnit": "lot of 1 each",
+   "category": "water",
+   "basePoints": 28,
+   "quoteMode": "defined_lot_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-161",
+   "saleUnit": "each",
+   "category": "water",
+   "basePoints": 20,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-162",
+   "saleUnit": "lb",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-163",
+   "saleUnit": "oz",
+   "category": "food",
+   "basePoints": 4,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-164",
+   "saleUnit": "ft",
+   "category": "materials",
+   "basePoints": 2,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-165",
+   "saleUnit": "each (capacity specified)",
+   "category": "materials",
+   "basePoints": 30,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-166",
+   "saleUnit": "each (capacity specified)",
+   "category": "materials",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-167",
+   "saleUnit": "each (capacity specified)",
+   "category": "materials",
+   "basePoints": 12,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-168",
+   "saleUnit": "each",
+   "category": "materials",
+   "basePoints": 5,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-169",
+   "saleUnit": "each",
+   "category": "materials",
+   "basePoints": 16,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-170",
+   "saleUnit": "each",
+   "category": "materials",
+   "basePoints": 1,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-171",
+   "saleUnit": "board or timber piece (dimensions specified)",
+   "category": "materials",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": true
+  },
+  {
+   "itemId": "DZ-LOCAL-172",
+   "saleUnit": "each",
+   "category": "materials",
+   "basePoints": 3,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-173",
+   "saleUnit": "each",
+   "category": "materials",
+   "basePoints": 18,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-174",
+   "saleUnit": "lb",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-175",
+   "saleUnit": "each",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "DZ-LOCAL-176",
+   "saleUnit": "pair",
+   "category": "general",
+   "basePoints": 10,
+   "quoteMode": "conditional_reference",
+   "gmReview": false
+  },
+  {
+   "itemId": "SKU-0033",
+   "saleUnit": "Pocket signalling mirror",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0034",
+   "saleUnit": "Pocket signalling mirror",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0035",
+   "saleUnit": "Pocket signalling mirror",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0036",
+   "saleUnit": "Pocket signalling mirror",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0037",
+   "saleUnit": "Emergency whistle",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0038",
+   "saleUnit": "Emergency whistle",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0039",
+   "saleUnit": "Emergency whistle",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0040",
+   "saleUnit": "Emergency whistle",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0061",
+   "saleUnit": "Empty five-gallon fuel container",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0062",
+   "saleUnit": "Empty five-gallon fuel container",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0063",
+   "saleUnit": "Empty five-gallon fuel container",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0064",
+   "saleUnit": "Empty five-gallon fuel container",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0101",
+   "saleUnit": "Empty household oil lamp",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0102",
+   "saleUnit": "Empty household oil lamp",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0103",
+   "saleUnit": "Empty household oil lamp",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0104",
+   "saleUnit": "Empty household oil lamp",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0105",
+   "saleUnit": "Pack of household candles",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0106",
+   "saleUnit": "Pack of household candles",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0107",
+   "saleUnit": "Pack of household candles",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0108",
+   "saleUnit": "Pack of household candles",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0113",
+   "saleUnit": "total weight",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0114",
+   "saleUnit": "total weight",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0115",
+   "saleUnit": "total weight",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0116",
+   "saleUnit": "total weight",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0117",
+   "saleUnit": "General-purpose hand saw",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0118",
+   "saleUnit": "General-purpose hand saw",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0119",
+   "saleUnit": "General-purpose hand saw",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0120",
+   "saleUnit": "General-purpose hand saw",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0121",
+   "saleUnit": "General camp hatchet",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0122",
+   "saleUnit": "General camp hatchet",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0123",
+   "saleUnit": "General camp hatchet",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0124",
+   "saleUnit": "General camp hatchet",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0125",
+   "saleUnit": "Full-size axe",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0126",
+   "saleUnit": "Full-size axe",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0127",
+   "saleUnit": "Full-size axe",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0128",
+   "saleUnit": "Full-size axe",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0129",
+   "saleUnit": "Full-size shovel",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0130",
+   "saleUnit": "Full-size shovel",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0131",
+   "saleUnit": "Full-size shovel",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0132",
+   "saleUnit": "Full-size shovel",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0133",
+   "saleUnit": "General pry bar",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0134",
+   "saleUnit": "General pry bar",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0135",
+   "saleUnit": "General pry bar",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0136",
+   "saleUnit": "General pry bar",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0137",
+   "saleUnit": "Three-piece pliers set",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0138",
+   "saleUnit": "Three-piece pliers set",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0139",
+   "saleUnit": "Three-piece pliers set",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0140",
+   "saleUnit": "Three-piece pliers set",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0141",
+   "saleUnit": "General mechanic socket and wrench set",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0142",
+   "saleUnit": "General mechanic socket and wrench set",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0143",
+   "saleUnit": "General mechanic socket and wrench set",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0144",
+   "saleUnit": "General mechanic socket and wrench set",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0145",
+   "saleUnit": "Assorted screwdrivers",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0146",
+   "saleUnit": "Assorted screwdrivers",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0147",
+   "saleUnit": "Assorted screwdrivers",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0148",
+   "saleUnit": "Assorted screwdrivers",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0161",
+   "saleUnit": "Manual drill and assorted bits",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0162",
+   "saleUnit": "Manual drill and assorted bits",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0163",
+   "saleUnit": "Manual drill and assorted bits",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0164",
+   "saleUnit": "Manual drill and assorted bits",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0169",
+   "saleUnit": "General bolt cutters",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0170",
+   "saleUnit": "General bolt cutters",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0171",
+   "saleUnit": "General bolt cutters",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0172",
+   "saleUnit": "General bolt cutters",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0173",
+   "saleUnit": "Tape measure and spirit level",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0174",
+   "saleUnit": "Tape measure and spirit level",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0175",
+   "saleUnit": "Tape measure and spirit level",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0176",
+   "saleUnit": "Tape measure and spirit level",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0177",
+   "saleUnit": "Approximately 50 ft utility rope",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0178",
+   "saleUnit": "Approximately 50 ft utility rope",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0179",
+   "saleUnit": "Approximately 50 ft utility rope",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0180",
+   "saleUnit": "Approximately 50 ft utility rope",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0181",
+   "saleUnit": "One tape roll and assorted ties",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0182",
+   "saleUnit": "One tape roll and assorted ties",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0183",
+   "saleUnit": "One tape roll and assorted ties",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0184",
+   "saleUnit": "One tape roll and assorted ties",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0185",
+   "saleUnit": "General utility tarp",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0186",
+   "saleUnit": "General utility tarp",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0187",
+   "saleUnit": "General utility tarp",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0188",
+   "saleUnit": "General utility tarp",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0189",
+   "saleUnit": "Pair of work gloves",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0190",
+   "saleUnit": "Pair of work gloves",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0191",
+   "saleUnit": "Pair of work gloves",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0192",
+   "saleUnit": "Pair of work gloves",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0193",
+   "saleUnit": "General brush-clearing tool",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0194",
+   "saleUnit": "General brush-clearing tool",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0195",
+   "saleUnit": "General brush-clearing tool",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0196",
+   "saleUnit": "General brush-clearing tool",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0197",
+   "saleUnit": "Utility knife",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0198",
+   "saleUnit": "Utility knife",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0199",
+   "saleUnit": "Utility knife",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0200",
+   "saleUnit": "Utility knife",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0201",
+   "saleUnit": "General multitool",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0202",
+   "saleUnit": "General multitool",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0203",
+   "saleUnit": "General multitool",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0204",
+   "saleUnit": "General multitool",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0209",
+   "saleUnit": "Loaded general mechanic toolbox",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0210",
+   "saleUnit": "Loaded general mechanic toolbox",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0211",
+   "saleUnit": "Loaded general mechanic toolbox",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0212",
+   "saleUnit": "Loaded general mechanic toolbox",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0217",
+   "saleUnit": "General household or field first aid kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0218",
+   "saleUnit": "General household or field first aid kit",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0219",
+   "saleUnit": "General household or field first aid kit",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0220",
+   "saleUnit": "General household or field first aid kit",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0225",
+   "saleUnit": "Assorted dressings",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0226",
+   "saleUnit": "Assorted dressings",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0227",
+   "saleUnit": "Assorted dressings",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0228",
+   "saleUnit": "Assorted dressings",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0229",
+   "saleUnit": "Packaged wound-care supplies",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0230",
+   "saleUnit": "Packaged wound-care supplies",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0231",
+   "saleUnit": "Packaged wound-care supplies",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0232",
+   "saleUnit": "Packaged wound-care supplies",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0233",
+   "saleUnit": "Portable splint set",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0234",
+   "saleUnit": "Portable splint set",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0235",
+   "saleUnit": "Portable splint set",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0236",
+   "saleUnit": "Portable splint set",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0237",
+   "saleUnit": "Basic assessment instruments",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0238",
+   "saleUnit": "Basic assessment instruments",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0239",
+   "saleUnit": "Basic assessment instruments",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0240",
+   "saleUnit": "Basic assessment instruments",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0245",
+   "saleUnit": "Manual blood pressure instrument",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0246",
+   "saleUnit": "Manual blood pressure instrument",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0247",
+   "saleUnit": "Manual blood pressure instrument",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0248",
+   "saleUnit": "Manual blood pressure instrument",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0257",
+   "saleUnit": "Personal hygiene kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0258",
+   "saleUnit": "Personal hygiene kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0259",
+   "saleUnit": "Personal hygiene kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0260",
+   "saleUnit": "Personal hygiene kit",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0265",
+   "saleUnit": "Approximately 40 L backpack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0266",
+   "saleUnit": "Approximately 40 L backpack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0267",
+   "saleUnit": "Approximately 40 L backpack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0268",
+   "saleUnit": "Approximately 40 L backpack",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0269",
+   "saleUnit": "Two-person three-season tent, packaged",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0270",
+   "saleUnit": "Two-person three-season tent, packaged",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0271",
+   "saleUnit": "Two-person three-season tent, packaged",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0272",
+   "saleUnit": "Two-person three-season tent, packaged",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0273",
+   "saleUnit": "General three-season sleeping bag",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0274",
+   "saleUnit": "General three-season sleeping bag",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0275",
+   "saleUnit": "General three-season sleeping bag",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0276",
+   "saleUnit": "General three-season sleeping bag",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0277",
+   "saleUnit": "Single-person sleeping pad",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0278",
+   "saleUnit": "Single-person sleeping pad",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0279",
+   "saleUnit": "Single-person sleeping pad",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0280",
+   "saleUnit": "Single-person sleeping pad",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0281",
+   "saleUnit": "squeeze reference variant",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0282",
+   "saleUnit": "squeeze reference variant",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0283",
+   "saleUnit": "squeeze reference variant",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0284",
+   "saleUnit": "squeeze reference variant",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0285",
+   "saleUnit": "Empty one-quart container",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0286",
+   "saleUnit": "Empty one-quart container",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0287",
+   "saleUnit": "Empty one-quart container",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0288",
+   "saleUnit": "Empty one-quart container",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0289",
+   "saleUnit": "Empty collapsible five-gallon jug",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0290",
+   "saleUnit": "Empty collapsible five-gallon jug",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0291",
+   "saleUnit": "Empty collapsible five-gallon jug",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0292",
+   "saleUnit": "Empty collapsible five-gallon jug",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0301",
+   "saleUnit": "Compact camp cookware",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0302",
+   "saleUnit": "Compact camp cookware",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0303",
+   "saleUnit": "Compact camp cookware",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0304",
+   "saleUnit": "Compact camp cookware",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0313",
+   "saleUnit": "Baseplate compass",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0314",
+   "saleUnit": "Baseplate compass",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0315",
+   "saleUnit": "Baseplate compass",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0316",
+   "saleUnit": "Baseplate compass",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0317",
+   "saleUnit": "Regional printed map set",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0318",
+   "saleUnit": "Regional printed map set",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0319",
+   "saleUnit": "Regional printed map set",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0320",
+   "saleUnit": "Regional printed map set",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0325",
+   "saleUnit": "General outdoor binoculars",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0326",
+   "saleUnit": "General outdoor binoculars",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0327",
+   "saleUnit": "General outdoor binoculars",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0328",
+   "saleUnit": "General outdoor binoculars",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0329",
+   "saleUnit": "Packaged fire-starting supplies",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0330",
+   "saleUnit": "Packaged fire-starting supplies",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0331",
+   "saleUnit": "Packaged fire-starting supplies",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0332",
+   "saleUnit": "Packaged fire-starting supplies",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0333",
+   "saleUnit": "Packable rain shell",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0334",
+   "saleUnit": "Packable rain shell",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0335",
+   "saleUnit": "Packable rain shell",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0336",
+   "saleUnit": "Packable rain shell",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0337",
+   "saleUnit": "Pair of hiking boots",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0338",
+   "saleUnit": "Pair of hiking boots",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0339",
+   "saleUnit": "Pair of hiking boots",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0340",
+   "saleUnit": "Pair of hiking boots",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0341",
+   "saleUnit": "Insulated winter coat",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0342",
+   "saleUnit": "Insulated winter coat",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0343",
+   "saleUnit": "Insulated winter coat",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0344",
+   "saleUnit": "Insulated winter coat",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0345",
+   "saleUnit": "Full-size wool blanket",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0346",
+   "saleUnit": "Full-size wool blanket",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0347",
+   "saleUnit": "Full-size wool blanket",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0348",
+   "saleUnit": "Full-size wool blanket",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0349",
+   "saleUnit": "Compact fishing tackle kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0350",
+   "saleUnit": "Compact fishing tackle kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0351",
+   "saleUnit": "Compact fishing tackle kit",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0352",
+   "saleUnit": "Compact fishing tackle kit",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0353",
+   "saleUnit": "Assorted vegetable seed packets",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0354",
+   "saleUnit": "Assorted vegetable seed packets",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0355",
+   "saleUnit": "Assorted vegetable seed packets",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0356",
+   "saleUnit": "Assorted vegetable seed packets",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0357",
+   "saleUnit": "Work shirt and trousers",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0358",
+   "saleUnit": "Work shirt and trousers",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0359",
+   "saleUnit": "Work shirt and trousers",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0360",
+   "saleUnit": "Work shirt and trousers",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0365",
+   "saleUnit": "Industrial hard hat",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0366",
+   "saleUnit": "Industrial hard hat",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0367",
+   "saleUnit": "Industrial hard hat",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0368",
+   "saleUnit": "Industrial hard hat",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0369",
+   "saleUnit": "Safety eyewear",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0370",
+   "saleUnit": "Safety eyewear",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0371",
+   "saleUnit": "Safety eyewear",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0372",
+   "saleUnit": "Safety eyewear",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0389",
+   "saleUnit": "Abstract improvised item",
+   "category": "general",
+   "basePoints": 6,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0390",
+   "saleUnit": "Abstract improvised item",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0391",
+   "saleUnit": "Abstract improvised item",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0392",
+   "saleUnit": "Generic fictional club",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0393",
+   "saleUnit": "Generic fictional club",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0394",
+   "saleUnit": "Generic fictional club",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0395",
+   "saleUnit": "Generic fictional club",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0396",
+   "saleUnit": "Generic fictional heavy hand weapon",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0397",
+   "saleUnit": "Generic fictional heavy hand weapon",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0398",
+   "saleUnit": "Generic fictional heavy hand weapon",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0399",
+   "saleUnit": "Generic fictional heavy hand weapon",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0400",
+   "saleUnit": "Generic fictional bow",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0401",
+   "saleUnit": "Generic fictional bow",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0402",
+   "saleUnit": "Generic fictional bow",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0403",
+   "saleUnit": "Generic fictional bow",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0404",
+   "saleUnit": "Generic fictional crossbow",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0405",
+   "saleUnit": "Generic fictional crossbow",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0406",
+   "saleUnit": "Generic fictional crossbow",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0407",
+   "saleUnit": "Generic fictional crossbow",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0420",
+   "saleUnit": "Abstract maintenance supply kit",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0421",
+   "saleUnit": "Abstract maintenance supply kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0422",
+   "saleUnit": "Abstract maintenance supply kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0423",
+   "saleUnit": "Abstract maintenance supply kit",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0424",
+   "saleUnit": "Generic fictional carrying accessory",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0425",
+   "saleUnit": "Generic fictional carrying accessory",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0426",
+   "saleUnit": "Generic fictional carrying accessory",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0427",
+   "saleUnit": "Generic fictional carrying accessory",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0428",
+   "saleUnit": "General adult bicycle",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0429",
+   "saleUnit": "General adult bicycle",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0430",
+   "saleUnit": "General adult bicycle",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0431",
+   "saleUnit": "General adult bicycle",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0460",
+   "saleUnit": "Two-person canoe",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0461",
+   "saleUnit": "Two-person canoe",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0462",
+   "saleUnit": "Two-person canoe",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0463",
+   "saleUnit": "Two-person canoe",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0464",
+   "saleUnit": "Empty utility trailer",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0465",
+   "saleUnit": "Empty utility trailer",
+   "category": "general",
+   "basePoints": 640,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0466",
+   "saleUnit": "Empty utility trailer",
+   "category": "general",
+   "basePoints": 640,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0467",
+   "saleUnit": "Empty utility trailer",
+   "category": "general",
+   "basePoints": 1000,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0468",
+   "saleUnit": "Empty wheelbarrow",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0469",
+   "saleUnit": "Empty wheelbarrow",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0470",
+   "saleUnit": "Empty wheelbarrow",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0471",
+   "saleUnit": "Empty wheelbarrow",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0472",
+   "saleUnit": "animal mass not carried inventory",
+   "category": "general",
+   "basePoints": 640,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0473",
+   "saleUnit": "animal mass not carried inventory",
+   "category": "general",
+   "basePoints": 1000,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0474",
+   "saleUnit": "animal mass not carried inventory",
+   "category": "general",
+   "basePoints": 1000,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0475",
+   "saleUnit": "Assorted manual garden tools",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0476",
+   "saleUnit": "Assorted manual garden tools",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0477",
+   "saleUnit": "Assorted manual garden tools",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0478",
+   "saleUnit": "Assorted manual garden tools",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0479",
+   "saleUnit": "50 ft hose and fittings",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0480",
+   "saleUnit": "50 ft hose and fittings",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0481",
+   "saleUnit": "50 ft hose and fittings",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0482",
+   "saleUnit": "50 ft hose and fittings",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0483",
+   "saleUnit": "Small fencing supply bundle",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0484",
+   "saleUnit": "Small fencing supply bundle",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0485",
+   "saleUnit": "Small fencing supply bundle",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0486",
+   "saleUnit": "Small fencing supply bundle",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0487",
+   "saleUnit": "Small poultry shelter kit",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0488",
+   "saleUnit": "Small poultry shelter kit",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0489",
+   "saleUnit": "Small poultry shelter kit",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0490",
+   "saleUnit": "Small poultry shelter kit",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0491",
+   "saleUnit": "One bag of livestock feed",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0492",
+   "saleUnit": "One bag of livestock feed",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0493",
+   "saleUnit": "One bag of livestock feed",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0494",
+   "saleUnit": "One bag of livestock feed",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0495",
+   "saleUnit": "Empty starter hive equipment",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0496",
+   "saleUnit": "Empty starter hive equipment",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0497",
+   "saleUnit": "Empty starter hive equipment",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0498",
+   "saleUnit": "Empty starter hive equipment",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0503",
+   "saleUnit": "Canner and starter jar set",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0504",
+   "saleUnit": "Canner and starter jar set",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0505",
+   "saleUnit": "Canner and starter jar set",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0506",
+   "saleUnit": "Canner and starter jar set",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0507",
+   "saleUnit": "Manual grain mill",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0508",
+   "saleUnit": "Manual grain mill",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0509",
+   "saleUnit": "Manual grain mill",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0510",
+   "saleUnit": "Manual grain mill",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0511",
+   "saleUnit": "Bag of soil amendment",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0512",
+   "saleUnit": "Bag of soil amendment",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0513",
+   "saleUnit": "Bag of soil amendment",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0514",
+   "saleUnit": "Bag of soil amendment",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0547",
+   "saleUnit": "Notebook and assorted forms",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0548",
+   "saleUnit": "Notebook and assorted forms",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0549",
+   "saleUnit": "Notebook and assorted forms",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0550",
+   "saleUnit": "Notebook and assorted forms",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0559",
+   "saleUnit": "Packaged salt and spices",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0560",
+   "saleUnit": "Packaged salt and spices",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0561",
+   "saleUnit": "Packaged salt and spices",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0562",
+   "saleUnit": "Packaged salt and spices",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0563",
+   "saleUnit": "Abstract small trade lot",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0564",
+   "saleUnit": "Abstract small trade lot",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0565",
+   "saleUnit": "Abstract small trade lot",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0566",
+   "saleUnit": "Assorted general repair supplies",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0567",
+   "saleUnit": "Assorted general repair supplies",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0568",
+   "saleUnit": "Assorted general repair supplies",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-0569",
+   "saleUnit": "Assorted general repair supplies",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0001",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0002",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0003",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0004",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0005",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0006",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0007",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0008",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0009",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0010",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0011",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0012",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0013",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0014",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0015",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0016",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0017",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0018",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0019",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0020",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0021",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0022",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0023",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0024",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0026",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0027",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0028",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0029",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0030",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0031",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0032",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0033",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0034",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0035",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0036",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0037",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0038",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0039",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0040",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0041",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0042",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0043",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0044",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0045",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0047",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0048",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0049",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0050",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0051",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0052",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0053",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0054",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0055",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0056",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0057",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0058",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0059",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0060",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0061",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0062",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0063",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0064",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0065",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0066",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0067",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0068",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0069",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0070",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0071",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0072",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0073",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0074",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0075",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0076",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0077",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0078",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0081",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0082",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0083",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0085",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0086",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0093",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0094",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0095",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0096",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0097",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0098",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0099",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0100",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0101",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0102",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0103",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0104",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0105",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0106",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0107",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0108",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0109",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0110",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0111",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0112",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0113",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0114",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0115",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0116",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0117",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0118",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0119",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0120",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0121",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0122",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0123",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "TL-0124",
+   "saleUnit": "One retail unit or named set; contents limited to the product description",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-001",
+   "saleUnit": "Two handheld units with batteries",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-002",
+   "saleUnit": "Handheld with battery",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-003",
+   "saleUnit": "Base radio, antenna and power supply",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-004",
+   "saleUnit": "Vehicle radio unit",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-007",
+   "saleUnit": "Broadcast receiver with crank and rechargeable battery",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-008",
+   "saleUnit": "General radio antenna and cable",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-009",
+   "saleUnit": "Pocket signalling mirror",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-010",
+   "saleUnit": "Emergency whistle",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-014",
+   "saleUnit": "Foldable 100 W panel",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-016",
+   "saleUnit": "Empty five-gallon fuel container",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-017",
+   "saleUnit": "12 V deep-cycle battery, approximately 100 Ah",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-018",
+   "saleUnit": "Four rechargeable AA cells",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-019",
+   "saleUnit": "Manual emergency charger",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-020",
+   "saleUnit": "50 ft extension cord and power strip",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-022",
+   "saleUnit": "Small renewable generation kit; installation materials separate",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-023",
+   "saleUnit": "Handheld LED light with batteries",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-024",
+   "saleUnit": "Headlamp with batteries",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-025",
+   "saleUnit": "Portable battery lantern",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-026",
+   "saleUnit": "Empty household oil lamp",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-027",
+   "saleUnit": "Pack of household candles",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-029",
+   "saleUnit": "General-purpose claw hammer; total weight",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-030",
+   "saleUnit": "General-purpose hand saw",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-031",
+   "saleUnit": "General camp hatchet",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-032",
+   "saleUnit": "Full-size axe",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-033",
+   "saleUnit": "Full-size shovel",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-034",
+   "saleUnit": "General pry bar",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-035",
+   "saleUnit": "Three-piece pliers set",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-036",
+   "saleUnit": "General mechanic socket and wrench set",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-037",
+   "saleUnit": "Assorted screwdrivers",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-038",
+   "saleUnit": "Digital multimeter",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-039",
+   "saleUnit": "Electric soldering iron",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-041",
+   "saleUnit": "Manual drill and assorted bits",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-042",
+   "saleUnit": "General chainsaw, dry",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-043",
+   "saleUnit": "General bolt cutters",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-044",
+   "saleUnit": "Tape measure and spirit level",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-045",
+   "saleUnit": "Approximately 50 ft utility rope",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-046",
+   "saleUnit": "One tape roll and assorted ties",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-047",
+   "saleUnit": "General utility tarp",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-048",
+   "saleUnit": "Pair of work gloves",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-049",
+   "saleUnit": "General brush-clearing tool",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-050",
+   "saleUnit": "Utility knife",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-051",
+   "saleUnit": "General multitool",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-053",
+   "saleUnit": "Loaded general mechanic toolbox",
+   "category": "general",
+   "basePoints": 125,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-054",
+   "saleUnit": "Portable welding equipment; consumables separate",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-055",
+   "saleUnit": "General household or field first aid kit",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-056",
+   "saleUnit": "Packaged trauma supplies",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-057",
+   "saleUnit": "Assorted dressings",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-058",
+   "saleUnit": "Packaged wound-care supplies",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-059",
+   "saleUnit": "Portable splint set",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-060",
+   "saleUnit": "Basic assessment instruments",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-062",
+   "saleUnit": "Manual blood pressure instrument",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-063",
+   "saleUnit": "Specialist medical instrument kit",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-065",
+   "saleUnit": "Personal hygiene kit",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-067",
+   "saleUnit": "Approximately 40 L backpack",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-068",
+   "saleUnit": "Two-person three-season tent, packaged",
+   "category": "general",
+   "basePoints": 125,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-069",
+   "saleUnit": "General three-season sleeping bag",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-070",
+   "saleUnit": "Single-person sleeping pad",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-071",
+   "saleUnit": "https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-072",
+   "saleUnit": "Empty one-quart container",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-073",
+   "saleUnit": "Empty collapsible five-gallon jug",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-074",
+   "saleUnit": "Portable camp stove without fuel",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-076",
+   "saleUnit": "Compact camp cookware",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-079",
+   "saleUnit": "Baseplate compass",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-080",
+   "saleUnit": "Regional printed map set",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-082",
+   "saleUnit": "General outdoor binoculars",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-083",
+   "saleUnit": "Packaged fire-starting supplies",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-084",
+   "saleUnit": "Packable rain shell",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-085",
+   "saleUnit": "Pair of hiking boots",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-086",
+   "saleUnit": "Insulated winter coat",
+   "category": "general",
+   "basePoints": 80,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-087",
+   "saleUnit": "Full-size wool blanket",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-088",
+   "saleUnit": "Compact fishing tackle kit",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-089",
+   "saleUnit": "Assorted vegetable seed packets",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-090",
+   "saleUnit": "Work shirt and trousers",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-092",
+   "saleUnit": "Industrial hard hat",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-093",
+   "saleUnit": "Safety eyewear",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-094",
+   "saleUnit": "Reusable respirator with filters",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-095",
+   "saleUnit": "Fictional protective vest",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-096",
+   "saleUnit": "Fictional rigid protective helmet",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-098",
+   "saleUnit": "Abstract improvised item",
+   "category": "general",
+   "basePoints": 8,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-099",
+   "saleUnit": "Generic fictional club",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-100",
+   "saleUnit": "Generic fictional heavy hand weapon",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-101",
+   "saleUnit": "Generic fictional bow",
+   "category": "general",
+   "basePoints": 80,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-102",
+   "saleUnit": "Generic fictional crossbow",
+   "category": "general",
+   "basePoints": 80,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-103",
+   "saleUnit": "Fictional generic game category",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-104",
+   "saleUnit": "Fictional generic game category",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-105",
+   "saleUnit": "Abstract game supply unit; no real cartridge specification",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-106",
+   "saleUnit": "Abstract maintenance supply kit",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-107",
+   "saleUnit": "Generic fictional carrying accessory",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-108",
+   "saleUnit": "General adult bicycle",
+   "category": "general",
+   "basePoints": 125,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-114",
+   "saleUnit": "Used compact farm tractor",
+   "category": "general",
+   "basePoints": 2500,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-116",
+   "saleUnit": "Two-person canoe",
+   "category": "general",
+   "basePoints": 200,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-117",
+   "saleUnit": "Empty utility trailer",
+   "category": "general",
+   "basePoints": 320,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-118",
+   "saleUnit": "Empty wheelbarrow",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-119",
+   "saleUnit": "Horse and tack combined; animal mass not carried inventory",
+   "category": "general",
+   "basePoints": 500,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-120",
+   "saleUnit": "Assorted manual garden tools",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-121",
+   "saleUnit": "50 ft hose and fittings",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-122",
+   "saleUnit": "Small fencing supply bundle",
+   "category": "general",
+   "basePoints": 80,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-123",
+   "saleUnit": "Small poultry shelter kit",
+   "category": "general",
+   "basePoints": 125,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-124",
+   "saleUnit": "One bag of livestock feed",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-125",
+   "saleUnit": "Empty starter hive equipment",
+   "category": "general",
+   "basePoints": 80,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-127",
+   "saleUnit": "Canner and starter jar set",
+   "category": "general",
+   "basePoints": 80,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-128",
+   "saleUnit": "Manual grain mill",
+   "category": "general",
+   "basePoints": 50,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-129",
+   "saleUnit": "Bag of soil amendment",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-138",
+   "saleUnit": "Notebook and assorted forms",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-141",
+   "saleUnit": "Packaged salt and spices",
+   "category": "general",
+   "basePoints": 12,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-142",
+   "saleUnit": "Abstract small trade lot",
+   "category": "general",
+   "basePoints": 20,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-143",
+   "saleUnit": "Assorted general repair supplies",
+   "category": "general",
+   "basePoints": 32,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-EQ-145",
+   "saleUnit": "One gallon of fuel with lightweight container allowance",
+   "category": "general",
+   "basePoints": 10,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-001",
+   "saleUnit": "Detachable 17-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-002",
+   "saleUnit": "Detachable 12-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-003",
+   "saleUnit": "6-round cylinder included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-004",
+   "saleUnit": "6-round cylinder included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-005",
+   "saleUnit": "Detachable 8-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-006",
+   "saleUnit": "Detachable 20-round **included** included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-007",
+   "saleUnit": "Detachable 30-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-008",
+   "saleUnit": "Detachable 10-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 640,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-009",
+   "saleUnit": "Internal 5-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-010",
+   "saleUnit": "Tubular 6-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-011",
+   "saleUnit": "Detachable 10-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-012",
+   "saleUnit": "Detachable 10-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 640,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-013",
+   "saleUnit": "Tubular 5-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-014",
+   "saleUnit": "Two chambers included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-015",
+   "saleUnit": "Tubular 4-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-016",
+   "saleUnit": "Tubular 6-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-017",
+   "saleUnit": "Detachable 20-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 640,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-018",
+   "saleUnit": "Detachable 30-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 1000,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-019",
+   "saleUnit": "Detachable 20-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 1000,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-020",
+   "saleUnit": "Detachable 5-round included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 1000,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-021",
+   "saleUnit": "Single chamber included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-022",
+   "saleUnit": "Single charge included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-023",
+   "saleUnit": "Belt-fed; 100-load box included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 1600,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-FW-024",
+   "saleUnit": "Belt-fed; 100-load box included feed, empty; no loose ammunition",
+   "category": "general",
+   "basePoints": 2500,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-001",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-002",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-003",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-004",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-005",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-006",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-007",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-008",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-009",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-010",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-011",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-012",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-013",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-014",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-015",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-016",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-017",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-018",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-019",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-020",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 250,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-021",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-022",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-023",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-024",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-025",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-026",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-027",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-028",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-029",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 400,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-030",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-031",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-032",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-033",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-034",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-035",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-036",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-037",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 160,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-038",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-039",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-040",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-041",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-042",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-043",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AX-044",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C01",
+   "saleUnit": "50-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C02",
+   "saleUnit": "50-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C03",
+   "saleUnit": "50-count ammunition pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C04",
+   "saleUnit": "50-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C05",
+   "saleUnit": "20-count ammunition pack",
+   "category": "general",
+   "basePoints": 24,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C06",
+   "saleUnit": "20-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C07",
+   "saleUnit": "20-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C08",
+   "saleUnit": "50-count ammunition pack",
+   "category": "general",
+   "basePoints": 16,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C09",
+   "saleUnit": "20-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C10",
+   "saleUnit": "25-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C11",
+   "saleUnit": "25-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C12",
+   "saleUnit": "25-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C13",
+   "saleUnit": "50-count ammunition pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C14",
+   "saleUnit": "20-count ammunition pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C15",
+   "saleUnit": "20 shot-equivalent supply units-count ammunition pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C16",
+   "saleUnit": "100-count ammunition pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-AM-C17",
+   "saleUnit": "100-count ammunition pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-001",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-002",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-003",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-004",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-005",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-006",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-007",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-008",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-009",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-010",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-011",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-012",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-013",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-014",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 40,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-015",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 100,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  },
+  {
+   "itemId": "SKU-KN-016",
+   "saleUnit": "One listed item or explicitly described pack",
+   "category": "general",
+   "basePoints": 64,
+   "quoteMode": "exceptional_gm_quote",
+   "gmReview": true
+  }
+ ],
+ "settlementProfiles": [
+  {
+   "settlementId": "DZ-SET-001",
+   "currencyId": "DZ-CUR-001",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-002",
+   "currencyId": "DZ-CUR-002",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-003",
+   "currencyId": "DZ-CUR-003",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-004",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-005",
+   "currencyId": "DZ-CUR-005",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-006",
+   "currencyId": "DZ-CUR-006",
+   "localScale": 2,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-007",
+   "currencyId": "DZ-CUR-007",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-008",
+   "currencyId": "DZ-CUR-008",
+   "localScale": 3,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-009",
+   "currencyId": "DZ-CUR-009",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-010",
+   "currencyId": "DZ-CUR-010",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-011",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-023"
+  },
+  {
+   "settlementId": "DZ-SET-012",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-123"
+  },
+  {
+   "settlementId": "DZ-SET-013",
+   "currencyId": "DZ-CUR-013",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-014",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-023"
+  },
+  {
+   "settlementId": "DZ-SET-015",
+   "currencyId": "DZ-CUR-015",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-016",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-017",
+   "currencyId": "DZ-CUR-017",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-018",
+   "currencyId": "DZ-CUR-018",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-019",
+   "currencyId": "DZ-CUR-019",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-020",
+   "currencyId": "DZ-CUR-020",
+   "localScale": 1,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-021",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-022",
+   "currencyId": "DZ-CUR-022",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-023",
+   "currencyId": "DZ-CUR-023",
+   "localScale": 3,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-024",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 95
+   },
+   "barterTenderId": "DZ-LOCAL-023"
+  },
+  {
+   "settlementId": "DZ-SET-025",
+   "currencyId": "DZ-CUR-025",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-026",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": "DZ-LOCAL-066"
+  },
+  {
+   "settlementId": "DZ-SET-027",
+   "currencyId": "DZ-CUR-027",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-028",
+   "currencyId": "DZ-CUR-028",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-029",
+   "currencyId": "DZ-CUR-029",
+   "localScale": 2,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-030",
+   "currencyId": "DZ-CUR-030",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-031",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-032",
+   "currencyId": "DZ-CUR-032",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-033",
+   "currencyId": "DZ-CUR-033",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-034",
+   "currencyId": "DZ-CUR-034",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-035",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-036",
+   "currencyId": "DZ-CUR-036",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-037",
+   "currencyId": "DZ-CUR-037",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-038",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-023"
+  },
+  {
+   "settlementId": "DZ-SET-039",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-040",
+   "currencyId": "DZ-CUR-040",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-041",
+   "currencyId": "DZ-CUR-041",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-042",
+   "currencyId": "DZ-CUR-042",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-043",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-066"
+  },
+  {
+   "settlementId": "DZ-SET-044",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-045",
+   "currencyId": "DZ-CUR-045",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-046",
+   "currencyId": "DZ-CUR-046",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-047",
+   "currencyId": "DZ-CUR-047",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-048",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": "DZ-LOCAL-123"
+  },
+  {
+   "settlementId": "DZ-SET-049",
+   "currencyId": "DZ-CUR-049",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 75,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-050",
+   "currencyId": "DZ-CUR-050",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-051",
+   "currencyId": "DZ-CUR-051",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-052",
+   "currencyId": "DZ-CUR-052",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-053",
+   "currencyId": "DZ-CUR-053",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-054",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-055",
+   "currencyId": "DZ-CUR-055",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-056",
+   "currencyId": "DZ-CUR-056",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-057",
+   "currencyId": "DZ-CUR-057",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-058",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 95
+   },
+   "barterTenderId": "DZ-LOCAL-123"
+  },
+  {
+   "settlementId": "DZ-SET-059",
+   "currencyId": "DZ-CUR-059",
+   "localScale": 3,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-060",
+   "currencyId": "DZ-CUR-060",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-061",
+   "currencyId": "DZ-CUR-061",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-062",
+   "currencyId": "DZ-CUR-062",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-063",
+   "currencyId": "DZ-CUR-063",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-064",
+   "currencyId": "DZ-CUR-064",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-065",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": "DZ-LOCAL-066"
+  },
+  {
+   "settlementId": "DZ-SET-066",
+   "currencyId": "DZ-CUR-066",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-067",
+   "currencyId": "DZ-CUR-067",
+   "localScale": 3,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-068",
+   "currencyId": "DZ-CUR-068",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-069",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  },
+  {
+   "settlementId": "DZ-SET-070",
+   "currencyId": "DZ-CUR-070",
+   "localScale": 2,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-071",
+   "currencyId": "DZ-CUR-071",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-072",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-023"
+  },
+  {
+   "settlementId": "DZ-SET-073",
+   "currencyId": "DZ-CUR-073",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-074",
+   "currencyId": "DZ-CUR-074",
+   "localScale": 3,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 110
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-075",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 75,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": "DZ-LOCAL-174"
+  },
+  {
+   "settlementId": "DZ-SET-076",
+   "currencyId": "DZ-CUR-076",
+   "localScale": 1,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 115,
+    "general": 95
+   },
+   "barterTenderId": null
+  },
+  {
+   "settlementId": "DZ-SET-077",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 115,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-023"
+  },
+  {
+   "settlementId": "DZ-SET-078",
+   "currencyId": null,
+   "localScale": null,
+   "factors": {
+    "food": 85,
+    "water": 115,
+    "materials": 85,
+    "general": 110
+   },
+   "barterTenderId": "DZ-LOCAL-039"
+  }
+ ],
+ "coverage": [
+  {
+   "settlementId": "DZ-SET-001",
+   "distinctItems": 714,
+   "branchCount": 5
+  },
+  {
+   "settlementId": "DZ-SET-002",
+   "distinctItems": 707,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-003",
+   "distinctItems": 631,
+   "branchCount": 5
+  },
+  {
+   "settlementId": "DZ-SET-004",
+   "distinctItems": 403,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-005",
+   "distinctItems": 651,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-006",
+   "distinctItems": 609,
+   "branchCount": 6
+  },
+  {
+   "settlementId": "DZ-SET-007",
+   "distinctItems": 453,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-008",
+   "distinctItems": 717,
+   "branchCount": 5
+  },
+  {
+   "settlementId": "DZ-SET-009",
+   "distinctItems": 288,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-010",
+   "distinctItems": 717,
+   "branchCount": 5
+  },
+  {
+   "settlementId": "DZ-SET-011",
+   "distinctItems": 641,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-012",
+   "distinctItems": 515,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-013",
+   "distinctItems": 568,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-014",
+   "distinctItems": 641,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-015",
+   "distinctItems": 637,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-016",
+   "distinctItems": 488,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-017",
+   "distinctItems": 288,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-018",
+   "distinctItems": 516,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-019",
+   "distinctItems": 597,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-020",
+   "distinctItems": 598,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-021",
+   "distinctItems": 390,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-022",
+   "distinctItems": 402,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-023",
+   "distinctItems": 646,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-024",
+   "distinctItems": 521,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-025",
+   "distinctItems": 632,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-026",
+   "distinctItems": 664,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-027",
+   "distinctItems": 379,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-028",
+   "distinctItems": 288,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-029",
+   "distinctItems": 695,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-030",
+   "distinctItems": 611,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-031",
+   "distinctItems": 390,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-032",
+   "distinctItems": 637,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-033",
+   "distinctItems": 302,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-034",
+   "distinctItems": 288,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-035",
+   "distinctItems": 411,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-036",
+   "distinctItems": 578,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-037",
+   "distinctItems": 647,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-038",
+   "distinctItems": 641,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-039",
+   "distinctItems": 488,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-040",
+   "distinctItems": 644,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-041",
+   "distinctItems": 239,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-042",
+   "distinctItems": 517,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-043",
+   "distinctItems": 664,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-044",
+   "distinctItems": 254,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-045",
+   "distinctItems": 651,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-046",
+   "distinctItems": 288,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-047",
+   "distinctItems": 379,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-048",
+   "distinctItems": 618,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-049",
+   "distinctItems": 390,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-050",
+   "distinctItems": 492,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-051",
+   "distinctItems": 453,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-052",
+   "distinctItems": 597,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-053",
+   "distinctItems": 290,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-054",
+   "distinctItems": 390,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-055",
+   "distinctItems": 660,
+   "branchCount": 5
+  },
+  {
+   "settlementId": "DZ-SET-056",
+   "distinctItems": 379,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-057",
+   "distinctItems": 288,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-058",
+   "distinctItems": 637,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-059",
+   "distinctItems": 603,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-060",
+   "distinctItems": 633,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-061",
+   "distinctItems": 239,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-062",
+   "distinctItems": 492,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-063",
+   "distinctItems": 444,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-064",
+   "distinctItems": 611,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-065",
+   "distinctItems": 664,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-066",
+   "distinctItems": 288,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-067",
+   "distinctItems": 588,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-068",
+   "distinctItems": 644,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-069",
+   "distinctItems": 390,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-070",
+   "distinctItems": 647,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-071",
+   "distinctItems": 239,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-072",
+   "distinctItems": 641,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-073",
+   "distinctItems": 597,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-074",
+   "distinctItems": 402,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-075",
+   "distinctItems": 539,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-076",
+   "distinctItems": 611,
+   "branchCount": 4
+  },
+  {
+   "settlementId": "DZ-SET-077",
+   "distinctItems": 641,
+   "branchCount": 3
+  },
+  {
+   "settlementId": "DZ-SET-078",
+   "distinctItems": 390,
+   "branchCount": 4
+  }
+ ],
+ "totals": {
+  "branchListings": 67586,
+  "conditionalQuotes": 67546,
+  "lotHolds": 0,
+  "localCurrencyQuotes": 47794,
+  "barterQuotes": 19752,
+  "negotiatedBarterHolds": 40
+ },
+ "negotiatedBarterHolds": [
+  {
+   "branchId": "DZ-BR-004-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-004-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-011-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-011-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-012-15",
+   "itemId": "DZ-LOCAL-123"
+  },
+  {
+   "branchId": "DZ-BR-014-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-014-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-016-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-016-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-021-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-021-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-024-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-026-04",
+   "itemId": "DZ-LOCAL-066"
+  },
+  {
+   "branchId": "DZ-BR-031-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-031-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-035-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-035-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-035-07",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-038-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-038-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-039-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-039-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-043-04",
+   "itemId": "DZ-LOCAL-066"
+  },
+  {
+   "branchId": "DZ-BR-044-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-044-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-044-07",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-048-15",
+   "itemId": "DZ-LOCAL-123"
+  },
+  {
+   "branchId": "DZ-BR-054-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-054-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-058-15",
+   "itemId": "DZ-LOCAL-123"
+  },
+  {
+   "branchId": "DZ-BR-065-04",
+   "itemId": "DZ-LOCAL-066"
+  },
+  {
+   "branchId": "DZ-BR-069-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-069-11",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-072-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-072-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-075-04",
+   "itemId": "DZ-LOCAL-174"
+  },
+  {
+   "branchId": "DZ-BR-077-13",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-077-01",
+   "itemId": "DZ-LOCAL-023"
+  },
+  {
+   "branchId": "DZ-BR-078-10",
+   "itemId": "DZ-LOCAL-039"
+  },
+  {
+   "branchId": "DZ-BR-078-11",
+   "itemId": "DZ-LOCAL-039"
+  }
+ ]
+}

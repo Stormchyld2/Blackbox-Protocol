@@ -974,6 +974,37 @@ Apprenticeship, mutual aid, education, faith and intergenerational knowledge are
 | 2051 | DZ-SET-048 — Salt Gate — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
 | 2051 | DZ-SET-062 — Pamir Cistern — settlement founding or recognizable organizational formation | [Source](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) |
 
+
+## Approved faction founding chronology (G04)
+
+Formal founding is distinct from regional recognition, settlement formation and the opening of an administrative office. The 2051 leadership snapshot does not establish earlier accession dates. Source: [approved regional formation histories](08A-DEAD-ZONE-REGIONAL-FORMATION.md).
+
+| Year | Authority | Region |
+|---|---|---|
+| 2034 | Northern Utilities Accord | DZ-R11 |
+| 2035 | Atlantic Municipal Compact | DZ-R01 |
+| 2036 | Central Works Federation | DZ-R12 |
+| 2037 | Pacific Watershed Assembly | DZ-R03 |
+| 2038 | Southern Granary Union | DZ-R09 |
+| 2039 | Atlantic Civic League | DZ-R10 |
+| 2040 | Isthmus Transit League | DZ-R05 |
+| 2040 | Monsoon Basin Councils | DZ-R19 |
+| 2042 | Eastern Harbor Exchange | DZ-R20 |
+| 2042 | Northern Relay Council | DZ-R04 |
+| 2042 | Prairie Mutual League | DZ-R02 |
+| 2043 | Caravan Water Accord | DZ-R17 |
+| 2043–2045 | Heritage Territory | DZ-R02 |
+| 2044 | Danube Passage Council | DZ-R13 |
+| 2044 | Great Lakes Mutual Council | DZ-R16 |
+| 2044 | Island Harbor Accord | DZ-R06 |
+| 2045 | Cape Port Authority | DZ-R16 |
+| 2045 | River Basin Exchange | DZ-R07 |
+| 2046 | Highland Water Compact | DZ-R08 |
+| 2046 | Oasis Passage Accord | DZ-R14 |
+| 2047 | Steppe Transit Compact | DZ-R18 |
+| 2047 | West River Exchange | DZ-R15 |
+| 2048 | Southern Maritime Accord | DZ-R21 |
+
 ## Era source records
 
 ### 08-DEAD-ZONE-HISTORY.md
@@ -1059,7 +1090,7 @@ Northreach/Axiom: approved dossier recovered from expanding-history 05E, restore
 
 ## Regional and settlement audit (Block 9D)
 
-Direct source comparison confirms all 21 regional and 78 settlement identifiers, names and dates match the master table. Corrected obsolete allocation in notes/DEAD-ZONE-WORLD-EXPANSION.md (previous allocations summed to 82). Later approved 08A chronology establishes Heritage conflict and compact dates, not every incident detail. Regional recognition can postdate local settlement founding. Cape Breakwater's governing affiliation is reconciled in H03: local municipal council affiliated with Cape Port Authority, commercial relations with Great Lakes Mutual Council. The 2046 era start and 2051 retrospective atlas remain distinct; the phrase 10–15 years after Signal Lost requires an explicit anchor (onset versus end) before changing era boundaries. Atlas workbook and detailed boundaries not independently verified in this pass.
+Direct source comparison confirms all 21 regional and 78 settlement identifiers, names and dates match the master table. Corrected obsolete allocation in notes/DEAD-ZONE-WORLD-EXPANSION.md (previous allocations summed to 82). Later approved 08A chronology establishes Heritage conflict and compact dates, not every incident detail. Regional recognition can postdate local settlement founding. Cape Breakwater's governing affiliation is reconciled in H03: local municipal council affiliated with Cape Port Authority, commercial relations with Great Lakes Mutual Council. The 2046 era start and 2051 retrospective atlas remain distinct. H04 fixes the canonical interval at fifteen years from Signal Lost onset in 2031, not from its end. Atlas workbook and detailed boundaries not independently verified in this pass.
 
 ## Final verification and exceptions (Block 9E)
 

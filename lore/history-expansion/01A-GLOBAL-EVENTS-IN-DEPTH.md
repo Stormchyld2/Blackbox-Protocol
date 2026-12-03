@@ -4,7 +4,7 @@
 **Setting:** Blackbox Protocol (Core)
 **Status:** Expanded draft. This document builds on `01-GLOBAL-EVENTS.md`, which it supplements and does not replace. It sits beside the full player-safe manuscript, `lore/core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, which remains the authoritative Core public history. Where the two differ, the manuscript wins and the difference should be logged. Anything marked **(proposed)** is new in this draft and stays editable until reconciled.
 **Audience:** Player-safe. Everything here is knowable by an informed resident on **1 January 2026** from reporting, archives, court records, memorials and scholarship. Classified material belongs only in `BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`.
-**Fiction notice:** Real events are labelled **(real)** and are described as they happened, as context. Invented events are labelled **(fictional)**. The Blackbox Initiative, its successor programs and every fictional company, agency, incident and person in this document did not cause, stage, worsen or secretly direct any real catastrophe, war, attack, disease or political event. No real person named here is implicated in any fictional wrongdoing.
+**Fiction notice:** Real events are labelled **(real)** and are described as they happened, as context. Invented events are labelled **(fictional)**. Every fictional company, agency, incident and person in this document did not cause, stage, worsen or secretly direct any real catastrophe, war, attack, disease or political event. No real person named here is implicated in any fictional wrongdoing.
 **Rules notice:** Setting history only. No mechanics are added or changed.
 
 ---
@@ -13,7 +13,7 @@
 
 ### Two kinds of event
 
-The Core world is Earth with an altered past. Its most consequential divergence is the 1991 activation of a classified continuity program, the Blackbox Initiative, built on research begun after 1962. Almost everything else that happened in the real world still happened. This document follows both strands at once:
+The Core world is Earth with an altered past. Almost everything that happened in the real world still happened. This document follows both strands at once:
 
 - **Real events** are the great shocks of the last six decades: crises, wars, disasters, revolutions, crashes and pandemics. They happened. They were caused by the people and forces that caused them in our world. In the setting, they matter because of what they taught people and how institutions responded.
 - **Fictional events** are the divergence: the research programs, contracts, exercises, accords, scandals, audits and hearings that make up the Blackbox legacy and the institutions around it. They sit alongside real history, usually as a *response* to it, never as its hidden cause.
@@ -26,7 +26,7 @@ Read end to end, this history is one long argument between two reasonable positi
 
 ### What players can know
 
-A resident of 2026 can know everything in this document, though most people know only fragments. Public knowledge has firm limits. People know there were classified continuity programs, that some contractors abused them, that courts and journalists exposed some of that abuse, and that the arrangements were never fully mapped. They do **not** know the full structure linking the 1991 Initiative to its successors, the classified annexes, or what any remaining program is doing today. Rumour fills that gap, and rumour is usually wrong.
+Public knowledge in 2026 includes documented contractor misconduct, hearings, and the existence of some classified continuity arrangements. Their undisclosed origins, scope and internal records are not public knowledge. Rumour is not evidence.
 
 ---
 
@@ -84,13 +84,13 @@ On 9 November 1989, East German authorities opened the border crossings in Berli
 
 ## Part II — The Divergence, 1991–2000
 
-### 1991 — The Soviet dissolution (real) and the Blackbox Initiative (fictional)
+### 1991 — The Soviet dissolution (real)
 
 The Soviet Union dissolved in December 1991, after a failed August coup in Moscow and declarations of independence by its republics. Fifteen successor states emerged. The transition brought hope, hardship, hyperinflation in places, conflict in others, and a long reshaping of Europe and Central Asia.
 
-In the setting, concern about the speed of that change prompts a small coalition of officials from the United States and several allied governments to authorise the **Blackbox Initiative (fictional)**: a classified arrangement for emergency communications interoperability, preservation of essential records, logistics coordination, infrastructure continuity and narrowly scoped exchange of information about immediate systemic risks.
+Public debate concerns the preservation of essential services amid institutional change.
 
-The two events are **contemporaneous, not causally identical**. The Initiative did not cause, shape or hasten the Soviet collapse. Historians in the setting date the true divergence of their world from ours to this year, because the Initiative created an unusual degree of cross-border, public-private operational integration under one classified framework. In 2026, the public knows the Initiative existed. The lasting public controversy is about who, if anyone, could authorise "exceptional coordination", and whether that authority ever existed lawfully.
+The Soviet collapse retains its real historical causes. Public controversies concern the lawful scope of exceptional coordination.
 
 ### 1987–1988 — The Tanker War and Operation Earnest Will (real)
 
@@ -158,7 +158,7 @@ The worldwide effort to fix the "Y2K" date problem in computer systems involved 
 
 On 11 September 2001, al-Qaeda terrorists hijacked four airliners, crashing two into the World Trade Center in New York and one into the Pentagon; the fourth crashed in a field in Pennsylvania after passengers fought back. Nearly 3,000 people were killed. The attacks transformed security policy worldwide and led to the war in Afghanistan and, later, profound changes in surveillance, aviation security and intelligence cooperation.
 
-**In the setting** the attacks happened exactly as history records, and they were carried out by those who carried them out. **The Blackbox Initiative did not cause, permit or stage them**, and this history does not entertain claims that it did. Such claims exist in the setting, as conspiracy theories exist in ours, and they are false.
+**In the setting** the attacks happened exactly as history records, and they were carried out by those who carried them out. **No fictional institution caused, permitted or staged them**, and this history does not entertain claims that it did. Such claims exist in the setting, as conspiracy theories exist in ours, and they are false.
 
 **What changed in the setting.** Demand surges for intelligence interoperability, emergency response and cross-agency coordination. Some Blackbox-derived systems prove useful, and officials seek to extend them well beyond the narrow continuity purposes of 1991. The legal objection, that tools appropriate to a catastrophe may not be appropriate to routine investigation or broad monitoring, becomes the central question of the next fifteen years.
 
@@ -226,11 +226,11 @@ Cindrix expands into infrastructure and communications management. Veydran stren
 
 A whistleblower gives journalists evidence that a contractor operating a Blackbox-related system monitored civilians beyond its lawful authority. Public hearings, court cases, independent reporting and official investigations follow. Some officials resign; several people are prosecuted; some accusations are dismissed and others substantiated. Reforms restrict access, require audit trails and create new independent reporting duties.
 
-**What the public learned.** The contractor's misconduct, and the existence of several classified continuity arrangements. **What it did not learn** is how those arrangements connect to the 1991 Initiative. Harrowgate is the most famous fictional scandal of the Core era. Nearly every adult in 2026 has an opinion on it, and the whistleblower remains a hero to some and a traitor to others.
+**What the public learned.** The contractor's misconduct, and the existence of several classified continuity arrangements. **What it did not learn** is the undisclosed origins and full structure of those arrangements. Harrowgate is the most famous fictional scandal of the Core era. Nearly every adult in 2026 has an opinion on it, and the whistleblower remains a hero to some and a traitor to others.
 
-### 2017 — The Fragmentation Audit (fictional)
+### 2017 — Oversight debates (fictional)
 
-A classified multi-agency audit, whose headline finding later becomes public, concludes that **no single authority can produce a complete inventory of the systems descended from the original Initiative**. Some were retired, some absorbed into ordinary agencies, some transferred through corporate acquisitions. The audit explicitly rejects the idea that one hidden organisation commands the whole network. Its more unsettling conclusion is bureaucratic: no one has the full picture. Reformers want public accountability; technical staff fear hasty decommissioning will break services people rely on.
+Public debate after Harrowgate continues over accountability, records preservation and the risk of disrupting essential services.
 
 ### 2018–2019 — The legitimacy debate (fictional, set against real trends)
 
@@ -300,7 +300,7 @@ The events in this history are not just background. They live in the present in 
 | Financial crisis | Distrust of contractors who seemed protected from risk; Vantrell Group's growth |
 | Cascadia Review (fictional) | The case for local capacity over central systems |
 | Harrowgate (fictional) | Court records, the whistleblower's legacy, reformed audit rules |
-| Fragmentation Audit (fictional) | The knowledge that no one has the full map |
+| Post-Harrowgate oversight debates (fictional) | Public accountability arguments |
 | COVID-19 | Personal loss, supply-chain memory, preparedness communities' growth |
 | Strait Lantern (fictional) | Asia-Pacific maritime politics, unsolved cause |
 | Greybridge (fictional) | Live policy fight over reform versus replacement |
@@ -350,7 +350,7 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 | 1989 | Berlin Wall opens | Planning group drafts activation proposal |
 | 1987–88 | Tanker War; Operation Earnest Will | Cindrix's first conflict-zone contracting |
 | 1990–91 | Gulf War (Desert Shield, Desert Storm) | Cindrix contracting expands |
-| 1991 | Soviet Union dissolves | **Blackbox Initiative activated** |
+| 1991 | Soviet Union dissolves | Public continuity debates |
 | 1992–94 | Post-Cold War demobilisation | Contractor economy; Cindrix, Veydran, Vantrell Group rise |
 | 1994 | Rwandan genocide | — (no fictional involvement) |
 | 1995 | — | North Atlantic Relay Exercise |
@@ -370,7 +370,7 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 | 2012 | — | Cascadia Continuity Review |
 | 2013 | Surveillance disclosures | Contractor-access investigations |
 | 2016 | — | Harrowgate Affair |
-| 2017 | — | Fragmentation Audit |
+| 2017 | — | Post-Harrowgate oversight debates |
 | 2020 | COVID-19 pandemic | Mixed performance of continuity systems |
 | 2022 | Russian invasion of Ukraine | Strait Lantern Disruption |
 | 2023 | — | Sovereignty reviews |
@@ -382,7 +382,7 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 
 ## Reconciliation register for this draft
 
-**Used as established in the Core manuscript and 01:** every fictional event, name and date (Looking Glass 1962, custodial and continuity schools, Blackbox Architecture, 1991 Initiative, contractor economy, North Atlantic Relay 1995, civilian boundary debate, Port Meridian 1998, Meridian Accords 2004, Protocol designation 2005–06, accountability wave, Cascadia 2012, Harrowgate 2016, Fragmentation Audit 2017, Strait Lantern 2022, Greybridge 2024, Orion 2025); Cindrix, Veydran and Vantrell Group as non-villainous; Heritage Ranch 2008, pandemic-era reputation, 2024 forum and 2025 reporting; Briar Hollow with an unnamed county.
+**Used as established in the Core manuscript and 01:** every fictional event, name and date (Looking Glass 1962, custodial and continuity schools, Blackbox Architecture, contractor economy, North Atlantic Relay 1995, civilian boundary debate, Port Meridian 1998, Meridian Accords 2004, Protocol designation 2005–06, accountability wave, Cascadia 2012, Harrowgate 2016, Strait Lantern 2022, Greybridge 2024, Orion 2025); Cindrix, Veydran and Vantrell Group as non-villainous; Heritage Ranch 2008, pandemic-era reputation, 2024 forum and 2025 reporting; Briar Hollow with an unnamed county.
 
 **New in this draft (proposed):** the framing of the setting's history as one "recurring argument" between continuity and accountability; the Port Meridian terminals still operating in 2026; North Atlantic Relay engineers as living witnesses; the specific "local echo" placements of Heritage events beside global ones; Strait Lantern as a live political memory for Filipino characters; the 2026 "where the past surfaces" table.
 

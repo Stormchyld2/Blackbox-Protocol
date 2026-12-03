@@ -1,5 +1,5 @@
 # People of note: public biographical register
-Player-safe. All fictional figures are invented; real historical figures retain their real roles and are not implicated in fictional wrongdoing.
+Core sections are player-facing candidates; the 2051 roster is era-restricted. All fictional figures are invented; real historical figures retain their real roles and are not implicated in fictional wrongdoing.
 
 ## Historical figures (real)
 **John F. Kennedy and Nikita Khrushchev:** Political principals during the 1962 missile crisis. Their actions are studied by fictional continuity scholars, but neither founded Project Looking Glass.
@@ -29,6 +29,37 @@ Player-safe. All fictional figures are invented; real historical figures retain 
 **Elias Mercer (born 1964):** Former military logistics officer. In 2008 purchases an existing 135-acre cattle ranch to deliberately build Heritage Ranch as a survivalist compound. Cattle provide food self-reliance and revenue to fund the community. Values discipline, faith, voluntary membership, and mutual aid, but fails to build safeguards against concentration of authority.
 **Nathan Mercer (born 1985):** Son and security organizer. By Core 2026 his increasingly restrictive approach is a subject of internal disagreement. Later-era details belong in the three-era faction history.
 **Rebecca Mercer (born 1989):** Daughter and educator/administrator. By Core 2026 she argues for stronger doctrinal and membership obligations; future conduct is not yet public history.
+
+
+## Dead Zone regional leadership — 2051 atlas snapshot
+
+**Era restriction:** These approved officeholders are recorded as of 2051, not as Core knowledge or as automatic officeholders in earlier Dead Zone campaigns. Birth dates, prior careers, accession dates and personal biographies are unspecified unless independently established. Public visibility is local and campaign-date dependent. Source: [approved regional formation histories](08A-DEAD-ZONE-REGIONAL-FORMATION.md).
+
+| Person | Authority | Region | Office in 2051 |
+|---|---|---|---|
+| Eleanor Bennett | Atlantic Municipal Compact | DZ-R01 | Elected council chair |
+| Nathan and Rebecca Mercer | Heritage Territory | DZ-R02 | Joint authoritarian rulers (established) |
+| Samuel Koenig | Prairie Mutual League | DZ-R02 | Elected cooperative chairman |
+| Dr. Maya Chen | Pacific Watershed Assembly | DZ-R03 | Chief coordinator |
+| Daniel MacLeod | Northern Relay Council | DZ-R04 | Rotating convenor |
+| Rafael Mendoza | Isthmus Transit League | DZ-R05 | Executive secretary |
+| Marisol Baptiste | Island Harbor Accord | DZ-R06 | Rotating harbor council chair |
+| Helena Nascimento | River Basin Exchange | DZ-R07 | Merchant council president |
+| Lucía Quispe | Highland Water Compact | DZ-R08 | Irrigation council convenor |
+| Martín Ferreyra | Southern Granary Union | DZ-R09 | Agricultural federation president |
+| Catherine Moreau | Atlantic Civic League | DZ-R10 | Federal council chair |
+| Ingrid Nyström | Northern Utilities Accord | DZ-R11 | Technical council director |
+| Matthias Keller | Central Works Federation | DZ-R12 | Industrial federation chairman |
+| Ana Petrović | Danube Passage Council | DZ-R13 | Commercial council secretary-general |
+| Hassan El-Mansouri | Oasis Passage Accord | DZ-R14 | Water and caravan council convenor |
+| Aminata Diop | West River Exchange | DZ-R15 | Market council president |
+| Grace Nabirye | Great Lakes Mutual Council | DZ-R16 | Cooperative council chair |
+| Pieter Jacobs | Cape Port Authority | DZ-R16 | Port authority commissioner |
+| Samira Al-Haddad | Caravan Water Accord | DZ-R17 | Rotating treaty council convenor |
+| Aigerim Sadykova | Steppe Transit Compact | DZ-R18 | Caravan council chair |
+| Anjali Rao | Monsoon Basin Councils | DZ-R19 | Inter-council coordinating secretary |
+| Lin Wei | Eastern Harbor Exchange | DZ-R20 | Commercial assembly chair |
+| Mere Tawake | Southern Maritime Accord | DZ-R21 | Rotating maritime council convenor |
 
 ## Editorial biographical requirements
 Before final publication each invented figure should receive verified birth year or an explicitly unspecified date, home region, career milestones, affiliations, public reputation, relationships, and at least two playable contacts or records. Do not manufacture biographies for real people beyond their historical record.

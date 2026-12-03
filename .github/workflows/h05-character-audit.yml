@@ -1,0 +1,100 @@
+name: H05 character identity audit
+on:
+  push:
+    paths:
+      - '.github/workflows/h05-character-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    name: Character block ${{ matrix.block }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        block: [A, B, C, D, E]
+    env:
+      AUDIT_BLOCK: ${{ matrix.block }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan tracked repository files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, subprocess, re, unicodedata, json, zipfile
+          blocks = {
+              'A': ['Eleanor Bennett','Samuel Koenig','Maya Chen','Daniel MacLeod','Rafael Mendoza','Marisol Baptiste'],
+              'B': ['Helena Nascimento','Lucía Quispe','Martín Ferreyra','Catherine Moreau','Ingrid Nyström','Matthias Keller','Ana Petrović'],
+              'C': ['Hassan El-Mansouri','Aminata Diop','Grace Nabirye','Pieter Jacobs','Samira Al-Haddad'],
+              'D': ['Aigerim Sadykova','Anjali Rao','Lin Wei','Mere Tawake'],
+              'E': ['Nathan Mercer','Rebecca Mercer'],
+          }
+          def norm(s):
+              return re.sub(r'\s+', ' ', ''.join(c for c in unicodedata.normalize('NFKD',s.casefold()) if not unicodedata.combining(c)).translate(str.maketrans({'–':'-','—':'-','‑':'-','’':"'"})))
+          block = os.environ['AUDIT_BLOCK']
+          names = blocks[block]
+          patterns = {n:re.compile(r'(?<!\w)'+re.escape(norm(n))+r'(?!\w)') for n in names}
+          report = {n:[] for n in names}
+          skipped=[]; scanned=0
+          known = {'notes/H05-G05-FACTION-LEADERSHIP-PROPOSAL.md','lore/history-expansion/08A-DEAD-ZONE-REGIONAL-FORMATION.md'}
+          def scan(path, body):
+              for i,line in enumerate(body.splitlines(),1):
+                  normalized=norm(line)
+                  for n,pat in patterns.items():
+                      if pat.search(normalized) or (block=='E' and re.search(r'\bnathan and rebecca mercer\b',normalized)):
+                          report[n].append({'path':path,'line':i,'text':line.strip()[:500],'category':'known G05 reference' if path in known else 'review candidate'})
+          for raw in subprocess.check_output(['git','ls-files','-z']).split(b'\0'):
+              if not raw: continue
+              path=os.fsdecode(raw)
+              if path=='.github/workflows/h05-character-audit.yml': continue
+              p=pathlib.Path(path)
+              if p.is_symlink() or not p.is_file():
+                  skipped.append([path,'not regular file']); continue
+              try:
+                  data=p.read_bytes()
+                  if p.suffix.lower()=='.pdf':
+                      try: body=subprocess.check_output(['pdftotext','-layout',path,'-'],stderr=subprocess.DEVNULL).decode('utf-8',errors='replace')
+                      except Exception as e: skipped.append([path,'PDF extraction failed']); continue
+                      if not body.strip(): skipped.append([path,'PDF has no extractable text']); continue
+                  elif p.suffix.lower() in {'.docx','.pptx','.xlsx','.odt','.ods','.odp'}:
+                      with zipfile.ZipFile(p) as z:
+                          import xml.etree.ElementTree as ET
+                          parts=[]
+                          for entry in z.namelist():
+                              if entry.endswith('.xml'):
+                                  root=ET.fromstring(z.read(entry))
+                                  parts.append(' '.join(root.itertext()))
+                          body='\n'.join(parts)
+                  elif data.startswith((b'\xff\xfe',b'\xfe\xff')):
+                      body=data.decode('utf-16')
+                  elif b'\0' in data or p.suffix.lower() in {'.png','.jpg','.jpeg','.gif','.webp','.ico','.woff','.woff2','.ttf','.otf','.zip','.exe','.mp3','.wav','.mp4','.7z'}:
+                      skipped.append([path,'binary or image not text-scanned']); continue
+                  else:
+                      body=data.decode('utf-8')
+                  if body.startswith('version https://git-lfs.github.com/spec/'):
+                      skipped.append([path,'LFS pointer only']); continue
+                  scanned+=1
+                  scan(path,body)
+              except (OSError,UnicodeError,ValueError,zipfile.BadZipFile) as e:
+                  skipped.append([path,str(e)])
+          missing=[]
+          for n,hits in report.items():
+              paths={h['path'] for h in hits}
+              if not known.issubset(paths): missing.append(n)
+              print('IDENTITY',n,'matches',len(hits))
+              for h in hits:
+                  print('MATCH',json.dumps(h,ensure_ascii=False))
+          print('COVERAGE',json.dumps({'block':block,'scanned':scanned,'skipped':len(skipped),'missing_controls':missing}))
+          pathlib.Path('audit-output').mkdir(exist_ok=True)
+          pathlib.Path('audit-output/report.json').write_text(json.dumps({'block':block,'scanned':scanned,'skipped':skipped,'matches':report,'missing_controls':missing},ensure_ascii=False,indent=2))
+          if missing: raise SystemExit('Known reference control missing: '+', '.join(missing))
+          PY
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: h05-character-block-${{ matrix.block }}
+          path: audit-output/report.json
+          if-no-files-found: error
