@@ -14,6 +14,10 @@ The 21 regions are geographical divisions of the entire Dead Zone world, not nec
 
 **Formal faction founding (G04):** Atlantic Municipal Compact: 2035.
 
+**2051 authority profiles (G03–G06):**
+
+- **Atlantic Municipal Compact:** Administrative center — Port Aldane (003) (Council secretariat). Formal founding — 2035. 2051 leadership — Eleanor Bennett, Elected council chair. Selection and vacancy — Member municipal delegates elect and replace chair; deputy convenes pending vote. Jurisdiction — Member municipal jurisdictions.
+
 **Government:** Federation of municipal councils.
 
 Municipal governments assumed national and provincial service responsibilities during Signal Lost. Coastal agreements sharing food, medicine, transport and emergency personnel became the Compact. Members retained local leadership and coordinated commerce, infrastructure and mutual assistance. Influence follows rivers and coastal corridors; inland communities remain independent.
@@ -27,6 +31,11 @@ Municipal governments assumed national and provincial service responsibilities d
 **Principal authority:** Heritage Territory; Prairie Mutual League.
 
 **Formal faction founding (G04):** Heritage Territory: 2043–2045; Prairie Mutual League: 2042.
+
+**2051 authority profiles (G03–G06):**
+
+- **Heritage Territory:** Administrative center — The Heritage Settlement (006) (Established seat). Formal founding — 2043–2045. 2051 leadership — Nathan and Rebecca Mercer, Joint authoritarian rulers (established). Selection and vacancy — Preserve existing Mercer succession and division of responsibilities; no new successor appointed. Jurisdiction — Direct control and contested peripheral territory.
+- **Prairie Mutual League:** Administrative center — Prairie Junction (008) (Liaison only). Formal founding — 2042. 2051 leadership — Samuel Koenig, Elected cooperative chairman. Selection and vacancy — Member cooperatives elect chair; council elects replacement. Jurisdiction — Cooperative membership and allied settlements.
 
 **Government:** Competing territorial regime and cooperative federation.
 
@@ -42,6 +51,10 @@ Agricultural communities gained influence as national distribution failed. Farmi
 
 **Formal faction founding (G04):** Pacific Watershed Assembly: 2037.
 
+**2051 authority profiles (G03–G06):**
+
+- **Pacific Watershed Assembly:** Administrative center — Estuary Point (013) (Infrastructure office). Formal founding — 2037. 2051 leadership — Dr. Maya Chen, Chief coordinator. Selection and vacancy — Member assembly selects coordinator; acting coordinator designated by assembly. Jurisdiction — Member jurisdictions and infrastructure agreements.
+
 **Government:** Municipal confederation.
 
 Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transport led municipal authorities and infrastructure personnel to establish watershed agreements. These became the Assembly, whose influence follows functioning water systems and coastal settlements. Interior communities negotiate access independently.
@@ -55,6 +68,10 @@ Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transpo
 **Principal authority:** Northern Relay Council.
 
 **Formal faction founding (G04):** Northern Relay Council: 2042.
+
+**2051 authority profiles (G03–G06):**
+
+- **Northern Relay Council:** Administrative center — Aurora Landing (015) (Relay office; no capital). Formal founding — 2042. 2051 leadership — Daniel MacLeod, Rotating convenor. Selection and vacancy — Participating relay districts rotate convenorship; next eligible delegate acts during vacancy. Jurisdiction — Mutual-aid alliances and communications infrastructure.
 
 **Government:** Loose mutual-aid network.
 
@@ -70,6 +87,10 @@ Isolation from fuel, transport and communications encouraged hunting, fishing, f
 
 **Formal faction founding (G04):** Isthmus Transit League: 2040.
 
+**2051 authority profiles (G03–G06):**
+
+- **Isthmus Transit League:** Administrative center — Canal Haven (019) (Transit office). Formal founding — 2040. 2051 leadership — Rafael Mendoza, Executive secretary. Selection and vacancy — Member transit delegates elect secretary; deputy acts pending election. Jurisdiction — Commercial influence along transport corridors.
+
 **Government:** Trade federation.
 
 Fragmented international transport increased the importance of roads, ports and canal approaches. Merchants, surviving transport companies and municipalities agreed on passage, cargo protection and maintenance, forming the League. Its influence is commercial; agricultural, mountain and former military authorities remain independent.
@@ -83,6 +104,10 @@ Fragmented international transport increased the importance of roads, ports and 
 **Principal authority:** Island Harbor Accord.
 
 **Formal faction founding (G04):** Island Harbor Accord: 2044.
+
+**2051 authority profiles (G03–G06):**
+
+- **Island Harbor Accord:** Administrative center — Rotating ports (No permanent capital). Formal founding — 2044. 2051 leadership — Marisol Baptiste, Rotating harbor council chair. Selection and vacancy — Participating harbor councils rotate chair; local harbor government remains independent. Jurisdiction — Allied harbor administrations.
 
 **Government:** Port council alliance.
 
@@ -98,6 +123,10 @@ Import disruption encouraged fishing, agriculture, rainwater collection and loca
 
 **Formal faction founding (G04):** River Basin Exchange: 2045.
 
+**2051 authority profiles (G03–G06):**
+
+- **River Basin Exchange:** Administrative center — Rio Claro Depot (025) (Commercial secretariat). Formal founding — 2045. 2051 leadership — Helena Nascimento, Merchant council president. Selection and vacancy — Member commercial and river councils elect president; council appoints interim convenor. Jurisdiction — Commercial influence along waterways.
+
 **Government:** Merchant and river council alliance.
 
 As roads deteriorated, river communities, farmers and merchants built waterway trading networks. The Exchange regulates participating markets, landing facilities and commercial passage. Its influence follows waterways; former governments, independent communities, criminal organizations and territorial factions compete inland.
@@ -111,6 +140,10 @@ As roads deteriorated, river communities, farmers and merchants built waterway t
 **Principal authority:** Highland Water Compact.
 
 **Formal faction founding (G04):** Highland Water Compact: 2046.
+
+**2051 authority profiles (G03–G06):**
+
+- **Highland Water Compact:** Administrative center — Rotating councils (No permanent capital). Formal founding — 2046. 2051 leadership — Lucía Quispe, Irrigation council convenor. Selection and vacancy — Member irrigation councils elect and replace convenor. Jurisdiction — Member agricultural and irrigation councils.
 
 **Government:** Confederation of agricultural and irrigation councils.
 
@@ -126,6 +159,10 @@ Mountain isolation elevated reliable water, terraces and adapted farming. Agreem
 
 **Formal faction founding (G04):** Southern Granary Union: 2038.
 
+**2051 authority profiles (G03–G06):**
+
+- **Southern Granary Union:** Administrative center — Pampa Gate (030) (Distribution secretariat). Formal founding — 2038. 2051 leadership — Martín Ferreyra, Agricultural federation president. Selection and vacancy — Producer and member council delegates elect president; deputy acts pending election. Jurisdiction — Member jurisdictions and agricultural agreements.
+
 **Government:** Agrarian federation.
 
 Agricultural producers, livestock farmers, grain storage operators and port administrations organized cooperative food distribution and commerce. The Union emerged from these arrangements. Authority is strongest in productive districts and selected ports; remote, mountain and independent coastal communities remain outside it.
@@ -139,6 +176,10 @@ Agricultural producers, livestock farmers, grain storage operators and port admi
 **Principal authority:** Atlantic Civic League.
 
 **Formal faction founding (G04):** Atlantic Civic League: 2039.
+
+**2051 authority profiles (G03–G06):**
+
+- **Atlantic Civic League:** Administrative center — Polder Exchange (036) (Municipal secretariat). Formal founding — 2039. 2051 leadership — Catherine Moreau, Federal council chair. Selection and vacancy — Member municipalities elect chair; council selects replacement. Jurisdiction — Federated municipal jurisdictions.
 
 **Government:** Federation of municipal republics.
 
@@ -154,6 +195,10 @@ Municipal administrations assumed food, healthcare, security and infrastructure 
 
 **Formal faction founding (G04):** Northern Utilities Accord: 2034.
 
+**2051 authority profiles (G03–G06):**
+
+- **Northern Utilities Accord:** Administrative center — Fjord Relay (037) (Utility coordination). Formal founding — 2034. 2051 leadership — Ingrid Nyström, Technical council director. Selection and vacancy — Member utility and municipal delegates appoint and remove director; technical deputy acts temporarily. Jurisdiction — Infrastructure agreements and technical influence.
+
 **Government:** Municipal technocratic alliance.
 
 Heating, electricity, water and winter preparedness drove cooperation between engineers, utilities and municipalities. The Accord coordinates infrastructure, energy and seasonal resources; technical expertise brings influence. Local governments remain, and disconnected communities frequently operate independently.
@@ -167,6 +212,10 @@ Heating, electricity, water and winter preparedness drove cooperation between en
 **Principal authority:** Central Works Federation.
 
 **Formal faction founding (G04):** Central Works Federation: 2036.
+
+**2051 authority profiles (G03–G06):**
+
+- **Central Works Federation:** Administrative center — Iron Weir (040) (Industrial secretariat). Formal founding — 2036. 2051 leadership — Matthias Keller, Industrial federation chairman. Selection and vacancy — Member municipalities and skilled labor delegates elect chair; council selects replacement. Jurisdiction — Industrial municipal jurisdictions.
 
 **Government:** Industrial municipal federation.
 
@@ -182,6 +231,10 @@ Workshops, factories, rail depots and technical schools supported recovery. Muni
 
 **Formal faction founding (G04):** Danube Passage Council: 2044.
 
+**2051 authority profiles (G03–G06):**
+
+- **Danube Passage Council:** Administrative center — Dnieper Haven (045) (Liaison only). Formal founding — 2044. 2051 leadership — Ana Petrović, Commercial council secretary-general. Selection and vacancy — Member passage authorities elect secretary-general; council appoints interim officer. Jurisdiction — Commercial passage and trade agreements.
+
 **Government:** Fragmented councils and successor states.
 
 Political divisions and uneven failures prevented unified authority. Former governments, municipalities, military remnants and councils established separate jurisdictions. Danube agreements on river transport, passage and agricultural distribution formed the Council, a commercial authority amid independent and contested territories.
@@ -195,6 +248,10 @@ Political divisions and uneven failures prevented unified authority. Former gove
 **Principal authority:** Oasis Passage Accord.
 
 **Formal faction founding (G04):** Oasis Passage Accord: 2046.
+
+**2051 authority profiles (G03–G06):**
+
+- **Oasis Passage Accord:** Administrative center — Delta Granary (049) (Water coordination). Formal founding — 2046. 2051 leadership — Hassan El-Mansouri, Water and caravan council convenor. Selection and vacancy — Participating water and caravan councils elect convenor; deputies act until replacement. Jurisdiction — Water access and caravan agreements.
 
 **Government:** Water and caravan councils.
 
@@ -210,6 +267,10 @@ Fuel, water and transport failures reorganized communities around reliable water
 
 **Formal faction founding (G04):** West River Exchange: 2047.
 
+**2051 authority profiles (G03–G06):**
+
+- **West River Exchange:** Administrative center — Mangrove Quay (052) (Market secretariat). Formal founding — 2047. 2051 leadership — Aminata Diop, Market council president. Selection and vacancy — Member market-town delegates elect and replace president. Jurisdiction — Commercial influence and member markets.
+
 **Government:** Market-town confederation.
 
 Commerce shifted toward local markets, farms, waterways and ports. Merchant and municipal agreements protecting trade and transport formed the Exchange. Its economic influence does not supersede independent governments, traditional authorities or competing factions.
@@ -223,6 +284,11 @@ Commerce shifted toward local markets, farms, waterways and ports. Merchant and 
 **Principal authority:** Great Lakes Mutual Council; Cape Port Authority.
 
 **Formal faction founding (G04):** Great Lakes Mutual Council: 2044; Cape Port Authority: 2045.
+
+**2051 authority profiles (G03–G06):**
+
+- **Great Lakes Mutual Council:** Administrative center — Lake Reed (054) (Liaison only). Formal founding — 2044. 2051 leadership — Grace Nabirye, Cooperative council chair. Selection and vacancy — Member cooperative councils elect chair; council selects replacement. Jurisdiction — Cooperative membership and allied communities.
+- **Cape Port Authority:** Administrative center — Cape Breakwater (055) (Port office; local council retained). Formal founding — 2045. 2051 leadership — Pieter Jacobs, Port authority commissioner. Selection and vacancy — Participating port authorities appoint commissioner; deputy acts pending appointment. Jurisdiction — Affiliated port administrations.
 
 **Government:** Competing cooperative and port administrations.
 
@@ -238,6 +304,10 @@ Great Lakes farming, fishing and municipal communities formed the Mutual Council
 
 **Formal faction founding (G04):** Caravan Water Accord: 2043.
 
+**2051 authority profiles (G03–G06):**
+
+- **Caravan Water Accord:** Administrative center — Rotating administration (No permanent capital). Formal founding — 2043. 2051 leadership — Samira Al-Haddad, Rotating treaty council convenor. Selection and vacancy — Treaty participants rotate convenor; no authority over nonmembers. Jurisdiction — Treaty-based alliances and resource agreements.
+
 **Government:** Treaty network and fragmented administrations.
 
 Supply and infrastructure deterioration pressured water, agriculture and transport. Some governments retained capacity while others fragmented. Authorities controlling water, farmland and corridors negotiated trade and resource sharing, forming the Accord without resolving historical political, cultural or religious divisions.
@@ -251,6 +321,10 @@ Supply and infrastructure deterioration pressured water, agriculture and transpo
 **Principal authority:** Steppe Transit Compact.
 
 **Formal faction founding (G04):** Steppe Transit Compact: 2047.
+
+**2051 authority profiles (G03–G06):**
+
+- **Steppe Transit Compact:** Administrative center — Steppe Relay (060) (Transit coordination). Formal founding — 2047. 2051 leadership — Aigerim Sadykova, Caravan council chair. Selection and vacancy — Member merchant and local council delegates elect chair; acting chair selected by council. Jurisdiction — Trade corridors and member caravan communities.
 
 **Government:** Caravan confederation.
 
@@ -266,6 +340,10 @@ Fuel and mechanized transport decline increased isolation. Livestock, seasonal m
 
 **Formal faction founding (G04):** Monsoon Basin Councils: 2040.
 
+**2051 authority profiles (G03–G06):**
+
+- **Monsoon Basin Councils:** Administrative center — Indus Weir (063); Deccan Granary (064) (Distributed offices). Formal founding — 2040. 2051 leadership — Anjali Rao, Inter-council coordinating secretary. Selection and vacancy — Participating basin councils jointly select and replace secretary; no central executive. Jurisdiction — Member watershed jurisdictions.
+
 **Government:** Watershed federations and independent municipal governments.
 
 Population and agricultural and transport dependencies created severe pressures. Communities organized around irrigation, rivers, farmland and coastal trade. Municipal, cooperative and water-administration agreements formed cooperating Basin Councils, not a centralized state. Successor administrations and rival organizations persist.
@@ -280,6 +358,10 @@ Population and agricultural and transport dependencies created severe pressures.
 
 **Formal faction founding (G04):** Eastern Harbor Exchange: 2042.
 
+**2051 authority profiles (G03–G06):**
+
+- **Eastern Harbor Exchange:** Administrative center — Strait Anchorage (073) (Commercial secretariat). Formal founding — 2042. 2051 leadership — Lin Wei, Commercial assembly chair. Selection and vacancy — Member harbor delegates elect chair; assembly selects interim chair. Jurisdiction — Commercial influence and participating harbors.
+
 **Government:** Maritime trade alliance and fragmented governments.
 
 Industrial and maritime assets supported recovery despite supply-chain vulnerability. Coastal harbors, shipyards, workshops and farms renewed trade; the Exchange coordinates ports and commercial standards. Inland governments followed distinct paths, retaining national institutions or forming independent administrations and factions.
@@ -293,6 +375,10 @@ Industrial and maritime assets supported recovery despite supply-chain vulnerabi
 **Principal authority:** Southern Maritime Accord.
 
 **Formal faction founding (G04):** Southern Maritime Accord: 2048.
+
+**2051 authority profiles (G03–G06):**
+
+- **Southern Maritime Accord:** Administrative center — Rotating ports (No permanent capital). Formal founding — 2048. 2051 leadership — Mere Tawake, Rotating maritime council convenor. Selection and vacancy — Participating port and island councils rotate convenor; no permanent regional executive. Jurisdiction — Allied port and island administrations.
 
 **Government:** Port and island council alliance.
 
@@ -321,7 +407,7 @@ Disputed labels: R14 Western Sahara; R07 Essequibo; R13 Crimea and Kosovo; R17 P
 
 ## Continuity and further development
 
-Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; formal founding years are approved under G04; administrative arrangements are recorded under G03. Exact founding days, office opening dates, leaders, rival factions and detailed political histories remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
+Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (notes/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; formal founding years are approved under G04; administrative arrangements are recorded under G03. The 2051 administrative arrangements, named leadership and succession, and jurisdiction types are approved under G03–G06 and integrated above. Exact founding days, office opening dates, identity collision checks, rival factions, detailed political histories and precise political boundaries remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
 
 ## Regional reorganization chronology
 
