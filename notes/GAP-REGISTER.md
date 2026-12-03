@@ -32,7 +32,9 @@ Completion order: A (equipment and economy) → B (survival and crafting) → C1
 
 ## A. Equipment and economy
 
-### A1 Item records
+### A1 Item records (historical decision record)
+
+Use current F17 and F17A for pounds/ounces and capacity; the original kg notation below is historical.
 **Jason's direction.** Keep actual weight, quantity, condition, bulk, ownership and compatibility. Bulk slots may be optional.
 
 **Approved 2026-11-25 (recorded in DESIGN-NOTES).** Every item definition carries the F17 fields unchanged, plus the game statistics the manuals need:
@@ -45,7 +47,9 @@ Completion order: A (equipment and economy) → B (survival and crafting) → C1
 - *Condition effect:* degraded is a −10 situational modifier to tasks that rely on the item; unusable means it cannot provide its function. Wear events stay explicit (F17).
 - *Economy:* reference price in actual currency (A2), optional price tier, availability per era (Common / Restricted / Rare / Unavailable for Blackbox Protocol, Signal Lost and Dead Zone).
 
-### A2 Currency and prices
+### A2 Currency and prices (historical decision record)
+
+Use current F18/F18A for the later approved Core starting funds and banking procedure; the original starting-wealth wording below is not a competing creation rule.
 **Jason's direction.** Actual currency in contemporary campaigns; abstract wealth tiers only as an optional simplified mechanic. Starting wealth must come from character history, not occupation family. A physician can be bankrupt and a civilian wealthy.
 
 **Approved 2026-11-25 (recorded in DESIGN-NOTES).**
@@ -79,7 +83,9 @@ Completion order: A (equipment and economy) → B (survival and crafting) → C1
 
 ## B. Survival and crafting
 
-### B1 Consumption and deprivation
+### B1 Consumption and deprivation (historical decision record)
+
+**Superseded operational details:** the counter arithmetic and recovery wording below preserve the original decision only. Current F20 and DESIGN-NOTES 7.3 govern fractional and Standard integer-tick accounting, including protected shortage stamina. Do not use the historical counter or half-ration cost below for authoring.
 **Jason's direction.** Keep separate food and water requirements. Reconcile deprivation with the existing stamina (Section 4.3, F20), injury (4.3) and stress (4.4) mechanics.
 
 **Approved 2026-11-25 (recorded in DESIGN-NOTES).** Adds a shortage counter on top of F20 and expresses every effect through the existing Section 4.3 condition penalties and 4.4 pressure events. No HP loss, no new dice, no mortality timetable.
