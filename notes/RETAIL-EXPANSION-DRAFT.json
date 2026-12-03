@@ -963,21 +963,6 @@
       "inventory_class": "portable_or_consumable"
     },
     {
-      "id": "EXP-0069",
-      "name": "Pulse oximeter",
-      "department": "Diagnostics",
-      "price_cents": 2499,
-      "weight_oz": 3,
-      "package": "one fingertip unit",
-      "archetype": null,
-      "manufacturer": "Vitalis Medical Supply",
-      "estimate": true,
-      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
-      "status": "proposed",
-      "description": "Pulse oximeter; one fingertip unit.",
-      "inventory_class": "portable_or_consumable"
-    },
-    {
       "id": "EXP-0070",
       "name": "Digital blood pressure monitor",
       "department": "Diagnostics",
@@ -7954,7 +7939,7 @@
     },
     {
       "department": "Frozen foods",
-      "name": "Blueberries — 16 oz",
+      "name": "Frozen blueberries — 16 oz",
       "price_cents": 399,
       "weight_oz": 16,
       "package": "16 oz retail unit",
@@ -7964,12 +7949,12 @@
       "estimate": true,
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
-      "description": "Blueberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required.",
+      "description": "Frozen blueberries — 16 oz; 16 oz retail unit. Keep frozen.",
       "inventory_class": "portable_or_consumable"
     },
     {
       "department": "Frozen foods",
-      "name": "Blueberries — 32 oz",
+      "name": "Frozen blueberries — 32 oz",
       "price_cents": 699,
       "weight_oz": 32,
       "package": "32 oz retail unit",
@@ -7979,12 +7964,12 @@
       "estimate": true,
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
-      "description": "Blueberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required.",
+      "description": "Frozen blueberries — 32 oz; 32 oz retail unit. Keep frozen.",
       "inventory_class": "portable_or_consumable"
     },
     {
       "department": "Frozen foods",
-      "name": "Strawberries — 16 oz",
+      "name": "Frozen strawberries — 16 oz",
       "price_cents": 429,
       "weight_oz": 16,
       "package": "16 oz retail unit",
@@ -7994,12 +7979,12 @@
       "estimate": true,
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
-      "description": "Strawberries — 16 oz; 16 oz retail unit. Perishable; appropriate storage required.",
+      "description": "Frozen strawberries — 16 oz; 16 oz retail unit. Keep frozen.",
       "inventory_class": "portable_or_consumable"
     },
     {
       "department": "Frozen foods",
-      "name": "Strawberries — 32 oz",
+      "name": "Frozen strawberries — 32 oz",
       "price_cents": 729,
       "weight_oz": 32,
       "package": "32 oz retail unit",
@@ -8009,7 +7994,7 @@
       "estimate": true,
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
-      "description": "Strawberries — 32 oz; 32 oz retail unit. Perishable; appropriate storage required.",
+      "description": "Frozen strawberries — 32 oz; 32 oz retail unit. Keep frozen.",
       "inventory_class": "portable_or_consumable"
     },
     {
@@ -20439,19 +20424,19 @@
       "product_id": "EXP-0044"
     },
     {
-      "retailer_id": "officepoint",
+      "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0261"
     },
     {
-      "retailer_id": "officepoint",
+      "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0262"
     },
     {
-      "retailer_id": "officepoint",
+      "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0263"
     },
     {
-      "retailer_id": "officepoint",
+      "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-0264"
     },
     {
@@ -20503,7 +20488,7 @@
       "product_id": "SKU-0550"
     },
     {
-      "retailer_id": "officepoint",
+      "retailer_id": "vitalis-medical-supply",
       "product_id": "SKU-EQ-066"
     },
     {
@@ -20776,7 +20761,7 @@
     },
     {
       "retailer_id": "vitalis-medical-supply",
-      "product_id": "EXP-0069"
+      "product_id": "SKU-EQ-061"
     },
     {
       "retailer_id": "vitalis-medical-supply",
@@ -26570,5 +26555,71 @@
       "meridian-foodservice-supply": 200
     },
     "remaining_review": "R2 semantic duplicates; R4 item-specific mass and package corrections; R5 final asset classification and mechanics."
+  },
+  "reconciliation_r2": {
+    "status": "Exact-name and existing cross-listing audit complete; semantic review pending",
+    "changes": [
+      {
+        "id": "EXP-0548",
+        "old": "Blueberries — 16 oz",
+        "action": "clarify frozen product"
+      },
+      {
+        "id": "EXP-0549",
+        "old": "Blueberries — 32 oz",
+        "action": "clarify frozen product"
+      },
+      {
+        "id": "EXP-0550",
+        "old": "Strawberries — 16 oz",
+        "action": "clarify frozen product"
+      },
+      {
+        "id": "EXP-0551",
+        "old": "Strawberries — 32 oz",
+        "action": "clarify frozen product"
+      },
+      {
+        "old": "EXP-0069",
+        "new": "SKU-EQ-061",
+        "action": "reuse canonical SKU"
+      },
+      {
+        "id": "SKU-0261",
+        "old": "officepoint",
+        "new": "vitalis-medical-supply",
+        "action": "correct irrelevant cross-listing"
+      },
+      {
+        "id": "SKU-0262",
+        "old": "officepoint",
+        "new": "vitalis-medical-supply",
+        "action": "correct irrelevant cross-listing"
+      },
+      {
+        "id": "SKU-0263",
+        "old": "officepoint",
+        "new": "vitalis-medical-supply",
+        "action": "correct irrelevant cross-listing"
+      },
+      {
+        "id": "SKU-0264",
+        "old": "officepoint",
+        "new": "vitalis-medical-supply",
+        "action": "correct irrelevant cross-listing"
+      },
+      {
+        "id": "SKU-EQ-066",
+        "old": "officepoint",
+        "new": "vitalis-medical-supply",
+        "action": "correct irrelevant cross-listing"
+      }
+    ],
+    "retained_distinctions": [
+      "Fresh versus frozen food",
+      "Fixed versus portable handwashing stations",
+      "Generic canonical cargo van versus proposed specific model; reconcile in R3/R5"
+    ],
+    "pending": "Review near-equivalent branded products, package sizes and specifications during R3–R5; do not merge solely by archetype."
   }
 }
