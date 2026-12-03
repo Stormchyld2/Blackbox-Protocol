@@ -2,7 +2,7 @@
 
 **Status: Canon approved by Jason, 2026-12-02.**
 
-Founding dates refer to recognizable settlement or organizational forms, not necessarily original construction. Core historical origins precede 2026; Signal Lost 2031–2045; Dead Zone 2046 onward, subject to existing chronology reconciliation. Settlements founded after a campaign start do not yet exist in their later form. Regional assignments follow 08A-DEAD-ZONE-REGIONAL-FORMATION.md. Heritage Ranch's 2008 origin is distinct from its later territorial government.
+Founding dates refer to recognizable settlement or organizational forms, not necessarily original construction. Historical origins may precede Core; Core spans 2026–2030, Signal Lost spans 2031–2045, and Dead Zone begins in 2046. Settlements founded after a campaign start do not yet exist in their later form. Regional assignments follow 08A-DEAD-ZONE-REGIONAL-FORMATION.md. Heritage Ranch's 2008 origin is distinct from its later territorial government.
 
 ## DZ-R01 — Atlantic Compact
 
