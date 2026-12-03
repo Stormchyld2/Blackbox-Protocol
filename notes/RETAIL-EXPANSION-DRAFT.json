@@ -9255,6 +9255,2666 @@
       "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
       "status": "proposed",
       "description": "Ginger ale — 32 fl oz; 32 fl oz retail unit. "
+    },
+    {
+      "department": "Living room",
+      "name": "Sofa — Two-seat",
+      "price_cents": 49999,
+      "weight_oz": 1600,
+      "package": "one unit",
+      "id": "EXP-0662",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sofa — Two-seat; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Sofa — Three-seat",
+      "price_cents": 62499,
+      "weight_oz": 2000,
+      "package": "one unit",
+      "id": "EXP-0663",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sofa — Three-seat; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Armchair — Upholstered",
+      "price_cents": 22999,
+      "weight_oz": 720,
+      "package": "one unit",
+      "id": "EXP-0664",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Armchair — Upholstered; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Armchair — Reclining",
+      "price_cents": 28699,
+      "weight_oz": 900,
+      "package": "one unit",
+      "id": "EXP-0665",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Armchair — Reclining; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Coffee table — Round",
+      "price_cents": 8999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-0666",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coffee table — Round; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Coffee table — Rectangular",
+      "price_cents": 11199,
+      "weight_oz": 600,
+      "package": "one unit",
+      "id": "EXP-0667",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coffee table — Rectangular; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Side table — Wood",
+      "price_cents": 4999,
+      "weight_oz": 240,
+      "package": "one unit",
+      "id": "EXP-0668",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Side table — Wood; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Side table — Metal",
+      "price_cents": 6199,
+      "weight_oz": 300,
+      "package": "one unit",
+      "id": "EXP-0669",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Side table — Metal; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "TV stand — 48 inch",
+      "price_cents": 12999,
+      "weight_oz": 640,
+      "package": "one unit",
+      "id": "EXP-0670",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "TV stand — 48 inch; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "TV stand — 60 inch",
+      "price_cents": 16199,
+      "weight_oz": 800,
+      "package": "one unit",
+      "id": "EXP-0671",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "TV stand — 60 inch; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Bookcase — Three shelf",
+      "price_cents": 8999,
+      "weight_oz": 560,
+      "package": "one unit",
+      "id": "EXP-0672",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bookcase — Three shelf; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Bookcase — Five shelf",
+      "price_cents": 11199,
+      "weight_oz": 700,
+      "package": "one unit",
+      "id": "EXP-0673",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bookcase — Five shelf; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Ottoman — Storage",
+      "price_cents": 6999,
+      "weight_oz": 320,
+      "package": "one unit",
+      "id": "EXP-0674",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ottoman — Storage; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Ottoman — Upholstered",
+      "price_cents": 8699,
+      "weight_oz": 400,
+      "package": "one unit",
+      "id": "EXP-0675",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ottoman — Upholstered; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Console table — Narrow",
+      "price_cents": 9999,
+      "weight_oz": 400,
+      "package": "one unit",
+      "id": "EXP-0676",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Console table — Narrow; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Console table — Wide",
+      "price_cents": 12499,
+      "weight_oz": 500,
+      "package": "one unit",
+      "id": "EXP-0677",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Console table — Wide; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Floor lamp — Reading",
+      "price_cents": 4999,
+      "weight_oz": 128,
+      "package": "one unit",
+      "id": "EXP-0678",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Floor lamp — Reading; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Floor lamp — Ambient",
+      "price_cents": 6199,
+      "weight_oz": 160,
+      "package": "one unit",
+      "id": "EXP-0679",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Floor lamp — Ambient; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Area rug — 5×7 ft",
+      "price_cents": 7999,
+      "weight_oz": 240,
+      "package": "one unit",
+      "id": "EXP-0680",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Area rug — 5×7 ft; one unit."
+    },
+    {
+      "department": "Living room",
+      "name": "Area rug — 8×10 ft",
+      "price_cents": 9999,
+      "weight_oz": 300,
+      "package": "one unit",
+      "id": "EXP-0681",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Area rug — 8×10 ft; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Bed frame — Twin",
+      "price_cents": 14999,
+      "weight_oz": 800,
+      "package": "one unit",
+      "id": "EXP-0682",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bed frame — Twin; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Bed frame — Queen",
+      "price_cents": 18699,
+      "weight_oz": 1000,
+      "package": "one unit",
+      "id": "EXP-0683",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bed frame — Queen; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Mattress — Twin",
+      "price_cents": 24999,
+      "weight_oz": 960,
+      "package": "one unit",
+      "id": "EXP-0684",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mattress — Twin; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Mattress — Queen",
+      "price_cents": 31199,
+      "weight_oz": 1200,
+      "package": "one unit",
+      "id": "EXP-0685",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mattress — Queen; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Nightstand — One drawer",
+      "price_cents": 6999,
+      "weight_oz": 320,
+      "package": "one unit",
+      "id": "EXP-0686",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Nightstand — One drawer; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Nightstand — Two drawer",
+      "price_cents": 8699,
+      "weight_oz": 400,
+      "package": "one unit",
+      "id": "EXP-0687",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Nightstand — Two drawer; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Dresser — Four drawer",
+      "price_cents": 24999,
+      "weight_oz": 1440,
+      "package": "one unit",
+      "id": "EXP-0688",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dresser — Four drawer; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Dresser — Six drawer",
+      "price_cents": 31199,
+      "weight_oz": 1800,
+      "package": "one unit",
+      "id": "EXP-0689",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dresser — Six drawer; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Wardrobe — Two door",
+      "price_cents": 29999,
+      "weight_oz": 1600,
+      "package": "one unit",
+      "id": "EXP-0690",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wardrobe — Two door; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Wardrobe — Three door",
+      "price_cents": 37499,
+      "weight_oz": 2000,
+      "package": "one unit",
+      "id": "EXP-0691",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wardrobe — Three door; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Mattress protector — Twin",
+      "price_cents": 2499,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0692",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mattress protector — Twin; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Mattress protector — Queen",
+      "price_cents": 3099,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0693",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mattress protector — Queen; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Sheet set — Twin",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one retail set",
+      "id": "EXP-0694",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sheet set — Twin; one retail set."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Sheet set — Queen",
+      "price_cents": 3699,
+      "weight_oz": 60,
+      "package": "one retail set",
+      "id": "EXP-0695",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sheet set — Queen; one retail set."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Comforter — Twin",
+      "price_cents": 4999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0696",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Comforter — Twin; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Comforter — Queen",
+      "price_cents": 6199,
+      "weight_oz": 100,
+      "package": "one unit",
+      "id": "EXP-0697",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Comforter — Queen; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Pillow — Soft",
+      "price_cents": 1999,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0698",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pillow — Soft; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Pillow — Firm",
+      "price_cents": 2499,
+      "weight_oz": 30,
+      "package": "one unit",
+      "id": "EXP-0699",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pillow — Firm; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Blanket — Fleece",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0700",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blanket — Fleece; one unit."
+    },
+    {
+      "department": "Bedroom",
+      "name": "Blanket — Cotton",
+      "price_cents": 3699,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0701",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blanket — Cotton; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Dining table — Four seat",
+      "price_cents": 19999,
+      "weight_oz": 1120,
+      "package": "one unit",
+      "id": "EXP-0702",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dining table — Four seat; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Dining table — Six seat",
+      "price_cents": 24999,
+      "weight_oz": 1400,
+      "package": "one unit",
+      "id": "EXP-0703",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dining table — Six seat; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Dining chair — Wood",
+      "price_cents": 5999,
+      "weight_oz": 240,
+      "package": "one unit",
+      "id": "EXP-0704",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dining chair — Wood; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Dining chair — Upholstered",
+      "price_cents": 7499,
+      "weight_oz": 300,
+      "package": "one unit",
+      "id": "EXP-0705",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dining chair — Upholstered; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Bar stool — Counter height",
+      "price_cents": 4999,
+      "weight_oz": 224,
+      "package": "one unit",
+      "id": "EXP-0706",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bar stool — Counter height; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Bar stool — Bar height",
+      "price_cents": 6199,
+      "weight_oz": 280,
+      "package": "one unit",
+      "id": "EXP-0707",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bar stool — Bar height; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Sideboard — Two door",
+      "price_cents": 22999,
+      "weight_oz": 1120,
+      "package": "one unit",
+      "id": "EXP-0708",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sideboard — Two door; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Sideboard — Three door",
+      "price_cents": 28699,
+      "weight_oz": 1400,
+      "package": "one unit",
+      "id": "EXP-0709",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Sideboard — Three door; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Dining bench — 48 inch",
+      "price_cents": 8999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-0710",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dining bench — 48 inch; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Dining bench — 60 inch",
+      "price_cents": 11199,
+      "weight_oz": 600,
+      "package": "one unit",
+      "id": "EXP-0711",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dining bench — 60 inch; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Folding table — 4 ft",
+      "price_cents": 6999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-0712",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding table — 4 ft; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Folding table — 6 ft",
+      "price_cents": 8699,
+      "weight_oz": 600,
+      "package": "one unit",
+      "id": "EXP-0713",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding table — 6 ft; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Folding chair — Steel",
+      "price_cents": 2499,
+      "weight_oz": 144,
+      "package": "one unit",
+      "id": "EXP-0714",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding chair — Steel; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Folding chair — Padded",
+      "price_cents": 3099,
+      "weight_oz": 180,
+      "package": "one unit",
+      "id": "EXP-0715",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Folding chair — Padded; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Tablecloth — Round",
+      "price_cents": 1999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0716",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tablecloth — Round; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Tablecloth — Rectangular",
+      "price_cents": 2499,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0717",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Tablecloth — Rectangular; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Placemat set — Woven",
+      "price_cents": 1299,
+      "weight_oz": 12,
+      "package": "one retail set",
+      "id": "EXP-0718",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Placemat set — Woven; one retail set."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Placemat set — Washable",
+      "price_cents": 1599,
+      "weight_oz": 15,
+      "package": "one retail set",
+      "id": "EXP-0719",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Placemat set — Washable; one retail set."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Serving cart — Two tier",
+      "price_cents": 7999,
+      "weight_oz": 320,
+      "package": "one unit",
+      "id": "EXP-0720",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Serving cart — Two tier; one unit."
+    },
+    {
+      "department": "Dining furniture",
+      "name": "Serving cart — Three tier",
+      "price_cents": 9999,
+      "weight_oz": 400,
+      "package": "one unit",
+      "id": "EXP-0721",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Serving cart — Three tier; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Refrigerator — Top freezer",
+      "price_cents": 69999,
+      "weight_oz": 2400,
+      "package": "one unit",
+      "id": "EXP-0722",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Refrigerator — Top freezer; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Refrigerator — Bottom freezer",
+      "price_cents": 87499,
+      "weight_oz": 3000,
+      "package": "one unit",
+      "id": "EXP-0723",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Refrigerator — Bottom freezer; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Chest freezer — 5 cu ft",
+      "price_cents": 29999,
+      "weight_oz": 960,
+      "package": "one unit",
+      "id": "EXP-0724",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chest freezer — 5 cu ft; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Chest freezer — 7 cu ft",
+      "price_cents": 37499,
+      "weight_oz": 1200,
+      "package": "one unit",
+      "id": "EXP-0725",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Chest freezer — 7 cu ft; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Electric range — Coil top",
+      "price_cents": 59999,
+      "weight_oz": 2240,
+      "package": "one unit",
+      "id": "EXP-0726",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electric range — Coil top; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Electric range — Smooth top",
+      "price_cents": 74999,
+      "weight_oz": 2800,
+      "package": "one unit",
+      "id": "EXP-0727",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electric range — Smooth top; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Dishwasher — Portable",
+      "price_cents": 44999,
+      "weight_oz": 1120,
+      "package": "one unit",
+      "id": "EXP-0728",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dishwasher — Portable; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Dishwasher — Built-in",
+      "price_cents": 56199,
+      "weight_oz": 1400,
+      "package": "one unit",
+      "id": "EXP-0729",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dishwasher — Built-in; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Washing machine — Top load",
+      "price_cents": 49999,
+      "weight_oz": 2400,
+      "package": "one unit",
+      "id": "EXP-0730",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Washing machine — Top load; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Washing machine — Front load",
+      "price_cents": 62499,
+      "weight_oz": 3000,
+      "package": "one unit",
+      "id": "EXP-0731",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Washing machine — Front load; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Clothes dryer — Vented",
+      "price_cents": 44999,
+      "weight_oz": 1920,
+      "package": "one unit",
+      "id": "EXP-0732",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clothes dryer — Vented; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Clothes dryer — Condenser",
+      "price_cents": 56199,
+      "weight_oz": 2400,
+      "package": "one unit",
+      "id": "EXP-0733",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Clothes dryer — Condenser; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Microwave oven — Compact",
+      "price_cents": 8999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-0734",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Microwave oven — Compact; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Microwave oven — Family size",
+      "price_cents": 11199,
+      "weight_oz": 600,
+      "package": "one unit",
+      "id": "EXP-0735",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Microwave oven — Family size; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Window air conditioner — 5000 BTU",
+      "price_cents": 22999,
+      "weight_oz": 720,
+      "package": "one unit",
+      "id": "EXP-0736",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Window air conditioner — 5000 BTU; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Window air conditioner — 8000 BTU",
+      "price_cents": 28699,
+      "weight_oz": 900,
+      "package": "one unit",
+      "id": "EXP-0737",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Window air conditioner — 8000 BTU; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Dehumidifier — Small room",
+      "price_cents": 17999,
+      "weight_oz": 640,
+      "package": "one unit",
+      "id": "EXP-0738",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dehumidifier — Small room; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Dehumidifier — Large room",
+      "price_cents": 22499,
+      "weight_oz": 800,
+      "package": "one unit",
+      "id": "EXP-0739",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dehumidifier — Large room; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Vacuum cleaner — Upright",
+      "price_cents": 11999,
+      "weight_oz": 192,
+      "package": "one unit",
+      "id": "EXP-0740",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vacuum cleaner — Upright; one unit."
+    },
+    {
+      "department": "Major appliances",
+      "name": "Vacuum cleaner — Canister",
+      "price_cents": 14999,
+      "weight_oz": 240,
+      "package": "one unit",
+      "id": "EXP-0741",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Vacuum cleaner — Canister; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Toaster — Two slice",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0742",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Toaster — Two slice; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Toaster — Four slice",
+      "price_cents": 3099,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0743",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Toaster — Four slice; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Electric kettle — 1 L",
+      "price_cents": 2999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0744",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electric kettle — 1 L; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Electric kettle — 1.7 L",
+      "price_cents": 3699,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0745",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electric kettle — 1.7 L; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Coffee maker — Five cup",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-0746",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coffee maker — Five cup; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Coffee maker — Twelve cup",
+      "price_cents": 4999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0747",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coffee maker — Twelve cup; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Blender — Personal",
+      "price_cents": 4999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0748",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blender — Personal; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Blender — Countertop",
+      "price_cents": 6199,
+      "weight_oz": 100,
+      "package": "one unit",
+      "id": "EXP-0749",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Blender — Countertop; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Food processor — Mini",
+      "price_cents": 6999,
+      "weight_oz": 96,
+      "package": "one unit",
+      "id": "EXP-0750",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Food processor — Mini; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Food processor — Full size",
+      "price_cents": 8699,
+      "weight_oz": 120,
+      "package": "one unit",
+      "id": "EXP-0751",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Food processor — Full size; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Slow cooker — 3 quart",
+      "price_cents": 3999,
+      "weight_oz": 96,
+      "package": "one unit",
+      "id": "EXP-0752",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Slow cooker — 3 quart; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Slow cooker — 6 quart",
+      "price_cents": 4999,
+      "weight_oz": 120,
+      "package": "one unit",
+      "id": "EXP-0753",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Slow cooker — 6 quart; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Rice cooker — Three cup",
+      "price_cents": 3999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0754",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rice cooker — Three cup; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Rice cooker — Six cup",
+      "price_cents": 4999,
+      "weight_oz": 100,
+      "package": "one unit",
+      "id": "EXP-0755",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Rice cooker — Six cup; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Air fryer — Compact",
+      "price_cents": 7999,
+      "weight_oz": 160,
+      "package": "one unit",
+      "id": "EXP-0756",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Air fryer — Compact; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Air fryer — Family size",
+      "price_cents": 9999,
+      "weight_oz": 200,
+      "package": "one unit",
+      "id": "EXP-0757",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Air fryer — Family size; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Hand mixer — Five speed",
+      "price_cents": 2499,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0758",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand mixer — Five speed; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Hand mixer — Seven speed",
+      "price_cents": 3099,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0759",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand mixer — Seven speed; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Electric griddle — Compact",
+      "price_cents": 3999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0760",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electric griddle — Compact; one unit."
+    },
+    {
+      "department": "Small appliances",
+      "name": "Electric griddle — Large",
+      "price_cents": 4999,
+      "weight_oz": 100,
+      "package": "one unit",
+      "id": "EXP-0761",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Electric griddle — Large; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Saucepan — 2 quart",
+      "price_cents": 2499,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0762",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Saucepan — 2 quart; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Saucepan — 3 quart",
+      "price_cents": 3099,
+      "weight_oz": 50,
+      "package": "one unit",
+      "id": "EXP-0763",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Saucepan — 3 quart; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Frying pan — 8 inch",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0764",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Frying pan — 8 inch; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Frying pan — 12 inch",
+      "price_cents": 3699,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0765",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Frying pan — 12 inch; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Stockpot — 8 quart",
+      "price_cents": 4999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0766",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stockpot — 8 quart; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Stockpot — 12 quart",
+      "price_cents": 6199,
+      "weight_oz": 100,
+      "package": "one unit",
+      "id": "EXP-0767",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Stockpot — 12 quart; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Baking sheet — Half sheet",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0768",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Baking sheet — Half sheet; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Baking sheet — Quarter sheet",
+      "price_cents": 1899,
+      "weight_oz": 30,
+      "package": "one unit",
+      "id": "EXP-0769",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Baking sheet — Quarter sheet; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Cutting board — Plastic",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0770",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cutting board — Plastic; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Cutting board — Bamboo",
+      "price_cents": 1899,
+      "weight_oz": 30,
+      "package": "one unit",
+      "id": "EXP-0771",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cutting board — Bamboo; one unit."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Kitchen knife set — Three piece",
+      "price_cents": 3999,
+      "weight_oz": 48,
+      "package": "one retail set",
+      "id": "EXP-0772",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Kitchen knife set — Three piece; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Kitchen knife set — Five piece",
+      "price_cents": 4999,
+      "weight_oz": 60,
+      "package": "one retail set",
+      "id": "EXP-0773",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Kitchen knife set — Five piece; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Mixing bowl set — Steel",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one retail set",
+      "id": "EXP-0774",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mixing bowl set — Steel; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Mixing bowl set — Glass",
+      "price_cents": 3099,
+      "weight_oz": 60,
+      "package": "one retail set",
+      "id": "EXP-0775",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mixing bowl set — Glass; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Food storage container set — Plastic",
+      "price_cents": 1999,
+      "weight_oz": 32,
+      "package": "one retail set",
+      "id": "EXP-0776",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Food storage container set — Plastic; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Food storage container set — Glass",
+      "price_cents": 2499,
+      "weight_oz": 40,
+      "package": "one retail set",
+      "id": "EXP-0777",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Food storage container set — Glass; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Dinnerware set — Four place",
+      "price_cents": 4999,
+      "weight_oz": 160,
+      "package": "one retail set",
+      "id": "EXP-0778",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dinnerware set — Four place; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Dinnerware set — Six place",
+      "price_cents": 6199,
+      "weight_oz": 200,
+      "package": "one retail set",
+      "id": "EXP-0779",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Dinnerware set — Six place; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Flatware set — 16 piece",
+      "price_cents": 2999,
+      "weight_oz": 64,
+      "package": "one retail set",
+      "id": "EXP-0780",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Flatware set — 16 piece; one retail set."
+    },
+    {
+      "department": "Kitchenware",
+      "name": "Flatware set — 24 piece",
+      "price_cents": 3699,
+      "weight_oz": 80,
+      "package": "one retail set",
+      "id": "EXP-0781",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Flatware set — 24 piece; one retail set."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Bath towel — Cotton",
+      "price_cents": 1299,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0782",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bath towel — Cotton; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Bath towel — Quick dry",
+      "price_cents": 1599,
+      "weight_oz": 25,
+      "package": "one unit",
+      "id": "EXP-0783",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bath towel — Quick dry; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Hand towel — Cotton",
+      "price_cents": 699,
+      "weight_oz": 8,
+      "package": "one unit",
+      "id": "EXP-0784",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand towel — Cotton; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Hand towel — Quick dry",
+      "price_cents": 899,
+      "weight_oz": 10,
+      "package": "one unit",
+      "id": "EXP-0785",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Hand towel — Quick dry; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Shower curtain — Fabric",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0786",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shower curtain — Fabric; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Shower curtain — Vinyl",
+      "price_cents": 1899,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0787",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shower curtain — Vinyl; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Bath mat — Cotton",
+      "price_cents": 1499,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0788",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bath mat — Cotton; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Bath mat — Rubber backed",
+      "price_cents": 1899,
+      "weight_oz": 30,
+      "package": "one unit",
+      "id": "EXP-0789",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bath mat — Rubber backed; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Laundry basket — Plastic",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0790",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laundry basket — Plastic; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Laundry basket — Woven",
+      "price_cents": 1899,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0791",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laundry basket — Woven; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Laundry hamper — Single",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0792",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laundry hamper — Single; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Laundry hamper — Double",
+      "price_cents": 3099,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0793",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Laundry hamper — Double; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Ironing board — Tabletop",
+      "price_cents": 3999,
+      "weight_oz": 112,
+      "package": "one unit",
+      "id": "EXP-0794",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ironing board — Tabletop; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Ironing board — Full size",
+      "price_cents": 4999,
+      "weight_oz": 140,
+      "package": "one unit",
+      "id": "EXP-0795",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Ironing board — Full size; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Steam iron — Compact",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0796",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Steam iron — Compact; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Steam iron — Full size",
+      "price_cents": 3699,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0797",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Steam iron — Full size; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Drying rack — Folding",
+      "price_cents": 2999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-0798",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Drying rack — Folding; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Drying rack — Expandable",
+      "price_cents": 3699,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0799",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Drying rack — Expandable; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Bathroom shelf — Two tier",
+      "price_cents": 2999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-0800",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bathroom shelf — Two tier; one unit."
+    },
+    {
+      "department": "Bath and laundry",
+      "name": "Bathroom shelf — Three tier",
+      "price_cents": 3699,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0801",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Bathroom shelf — Three tier; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Broom — Indoor",
+      "price_cents": 1299,
+      "weight_oz": 24,
+      "package": "one unit",
+      "id": "EXP-0802",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Broom — Indoor; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Broom — Outdoor",
+      "price_cents": 1599,
+      "weight_oz": 30,
+      "package": "one unit",
+      "id": "EXP-0803",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Broom — Outdoor; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Mop — Flat",
+      "price_cents": 1999,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0804",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mop — Flat; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Mop — String",
+      "price_cents": 2499,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0805",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Mop — String; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Cleaning bucket — 10 quart",
+      "price_cents": 999,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0806",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cleaning bucket — 10 quart; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Cleaning bucket — 14 quart",
+      "price_cents": 1199,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0807",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cleaning bucket — 14 quart; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Trash can — Kitchen",
+      "price_cents": 2499,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-0808",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trash can — Kitchen; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Trash can — Bathroom",
+      "price_cents": 3099,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0809",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Trash can — Bathroom; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Storage tote — 18 gallon",
+      "price_cents": 1499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0810",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Storage tote — 18 gallon; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Storage tote — 27 gallon",
+      "price_cents": 1899,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0811",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Storage tote — 27 gallon; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Drawer organizer — Small",
+      "price_cents": 999,
+      "weight_oz": 12,
+      "package": "one unit",
+      "id": "EXP-0812",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Drawer organizer — Small; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Drawer organizer — Large",
+      "price_cents": 1199,
+      "weight_oz": 15,
+      "package": "one unit",
+      "id": "EXP-0813",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Drawer organizer — Large; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Closet organizer — Hanging",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one retail set",
+      "id": "EXP-0814",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Closet organizer — Hanging; one retail set."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Closet organizer — Freestanding",
+      "price_cents": 3099,
+      "weight_oz": 60,
+      "package": "one retail set",
+      "id": "EXP-0815",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Closet organizer — Freestanding; one retail set."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Shelving unit — Plastic",
+      "price_cents": 6999,
+      "weight_oz": 320,
+      "package": "one unit",
+      "id": "EXP-0816",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shelving unit — Plastic; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Shelving unit — Steel",
+      "price_cents": 8699,
+      "weight_oz": 400,
+      "package": "one unit",
+      "id": "EXP-0817",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Shelving unit — Steel; one unit."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Coat hanger pack — Plastic",
+      "price_cents": 999,
+      "weight_oz": 16,
+      "package": "one retail set",
+      "id": "EXP-0818",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coat hanger pack — Plastic; one retail set."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Coat hanger pack — Wood",
+      "price_cents": 1199,
+      "weight_oz": 20,
+      "package": "one retail set",
+      "id": "EXP-0819",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Coat hanger pack — Wood; one retail set."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Cleaning cloth pack — Microfiber",
+      "price_cents": 899,
+      "weight_oz": 8,
+      "package": "one retail set",
+      "id": "EXP-0820",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cleaning cloth pack — Microfiber; one retail set."
+    },
+    {
+      "department": "Cleaning and organization",
+      "name": "Cleaning cloth pack — Cotton",
+      "price_cents": 1099,
+      "weight_oz": 10,
+      "package": "one retail set",
+      "id": "EXP-0821",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Cleaning cloth pack — Cotton; one retail set."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Desk fan — 8 inch",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0822",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desk fan — 8 inch; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Desk fan — 12 inch",
+      "price_cents": 3099,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0823",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desk fan — 12 inch; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Pedestal fan — 16 inch",
+      "price_cents": 3999,
+      "weight_oz": 112,
+      "package": "one unit",
+      "id": "EXP-0824",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pedestal fan — 16 inch; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Pedestal fan — 18 inch",
+      "price_cents": 4999,
+      "weight_oz": 140,
+      "package": "one unit",
+      "id": "EXP-0825",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Pedestal fan — 18 inch; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Space heater — Ceramic",
+      "price_cents": 3999,
+      "weight_oz": 64,
+      "package": "one unit",
+      "id": "EXP-0826",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Space heater — Ceramic; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Space heater — Oil-filled",
+      "price_cents": 4999,
+      "weight_oz": 80,
+      "package": "one unit",
+      "id": "EXP-0827",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Space heater — Oil-filled; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Air purifier — Small room",
+      "price_cents": 8999,
+      "weight_oz": 128,
+      "package": "one unit",
+      "id": "EXP-0828",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Air purifier — Small room; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Air purifier — Medium room",
+      "price_cents": 11199,
+      "weight_oz": 160,
+      "package": "one unit",
+      "id": "EXP-0829",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Air purifier — Medium room; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Curtain panel pair — Light filtering",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one retail set",
+      "id": "EXP-0830",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Curtain panel pair — Light filtering; one retail set."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Curtain panel pair — Blackout",
+      "price_cents": 3699,
+      "weight_oz": 60,
+      "package": "one retail set",
+      "id": "EXP-0831",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Curtain panel pair — Blackout; one retail set."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Window blind — 24 inch",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0832",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Window blind — 24 inch; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Window blind — 36 inch",
+      "price_cents": 3099,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0833",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Window blind — 36 inch; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Wall clock — Analog",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0834",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wall clock — Analog; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Wall clock — Digital",
+      "price_cents": 1899,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0835",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Wall clock — Digital; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Table lamp — Ceramic",
+      "price_cents": 2999,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0836",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Table lamp — Ceramic; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Table lamp — Metal",
+      "price_cents": 3699,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0837",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Table lamp — Metal; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Door mat — Indoor",
+      "price_cents": 1499,
+      "weight_oz": 32,
+      "package": "one unit",
+      "id": "EXP-0838",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Door mat — Indoor; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Door mat — Outdoor",
+      "price_cents": 1899,
+      "weight_oz": 40,
+      "package": "one unit",
+      "id": "EXP-0839",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Door mat — Outdoor; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Throw cushion — Square",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0840",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Throw cushion — Square; one unit."
+    },
+    {
+      "department": "Home comfort",
+      "name": "Throw cushion — Lumbar",
+      "price_cents": 1899,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0841",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Throw cushion — Lumbar; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Writing desk — Compact",
+      "price_cents": 9999,
+      "weight_oz": 640,
+      "package": "one unit",
+      "id": "EXP-0842",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Writing desk — Compact; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Writing desk — Standard",
+      "price_cents": 12499,
+      "weight_oz": 800,
+      "package": "one unit",
+      "id": "EXP-0843",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Writing desk — Standard; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Office chair — Task",
+      "price_cents": 8999,
+      "weight_oz": 400,
+      "package": "one unit",
+      "id": "EXP-0844",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Office chair — Task; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Office chair — Mesh",
+      "price_cents": 11199,
+      "weight_oz": 500,
+      "package": "one unit",
+      "id": "EXP-0845",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Office chair — Mesh; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Filing cabinet — Two drawer",
+      "price_cents": 7999,
+      "weight_oz": 480,
+      "package": "one unit",
+      "id": "EXP-0846",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Filing cabinet — Two drawer; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Filing cabinet — Three drawer",
+      "price_cents": 9999,
+      "weight_oz": 600,
+      "package": "one unit",
+      "id": "EXP-0847",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Filing cabinet — Three drawer; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Desk organizer — Wood",
+      "price_cents": 1499,
+      "weight_oz": 16,
+      "package": "one unit",
+      "id": "EXP-0848",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desk organizer — Wood; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Desk organizer — Metal",
+      "price_cents": 1899,
+      "weight_oz": 20,
+      "package": "one unit",
+      "id": "EXP-0849",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Desk organizer — Metal; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Monitor stand — Single",
+      "price_cents": 2499,
+      "weight_oz": 48,
+      "package": "one unit",
+      "id": "EXP-0850",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Monitor stand — Single; one unit."
+    },
+    {
+      "department": "Home office",
+      "name": "Monitor stand — Dual",
+      "price_cents": 3099,
+      "weight_oz": 60,
+      "package": "one unit",
+      "id": "EXP-0851",
+      "archetype": null,
+      "manufacturer": "Haven Home",
+      "estimate": true,
+      "mechanics": "No new mechanical bonus; GM adjudication under existing rules",
+      "status": "proposed",
+      "description": "Monitor stand — Dual; one unit."
     }
   ],
   "listings": [
@@ -12305,6 +14965,766 @@
     {
       "retailer_id": "freshfield-market",
       "product_id": "EXP-0661"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0662"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0663"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0664"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0665"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0666"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0667"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0668"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0669"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0670"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0671"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0672"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0673"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0674"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0675"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0676"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0677"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0678"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0679"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0680"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0681"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0682"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0683"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0684"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0685"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0686"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0687"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0688"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0689"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0690"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0691"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0692"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0693"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0694"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0695"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0696"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0697"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0698"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0699"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0700"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0701"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0702"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0703"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0704"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0705"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0706"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0707"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0708"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0709"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0710"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0711"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0712"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0713"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0714"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0715"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0716"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0717"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0718"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0719"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0720"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0721"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0722"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0723"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0724"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0725"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0726"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0727"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0728"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0729"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0730"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0731"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0732"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0733"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0734"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0735"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0736"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0737"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0738"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0739"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0740"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0741"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0742"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0743"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0744"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0745"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0746"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0747"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0748"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0749"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0750"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0751"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0752"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0753"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0754"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0755"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0756"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0757"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0758"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0759"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0760"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0761"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0762"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0763"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0764"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0765"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0766"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0767"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0768"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0769"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0770"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0771"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0772"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0773"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0774"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0775"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0776"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0777"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0778"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0779"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0780"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0781"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0782"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0783"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0784"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0785"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0786"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0787"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0788"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0789"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0790"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0791"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0792"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0793"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0794"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0795"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0796"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0797"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0798"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0799"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0800"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0801"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0802"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0803"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0804"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0805"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0806"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0807"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0808"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0809"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0810"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0811"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0812"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0813"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0814"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0815"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0816"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0817"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0818"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0819"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0820"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0821"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0822"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0823"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0824"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0825"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0826"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0827"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0828"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0829"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0830"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0831"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0832"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0833"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0834"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0835"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0836"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0837"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0838"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0839"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0840"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0841"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0842"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0843"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0844"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0845"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0846"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0847"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0848"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0849"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0850"
+    },
+    {
+      "retailer_id": "haven-home",
+      "product_id": "EXP-0851"
     }
   ]
 }
