@@ -1,6 +1,6 @@
 # Character sheet and table trackers
 
-Status: **regenerated 2026-11-30 for the current canon (seven attributes, rolled D20 initiative, stacked armor cap 3, conditions). Every field is taken from the rules files; no new mechanics. Print test pending.** Numbers are provisional until playtested, like the rules they come from. The layout and art direction are placeholders until the F29 visual identity is decided.
+Status: **Regenerated, CI-validated and committed 2026-12-03** (Printable Sheet Validation #6, run 47188404930; output commit `afc5d37611ece5849a02ba99b2beb8077c8a87d9`). These are functional layout sources, not final publication artwork. Physical print testing, human gameplay review and final layout approval remain separate gates. Follow [Publication and Artwork Standards](../Approved-Book-Sizes.md).
 
 Files:
 - `character-sheet.html`: three-page character record (US Letter).
@@ -14,18 +14,18 @@ Files:
 | Identity, origin and campaign era, occupation ID, career ID | Section 5.4, Section 6.1 |
 | Attributes (350, 15–80, cap 100, monthly advancement) | Approved character foundation, Section 5.6 |
 | Derived statistics and formulas | Section 3.4 |
-| Health track, 0 HP, deterioration boxes, recovery | Sections 3.5, 4.3 |
+| Health track, 0 HP, deterioration boxes, recovery | F13/F28B/F07A; selected mortality and lethality configuration |
 | Stress and bands | Section 4.4 |
 | Injury severity, penalties, minimum rest | Section 4.3 |
 | Deprivation counters and thresholds | Section 7.3 |
 | Skills and default governing attributes | DESIGN-NOTES 1.3; MANUAL-CHARTS Source table 1 |
-| Occupational and personal points, ceilings, advancement marks | Sections 2.3, 5.6, 5.8 |
+| Occupational and personal points, ceilings, advancement marks | F07/F07A/F08/F09/F10; age exception and D20 advancement |
 | Competency bonus by level | CCDD-20 |
-| CDR, personal budget, training slots | CCDD-12, CCDD-19, Section 5.4–5.5 |
+| CDR, personal budget, training slots | F09/F10/F10C; CCDD-12; no global CDR eligibility gate |
 | Languages | Section 3.3 |
 | Adaptation deficits and milestones | Sections 5.1–5.3 |
 | Equipment fields, condition, harm, armor | Section 7.1, Section 4.2, F17 |
-| Load bands | F17 (marked proposed in F17, so printed as provisional) |
+| Load bands and Athletics capacity | F17/F17A; approved pounds/ounces, Advanced/Simulation load bands |
 | Supply uses | Section 7.3 |
 | Funds or Means | Section 7.2 |
 | Qualifications, advantage, contacts | Sections 2.5–2.6 |
@@ -34,7 +34,8 @@ Files:
 | Project ledger fields and states | Section 5.7 |
 | Extended task progress, crafting and construction | R02, Section 7.4 |
 
-## Not included (not defined in the repo)
-- Rules for grappling, chases, reloading, rapid fire, falling and poison (see the readiness audit).
-- Travel speeds (F19 has no approved defaults), so there is no travel tracker.
-- Final art, logos and family emblems (F29).
+## Related procedures and production limits
+
+- Grappling, chases, reloading, rapid fire, falls and poison: use F12–F13 and GM-02/03 rather than reproducing full procedures on the sheet.
+- Travel and route tracking: F19/F19B and GM-08 own these procedures.
+- Final art, logos, physical print review and publication acceptance remain separate. Approved visual standards apply to all final layouts.
