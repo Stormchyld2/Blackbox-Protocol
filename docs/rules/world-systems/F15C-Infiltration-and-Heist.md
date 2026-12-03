@@ -1,6 +1,6 @@
 # F15C — Infiltration and Heist Subsystem
 
-Fictional tabletop reference. Companion to F15A (physical security), F15B (technology intrusion), F15 (investigation), F16A (law), F11A (standard actions) and F12 (chases). **Status: Proposed, optional, playtest required.** It strings the pieces of F15A and F15B into one planned operation: getting a person or a team into a protected place, getting something or someone out, and leaving. It is a storytelling structure for a scene or session. It describes no real operation and gives no technique. It adds no die and no new pool beyond the site's **alert** (F15B) and a short preparation list.
+Fictional tabletop reference. Companion to F15A (physical security), F15B (technology intrusion), F15 (investigation), F16A (law), F11A (standard actions) and F12 (chases). **Status: optional working procedure, proposed and playtest required; the referenced Stage 1 security scope and alert-state causality are owner-approved.** It strings the pieces of F15A and F15B into one planned operation: getting a person or a team into a protected place, getting something or someone out, and leaving. It is a storytelling structure for a scene or session. It describes no real operation and gives no technique. It adds no die and no new pool beyond the site's **alert** (F15B) and a short preparation list.
 
 Use it for a break-in, an evidence retrieval, an extraction, a surveillance placement, or any job where planning matters. **Marking.** *(P)* marks a new number or judgment call; section 8 lists them.
 
