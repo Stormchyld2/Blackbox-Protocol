@@ -1,7 +1,7 @@
 # Blackbox Protocol — Phase 02 GM Toolkit Specification
 **Status:** Development specification; not a manuscript or new rules approval.
 **Authority:** `notes/DESIGN-NOTES.md`, F07–F29 foundations, `docs/audits/TARGETED-COMPLETENESS-AUDIT.md`, and `docs/ROADMAP-COMPLETENESS-AND-GM-SUPPORT-2026-11-26.md`.
-**Scope:** A GM-facing toolkit for running tabletop sessions. Core Rulebook manuscript remains owned by its separate author. No changes to dice, CDR, training, injury, economy or other approved mechanics.
+**Scope:** A GM-facing toolkit for running tabletop sessions. Player's Handbook manuscript remains owned by its separate author. No changes to dice, CDR, training, injury, economy or other approved mechanics.
 
 ## Operating principle
 Every aid must answer: what does the GM need to know, where does the canonical procedure live, what must be recorded, and what happens next? Cite the controlling rule rather than restating it inconsistently. Printable forms should work without software. Do not turn optional bookkeeping into required play.
@@ -22,9 +22,9 @@ Every aid must answer: what does the GM need to know, where does the canonical p
 - **Economy:** The standard GM ledger tracks only cash, bank, monthly net income, one lifestyle cost, significant debt payments and remainder. No household, regional or tax simulation. In SL/DZ use local scarcity and trade.
 - **NPC/encounters:** No D&D-style challenge rating or encounter balance formula unless separately approved; focus on capabilities, intent, terrain, risk and escape/de-escalation.
 - **Investigation:** Distinguish freely available essential evidence from uncertain deductions; do not make progress depend on one roll.
-- **Survival:** Design Notes §7.3 fractional deprivation correction is still pending owner confirmation; examples must not present it as approved.
+- **Survival:** Design Notes §7.3 and F20 contain approved fractional deprivation and Standard integer-tick calibration; use the current lookup, not historical superseded shortcuts. Playtest required.
 - **Travel:** F19 fixed speed/exertion calibration remains open; do not invent definitive speed tables.
-- **Money references:** Five lifestyle labels and approximate occupational net-pay approach are approved, but dollar amounts remain uncalibrated. Mark examples as illustrative rather than canon until calibrated.
+- **Money references:** F18A's five lifestyle costs and net-pay bands were approved 2026-11-30; playtest required. Individual example wages remain illustrative; F18B financing numbers remain proposed.
 - **Editorial:** Apply approved narrative guardrail for eventual manuscript examples, but this file is a production specification, not book prose.
 
 ## Required GM charts, tables and printable references
@@ -42,8 +42,8 @@ These are **deliverables**, not optional suggestions. Reproduce approved canonic
 | Essential | Skill/competency governing-reference and access lookup | F08–F09; canonical indexes | Choose legal governing abilities and prerequisites without rewriting indexes |
 | Essential | Investigation clue and evidence decision table | F15 | Preserve essential clues while testing uncertain interpretations |
 | Essential | Social approach and NPC reaction reference | F16 | Adjudicate negotiation and social consequences |
-| Essential | Time, travel and exertion reference | F11; F19 | Track movement and time; fixed speeds marked pending where unapproved |
-| Essential | Food/water, shortages and survival conditions | F20; Design Notes §7.3 | Use approved baseline; mark unapproved fractional correction pending |
+| Essential | Time, travel and exertion reference | F11; F19 | Track movement and time; use approved F19B speeds and cumulative exertion |
+| Essential | Food/water, shortages and survival conditions | F20; Design Notes §7.3 | Use approved current F20 deprivation lookup and protected stamina recovery |
 | Essential | Equipment condition, encumbrance and supply | F17 | Manage gear and inventory |
 | Essential | Scarcity, market access and barter reference | F18 | Run BP, SL and DZ economies with existing scarcity tiers |
 | Essential | Monthly finances mini-table | F18; Design Notes §7.2 | One line: starting cash/bank, income, lifestyle, significant debt, remainder |
