@@ -37,6 +37,8 @@ The Cuban Missile Crisis exposed the importance of reliable communication and re
 
 ## 1963–1990: Research, infrastructure and public accountability
 
+Advocates of emergency preparedness argued that delays in restoring hospitals, transport, power and food distribution could cost lives. Civil-liberties advocates emphasized documented authority, civilian oversight and expiry of emergency powers. Both positions reflect legitimate public policy concerns.
+
 Civil-defense research, independent scientific institutions and technological development expanded the possibilities for emergency preparedness. Public debates concerned civilian oversight, continuity of essential services, energy security and the responsibilities of commercial suppliers. The Halden Institute, founded in 1960, participated in the broader scientific environment through its public research.
 
 Personal computing, satellite communications and global financial networks changed the practical requirements of coordination. The closing years of the Cold War brought uncertainty about supply routes, employment and institutional responsibilities.
@@ -87,6 +89,8 @@ The transition is largely successful. Supporters see evidence that coordinated r
 # Part III — Security and Expansion, 2001–2010
 
 ## 2001: A World Reorients
+
+Demand increased for emergency response, secure communications and interagency coordination. Public debate concerned the legal limits of monitoring and contractor access.
 
 The September 11 attacks retain their real historical causes and consequences.
 
@@ -222,7 +226,7 @@ No region is portrayed merely as a battleground for outside powers. Local leader
 
 A fictional series of parliamentary and congressional inquiries—collectively called the **Greybridge Hearings** in international reporting—examines emergency contracting, revolving-door appointments, and improper access to public data.
 
-Investigators find instances of misconduct and examples of effective oversight. Some companies lose contracts. Others are cleared of wrongdoing. Public attention grows, but the hearings do not reveal the Blackbox Protocol as a single coherent organization.
+Investigators find instances of misconduct and examples of effective oversight. Some companies lose contracts. Others are cleared of wrongdoing. Public attention grows as the hearings document both misconduct and effective oversight.
 
 A major disagreement emerges: should governments reduce dependence on private continuity systems even if the transition temporarily increases risk, or reform the existing arrangements while keeping them operational?
 
@@ -332,6 +336,8 @@ Public records describe a diverse landscape of contracts, technical standards, p
 
 # Part VIII — The Public Historical Record and Its Limits
 
+An informed resident knows the Cold War ended, digital networks transformed society, and major security crises reshaped policy. Public reporting on Harrowgate and Greybridge offers a starting point for historical research.
+
 
 Researchers can find disconnected clues: unusual procurement histories, obsolete communications standards, overlapping corporate boards, archival gaps, conflicting testimony, and references to the Meridian Accords. Many clues have mundane explanations. Others point toward genuine misconduct or classified continuity arrangements.
 
@@ -350,8 +356,11 @@ Characters can investigate public records, interview witnesses and examine compe
 | Year or period | Event | Historical consequence |
 |---|---|---|
 
+| 1962 | Cuban Missile Crisis | Emergency communications receive renewed attention |
 | 1963–1969 | Civil-defense research | Emergency coordination and accountability debates begin |
-| 1970–1974 | Civilian oversight challenges | Several emergency-authority proposals are rejected or restricted |
+| 1970–1974 | Civilian oversight debates | Public scrutiny of emergency authority |
+| 1975–1983 | Infrastructure resilience | Public research and technical development |
+| 1991 | Soviet dissolution | International institutions and markets change |
 
 | 1984–1990 | Cold War transition planning | Cross-border public-private continuity proposal prepared |
 
@@ -399,6 +408,8 @@ This account is limited to public historical knowledge as of January 2026.
 
 ## Closing: The Uncertain Peace
 
+By 2026, public-private cooperation has improved essential services while raising questions about concentrated influence and accountability.
+
 
 No single organization owns its legacy. No single explanation accounts for every crisis. The world's future is not written.
 
@@ -416,6 +427,9 @@ For most people, history is something they learn in school or hear about in the 
 
 ### 1962–1989: crises, institutions, and the late Cold War
 
+- **1962 — Cuban Missile Crisis (real).** Diplomatic negotiations avert nuclear confrontation; communication and emergency preparedness receive renewed attention.
+- **1986 — Chernobyl disaster (real).** Delayed disclosure and cross-border contamination highlight emergency information-sharing.
+
 
 - **1963 — Kennedy assassination (real).** The assassination and its aftermath reshaped American political life. In-world historians subsequently debate whether the continuity-planning culture that followed the missile crisis gained momentum from a wider atmosphere of institutional insecurity; this is an interpretation, not evidence of a hidden connection.
 - **1968–1975 — Vietnam War's final years and aftermath (real).** War, protest, displacement, veterans' reintegration, and public distrust of official narratives influence the generation of fictional engineers, officers, and civil servants who later enter continuity work.
@@ -427,6 +441,9 @@ For most people, history is something they learn in school or hear about in the 
 
 ### 1990–2000: a new world order and a new continuity economy
 
+- **1990–1991 — Gulf War (real).** Coalition logistics and information systems shape public discussion of military coordination.
+- **1991 — Soviet dissolution (real).** Former Soviet states and international institutions face major political and economic transitions.
+
 
 - **1992–1995 — Yugoslav wars and Bosnian War (real).** Siege warfare, displacement, international diplomacy, and humanitarian response provide important background to fictional continuity debates about protecting civilians without erasing sovereignty.
 - **1994 — Rwandan genocide (real).** A historical catastrophe that must be treated with gravity, not as an invented Blackbox plot. It becomes one of many real examples discussed by public-policy scholars considering the limits of international intervention.
@@ -436,6 +453,10 @@ For most people, history is something they learn in school or hear about in the 
 - **1999–2000 — Y2K transition (real).** Governments and businesses invest in software and infrastructure readiness. In the setting, fictional continuity contractors expand their services during the same period, but the successful calendar rollover is not attributed to a single secret program.
 
 ### 2001–2010: security, disaster, and accountability
+
+- **2001 — September 11 attacks (real).** Security policy and public life change substantially.
+- **2001–2003 — Meridian Records Petition (fictional).** Limited records releases follow litigation.
+- **2009–2010 — Service Independence Inquiry (fictional).** Separate British and Canadian reviews examine continuity of essential services.
 
 
 - **2001 onward — Afghanistan war (real); 2003 — Iraq invasion (real).** Deployment, humanitarian costs, veterans, military contracting, and public controversy affect families and institutions across the setting. Fictional contractors can operate in this environment without rewriting the causes or responsibility for real wars.
