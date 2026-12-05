@@ -565,3 +565,146 @@ Original blob: `273062198e003f7ac625d368a73ad8527ee33df8`. 4 removed or rewritte
 ## CV03.5 additional disclosure reconciliation
 
 The subsequent public edits retain ordinary procurement, corporate origins, Harrowgate outcomes, Orion disputed technical references and public policy debates. Restricted lineage and internal faction reactions remain in GM Secret History and HW-04–07. Original source witnesses above preserve the corresponding classified claims, including Core lines 88, 222, 226, 280, 292, 320 and expanded lines 227 and 277. Public knowledge of specific classified continuity arrangements is not inferred from Harrowgate; the Meridian annex existence and Port Meridian junior analyst disclosure remain separately authorized. No new public disclosure is established.
+
+## CV03.6 individual-entry disposition index
+
+Each original line is assigned exactly one primary reconciliation destination below. Mixed lines retain their original wording in this restricted archive; public clauses are retained separately where appropriate. Destination references are thematic, not claims of verbatim duplication. Superseded disclosure statements are preserved as historical draft evidence, not setting facts. This index verifies complete assignment, not independent proof of every semantic equivalence.
+
+| Source | Original line | Primary disposition |
+|---|---:|---|
+| Core | 15 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 36 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 38 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 40 | GM §21 / HW-03 — integrated detail |
+| Core | 42 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 44 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 46 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 48 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 50 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 52 | GM §21 / HW-03 — integrated detail |
+| Core | 54 | GM §21 / HW-03 — integrated detail |
+| Core | 56 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 58 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 60 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 62 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 64 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 66 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 68 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 70 | GM §21 / HW-03 — integrated detail |
+| Core | 72 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 74 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 76 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 80 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 82 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 84 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 86 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 88 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 90 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 108 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 110 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 114 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 116 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 120 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 122 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 124 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 126 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 130 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 134 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 142 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 144 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 160 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 164 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 166 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 168 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 170 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 172 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 174 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 198 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 222 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 226 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 230 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 232 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 234 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 248 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 280 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 292 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 320 | GM regional entry points / §21 — regional scope |
+| Core | 324 | GM regional entry points / §21 — regional scope |
+| Core | 338 | GM regional entry points / §21 — regional scope |
+| Core | 356 | GM regional entry points / §21 — regional scope |
+| Core | 368 | GM regional entry points / §21 — regional scope |
+| Core | 388 | GM editorial guardrails — superseded public scope |
+| Core | 390 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 392 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 398 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 408 | GM §18 / §21 — later-era possibilities |
+| Core | 410 | GM §18 / §21 — later-era possibilities |
+| Core | 412 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 414 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 416 | GM §18 / §21 — later-era possibilities |
+| Core | 418 | GM §18 / §21 — later-era possibilities |
+| Core | 420 | GM §18 / §21 — later-era possibilities |
+| Core | 422 | GM §18 / §21 — later-era possibilities |
+| Core | 424 | GM §18 / §21 — later-era possibilities |
+| Core | 426 | GM §18 / §21 — later-era possibilities |
+| Core | 434 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 435 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 436 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 437 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 439 | GM §§3–4 / HW-03 — existing research lineage |
+| Core | 444 | HW-04 / HW-05 / GM §21 — contracts, relay, oversight and Port Meridian |
+| Core | 446 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 448 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 449 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 450 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 454 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 471 | GM editorial guardrails — superseded public scope |
+| Core | 476 | GM editorial guardrails — superseded public scope |
+| Core | 478 | GM editorial guardrails — superseded public scope |
+| Core | 480 | GM editorial guardrails — superseded public scope |
+| Core | 486 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 501 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 505 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 511 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 516 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 517 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Core | 527 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 531 | HW-06 / GM §6 and §21 — security and formal procedures |
+| Core | 544 | HW-07 / GM §21 — later institutional history; disclosure superseded where applicable |
+| Core | 585 | Public Core history / atlas — public context retained; restricted clauses retained in GM |
+| Expanded | 14 | Public provenance standard and public chronology — editorial or public context |
+| Expanded | 19 | Public provenance standard and public chronology — editorial or public context |
+| Expanded | 41 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 47 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 49 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 51 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 61 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 63 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 81 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 95 | Public provenance standard and public chronology — editorial or public context |
+| Expanded | 101 | Public provenance standard and public chronology — editorial or public context |
+| Expanded | 133 | HW-04 / HW-06 / GM §21 — public oversight and Y2K retained |
+| Expanded | 151 | HW-04 / HW-06 / GM §21 — public oversight and Y2K retained |
+| Expanded | 163 | HW-04 / HW-06 / GM §21 — public oversight and Y2K retained |
+| Expanded | 185 | HW-04 / HW-06 / GM §21 — public oversight and Y2K retained |
+| Expanded | 187 | HW-04 / HW-06 / GM §21 — public oversight and Y2K retained |
+| Expanded | 211 | HW-07 / GM §21 — public technology, pandemic, hearings and Orion retained |
+| Expanded | 227 | HW-07 / GM §21 — public technology, pandemic, hearings and Orion retained |
+| Expanded | 247 | HW-07 / GM §21 — public technology, pandemic, hearings and Orion retained |
+| Expanded | 269 | HW-07 / GM §21 — public technology, pandemic, hearings and Orion retained |
+| Expanded | 277 | HW-07 / GM §21 — public technology, pandemic, hearings and Orion retained |
+| Expanded | 285 | Public provenance standard and public chronology — editorial or public context |
+| Expanded | 299 | Public provenance standard and public chronology — editorial or public context |
+| Expanded | 344 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 345 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 347 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 350 | HW-03 / GM §21 — research lineage; obsolete disclosure claims superseded |
+| Expanded | 360 | HW-04 / HW-06 / GM §21 — public oversight and Y2K retained |
+| Expanded | 365 | HW-04 / HW-06 / GM §21 — public oversight and Y2K retained |
+| Expanded | 368 | Public provenance standard and public chronology — editorial or public context |
+| Expanded | 385 | Editorial source register — mixed public and restricted anchors |
+| Expanded | 389 | Public provenance standard and public chronology — editorial or public context |
+| Short | 5 | Public summary plus HW-03 / HW-05 / HW-06 — restricted clauses retained in GM |
+| Short | 13 | Public summary plus HW-03 / HW-05 / HW-06 — restricted clauses retained in GM |
+| Short | 24 | Public summary plus HW-03 / HW-05 / HW-06 — restricted clauses retained in GM |
+| Short | 27 | Public summary plus HW-03 / HW-05 / HW-06 — restricted clauses retained in GM |
