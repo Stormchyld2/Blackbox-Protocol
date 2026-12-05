@@ -1,0 +1,78 @@
+# Criminal organization classification standard
+
+Status: creator-approved 2026-12-05. Applies to Core, Signal Lost and Dead Zone. Narrative classification only; F23 and existing organization ledgers remain authoritative. No new mechanics or automatic criminal affiliations.
+
+## Activity taxonomy
+
+| Activity | Scope |
+|---|---|
+| Terrorism | Ideologically, politically or religiously motivated violence and intimidation of civilians or coercion of authorities. |
+| Human trafficking | Exploitation including forced labor and sexual exploitation. |
+| Drug trafficking | Illicit narcotics commerce. |
+| Arms trafficking | Illicit weapons, ammunition and military equipment commerce. |
+| Smuggling | Illicit movement of goods and restricted commodities. |
+| Human smuggling | Facilitation of unlawful border crossing; distinct from trafficking, although exploitation can overlap. |
+| Organized cybercrime | Data theft, ransomware, digital extortion and financial hacking. |
+| Financial crime | Money laundering, investment fraud and embezzlement. |
+| Racketeering | Extortion, protection rackets and organized criminal enterprise. |
+| Kidnapping and ransom | Abduction, hostage-taking and ransom demands. |
+| Contract killing | Murder for hire and criminal assassination. |
+| Industrial espionage | Theft of commercial secrets, research and intellectual property. |
+| Political corruption | Bribery, institutional infiltration and abuse of public office. |
+| Resource trafficking | Illegal mining, timber harvesting and illicit mineral commerce. |
+| Wildlife trafficking | Illicit trade in protected animals and animal products. |
+| Antiquities trafficking | Theft and illicit commerce in historical artifacts and art. |
+| Counterfeiting | Currency, documents, pharmaceuticals and commercial goods. |
+| Maritime piracy | Maritime robbery and hijacking; cargo theft where applicable. |
+| Organized theft | Vehicle, cargo and stolen property networks. |
+| Illegal gambling | Unlawful gambling operations and associated crime. |
+
+## Organization types
+
+| Type | Distinction |
+|---|---|
+| Cartel | Organized control of illicit commerce. |
+| Crime family | Family-based leadership and succession. |
+| Criminal syndicate | Structured criminal enterprise. |
+| Criminal network | Decentralized association. |
+| Terrorist organization | Ideologically motivated violence; separate from conventional organized crime. |
+| Extremist movement | Radical ideological association; not inherently criminal or violent. |
+| Criminal commercial enterprise | Business enterprise involved in crime. |
+| Rogue intelligence network | Independent or unauthorized intelligence activity; criminal status requires evidence. |
+| Criminal gang | Generally localized organized crime. |
+| Criminal mercenary organization | Unlawful armed activity for payment. |
+
+These are setting descriptors, not universal legal definitions. Overlapping activity labels are allowed. Legitimate religious, political, ideological, commercial and security organizations are not presumed criminal. Distinguish allegations, convictions and GM-only facts.
+
+## Dossier requirements
+
+Persistent organization ID; canonical name and aliases; native-language meaning and naming rationale; founding date, location and founders; historical development; organization type; primary and secondary activities; leadership and succession; relationships; geographic reach; January 2026 status; later-era status only where established; public/GM disclosure; owning sources and name collision review. Unknown facts remain unknown. No blanket ties to Cindrix, Northreach or Blackbox. No fixed regional quota. Preserve existing event IDs and established outcomes. Use narrative descriptions, not operational criminal methods.
+
+## Retained South American roster
+
+| Organization | Jurisdiction | Owning event |
+|---|---|---|
+| Cártel de los Barragán | Colombia | CO-F01 |
+| Salcedo | Colombia | CO-F02 |
+| Hermanos Villacorta | Peru | PE-F07 |
+| Cártel Valderrama | Venezuela | VE-F08 |
+| Réseau Delatour | French Guiana | GF-F07 |
+| Paramaribo Exports | Suriname | SR-F07 |
+
+CO-F08 and EC-F07 remain investigations without named factions. Existing regional histories govern activities and status. Paramaribo Exports is a financial/commercial crime network with resource trafficking and commercial corruption.
+
+## International development brief
+
+Creator-approved classification and development direction, not yet named or historically established factions. Reconcile existing regional records before creating new entities. Prioritize human trafficking, cybercrime, financial crime, arms trafficking and terrorism.
+
+| Candidate | Primary activity | Secondary activity |
+|---|---|---|
+| Serbian criminal enterprise | Arms trafficking | Drug trafficking |
+| Russian commercial network | Financial crime | Political corruption |
+| Russian criminal syndicate | Racketeering | Contract killing, extortion |
+| Hong Kong criminal association | Racketeering | Illegal gambling, financial crime |
+| Independent cybercrime network | Organized cybercrime | Financial crime, digital extortion |
+| Independent trafficking network | Human trafficking | Human smuggling, document fraud |
+| Fictional terrorist organization | Terrorism | Illicit financing |
+
+Use authentic names and independent fictional histories; no implication of real organizations, governments or populations. Further names, locations, founders and histories require canonical reconciliation and approval before publication. Worldwide roster size is a planning constraint, not a quota. Website publication remains deferred until faction reconciliation is complete.
