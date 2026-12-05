@@ -35,14 +35,17 @@ French Guiana is part of France, not a separate sovereign state. Coastal settlem
 
 **GF-F06 | 2017–2022 | The Interior Connectivity Partnership (CREATOR-APPROVED FICTION).** Independent engineering and telecommunications initiatives improve access to education and public services in unnamed remote river communities, with local consent.
 
-**GF-F07 | 2019–2025 | The Vermilion Compact (CREATOR-APPROVED FICTION).** An invented criminal organization is investigated for illicit gold commerce, document fraud and cross-border financial crime. It remains active at the Core opening, independent of Suriname's Brackish Ledger Syndicate. No actual community, company or criminal organization is implicated.
+**GF-F07 | 2019–2025 | Réseau Delatour (CREATOR-APPROVED FICTION).** Named for its fictional founder's surname, an invented criminal organization is investigated for illicit gold commerce, document fraud and cross-border financial crime. It remains active at the Core opening, independent of Suriname's Paramaribo Exports. No actual community, company or criminal organization is implicated.
 
 **GF-F08 | 2021–2025 | The Tropical Habitat Laboratory (CREATOR-APPROVED FICTION).** Independent researchers develop modular, energy-efficient buildings suited to extreme humidity and remote environments.
 
 ## January 2026 and editorial status
 
-All eight fictional developments creator-approved 28 November 2026. Mosaic Atelier Movement and Vermilion Compact replace the earlier working titles without changing storylines or dates. Targeted comparison against 18 historical documents found no exact duplicates. Regional continuity and preliminary geographic checks recorded in discussion; no precise fictional sites or coordinates assigned. No fictional criminal activities attributed to real aerospace facilities, Indigenous communities or protected sites. No classified affiliations, altered boundaries, compulsory collapse events or new mechanics. Full source-text verification, French-language and alias screening, trademark review, site-level cartography and G04 France cross-reference remain open.
+All eight fictional developments creator-approved 28 November 2026. Mosaic Atelier Movement and Réseau Delatour replace the earlier working titles without changing storylines or dates. Targeted comparison against 18 historical documents found no exact duplicates. Regional continuity and preliminary geographic checks recorded in discussion; no precise fictional sites or coordinates assigned. No fictional criminal activities attributed to real aerospace facilities, Indigenous communities or protected sites. No classified affiliations, altered boundaries, compulsory collapse events or new mechanics. Full source-text verification, French-language and alias screening, trademark review, site-level cartography and G04 France cross-reference remain open.
 
 ## Source leads for comprehensive audit
 
 French National Archives (https://www.archives-nationales.culture.gouv.fr/); French legal records (https://www.legifrance.gouv.fr/); CNES Guiana Space Centre (https://centrespatialguyanais.cnes.fr/); ESA (https://www.esa.int/); French foreign ministry treaty records (https://www.diplomatie.gouv.fr/); UN Reports of International Arbitral Awards (https://legal.un.org/riaa/). These are research leads, not a claim of full primary-source clearance.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
