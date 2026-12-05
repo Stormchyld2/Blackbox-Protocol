@@ -861,7 +861,7 @@ The releases did not establish every allegation or resolve all disputed employme
 
 Port Meridian demonstrated that useful infrastructure and accountable procurement are separate measures of public success.
 
-## 2002–2003 — The Expansion of Security Contracting
+## 2001–2003 — The Expansion of Security Contracting
 
 Military operations in Afghanistan and the beginning of the Iraq War in March 2003 increased demand for commercial logistics, communications, security and technical support.
 
@@ -875,7 +875,7 @@ Northreach Global Security was incorporated in Ottawa in late 2003 by four retir
 
 ### Public Oversight
 
-The increasing role of contractors prompted questions about access to sensitive information, contractual responsibility and the ability of public authorities to evaluate the services they purchased.
+The increasing role of contractors prompted questions about access to sensitive information, contractual responsibility and the ability of public authorities to evaluate the services they purchased. Oversight reviews identified inconsistent standards governing contractor access to sensitive information.
 
 The experiences of military personnel, contractors and civilian communities varied considerably. Commercial growth did not eliminate the human consequences of armed conflict.
 
@@ -935,7 +935,7 @@ Recovery involved prolonged efforts to restore housing, employment and essential
 
 ### Logistics and Accountability
 
-Professional associations of emergency managers and logistics specialists called for independently retained records and auditable supply arrangements. Emergency managers and logistics specialists sought ways to establish what assistance had been dispatched, received and distributed.
+Professional discussions emphasized independently retained records and auditable supply arrangements. Emergency managers and logistics specialists sought ways to establish what assistance had been dispatched, received and distributed.
 
 **HISTORICAL SIGNIFICANCE**
 
