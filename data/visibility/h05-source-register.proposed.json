@@ -671,6 +671,174 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Relocated internal decision and reconciliation record; not an approved public excerpt."
+    },
+    {
+      "path": "History/Website/Core/Corporations/BLACKGATE-ARMORY.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/CINDRIX.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/CIRCUITPOINT.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/FRESHFIELD-MARKET.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/GRIDLINE-ENERGY.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/HARVEST.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/HAVEN-HOME.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/IRONFIELD.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/MERIDIAN-FOODSERVICE-SUPPLY.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/MOTORWAY-DIRECT.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/NORTHREACH.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/OFFICEPOINT.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/REDLINE-AUTO-PARTS.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/RIDGELINE.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/SENTINEL.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/STRIDE-ATHLETICS.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/VANTRELL.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/VEYDRAN.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/VITALIS-MEDICAL-SUPPLY.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/GLOBAL-EVENTS.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/HISTORICAL-TIMELINE.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Website/Core/OVERVIEW.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core website-facing historical source; explicit approved public projection and edition/date review required; registration does not authorize raw export."
+    },
+    {
+      "path": "History/Core/05K-SECONDARY-RETAILER-HISTORIES.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Secondary retailer historical source; section-level disclosure and date review required; no raw publication."
+    },
+    {
+      "path": "History/GM-Classified/GE03-HISTORICAL-SOURCE-PRESERVATION.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restricted historical preservation and disposition register; GM/editorial only, no raw publication."
     }
   ]
 }
