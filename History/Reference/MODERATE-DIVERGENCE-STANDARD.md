@@ -19,3 +19,9 @@ Develop a few geographically bounded national governmental breakdowns in Core hi
 
 ## Post-2001 divergence and global antagonists — creator direction 2026-11-28
 Preserve September 11, 2001 entirely as factual history; develop original subsequent events that contribute to relative American weakening and regional insecurity while retaining a functioning major power. Develop independent fictional global and domestic antagonists and armed organizations, including intervention blowback, without collective guilt, universal villainy or mandatory conflict. See [Post-2001 Divergence and Global Antagonists](../Shared/POST-2001-DIVERGENCE-AND-ANTAGONISTS.md). Apply in HW-08/09/10/14/15; exact cases, names and outcomes remain open.
+
+## GE03-C05 — Event provenance and publication treatment
+
+Use three editorial provenance categories: REAL (documented historical event), FICTIONAL (original setting event), and MIXED (documented event or trend with explicitly distinguished fictional context). Mixed treatment never changes the documented cause or outcome. Separate unrelated real and fictional events even when they share a date. Record provenance in source headings, chronology tables or an editorial companion register; do not require intrusive labels in immersive website prose. Provenance is independent of approval, disclosure and era availability. A fictional label never authorizes publication of restricted history. The September 11 attacks remain entirely factual. No new canon is established by assigning a provenance category.
+
+For GE01–GE06, retain the existing Core and Shared history manuscripts as sources, the website manuscript as the public narrative, and the GM-classified history as restricted canon. Resolve disagreements against current creator decisions before handbook assembly. Factual source verification is a separate C06 gate; proposed fictional material retains its proposed status.
