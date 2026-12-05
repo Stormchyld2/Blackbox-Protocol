@@ -35,7 +35,7 @@ Colombia's Caribbean and Pacific coasts, Andean cities, coffee-growing districts
 
 **CO-F07 | 2019–2025 | The Glass Ledger Prosecutions (CREATOR-APPROVED FICTION).** A series of fictional financial investigations examined suspected laundering of narcotics proceeds and public-contract corruption involving unrelated private enterprises. Convictions in some cases and unresolved allegations in others produced lasting political debate. The investigations provide campaign opportunities in forensic accounting, witness support and public-interest journalism without detailing criminal methods or implicating actual firms.
 
-**CO-F08 | 2022–2025 | Los Montañeros (CREATOR-APPROVED FICTION).** Known by a nickname reflecting its mountainous regional origins, an emerging fictional organized-crime network became the subject of several independent investigations concerning extortion and narcotics offenses. Its degree of internal unity and the identities of its senior figures remain disputed in the public record. By January 2026 it presents an active antagonist for investigative campaigns, without a predetermined outcome or nationwide control. No actual criminal organization or Blackbox affiliation is established.
+**CO-F08 | 2022–2025 | Extortion and Narcotics Investigations (CREATOR-APPROVED FICTION).** Several independent investigations examined fictional extortion and narcotics offenses. The extent of coordination among suspects remains disputed in the public record. Cases remain unresolved at the January 2026 Core opening, without an established named faction, predetermined outcome or nationwide control. No actual criminal organization or Blackbox affiliation is established.
 
 ## Colombia in January 2026
 
@@ -75,9 +75,11 @@ Historical anchors CO-R01–07 corroborated against source excerpts, including t
 - Colombia BIO: https://minciencias.gov.co/sala_prensa/arranco-la-expedicion-bio and https://www.minambiente.gov.co/colombia-bio-inicia-sus-expediciones-2018-en-el-rio-apaporis/
 - Coffee heritage: UNESCO C5.
 
-Continuity: all eight fictional developments conclude by December 2025; Cártel de los Barragán and Salcedo overlap during 2001–2006, and the later investigations do not require either to survive as a unified cartel. Los Montañeros remains unresolved at the Core opening. Exact English event titles do not duplicate titles or text in the five previously completed national dossiers (BR, AR, CL, PY, UY). No direct cross-border dependencies are established.
+Continuity: all eight fictional developments conclude by December 2025; Cártel de los Barragán and Salcedo overlap during 2001–2006, and the later investigations do not require either to survive as a unified cartel. The CO-F08 investigations remain unresolved at the Core opening. Exact English event titles do not duplicate titles or text in the five previously completed national dossiers (BR, AR, CL, PY, UY). No direct cross-border dependencies are established.
 
 Preliminary public-web screening: eight English titles and provisional Spanish search equivalents were queried. No exact conflicting titles were identified in returned excerpts; a partial match for Cártel de los Barragán appeared in a generic fiction-name generator. Spanish queries returned weak or unrelated results, so local-language clearance remains inconclusive. These are not legal trademark checks, authoritative criminal-group alias checks or exhaustive repository-wide clearance. Exact locations and full corpus reconciliation remain open. All eight fictional developments were approved by the creator on 28 November 2026. Outstanding clearance limitations remain recorded. No national borders, real institutional histories, later-era outcomes or game mechanics changed.
 
 
 **OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+**OF02 roster reduction (2026-12-05):** Creator-directed removal of the named faction associated with CO-F08. Retain the underlying investigations and dates; do not treat the removed identities as active or historical canonical organizations.
