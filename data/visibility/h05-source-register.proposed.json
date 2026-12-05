@@ -839,6 +839,111 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Restricted historical preservation and disposition register; GM/editorial only, no raw publication."
+    },
+    {
+      "path": "History/Core/Organizations/BRACA-VUKOVIC.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Core/Organizations/LUNG-SING-SOCIETY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Core/Organizations/ORLOV-CAPITAL.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Core/Organizations/VOLCHYA-BRATVA.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/GM-Classified/AEGIS-ZERO-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit GM source synchronized from main."
+    },
+    {
+      "path": "History/GM-Classified/BRACA-VUKOVIC-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit GM source synchronized from main."
+    },
+    {
+      "path": "History/GM-Classified/LUNG-SING-SOCIETY-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit GM source synchronized from main."
+    },
+    {
+      "path": "History/GM-Classified/ORLOV-CAPITAL-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit GM source synchronized from main."
+    },
+    {
+      "path": "History/GM-Classified/VOLCHYA-BRATVA-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Explicit GM source synchronized from main."
+    },
+    {
+      "path": "History/Signal-Lost/AEGIS-ZERO-CONTINUITY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Signal-Lost/BRACA-VUKOVIC-CONTINUITY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Signal-Lost/LUNG-SING-SOCIETY-CONTINUITY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Signal-Lost/ORLOV-CAPITAL-CONTINUITY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Signal-Lost/VOLCHYA-BRATVA-CONTINUITY.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Website/Core/Corporations/AEGIS-ZERO.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Concurrent main history; section-level disclosure and era review required before public export."
     }
   ]
 }
