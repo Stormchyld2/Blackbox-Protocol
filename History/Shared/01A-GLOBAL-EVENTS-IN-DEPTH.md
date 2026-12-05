@@ -11,7 +11,7 @@
 
 ## How to read this history
 
-### Two kinds of event
+### Historical event provenance
 
 Fictional events include public contracts, exercises, accords, scandals and hearings. They accompany real history without secretly causing it.
 
@@ -46,7 +46,7 @@ Public emergency planners increasingly study continuity of civilian services.
 
 **Research threads.** Declassified planning papers from the 1960s, a retired civil-defence officer's memoir, and an old shelter inventory found in a county courthouse basement can all give characters a sense of how long the continuity argument has been running.
 
-### 1963–1974 — Public emergency planning
+### 1963–1974 — Public emergency planning (real context)
 
 Public debates concern redundant communications, civilian oversight, emergency succession and the responsibilities of infrastructure providers.
 
@@ -58,7 +58,7 @@ In October 1973, Arab oil-producing states imposed an embargo on several countri
 
 **Ordinary life.** Older characters in 2026 may remember the queues, or remember their parents talking about them. The memory surfaces whenever fuel prices spike.
 
-### 1975–1983 — Infrastructure resilience
+### 1975–1983 — Infrastructure resilience (real context)
 
 Public research continues into reliable communications, record preservation and coordination of essential services.
 
@@ -73,6 +73,12 @@ The 1979 revolution in Iran overthrew the monarchy and established the Islamic R
 In April 1986, a reactor at the Chernobyl nuclear power plant in Soviet Ukraine exploded during a safety test, releasing radioactive material across large parts of Europe. Soviet authorities were slow to acknowledge the scale of the disaster; the town of Pripyat was evacuated the following day, and radiation was first detected abroad by monitoring stations in Sweden. Firefighters, plant workers and the later "liquidators" who cleaned up the site paid an enormous price.
 
 **What the setting learned.** Delay kills. The failure that haunted Chernobyl's aftermath was not only technical but informational: people downwind did not know what was happening. In the setting, the disaster sparks a long public debate about **independent verification**, the idea that emergency information should not depend on a single authority's willingness to share it. Fictional planners propose independent monitoring and notification networks. Critics point out the cost and warn that systems built to bypass a failing government could also bypass a functioning one.
+
+### 1987–1988 — The Tanker War and Operation Earnest Will (real, with fictional commercial context)
+
+During the Iran–Iraq War (1980–1988), both sides attacked oil shipping in the Persian Gulf. From 1987 the United States reflagged Kuwaiti tankers and escorted them through the Gulf under Operation Earnest Will, the largest naval convoy operation since the Second World War.
+
+**In the setting**, this is where **Cindrix (fictional)** first works in a conflict zone, maintaining communications equipment and providing contracted security and logistics at support facilities. The war and the escort operation happened as history records; no fictional company caused or directed them.
 
 ### 1989–1990 — The fall of the Berlin Wall (real)
 
@@ -91,13 +97,7 @@ Public debate concerns the preservation of essential services amid institutional
 
 The Soviet collapse retains its real historical causes. Public controversies concern the lawful scope of exceptional coordination.
 
-### 1987–1988 — The Tanker War and Operation Earnest Will (real)
-
-During the Iran–Iraq War (1980–1988), both sides attacked oil shipping in the Persian Gulf. From 1987 the United States reflagged Kuwaiti tankers and escorted them through the Gulf under Operation Earnest Will, the largest naval convoy operation since the Second World War.
-
-**In the setting**, this is where **Cindrix (fictional)** first works in a conflict zone, maintaining communications equipment and providing contracted security and logistics at support facilities. The war and the escort operation happened as history records; no fictional company caused or directed them.
-
-### 1990–1991 — The Gulf War (real)
+### 1990–1991 — The Gulf War (real, with fictional commercial context)
 
 In August 1990, Iraq invaded Kuwait. A US-led coalition assembled forces in Saudi Arabia under Operation Desert Shield, and in January and February 1991 Operation Desert Storm expelled Iraqi forces from Kuwait after an air campaign and a short ground war.
 
@@ -256,7 +256,7 @@ Public and commercial providers coordinate medical supplies, communications and 
 
 **Local echo.** In west-central Texas, the community then called Heritage Ranch is better supplied than many neighbours during the shortages and sometimes helps them. Recruitment rises. Critics question whether members surrender too much independence; supporters point to real help. Neither view is settled in 2026.
 
-### 2021 — Recovery and uneven dependence
+### 2021 — Recovery and uneven dependence (real trends, fictional context)
 
 Recovery varies sharply. Some communities see new investment; others struggle with debt, inflation, infrastructure backlogs and lost businesses. Cindrix promotes resilient communications; Veydran pursues medical and environmental research; Vantrell Group finances recovery projects. Inside each company, people argue about pricing, access, governance and political influence.
 
