@@ -168,13 +168,13 @@ Records-access litigation concerning Port Meridian produces limited releases. Pu
 
 ### 2002–2003 — The security-contracting boom (real pattern, fictional detail)
 
-In our world, the early 2000s saw rapid growth in private security, logistics and intelligence-support contracting alongside the wars in Afghanistan and Iraq. The setting follows that pattern, with greater dependence on private systems for coordination and technical services. Oversight reviews find inconsistent standards for contractor access to sensitive information. Across the Middle East, governments respond in different ways: some partner with foreign firms on border and infrastructure security; others object to foreign contractors near sensitive domestic systems.
+In our world, the early 2000s saw rapid growth in private security, logistics and intelligence-support contracting alongside the wars in Afghanistan (beginning October 2001) and Iraq (beginning March 2003). The setting follows that pattern, with greater dependence on private systems for coordination and technical services. Oversight reviews find inconsistent standards for contractor access to sensitive information. Across the Middle East, governments respond in different ways: some partner with foreign firms on border and infrastructure security; others object to foreign contractors near sensitive domestic systems.
 
 **Ordinary life.** A generation of veterans and contractors enters the 2026 workforce from these years. Some work in private security; some run small businesses; some carry injuries visible and invisible. Their experiences are diverse and should be treated as such.
 
 ### 2004 — The Indian Ocean tsunami (real) and the Meridian Accords (fictional)
 
-On 26 December 2004, a magnitude 9.1 earthquake off Sumatra generated a tsunami that left approximately 228,000 people dead or missing and presumed dead across fourteen countries, with Indonesia's Aceh province, Sri Lanka, India and Thailand suffering most. The disaster prompted one of the largest humanitarian responses in history and led to the creation of an Indian Ocean tsunami warning system.
+On 26 December 2004, a magnitude 9.1 earthquake off Sumatra generated a tsunami that left approximately 228,000 people dead or missing and presumed dead across fourteen countries, with Indonesia's Aceh province, Sri Lanka, India and Thailand suffering most. The disaster prompted one of the largest humanitarian responses in history and led to the establishment of an Indian Ocean tsunami warning system in 2005, which became fully operational in 2011.
 
 **What the setting learned.** Warning systems save lives only if warnings reach people, and recovery depends on local knowledge as much as outside aid. Fishing communities, local officials and religious organisations led much of the immediate response.
 
