@@ -6,3 +6,12 @@ Federal Reserve History: https://www.federalreservehistory.org/essays/great-rece
 GAO: https://www.gao.gov/products/gao-05-737 and https://www.gao.gov/products/gao-08-572t — contracting expansion and oversight concerns documented; fictional additional dependence remains distinct.
 September 11 attribution unchanged; attempted memorial source access blocked, independent source verification pending. No fictional causation. Indirect 1991 disclosure removed from Core public prose; underlying GM history unchanged.
 Limitations: targeted GE03 review only; independent verification of remaining contextual claims (including warning-system history, displacement, cyber incidents and war chronology) and other eras not certified. No new fictional events approved. Final CI pending.
+
+Follow-up verification (2026-12-05):
+9/11 Memorial FAQ https://www.911memorial.org/911-faqs — date and al-Qaeda attribution confirmed.
+State Department https://history.state.gov/countries/afghanistan — October 7 2001 campaign start.
+US Army Central https://www.usarcent.army.mil/About/History/Timeline/oref/d_brief_nl/ — March 2003 Iraq campaign; month used to avoid differing day conventions.
+UNESCO https://www.unesco.org/en/articles/ten-years-after-2004-tsunami-indian-ocean-better-prepared-avert-disaster-0 — established 2005, fully operational 2011.
+CRS https://www.everycrsreport.com/reports/R43139.html — over 400000 displaced by Katrina; broad manuscript wording retained, estimates vary by definition and time.
+CISA https://www.cisa.gov/sites/default/files/documents/ICS-CERT%20Incident%20Response%20Summary%20Report%20%282009-2011%29_S508C.pdf — documented 2009–2010 infrastructure cyber threats.
+All five previously outstanding targeted checks resolved. This does not certify every historical assertion across all eras. No new fictional canon. CI pending.
