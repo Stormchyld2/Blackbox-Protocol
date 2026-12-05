@@ -12,7 +12,7 @@
 
 The world of *Blackbox Protocol* is Earth. Its continents, oceans, nations, languages, cultures, cities, and much of its recorded history are recognizable. London is London; Manila is Manila; Moscow is Moscow. The Cold War happened. The Soviet Union dissolved. The internet transformed commerce and communication. Ordinary people still work, study, fall in love, raise families, vote, travel, worship, create art, and disagree about politics.
 
-Yet the world of 2026 is not ours. Its most consequential divergence was the formal activation of a classified international continuity program in 1991, built on research begun decades earlier. The program accelerated a pattern of public-private dependence, transformed parts of the security and infrastructure industries, and left behind institutions whose influence extended far beyond their original mandate.
+Yet the world of 2026 differs through fictional corporations, public agreements and institutional controversies that developed alongside recognizable history.
 
 The resulting setting is neither a dystopia nor a utopia. Courts sometimes stop abuses. Investigators expose crimes. Corporations invent lifesaving technologies and sometimes conceal wrongdoing. Soldiers protect civilians and sometimes receive unlawful orders. Citizens organize, protest, build businesses, or retreat from politics altogether. No nation, corporation, profession, or community is uniformly virtuous or corrupt.
 
@@ -33,61 +33,19 @@ Dates below describe the setting's historical sequence. Fictional names are used
 
 ## 1962: The Crisis of Command
 
-The Cuban Missile Crisis exposes a vulnerability beyond the danger of nuclear exchange: governments can possess enormous destructive power yet lack reliable information about what other actors intend. Delays, misinterpretations, compromised communications, and fragmented chains of command can turn a manageable crisis into catastrophe.
+The Cuban Missile Crisis exposed the importance of reliable communication and responsible decision-making. Public emergency planning increasingly addressed the preservation of essential civilian services.
 
-In this alternate history, a small set of American and allied military planners, intelligence specialists, civil-defense officials, and civilian systems engineers begins a long-running study of **continuity under simultaneous institutional failure**. Their central question is practical: if conventional authorities become unable to communicate or coordinate, how can hospitals, food distribution, transportation, power systems, and essential records continue functioning?
+## 1963–1990: Research, infrastructure and public accountability
 
-The earliest work is not called Blackbox. Its classified research designation is **Project Looking Glass**. The name refers to an effort to see beyond the immediate crisis into the systems required for recovery.
+Civil-defense research, independent scientific institutions and technological development expanded the possibilities for emergency preparedness. Public debates concerned civilian oversight, continuity of essential services, energy security and the responsibilities of commercial suppliers. The Halden Institute, founded in 1960, participated in the broader scientific environment through its public research.
 
-## 1963–1969: Project Looking Glass
+Personal computing, satellite communications and global financial networks changed the practical requirements of coordination. The closing years of the Cold War brought uncertainty about supply routes, employment and institutional responsibilities.
 
-Looking Glass studies communication redundancy, emergency succession, secure record preservation, transportation priorities, and the relationship between government agencies and private operators of critical infrastructure. Much of its work resembles conventional civil-defense and continuity planning. Several recommendations are adopted through ordinary legal and administrative channels.
+# Part II — The Changing World, 1991–2000
 
-A more controversial line of research considers whether narrowly authorized emergency systems should continue operating when normal chains of command cannot be reached. Advocates argue that waiting for unavailable officials could cost lives. Critics warn that emergency exceptions could become permanent sources of unaccountable authority.
+## 1991: The Soviet dissolution
 
-This disagreement is foundational. **Blackbox's later history grows from a real tension between continuity and accountability**, not from a secret agreement to rule the world.
-
-## 1970–1974: Expansion and Resistance
-
-As global communications, energy markets, and multinational supply chains grow more interconnected, Looking Glass broadens its models. Its analysts consider cross-border disruptions, shipping interruptions, energy shortages, public-health emergencies, and large-scale displacement.
-
-Civilian legal advisers challenge several proposals that would allow contractors or interagency committees to act without clear public oversight. Some proposals are rejected. Others are rewritten with limited authorization requirements. A small number are retained as theoretical contingencies under unusually restrictive classification.
-
-The research community splits into two schools. The **custodial school** favors strict civilian control, documentation, and automatic expiration of emergency powers. The **continuity school** argues that some functions must survive even when legal and administrative institutions temporarily cannot.
-
-Neither school is wholly good or bad. Both contain serious professionals trying to solve difficult problems.
-
-## 1975–1983: The Dormant Architecture
-
-Budget pressures, changing strategic priorities, and political objections reduce the visible scope of Looking Glass. Its central research office closes, but selected studies continue in compartmentalized defense, infrastructure, and emergency-planning programs.
-
-By the late 1970s, a small circle of specialists has assembled a conceptual framework known informally as the **Blackbox Architecture**: a set of procedures for preserving critical information and coordinating emergency action across otherwise disconnected organizations. It is an architecture on paper, not a unified operational network.
-
-The framework's most controversial feature is a proposed last-resort continuity authority. Its authors argue that a system designed for institutional collapse cannot depend entirely on institutions remaining intact. Legal reviewers demand safeguards, but no universally accepted solution emerges.
-
-## 1984–1990: The Last Years of the Cold War
-
-Personal computing, digital networks, satellite communications, and increasingly global financial systems change the practical possibilities of emergency coordination. Looking Glass veterans revisit earlier assumptions: private telecommunications, data centers, logistics companies, medical suppliers, and banks may be as important to continuity as government offices.
-
-Meanwhile, reforms in the Soviet Union and changes across Eastern Europe make an abrupt geopolitical transition conceivable. Western officials worry about nuclear stewardship, displaced technical personnel, broken intelligence contacts, unstable supply routes, and administrative vacuums.
-
-A small planning group prepares a proposal to combine the dormant Blackbox Architecture with new international coordination mechanisms. It remains politically sensitive and largely inactive at the end of 1990.
-
-**Historical significance:** Before 1991, Blackbox is an idea, a set of studies, and a disputed emergency framework. It has not yet reshaped world history.
-
----
-
-# Part II — The Divergence, 1991–2000
-
-## 1991: The Blackbox Initiative Is Authorized
-
-The Soviet Union's dissolution proceeds along broadly recognizable lines. In the setting, however, concern about the speed and scale of institutional change prompts a small coalition of officials from the United States and several allied governments to authorize a classified continuity arrangement: the **Blackbox Initiative**.
-
-The Initiative's initial mandate is to help prevent cascading failures during severe geopolitical emergencies. Its authorized functions include emergency communications interoperability, preservation of essential records, logistics coordination, infrastructure continuity planning, and narrowly scoped intelligence exchange related to immediate systemic risks.
-
-The decisive divergence is not the existence of emergency planning. It is **the degree of cross-border, public-private operational integration** created under a single classified framework. Selected private organizations receive long-term responsibilities that would otherwise have remained fragmented among public agencies and conventional contractors.
-
-The program begins small. Most governments do not participate, and even participating states limit which agencies and systems may be involved. The Initiative has no lawful general authority over national governments, elections, or ordinary civilian life.
+The Soviet Union's dissolution reshaped international relations and public institutions. Governments and commercial specialists reconsidered emergency coordination, infrastructure and technical cooperation. National governments retained their own authority.
 
 ## 1992: The First Continuity Contracts
 
@@ -105,33 +63,24 @@ Vantrell Group's financing activities draw scrutiny from some regulators. Cindri
 
 ## 1995: The North Atlantic Relay Exercise
 
-A multinational emergency communications exercise demonstrates that several participating countries can restore limited essential connectivity after simulated failures. Its technical success generates support for expanding the Initiative.
-
-A confidential review also finds that emergency access credentials and contractor responsibilities are insufficiently standardized. The recommendation to centralize audit records is only partially implemented, sowing problems that will reappear decades later.
+A fictional multinational emergency communications exercise demonstrated the value of redundant connectivity. Published accounts also raised questions about maintenance records and contractor responsibilities.
 
 ## 1996–1997: The Civilian Boundary Debate
 
-Legislators, inspectors general, and civil-liberties advocates in several participating countries raise concerns about secret procurement and the transfer of public responsibilities to private entities. They do not know the full Blackbox structure, but they identify genuine issues in adjacent programs.
-
-Reformers secure stronger review requirements in some jurisdictions. Elsewhere, security officials argue that disclosure could expose vulnerable infrastructure. The resulting patchwork of oversight rules becomes a defining characteristic of the Initiative.
+Legislators, inspectors and civil-liberties advocates questioned procurement secrecy and the transfer of public responsibilities to private entities. Some jurisdictions strengthened review requirements; others adopted narrower reforms.
 
 ## 1998: The Port Meridian Contract Dispute
 
-A fictional international port modernization project becomes the first known major misuse of Blackbox-linked resources. A senior official improperly directs restricted analytical support toward a favored infrastructure consortium, giving it an advantage in a commercial bid. The official frames the decision as necessary to protect a strategic shipping route.
+The fictional port modernization project produced useful infrastructure but attracted procurement challenges from rival bidders, workers and journalists. Administrative investigations identified irregularities and several officials were removed. Public reporting established that a junior analyst raised concerns and encountered institutional resistance; the analyst's identity and specific internal findings were not publicly established.
 
-The port project itself is legitimate; the improper diversion of resources is not. Internal reviewers identify irregularities. A junior analyst attempts to escalate the findings, but senior administrators restrict the investigation to avoid revealing classified program details.
-
-Several participants are removed from their positions. The matter is not fully disclosed to the public, and the financial beneficiaries are not all held accountable.
-
-**This is the first decisive ethical failure in the established Blackbox history:** officials prioritize protecting the program's secrecy over complete accountability for wrongdoing.
+The Meridian Records Petition of 2001–2003 secured limited releases through records-access litigation. The dispute illustrates why useful infrastructure does not excuse improper procurement.
 
 ## 1999–2000: The Millennium Transition
 
-The global Y2K effort creates extensive cooperation among governments, utilities, banks, telecommunications providers, and technology firms. In this setting, Blackbox-linked continuity planners participate in some of that work, often through conventional contracts that do not reveal the Initiative's existence.
+The global Y2K effort creates extensive cooperation among governments, utilities, banks, telecommunications providers, and technology firms. In this setting, commercial continuity planners participate in some of that work, often through conventional contracts that do not reveal the Initiative's existence.
 
 The transition is largely successful. Supporters see evidence that coordinated resilience planning works. Critics argue that the same success has entrenched private operators within functions that require stronger democratic oversight.
 
-By the end of 2000, the Blackbox Initiative remains obscure even within participating governments. Its infrastructure is useful, its governance inconsistent, and its original limits increasingly difficult to define.
 
 ---
 
@@ -139,9 +88,10 @@ By the end of 2000, the Blackbox Initiative remains obscure even within particip
 
 ## 2001: A World Reorients
 
-The terrorist attacks of September 11 occur in broadly recognizable form and profoundly reshape international security priorities. The Blackbox Initiative is not responsible for the attacks, and this history does not recast them as a staged event.
+The September 11 attacks retain their real historical causes and consequences.
 
-In the aftermath, demand rises for intelligence interoperability, emergency response, secure communications, and rapid cross-agency coordination. Some Blackbox-derived systems prove useful. Participating officials seek to extend them beyond the narrow continuity purposes envisioned in 1991.
+
+In the aftermath, demand rises for intelligence interoperability, emergency response, secure communications, and rapid cross-agency coordination. Some public and commercial systems prove useful. Participating officials seek to extend them beyond the narrow continuity purposes envisioned in 1991.
 
 Legal objections intensify: capabilities appropriate for a catastrophic emergency may not be appropriate for routine investigations or broad population monitoring.
 
@@ -155,21 +105,16 @@ In the Middle East, regional governments respond differently to the expansion of
 
 ## 2004: The Meridian Accords
 
+The published agreement is limited in scope, does not supersede national law, and has publicly acknowledged restricted annexes whose contents are not public.
+
 A limited group of governments signs the fictional **Meridian Accords**, establishing standards for emergency information sharing and contractor-supported continuity coordination. The public description emphasizes disaster resilience, infrastructure protection, and transnational security threats.
 
-Classified annexes govern access to certain systems inherited from the Blackbox Initiative. The Accords are not a world treaty and do not supersede national law. Their practical effect, however, is to deepen dependence among participating agencies and approved contractors.
 
 Opposition is substantial. Several democratic governments decline participation or insist on parliamentary review. Some participating countries impose stronger restrictions than others. Regional powers outside the framework develop competing standards.
 
-## 2005–2006: From Initiative to Protocol
+## 2005–2006: Emergency management and accountability
 
-As programs multiply, administrators create a common set of high-security procedures for access, emergency authority, record preservation, and cross-system coordination. These procedures acquire the formal designation **Blackbox Protocol**.
-
-Initially, the term refers to the rules governing the most sensitive systems, not the entire historical enterprise. Over time, officials and contractors use *Blackbox Protocol* as shorthand for the broader network of successor programs.
-
-Older participants continue to say *the Initiative*. Technical personnel refer to *the Protocol*. Public documents usually use neither term.
-
-An internal review revisits the Port Meridian dispute and concludes that the secrecy-first response in 1998 was improper. Its recommendations improve documentation in some programs but fail to resolve jurisdictional conflicts across the network.
+Hurricane Katrina in 2005 prompted public debate about evacuation, infrastructure, logistics and local authority. Professional discussions emphasized independently retained records and auditable supply arrangements. The fictional Pacific Service Compatibility Declaration of 2006–2007 developed independently among selected Japanese and Philippine service organizations.
 
 ## 2007–2008: Financial Shock
 
@@ -180,6 +125,8 @@ Vantrell Group's investment network expands significantly through acquisitions a
 Economic anger and distrust grow. Citizens increasingly question why certain infrastructure and security contractors remain insulated from risks faced by ordinary households.
 
 ## 2009–2010: The Accountability Wave
+
+The fictional Service Independence Inquiry compares separate British and Canadian public reviews of service continuity when commercial providers change.
 
 Legislative committees in multiple countries review contracting practices, data retention, and emergency powers. Inspectors general uncover genuine waste and conflicts of interest. Several reforms improve procurement transparency and civilian review.
 
@@ -195,7 +142,7 @@ The world enters the next decade with a contradiction: **the systems people dist
 
 Smartphones, social media, cloud services, and digital payment systems become central to everyday life. The effects are uneven: urban centers may gain sophisticated services while rural and lower-income communities face connectivity and infrastructure gaps.
 
-Blackbox-related contractors contribute to some public-facing technologies, but the program is not the secret origin of the internet, smartphones, or modern digital culture. Its influence lies in selected continuity standards, contracts, and institutional relationships.
+specialist contractors contribute to some public-facing technologies, but the program is not the secret origin of the internet, smartphones, or modern digital culture. Its influence lies in selected continuity standards, contracts, and institutional relationships.
 
 ## 2012: The Cascadia Continuity Review
 
@@ -219,7 +166,7 @@ The same company may be regarded as a reliable employer in one country and a tro
 
 ## 2016: The Harrowgate Affair
 
-A whistleblower provides journalists and investigators with evidence that a contractor operating a Blackbox-related system improperly monitored civilians beyond its lawful authorization. The fictional scandal becomes known as the **Harrowgate Affair**.
+A whistleblower provides journalists and investigators with evidence that a contractor operating a specialist system improperly monitored civilians beyond its lawful authorization. The fictional scandal becomes known as the **Harrowgate Affair**.
 
 Public hearings, court proceedings, independent reporting, and official investigations follow. Some officials resign. Several people face criminal prosecution. Some accusations are dismissed after review; others are substantiated. Reforms restrict access, require better audit trails, and establish new independent reporting obligations.
 
@@ -227,11 +174,9 @@ The public learns of the contractor's misconduct and the existence of several cl
 
 The Affair also deepens divisions among personnel connected to Blackbox. Reformers demand stronger oversight; security advocates warn against dismantling essential capabilities; opportunists attempt to shift blame and consolidate control.
 
-## 2017: The Fragmentation Audit
+## 2017: Public oversight debates
 
-A classified multiagency audit finds that no single authority can produce a complete inventory of all systems descended from the original Initiative. Some have been retired, some merged into conventional agencies, and some transferred through corporate acquisitions. Legal jurisdictions and classification rules prevent a unified view.
-
-The audit rejects the claim that one hidden organization commands the entire network. Its more troubling conclusion is bureaucratic: **no one possesses a complete, current picture of what the network has become**.
+Following Harrowgate, public discussion continued over accountability and the preservation of essential services.
 
 ## 2018–2019: The Legitimacy Debate
 
@@ -245,7 +190,7 @@ Reform movements win real victories, including contract cancellations and improv
 
 ## 2020: A Global Emergency
 
-A global public-health crisis unfolds in broadly recognizable form. In this setting, Blackbox-derived continuity systems help coordinate some medical supplies, emergency communications, and transportation arrangements. Other systems prove inflexible or poorly suited to local conditions.
+A global public-health crisis unfolds in broadly recognizable form. In this setting, public and commercial continuity systems help coordinate some medical supplies, emergency communications, and transportation arrangements. Other systems prove inflexible or poorly suited to local conditions.
 
 Veydran and competing research organizations contribute to medical innovation, while individual contracts and procurement decisions face scrutiny. There is no canonical claim that Blackbox engineered the disease or caused the pandemic.
 
@@ -289,7 +234,6 @@ The fictional **Orion Data Dispute** begins when records from a defunct technolo
 
 Independent journalists, government investigators, corporate compliance teams, and criminal brokers all attempt to determine what is real. No single faction possesses the full archive.
 
-By year's end, the Blackbox legacy is no longer confined to its original custodians, but its meaning remains obscure to the wider public.
 
 ---
 
@@ -317,11 +261,11 @@ Federal agencies and military organizations are not treated as monoliths. Differ
 
 European states balance security alliances, trade, energy policy, privacy, industrial competitiveness, and the sovereignty of their institutions. London, Brussels, Berlin, Paris, Warsaw, and smaller communities offer different perspectives on the same international pressures.
 
-Blackbox-derived standards appear unevenly through older procurement arrangements. Some governments have reformed or replaced them. Others are still auditing legacy contracts. Cross-border investigations and corporate disputes create opportunities for international campaigns.
+public and commercial standards appear unevenly through older procurement arrangements. Some governments have reformed or replaced them. Others are still auditing legacy contracts. Cross-border investigations and corporate disputes create opportunities for international campaigns.
 
 ## Russia, Eastern Europe, and Central Asia
 
-The Soviet collapse remains a defining historical event, but its consequences differ at the margins because Blackbox-era contracting, intelligence exchanges, and infrastructure decisions altered some relationships after 1991.
+The Soviet collapse remains a defining historical event, but its consequences differ at the margins because modern contracting, intelligence exchanges, and infrastructure decisions altered some relationships after 1991.
 
 Russian institutions, regional governments, private enterprises, opposition movements, and ordinary citizens have distinct interests. Neither Russia nor any neighboring country is assigned a single moral alignment. Campaigns may involve diplomacy, energy networks, security disputes, historical archives, or the aftermath of earlier political decisions.
 
@@ -335,7 +279,6 @@ Regional campaigns can focus on disaster response, investigative journalism, coa
 
 South Asia contains major technology, manufacturing, agricultural, financial, and security centers. Its countries have different political systems, historical relationships, and regional priorities. Infrastructure resilience, water management, urban growth, disaster preparedness, and cross-border commerce provide campaign material beyond military conflict.
 
-Blackbox-era projects in the region are limited and contested rather than omnipresent. Some countries adopt related technical standards without participating in the original classified network.
 
 ## The Middle East and North Africa
 
@@ -353,7 +296,6 @@ International investment can bring valuable capacity and create genuine disputes
 
 Across the Americas, campaigns may involve trade corridors, coastal resilience, cultural heritage, organized crime investigations, energy transitions, political reform, and infrastructure ownership. Local histories and institutions differ substantially from country to country.
 
-The Blackbox legacy reaches the region through selected contracts, financial transactions, and technical partnerships. Its presence is not universal, and its consequences are not always harmful.
 
 ## Oceania and the Pacific
 
@@ -365,7 +307,6 @@ Australia, New Zealand, and Pacific island nations face distinct questions about
 
 ## Governments
 
-Governments retain legitimate authority under their own legal systems. The Blackbox legacy has not replaced them. Ministries, agencies, legislatures, courts, military commands, local administrations, and independent oversight bodies often disagree. Some expose abuses. Others conceal mistakes. A few officials deliberately commit crimes.
 
 A false-flag operation, unlawful surveillance campaign, or politically motivated crackdown may exist in a particular fictional storyline, but such actions must be attributed to specific actors and evidence—not presumed to be the normal behavior of an entire government.
 
@@ -385,17 +326,12 @@ Journalists, unions, universities, nonprofit organizations, neighborhood associa
 
 Criminal networks exploit the same global systems used by legitimate actors. Their activities range from local fraud and smuggling to sophisticated financial crime. They are not assumed to be extensions of Blackbox.
 
-## The Blackbox Legacy
+## Institutional dependence
 
-By 2026, *Blackbox Protocol* describes a historical chain of procedures, contracts, systems, and institutions rather than a single organization with a single headquarters. Some components have been retired; others are ordinary government programs; some remain classified; some have passed through corporate ownership changes.
-
-A classified 2017 audit concluded that no one could reliably inventory the entire legacy. This finding is part of established setting history. It does **not** mean an unseen mastermind secretly controls all participants.
-
----
+Public records describe a diverse landscape of contracts, technical standards, public institutions and commercial providers. No single institution governs this landscape.
 
 # Part VIII — The Public Historical Record and Its Limits
 
-A typical educated resident in 2026 knows the Cold War ended, the world became more digitally interconnected, major security crises reshaped policy, and governments increasingly rely on private contractors for specialized services. They may know about the Harrowgate Affair and the Greybridge Hearings. They are unlikely to know that the Blackbox Initiative was formally authorized in 1991.
 
 Researchers can find disconnected clues: unusual procurement histories, obsolete communications standards, overlapping corporate boards, archival gaps, conflicting testimony, and references to the Meridian Accords. Many clues have mundane explanations. Others point toward genuine misconduct or classified continuity arrangements.
 
@@ -405,53 +341,35 @@ Historical sources may disagree for legitimate reasons. An official report can b
 
 ---
 
-# Part IX — Historical Threads for the Three Eras
+# Part IX — Core historical threads
 
-## Core: The World of Hidden Consequences
-
-The Core era begins in a functioning, recognizable world shaped by decades of public-private cooperation, institutional conflict, and unresolved historical questions. Its identity is **agency within a complex world**. Characters can pursue careers, build organizations, investigate crimes, serve in legitimate military or public roles, operate businesses, explore places, or become involved in major geopolitical events.
-
-The historical setting supplies pressure and opportunity; it does not force a single genre or campaign plot.
-
-## Signal Lost: The World Under Strain
-
-Signal Lost explores severe disruption and the breakdown of systems that people rely on. The Blackbox legacy matters because some infrastructure was designed for continuity while other systems became dependent on concentrated providers, restricted procedures, or fragile interoperability.
-
-Blackbox is not automatically the cause of Signal Lost. Depending on established era canon and campaign circumstances, its remnants may help avert disaster, mitigate damage, worsen a particular failure, or become irrelevant.
-
-## Dead Zone: The World After Systems Fail
-
-In Dead Zone, surviving records, abandoned facilities, obsolete equipment, and institutional memories may preserve fragments of the Blackbox era. A former continuity depot could become a community resource. A forgotten archive could settle a territorial dispute. An old emergency plan could save lives or prove dangerously outdated.
-
-The post-collapse world must still stand on its own: communities, survival, rebuilding, trade, conflict, and cooperation are not subordinate to a single hidden conspiracy.
-
----
+Characters can investigate public records, interview witnesses and examine competing accounts of institutional decisions. Evidence, rather than assumptions, determines what they discover.
 
 # Part X — Chronology at a Glance
 
 | Year or period | Event | Historical consequence |
 |---|---|---|
-| 1962 | Cuban Missile Crisis; Project Looking Glass conceived | Continuity planning expands beyond conventional command structures |
+
 | 1963–1969 | Looking Glass research | Emergency coordination and accountability debates begin |
 | 1970–1974 | Civilian oversight challenges | Several emergency-authority proposals are rejected or restricted |
-| 1975–1983 | Blackbox Architecture assembled | Dormant framework survives in compartmentalized research |
+
 | 1984–1990 | Cold War transition planning | Cross-border public-private continuity proposal prepared |
-| **1991** | **Blackbox Initiative authorized** | **Formal divergence from real-world history** |
+
 | 1992 | First continuity contracts | Shared technical standards and contractor dependencies begin |
 | 1993–1994 | Contractor economy expands | Cindrix, Veydran, and Vantrell Group begin their divergent rise |
 | 1995 | North Atlantic Relay Exercise | Expansion gains support; audit weaknesses identified |
 | 1996–1997 | Civilian boundary debate | Uneven national oversight frameworks emerge |
 | 1998 | Port Meridian Contract Dispute | First major established abuse and secrecy-first cover-up |
 | 1999–2000 | Millennium transition | Continuity partnerships demonstrate value |
-| 2001 | September 11 attacks | Security priorities change; Blackbox-derived capabilities expand |
+| 2001 | September 11 attacks | Security priorities change; public and commercial capabilities expand |
 | 2004 | Meridian Accords | Formalized international coordination standards |
-| 2005–2006 | **Blackbox Protocol** designation adopted | Initiative evolves into a network of successor procedures |
+
 | 2007–2008 | Global financial crisis | Contractor consolidation and financial influence accelerate |
 | 2009–2010 | Accountability wave | Procurement and oversight reforms gain ground |
 | 2012 | Cascadia Continuity Review | Local resilience and interoperability shortcomings exposed |
 | 2013 | Surveillance debates | Public concern about contractor access increases |
 | 2016 | Harrowgate Affair | Illegal surveillance exposed; prosecutions and reforms follow |
-| 2017 | Fragmentation Audit | No complete inventory of Blackbox descendants exists |
+
 | 2018–2019 | Legitimacy debate | Civic reform and institutional distrust develop together |
 | 2020 | Global public-health emergency | Continuity systems show strengths and limitations |
 | 2022 | Strait Lantern Disruption | Maritime communications security becomes regional priority |
@@ -473,17 +391,14 @@ The post-collapse world must still stand on its own: communities, survival, rebu
 7. **Respect regional specificity.** Global play requires authentic local perspectives, not generic geopolitical stereotypes. Future regional guides should be researched and, where possible, reviewed by people familiar with the cultures depicted.
 8. **Preserve era independence.** Core, Signal Lost, and Dead Zone share a historical foundation but must each support complete campaigns without requiring the others.
 9. **Avoid unapproved mechanics.** This document establishes setting history only; it does not alter skills, combat, economics, equipment, or other rules systems.
-10. **Keep classified truth separate from public presentation.** This history provides the master chronology. Detailed secret records, named conspirators, Continuity Zero's status, and adventure-specific revelations belong in the later GM Handbook.
 
-## Items reserved for the GM Handbook
 
-The GM Handbook should later address: the original Looking Glass architects and their disagreements; the precise legal basis of the 1991 authorization; the Port Meridian decision chain; the internal custodial and continuity factions; the records preserved after the Harrowgate Affair; what is known about **Continuity Zero**; which surviving Blackbox systems remain operational in 2026; and region-specific campaign entry points. Those details should be written as explicit GM-facing canon, optional mysteries, or scenario variants rather than silently implied in the player-facing history.
+## Publication boundary
 
----
+This account is limited to public historical knowledge as of January 2026.
 
 ## Closing: The Uncertain Peace
 
-By 2026, thirty-five years have passed since the Blackbox Initiative began. It has saved lives, helped maintain essential services, enabled scientific and technical progress, and contributed to institutions that many people depend on. It has also created opportunities for misconduct, concentrated influence, and made accountability more difficult in some areas.
 
 No single organization owns its legacy. No single explanation accounts for every crisis. The world's future is not written.
 
@@ -498,23 +413,21 @@ For most people, history is something they learn in school or hear about in the 
 
 ## A. The wider world: historical events that still matter
 
-The Blackbox Initiative did not replace ordinary history. Its development took place alongside familiar geopolitical events, public debates, technological revolutions, humanitarian disasters, and cultural changes. The following events form a usable historical framework for characters whose lives and families extend across generations.
 
 ### 1962–1989: crises, institutions, and the late Cold War
 
-- **1962 — Cuban Missile Crisis (real).** John F. Kennedy, Nikita Khrushchev, and their advisers confronted the risk of nuclear war. The event becomes a reference point for fictional continuity planners; no real participant is asserted to have belonged to Project Looking Glass.
+
 - **1963 — Kennedy assassination (real).** The assassination and its aftermath reshaped American political life. In-world historians subsequently debate whether the continuity-planning culture that followed the missile crisis gained momentum from a wider atmosphere of institutional insecurity; this is an interpretation, not evidence of a hidden connection.
 - **1968–1975 — Vietnam War's final years and aftermath (real).** War, protest, displacement, veterans' reintegration, and public distrust of official narratives influence the generation of fictional engineers, officers, and civil servants who later enter continuity work.
 - **1969 — Apollo 11 (real).** The Moon landing demonstrates the scale of coordinated engineering and logistics; later fictional planners cite its lessons in redundancy, communications, and contingency procedures.
 - **1973–1974 — Oil crisis and Watergate (real).** Energy insecurity and presidential accountability become enduring reference points in public arguments about emergency powers and secrecy.
 - **1979 — Iranian Revolution and Soviet invasion of Afghanistan (real).** These events shape energy security, regional conflict, refugee movements, and Cold War calculations. No fictional Blackbox organization is credited with causing either.
-- **1986 — Chernobyl disaster (real).** The disaster highlights the cross-border consequences of delayed disclosure and institutional failure. Fictional Blackbox Architecture advocates use it in arguments for better emergency information-sharing; critics question who would supervise those channels.
+
 - **1989 — Fall of the Berlin Wall (real).** The end of the divided-city order raises new questions about the future of alliance infrastructure, records, and security contracts.
 
 ### 1990–2000: a new world order and a new continuity economy
 
-- **1990–1991 — Gulf War (real).** The conflict demonstrates modern coalition logistics and information systems; its public record remains distinct from the fictional 1991 Blackbox Initiative activation.
-- **1991 — Dissolution of the Soviet Union (real); activation of the Blackbox Initiative (fictional divergence).** In the setting, these events occur in the same historical year but should not be mistaken for a single coordinated operation. Former Soviet states, independent governments, and international organizations remain autonomous actors.
+
 - **1992–1995 — Yugoslav wars and Bosnian War (real).** Siege warfare, displacement, international diplomacy, and humanitarian response provide important background to fictional continuity debates about protecting civilians without erasing sovereignty.
 - **1994 — Rwandan genocide (real).** A historical catastrophe that must be treated with gravity, not as an invented Blackbox plot. It becomes one of many real examples discussed by public-policy scholars considering the limits of international intervention.
 - **1995 — North Atlantic Relay Exercise (fictional).** A multinational communications-continuity exercise becomes a professional touchstone for a generation of engineers and officials. Its publicly described purpose is emergency interoperability; disagreement about cost and jurisdiction follows.
@@ -524,11 +437,11 @@ The Blackbox Initiative did not replace ordinary history. Its development took p
 
 ### 2001–2010: security, disaster, and accountability
 
-- **2001 — September 11 attacks (real).** The attacks and their consequences transform security policy and public life. Blackbox's fictional contracting expansion occurs in this environment; the attacks are not attributed to the initiative.
+
 - **2001 onward — Afghanistan war (real); 2003 — Iraq invasion (real).** Deployment, humanitarian costs, veterans, military contracting, and public controversy affect families and institutions across the setting. Fictional contractors can operate in this environment without rewriting the causes or responsibility for real wars.
 - **2004 — Indian Ocean earthquake and tsunami (real).** The catastrophe tests international disaster response. **Meridian Accords (fictional, 2004)** are a separate institutional milestone, not a claim that real disaster victims or governments were subjects of an invented covert operation.
 - **2005 — Hurricane Katrina (real).** Failures and successes in emergency response become prominent subjects of public argument about infrastructure resilience, evacuation, and local authority.
-- **2005–2006 — Emergence of the term Blackbox Protocol (fictional).** The designation increasingly describes particular procedures and agreements; it does not retroactively replace the original initiative's name.
+
 - **2007–2009 — Global financial crisis (real).** Household hardship, unemployment, foreclosures, and fiscal strain make private infrastructure contracts both attractive and controversial.
 - **2009–2010 — Accountability wave (fictional).** Legislative staff, public-interest lawyers, journalists, and professional associations demand clearer emergency-contract auditing and limits on private access to sensitive records.
 
@@ -541,7 +454,7 @@ The Blackbox Initiative did not replace ordinary history. Its development took p
 - **2014 — Russia's annexation of Crimea (real); 2022 — Russia's full-scale invasion of Ukraine (real).** The events affect international security, energy, trade, displacement, and military policy. Their causes and human costs are not reduced to Blackbox operations.
 - **2015 — Paris climate agreement (real).** Climate adaptation and infrastructure resilience increasingly overlap in public planning.
 - **2016 — Harrowgate Affair (fictional).** An unlawful-surveillance scandal leads to reporting, litigation, oversight, and criminal proceedings. The public understands it as a serious abuse involving identifiable actors, not proof that every continuity system or contractor is criminal.
-- **2017 — Fragmentation Audit (fictional).** Investigators find inconsistent record custody and incompatible obligations across a network of historical continuity agreements. Reform advocates and continuity professionals disagree about what should be centralized, disclosed, or retired.
+
 - **2018–2019 — Wildfire, storm, and public-health preparedness debates (historical context).** Communities weigh mutual aid, insurance, land use, public warning systems, and emergency powers. The fictional Heritage Ranch becomes more visible in regional preparedness circles during this period.
 - **2020 — COVID-19 pandemic (real).** Illness, loss, public-health measures, supply shortages, and unequal economic consequences reshape everyday life. In-world continuity contractors sometimes assist and sometimes fail; no fictional group is responsible for the pandemic.
 - **2021 — Recovery and supply-chain pressures (real-world context).** Small businesses, ports, hospitals, and local governments debate the cost of resilience and the dangers of overdependence.
@@ -582,7 +495,7 @@ The following fictional people are **proposed additions to the public setting**,
 
 ## C. Places of historical and campaign importance
 
-**Washington, D.C. (real):** Congressional oversight, national archives, federal contracting, litigation, and competing public interpretations of Blackbox-era policy. A campaign may focus on hearings or records without depicting a single all-powerful agency.
+**Washington, D.C. (real):** Congressional oversight, national archives, federal contracting, litigation, and competing public interpretations of modern policy. A campaign may focus on hearings or records without depicting a single all-powerful agency.
 
 **Brussels and Geneva (real):** Plausible venues for alliance policy, international humanitarian discussions, professional conferences, and jurisdictional disputes. Invented meetings should be identified as such.
 
