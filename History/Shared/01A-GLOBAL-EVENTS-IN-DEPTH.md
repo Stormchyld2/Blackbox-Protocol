@@ -16,7 +16,7 @@
 The Core world is Earth with an altered past. Almost everything that happened in the real world still happened. This document follows both strands at once:
 
 - **Real events** are the great shocks of the last six decades: crises, wars, disasters, revolutions, crashes and pandemics. They happened. They were caused by the people and forces that caused them in our world. In the setting, they matter because of what they taught people and how institutions responded.
-- **Fictional events** are the divergence: the research programs, contracts, exercises, accords, scandals, audits and hearings that make up the Blackbox legacy and the institutions around it. They sit alongside real history, usually as a *response* to it, never as its hidden cause.
+
 
 The rule that ties them together is simple: **a real disaster is never merely a clue planted by a fictional villain.**
 
@@ -38,17 +38,15 @@ For thirteen days in October 1962, the United States and the Soviet Union stood 
 
 The lesson most widely drawn, in our world and the setting's, was about communication. Leaders with the power to destroy cities could not reliably tell what the other side intended, and messages took hours to cross. The direct hotline between Washington and Moscow followed in 1963.
 
-**The divergence begins here.** In the setting, a small group of American and allied military planners, intelligence analysts, civil-defence officials and civilian systems engineers draws a second lesson. If governments can lose contact with one another in a crisis, they can lose contact with their own hospitals, power stations, railways and food distributors too. Their classified study of **continuity under simultaneous institutional failure** is designated **Project Looking Glass (fictional)**. President Kennedy and Premier Khrushchev remain exactly what history records: the leaders who brought the world back from the edge. Neither has any role in Looking Glass.
+Public emergency planners increasingly study continuity of civilian services.
 
 **Public consequences in the setting.** Civil-defence planning gains legitimacy across the Western alliance. School drills, fallout-shelter signage, emergency broadcast systems and government continuity plans spread, as they did in our world. So does distrust: secret planning invites suspicion, and the suspicion never entirely fades.
 
 **Research threads.** Declassified planning papers from the 1960s, a retired civil-defence officer's memoir, and an old shelter inventory found in a county courthouse basement can all give characters a sense of how long the continuity argument has been running.
 
-### 1963–1974 — Looking Glass and its critics (fictional, partly public)
+### 1963–1974 — Public emergency planning
 
-Most of Looking Glass's work looks like ordinary emergency planning: redundant communications, government succession, secure records, transport priorities and relations with private infrastructure operators. Several recommendations pass quietly into normal law and administration.
-
-What later becomes public is the existence of an argument inside the program. One faction, later called the **custodial school**, insists on strict civilian control, documented authority and automatic expiry of emergency powers. The other, the **continuity school**, argues that some essential functions must keep operating even when no lawful authority can be reached. Scholars of the period treat this split as the intellectual origin of everything that follows. Neither school is presented by serious historians as villainous.
+Public debates concern redundant communications, civilian oversight, emergency succession and the responsibilities of infrastructure providers.
 
 ### 1973 — The oil shock (real)
 
@@ -58,9 +56,9 @@ In October 1973, Arab oil-producing states imposed an embargo on several countri
 
 **Ordinary life.** Older characters in 2026 may remember the queues, or remember their parents talking about them. The memory surfaces whenever fuel prices spike.
 
-### 1975–1983 — The dormant architecture (fictional)
+### 1975–1983 — Infrastructure resilience
 
-Budgets shrink and priorities shift. Looking Glass's central office closes. Some studies continue in compartmentalised defence, infrastructure and emergency-planning programs, and by the late 1970s a small circle of specialists has assembled a set of procedures known informally as the **Blackbox Architecture**: a paper framework for preserving critical information and coordinating emergency action across disconnected organisations. It is not a network. It has no operational existence. Public knowledge of it in 2026 comes from fragmentary later disclosures, and its most controversial idea, a last-resort continuity authority that could act when institutions had collapsed, is known only as a phrase in court filings.
+Public research continues into reliable communications, record preservation and coordination of essential services.
 
 ### 1979 — The Iranian Revolution and the Soviet intervention in Afghanistan (real)
 
@@ -78,7 +76,6 @@ In April 1986, a reactor at the Chernobyl nuclear power plant in Soviet Ukraine 
 
 On 9 November 1989, East German authorities opened the border crossings in Berlin after weeks of mass protest. Within a year Germany was reunified, and across Central and Eastern Europe communist governments fell, mostly peacefully, to civic movements. Leaders such as Mikhail Gorbachev and Václav Havel are remembered for their real roles in that transformation.
 
-**What the setting learned.** The pace of change astonished everyone. Western planners worried about nuclear stewardship, unemployed weapons scientists, broken supply chains and administrative vacuums. In the setting, a small planning group drafts a proposal to combine the dormant Blackbox Architecture with new international coordination mechanisms. At the end of 1990, it remains a proposal.
 
 ---
 
@@ -130,7 +127,6 @@ A multinational communications exercise shows that civilian and government teams
 
 ### 1996–1997 — The civilian boundary debate (fictional)
 
-Legislators, inspectors general and civil-liberties groups in several countries raise concerns about secret procurement and the transfer of public responsibilities to private firms. They do not know about the Initiative, but they correctly identify real problems in programs adjacent to it. Some countries tighten review; others accept security arguments against disclosure. The resulting patchwork, strict oversight here and almost none there, becomes one of the defining features of the whole legacy.
 
 ### 1997 — The Asian financial crisis (real)
 
@@ -148,7 +144,7 @@ A modernisation project at **Port Meridian (fictional)**, an international port,
 
 The worldwide effort to fix the "Y2K" date problem in computer systems involved governments, utilities, banks, airlines and technology firms in years of remediation and testing. When the date turned, very little went wrong, a success that some later dismissed as proof the problem had been exaggerated.
 
-**In the setting**, Blackbox-linked planners took part in some of this work through ordinary contracts that never mentioned the Initiative. Supporters of coordinated resilience planning point to Y2K as proof it works. Critics answer that the same success entrenched private operators in functions that needed stronger democratic oversight. Both arguments are still made in 2026.
+Commercial specialists participate through ordinary contracts. Supporters cite Y2K as evidence of effective preparation; critics emphasize oversight.
 
 ---
 
@@ -160,7 +156,11 @@ On 11 September 2001, al-Qaeda terrorists hijacked four airliners, crashing two 
 
 **In the setting** the attacks happened exactly as history records, and they were carried out by those who carried them out. **No fictional institution caused, permitted or staged them**, and this history does not entertain claims that it did. Such claims exist in the setting, as conspiracy theories exist in ours, and they are false.
 
-**What changed in the setting.** Demand surges for intelligence interoperability, emergency response and cross-agency coordination. Some Blackbox-derived systems prove useful, and officials seek to extend them well beyond the narrow continuity purposes of 1991. The legal objection, that tools appropriate to a catastrophe may not be appropriate to routine investigation or broad monitoring, becomes the central question of the next fifteen years.
+Demand surges for intelligence interoperability, emergency response and cross-agency coordination, prompting public debate over legal limits.
+
+### 2001–2003 — Meridian Records Petition (fictional)
+
+Records-access litigation concerning Port Meridian produces limited releases. Public reporting establishes that a junior analyst raised concerns and encountered institutional resistance, without establishing the analyst's identity or specific internal findings.
 
 ### 2002–2003 — The security-contracting boom (real pattern, fictional detail)
 
@@ -182,9 +182,9 @@ In August 2005, Hurricane Katrina struck the US Gulf Coast. Levee failures flood
 
 **What the setting learned.** Evacuation plans that assume everyone has a car fail the people without one. Accountability matters as much as capability. In the setting, fictional professional associations of emergency managers and logisticians call for **auditable logistics chains**, so that anyone could later reconstruct who sent what, where and when. The demand becomes a recurring reform theme.
 
-### 2005–2006 — From Initiative to Protocol (fictional)
+### 2006–2007 — Pacific Service Compatibility Declaration (fictional)
 
-As programs multiply, administrators adopt a common set of high-security procedures for access, emergency authority, record preservation and cross-system coordination. These procedures are formally designated **Blackbox Protocol**. At first the name applies only to those rules; over time insiders use it for the whole network of successor programs. Old hands still say *the Initiative*; technical staff say *the Protocol*; public documents usually say neither. Players who encounter the term in 2026 should know that its meaning depends on who is using it.
+Selected Japanese and Philippine service organizations develop compatibility practices independently of national policy.
 
 ### 2007–2009 — The global financial crisis (real)
 
@@ -198,6 +198,10 @@ Legislative committees in several countries review contracting, data retention a
 
 ---
 
+### 2009–2010 — Service Independence Inquiry (fictional)
+
+Separate British and Canadian public reviews examine continuity of essential services when commercial providers change. Some authorities revise procurement practices; others face costs of independent technical capacity.
+
 ## Part IV — The Age of Influence, 2011–2019
 
 ### 2011 — The Arab Spring and Fukushima (real)
@@ -208,7 +212,7 @@ From December 2010, mass protests spread across Tunisia, Egypt, Libya, Syria, Ye
 
 ### 2011 onward — Networked public life (real, with fictional contribution)
 
-Smartphones, social media, cloud services and digital payments become central to daily life. The benefits are uneven between cities and rural areas, rich and poor. Blackbox-related contractors contribute to some public-facing technologies, but **the program is not the secret origin of the internet, smartphones or modern digital culture**. Its influence lies in particular continuity standards, contracts and institutional relationships.
+Smartphones, social media, cloud services and digital payments become central to daily life, with uneven access.
 
 ### 2012 — The Cascadia Continuity Review (fictional)
 
@@ -224,7 +228,7 @@ Cindrix expands into infrastructure and communications management. Veydran stren
 
 ### 2016 — The Harrowgate Affair (fictional)
 
-A whistleblower gives journalists evidence that a contractor operating a Blackbox-related system monitored civilians beyond its lawful authority. Public hearings, court cases, independent reporting and official investigations follow. Some officials resign; several people are prosecuted; some accusations are dismissed and others substantiated. Reforms restrict access, require audit trails and create new independent reporting duties.
+A whistleblower provides evidence of unlawful civilian monitoring by a contractor. Hearings, prosecutions and oversight reforms follow.
 
 **What the public learned.** The contractor's misconduct, and the existence of several classified continuity arrangements. **What it did not learn** is the undisclosed origins and full structure of those arrangements. Harrowgate is the most famous fictional scandal of the Core era. Nearly every adult in 2026 has an opinion on it, and the whistleblower remains a hero to some and a traitor to others.
 
@@ -244,7 +248,7 @@ Protests, elections, investigations, labour disputes and campaigns put instituti
 
 The COVID-19 pandemic killed millions of people worldwide, closed schools and workplaces, overwhelmed hospitals, disrupted supply chains and changed how people worked and lived. Vaccines were developed at unprecedented speed. Responses, and their results, varied greatly between countries.
 
-**In the setting**, Blackbox-derived continuity systems help coordinate some medical supplies, communications and transport; others prove rigid and poorly suited to local conditions. Veydran and competing organisations contribute to medical research, and individual contracts face scrutiny. **There is no canonical claim that Blackbox, Veydran or anyone else in the setting engineered the disease or caused the pandemic**, and such claims are treated in-world as the misinformation they are. Personal loss is real in the setting, as it was in ours. Many characters will have lost someone, and the table should handle that with care.
+Public and commercial providers coordinate medical supplies, communications and transport with uneven results. Veydran and competing organizations contribute to medical research.
 
 **Local echo.** In west-central Texas, the community then called Heritage Ranch is better supplied than many neighbours during the shortages and sometimes helps them. Recruitment rises. Critics question whether members surrender too much independence; supporters point to real help. Neither view is settled in 2026.
 
@@ -274,7 +278,7 @@ Parliamentary and congressional inquiries in several countries, grouped in inter
 
 The world enters 2025 with working institutions and unresolved tensions. International flashpoints remain active, economic competition sharpens and infrastructure security becomes a major public issue. Political coalitions break and reform. New civic groups appear alongside cynics who profit from distrust.
 
-The **Orion Data Dispute (fictional)** begins when records from a defunct technology contractor surface in several countries at once. Some files concern ordinary procurement; others seem to reference obsolete Blackbox access procedures. Their provenance is incomplete, and forgeries circulate alongside authentic material. Journalists, government investigators, corporate compliance teams and criminal brokers all race to work out what is real. No one holds the full archive. Orion is the freshest mystery of the Core era and the most likely to draw characters in.
+The fictional Orion Data Dispute concerns records from a defunct contractor, incomplete provenance and competing claims of authenticity.
 
 ---
 
@@ -282,7 +286,6 @@ The **Orion Data Dispute (fictional)** begins when records from a defunct techno
 
 ### A world that still works
 
-Ordinary life continues. Schools open, aircraft fly, ports operate, farmers plant, businesses hire, courts sit and governments govern. People build families, careers and communities. The Blackbox legacy is a set of contested institutions and half-understood archives, not a shadow government. **No future collapse is predetermined.** A Core campaign can run for years in a world that keeps working.
 
 ### How the past shows up in 2026
 
@@ -341,10 +344,10 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 
 | Year | Real event | Fictional divergence |
 |---|---|---|
-| 1962 | Cuban Missile Crisis | Project Looking Glass begins |
-| 1963–74 | Hotline, détente, civil defence | Custodial and continuity schools split |
+
+
 | 1973 | Oil shock | Reserve and leverage debate |
-| 1975–83 | — | Blackbox Architecture drafted on paper |
+
 | 1979 | Iranian Revolution; Soviet intervention in Afghanistan | — |
 | 1986 | Chernobyl | Independent-verification debate |
 | 1989 | Berlin Wall opens | Planning group drafts activation proposal |
@@ -357,12 +360,12 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 | 1996–97 | — | Civilian boundary debate |
 | 1997 | Asian financial crisis | Transaction-continuity planning |
 | 1998 | — | Port Meridian Contract Dispute |
-| 1999–2000 | Y2K remediation | Quiet Blackbox-linked participation |
+
 | 2001 | September 11 attacks | Pressure to extend continuity systems |
 | 2002–03 | Security-contracting boom; Iraq War begins 2003 | Inconsistent contractor-access standards; Cindrix contractors in Iraq |
 | 2004 | Indian Ocean tsunami | Meridian Accords |
 | 2005 | Hurricane Katrina | Auditable-logistics movement |
-| 2005–06 | — | Designation **Blackbox Protocol** adopted |
+
 | 2007–09 | Global financial crisis | Consolidation; Vantrell Group expands |
 | 2008 | — | Heritage Ranch founded in Texas |
 | 2009–10 | Cyber incidents | Accountability wave |
@@ -382,8 +385,7 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 
 ## Reconciliation register for this draft
 
-**Used as established in the Core manuscript and 01:** every fictional event, name and date (Looking Glass 1962, custodial and continuity schools, Blackbox Architecture, contractor economy, North Atlantic Relay 1995, civilian boundary debate, Port Meridian 1998, Meridian Accords 2004, Protocol designation 2005–06, accountability wave, Cascadia 2012, Harrowgate 2016, Strait Lantern 2022, Greybridge 2024, Orion 2025); Cindrix, Veydran and Vantrell Group as non-villainous; Heritage Ranch 2008, pandemic-era reputation, 2024 forum and 2025 reporting; Briar Hollow with an unnamed county.
 
 **New in this draft (proposed):** the framing of the setting's history as one "recurring argument" between continuity and accountability; the Port Meridian terminals still operating in 2026; North Atlantic Relay engineers as living witnesses; the specific "local echo" placements of Heritage events beside global ones; Strait Lantern as a live political memory for Filipino characters; the 2026 "where the past surfaces" table.
 
-**Firewall checks:** No Signal Lost or Dead Zone outcomes appear. No GM-only material (classified annex contents, Continuity Zero, hidden relationships) appears. Real events are described factually and carry no fictional causation; casualty figures are approximate and should be verified against current sources before publication.
+
