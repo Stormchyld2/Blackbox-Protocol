@@ -358,8 +358,8 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 
 | 1979 | Iranian Revolution; Soviet intervention in Afghanistan | — |
 | 1986 | Chernobyl | Independent-verification debate |
-| 1989 | Berlin Wall opens | Planning group drafts activation proposal |
 | 1987–88 | Tanker War; Operation Earnest Will | Cindrix's first conflict-zone contracting |
+| 1989 | Berlin Wall opens | Public debate over changing international institutions |
 | 1990–91 | Gulf War (Desert Shield, Desert Storm) | Cindrix contracting expands |
 | 1991 | Soviet Union dissolves | Public continuity debates |
 | 1992–94 | Post-Cold War demobilisation | Contractor economy; Cindrix, Veydran, Vantrell Group rise |
@@ -370,13 +370,14 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 | 1998 | — | Port Meridian Contract Dispute |
 
 | 2001 | September 11 attacks | Pressure to extend continuity systems |
+| 2001–03 | — | Meridian Records Petition |
 | 2002–03 | Security-contracting boom; Iraq War begins 2003 | Inconsistent contractor-access standards; Cindrix contractors in Iraq |
 | 2004 | Indian Ocean tsunami | Meridian Accords |
 | 2005 | Hurricane Katrina | Auditable-logistics movement |
 
 | 2007–09 | Global financial crisis | Consolidation; Vantrell Group expands |
 | 2008 | — | Heritage Ranch founded in Texas |
-| 2009–10 | Cyber incidents | Accountability wave |
+| 2009–10 | Cyber incidents | Accountability wave; Service Independence Inquiry |
 | 2011 | Arab Spring; Fukushima | — |
 | 2012 | — | Cascadia Continuity Review |
 | 2013 | Surveillance disclosures | Contractor-access investigations |
