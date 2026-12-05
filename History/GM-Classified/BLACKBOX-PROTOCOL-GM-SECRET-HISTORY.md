@@ -50,9 +50,9 @@ The earliest work is deliberately unglamorous: redundant records, transport prio
 
 **Dr. Eleanor Vale — systems engineer, United States.** A leading advocate for redundant communications and locally verifiable records. Vale believes resilience requires decentralization. She becomes one of the earliest critics of opaque emergency authority. By 2026 she is deceased; her technical memoranda survive in dispersed archives.
 
-**Adrian Mercer — continuity planner, United States.** A disciplined advocate for exceptional, time-limited emergency delegation. Mercer insists that delayed action can be as deadly as unauthorized action. He does not intend permanent emergency rule, but later administrators cite his work selectively.
+**Graham Ellison (1918–1989) — continuity planner, United States.** A disciplined advocate for exceptional, time-limited emergency delegation. Ellison insists that delayed action can be as deadly as unauthorized action. He does not intend permanent emergency rule, but later administrators cite his work selectively.
 
-**Miriam Saye — civilian legal adviser, United Kingdom.** Insists that every emergency authorization have a lawful origin, a documented scope, an expiration, and review after the crisis. Her objections prevent several proposals from becoming operational. She is not a conspirator; her papers become crucial to later reformers.
+**Miriam Saye (1929–2012) — civilian legal adviser, United Kingdom.** Insists that every emergency authorization have a lawful origin, a documented scope, an expiration, and review after the crisis. Her objections prevent several proposals from becoming operational. She is not a conspirator; her papers become crucial to later reformers.
 
 **Dr. Tomas Aranda — logistics and public-health specialist, Philippines.** Participates through allied technical exchanges and advocates for local control, community-level redundancy, and respect for national sovereignty. His contributions demonstrate that continuity planning is not solely an American project. He is not a representative of a secret Philippine national program.
 
@@ -412,8 +412,8 @@ These are fictional setting figures for future development. They are not intende
 | Person | Position or legacy | Knows | Does not know | Dramatic use |
 |---|---|---|---|---|
 | Eleanor Vale | Deceased Looking Glass engineer | Original technical aims and objections | Later Protocol operations | Archival testimony and engineering notes |
-| Adrian Mercer | Deceased continuity planner | Exceptional-authority arguments | Later abuses | Misquoted writings and conflicting interpretations |
-| Miriam Saye | Retired legal adviser, historical record | Early safeguard disputes | Full 2017 system inventory | Legal trail and reform precedent |
+| Graham Ellison | Deceased continuity planner | Exceptional-authority arguments | Later abuses | Misquoted writings and conflicting interpretations |
+| Miriam Saye | Deceased legal adviser, historical record | Early safeguard disputes | Full 2017 system inventory | Legal trail and reform precedent |
 | Tomas Aranda | Deceased logistics researcher | Local resilience concepts | Later classified annexes | Global perspective and overlooked archives |
 | Martin Kessler | Former senior official | Port Meridian misconduct and suppression | Every later successor system | Historical accountability |
 | Leena Okafor | Former compliance analyst | Port Meridian irregularities | Whole Blackbox architecture | Credible witness with limited scope |
@@ -513,3 +513,30 @@ The players should encounter a world larger than any one mystery: a world of ord
 ### Halden governance reference (Core 2026)
 
 The Halden family's controlling voting interests in Cindrix are administered through a distinct family holding structure. Thomas and Margaret Halden co-chair Halden Holdings; Thomas chairs the Cindrix corporate board; Margaret chairs the Halden Institute trustees. Dr. Miriam Calder directs the institute's day-to-day work. Their authorities are legally separate, and none independently commands the Blackbox Initiative. The family roster, board procedures, factions, access restrictions and proposed share structure are recorded in `History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`. This is GM-only institutional context; it does not replace existing classified-event canon.
+
+
+# 21. Reconciled historical detail supplement (CV03)
+
+This GM-only supplement preserves specific details from the older Core and Shared historical manuscripts alongside the expanded HW histories. It does not promote provisional details to approved canon. Original wording and line provenance are retained in [GE03 historical source preservation](GE03-HISTORICAL-SOURCE-PRESERVATION.md). H05 controls disclosure; older claims of public knowledge of classified research or audit findings are superseded.
+
+## Research and institutional development
+
+The Looking Glass designation reflected an effort to look beyond an immediate crisis toward the systems necessary for recovery. Its 1970–1974 models broadened to cross-border disruptions, shipping interruptions, energy shortages, public-health emergencies and large-scale displacement. Legal advisers rejected some proposals, rewrote others with limited authorization requirements, and retained a few as restricted theoretical contingencies. During 1984–1990, veterans reconsidered the importance of private telecommunications, data centers, logistics firms, medical suppliers and banks as computing, satellite communications and financial integration developed. These details supplement HW-03; the 1990 review remained a proposal, not activation.
+
+## Operational lineage and accountability
+
+The 1995 relay review identified inconsistent emergency access credentials as well as contractor responsibilities and record custody; central audit-record recommendations were only partly implemented (HW-04). At Port Meridian the stated justification was protection of a strategic shipping route; this is distinct from Kessler's unestablished private financial interests. Not every financial beneficiary was held accountable (HW-05). During Y2K some continuity-linked planners worked through ordinary contracts without identifying the Initiative. After 2001, selected inherited capabilities attracted interest for wider use, including disputed extensions into routine investigation and monitoring; no blanket authorization followed (HW-06). The 2006 reform did not resolve cross-network jurisdictional conflicts.
+
+## Later consequences and regional scope
+
+Selected contractors contributed to public-facing technology through particular standards, contracts and institutional relationships, not invention of modern digital culture. During the 2020 public-health emergency some inherited arrangements assisted medical supply, communications and transport while others were inflexible. Veydran and competitors contributed to medical research; no fictional causation of the pandemic is established. The 2025 Orion records include apparent references to obsolete access procedures alongside ordinary procurement records; authenticity and provenance must be assessed individually (HW-07).
+
+Legacy standards and contracting relationships vary by region. Some governments have replaced or reformed them; others continue reviewing contracts. Selected technical standards may be adopted without participation in the original network. Post-Soviet contracting and infrastructure relationships may differ at the margins, while national autonomy and real historical causes remain intact. Financial and technical partnerships do not imply universal affiliation. Specific countries, contracts and causal claims remain subject to the owning regional histories, not inferred from these general descriptions.
+
+## Later-era application
+
+In Signal Lost, inherited capabilities may mitigate disruption, worsen a particular failure or be irrelevant; no automatic cause is established. In Dead Zone, a former depot may serve a community, an archive may help resolve a territorial dispute, and an old emergency plan may be useful or dangerously obsolete. These are campaign possibilities, not predetermined events.
+
+## Disclosure and source precedence
+
+The older expanded Global Events draft's claims that internal schools, the architecture or last-resort terminology were publicly established are not carried forward as public facts. The existence and findings of the 2017 audit remain classified. The publicly acknowledged existence of Meridian Accords restricted annexes does not disclose their contents. The authorized recovered memo is a bounded publication exception only. No new court filing, public disclosure, named participant, installation or legal instrument is established by this supplement.

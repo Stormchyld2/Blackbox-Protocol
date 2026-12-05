@@ -5,6 +5,8 @@ on:
       - 'tools/c5-path-map.json'
       - 'Development/Archives/C4-BRANCH-RETIREMENT-REGISTER-2026-12-03.md'
       - '.github/workflows/h05-final-regression.yml'
+      - '.github/workflows/h05-proprietor-audit.yml'
+      - 'History/Reference/CV05-GE03-FACTUAL-VERIFICATION.txt'
       - 'data/visibility/**'
       - 'History/Shared/00-MASTER-HISTORICAL-TIMELINE.md'
       - 'History/Shared/02-NOTABLE-PEOPLE.md'

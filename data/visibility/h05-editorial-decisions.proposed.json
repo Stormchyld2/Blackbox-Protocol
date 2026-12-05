@@ -6,79 +6,79 @@
   "documents": [
     {
       "path": "History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md",
-      "sourceBlob": "21d020aea6f8ed9829bb100ad1af611b50a9657d",
+      "sourceBlob": "9bf8340ce61109f3ff233f2b6f4dcb21ffb7a7c2",
       "decisions": [
         {
           "lines": [
-            34,
-            59
-          ],
-          "classification": "restricted",
-          "rule": "Looking Glass designation and classified research history withheld; shared public historical context can be separately excerpted."
-        },
-        {
-          "lines": [
-            82,
-            91
-          ],
-          "classification": "restricted",
-          "rule": "1991 authorization and structure withheld."
-        },
-        {
-          "lines": [
-            118,
-            127
+            1,
+            73
           ],
           "classification": "mixed",
-          "rule": "Public procurement dispute only; internal diversion and restricted escalation investigation-dependent."
+          "rule": "Public historical context only; classified research, authorization and structure withheld under H05."
         },
         {
           "lines": [
-            156,
-            173
+            74,
+            109
           ],
           "classification": "mixed",
-          "rule": "Public Accord purpose may be excerpted; annexes and internal protocol naming withheld."
+          "rule": "Public procurement dispute, approved junior analyst disclosure and limited records releases only; internal findings and chain withheld."
         },
         {
           "lines": [
-            220,
-            229
+            110,
+            174
           ],
           "classification": "mixed",
-          "rule": "Public hearings, proceedings, misconduct findings and dismissed allegations distinguished; internal links and personnel divisions withheld."
+          "rule": "Public Accords purpose and acknowledged existence of annexes allowed; annex contents and internal naming withheld."
         },
         {
           "lines": [
-            230,
-            235
-          ],
-          "classification": "restricted",
-          "rule": "2017 audit conclusions not public."
-        },
-        {
-          "lines": [
-            388,
-            407
+            175,
+            196
           ],
           "classification": "mixed",
-          "rule": "Do not disclose restricted audit; public research leads may be separately approved without confirming hidden connections."
+          "rule": "Public misconduct and oversight only; classified institutional links and 2017 audit withheld."
         },
         {
           "lines": [
-            478,
-            483
-          ],
-          "classification": "gm_only",
-          "rule": "Reserved GM material; no public export."
-        },
-        {
-          "lines": [
-            609,
-            648
+            197,
+            396
           ],
           "classification": "mixed",
-          "rule": "Public ranch history candidate at Core baseline; preserve disputed allegations and omit future name or regime information."
+          "rule": "Public historical context and research leads only; no confirmation of hidden connections or future outcomes."
+        },
+        {
+          "lines": [
+            397,
+            425
+          ],
+          "classification": "mixed",
+          "rule": "Editorial guardrails and closing; no automatic export."
+        },
+        {
+          "lines": [
+            426,
+            547
+          ],
+          "classification": "mixed",
+          "rule": "Public atlas candidates only; proposed additions and restricted details excluded."
+        },
+        {
+          "lines": [
+            548,
+            610
+          ],
+          "classification": "mixed",
+          "rule": "Core public ranch history candidate; preserve disputed allegations, exclude private motives and later outcomes."
+        },
+        {
+          "lines": [
+            611,
+            613
+          ],
+          "classification": "mixed",
+          "rule": "Editorial source reference; no automatic export."
         }
       ]
     },
@@ -576,12 +576,12 @@
     },
     {
       "path": "History/Shared/01-GLOBAL-EVENTS.md",
-      "sourceBlob": "273062198e003f7ac625d368a73ad8527ee33df8",
+      "sourceBlob": "21c1a96bd9896af0f9ad9d57d097aaab88ed359c",
       "decisions": [
         {
           "lines": [
             1,
-            53
+            65
           ],
           "classification": "mixed",
           "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
@@ -590,12 +590,12 @@
     },
     {
       "path": "History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md",
-      "sourceBlob": "d93285b5b4bacd8b9e6313c52cf96a732afcdb50",
+      "sourceBlob": "2fbc568a617accaa985be821fa6f62a238581f9a",
       "decisions": [
         {
           "lines": [
             1,
-            389
+            413
           ],
           "classification": "mixed",
           "rule": "Revised to enforce creator-approved classified 1991 and 2017 disclosure ruling. Ordinary documented public history only; proposed additions, private information, editorial notes and campaign-dependent outcomes remain excluded from automatic publication."
@@ -632,12 +632,12 @@
     },
     {
       "path": "History/Shared/00-MASTER-HISTORICAL-TIMELINE.md",
-      "sourceBlob": "7a57283dadf8ed2eb2e0a2025fc20b8bbd8c1d75",
+      "sourceBlob": "d795f456d8b8f5d156c57b33afb62039dc8af781",
       "decisions": [
         {
           "lines": [
             1,
-            1101
+            1111
           ],
           "classification": "gm_only",
           "rule": "Entire timeline is GM/editorial; formal founding distinct from regional recognition and officeholder dates."

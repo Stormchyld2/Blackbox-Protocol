@@ -1,0 +1,25 @@
+name: GE03 historical disclosure
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  disclosure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/test_ge03_disclosure.py
+      - name: Diagnose historical source coverage
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          records = json.loads(pathlib.Path('data/visibility/h05-source-register.proposed.json').read_text())['records']
+          registered = {r['path'] for r in records if r['path'].startswith('History/')}
+          actual = {p.as_posix() for p in pathlib.Path('History').rglob('*.md')}
+          print('UNREGISTERED:', json.dumps(sorted(actual - registered)))
+          print('STALE:', json.dumps(sorted(registered - actual)))
+          print('COUNTS:', len(actual), len(registered))
+          PY

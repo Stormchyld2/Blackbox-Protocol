@@ -44,6 +44,30 @@ jobs:
               names.add(name);regions[p['regionId']]+=1
               assert p['status']=='proposed' and p['politicalAffiliation'] is None and p['biography'] is None
           assert seen==set(expected) and len(seen)==len(ids)==len(names)==283 and len(regions)==21
+          catalogue=root/'DEAD-ZONE-CATALOGUE.json'
+          verified_references=0
+          def validate_catalogue_references(cat):
+              assert cat['sourceMetadata'][target.name]['blob']==subprocess.check_output(['git','hash-object',str(target)],text=True).strip(), 'Catalogue proprietor source hash mismatch'
+              rows=cat['proprietorIdentities']
+              canonical={p['proprietorId']:p for p in d['proprietors']}
+              actual={p['proprietorId']:p for p in rows}
+              assert len(rows)==len(actual)==len(canonical), 'Duplicate or missing catalogue proprietor'
+              assert actual==canonical, 'Catalogue proprietor identity or assignment mismatch'
+              return len(rows)
+          if catalogue.exists():
+              cat=json.loads(catalogue.read_text())
+              verified_references=validate_catalogue_references(cat)
+              # Negative controls: duplicate, missing, changed assignment, stale provenance.
+              import copy
+              for mutation in ('duplicate','missing','assignment','hash'):
+                  probe=copy.deepcopy(cat)
+                  if mutation=='duplicate':probe['proprietorIdentities'].append(probe['proprietorIdentities'][0])
+                  elif mutation=='missing':probe['proprietorIdentities'].pop()
+                  elif mutation=='assignment':probe['proprietorIdentities'][0]['branchId']='INVALID'
+                  else:probe['sourceMetadata'][target.name]['blob']='INVALID'
+                  try:validate_catalogue_references(probe)
+                  except AssertionError:pass
+                  else:raise AssertionError('Negative control accepted: '+mutation)
           patterns={n:re.compile(r'(?<!\w)'+re.escape(n)+r'(?!\w)') for n in names}
           hits=[]; skipped=[]; scanned=0
           allowed={'.md','.txt','.json','.yaml','.yml','.csv','.ts','.tsx','.js','.mjs','.py','.toml','.html','.xml','.rs','.svelte','.rst','.adoc'}
@@ -56,10 +80,15 @@ jobs:
               try: body=norm(path.read_text(encoding='utf-8'))
               except (UnicodeError,OSError):
                   skipped.append(str(path));continue
+              if path==catalogue:
+                  # Remove only the exact verified structured mirror; scan every other field.
+                  remainder=json.loads(path.read_text(encoding='utf-8'))
+                  del remainder['proprietorIdentities']
+                  body=norm(json.dumps(remainder,ensure_ascii=False))
               scanned+=1
               for name,pattern in patterns.items():
                   if pattern.search(body):hits.append({'name':name,'path':str(path)})
-          report={'identities':len(names),'scanned':scanned,'excluded':skipped,'candidate_collisions':hits,'regions':dict(regions)}
+          report={'identities':len(names),'scanned':scanned,'excluded':skipped,'verified_catalogue_references':verified_references,'candidate_collisions':hits,'regions':dict(regions)}
           pathlib.Path('proprietor-identity-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
           print('IDENTITY REPORT',json.dumps(report,ensure_ascii=False))
           assert not hits,'Existing full-name matches require contextual reconciliation'

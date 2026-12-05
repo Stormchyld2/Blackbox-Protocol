@@ -1099,3 +1099,13 @@ Unified index contains 325 dated table references, sorted by starting year. All 
 ## H03 — Cape Breakwater political reconciliation
 
 DZ-SET-055, South Africa, founded 2046: local municipal council affiliated with Cape Port Authority; Great Lakes Mutual Council is a commercial partner, not governing authority. This editorial decision supersedes the proposed atlas affiliation, preserving settlement ID, region, founding year and economic profile.
+
+
+## Public accountability chronology — GE03 reconciliation
+
+| Date | Public historical event | Authority |
+|---|---|---|
+| 2001–2003 | Meridian Records Petition: limited releases through records-access litigation; unresolved allegations remain distinct from documented findings. | [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) |
+| 2009–2010 | Service Independence Inquiry: separate British and Canadian public reviews of essential service continuity when commercial providers change. | [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) |
+
+These public entries supplement the existing internal chronology; no classified events are superseded.
