@@ -190,6 +190,10 @@ In August 2005, Hurricane Katrina struck the US Gulf Coast. Levee failures flood
 
 Selected Japanese and Philippine service organizations develop compatibility practices independently of national policy.
 
+
+
+The fictional Domestic Reservations Debate of 2004–2005 examined the limits of international emergency cooperation and domestic responsibility. The fictional Wren Sound service interruption in winter 2007 affected a British coastal district; local authorities maintained services with temporary outside assistance. Independent records were praised, while subcontractor responsibilities remained a subject of public scrutiny. These events are documented in the Core Meridian Accords public history.
+
 ### 2007–2009 — The global financial crisis (real)
 
 The collapse of the US housing bubble and of mortgage-backed securities triggered a banking crisis that peaked with the failure of Lehman Brothers in September 2008. Governments bailed out banks; millions lost homes and jobs; recession spread worldwide, followed in Europe by a sovereign-debt crisis.
@@ -215,6 +219,8 @@ From December 2010, mass protests spread across Tunisia, Egypt, Libya, Syria, Ye
 **What the setting learned.** The Arab Spring showed how quickly networked communication could mobilise people, and how differently those movements unfolded in different countries; this history refuses any one-size-fits-all account of them, and so should a GM. Fukushima revived every debate Chernobyl had started about emergency communication, independent verification and public trust in official information. Neither event is connected to any fictional program.
 
 ### 2011 onward — Networked public life (real, with fictional contribution)
+
+Smartphones, social media, cloud services and digital payments become central to daily life. Their benefits are uneven between cities and rural areas and across income groups.
 
 Smartphones, social media, cloud services and digital payments become central to daily life, with uneven access.
 
@@ -302,7 +308,7 @@ The events in this history are not just background. They live in the present in 
 | Cuban Missile Crisis, Cold War civil defence | Old shelters, emergency broadcast tests, family stories, declassified papers |
 | 1962 | Cuban Missile Crisis | Public emergency preparedness |
 | 1963–74 | Hotline, détente, civil defence | Public oversight debates |
-| 1973 and 1979 oil shocks | Arguments about fuel reserves; who holds them and on what terms |
+| 1973 and 1979 | Oil shocks | Arguments about fuel reserves; who holds them and on what terms |
 | Chernobyl, Fukushima | Debates over independent monitoring and who to trust in an emergency |
 | Soviet dissolution, contractor economy | Corporate origin stories; retirees with long memories and NDAs |
 | Port Meridian (fictional) | The standard example of secrecy protecting itself; sealed records |
