@@ -54,3 +54,8 @@ Player-safe historical expansion; real events are identified as real and fiction
 
 ## Research threads
 Each event supports archives, witness interviews, policy debates, local memorials, professional disagreements, and conflicting sources. A real disaster is never merely a clue planted by a fictional villain.
+
+
+## Accountability history source
+
+For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
