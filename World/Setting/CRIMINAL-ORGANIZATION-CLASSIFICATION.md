@@ -80,3 +80,9 @@ Use authentic names and independent fictional histories; no implication of real 
 OF04.1: Serbian dossier approved and recorded; remaining candidates are not established canon.
 
 OF04.3: Russian syndicate dossier approved; creator accepted reported fictional name overlap. OF04.2 remains pending.
+
+## Expanded dossiers and three-era evolution — creator direction 2026-12-05
+
+Complete each Core organization dossier before advancing: profile, overview, founder biographies, establishment, detailed chronological development, significant fictional events, succession, named current leadership, hierarchy, geographic presence, activities, relationships, reputation, January 2026 status, milestones and separate GM-only material. Use the expanded Northreach dossier as a layout reference, adapting corporate sections to the organization. Reconcile and approve new facts before publication.
+
+Criminal organizations do not automatically survive the collapse. Some cease during Signal Lost (2031–2045); survivors entering Dead Zone (2046 onward) undergo fundamental changes in leadership, resources, reach, activities and identity. Possible outcomes include dissolution, fragmentation, absorption, raider groups, adapted organized crime, territorial authorities, merchant networks and legitimate community institutions. These are possible outcomes, not assigned faction histories. No mandatory survival quota. Preserve persistent IDs for genuine continuity; assign distinct IDs to independent successors and record lineage. Reconcile territorial changes against existing regional authorities and settlements. Use actual surviving F23 ledgers, not assumed pre-collapse wealth or personnel. Respect alternate collapse scenarios and avoid establishing a single collapse cause. Core player-facing dossiers stop at January 2026; later-era developments remain in their own era records and are not Core spoilers. Specific later-era outcomes require separate creator approval.
