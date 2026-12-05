@@ -561,3 +561,7 @@ Original blob: `273062198e003f7ac625d368a73ad8527ee33df8`. 4 removed or rewritte
 ### Original line 27
 
 **2001 September 11 attacks (real).** Public security priorities change. The fictional Blackbox legacy expands through contracts but does not explain or cause the attacks.
+
+## CV03.5 additional disclosure reconciliation
+
+The subsequent public edits retain ordinary procurement, corporate origins, Harrowgate outcomes, Orion disputed technical references and public policy debates. Restricted lineage and internal faction reactions remain in GM Secret History and HW-04–07. Original source witnesses above preserve the corresponding classified claims, including Core lines 88, 222, 226, 280, 292, 320 and expanded lines 227 and 277. Public knowledge of specific classified continuity arrangements is not inferred from Harrowgate; the Meridian annex existence and Port Meridian junior analyst disclosure remain separately authorized. No new public disclosure is established.
