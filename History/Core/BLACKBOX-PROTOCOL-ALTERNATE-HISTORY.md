@@ -95,7 +95,7 @@ Demand increased for emergency response, secure communications and interagency c
 The September 11 attacks retain their real historical causes and consequences.
 
 
-In the aftermath, demand rises for intelligence interoperability, emergency response, secure communications, and rapid cross-agency coordination. Some public and commercial systems prove useful. Participating officials seek to extend them beyond the narrow continuity purposes envisioned in 1991.
+In the aftermath, demand rises for intelligence interoperability, emergency response, secure communications, and rapid cross-agency coordination. Some public and commercial systems prove useful. Public debate develops over whether emergency coordination capabilities should extend into routine government operations.
 
 Legal objections intensify: capabilities appropriate for a catastrophic emergency may not be appropriate for routine investigations or broad population monitoring.
 
