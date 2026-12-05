@@ -67,7 +67,7 @@ Creator-approved classification and development direction, not yet named or hist
 
 | Candidate | Primary activity | Secondary activity |
 |---|---|---|
-| Serbian criminal enterprise | Arms trafficking | Drug trafficking |
+| [Braća Vuković — The Vuković Brothers](../../History/Core/Organizations/BRACA-VUKOVIC.md) (approved) | Arms trafficking | Drug trafficking |
 | Russian commercial network | Financial crime | Political corruption |
 | Russian criminal syndicate | Racketeering | Contract killing, extortion |
 | Hong Kong criminal association | Racketeering | Illegal gambling, financial crime |
@@ -76,3 +76,5 @@ Creator-approved classification and development direction, not yet named or hist
 | Fictional terrorist organization | Terrorism | Illicit financing |
 
 Use authentic names and independent fictional histories; no implication of real organizations, governments or populations. Further names, locations, founders and histories require canonical reconciliation and approval before publication. Worldwide roster size is a planning constraint, not a quota. Website publication remains deferred until faction reconciliation is complete.
+
+OF04.1: Serbian dossier approved and recorded; remaining candidates are not established canon.
