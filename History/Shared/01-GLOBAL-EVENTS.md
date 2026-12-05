@@ -35,6 +35,10 @@ Player-safe historical expansion; real events are identified as real and fiction
 
 **2009–2010 Service Independence Inquiry (fictional).** Separate British and Canadian public reviews examine whether essential services can continue when commercial providers change; some authorities revise procurement practices.
 
+
+
+The fictional Domestic Reservations Debate of 2004–2005 examined the limits of international emergency cooperation and domestic responsibility. The fictional Wren Sound service interruption in winter 2007 affected a British coastal district; local authorities maintained services with temporary outside assistance. Independent records were praised, while subcontractor responsibilities remained a subject of public scrutiny. These events are documented in the Core Meridian Accords public history.
+
 ## 2011–2026
 **2011 Arab Spring and Fukushima (real).** Diverse political movements and a major nuclear disaster affect distinct countries; avoid one-size-fits-all narratives. Emergency communications, sovereignty, and transparency remain recurring public issues.
 
