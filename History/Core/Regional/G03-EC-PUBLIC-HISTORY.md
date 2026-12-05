@@ -35,7 +35,7 @@ Ecuador encompasses Andean highlands, Pacific coastal plains, Amazonian regions 
 
 **EC-F06 | 2018–2023 | The Canopy Line Demonstration (CREATOR-APPROVED FICTION).** Civil engineers and mountain rescue volunteers developed a modest training facility for safe access to difficult terrain and emergency communications. Its civilian research and training successes support technical and rescue campaigns. No existing transport system or protected land is assigned.
 
-**EC-F07 | 2021–2025 | The Obsidian Harbor Cases (CREATOR-APPROVED FICTION).** Investigators in unspecified fictional jurisdictions examined allegations of extortion and financial corruption involving a fictional criminal association, the Sable Current Circle. Some charges resulted in convictions while others remain unresolved. Witness support, forensic accounting and public-interest journalism provide Core campaign angles. No actual harbor, official, company, criminal group or cross-border cartel alliance is implicated.
+**EC-F07 | 2021–2025 | The Obsidian Harbor Cases (CREATOR-APPROVED FICTION).** Investigators in unspecified fictional jurisdictions examined allegations of extortion and financial corruption involving fictional suspects, without establishing a named criminal faction. Some charges resulted in convictions while others remain unresolved. Witness support, forensic accounting and public-interest journalism provide Core campaign angles. No actual harbor, official, company, criminal group or cross-border cartel alliance is implicated.
 
 ## Ecuador in January 2026
 
@@ -62,4 +62,9 @@ Continuity: EC-F01 begins during the financial crisis, with dollarization adapta
 
 Geographic attribution review: F01, F02, F03 and F05 use unnamed communities; F04 is an unlocated offshore survey outside any assigned protected site; F06 has no mapped training facility; F07 has no named harbor or assigned criminal territory. No invented place names, coordinates or boundaries exist to clear. Site-level map clearance remains pending when sites are developed.
 
-Name screening: exact English title queries for seven events and Sable Current Circle, plus a provisional Spanish rendering of that organization, were submitted to public search. Returned material was sparse or unrelated; no exact conflict was identified, but external title/alias screening remains inconclusive, not a legal or comprehensive clearance. Spanish event-title screening and full repository collision review remain open. Seven fictional developments were creator-approved on 28 November 2026. No mechanics changed.
+Name screening: exact English title queries for seven events and historical screening queries for a now-retired faction name were submitted to public search. Returned material was sparse or unrelated; no exact conflict was identified, but external title/alias screening remains inconclusive, not a legal or comprehensive clearance. Spanish event-title screening and full repository collision review remain open. Seven fictional developments were creator-approved on 28 November 2026. No mechanics changed.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+**OF02 roster reduction (2026-12-05):** Creator-directed removal of the named faction associated with EC-F07. Retain the underlying investigations and dates; do not treat the removed identities as active or historical canonical organizations.

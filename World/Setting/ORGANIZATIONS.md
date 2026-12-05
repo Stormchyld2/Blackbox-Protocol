@@ -113,3 +113,11 @@ Use the F23 record. Each template gives defaults the GM edits.
 **TPL-C Trade guild or merchant house.** Purpose: move goods and set trade terms. Leadership: guild master and delegates. Assets: vehicles or pack animals, warehouse, credit records. Typical clocks: open a route (6), corner a good (4). Era note: currency in Blackbox Protocol, barter and local accounting in Dead Zone (A3).
 
 **TPL-D Armed group.** Purpose: defend, extract or control. Leadership: a commander with lieutenants. Assets: weapons, a base, a patrol area. Typical clocks: hold territory (6), take a site (8). Hostility is not mandatory: it can protect, tax or raid (F23). Era note: private security in the Blackbox Protocol era; militia or raiders later.
+
+## Criminal organization classification
+
+Apply the approved [criminal organization classification standard](CRIMINAL-ORGANIZATION-CLASSIFICATION.md) to criminal faction dossiers across all eras. This narrative taxonomy supplements, and does not replace, F23 records or existing canonical histories.
+
+## Cross-era historical survival guardrail
+
+Apply the Signal Lost survival filter and delegated historical survival decisions in [CRIMINAL-ORGANIZATION-CLASSIFICATION.md](CRIMINAL-ORGANIZATION-CLASSIFICATION.md) to all organization types, not only criminal factions. Preserve established canon and distinguish independent successors from continuing organizations.
