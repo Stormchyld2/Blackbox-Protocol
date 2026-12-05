@@ -35,7 +35,7 @@ Venezuela's Caribbean coastline, Andean communities, petroleum districts, Llanos
 
 **VE-F07 | 2021–2025 | The Southern Escarpment Survey (CREATOR-APPROVED FICTION).** Independent geologists and documentary filmmakers explored an unnamed fictional research area outside assigned protected or disputed territory. They documented unusual but naturally explicable erosion features and produced a public educational film. Their work supports exploration, scientific fieldwork and media campaigns. No actual tepui, Indigenous land or protected site is assigned.
 
-**VE-F08 | 2022–2025 | The Ashwater Consortium (CREATOR-APPROVED FICTION).** A fictional criminal association became the subject of investigations concerning extortion and illicit commercial activity. Several cases established individual responsibility, while the wider organizational structure remains disputed. Its surviving associates offer an unresolved Core antagonist. No actual armed group, criminal territory, port or alliance with Colombian organizations is established.
+**VE-F08 | 2022–2025 | Cártel Valderrama (CREATOR-APPROVED FICTION).** Named for its fictional founder's surname, a fictional criminal association became the subject of investigations concerning extortion and illicit commercial activity. Several cases established individual responsibility, while the wider organizational structure remains disputed. Its surviving associates offer an unresolved Core antagonist. No actual armed group, criminal territory, port or alliance with Colombian organizations is established.
 
 ## Venezuela in January 2026
 
@@ -53,3 +53,6 @@ V7 UN independent fact-finding mission, September 2024 and September 2025: https
 V8 ICJ President's statement, 8 May 2025: https://api.icj-cij.org/sites/default/files/press-releases/0/000-20250508-sta-01-00-enc4.pdf
 
 Initial historical source excerpts reviewed 28 November 2026. Full source-text and treaty verification remains open. Eight fictional developments were creator-approved on 28 November 2026. See G03-GY-PUBLIC-HISTORY.md for the Guyanese counterpart to VE-R08. Exact fictional titles and organization aliases require external screening. No named fictional settlement, coordinates or altered boundary is established; site-level map clearance remains pending. No mechanics changed.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
