@@ -156,7 +156,7 @@ Commercial specialists participate through ordinary contracts. Supporters cite Y
 
 ### 2001 — The September 11 attacks (real)
 
-On 11 September 2001, al-Qaeda terrorists hijacked four airliners, crashing two into the World Trade Center in New York and one into the Pentagon; the fourth crashed in a field in Pennsylvania after passengers fought back. Nearly 3,000 people were killed. The attacks transformed security policy worldwide and led to the war in Afghanistan and, later, profound changes in surveillance, aviation security and intelligence cooperation.
+On 11 September 2001, al-Qaeda carried out terrorist attacks against the United States. The attacks transformed security policy worldwide and led to the war in Afghanistan and, later, profound changes in surveillance, aviation security and intelligence cooperation.
 
 **In the setting** the attacks happened exactly as history records, and they were carried out by those who carried them out. **No fictional institution caused, permitted or staged them**, and this history does not entertain claims that it did. Such claims exist in the setting, as conspiracy theories exist in ours, and they are false.
 
@@ -174,7 +174,7 @@ In our world, the early 2000s saw rapid growth in private security, logistics an
 
 ### 2004 — The Indian Ocean tsunami (real) and the Meridian Accords (fictional)
 
-On 26 December 2004, a magnitude 9.1 earthquake off Sumatra generated a tsunami that killed around 230,000 people across fourteen countries, with Indonesia's Aceh province, Sri Lanka, India and Thailand suffering most. The disaster prompted one of the largest humanitarian responses in history and led to the creation of an Indian Ocean tsunami warning system.
+On 26 December 2004, a magnitude 9.1 earthquake off Sumatra generated a tsunami that left approximately 228,000 people dead or missing and presumed dead across fourteen countries, with Indonesia's Aceh province, Sri Lanka, India and Thailand suffering most. The disaster prompted one of the largest humanitarian responses in history and led to the creation of an Indian Ocean tsunami warning system.
 
 **What the setting learned.** Warning systems save lives only if warnings reach people, and recovery depends on local knowledge as much as outside aid. Fishing communities, local officials and religious organisations led much of the immediate response.
 
@@ -182,7 +182,7 @@ The same year, a limited group of governments signs the **Meridian Accords (fict
 
 ### 2005 — Hurricane Katrina (real)
 
-In August 2005, Hurricane Katrina struck the US Gulf Coast. Levee failures flooded about 80 per cent of New Orleans. More than 1,300 people died, hundreds of thousands were displaced, and the slow, poorly coordinated government response became a national scandal and a lasting case study in emergency management.
+In August 2005, Hurricane Katrina struck the US Gulf Coast. Levee failures flooded about 80 per cent of New Orleans. NOAA's revised assessment attributes 1,392 deaths to the hurricane, hundreds of thousands were displaced, and the slow, poorly coordinated government response became a national scandal and a lasting case study in emergency management.
 
 **What the setting learned.** Evacuation plans that assume everyone has a car fail the people without one. Accountability matters as much as capability. In the setting, fictional professional associations of emergency managers and logisticians call for **auditable logistics chains**, so that anyone could later reconstruct who sent what, where and when. The demand becomes a recurring reform theme.
 
@@ -196,7 +196,7 @@ The fictional Domestic Reservations Debate of 2004–2005 examined the limits of
 
 ### 2007–2009 — The global financial crisis (real)
 
-The collapse of the US housing bubble and of mortgage-backed securities triggered a banking crisis that peaked with the failure of Lehman Brothers in September 2008. Governments bailed out banks; millions lost homes and jobs; recession spread worldwide, followed in Europe by a sovereign-debt crisis.
+Falling US housing prices and losses on mortgage-related assets contributed to a financial crisis that intensified in September 2008 with the bankruptcy of Lehman Brothers. Governments bailed out banks; millions lost homes and jobs; recession spread worldwide, followed in Europe by a sovereign-debt crisis.
 
 **What the setting learned.** In the setting, emergency logistics and communications contracts stay stable while other sectors shrink, which accelerates consolidation. Well-capitalised firms, Vantrell Group foremost among them, buy smaller specialists along with their long-term government agreements. Some of those deals save jobs and services; others concentrate ownership and weaken competition. Public anger, much of it justified, grows at contractors who seem insulated from the risks ordinary households bear. Displaced workers, homeowners facing foreclosure and small businesses that failed are as central to this history as any executive.
 
