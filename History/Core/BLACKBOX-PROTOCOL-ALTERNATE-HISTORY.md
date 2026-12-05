@@ -602,3 +602,8 @@ Characters can encounter this history through ordinary channels: public librarie
 Possible Core-era investigations include tracing a disputed Port Meridian subcontract; interviewing workers affected by a continuity procurement change; documenting the local effects of Greybridge-era reforms; investigating a false rumor about the Harrowgate case; covering a Heritage Ranch preparedness fair; mediating a boundary disagreement between ranch residents and neighboring farmers; and helping independent communities design disaster assistance that does not require joining any particular organization.
 
 **Player-facing continuity boundary:** This chapter records only what is publicly knowable at the beginning of 2026. It does not reveal future succession outcomes, the private motivations of the Mercer family, or GM-only Blackbox secrets. The separate later-era faction history records the approved long-term Heritage trajectory without making that future an unavoidable outcome of every Core campaign.
+
+
+## Accountability history source
+
+For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
