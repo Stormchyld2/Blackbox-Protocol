@@ -816,3 +816,201 @@ The experience continues to influence modern approaches to technology management
 **HISTORICAL SIGNIFICANCE**
 
 The millennium transition demonstrated that extensive preparation and cooperation could prevent widespread technological disruption across interconnected public and commercial systems.
+
+# 2001–2010 — Security, Cooperation and Economic Uncertainty
+
+The first decade of the twenty-first century brought significant changes to international security, commercial activity and public administration. Governments confronted terrorism, armed conflict, natural disasters and financial instability while businesses and households became increasingly dependent upon digital infrastructure.
+
+The period also produced a sustained public debate about the responsibilities of private companies providing essential services. Cooperation offered practical advantages, but the ability to maintain independent oversight remained a recurring concern.
+
+## 2001 — The September 11 Attacks
+
+On September 11, 2001, al-Qaeda carried out terrorist attacks against the United States. The attacks profoundly affected the lives of victims, their families and communities, and reshaped international security policy.
+
+### International Response
+
+The United States and its allies began military operations in Afghanistan in October 2001. Governments reconsidered aviation security, intelligence cooperation and emergency preparedness. The consequences extended well beyond the United States, although national responses differed according to domestic law and political circumstances.
+
+### Security and Civilian Responsibility
+
+Demand increased for secure communications, emergency coordination and specialist technical services. Public debate addressed the legal limits of surveillance, access to personal information and the responsibilities of contractors working alongside public institutions.
+
+For ordinary citizens, these changes became visible through revised travel procedures, new security requirements and wider discussions about privacy and civil liberties.
+
+**HISTORICAL SIGNIFICANCE**
+
+The attacks marked a major change in international security priorities. The resulting expansion of security-related services raised lasting questions about the relationship between public authority and commercial expertise.
+
+## 2001–2003 — The Meridian Records Petition
+
+The dispute over modernization at Port Meridian continued into the new century. Workers, competing businesses and journalists sought access to documentation that could clarify the circumstances surrounding the original procurement process.
+
+### Records and Accountability
+
+Daniel Rusk, a crane operator and shop steward, represented workers concerned about the consequences of modernization for their employment. Rival bidders pursued different interests, questioning the fairness of the contract award.
+
+The administrative review that resulted in the removal of several officials was distinct from the continuing records-access litigation. The Meridian Records Petition secured limited releases during 2001–2003, providing a firmer basis for public examination of the controversy.
+
+Public reporting had established that a junior analyst raised concerns during procurement and encountered institutional resistance. The analyst's identity and specific findings were not publicly established.
+
+### Lasting Influence
+
+The releases did not establish every allegation or resolve all disputed employment and procurement questions. By 2026, the petition remains an example of the importance of preserving records for lawful review after a project has been completed.
+
+**HISTORICAL SIGNIFICANCE**
+
+Port Meridian demonstrated that useful infrastructure and accountable procurement are separate measures of public success.
+
+## 2002–2003 — The Expansion of Security Contracting
+
+Military operations in Afghanistan and the beginning of the Iraq War in March 2003 increased demand for commercial logistics, communications, security and technical support.
+
+### Commercial Expansion
+
+Private contractors supplied services to governments, reconstruction organizations and civilian institutions. The expansion created employment and commercial opportunities while increasing the complexity of procurement and oversight.
+
+From 2003, Cindrix expanded its contracting operations in Iraq, supporting communications, logistics and field services. These activities became important components of its wider corporate business.
+
+Northreach Global Security was incorporated in Ottawa in late 2003 by four retired military officers. Its initial commercial development during 2004–2005 included consulting, risk assessment, training and logistical support.
+
+### Public Oversight
+
+The increasing role of contractors prompted questions about access to sensitive information, contractual responsibility and the ability of public authorities to evaluate the services they purchased.
+
+The experiences of military personnel, contractors and civilian communities varied considerably. Commercial growth did not eliminate the human consequences of armed conflict.
+
+**HISTORICAL SIGNIFICANCE**
+
+The expansion of security contracting increased the importance of specialist commercial services and reinforced the need for effective public oversight.
+
+## 2004 — The Meridian Accords
+
+The Meridian Accords established a limited framework for international cooperation in disaster resilience, infrastructure protection and emergency information sharing.
+
+### Cooperation and National Authority
+
+The published agreement recognized the continuing responsibilities of participating governments. It did not establish an international government or supersede national law. Governments could accept limited commitments or decline particular arrangements.
+
+The existence of restricted annexes was publicly acknowledged, although their contents were not generally available.
+
+### Domestic Reservations, 2004–2005
+
+Parliamentary discussions and professional commentary examined records custody, contractor responsibilities and domestic authority. Some institutions sought stronger guarantees before participating; others considered the framework a practical means of arranging assistance.
+
+The resulting commitments differed across jurisdictions. Support for international cooperation did not necessarily imply support for every extension of the agreement.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Accords became an important example of the effort to reconcile international assistance with national responsibility and independent oversight.
+
+## 2004 — The Indian Ocean Tsunami
+
+On December 26, 2004, a magnitude 9.1 earthquake off Sumatra generated a devastating tsunami. Approximately 228,000 people across fourteen countries were killed or went missing and were presumed dead.
+
+### Humanitarian Response
+
+Affected communities, national governments and international organizations participated in relief and recovery. Local knowledge was essential to identifying immediate needs and restoring livelihoods.
+
+The disaster encouraged the establishment of an Indian Ocean tsunami warning system in 2005. The system became fully operational in 2011.
+
+### Lasting Influence
+
+The disaster demonstrated that technical warning capabilities must be accompanied by effective communication, public preparedness and local response capacity.
+
+The humanitarian response was a separate historical development from the Meridian Accords, which had been established earlier in the year.
+
+**HISTORICAL SIGNIFICANCE**
+
+The tsunami reinforced the importance of accessible warnings, local preparedness and international humanitarian cooperation.
+
+## 2005 — Hurricane Katrina
+
+In August 2005, Hurricane Katrina struck the United States Gulf Coast. Levee failures inundated approximately eighty percent of New Orleans. Revised assessments attribute 1,392 deaths to the hurricane, and hundreds of thousands of people were displaced.
+
+### Emergency Management
+
+The disaster exposed serious weaknesses in evacuation planning, infrastructure protection and coordination between public authorities. Residents without reliable transport or access to assistance faced particular difficulties.
+
+Recovery involved prolonged efforts to restore housing, employment and essential services. The consequences continued long after the immediate emergency.
+
+### Logistics and Accountability
+
+Professional discussions in the following years emphasized independently retained records and auditable supply arrangements. Emergency managers and logistics specialists sought ways to establish what assistance had been dispatched, received and distributed.
+
+**HISTORICAL SIGNIFICANCE**
+
+Katrina demonstrated that emergency preparedness depends on practical access to assistance, effective coordination and accountability as well as technical capability.
+
+## 2006–2007 — The Pacific Service Compatibility Declaration
+
+Selected Japanese and Philippine service organizations developed an independent approach to cooperation in maintaining essential services.
+
+### Local Capability
+
+Participants emphasized local maintenance expertise, independent documentation and the ability to select suitable commercial providers.
+
+The declaration represented professional cooperation rather than national policy. It did not establish a new governmental authority or require participation in the Meridian Accords.
+
+**HISTORICAL SIGNIFICANCE**
+
+The declaration demonstrated that international cooperation could develop through independent civilian institutions and different professional traditions.
+
+## 2007 — The Wren Sound Service Interruption
+
+The British coastal district of Wren Sound experienced a prolonged winter service interruption. Local authorities and service providers organized recovery with temporary outside technical assistance.
+
+### Recovery and Review
+
+Public reviewers praised the availability of independently retained records. Questions nevertheless remained about the responsibilities of subcontractors after their temporary assignments ended.
+
+The episode provided a practical example of outside assistance complementing local preparedness without replacing local responsibility.
+
+**HISTORICAL SIGNIFICANCE**
+
+Wren Sound illustrated the value of maintaining independent records and technical capability when outside assistance is required.
+
+## 2007–2009 — The Global Financial Crisis
+
+Falling housing prices in the United States and losses on mortgage-related assets contributed to a financial crisis that intensified with the bankruptcy of Lehman Brothers in September 2008.
+
+### Economic and Social Consequences
+
+The crisis spread internationally. Households experienced unemployment, foreclosure and financial insecurity, while businesses faced restricted credit and declining demand. Governments adopted different measures to stabilize financial institutions and support economic recovery.
+
+### Corporate Consolidation
+
+Emergency logistics and communications contracts remained comparatively stable within the wider commercial environment. Well-capitalized companies acquired smaller specialist businesses and their long-term institutional contracts.
+
+Vantrell Group expanded through acquisitions and restructuring during 2007–2009. Cindrix began a broader period of diversification involving logistics, business services, digital payments and computing that continued into the following decade.
+
+Northreach acquired its Herefordshire property in 2008 and opened its European satellite compound in 2009, following a period of staged redevelopment.
+
+Some acquisitions preserved employment and specialist services. Others raised concerns about reduced competition and the availability of alternative suppliers.
+
+**HISTORICAL SIGNIFICANCE**
+
+The financial crisis intensified public scrutiny of commercial concentration and the resilience of essential services during economic instability.
+
+## 2009–2010 — The Accountability Wave
+
+Public reviews in several jurisdictions examined contracting practices, data retention and emergency powers. Investigations identified waste and conflicts of interest, and selected reforms strengthened procurement transparency and civilian oversight.
+
+### The Service Independence Inquiry
+
+Separate British and Canadian public reviews produced comparative findings concerning the ability of public authorities to maintain essential services when commercial providers changed.
+
+The reviews examined whether authorities retained sufficient records, technical understanding and access to alternative suppliers when a contractor withdrew, changed ownership or failed to meet contractual obligations.
+
+Some authorities revised their procurement practices. Others struggled to finance independent technical capability during a period of economic uncertainty.
+
+### Connected Infrastructure
+
+Cybersecurity incidents during the period also demonstrated the vulnerability of increasingly connected infrastructure. Public institutions faced the challenge of improving security while retaining the ability to scrutinize and replace the organizations providing essential technical services.
+
+### Lasting Influence
+
+By 2026, the Service Independence Inquiry remains a useful public reference for assessing contractual resilience and institutional accountability. Its findings did not establish that outsourcing was inherently improper or produce uniform reforms across all jurisdictions.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Accountability Wave established practical public criteria for examining the relationship between essential services, commercial dependence and independent oversight.
