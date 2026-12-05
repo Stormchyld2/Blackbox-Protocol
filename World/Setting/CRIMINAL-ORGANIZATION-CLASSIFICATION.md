@@ -68,7 +68,7 @@ Creator-approved classification and development direction, not yet named or hist
 | Candidate | Primary activity | Secondary activity |
 |---|---|---|
 | [Braća Vuković — The Vuković Brothers](../../History/Core/Organizations/BRACA-VUKOVIC.md) (approved) | Arms trafficking | Drug trafficking |
-| Russian commercial network | Financial crime | Political corruption |
+| [Orlov Capital](../../History/Core/Organizations/ORLOV-CAPITAL.md) (approved) | Financial crime | Political corruption, industrial espionage |
 | [Volchya Bratva — The Wolf Brotherhood](../../History/Core/Organizations/VOLCHYA-BRATVA.md) (approved) | Racketeering | Extortion, contract killing, organized theft |
 | Hong Kong criminal association | Racketeering | Illegal gambling, financial crime |
 | Independent cybercrime network | Organized cybercrime | Financial crime, digital extortion |
@@ -77,9 +77,9 @@ Creator-approved classification and development direction, not yet named or hist
 
 Use authentic names and independent fictional histories; no implication of real organizations, governments or populations. Further names, locations, founders and histories require canonical reconciliation and approval before publication. Worldwide roster size is a planning constraint, not a quota. Website publication remains deferred until faction reconciliation is complete.
 
-OF04.1: Serbian dossier approved and recorded; remaining candidates are not established canon.
+OF04.1: Serbian dossier approved and recorded.
 
-OF04.3: Russian syndicate dossier approved; creator accepted reported fictional name overlap. OF04.2 remains pending.
+OF04.3: Russian syndicate dossier approved; creator accepted reported fictional name overlap. OF04.2: Orlov Capital expanded dossier approved and recorded.
 
 ## Expanded dossiers and three-era evolution — creator direction 2026-12-05
 
@@ -97,6 +97,6 @@ The creator authorizes the historical development assistant to select which orga
 
 ## Creator-mandated survival exception — 2026-12-05
 
-During Signal Lost, Volchya Bratva (The Wolf Brotherhood) takes over the Russian financial crime organization currently proposed as Orlov Capital. The Wolf Brotherhood survives as the stronger combined organization and one of the strongest surviving criminal-derived factions entering Dead Zone; Orlov ceases independent existence. This outcome is fixed by creator direction and overrides delegated survival selection for these two organizations. Orlov's Core name and dossier remain pending approval. No Core affiliation is implied. Exact takeover date, circumstances, leadership, surviving assets, transformed identity and territorial reach must be developed and reconciled with existing regional canon. Do not assume all pre-collapse assets survive. Keep future outcomes out of Core public material. Other organizations remain subject to delegated survival selection.
+During Signal Lost, Volchya Bratva (The Wolf Brotherhood) takes over the Russian financial crime organization currently proposed as Orlov Capital. The Wolf Brotherhood survives as the stronger combined organization and one of the strongest surviving criminal-derived factions entering Dead Zone; Orlov ceases independent existence. This outcome is fixed by creator direction and overrides delegated survival selection for these two organizations. Orlov Capital's Core dossier is approved. Formal absorption occurs in 2039. Core corporate instability is publicly documented; restricted relationship details belong in GM-only dossiers. Exact later leadership, surviving assets and territorial reach require regional reconciliation. Do not assume all pre-collapse assets survive. Keep future outcomes out of Core public material. Other organizations remain subject to delegated survival selection.
 
 Creator clarification: Volchya Bratva retains its canonical name and continuing organizational identity throughout Core, Signal Lost and Dead Zone. Absorption of Orlov does not create a renamed or independent successor organization. Preserve the continuing faction ID when assigned.
