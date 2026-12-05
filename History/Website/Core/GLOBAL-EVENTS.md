@@ -851,7 +851,7 @@ Daniel Rusk, a crane operator and shop steward, represented workers concerned ab
 
 The administrative review that resulted in the removal of several officials was distinct from the continuing records-access litigation. The Meridian Records Petition secured limited releases during 2001–2003, providing a firmer basis for public examination of the controversy.
 
-Public reporting had established that a junior analyst raised concerns during procurement and encountered institutional resistance. The analyst's identity and specific findings were not publicly established.
+As reported during the earlier dispute, a junior analyst had raised concerns during procurement and encountered institutional resistance. The limited releases did not provide a complete account of the original decision-making process.
 
 ### Lasting Influence
 
@@ -893,7 +893,7 @@ The published agreement recognized the continuing responsibilities of participat
 
 The existence of restricted annexes was publicly acknowledged, although their contents were not generally available.
 
-### Domestic Reservations, 2004–2005
+### The Domestic Reservations Debate, 2004–2005
 
 Parliamentary discussions and professional commentary examined records custody, contractor responsibilities and domestic authority. Some institutions sought stronger guarantees before participating; others considered the framework a practical means of arranging assistance.
 
@@ -935,7 +935,7 @@ Recovery involved prolonged efforts to restore housing, employment and essential
 
 ### Logistics and Accountability
 
-Professional discussions in the following years emphasized independently retained records and auditable supply arrangements. Emergency managers and logistics specialists sought ways to establish what assistance had been dispatched, received and distributed.
+Professional associations of emergency managers and logistics specialists called for independently retained records and auditable supply arrangements. Emergency managers and logistics specialists sought ways to establish what assistance had been dispatched, received and distributed.
 
 **HISTORICAL SIGNIFICANCE**
 
@@ -983,7 +983,7 @@ Emergency logistics and communications contracts remained comparatively stable w
 
 Vantrell Group expanded through acquisitions and restructuring during 2007–2009. Cindrix began a broader period of diversification involving logistics, business services, digital payments and computing that continued into the following decade.
 
-Northreach acquired its Herefordshire property in 2008 and opened its European satellite compound in 2009, following a period of staged redevelopment.
+Northreach developed British and European business relationships in 2007, acquired its Herefordshire property in 2008 and opened its European satellite compound in 2009 following staged redevelopment.
 
 Some acquisitions preserved employment and specialist services. Others raised concerns about reduced competition and the availability of alternative suppliers.
 
@@ -995,7 +995,7 @@ The financial crisis intensified public scrutiny of commercial concentration and
 
 Public reviews in several jurisdictions examined contracting practices, data retention and emergency powers. Investigations identified waste and conflicts of interest, and selected reforms strengthened procurement transparency and civilian oversight.
 
-### The Service Independence Inquiry
+### The Service Independence Inquiry, 2009–2010
 
 Separate British and Canadian public reviews produced comparative findings concerning the ability of public authorities to maintain essential services when commercial providers changed.
 
@@ -1013,4 +1013,4 @@ By 2026, the Service Independence Inquiry remains a useful public reference for 
 
 **HISTORICAL SIGNIFICANCE**
 
-The Accountability Wave established practical public criteria for examining the relationship between essential services, commercial dependence and independent oversight.
+The Service Independence Inquiry established practical public criteria for examining the relationship between essential services, commercial dependence and independent oversight.
