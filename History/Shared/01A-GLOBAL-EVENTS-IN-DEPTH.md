@@ -400,3 +400,8 @@ Public events remain subject to the current creator-approved disclosure boundary
 **New in this draft (proposed):** the framing of the setting's history as one "recurring argument" between continuity and accountability; the Port Meridian terminals still operating in 2026; North Atlantic Relay engineers as living witnesses; the specific "local echo" placements of Heritage events beside global ones; Strait Lantern as a live political memory for Filipino characters; the 2026 "where the past surfaces" table.
 
 
+
+
+## Accountability history source
+
+For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
