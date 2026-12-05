@@ -1,6 +1,6 @@
 # Secondary corporate histories — Core 2026
 
-Approved by Jason in conversation, 2026-12-03. Public-facing setting history; no mechanical changes. Editorial note: Vitalis co-founder Marcus Bell shares a name with an existing Cindrix director; identity reconciliation remains pending before publication. Do not infer a relationship.
+Approved by Jason in conversation, 2026-12-03. Public-facing setting history; no mechanical changes.
 
 ## Blackgate Armory
 
@@ -69,7 +69,7 @@ Blackgate is an established secondary retailer rather than a major defense contr
 *Supporting those who care.*
 
 - Founded: 1994
-- Founders: Dr. Elaine Porter and Marcus Bell
+- Founders: Dr. Elaine Porter and Marcus Ellison
 - Headquarters: Indianapolis, Indiana
 - CEO: Rebecca Lawson
 - Ownership: Privately held
@@ -78,7 +78,7 @@ Blackgate is an established secondary retailer rather than a major defense contr
 
 ### Founding and early development
 
-Vitalis Medical Supply was founded in Indianapolis in 1994 by Dr. Elaine Porter, a physician with experience in outpatient medicine, and Marcus Bell, a healthcare procurement specialist.
+Vitalis Medical Supply was founded in Indianapolis in 1994 by Dr. Elaine Porter, a physician with experience in outpatient medicine, and Marcus Ellison, a healthcare procurement specialist.
 
 The founders identified a recurring problem among smaller healthcare organizations. Independent medical practices, rural clinics and outpatient facilities frequently lacked the purchasing power of major hospital networks, making routine procurement expensive and unreliable.
 
