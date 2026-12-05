@@ -21,7 +21,7 @@ This history describes **the shared world as of January 1, 2026**, before indivi
 ### Historical conventions
 
 - **Shared history:** Events that broadly parallel real-world history, sometimes with fictional differences in consequences.
-- **Divergent history:** Events invented for this setting, including the Blackbox program, fictional corporations, agreements, incidents, and individuals.
+- **Divergent history:** Events invented for this setting, including fictional corporations, agreements, incidents, and individuals.
 - **Public record:** What an informed resident of the setting could reasonably learn from reporting, archives, court records, and historical scholarship.
 - **Contested record:** Events whose causes or interpretation remain debated in-world. A disputed allegation is not automatically true.
 
@@ -51,7 +51,7 @@ The Soviet Union's dissolution reshaped international relations and public insti
 
 ## 1992: The First Continuity Contracts
 
-A series of restricted procurement agreements creates common technical standards for secure communications, archival redundancy, transport coordination, and emergency supply chains. Oversight is conducted through national channels, but the cross-border nature of the work makes responsibility difficult to trace.
+A series of procurement agreements creates common technical standards for secure communications, archival redundancy, transport coordination, and emergency supply chains. Oversight is conducted through national channels, but the cross-border nature of the work makes responsibility difficult to trace.
 
 Some contractors deliver extraordinary results. Others win contracts through political relationships or exaggerated capabilities. Early auditors warn that the division of responsibility between governments and private operators is becoming too complex for conventional review.
 
@@ -59,7 +59,7 @@ Some contractors deliver extraordinary results. Others win contracts through pol
 
 The end of the Cold War releases experienced engineers, analysts, logistics officers, and security professionals into civilian markets. New companies emerge; established firms acquire specialist divisions; venture capital moves into dual-use technologies.
 
-**Cindrix** begins its ascent through communications, systems integration, and infrastructure services. **Veydran** expands research in biotechnology, advanced materials, and medical systems. **Vantrell Group** develops a growing network of financing, investment, and strategic acquisitions. These corporations are not founded as arms of Blackbox, nor do they share a single agenda. Their eventual involvement emerges through ordinary business growth, acquisitions, contracts, and personal decisions.
+**Cindrix** begins its ascent through communications, systems integration, and infrastructure services. **Veydran** expands research in biotechnology, advanced materials, and medical systems. **Vantrell Group** develops a growing network of financing, investment, and strategic acquisitions. These corporations have distinct commercial origins and do not share a single agenda. Their growth reflects acquisitions, contracts and personal decisions.
 
 Vantrell Group's financing activities draw scrutiny from some regulators. Cindrix wins praise for restoring communications during regional emergencies. Veydran's research partnerships produce valuable medical applications. The reputations of all three remain mixed and contested.
 
@@ -178,9 +178,9 @@ A whistleblower provides journalists and investigators with evidence that a cont
 
 Public hearings, court proceedings, independent reporting, and official investigations follow. Some officials resign. Several people face criminal prosecution. Some accusations are dismissed after review; others are substantiated. Reforms restrict access, require better audit trails, and establish new independent reporting obligations.
 
-The public learns of the contractor's misconduct and the existence of several classified continuity arrangements, but not their restricted internal records.
+Public proceedings establish the contractor's unlawful monitoring and the resulting accountability measures.
 
-The Affair also deepens divisions among personnel connected to Blackbox. Reformers demand stronger oversight; security advocates warn against dismantling essential capabilities; opportunists attempt to shift blame and consolidate control.
+Public debate intensifies: reformers demand stronger oversight, while service administrators warn against dismantling essential lawful capabilities.
 
 ## 2017: Public oversight debates
 
@@ -238,7 +238,7 @@ A major disagreement emerges: should governments reduce dependence on private co
 
 The world enters 2025 with functioning institutions and unresolved tensions. Several international flashpoints remain active; economic competition intensifies; infrastructure security becomes a major public concern. Political coalitions fracture and reform. New civic groups emerge alongside cynical actors seeking to profit from distrust.
 
-The fictional **Orion Data Dispute** begins when records from a defunct technology contractor surface in multiple countries. Some files concern ordinary procurement. Others appear to reference obsolete Blackbox access procedures. The documents' provenance is incomplete, and forged material circulates alongside authentic records.
+The fictional **Orion Data Dispute** begins when records from a defunct technology contractor surface in multiple countries. Some files concern ordinary procurement. Others contain disputed technical and administrative references. The documents' provenance is incomplete, and forged material circulates alongside authentic records.
 
 Independent journalists, government investigators, corporate compliance teams, and criminal brokers all attempt to determine what is real. No single faction possesses the full archive.
 
@@ -332,7 +332,7 @@ These organizations are neither secret rulers nor predetermined villains. Indivi
 
 Journalists, unions, universities, nonprofit organizations, neighborhood associations, faith communities, professional bodies, open-source researchers, and local businesses shape events. Their work can reveal misconduct, prevent harm, challenge official narratives, or produce mistakes of its own.
 
-Criminal networks exploit the same global systems used by legitimate actors. Their activities range from local fraud and smuggling to sophisticated financial crime. They are not assumed to be extensions of Blackbox.
+Criminal networks exploit the same global systems used by legitimate actors. Their activities range from local fraud and smuggling to sophisticated financial crime. Their activities and affiliations must be assessed on evidence.
 
 ## Institutional dependence
 
@@ -343,7 +343,7 @@ Public records describe a diverse landscape of contracts, technical standards, p
 An informed resident knows the Cold War ended, digital networks transformed society, and major security crises reshaped policy. Public reporting on Harrowgate and Greybridge offers a starting point for historical research.
 
 
-Researchers can find disconnected clues: unusual procurement histories, obsolete communications standards, overlapping corporate boards, archival gaps, conflicting testimony, and references to the Meridian Accords. Many clues have mundane explanations. Others point toward genuine misconduct or classified continuity arrangements.
+Researchers can find disconnected clues: unusual procurement histories, obsolete communications standards, overlapping corporate boards, archival gaps, conflicting testimony, and references to the Meridian Accords. Many clues have mundane explanations. Others may substantiate specific misconduct.
 
 Historical sources may disagree for legitimate reasons. An official report can be incomplete without being intentionally deceptive. A whistleblower can be truthful about one incident but mistaken about its wider meaning. A corporation can withhold information for lawful confidentiality while an individual employee conceals a crime.
 
@@ -454,8 +454,8 @@ For most people, history is something they learn in school or hear about in the 
 - **1994 — Rwandan genocide (real).** A historical catastrophe that must be treated with gravity, not as an invented Blackbox plot. It becomes one of many real examples discussed by public-policy scholars considering the limits of international intervention.
 - **1995 — North Atlantic Relay Exercise (fictional).** A multinational communications-continuity exercise becomes a professional touchstone for a generation of engineers and officials. Its publicly described purpose is emergency interoperability; disagreement about cost and jurisdiction follows.
 - **1997 — Asian financial crisis (real).** Banking failures and economic contagion inform later fictional continuity contracts designed to keep essential transactions and infrastructure operating.
-- **1998 — Port Meridian Contract Dispute (fictional).** Publicly described as a dispute over emergency logistics procurement, subcontracting, and record access. Litigation, professional reputations, and parliamentary questions continue into the following decade. Public records do not establish the full classified decision chain.
-- **1999–2000 — Y2K transition (real).** Governments and businesses invest in software and infrastructure readiness. In the setting, fictional continuity contractors expand their services during the same period, but the successful calendar rollover is not attributed to a single secret program.
+- **1998 — Port Meridian Contract Dispute (fictional).** Publicly described as a dispute over emergency logistics procurement, subcontracting, and record access. Litigation, professional reputations, and parliamentary questions continue into the following decade. The complete record was not made public.
+- **1999–2000 — Y2K transition (real).** Governments and businesses invest in software and infrastructure readiness. In the setting, fictional continuity contractors expand their services during the same period, alongside many other public and private organizations.
 
 ### 2001–2010: security, disaster, and accountability
 
@@ -589,7 +589,7 @@ A visitor might find productive farms, generous hospitality, capable volunteers,
 
 **Contractor authority versus public accountability.** From Port Meridian through Greybridge, disputes concern whether private organizations can perform emergency functions without escaping public scrutiny. Lawyers, engineers, workers, and elected officials may disagree in good faith.
 
-**Resilience versus dependency.** Communities want reliable systems, but dependence on a single contractor, proprietary component, or remote supply route can make them vulnerable. This debate connects global Blackbox institutions to small towns without requiring a hidden master plan.
+**Resilience versus dependency.** Communities want reliable systems, but dependence on a single contractor, proprietary component, or remote supply route can make them vulnerable. This debate connects international contracting and infrastructure policy to small towns.
 
 **Property rights versus community obligations.** Heritage Ranch illustrates how voluntary communal agreements can become contentious when employment, housing, education, family ties, and religious membership overlap.
 
