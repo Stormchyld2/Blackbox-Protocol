@@ -944,6 +944,27 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Concurrent main history; section-level disclosure and era review required before public export."
+    },
+    {
+      "path": "History/Core/Organizations/BLACK-WIRE-UNION.md",
+      "classification": "player_safe_candidate",
+      "earliestYear": 2026,
+      "rawPublicExport": false,
+      "reason": "Core public-history candidate; section review and publication screening required; no raw export."
+    },
+    {
+      "path": "History/GM-Classified/BLACK-WIRE-UNION-GM.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restricted Black-Wire history or future continuity; no Core public disclosure."
+    },
+    {
+      "path": "History/Signal-Lost/BLACK-WIRE-UNION-CONTINUITY.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Restricted Black-Wire history or future continuity; no Core public disclosure."
     }
   ]
 }
