@@ -689,7 +689,7 @@ The resulting controversy developed into a broader public discussion concerning 
 
 Subsequent investigations identified irregularities that resulted in the removal of several officials from their positions.
 
-Public reporting also established that a junior analyst had attempted to raise concerns during the procurement process but had encountered institutional resistance.
+Public reporting continued to examine procurement decisions and access to relevant documentation.
 
 Although the investigations clarified several aspects of the controversy, they did not resolve every allegation.
 
