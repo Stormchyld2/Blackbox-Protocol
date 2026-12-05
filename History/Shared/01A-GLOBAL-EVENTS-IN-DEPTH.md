@@ -13,6 +13,8 @@
 
 ### Two kinds of event
 
+Fictional events include public contracts, exercises, accords, scandals and hearings. They accompany real history without secretly causing it.
+
 The Core world is Earth with an altered past. Almost everything that happened in the real world still happened. This document follows both strands at once:
 
 - **Real events** are the great shocks of the last six decades: crises, wars, disasters, revolutions, crashes and pandemics. They happened. They were caused by the people and forces that caused them in our world. In the setting, they matter because of what they taught people and how institutions responded.
@@ -126,6 +128,8 @@ Between April and July 1994, around 800,000 people, mostly Tutsi along with mode
 A multinational communications exercise shows that civilian and government teams from several countries can restore limited essential connectivity after simulated failures. Published accounts praise its redundancy. They also record a dispute over who owned the maintenance records for the shared equipment, a seemingly minor quarrel that later reporting traces forward into the custody problems of the 2010s. Engineers who took part are now in their fifties and sixties; some will talk.
 
 ### 1996–1997 — The civilian boundary debate (fictional)
+
+Legislators, inspectors and civil-liberties groups raise concerns about procurement secrecy and private responsibilities. Oversight reforms vary by jurisdiction.
 
 
 ### 1997 — The Asian financial crisis (real)
@@ -270,7 +274,7 @@ Several countries review foreign ownership of critical infrastructure and access
 
 ### 2024 — The Greybridge Hearings (fictional)
 
-Parliamentary and congressional inquiries in several countries, grouped in international reporting as the **Greybridge Hearings**, examine emergency contracting, revolving-door appointments and improper access to public data. They find misconduct and effective oversight in roughly equal measure. Some companies lose contracts; others are cleared. The hearings do **not** reveal the Blackbox Protocol as a single coherent organisation, because it is not one. The open question they leave is the one 2026 politics is still arguing about: should governments reduce dependence on private continuity systems even if the transition temporarily raises risk, or reform them while keeping them running?
+Parliamentary and congressional inquiries in several countries, grouped in international reporting as the **Greybridge Hearings**, examine emergency contracting, revolving-door appointments and improper access to public data. They find misconduct and effective oversight in roughly equal measure. Some companies lose contracts; others are cleared. The hearings document specific contracts and institutional responsibilities rather than establishing a universal explanation. The open question they leave is the one 2026 politics is still arguing about: should governments reduce dependence on private continuity systems even if the transition temporarily raises risk, or reform them while keeping them running?
 
 **Local echo.** The same year, a regional preparedness forum in Texas exposes disagreements inside Heritage Ranch over cooperation with outsiders, and in 2025 former members' complaints become a subject of local reporting. These are clues, not proof of anything.
 
@@ -286,6 +290,8 @@ The fictional Orion Data Dispute concerns records from a defunct contractor, inc
 
 ### A world that still works
 
+Ordinary life continues: schools open, aircraft fly, ports operate, farmers plant, businesses hire and courts sit. No future collapse is predetermined.
+
 
 ### How the past shows up in 2026
 
@@ -294,12 +300,14 @@ The events in this history are not just background. They live in the present in 
 | Event | Where it surfaces in 2026 |
 |---|---|
 | Cuban Missile Crisis, Cold War civil defence | Old shelters, emergency broadcast tests, family stories, declassified papers |
+| 1962 | Cuban Missile Crisis | Public emergency preparedness |
+| 1963–74 | Hotline, détente, civil defence | Public oversight debates |
 | 1973 and 1979 oil shocks | Arguments about fuel reserves; who holds them and on what terms |
 | Chernobyl, Fukushima | Debates over independent monitoring and who to trust in an emergency |
 | Soviet dissolution, contractor economy | Corporate origin stories; retirees with long memories and NDAs |
 | Port Meridian (fictional) | The standard example of secrecy protecting itself; sealed records |
 | Indian Ocean tsunami, Katrina | Emergency-management doctrine; auditable logistics; local-first response |
-| Meridian Accords (fictional) | Treaty text in public; classified annexes rumoured about |
+| Meridian Accords (fictional) | Published agreement; existence of restricted annexes publicly acknowledged |
 | Financial crisis | Distrust of contractors who seemed protected from risk; Vantrell Group's growth |
 | Cascadia Review (fictional) | The case for local capacity over central systems |
 | Harrowgate (fictional) | Court records, the whistleblower's legacy, reformed audit rules |
@@ -384,6 +392,8 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 ---
 
 ## Reconciliation register for this draft
+
+Public events remain subject to the current creator-approved disclosure boundary. Proposed additions require reconciliation before publication.
 
 
 **New in this draft (proposed):** the framing of the setting's history as one "recurring argument" between continuity and accountability; the Port Meridian terminals still operating in 2026; North Atlantic Relay engineers as living witnesses; the specific "local echo" placements of Heritage events beside global ones; Strait Lantern as a live political memory for Filipino characters; the 2026 "where the past surfaces" table.
