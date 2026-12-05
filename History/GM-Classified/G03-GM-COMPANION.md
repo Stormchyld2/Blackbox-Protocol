@@ -20,8 +20,8 @@ All twelve sovereign dossiers and French Guiana's territorial profile are creato
 - Brazil and Argentina: BR-F01, BR-F02, AR-F01 and AR-F04 offer commercial disputes, industrial autonomy and archival investigation. No hidden sponsor assigned. SA-F01 remains a civilian exchange.
 - Chile and Paraguay: CL-F01, CL-F03, PY-F03 and PY-F04 support rescue, astronomical research, field-station governance and energy access. No intelligence installation or compulsory military involvement established.
 - Uruguay: UY-F03 and UY-F07 remain independent exploration and scientific achievements; GM01 does not retroactively affiliate their participants.
-- Colombia: Cártel de los Barragán, Salcedo and Los Montañeros retain the periods and relationships in CO-F01/02/08. No new alliance or common sponsor is adopted. Glass Ledger Prosecutions remain a distinct case.
-- Ecuador, Peru and Bolivia: preserve La Costera (EC-F07) and Hermanos Villacorta (PE-F07) as separate entities; BO-F06 remains an independent missing-person investigation. PE-F04 is an archaeological mystery, not an established anomaly.
+- Colombia: Cártel de los Barragán and Salcedo retain the periods and relationships in CO-F01/02. CO-F08 remains an independent investigation without an established named faction. No new alliance or common sponsor is adopted. Glass Ledger Prosecutions remain a distinct case.
+- Ecuador, Peru and Bolivia: preserve EC-F07 as an independent investigation without an established named faction, separate from Hermanos Villacorta (PE-F07); BO-F06 remains an independent missing-person investigation. PE-F04 is an archaeological mystery, not an established anomaly.
 - Venezuela: Cártel Valderrama (VE-F08) and Estuary Accounts Affair (VE-F06) remain distinct unless their owning histories specify otherwise. No covert role in actual political crises or territorial disputes.
 - Guyana, Suriname and French Guiana: GY-F05, GY-F07, SR-F07 and GF-F07 offer independent commercial and criminal investigations. Paramaribo Exports and Réseau Delatour have no established alliance. SA-F03 remains a civilian skills and supply network. No secret control of offshore oil, rainforest research or cultural institutions is established.
 
@@ -33,3 +33,5 @@ References: G03 regional overview and national dossiers; G01/G02 GM companions; 
 
 
 **OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+**OF02 roster reduction (2026-12-05):** Creator-directed removal of the named faction associated with CO-F08 and EC-F07 (both named factions). Retain the underlying investigations and dates; do not treat the removed identities as active or historical canonical organizations.
