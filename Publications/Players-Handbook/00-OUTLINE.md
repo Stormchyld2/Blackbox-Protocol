@@ -459,6 +459,8 @@ Benchmark: CoC's Keeper chapter sits in its core book; D&D and Pathfinder split 
 | 22.7 | Early warning signs | DN 8.3 (per scenario) | Ready |
 | 22.8 | Beyond the Blackbox Protocol era: Signal Lost and Dead Zone | F02.01; DN 8.1–8.3; setting books | Ready (pointer) |
 
+**Historical narrative insert (placement within Chapter 22 provisional; existing section numbering retained):** [Security, Cooperation and Economic Uncertainty, 2001–2010](Chapters/22-history-2001-2010.md) — DRAFTED, GE03.6; adapted from the reconciled GE03 public history in `History/Website/Core/GLOBAL-EVENTS.md`, HW-05 and HW-06. Final publication verification pending. Integrate with the other historical periods during chapter assembly; no separate canon authority.
+
 ### Chapter 23 — Campaigns in the Blackbox Protocol era
 
 | § | Subheading | Source | Status |
