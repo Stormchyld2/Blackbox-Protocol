@@ -71,7 +71,7 @@ Creator-approved classification and development direction, not yet named or hist
 | [Orlov Capital](../../History/Core/Organizations/ORLOV-CAPITAL.md) (approved) | Financial crime | Political corruption, industrial espionage |
 | [Volchya Bratva — The Wolf Brotherhood](../../History/Core/Organizations/VOLCHYA-BRATVA.md) (approved) | Racketeering | Extortion, contract killing, organized theft |
 | [Lung Sing Society](../../History/Core/Organizations/LUNG-SING-SOCIETY.md) (approved) | Racketeering | Illegal gambling, financial crime |
-| Independent cybercrime network | Organized cybercrime | Financial crime, digital extortion |
+| [Black-Wire Union](../../History/Core/Organizations/BLACK-WIRE-UNION.md) (approved) | Organized cybercrime | Financial crime, industrial espionage, digital extortion |
 | Independent trafficking network | Human trafficking | Human smuggling, document fraud |
 | Fictional terrorist organization | Terrorism | Illicit financing |
 
@@ -102,3 +102,6 @@ During Signal Lost, Volchya Bratva (The Wolf Brotherhood) takes over the Russian
 Creator clarification: Volchya Bratva retains its canonical name and continuing organizational identity throughout Core, Signal Lost and Dead Zone. Absorption of Orlov does not create a renamed or independent successor organization. Preserve the continuing faction ID when assigned.
 
 OF04.4: Lung Sing Society expanded dossier approved and recorded; name collision screening pending.
+
+
+OF04.5: Black-Wire Union expanded dossier and twelve fictional composite cases approved and recorded. Public website organization profiles planned after faction reconciliation; publish public-only history through January 2026. Name and source screening remain pending. Real historical inspiration must be fictionalized with distinct names and identifying circumstances; preserve actual historical responsibility. Maintain private editorial source references when verified.
