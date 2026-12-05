@@ -2,7 +2,7 @@
 Player-safe historical expansion; real events are identified as real and fictional divergences as fictional. Fictional institutions did not cause real catastrophes.
 
 ## 1962–1989
-**1962 Cuban Missile Crisis (real).** Nuclear brinkmanship exposes fragile communications and the consequences of mistaken assumptions. Kennedy and Khrushchev remain historical figures, not fictional conspirators. Fictional Project Looking Glass researchers subsequently study distributed decision-making and preservation of civilian services. Public consequence: civil-defense planning gains legitimacy, though secrecy invites distrust.
+**1962 Cuban Missile Crisis (real).** Nuclear brinkmanship exposes fragile communications and the consequences of mistaken assumptions. Kennedy and Khrushchev remain historical figures, not fictional conspirators. Public emergency-planning research increasingly considers distributed decision-making and preservation of civilian services. Public consequence: civil-defense planning gains legitimacy, though secrecy invites distrust.
 
 **1973 oil shock (real).** Energy prices expose the dependence of transportation, hospitals, and agriculture on fuel. Fictional continuity theorists advocate fuel reserves and multiple supply routes. Labor organizations warn that privately held reserves can give contractors excessive leverage.
 
@@ -10,7 +10,7 @@ Player-safe historical expansion; real events are identified as real and fiction
 
 **1986 Chernobyl (real).** Delayed communication and radiological danger illustrate failures of emergency notification. Fictional architects debate independent verification networks, their cost, and the danger of bypassing elected oversight.
 
-**1989 Berlin Wall opens (real).** Changing security assumptions and the reorganization of institutions create both opportunity and uncertainty for the personnel who will later propose Blackbox activation.
+**1989 Berlin Wall opens (real).** Changing security assumptions and the reorganization of institutions create both opportunity and uncertainty for public institutions and technical specialists.
 
 ## 1990–2000
 **1991 Soviet dissolution (real).** The transition reshapes public institutions and prompts debate over emergency coordination.
@@ -21,16 +21,19 @@ Player-safe historical expansion; real events are identified as real and fiction
 
 **1997 Asian financial crisis (real).** Banking and currency shocks reveal cross-border dependencies. Fictional continuity contractors begin offering transaction and critical-service contingency planning.
 
-**1998 Port Meridian Contract Dispute (fictional).** Workers, contractors, officials, and journalists contest procurement access and record preservation. The public dispute continues for years; classified wrongdoing belongs in the GM history.
+**1998 Port Meridian Contract Dispute (fictional).** Workers, contractors, officials, and journalists contest procurement access and record preservation. The public dispute continues for years.
 
 ## 2001–2010
-**2001 September 11 attacks (real).** Public security priorities change. The fictional Blackbox legacy expands through contracts but does not explain or cause the attacks.
+**2001–2003 Meridian Records Petition (fictional).** Records-access litigation secures limited releases concerning Port Meridian; unresolved allegations remain distinct from documented findings.
+**2001 September 11 attacks (real).** Public security priorities change. Security and emergency-service contracting expands in the fictional setting; the attacks retain their real historical causes.
 
 **2004 Indian Ocean tsunami (real).** Humanitarian response and damaged infrastructure illustrate the need for local knowledge and coordination. The fictional Meridian Accords are an independent institutional development of the same period.
 
 **2005 Hurricane Katrina (real).** Evacuation, infrastructure, and accountability become central to emergency-management debate. Fictional professional associations call for auditable logistics chains.
 
 **2007–2009 financial crisis (real).** Budget pressure increases outsourcing while intensifying scrutiny of contractors. Displaced workers, homeowners, and small businesses are as important to this history as executives.
+
+**2009–2010 Service Independence Inquiry (fictional).** Separate British and Canadian public reviews examine whether essential services can continue when commercial providers change; some authorities revise procurement practices.
 
 ## 2011–2026
 **2011 Arab Spring and Fukushima (real).** Diverse political movements and a major nuclear disaster affect distinct countries; avoid one-size-fits-all narratives. Emergency communications, sovereignty, and transparency remain recurring public issues.
