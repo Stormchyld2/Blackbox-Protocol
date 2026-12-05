@@ -120,7 +120,7 @@ Opposition is substantial. Several democratic governments decline participation 
 
 Hurricane Katrina in 2005 prompted public debate about evacuation, infrastructure, logistics and local authority. Professional discussions emphasized independently retained records and auditable supply arrangements. The fictional Pacific Service Compatibility Declaration of 2006–2007 developed independently among selected Japanese and Philippine service organizations.
 
-## 2007–2008: Financial Shock
+## 2007–2009: Financial Shock
 
 The global financial crisis unfolds in broadly recognizable form. In the divergent setting, emergency logistics and communications contracts remain relatively stable while other sectors contract. This accelerates consolidation: well-capitalized firms purchase smaller specialist contractors and their long-term government agreements.
 
@@ -368,13 +368,14 @@ Characters can investigate public records, interview witnesses and examine compe
 | 1993–1994 | Contractor economy expands | Cindrix, Veydran, and Vantrell Group begin their divergent rise |
 | 1995 | North Atlantic Relay Exercise | Expansion gains support; audit weaknesses identified |
 | 1996–1997 | Civilian boundary debate | Uneven national oversight frameworks emerge |
-| 1998 | Port Meridian Contract Dispute | First major established abuse and secrecy-first cover-up |
+| 1998 | Port Meridian Contract Dispute | Public procurement irregularities and unresolved records-access questions |
 | 1999–2000 | Millennium transition | Continuity partnerships demonstrate value |
 | 2001 | September 11 attacks | Security priorities change; public and commercial capabilities expand |
+| 2001–2003 | Meridian Records Petition | Limited public records releases |
 | 2004 | Meridian Accords | Formalized international coordination standards |
 
-| 2007–2008 | Global financial crisis | Contractor consolidation and financial influence accelerate |
-| 2009–2010 | Accountability wave | Procurement and oversight reforms gain ground |
+| 2007–2009 | Global financial crisis | Contractor consolidation and financial influence accelerate |
+| 2009–2010 | Accountability wave; Service Independence Inquiry | Procurement and oversight reforms gain ground |
 | 2012 | Cascadia Continuity Review | Local resilience and interoperability shortcomings exposed |
 | 2013 | Surveillance debates | Public concern about contractor access increases |
 | 2016 | Harrowgate Affair | Illegal surveillance exposed; prosecutions and reforms follow |
