@@ -28,7 +28,7 @@ Read end to end, this history is one long argument between two reasonable positi
 
 ### What players can know
 
-Public knowledge in 2026 includes documented contractor misconduct, hearings, and the existence of some classified continuity arrangements. Their undisclosed origins, scope and internal records are not public knowledge. Rumour is not evidence.
+Public knowledge in 2026 includes documented contractor misconduct, hearings, published agreements and oversight debates. Rumour is not evidence.
 
 ---
 
@@ -142,7 +142,7 @@ Beginning with the collapse of the Thai baht in July 1997, currency and banking 
 
 A modernisation project at **Port Meridian (fictional)**, an international port, becomes a long public quarrel. Workers, rival bidders, local officials and journalists contest how the winning consortium got its advantage and why certain records were sealed. The port project itself is legitimate, and the new terminals still operate in 2026.
 
-**What the public knows.** Several officials were removed from their posts. A junior analyst tried to raise concerns and was blocked. Some records remain sealed. The beneficiaries were not all held accountable. **What the public does not know** belongs to the GM. Port Meridian is the first incident many 2026 journalists reach for when they want to illustrate secrecy protecting itself.
+**What the public knows.** Several officials were removed from their posts. A junior analyst tried to raise concerns and was blocked. Some records remain sealed. The complete record was not made public. Port Meridian is the first incident many 2026 journalists reach for when they want to illustrate secrecy protecting itself.
 
 ### 1999–2000 — The millennium transition (real, with fictional participation)
 
@@ -240,7 +240,7 @@ Cindrix expands into infrastructure and communications management. Veydran stren
 
 A whistleblower provides evidence of unlawful civilian monitoring by a contractor. Hearings, prosecutions and oversight reforms follow.
 
-**What the public learned.** The contractor's misconduct, and the existence of several classified continuity arrangements. **What it did not learn** is the undisclosed origins and full structure of those arrangements. Harrowgate is the most famous fictional scandal of the Core era. Nearly every adult in 2026 has an opinion on it, and the whistleblower remains a hero to some and a traitor to others.
+**What the public learned.** The contractor's unlawful monitoring and the resulting prosecutions, resignations and oversight reforms. Harrowgate is the most famous fictional scandal of the Core era. Nearly every adult in 2026 has an opinion on it, and the whistleblower remains a hero to some and a traitor to others.
 
 ### 2017 — Oversight debates (fictional)
 
