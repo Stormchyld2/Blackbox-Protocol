@@ -77,7 +77,7 @@ The Meridian Records Petition of 2001–2003 secured limited releases through re
 
 ## 1999–2000: The Millennium Transition
 
-The global Y2K effort creates extensive cooperation among governments, utilities, banks, telecommunications providers, and technology firms. In this setting, commercial continuity planners participate in some of that work, often through conventional contracts that do not reveal the Initiative's existence.
+The global Y2K effort creates extensive cooperation among governments, utilities, banks, telecommunications providers, and technology firms. In this setting, commercial continuity planners participate in some of that work, through conventional commercial contracts.
 
 The transition is largely successful. Supporters see evidence that coordinated resilience planning works. Critics argue that the same success has entrenched private operators within functions that require stronger democratic oversight.
 
@@ -170,7 +170,7 @@ A whistleblower provides journalists and investigators with evidence that a cont
 
 Public hearings, court proceedings, independent reporting, and official investigations follow. Some officials resign. Several people face criminal prosecution. Some accusations are dismissed after review; others are substantiated. Reforms restrict access, require better audit trails, and establish new independent reporting obligations.
 
-The public learns of the contractor's misconduct and the existence of several classified continuity arrangements, but not the complete historical structure linking them to the 1991 Initiative.
+The public learns of the contractor's misconduct and the existence of several classified continuity arrangements, but not their restricted internal records.
 
 The Affair also deepens divisions among personnel connected to Blackbox. Reformers demand stronger oversight; security advocates warn against dismantling essential capabilities; opportunists attempt to shift blame and consolidate control.
 
@@ -350,7 +350,7 @@ Characters can investigate public records, interview witnesses and examine compe
 | Year or period | Event | Historical consequence |
 |---|---|---|
 
-| 1963–1969 | Looking Glass research | Emergency coordination and accountability debates begin |
+| 1963–1969 | Civil-defense research | Emergency coordination and accountability debates begin |
 | 1970–1974 | Civilian oversight challenges | Several emergency-authority proposals are rejected or restricted |
 
 | 1984–1990 | Cold War transition planning | Cross-border public-private continuity proposal prepared |
@@ -386,7 +386,7 @@ Characters can investigate public records, interview witnesses and examine compe
 2. **Make alternate-history consequences traceable.** Significant changes should follow from decisions, institutions, economic incentives, technological limits, and earlier events.
 3. **Do not assign collective moral alignment.** Governments, corporations, militaries, communities, and regions contain people with differing motives and ethics.
 4. **Distinguish established facts from allegations.** False-flag operations, corruption, and covert actions require specific fictional evidence and responsible actors; they are not blanket assumptions.
-5. **Do not make Blackbox omnipotent.** The Initiative had a limited mandate; the Protocol became fragmented; no single institution controls the world.
+5. **Do not make Blackbox omnipotent.** No single institution controls the world.
 6. **Protect player agency.** The timeline ends at the start of 2026. Campaigns may change the course of subsequent events.
 7. **Respect regional specificity.** Global play requires authentic local perspectives, not generic geopolitical stereotypes. Future regional guides should be researched and, where possible, reviewed by people familiar with the cultures depicted.
 8. **Preserve era independence.** Core, Signal Lost, and Dead Zone share a historical foundation but must each support complete campaigns without requiring the others.
