@@ -11,7 +11,7 @@ The modernization of fictional Port Meridian brought genuine improvements to the
 
 Rival bidders questioned whether the winning consortium had enjoyed an improper advantage. Port workers faced reassignments and uncertainty about the terms of their employment. Daniel Rusk, a crane operator and shop steward, became a prominent representative of workers seeking answers. Their objections did not amount to opposition to every modernization project.
 
-An administrative review resulted in the removal of several officials from their positions. The complete record was not made public. The fictional Meridian Records Petition of 2001–2003 secured limited releases as part of the broader records-access litigation, but many questions remained unresolved.
+An administrative review resulted in the removal of several officials from their positions. Public reporting established that a junior analyst had raised concerns during procurement and encountered institutional resistance. The analyst's identity and specific internal findings were not publicly established. The complete record was not made public. The fictional Meridian Records Petition of 2001–2003 secured limited releases as part of the broader records-access litigation, but many questions remained unresolved.
 
 ### Meridian Records Petition, 2001–2003
 
@@ -59,4 +59,4 @@ The same questions of accountability apply to international assistance and secur
 
 ## Editorial boundary
 
-Player-safe companion to HW-05. The classified decision chain, internal objections, named restricted reviews and Kessler's private motivations remain in the GM account. Okafor is not publicly identified as the Port Meridian analyst. Public allegations are not treated as proven beyond established findings. New fictional public developments are working branch canon. No future collapse is implied.
+Player-safe companion to HW-05. The classified decision chain, specific internal objections and evidence beyond the publicly reported fact that a junior analyst raised concerns, named restricted reviews and Kessler's private motivations remain in the GM account. Okafor is not publicly identified as the Port Meridian analyst. Public allegations are not treated as proven beyond established findings. New fictional public developments are working branch canon. No future collapse is implied.
