@@ -1,6 +1,84 @@
+# CICA remediation register
+
+Baseline: `main` @ `6eb2030b` (2026-12-06). Source: independent canonical integrity and completeness audit (F-001 to F-021 and N-001 to N-010). This register records status only. It changes no rule. A finding closes only when the underlying problem is demonstrably corrected, not when a document is edited or CI is green.
+
+Statuses: OPEN, IN PROGRESS, CORRECTED (with commit and evidence), REQUIRES CREATOR DECISION, BLOCKED, SUPERSEDED.
+
+## Active branches and protected files (checked 2026-12-06)
+
+Remediation work does not edit these files while the branches are active.
+
+| Branch | Owner area | Files touched | Protected from remediation |
+|---|---|---|---|
+| `ge03-manuscript`, `ge04-manuscript`, `ge03-manuscript-development` | Global History | `History/Core/HW-07-*`, `History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`, `History/Reference/GE03-CROSS-ERA-AUDIT.txt`, `History/Website/Core/GLOBAL-EVENTS.md`, `Publications/Players-Handbook/00-OUTLINE.md`, `Publications/Players-Handbook/Chapters/22-history-2001-2010.md` | All listed files |
+| `qs01-publication-reconciliation` | F28 matrix and Quick Start | `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md`, `Publications/Quick-Start-Rules/QUICK-START-RULES.md`, `Publications/F29-Publication-Structure.md` | All listed files |
+| `chatgpt/r11-market-defaults` | Inventory engine | `World/Equipment-and-Commerce/MARKET-DEFAULTS-R11.json` | Not touched; F-010 stays with the owner |
+
+No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT.md`, `STARTING-INVENTORIES.md`, `ZERO-DAY-BRIEF.md`, `PREGENERATED-CHARACTERS.md`, F20, F21, `CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md`, HW-04, `02-NOTABLE-PEOPLE.md`).
+
+## Original findings
+
+| ID | Finding | Status at `6eb2030b` | Planned block | Authorization |
+|---|---|---|---|---|
+| F-001 | Classified 1962 and 1991 history in a public-facing section (`World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md:14`) | OPEN | 3 | Reword only to the established public-safe wording; else decision brief |
+| F-002 | Public history states a classified 1991 arrangement (`History/Core/HW-04-CONTINUITY-ECONOMY-PUBLIC-HISTORY.md:6`) | OPEN | 3 | Same |
+| F-003 | Register and gate omit lore files | OPEN | 3 | Authorized |
+| F-004 | Looking Glass named in a player-safe candidate (`History/Shared/02-NOTABLE-PEOPLE.md:5`) | OPEN | 3 | Same as F-001 |
+| F-005 | SL and DZ starting funds undefined | REQUIRES CREATOR DECISION | 6 | Decision brief |
+| F-006 | Agriculture and livestock numbers undefined | REQUIRES CREATOR DECISION | 6 | Decision brief |
+| F-007 | CI passes after large content loss | OPEN | 4 | Authorized |
+| F-008 | Kit availability check can never fail (`unavailableInEra` empty in all 352 kits) | OPEN | 4 | Authorized |
+| F-009 | No full manuscript (corrected: starter adventures and 10 pregens exist; unplaytested) | OPEN (publication work) | 6 | Tracked, not remediable here |
+| F-010 | 55% of Core products lack era availability and stock | BLOCKED on owner (R11 unmerged) | n/a | Owner workstream |
+| F-011 | DZ prices, stock, currencies unresolved | REQUIRES CREATOR DECISION | 6 | Decision brief |
+| F-012 | DZ data at 2051; era begins 2046 | REQUIRES CREATOR DECISION | 6 | Decision brief |
+| F-013 | Legacy catalogues unmarked; handoff cites them | OPEN | 2 | Authorized |
+| F-014 | Crafting Core-only and proposed; 45 conversions | REQUIRES CREATOR DECISION | 6 | Decision brief |
+| F-015 | Kit file says funds come from history (A2) | OPEN | 2 | Authorized (align to F07.1) |
+| F-016 | Core resolution has no `Rules/` owner | OPEN | 5 | Authorized |
+| F-017 | Duplicate `ZERO-DAY-BRIEF.md` | OPEN | 2 | Authorized |
+| F-018 | Broken links; unlinked files | OPEN | 2 and 4 | Authorized |
+| F-019 | Preservation index thematic | OBSERVATION, no action | n/a | n/a |
+| F-020 | GM-only history public on GitHub | REQUIRES CREATOR DECISION | 6 | Decision brief |
+| F-021 | No human playtest evidence | OPEN (needs people) | n/a | Not remediable here |
+
+## Additional findings
+
+| ID | Finding | Status | Block |
+|---|---|---|---|
+| N-001 | 59 of 87 reference tests read no repository file | OPEN | 4 |
+| N-002 | Deleting rule files or sections is invisible to CI | OPEN | 4 |
+| N-003 | Contradictory constants undetected across documents | OPEN | 4 |
+| N-004 | Recipe tool and material IDs not validated | OPEN | 4 |
+| N-005 | Relative-link breakage not gated | OPEN | 4 |
+| N-006 | F22 capacity formula not tested against its document | OPEN | 4 |
+| N-007 | Software hard-codes SL/DZ "no funds" (documented only) | REQUIRES CREATOR DECISION (with F-005) | 6 |
+| N-008 | GM Command rules coverage pinned to a stale commit (documented only; software out of scope) | RECORDED | n/a |
+| N-009 | Three Dice Tray copies, canonical unstated (documented only; software out of scope) | RECORDED | n/a |
+| N-010 | F28 matrix has 6 rows, no manifests | BLOCKED on owner (F28 workstream) | n/a |
+
+## Additional stale statements found
+
+| Statement | Where | Correct state | Block |
+|---|---|---|---|
+| "none [pregens] are supplied or approved" | `Publications/Zero-Day/Manuscript/DEAD-AIR.md` | Ten approved 2026-12-01 (`World/Characters/PREGENERATED-CHARACTERS.md`) | 2 |
+| "six" pregens | `PREGEN-APPROVAL-REVIEW.md`, outline row 3.13 and C | Ten approved | 2 (outline row is in a protected file; recorded only) |
+| Carry weight in kg | `Publications/Players-Handbook/Chapters/12-creating-a-character.md`, pregen sheets | F17A uses pounds and ounces | Recorded for authors |
+| Availability code legend defined only in a legacy file | `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` | Needs an authoritative home | 2 (pointer only) |
+
+## Block log
+
+| Block | Branch | Commit | Status |
+|---|---|---|---|
+| 1 | `claude/cica-b1-baseline` | this commit | Register recorded |
+
 
 ## Block 4 log (verification infrastructure)
 - Added `tests/canonical-integrity-{manifest,links,constants,data}.test.mjs`, `tests/fixtures/{canonical-manifest,constants-register}.json`, `tools/integrity/{generate_manifest.py,mutation_harness.py,mutations.json}`.
 - F-008: kit availability is now derived from catalogue codes per kit era (missing archetype, no code, or unavailable in era all fail); non-vacuity test proves the check can fail. The older `unavailableInEra`-only step in `automated-assurance.yml` is left in place (additive).
 - Mutation results (disposable copy, tree reset to HEAD each time, change asserted): 12 of 12 real mutations caught; control (blank line) not caught; control with absent text reported NOT APPLIED.
 - Limits: the gates detect deletion, truncation, heading loss, constant drift and broken references. They do not prove the rules are complete or balanced.
+
+## Block 2, 3 and rulings log (2026-12-06)
+- Block 2 (PR #52, merged): documentation and link corrections; catalogue authority index; creator ruling classifying `EQUIPMENT-CATALOGUE.md` as an authoritative supporting equipment reference, with the availability legend and per-era access procedure owned by `Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md`.
+- Block 3 (PR #53): disclosure coverage, ratchet baseline and exception register. Creator ruling: Project Looking Glass and the Blackbox Architecture are not public knowledge in 2026; the 1991 Initiative's authorization, scope and operations stay classified. 05A, 03A and the Foundation mystery hook were reconciled; GM history unchanged. Files still carrying mentions are listed as `under_review` in `data/visibility/disclosure-exceptions.proposed.json` and are not approved.

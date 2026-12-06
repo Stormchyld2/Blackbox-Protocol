@@ -2,7 +2,7 @@
 Core sections are player-facing candidates; the 2051 roster is era-restricted. All fictional figures are invented; real historical figures retain their real roles and are not implicated in fictional wrongdoing.
 
 ## Historical figures (real)
-**John F. Kennedy and Nikita Khrushchev:** Political principals during the 1962 missile crisis. Their actions are studied by fictional continuity scholars, but neither founded Project Looking Glass.
+**John F. Kennedy and Nikita Khrushchev:** Political principals during the 1962 missile crisis, which prompted public emergency-planning debates about communication and essential civilian services.
 **Mikhail Gorbachev:** His reforms and the dissolution of the Soviet order form essential background to the 1991 divergence.
 **Nelson Mandela and F. W. de Klerk:** Central figures in South Africa's democratic transition; their political histories must not be appropriated as Blackbox operations.
 **Václav Havel:** Civic opposition and post-communist leadership inform debates about the relationship between state power and civil society.

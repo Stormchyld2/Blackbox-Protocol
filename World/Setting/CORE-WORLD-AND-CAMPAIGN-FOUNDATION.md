@@ -11,7 +11,7 @@ The setting's moral baseline is neutral: governments and corporations contain ho
 
 **Complete history source:** [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](../../History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md). This section is a navigation overview, **not a replacement** for the complete manuscript. The separate [`GM Secret History`](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) is classified GM-only material and must not be reproduced in player-facing publications.
 
-1962: Project Looking Glass begins as classified continuity research in the Cold War. 1975–1990: related contingency planning continues under compartmentalized programs. 1991: the Blackbox Initiative becomes an operational international continuity effort and marks the fictional timeline's principal divergence. 1990s: public-private contracting expands; several projects are legitimate, while oversight becomes uneven. 2001–2015: the phrase Blackbox Protocol comes to denote sensitive operating procedures and, eventually, the wider legacy. 2016: the fictional Harrowgate Affair exposes unlawful surveillance by particular actors and prompts investigations and reforms. 2026: daily life continues, but geopolitical competition, civic distrust and critical-infrastructure dependencies generate unease.
+1962: the Cuban Missile Crisis exposes the importance of reliable communication and responsible decision-making, and public emergency planning increasingly addresses the preservation of essential civilian services. 1963–1990: civil-defence research, infrastructure planning and public debate about civilian oversight continue. 1991: the Soviet Union dissolves. 1992 onward: continuity procurement agreements and a growing contractor economy emerge; some contractors deliver extraordinary results, others win contracts through political relationships, and oversight becomes uneven. 2001–2010: a security-contracting boom and the fictional Meridian Accords (2004). 2016: the fictional Harrowgate Affair exposes improper monitoring of civilians by a contractor and prompts investigations and reforms; public discussion of accountability and the preservation of essential services follows. 2026: daily life continues, but geopolitical competition, civic distrust and critical-infrastructure dependencies generate unease.
 
 Public knowledge is fragmentary. Most citizens have never heard the formal designation. Do not present classified details as common knowledge. This overview does not establish future collapse.
 
@@ -120,7 +120,7 @@ Characters have goals and limits; none is guaranteed to be correct. Introduce re
 
 **The phantom shipment:** A container is listed at two ports on the same date. Possible truths: reused tracking ID; smuggling; deliberately falsified customs records. Do not assume a geopolitical plot.
 
-**The old designation:** A declassified document uses 'Blackbox Initiative' while later papers use 'Blackbox Protocol'. This is a legitimate historical breadcrumb, not proof of wrongdoing. It may lead to Looking Glass archives only after corroboration.
+**The old designation:** A declassified document uses 'Blackbox Initiative' while later papers use 'Blackbox Protocol'. This is an unexplained naming discrepancy, not proof of a connection or of wrongdoing. Possible truths include a draft title, a drafting error, a mislabelled archive or a genuine predecessor; the GM chooses before play, within H05 limits. Corroboration may lead to further declassified archives, but this document does not state what they contain. GM-facing clue design: do not reproduce in player-facing text.
 
 Every mystery must have: a factual GM answer, at least three independently discoverable clues, a plausible innocent explanation until disproven, and consequences for mistaken accusations. No required skill check should be the only route to essential evidence; use existing adjudication rules.
 
@@ -160,7 +160,7 @@ Not every headline is a plot hook; ordinary good news and successful governance 
 
 ## 11. Player-facing versus GM-only publishing boundary
 **Player's World Guide:** Public timeline, everyday culture, accessible locations, known organizations, contested public events, common rumors clearly labeled, travel and occupational opportunities. No assertion of inevitable collapse.
-**GM Core Handbook:** Confirmed truths of individual scenarios, faction secrets, historical classified material, Continuity Zero, NPC motives, optional clues, consequence guidance, and an optional classified late-Core strategic risk assessment. The warning is probabilistic, not prophecy.
+**GM Core Handbook:** Confirmed truths of individual scenarios, faction secrets, GM-only classified historical material, including the existence, design, intended purpose and historical development of Continuity Zero, NPC motives, optional clues, consequence guidance, and an optional classified late-Core strategic risk assessment. The warning is probabilistic, not prophecy.
 **Future eras:** Signal Lost starts in 2031 and Dead Zone starts in 2046 per approved era chronology. These dates are reference metadata only; no events, causal explanations or future lore are authored here. Core campaigns may continue beyond 2030.
 
 ## 12. Production roadmap and editorial checks

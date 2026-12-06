@@ -965,6 +965,146 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Restricted Black-Wire history or future continuity; no Core public disclosure."
+    },
+    {
+      "path": "data/dead-zone/DEAD-ZONE-CATALOGUE.json",
+      "classification": "internal_source",
+      "earliestYear": 2051,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): definitive Dead Zone reference data (AGENTS.md 2026-12-05); reference authority does not imply release, stock, prices or checkout approval; no raw public export."
+    },
+    {
+      "path": "data/visibility/h05-cross-application-contract.proposed.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): disclosure-governance data; internal."
+    },
+    {
+      "path": "data/visibility/h05-economic-projection.proposed.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): disclosure-governance data; internal."
+    },
+    {
+      "path": "data/visibility/h05-editorial-decisions.proposed.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): disclosure-governance data; internal."
+    },
+    {
+      "path": "data/visibility/h05-source-register.proposed.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): disclosure-governance data; internal."
+    },
+    {
+      "path": "History/Reference/CV02-SUPERSEDED-DISCLOSURE-DECISIONS.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): reference record of superseded disclosure decisions; internal."
+    },
+    {
+      "path": "History/Reference/CV05-GE03-FACTUAL-VERIFICATION.txt",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): factual verification record; internal."
+    },
+    {
+      "path": "World/Characters/CHARACTER-COMPANION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Characters/NPC-ARCHETYPES.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Characters/PREGENERATED-CHARACTERS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): approved pregenerated characters; character-facing content, but backgrounds and hooks need section-level review before any projection."
+    },
+    {
+      "path": "World/Setting/ANOMALY-CATALOGUE.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Setting/CORPORATE-AND-RETAIL-GUIDE.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Setting/DEAD-ZONE-WORLD-EXPANSION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Setting/HAZARDS-AND-ANIMALS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Setting/ORGANIZATIONS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "World/Setting/REGIONS-AND-SETTLEMENTS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): lore source outside the original History/data register scope; classification pending creator review; default deny; contains GM-facing sections; no raw publication."
+    },
+    {
+      "path": "data/visibility/player-facing-disclosure-baseline.proposed.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): disclosure-governance ratchet baseline; internal."
+    },
+    {
+      "path": "data/visibility/disclosure-exceptions.proposed.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 (2026-12-06): documented disclosure exceptions and under-review register; internal."
     }
   ]
 }
