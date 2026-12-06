@@ -77,3 +77,7 @@ Source branch snapshot `015ca54cf24ad948465ffff66bad1bbaa68f4715`; pre-integrati
 ## GE03-C03 — Controlled reader-facing disclosure
 
 Creator-approved exception: `Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md`, Halden Institute memorandum HI-BP-2005-017, October 17, 2005. Approved Git blob: `36c636e2a806da28057b192702072fc92f2b5d42`. Preserve the approved text, redactions, classification markings and unverified archival integrity notice. The exception applies only to this exact artifact in its authorized Player's Handbook front-matter placement, not to general public historical accounts, website publication, other classified records, attachments, reconstructed redactions or inferred findings. Reader access does not establish character or public knowledge. Any substantive change requires explicit creator approval and a corresponding update to the approved blob reference. The H05 1991/2017 disclosure ruling remains in force. Automated enforcement is tracked under GE03-C04.
+
+## GE03 regression reconciliation
+
+The historical source inventory must cover every tracked History source without stale paths. The proprietor collision audit validates the exact catalogue identity projection before excluding that projection alone from the name scan. Neither check authorizes public disclosure or changes established identities. Standalone publication readiness and historical disclosure inventory checks remain required before integration.
