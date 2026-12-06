@@ -155,6 +155,24 @@
   "desc": "restore a moved heading into active F21"
  },
  {
+  "id": "M19",
+  "file": "Rules/README.md",
+  "op": "replace",
+  "old": "# Blackbox Protocol \u2014 rules document index",
+  "new": "# Blackbox Protocol \u2014 rules document index\n\n**Status:** proposed draft",
+  "expect": "caught",
+  "desc": "a document becomes proposed without a register entry"
+ },
+ {
+  "id": "M20",
+  "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
+  "op": "replace",
+  "old": "- **Recommendation (suggestion only):** (a) or (c). The $-to-barter",
+  "new": "- **Note:** (a) or (c). The $-to-barter",
+  "expect": "caught",
+  "desc": "remove a labelled recommendation from a decision brief"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
