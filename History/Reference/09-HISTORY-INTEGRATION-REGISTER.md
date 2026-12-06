@@ -132,6 +132,21 @@ The public Syrian-conflict entry was expanded to distinguish the protest movemen
 
 The entry avoids treating the conflict as a two-sided war or implying that foreign governments shared one objective. It distinguishes the campaign against IS from the wider conflict over Syria's government and political future. It does not attribute the actions of any real-world actor to fictional corporations or Blackbox organizations. Chemical-weapons use is discussed at the level of documented international concern and accountability; operational attack details are intentionally excluded. The 2019 endpoint is retained: the conflict was not resolved, and the end of IS territorial control did not mean the disappearance of the organization or a nationwide peace.
 
+
+### GE04.4 — Ukraine, Crimea and the European Security Order
+
+The Ukraine entry was expanded to cover the 2013 Euromaidan crisis and 2014 change of government; Russian occupation and attempted annexation of Crimea; the UN General Assembly's non-recognition position; the conflict in Donetsk and Luhansk; the OSCE Special Monitoring Mission; the downing of MH17; the Minsk agreements; EU and allied sanctions; Ukraine's EU Association Agreement; NATO's 2014 Readiness Action Plan; and the unresolved position at the end of 2019.
+
+Principal factual references:
+- **UN General Assembly Resolution 68/262:** *Territorial Integrity of Ukraine*, A/RES/68/262, https://digitallibrary.un.org/record/767883/files/A_RES_68_262-EN.pdf. Establishes the General Assembly's affirmation of Ukraine's sovereignty and territorial integrity within internationally recognized borders and its determination that the Crimea referendum had no validity as a basis for changing the peninsula's status.
+- **OSCE monitoring mission:** OSCE, *The OSCE Special Monitoring Mission to Ukraine (closed)*, https://www.osce.org/special-monitoring-mission-to-ukraine. Establishes the mission's 21 March 2014 start, civilian and unarmed mandate, impartial observation and reporting role, and facilitation of dialogue.
+- **EU restrictive measures:** Council of the European Union, *Timeline — EU sanctions against Russia*, https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/. Used to verify the sequence of 2014 measures, including individual restrictions, Crimea-related trade measures and sectoral economic sanctions.
+- **NATO Wales Summit:** NATO, *Wales Summit Declaration*, 5 September 2014, https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2014/09/05/wales-summit-declaration. Used for the Readiness Action Plan, alliance readiness measures, NATO's stated position on Ukraine and the limits of the support relationship.
+- **NATO Readiness Action Plan:** NATO, *Readiness Action Plan*, https://www.nato.int/en/what-we-do/deterrence-and-defence/readiness-action-plan. Used to check the subsequent implementation context and the establishment of the Very High Readiness Joint Task Force.
+- **EU-Ukraine relationship:** European External Action Service, *EU restrictive measures in response to the crisis in Ukraine*, https://www.eeas.europa.eu/node/30963_en. Used for the EU's contemporaneous description of diplomatic, individual, territorial and economic measures.
+
+Editorial disposition: the manuscript distinguishes the international legal position on Crimea from the fact of Russian control on the ground; does not treat the OSCE as an enforcement body; distinguishes NATO partnership support from membership or an Article 5 guarantee; and retains the Minsk process as an incomplete diplomatic framework rather than a successful settlement. The account stops at the end of 2019 and does not fold later events into the decade's chronology. No fictional organization or Blackbox operation is attributed to real-world events.
+
 ### GE04 principal factual references — editorial register
 
 - Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
