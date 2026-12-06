@@ -819,3 +819,44 @@ Before a campaign preset or Custom configuration is activated, its effective con
 
 
 **Additional cross-system regression correction (2026-12-06):** The F25 source review found that the advanced anomaly reference fixture still encoded A-02 as halving recovery and described A-05's recovery restriction without separating physical recovery from F14 stress recovery. Those fixture values contradicted the later owner-approved Block 3 ruling already reflected in F28-A.7. The fixture now asserts normal eligible F14 stress recovery for A-02 and A-05, while retaining A-05's physical-recovery restriction during exposure. F25's stale pre-ruling sentence has been replaced with the approved interpretation. Two explicit regression assertions were added. This is a source/test reconciliation only; the test suite has not yet been executed in CI, and no production implementation or human-playtest acceptance is claimed.
+
+
+## F28.10 — Cross-system audit disposition and publication acceptance register (2026-12-06)
+
+**Matrix audit disposition: consolidated documentation draft; publication acceptance remains open.** The F28.1–F28.8 owner-family matrices and F28.9 master index have been cross-checked against F28-A.1–A.8 and the current owner documents available on qs01-publication-reconciliation. The following material discrepancies were corrected during this pass:
+
+| Finding | Correction | Disposition |
+|---|---|---|
+| F23 clock tier was described as 4 minor / 6 significant / 8 major / 12 regional | Corrected: F23 tier references are 4 minor, 6 significant, 8 or 12 major; actual optional clock target is declared per project and the four-step fixture is illustrative only | Corrected in F28.7 and F28-A.6 |
+| F23A seven-attribute/PRE wording was flagged as a possible schema mismatch | Verified against F07.1/F07.2–F07.12: STR, CON, DEX, INT, PER, WIL and PRE are the canonical seven attributes | Schema question resolved; F23A procedures remain proposed |
+| F25 advanced fixture still encoded A-02 reduced recovery and ambiguous A-05 recovery restriction after the owner-approved Block 3 ruling | Updated fixture: A-02 normal eligible F14 stress recovery; A-05 physical recovery may be restricted while exposed, but F14 psychological recovery remains normal when eligible. Updated F25 source wording and added two explicit assertions | Source and reference fixture corrected; execution pending CI |
+| F28.9 initially lacked a consolidated index and explicit independent-selection boundaries | Added the six-preset master index, preset semantics, independent selection register, universal invariants and activation closure requirements | Consolidated in F28.9 |
+
+### Remaining owner-source and publication gates
+
+These are not matrix omissions and must not be silently treated as approved:
+
+- **Character and core procedures (F07–F14):** resolve EQ-052 publication/alternative-skill concordance; confirm F16A numeric dispositions against the dated approval record; complete human workload and balance testing. Proposed F07A aging/succession, F07B language calibration, F09B examples, F10A procedures, F10B proposed ledger/evidence details, F13A lingering injuries and F14A examples remain at their recorded status.
+- **Investigation/security/social/legal (F15–F16):** confirm the F15A alternative-skill boundary against the canonical catalogue; retain proposed F15A/B numerical procedures and F15C heist procedure as off; validate F16A unreviewed numbers before publication.
+- **Equipment and economics (F17–F18B):** verify released MARKET-PRODUCTS.json and R8–R10 as the active catalogue authority; resolve Core resale counteroffers, listing visibility, NPC participation and listing reservations; explicitly ratify or revise F18B financing numerical defaults; complete F17A/F18A economic and workload playtests; certify atomic stock, payment and offline transaction behavior.
+- **Travel and survival (F19–F20A):** complete F19A mounted numerical, F19C hazard and F19D application decisions only through their owners; validate F19B calibration and F20 deprivation arithmetic in human play; test partial-day/party-size demand, shared resources, concurrent writers, lot provenance and F20A disease parameters. Proposed values remain excluded.
+- **Crafting and facilities (F21–F22A):** reconcile recipe/material crosswalk against current catalogue; validate F21 quality thresholds and recipe-declared rework; complete real F11 exclusive labor scheduling, F17/F20 atomic staged inputs, F22 service-unit conversions and zero-demand adjudication; validate F22A property/business operating details without creating passive income or duplicate ledgers.
+- **Factions and persistent world (F23–F24):** certify transactional succession/split/merger and asset transfers; production F11 clock integration; durable same-time event batches, rollback, trigger-chain termination, snapshot/correction audit and canonical indicator-ID mapping. F23A helper procedures remain proposed pending explicit owner ratification and F36 playtest.
+- **Anomalies and psychological effects (F14/F25):** dynamically validate all twelve catalogue dossiers and effects; certify F14/F25 event and recovery integration, F15 dead-end resistance, F24 event replay prevention, consent and fairness. The A-02/A-05 recovery interpretation is settled; production behavior still requires test.
+- **Adventures and homebrew (F26–F27):** human-test Dead Air teaching sequence, manuscript, handouts, accessibility, multi-session branching and F24 handoff; implement/validate F31 schema, semantic-version/dependency solver, quarantine, durable snapshot/rollback, cross-record migration and dependency-safe disable; complete F30 license/attribution review.
+- **F28 implementation:** convert the documented matrix to a versioned executable manifest only after module IDs and approval states are source-verified; implement dependency/incompatibility closure, preview, affected-record report, meaningful-boundary activation, durable snapshot/rollback, scheduled-event suppression, migration and audit. Test all six presets plus Custom transitions with mutation tests for deleted rules, content truncation, contradictory owner assignments, stale dependencies, disclosure leaks, duplicate transactions and historical consequence loss.
+
+### Acceptance criteria for F28 closure
+
+F28 may be marked publication-ready only when all of the following are true:
+
+1. Every applicable owner module has a stable identifier/version, approval state, era applicability, preset assignment or independent selection, dependencies, incompatibilities and migration behavior.
+2. The six detailed preset matrices and F28.9 master index agree with current owning sources and dated approvals; no unresolved contradiction is hidden by a generic “Core + approved detail” label.
+3. Proposed procedures are excluded from official presets, including Custom, unless the owning rule is explicitly approved and its dependencies are satisfied.
+4. Preset transitions preserve all authoritative character, evidence, time, injury, stress, inventory, financial, project, faction, world-event and campaign-history records; unknown history remains unknown.
+5. Disabled modules cannot create future effects or replay queued events; disabling cannot restore spent resources, reverse consequences or orphan required records.
+6. GM preview, table agreement where required, snapshot, atomic activation, rollback and audit are implemented and tested against actual persisted campaign data.
+7. Regression mutation tests demonstrate detection of deleted/truncated rules, contradictory source assignments, broken dependencies, information leaks, duplicate transactions and lost historical consequences.
+8. Full Node CI passes; F36 human tabletop testing validates fairness, usability, workload, accessibility and all six preset transitions; publication and print review are complete.
+
+**Final disposition:** F28-A inventory and the six-preset documentation matrix are consolidated. F28 is **not yet publication-ready** and PR #47 must remain open until the acceptance criteria above are evidenced. No source rule is approved, disabled or changed merely by this matrix.
