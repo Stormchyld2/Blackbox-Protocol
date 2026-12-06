@@ -116,6 +116,7 @@ Corporate continuity is aligned to the approved 05A 2011–2019 framework: every
 - United Kingdom EU referendum result: Electoral Commission, https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/report-23-june-2016-referendum-uks-membership-european-union
 - Rohingya refugee emergency: UNHCR, https://www.unhcr.org/emergencies/myanmar-emergency
 - US–China trade measures: UNCTAD, Trade and trade diversion effects of United States tariffs on China, https://unctad.org/system/files/official-document/ser-rp-2019d9_en.pdf; World Bank, Global Trade Watch 2018, https://thedocs.worldbank.org/en/doc/551481559151814109-0090022019/original/globaltradewatch2018.pdf
+- Hong Kong's 2019 protest movement: Congressional Research Service, Hong Kong's Protests of 2019, https://www.everycrsreport.com/reports/IF11295.html
 
 ### GE04 editorial limitations
 
