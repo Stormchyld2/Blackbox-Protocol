@@ -9,7 +9,7 @@ The Caribbean's shared maritime geography does not erase different histories of 
 
 ## Cuba
 
-**CU-R01 | 1902–1962 | Republic, revolution and Cold War (REAL).** The republic was established in 1902 after US occupation following the war with Spain. The 1959 revolution transformed the country's political order. The 1962 missile crisis remains entirely factual; it is an established reference point for the fictional Looking Glass research tradition, not a Blackbox operation. [B3, B4]
+**CU-R01 | 1902–1962 | Republic, revolution and Cold War (REAL).** The republic was established in 1902 after US occupation following the war with Spain. The 1959 revolution transformed the country's political order. The 1962 missile crisis remains entirely factual; it is an established reference point for the fictional civil-defence research tradition. [B3, B4]
 
 **CU-R02 | 2015 | Diplomatic restoration (REAL).** Cuba and the United States restored diplomatic relations in July 2015. The actual event remains unchanged. [B3]
 

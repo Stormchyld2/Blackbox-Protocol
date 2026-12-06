@@ -3,7 +3,7 @@
 
 The end of the Cold War changed the relationship between governments and the industries that had supplied them. Experienced technical personnel entered civilian employment, established firms acquired specialist businesses, and public institutions reconsidered which services they could maintain internally. The emergence of the modern contractor economy was not simply a matter of governments purchasing more equipment. They were increasingly purchasing the expertise needed to keep essential systems functioning over long periods.
 
-In the alternate history of Blackbox Protocol, limited classified continuity arrangements established in 1991 helped accelerate this change in selected areas. The existence of historical continuity programs is known in fragments by 2026, but their individual terms and participating offices cannot be reconstructed from ordinary public records alone.
+In the alternate history of Blackbox Protocol, the continuity procurement agreements that began in 1992 helped accelerate this change in selected areas. The agreements are a matter of public record in outline by 2026, but their individual terms and participating offices cannot be reconstructed from ordinary public records alone.
 
 Cindrix was particularly well positioned to benefit from the developing market. Founded in 1984 as a communications and electrical-components supplier, it acquired a reputation for reliable distribution and technical support. Its expansion attracted customers, created employment and raised questions about the long-term influence of companies responsible for maintaining public services.
 

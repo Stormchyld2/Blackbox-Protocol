@@ -1,0 +1,145 @@
+{
+ "schemaVersion": 1,
+ "status": "proposed",
+ "purpose": "Documents every non-GM-classified file that contains a restricted term. Each entry has a category, a bound and a written justification. under_review entries are not approved; they are listed so they cannot be forgotten or grown. Do not add an entry to make a test pass: a new entry needs a creator-approved justification.",
+ "categories": {
+  "gm_only_classified": "Content in History/GM-Classified/ (skipped by the scans; never player-facing; registered gm_only).",
+  "public_established": "Publicly established history. Files classified public or player_safe_candidate, or declaring 'Audience: Player-safe', must contain zero restricted terms and no classified-1991/2017 wording.",
+  "permitted_clue": "An ambiguous, unexplained or disputed breadcrumb players can investigate, written so it confirms nothing classified. Bounded by exact allowed term counts and a confirming-phrase check.",
+  "authorized_exception": "Creator-approved disclosure exception, pinned by content hash so only the approved text is covered.",
+  "gm_facing_boundary_reference": "A GM-facing document that names a classified programme only to state a disclosure boundary or fence. Never copied into player-facing text. Must carry an anchor text and must not be declared player-safe.",
+  "under_review": "Existing mention not yet classified by the creator or history owner. Allowed only at the baselined count (ratchet) and listed for review; it is not approved.",
+  "leak": "Any restricted term elsewhere, any confirming wording, or any count above the documented bound. Always fails."
+ },
+ "entries": [
+  {
+   "id": "EX-01",
+   "path": "Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md",
+   "category": "authorized_exception",
+   "maxTerms": 0,
+   "blob": "36c636e2a806da28057b192702072fc92f2b5d42",
+   "justification": "GE03-C03: creator-authorized recovered-memo exception, redacted, archival integrity unverified. Names only 'Blackbox Protocol'. Valid only while byte-identical.",
+   "authority": "GE03-C03 creator approval; H05 ruling 2026-12-02"
+  },
+  {
+   "id": "EX-02",
+   "path": "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md",
+   "category": "permitted_clue",
+   "anchor": "**The old designation:**",
+   "maxTerms": 1,
+   "allowedTerms": {
+    "Blackbox Initiative": 1
+   },
+   "justification": "Fragmentary naming discrepancy ('Blackbox Initiative' vs 'Blackbox Protocol') kept as an investigable breadcrumb. States possible innocent truths, does not link to any classified programme, and does not state authorization, scope or operations.",
+   "authority": "Creator ruling 2026-12-06 (fragmentary references within H05 boundaries)"
+  },
+  {
+   "id": "EX-03",
+   "path": "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md",
+   "category": "gm_facing_boundary_reference",
+   "anchor": "GM-only classified historical material, including the existence, design, intended purpose and historical development of Continuity Zero",
+   "maxTerms": 1,
+   "justification": "Section 11 publishing boundary: lists what belongs only in the GM Core Handbook. GM-facing; reveals nothing about Continuity Zero.",
+   "authority": "Creator ruling 2026-12-06 (Continuity Zero wording)"
+  },
+  {
+   "id": "EX-04",
+   "path": "History/Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md",
+   "category": "gm_facing_boundary_reference",
+   "anchor": "Audience:** GM reference",
+   "maxTerms": 2,
+   "justification": "Declared 'Audience: GM reference'. Names the programmes only to state that corporate size or shared contracts establish no involvement.",
+   "authority": "Existing declared audience; recorded 2026-12-06"
+  },
+  {
+   "id": "EX-05",
+   "path": "History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md",
+   "category": "gm_facing_boundary_reference",
+   "anchor": "Audience:** GM reference",
+   "maxTerms": 1,
+   "justification": "Declared 'Audience: GM reference'. Single sentence stating no new classified facilities are established.",
+   "authority": "Existing declared audience; recorded 2026-12-06"
+  },
+  {
+   "id": "EX-06",
+   "path": "History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md",
+   "category": "under_review",
+   "maxTerms": 3,
+   "justification": "Negation phrasing ('not secretly connected to Looking Glass') names classified programmes; audience undeclared. Needs neutral wording or an audience declaration.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-07",
+   "path": "History/Core/HW-02-HALDEN-INSTITUTE-PUBLIC-HISTORY.md",
+   "category": "under_review",
+   "maxTerms": 1,
+   "justification": "Player-facing public history carries a meta-note naming Looking Glass and the Initiative. Global History file: owner review, not edited by remediation.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-08",
+   "path": "History/Core/HW-03-INTERNATIONAL-PREPAREDNESS-PUBLIC-HISTORY.md",
+   "category": "under_review",
+   "maxTerms": 1,
+   "justification": "Player-facing companion carries a meta-note naming the Blackbox Architecture. Global History file: owner review, not edited by remediation.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-09",
+   "path": "History/Core/Regional/G02-CARIBBEAN-PUBLIC-HISTORY.md",
+   "category": "under_review",
+   "maxTerms": 1,
+   "justification": "Public regional text says a programme 'was not a Blackbox initiative', which implies one exists. Global History file: owner review.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-10",
+   "path": "History/Core/Regional/G02-MX-PUBLIC-HISTORY.md",
+   "category": "under_review",
+   "maxTerms": 1,
+   "justification": "Public regional text says a business is 'not a secret Blackbox initiative', which implies one exists. Global History file: owner review.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-11",
+   "path": "History/Shared/00-MASTER-HISTORICAL-TIMELINE.md",
+   "category": "under_review",
+   "maxTerms": 25,
+   "justification": "Master timeline; audience undeclared; 25 mentions. Must be classified GM-only or sanitised before any player-facing use. Global History file: owner review.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-12",
+   "path": "History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md",
+   "category": "under_review",
+   "maxTerms": 1,
+   "justification": "Negation ('not a secret arm of the Blackbox Initiative'); audience undeclared.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-13",
+   "path": "History/Shared/LIMITED-INTERVENTIONS-AND-BLOWBACK.md",
+   "category": "under_review",
+   "maxTerms": 1,
+   "justification": "Design note referencing the fixed limits of Continuity Zero; audience undeclared.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-14",
+   "path": "World/Setting/CORPORATE-AND-RETAIL-GUIDE.md",
+   "category": "under_review",
+   "maxTerms": 1,
+   "justification": "Instruction not to retrofit retailers into the Looking Glass lineage; audience undeclared.",
+   "authority": "none: awaiting creator or history-owner classification"
+  },
+  {
+   "id": "EX-15",
+   "path": "Publications/Players-Handbook/00-OUTLINE.md",
+   "category": "under_review",
+   "maxTerms": 0,
+   "justification": "Contains classified-date wording (dated count 1) in an outline owned by an active workstream; not edited.",
+   "authority": "none: awaiting creator or history-owner classification",
+   "maxDated": 1
+  }
+ ]
+}
