@@ -88,3 +88,9 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 - **Status: REQUIRES CREATOR DECISION (partly).** Creator approved the unit, market multipliers, 75% merchant buy-back, condition factors and rounding. Implementation and verification are pending.
 - Record: `Development/Audits/D4-DEAD-ZONE-BVU-ECONOMY-2026-12-06.md`; arithmetic `tools/integrity/bvu.py`; test `tests/canonical-integrity-bvu.test.mjs`.
 - Open: BVU reference prices not assigned (no method given); R1/R2 scarcity and settlement-factor overlap; condition mapping (Good/Fair split); three exploit observations (free tiny-item round trip, splitting, cross-market arbitrage). No number changed. Historical catalogue applicability remains a separate pending decision.
+
+## Governing principle: GM Authority and Mechanical Consistency (creator, 2026-12-06 11:27)
+
+Recorded as a standing audit criterion for Core, Signal Lost and Dead Zone: standardized defaults; GM discretion; exceptional overrides; consistency; player transparency; minimal administrative burden; software independence; **GM authority is never a substitute for incomplete mechanics, missing tables or undefined procedures.**
+
+Effect on the audit: every BLOCKED scenario (S3b SL/DZ starting funds, S4 uncatalogued `CT-` tools, D4 reference prices) and every rule that leaves a value to "the GM" is now a defect to close, not an acceptable gap. A scan of rule files found 28 files with GM-discretion phrasing (5 hard "GM sets/decides" lines in Rules and Mechanics); a classification of each as legitimate override or missing default is pending. No canon changed.

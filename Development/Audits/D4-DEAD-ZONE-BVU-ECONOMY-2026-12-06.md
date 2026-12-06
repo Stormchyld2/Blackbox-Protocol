@@ -20,12 +20,12 @@ Prohibitions: no automatic dollar-to-BVU conversion; companion software is untou
 
 ## 2. Draft paper procedure (decisions 3–8 only)
 
-1. Find the item's BVU reference price (section 5; until assigned, the GM sets it).
+1. Find the item's BVU reference price in the reference table (section 5). **The table is not yet assigned, so this procedure is incomplete and cannot yet be run on paper.** Under the 2026-12-06 completeness principle the GM may not stand in for the missing table.
 2. Pick the settlement's market state for the item. Unavailable: stop, no sale.
 3. **Buying:** exact price = reference × market multiplier × quantity.
 4. **Selling to a merchant:** exact offer = 0.75 × reference × market multiplier × condition factor × quantity.
 5. Keep every figure at full precision. Round **once**, on the final transaction total: to the nearest 0.25 BVU, halves upward; any positive total is at least 0.25 BVU.
-6. The GM may override any step for exceptional circumstances and says so at the table.
+6. The GM may adjust parameters or override a result for exceptional circumstances, applies the same adjustment to comparable situations, and tells the players when it changes a player-facing mechanic. Overrides never replace a missing price, table or step.
 
 Condition mapping to existing mechanics (decision 6): F17 and the catalogue already hold two separate fields: commercial condition (new/used/salvaged) and functional condition (usable/degraded/unusable); the Dead Zone catalogue carries `condition` values new (625), salvaged (3), live_asset (3). The five valuation grades are a **price descriptor only** and add no penalty or mechanic. Proposed alignment, for creator confirmation: New = new; Good and Fair = used and usable; Poor = used and degraded (existing −10); Damaged but Repairable = unusable pending an F21 repair; Beyond Repair = salvaged materials only. The split of used items between Good and Fair is not set by any existing rule and is a GM call until the creator rules.
 
