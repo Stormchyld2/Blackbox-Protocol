@@ -56,5 +56,5 @@ if __name__ == "__main__":
            "categories": {n: {"previous": v[0], "current": round(c), "projected": v[8], "confidence": v[9], "dims": dict(zip("DMCREPU", v[1:8]))} for n, v, c in rows},
            "overall": {"previous": round(prev), "current": round(cur), "projected": round(proj)}, "playtesting": dict(zip(("previous", "current", "projected"), PLAY)),
            "eras": {k: {"current": a, "projected": b} for k, (a, b) in ERAS.items()}}
-    json.dump(out, open("data/audit/readiness-baseline.json", "w"), indent=1)
+    json.dump(out, open("Development/Audits/READINESS-BASELINE-2026-12-06.json", "w"), indent=1)
     print(json.dumps(out["overall"]), [ (n[:12], round(c)) for n, _, c in rows])
