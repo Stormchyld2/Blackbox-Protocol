@@ -886,3 +886,25 @@ Added tests/f28-preset-transition-audit.test.mjs with 20 F28-specific assertions
 **Scope limitation:** these tests validate F28 source consistency and an equivalent-JavaScript transition model. They do not call a production preset engine, persistent campaign database, real F27 resolver, F31 package schema, durable snapshot/rollback implementation, concurrent F24 scheduler or real offline clients. They do not establish F36 human playtest acceptance, user workload/accessibility, or publication readiness. No production implementation or approval status is inferred from passing reference tests.
 
 **Disposition:** the six-preset transition reference stage is passed. The next gate is production-path verification: bind the configuration manifest to real owner module IDs and approval states; run migration against persisted campaign fixtures; verify durable snapshot/rollback and event suspension/replay behavior; test F27 layer/dependency resolution and F31 schema; then complete F36 human tabletop and workload/accessibility validation. Keep PR #47 open until these gates and final CI are complete.
+
+
+## F28.12 — Versioned canonical module manifest and campaign integration (2026-12-06)
+
+**Manifest: v1.0.3. Canonical source: this F28 document and the owner rule files pinned by Git blob revision.**
+
+Created `Rules/Optional-and-Configuration/F28-module-manifest.v1.json`. The manifest contains:
+
+- 59 canonical rule-source records, each pinned to an exact Git blob revision; no test fixture or audit document is treated as an owner source.
+- 165 subsystem-setting rows from F28.1–F28.8, each linked to canonical owner IDs and all six preset values.
+- 25 configuration/selection records from the F28 control register, with approval state, dimension, availability, exact canonical dependencies, and conflict declarations.
+- Six named preset records, with Standard as the sole default; Custom requires explicit compatible selections.
+- Explicit separation between complexity modules, independent rule choices, Session Zero choices, software preferences and governance/package controls. Independent settings are not silently folded into Custom or a complexity preset.
+- F27 dependency checks pin canonical owner/prerequisite revisions, validate transitive package dependencies and conflicts, reject missing/unapproved dependencies and cycles, and preserve the Core → settings → supplements → homebrew → campaign precedence.
+
+**F28.4 owner correction:** F18A is the approved lifestyle-cost and net-income reference. It is not an itemized-bills, tax-simulation or household-accounting module. The matrix now states the approved reference-cost treatment and keeps Means campaigns on the Means framework.
+
+**GM Command integration:** PR #87, branch `f28-versioned-module-manifest`, implements the v1.0.3 resolver, six-preset/Custom selection, campaign schema v5, explicit GM approval at a meaningful boundary, pre-change backup linked to the migration audit, and a version migration path from supported v1.0.2 campaign state. Shared player campaign files carry the manifest version and approved preset/module selection; GM-only event queues and migration history are not shared.
+
+**Module event lifecycle:** the current integration adds a persistent queue for F28 complexity-module-owned future effects. Disabling a module suspends its scheduled events while retaining IDs, payloads, visibility and causal provenance. Re-enabling a module does not resume them automatically. Recovery requires GM approval and prerequisite confirmation; overdue or invalid events enter review-required and are not automatically caught up or replayed. Recovery commands are idempotent and recovery itself is backed up and audited.
+
+**Acceptance limitation:** this is not a claim that the complete F24 world-event scheduler, cross-device offline replay, or all independent Session Zero module event sources have been integrated. The new queue covers module-owned effects through the F28 configuration boundary. Those broader integrations remain separate production gates. PR #87 must remain open until its final CI, migration, rollback, campaign-file and Windows/Android build checks pass.
