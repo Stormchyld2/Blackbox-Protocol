@@ -116,3 +116,7 @@ Scope: Rules/, Mechanics/, Resources/GM-Support/, Resources/Reference/ and the W
 
 - **Status: CORRECTED (rule text), one proposal open.** F18 now states $2,500 / $1,500 / 100 BVU, kits not deducted, no new allowance on era change. F07.1, F07.2 and PHB chapter 12 point to it; DESIGN-NOTES decision-log line marked superseded. Scenario S3b (Signal Lost) is PASS; the Dead Zone check is split out as S3c (BLOCKED on D13 anchor prices).
 - Open for creator review: the unspent-BVU record (F18, marked proposed): one balance in quarter-BVU steps, no cash/bank split.
+## D13 log (BVU anchors, 2026-12-06)
+
+- **Status: REQUIRES CREATOR DECISION.** Proposal `D13-BVU-ANCHOR-PROPOSAL-2026-12-06.md`: 31 anchor items priced from the catalogue's own relative-value ladder with one scale constant K = 4, a salvage rule reusing existing values, merchant capacity defaults (40/80/120 BVU per week) and the resulting arbitrage bound (20.00 BVU per merchant per week). Generator `tools/integrity/bvu_anchors.py`; test `tests/canonical-integrity-bvu-anchors.test.mjs`.
+- Findings: 57 of 121 Dead Zone kits contain items with no Dead Zone points (cannot be priced until catalogue reconciliation); services and labor have no points. Scenario S3c stays BLOCKED until K and the table are approved.
