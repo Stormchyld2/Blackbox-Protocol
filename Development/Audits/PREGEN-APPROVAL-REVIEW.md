@@ -1,4 +1,7 @@
 # Six pregenerated characters — editorial approval review 1
+
+> **Historical record (note added 2026-12-06).** This is review 1 of the original six. It is superseded: ten pregenerated characters were approved 2026-12-01 (`World/Characters/PREGENERATED-CHARACTERS.md`, review 2 in this file). The status line below describes 2026-11-25 only.
+
 Date: 2026-11-25. Status: **reviewed, not yet approved**. Source: World/Characters/PREGENERATED-CHARACTERS.md.
 
 ## Character roster and baseline

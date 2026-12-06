@@ -75,5 +75,5 @@ The principal risk is allowing the scale of the overall project to delay its fir
 **Finish a small, polished, genuinely playable package. Release it. Gather feedback. Build credibility. Then expand.**
 
 ## Related documents
-- [Marketing and product guardrails](GUARDRAILS.md)
-- [Minimum viable playtest release roadmap](PLAYTEST-RELEASE-ROADMAP.md)
+- [Marketing and product guardrails](../Development/Marketing/GUARDRAILS.md)
+- [Minimum viable playtest release roadmap](../Development/Marketing/PLAYTEST-RELEASE-ROADMAP.md)
