@@ -104,7 +104,7 @@ Optional detail: per-class demand, perishable demand, and separate buying and se
 
 ## 7. Dependencies still open (reported, none a creator question)
 
-- Apply the table to the Dead Zone catalogue and resolve the 57 unpriceable kits (equipment reconciliation), then re-run S3c.
+- The 57 unpriceable kits are resolved provisionally in `D13-DZ-KIT-RESOLUTION-2026-12-06.md` (S3c now FLAG, all 121 kits priced); confirmation of nine functional equivalents and ingesting the nine archetypes into the Dead Zone product set remain.
 - Reference BVUs for crafting material ids (MAT-001..085) and a component record per catalogue item.
 - Labor-day reconciliation with F11, services and agriculture.
 - No stock quantity is derived from prices anywhere.

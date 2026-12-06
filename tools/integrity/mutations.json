@@ -380,6 +380,24 @@
   "desc": "D13: change the labor-day length"
  },
  {
+  "id": "M44",
+  "file": "Development/Audits/D13-DZ-KIT-ARCHETYPE-RESOLUTION-2026-12-06.json",
+  "op": "replace",
+  "old": "\"equivalent\": \"EQ-002\",\n   \"points\": 100",
+  "new": "\"equivalent\": \"EQ-002\",\n   \"points\": 10",
+  "expect": "caught",
+  "desc": "D13: a placeholder-style point value replaces an equivalent's real ladder points"
+ },
+ {
+  "id": "M45",
+  "file": "tools/integrity/dz_kits.py",
+  "op": "replace",
+  "old": "FUNDS = D(100)",
+  "new": "FUNDS = D(50)",
+  "expect": "caught",
+  "desc": "D13: starting funds threshold lowered so kits reach it"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
