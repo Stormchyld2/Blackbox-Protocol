@@ -1098,6 +1098,13 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Added by CICA Block 3 coverage expansion (2026-12-06): disclosure-governance ratchet baseline; internal."
+    },
+    {
+      "path": "data/visibility/disclosure-exceptions.proposed.json",
+      "classification": "internal_source",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Added by CICA Block 3 (2026-12-06): documented disclosure exceptions and under-review register; internal."
     }
   ]
 }

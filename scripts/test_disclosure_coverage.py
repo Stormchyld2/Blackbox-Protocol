@@ -29,6 +29,8 @@ SKIP_PREFIXES = ("History/GM-Classified/", "History/Reference/", "Development/",
 MEMO = "Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md"
 MEMO_BLOB = "36c636e2a806da28057b192702072fc92f2b5d42"
 EXCEPTIONS = {MEMO}
+EXC_REGISTER = ROOT / "data/visibility/disclosure-exceptions.proposed.json"
+CATEGORIES = {"gm_only_classified", "public_established", "permitted_clue", "authorized_exception", "gm_facing_boundary_reference", "under_review", "leak"}
 # Creator ruling 2026-12-06: Project Looking Glass and the Blackbox Architecture are not public knowledge in 2026;
 # the 1991 Blackbox Initiative's authorization, scope and operations stay classified. One fragmentary reference is
 # permitted in the Foundation's GM-facing mystery hook ("the old designation"), and only that, with no co-occurring
@@ -136,6 +138,54 @@ class CoverageTests(unittest.TestCase):
         rest = text.replace(hook, "")
         self.assertEqual([m.group(0) for m in RESTRICTED.finditer(rest)], ["Continuity Zero"])
 
+    def exceptions(self):
+        return json.loads(EXC_REGISTER.read_text(encoding="utf-8"))
+
+    def test_exception_register_is_complete_and_justified(self):
+        reg = self.exceptions()
+        self.assertEqual(set(reg["categories"]), CATEGORIES)
+        entries = reg["entries"]
+        ids = [e["id"] for e in entries]
+        self.assertEqual(len(ids), len(set(ids)))
+        for e in entries:
+            with self.subTest(entry=e["id"]):
+                self.assertIn(e["category"], CATEGORIES - {"leak", "gm_only_classified", "public_established"})
+                self.assertGreaterEqual(len(e["justification"]), 40, "every exception needs a written justification")
+                self.assertTrue(e.get("authority"))
+                self.assertTrue((ROOT / e["path"]).is_file())
+        base = json.loads(BASELINE.read_text(encoding="utf-8"))["files"]
+        covered = {e["path"] for e in entries}
+        for path, b in base.items():
+            if b["terms"] or b["dated"]:
+                self.assertIn(path, covered, f"{path}: mentions without a documented category and justification")
+        total = {}
+        for e in entries:
+            total[e["path"]] = total.get(e["path"], 0) + e["maxTerms"]
+        for path, n in total.items():
+            terms, _ = scan((ROOT / path).read_text(encoding="utf-8"))
+            self.assertEqual(terms, n if path != MEMO else 0, f"{path}: actual {terms} mentions vs documented {n}")
+
+    def test_exception_categories_enforce_their_own_rules(self):
+        for e in self.exceptions()["entries"]:
+            text = (ROOT / e["path"]).read_text(encoding="utf-8")
+            with self.subTest(entry=e["id"], category=e["category"]):
+                if e["category"] == "authorized_exception":
+                    self.assertEqual(blob_sha1(text.encode("utf-8")), e["blob"])
+                    self.assertEqual(scan(text), (0, 0))
+                elif e["category"] == "permitted_clue":
+                    self.assertIn(e["anchor"], text)
+                    self.assertIsNone(CONFIRMING.search(hook_paragraph(text)))
+                elif e["category"] == "gm_facing_boundary_reference":
+                    self.assertIn(e["anchor"], text)
+                    self.assertFalse(declared_player_safe(e["path"]), "boundary reference in a player-safe file is a leak")
+
+    def test_under_review_is_listed_not_approved(self):
+        under = [e for e in self.exceptions()["entries"] if e["category"] == "under_review"]
+        self.assertTrue(under)
+        for e in under:
+            self.assertTrue(e["authority"].startswith("none"))
+            self.assertFalse(declared_player_safe(e["path"]))
+
     def test_hw04_public_history(self):
         text = (ROOT / "History/Core/HW-04-CONTINUITY-ECONOMY-PUBLIC-HISTORY.md").read_text(encoding="utf-8")
         self.assertEqual(scan(text), (0, 0))
@@ -164,6 +214,11 @@ class CoverageTests(unittest.TestCase):
         self.assertIsNone(CONFIRMING.search("A declassified document uses 'Blackbox Initiative' while later papers use 'Blackbox Protocol'. Possible truths include a drafting error."))
         self.assertIsNone(CONFIRMING.search("Cold War emergency-continuity research; no formal programme name is public."))
         self.assertNotEqual(blob_sha1(b"altered"), MEMO_BLOB)
+        # the five disclosure classes are distinguishable
+        self.assertEqual(scan("The Blackbox Initiative was authorized in 1991."), (1, 0))  # leak
+        self.assertEqual(scan("Cold War continuity research and emergency planning expanded public-private contracting."), (0, 0))  # public
+        self.assertIsNone(CONFIRMING.search("An old paper uses a different designation; the cause is unexplained."))  # permitted clue
+        self.assertEqual(scan("GM-only classified historical material"), (0, 0))  # GM boundary wording carries no term
 
 
 if __name__ == "__main__":

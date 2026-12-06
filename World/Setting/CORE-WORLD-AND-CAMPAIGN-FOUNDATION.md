@@ -160,7 +160,7 @@ Not every headline is a plot hook; ordinary good news and successful governance 
 
 ## 11. Player-facing versus GM-only publishing boundary
 **Player's World Guide:** Public timeline, everyday culture, accessible locations, known organizations, contested public events, common rumors clearly labeled, travel and occupational opportunities. No assertion of inevitable collapse.
-**GM Core Handbook:** Confirmed truths of individual scenarios, faction secrets, historical classified material, Continuity Zero, NPC motives, optional clues, consequence guidance, and an optional classified late-Core strategic risk assessment. The warning is probabilistic, not prophecy.
+**GM Core Handbook:** Confirmed truths of individual scenarios, faction secrets, GM-only classified historical material, including the existence, design, intended purpose and historical development of Continuity Zero, NPC motives, optional clues, consequence guidance, and an optional classified late-Core strategic risk assessment. The warning is probabilistic, not prophecy.
 **Future eras:** Signal Lost starts in 2031 and Dead Zone starts in 2046 per approved era chronology. These dates are reference metadata only; no events, causal explanations or future lore are authored here. Core campaigns may continue beyond 2030.
 
 ## 12. Production roadmap and editorial checks
