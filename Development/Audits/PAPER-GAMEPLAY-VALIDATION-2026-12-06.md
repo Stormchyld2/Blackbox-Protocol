@@ -25,3 +25,24 @@ These were not executed, so no claim is made about them: a full combat round (in
 
 ## How to read a failure
 `FAIL` stops CI. `BLOCKED` is a recorded missing decision and must match the list above exactly (the test fails if a blocker appears or disappears without this document changing).
+
+## Block 7b additions: combat, injury, stress and recovery (2026-12-06)
+Executed by `tools/integrity/paper_scenarios.py`, scenarios C1–C9. Per creator direction these verify executability, completeness and consistency; balance observations are **flagged for human playtesting and no number was changed**.
+
+| ID | Scenario | Result |
+|---|---|---|
+| C1 | Harm pipeline: every D20 face, profile, degree and armor combination gives 0–10 penetrating harm; every outcome has exactly one severity | VERIFIED |
+| C2 | FIREARM-COMBAT-STATS.json agrees with the F12A table for all 24 firearms (profile, three range bands, capacity, rapid-fire tag) | VERIFIED |
+| C3 | Injury penalties stay inside the 1–99 target clamp for every target | VERIFIED |
+| C4 | Zero-HP deterioration at two, three and four boxes; stabilization stops marking | VERIFIED (F28B dial values not reconciled: protected file) |
+| C5 | Recovery R, stamina and hourly stamina recovery valid across legal attributes | VERIFIED |
+| C6 | Stress expected increments 3.05, 6.3 and 12.55 reproduce by enumerating all D100 results | VERIFIED |
+| C7a | Poison half-harm rule gives 0–3 | VERIFIED |
+| C8 | F12A armor expected-loss table follows one consistent model; stacked armor capped at 3 | VERIFIED (internal consistency only) |
+
+**Flags (not defects, no values changed):**
+- **C7b — drafting ambiguity (needs an editorial or creator ruling):** F13's fall table writes 2–4 m, 4–8 m, 8–12 m and 12–20 m, so boundary distances 4, 8, 12 and 20 m are named by two rows or by none. Which band a boundary distance falls in is not stated.
+- **C5b — balance observation:** at 1 HP per eligible rest day, maximum HP 16 needs 16 days from zero (8 days at R60 or above). Human playtest to confirm campaign pacing.
+- **C9a — balance observation:** maximum single-hit harm is 10 while legal maximum HP runs 3–16; 14 of 24 firearms use the Extreme profile. F13 states this is intended. Human playtest for pacing and the lethality dial.
+
+**Still not validated:** travel, survival over time, social and reputation procedures, crafting runs, advancement, and any Signal Lost or Dead Zone play. Opposed-check and chase procedures were not enumerated in this block.
