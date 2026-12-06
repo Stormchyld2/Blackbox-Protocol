@@ -111,3 +111,8 @@ Scope: Rules/, Mechanics/, Resources/GM-Support/, Resources/Reference/ and the W
 - Consequence to report: an exact boundary distance falls in the higher-harm band (for example exactly 4 m is High). The alternative (upper bound inclusive) would be gentler; it was not chosen because the source wording points the other way. Reverse by editing the table and test only if the creator prefers it.
 - Verification: scenario C7b is now a PASS over every 0.1 m step from 0 to 30 m; mutations M30 and M31 (double-assigned and unassigned boundary) are caught; Players Handbook outline 14.4 updated (the over-20 m rule exists in F13).
 - Measurement note: falls are the only metre-based rule in F13; inventory and the approved agriculture design use US customary units. Not changed; feet equivalents added as reference. Revisit during the agriculture and unit-consistency pass.
+
+## D13 log (BVU anchors, 2026-12-06)
+
+- **Status: REQUIRES CREATOR DECISION.** Proposal `D13-BVU-ANCHOR-PROPOSAL-2026-12-06.md`: 31 anchor items priced from the catalogue's own relative-value ladder with one scale constant K = 4, a salvage rule reusing existing values, merchant capacity defaults (40/80/120 BVU per week) and the resulting arbitrage bound (20.00 BVU per merchant per week). Generator `tools/integrity/bvu_anchors.py`; test `tests/canonical-integrity-bvu-anchors.test.mjs`.
+- Findings: 57 of 121 Dead Zone kits contain items with no Dead Zone points (cannot be priced until catalogue reconciliation); services and labor have no points. Scenario S3c stays BLOCKED until K and the table are approved.

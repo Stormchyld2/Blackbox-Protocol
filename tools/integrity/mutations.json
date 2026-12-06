@@ -150,7 +150,7 @@
   "file": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
   "op": "replace",
   "old": "## Amendment history (moved)",
-  "new": "## Canonical D100 reconciliation audit \u2014 2026-11-25\n\n## Amendment history (moved)",
+  "new": "## Canonical D100 reconciliation audit — 2026-11-25\n\n## Amendment history (moved)",
   "expect": "caught",
   "desc": "restore a moved heading into active F21"
  },
@@ -158,8 +158,8 @@
   "id": "M19",
   "file": "Rules/README.md",
   "op": "replace",
-  "old": "# Blackbox Protocol \u2014 rules document index",
-  "new": "# Blackbox Protocol \u2014 rules document index\n\n**Status:** proposed draft",
+  "old": "# Blackbox Protocol — rules document index",
+  "new": "# Blackbox Protocol — rules document index\n\n**Status:** proposed draft",
   "expect": "caught",
   "desc": "a document becomes proposed without a register entry"
  },
@@ -230,8 +230,8 @@
   "id": "M27",
   "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
   "op": "replace",
-  "old": "4\u20136 severe, 7+ critical",
-  "new": "4\u20135 severe, 6+ critical",
+  "old": "4–6 severe, 7+ critical",
+  "new": "4–5 severe, 6+ critical",
   "expect": "caught",
   "desc": "change injury severity thresholds"
  },
@@ -288,6 +288,33 @@
   "new": "| **DESIGN NEEDED** |",
   "expect": "caught",
   "desc": "Outline reconciliation: revert a corrected row to DESIGN NEEDED"
+ },
+ {
+  "id": "M34",
+  "file": "Development/Audits/D13-BVU-ANCHOR-PROPOSAL-2026-12-06.md",
+  "op": "replace",
+  "old": "| Handgun | each | 250 | 62.50 |",
+  "new": "| Handgun | each | 250 | 60.00 |",
+  "expect": "caught",
+  "desc": "D13 anchor table: change a reference value away from the generator"
+ },
+ {
+  "id": "M35",
+  "file": "tools/integrity/bvu_anchors.py",
+  "op": "replace",
+  "old": "K = D(4)",
+  "new": "K = D(5)",
+  "expect": "caught",
+  "desc": "D13 scale constant changed without updating the proposal"
+ },
+ {
+  "id": "M36",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "Signal Lost: **$1,500** total accessible funds",
+  "new": "Signal Lost: **$1,800** total accessible funds",
+  "expect": "caught",
+  "desc": "D1: change Signal Lost starting funds"
  },
  {
   "id": "C01",
