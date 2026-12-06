@@ -39,3 +39,7 @@ Files:
 - Grappling, chases, reloading, rapid fire, falls and poison: use F12–F13 and GM-02/03 rather than reproducing full procedures on the sheet.
 - Travel and route tracking: F19/F19B and GM-08 own these procedures.
 - Final art, logos, physical print review and publication acceptance remain separate. Approved visual standards apply to all final layouts.
+
+## Quick Start five-page sheets (2026-12-06)
+
+`Quick-Start/` holds the blank five-page sheet and six pregenerated sheets (HTML and PDF), built by `tools/sheets/generate_quickstart.py` from the structure in [FIVE-PAGE-SHEET-STRUCTURE.md](FIVE-PAGE-SHEET-STRUCTURE.md). They are black-and-white, printer-friendly and checked against the pregenerated character document by `tests/quickstart-sheets.test.mjs`. The six pregens are the proposal awaiting creator approval (QS-Q2). The three-page sheet above stays until the replacement is verified by human use. Print on US Letter at 100%.
