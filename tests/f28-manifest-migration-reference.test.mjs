@@ -108,6 +108,17 @@ test('F28-M02 all 165 subsystem rows bind actual owner IDs and six exact preset 
   }
 });
 
+test('F28-M02A F18A remains an approved lifestyle/income reference, not an itemized bills or tax module', () => {
+  const row = manifest.subsystemSettings.find(item => item.ownerLabel.startsWith('F18A lifestyle costs and net-income bands'));
+  assert.ok(row);
+  assert.deepEqual(row.ownerRuleIds, ['F18A']);
+  assert.equal(row.presetValues.standard, 'Reference costs and net-income bands');
+  assert.equal(row.presetValues.advanced, 'Same');
+  assert.equal(row.presetValues.simulation, 'Same');
+  assert.match(row.presetValues.custom, /Means campaigns use Means only/);
+  assert.ok(!manifest.configurationOptions.some(item => /F18A individual bills, tax and business detail/.test(item.label)));
+});
+
 test('F28-M03 canonical rule sources are unique, version-pinned and exclude test/audit substitutes', () => {
   assert.equal(ruleMap.size, manifest.ruleSources.length);
   for (const rule of manifest.ruleSources) {
