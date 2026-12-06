@@ -90,7 +90,7 @@ function fixture() {
 }
 
 test('F28-M01 manifest pins all six presets and a versioned canonical source', () => {
-  assert.equal(manifest.manifestVersion, '1.0.2');
+  assert.equal(manifest.manifestVersion, '1.0.3');
   assert.deepEqual(manifest.presets.map(x => x.id), presetIds);
   assert.equal(manifest.presets.filter(x => x.default).length, 1);
   assert.equal(manifest.presets.find(x => x.default).id, 'standard');
