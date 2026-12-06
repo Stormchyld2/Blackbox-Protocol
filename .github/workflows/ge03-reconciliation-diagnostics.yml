@@ -22,5 +22,5 @@ jobs:
               if isinstance(v,list): return any(walk(x,p+'/'+str(i)) for i,x in enumerate(v))
               return False
           walk(c)
-          PY
           print('WORKFLOWS',sorted(str(p) for p in pathlib.Path('.github/workflows').glob('*')))
+          PY
