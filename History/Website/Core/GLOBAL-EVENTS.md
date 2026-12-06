@@ -816,3 +816,85 @@ The experience continues to influence modern approaches to technology management
 **HISTORICAL SIGNIFICANCE**
 
 The millennium transition demonstrated that extensive preparation and cooperation could prevent widespread technological disruption across interconnected public and commercial systems.
+
+# 2001–2010
+
+## 2001 — September 11 and the Changing Security Environment
+
+The terrorist attacks of September 11, 2001, profoundly affected the United States and international relations. The loss experienced by families and communities was accompanied by a reassessment of aviation security, emergency preparedness and international cooperation.
+
+Governments introduced new security arrangements, expanded investigative capabilities and reconsidered the responsibilities of institutions charged with protecting the public. These measures generated continuing debates about civil liberties, privacy and the appropriate limits of government authority.
+
+### Commercial and Institutional Responses
+
+Public agencies required additional communications, transportation, technical and administrative support. Established suppliers and specialist businesses competed to meet these requirements, while governments retained responsibility for the exercise of public authority.
+
+The changing commercial environment benefited companies with existing logistical networks and technical expertise. In the same year, Malcolm Halden died, leaving Cindrix with established distribution and contracting operations and a growing electronic marketplace. The Halden Institute continued its research.
+
+### Lasting Influence
+
+The expansion of security-related services created opportunities for legitimate professional work while increasing the importance of oversight. Public debate concerned not only whether new measures were effective, but also whether they were proportionate and subject to meaningful review.
+
+**HISTORICAL SIGNIFICANCE**
+
+The events of 2001 reshaped international security and accelerated demand for specialist services, creating new responsibilities for public institutions and commercial providers.
+
+## 2001–2003 — The Meridian Records Petition
+
+The modernization of Port Meridian continued amid disputes concerning procurement and employment. Rival bidders sought clarification of the circumstances surrounding the award of contracts, while workers sought reliable information about decisions affecting their livelihoods.
+
+Daniel Rusk, a crane operator and shop steward, became a prominent representative of workers seeking answers. Their concerns did not amount to opposition to the modernization itself.
+
+### Access to Records
+
+The Meridian Records Petition formed part of a broader effort to obtain documentation through records-access litigation. Limited releases between 2001 and 2003 provided a firmer basis for examining the controversy without resolving every allegation.
+
+An administrative review resulted in the removal of several officials. That process was distinct from the litigation over access to records. Public reporting also established that a junior analyst had raised concerns during procurement and encountered institutional resistance.
+
+### Lasting Influence
+
+The modernization delivered useful infrastructure, but the controversy demonstrated that commercial success did not establish the propriety of every administrative decision. The petition remains a frequently relevant example of the importance of independent records custody and lawful review.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Meridian Records Petition established a public example of the distinction between documented findings, unresolved allegations and the continuing obligation to preserve records.
+
+## 2001–2010 — Afghanistan and International Security
+
+International military intervention in Afghanistan began in October 2001. The Taliban government was displaced, but conflict continued as Afghan institutions, international forces and civilian organizations confronted the difficulties of reconstruction, political transition and persistent insecurity.
+
+The experiences of Afghan communities varied considerably. Efforts to restore public services and economic activity took place alongside continuing violence, displacement and political uncertainty.
+
+### International Cooperation and Specialist Services
+
+International military and civilian organizations required communications, transport, engineering, medical and logistical support. Commercial providers performed some of this work alongside public institutions and humanitarian organizations, whose mandates and responsibilities differed.
+
+Professional relationships developed through international assignments also influenced later commercial careers. Such relationships did not establish a common private command or transfer governmental authority to commercial organizations.
+
+### Lasting Influence
+
+By 2010, the conflict remained unresolved. Reconstruction and security assistance had demonstrated both the usefulness of specialist support and the difficulty of sustaining institutions under prolonged pressure.
+
+**HISTORICAL SIGNIFICANCE**
+
+Afghanistan became an important part of the international debate over security assistance, reconstruction, public responsibility and the sustainability of externally supported services.
+
+## 2003 — The Iraq War and the Expansion of Commercial Contracting
+
+The invasion of Iraq in March 2003 removed Saddam Hussein's government. The subsequent occupation, political transition and conflict placed considerable demands on Iraqi communities and institutions.
+
+The war generated sustained international debate about its justification, conduct and consequences. Reconstruction required extensive work on damaged or disrupted public services, while insecurity complicated the delivery of assistance.
+
+### Commercial Expansion
+
+Governments contracted for communications, logistics, engineering and other support. Cindrix expanded its contracting operations in Iraq from 2003, supporting government customers, reconstruction and civilian agencies. The work strengthened its security and field-service businesses and brought increased scrutiny of costs and accountability.
+
+A separate development occurred in Canada later that year. Northreach Global Security was incorporated in Ottawa by four retired military officers. Initially a modest independent enterprise, it sought commercial assignments in risk assessment, training, protective services and related professional support during the following years.
+
+### Lasting Influence
+
+The growth of commercial contracting raised questions about the allocation of responsibility between public authorities and suppliers. Technical competence could improve service delivery, but effective oversight remained necessary to establish whether contractual obligations and public responsibilities were being met.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Iraq War and the wider security environment accelerated the growth of specialist contracting and brought procurement, oversight and institutional accountability into sharper public focus.
