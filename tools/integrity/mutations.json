@@ -1,0 +1,125 @@
+[
+ {
+  "id": "M01",
+  "file": "Development/DESIGN-NOTES.md",
+  "op": "replace",
+  "old": "R05 Psychological pressure",
+  "new": "R05 Pressure",
+  "expect": "caught",
+  "desc": "rename R05 heading in DESIGN-NOTES"
+ },
+ {
+  "id": "M02",
+  "file": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+  "op": "truncate",
+  "keep": 0.5,
+  "expect": "caught",
+  "desc": "truncate character-creation requirements to 50%"
+ },
+ {
+  "id": "M03",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "delete_file",
+  "expect": "caught",
+  "desc": "delete F18 economics rule file"
+ },
+ {
+  "id": "M04",
+  "file": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+  "op": "replace",
+  "old": "**350**",
+  "new": "**360**",
+  "expect": "caught",
+  "desc": "change attribute total 350 to 360"
+ },
+ {
+  "id": "M05",
+  "file": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+  "op": "replace",
+  "old": "$2,500",
+  "new": "$3,000",
+  "expect": "caught",
+  "desc": "change starting funds in F07.1"
+ },
+ {
+  "id": "M06",
+  "file": "README.md",
+  "op": "replace",
+  "old": "2031",
+  "new": "2035",
+  "expect": "caught",
+  "desc": "change Signal Lost start year in README"
+ },
+ {
+  "id": "M07",
+  "file": "Publications/Players-Handbook/Chapters/02-resolution.md",
+  "op": "regex_all",
+  "old": "floor\\(T ?/ ?5\\)",
+  "new": "floor(T/4)",
+  "expect": "caught",
+  "desc": "change exceptional-success threshold in PHB ch.2"
+ },
+ {
+  "id": "M08",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
+  "op": "regex",
+  "old": "\"items\": \\[\\s*\"",
+  "new": "\"items\": [\"EQ-NOPE-999\", \"",
+  "expect": "caught",
+  "desc": "add nonexistent archetype to a kit"
+ },
+ {
+  "id": "M09",
+  "file": "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json",
+  "op": "regex",
+  "old": "\"material_id\": \"[A-Z]+-\\d+\"",
+  "new": "\"material_id\": \"MAT-999\"",
+  "expect": "caught",
+  "desc": "point a recipe input at a nonexistent material"
+ },
+ {
+  "id": "M10",
+  "file": "World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json",
+  "op": "regex",
+  "old": "\"package\":\"[^\"]+\"",
+  "new": "\"package\":\"\"",
+  "expect": "caught",
+  "desc": "blank a catalogue sale unit"
+ },
+ {
+  "id": "M11",
+  "file": "Rules/README.md",
+  "op": "regex",
+  "old": "\\]\\(([A-Za-z][^)#]*\\.md)\\)",
+  "new": "](MISSING-TARGET.md)",
+  "expect": "caught",
+  "desc": "break a relative link in Rules/README.md"
+ },
+ {
+  "id": "M12",
+  "file": "Resources/Reference/MANUAL-CHARTS.md",
+  "op": "replace",
+  "old": "floor((DEX+PER)/2)",
+  "new": "floor((DEX+PER)/3)",
+  "expect": "caught",
+  "desc": "change initiative formula in MANUAL-CHARTS"
+ },
+ {
+  "id": "C01",
+  "file": "README.md",
+  "op": "replace",
+  "old": "\n",
+  "new": "\n\n",
+  "expect": "not_caught",
+  "desc": "CONTROL: add a blank line to README"
+ },
+ {
+  "id": "C02",
+  "file": "README.md",
+  "op": "replace",
+  "old": "@@@@NOT-PRESENT@@@@",
+  "new": "x",
+  "expect": "not_applied",
+  "desc": "CONTROL: replace with absent text must report NOT APPLIED"
+ }
+]

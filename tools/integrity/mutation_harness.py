@@ -1,0 +1,67 @@
+"""Verified mutation testing for the canonical-integrity gates.
+
+Copies the repository to a disposable directory, and for each mutation: resets to
+HEAD, applies the mutation, ASSERTS the working tree changed (a mutation that did not
+occur is reported as NOT APPLIED, never as caught), runs the node integrity tests,
+and records whether they failed. A control mutation (whitespace-only) must NOT be
+caught. Usage: python3 tools/integrity/mutation_harness.py
+"""
+import json, pathlib, re, shutil, subprocess, sys, tempfile
+
+SRC = pathlib.Path(__file__).resolve().parents[2]
+MUTS = json.loads((pathlib.Path(__file__).parent / "mutations.json").read_text())
+TESTS = ["tests/canonical-integrity-manifest.test.mjs", "tests/canonical-integrity-links.test.mjs",
+         "tests/canonical-integrity-constants.test.mjs", "tests/canonical-integrity-data.test.mjs"]
+
+
+def sh(cmd, cwd, **k):
+    return subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, **k)
+
+
+def apply(m, wd):
+    p = wd / m["file"]
+    if m["op"] == "delete_file":
+        p.unlink(); return
+    t = p.read_text(encoding="utf-8")
+    if m["op"] == "replace":
+        p.write_text(t.replace(m["old"], m["new"], 1), encoding="utf-8")
+    elif m["op"] == "regex":
+        p.write_text(re.sub(m["old"], m["new"], t, count=1), encoding="utf-8")
+    elif m["op"] == "regex_all":
+        p.write_text(re.sub(m["old"], m["new"], t), encoding="utf-8")
+    elif m["op"] == "truncate":
+        p.write_text(t[: int(len(t) * m["keep"])], encoding="utf-8")
+    elif m["op"] == "json_replace":
+        p.write_text(t.replace(m["old"], m["new"], 1), encoding="utf-8")
+
+
+def main():
+    tmp = pathlib.Path(tempfile.mkdtemp(prefix="mut-"))
+    wd = tmp / "r"
+    shutil.copytree(SRC, wd, ignore=shutil.ignore_patterns("node_modules"))
+    sh(["git", "add", "-A"], wd); sh(["git", "-c", "user.email=m@x", "-c", "user.name=m", "commit", "-qm", "snap", "--allow-empty"], wd)
+    results = []
+    for m in MUTS:
+        sh(["git", "reset", "-q", "--hard", "HEAD"], wd); sh(["git", "clean", "-fdq"], wd)
+        assert not sh(["git", "status", "--porcelain"], wd).stdout.strip(), "tree not clean before mutation"
+        apply(m, wd)
+        changed = bool(sh(["git", "status", "--porcelain"], wd).stdout.strip())
+        if not changed:
+            results.append((m["id"], "NOT APPLIED", m["desc"])); continue
+        sh(["git", "add", "-A"], wd)  # so git ls-files sees it (deletions/new)
+        r = sh(["node", "--test", *TESTS], wd)
+        caught = r.returncode != 0
+        results.append((m["id"], "CAUGHT" if caught else "NOT CAUGHT", m["desc"]))
+    shutil.rmtree(tmp, ignore_errors=True)
+    bad = 0
+    for i, s, d in results:
+        exp = next(x for x in MUTS if x["id"] == i)["expect"]
+        ok = {"caught": s == "CAUGHT", "not_caught": s == "NOT CAUGHT", "not_applied": s == "NOT APPLIED"}[exp]
+        bad += not ok
+        print(f"{i:5} {s:11} expect={exp:7} {'OK ' if ok else 'FAIL'} {d}")
+    print(f"\n{len(results)} mutations, {bad} unexpected")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

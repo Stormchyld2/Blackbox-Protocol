@@ -71,3 +71,14 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 | Block | Branch | Commit | Status |
 |---|---|---|---|
 | 1 | `claude/cica-b1-baseline` | this commit | Register recorded |
+
+
+## Block 4 log (verification infrastructure)
+- Added `tests/canonical-integrity-{manifest,links,constants,data}.test.mjs`, `tests/fixtures/{canonical-manifest,constants-register}.json`, `tools/integrity/{generate_manifest.py,mutation_harness.py,mutations.json}`.
+- F-008: kit availability is now derived from catalogue codes per kit era (missing archetype, no code, or unavailable in era all fail); non-vacuity test proves the check can fail. The older `unavailableInEra`-only step in `automated-assurance.yml` is left in place (additive).
+- Mutation results (disposable copy, tree reset to HEAD each time, change asserted): 12 of 12 real mutations caught; control (blank line) not caught; control with absent text reported NOT APPLIED.
+- Limits: the gates detect deletion, truncation, heading loss, constant drift and broken references. They do not prove the rules are complete or balanced.
+
+## Block 2, 3 and rulings log (2026-12-06)
+- Block 2 (PR #52, merged): documentation and link corrections; catalogue authority index; creator ruling classifying `EQUIPMENT-CATALOGUE.md` as an authoritative supporting equipment reference, with the availability legend and per-era access procedure owned by `Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md`.
+- Block 3 (PR #53): disclosure coverage, ratchet baseline and exception register. Creator ruling: Project Looking Glass and the Blackbox Architecture are not public knowledge in 2026; the 1991 Initiative's authorization, scope and operations stay classified. 05A, 03A and the Foundation mystery hook were reconciled; GM history unchanged. Files still carrying mentions are listed as `under_review` in `data/visibility/disclosure-exceptions.proposed.json` and are not approved.

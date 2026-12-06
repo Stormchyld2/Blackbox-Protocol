@@ -4,7 +4,7 @@
 
 ## GM preparation
 
-Read the brief, GM-13 and the relevant rules before play. Prepare the existing handouts H-1 through H-7; the companion HANDOUT-PAGES.md separates their player-facing contents from the GM notes. Use custom characters or Jason-approved pregens only; none are supplied or approved here. Establish why each character has reason to investigate, which access the client can actually grant, and which interests they represent. Apply the campaign agreement and GM-14 checklist. A pencil, dice, character records and printed clues suffice.
+Read the brief, GM-13 and the relevant rules before play. Prepare the existing handouts H-1 through H-7; the companion HANDOUT-PAGES.md separates their player-facing contents from the GM notes. Use custom characters or the ten approved pregenerated characters (`World/Characters/PREGENERATED-CHARACTERS.md`, approved 2026-12-01); this manuscript supplies no characters of its own. Establish why each character has reason to investigate, which access the client can actually grant, and which interests they represent. Apply the campaign agreement and GM-14 checklist. A pencil, dice, character records and printed clues suffice.
 
 ## The situation
 
