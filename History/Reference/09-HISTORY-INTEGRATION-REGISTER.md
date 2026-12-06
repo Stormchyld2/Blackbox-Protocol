@@ -147,6 +147,21 @@ Principal factual references:
 
 Editorial disposition: the manuscript distinguishes the international legal position on Crimea from the fact of Russian control on the ground; does not treat the OSCE as an enforcement body; distinguishes NATO partnership support from membership or an Article 5 guarantee; and retains the Minsk process as an incomplete diplomatic framework rather than a successful settlement. The account stops at the end of 2019 and does not fold later events into the decade's chronology. No fictional organization or Blackbox operation is attributed to real-world events.
 
+
+### GE04.5 — West African Ebola epidemic
+
+The public entry was expanded to cover the epidemic's late-2013 emergence in Guinea, spread to Liberia and Sierra Leone, the August 2014 PHEIC declaration, imported cases and containment in additional countries, health-system disruption, community trust and culturally informed response, international coordination, economic effects, the 2016 end of the emergency and the continuing needs of survivors and affected health systems.
+
+Principal factual references:
+- **WHO outbreak overview:** World Health Organization, *Ebola outbreak 2014–2016 — West Africa*, https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-West-Africa. Used for the geographic course, PHEIC chronology, scale of the outbreak, spread to additional countries and June 2016 endpoint.
+- **WHO International Health Regulations process:** World Health Organization, *Ebola Virus Disease in West Africa (2014–2015) IHR Emergency Committee*, https://www.who.int/groups/ebola-virus-disease-in-west-africa-%282014-2015%29-ihr-emergency-committee. Establishes the 8 August 2014 PHEIC declaration and its termination on 29 March 2016.
+- **Response lessons and health systems:** US Centers for Disease Control and Prevention, *Overview, Control Strategies, and Lessons Learned in the CDC Response to the 2014–2016 Ebola Epidemic*, https://www.cdc.gov/mmwr/volumes/65/su/su6503a2.htm. Used for the factors contributing to the scale of the epidemic, surveillance and health-system limitations, national and international response, and lessons for future preparedness.
+- **Successful containment in additional countries:** WHO, *Successful Ebola responses in Nigeria, Senegal and Mali*, https://www.who.int/news-room/spotlight/one-year-into-the-ebola-epidemic/successful-ebola-responses-in-nigeria-senegal-and-mali. Used to distinguish imported cases and contained outbreaks from sustained transmission in the three most affected countries.
+- **Economic impact:** World Bank, *The Economic Impact of the 2014 Ebola Epidemic: Short and Medium Term Estimates for West Africa*, https://www.worldbank.org/en/region/afr/publication/the-economic-impact-of-the-2014-ebola-epidemic-short-and-medium-term-estimates-for-west-africa. Used for disruption to output, public finances, trade, transport, agriculture and household livelihoods.
+- **Separate DRC outbreak distinction:** US Centers for Disease Control and Prevention, *History of Ebola Outbreaks*, https://www.cdc.gov/ebola/outbreaks/index.html. Used to ensure the 2014 DRC outbreak is not conflated with the West African epidemic.
+
+Editorial disposition: the narrative distinguishes the West African epidemic from the separate 2014 DRC outbreak; distinguishes imported cases and contained national outbreaks from sustained transmission; and treats reported final totals as estimates rather than an exact census. It recognizes local healthcare workers, national authorities and community organizations as central responders rather than presenting the response as an exclusively external intervention. It avoids stigmatizing survivors or affected communities and records the need for survivor support and long-term health-system recovery.
+
 ### GE04 principal factual references — editorial register
 
 - Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
