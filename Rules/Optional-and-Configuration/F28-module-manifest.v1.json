@@ -1,14 +1,14 @@
 {
   "manifestId": "blackbox:f28:complexity-module-manifest",
-  "manifestVersion": "1.0.1",
+  "manifestVersion": "1.0.2",
   "schemaVersion": 1,
   "status": "canonical-reference-manifest",
   "canonicalSource": {
     "repository": "Stormchyld2/Blackbox-Protocol",
     "branch": "qs01-publication-reconciliation",
-    "commit": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe",
+    "commit": "63996fb5b54c9a39d96c92c42ceb9ba9b5fc4f2e",
     "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-    "blobSha": "235fb1b5918f15432675a36cbc562e857cc98baf",
+    "blobSha": "722cc4a4bf89bbc162efbb880a96ea896bb4454d",
     "authority": "F28 with owner-rule sources; F27 governs layers/packages; F31 governs executable implementation"
   },
   "invariants": [
@@ -58,6 +58,17 @@
     }
   ],
   "ruleSources": [
+    {
+      "ruleId": "F02",
+      "authority": "canonical-owner",
+      "sourceFiles": [
+        {
+          "path": "Rules/Foundation/F02-SETTING-STRUCTURE.md",
+          "blobSha": "dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3",
+          "version": "git:dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3"
+        }
+      ]
+    },
     {
       "ruleId": "F07",
       "authority": "canonical-owner",
@@ -586,8 +597,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-          "blobSha": "235fb1b5918f15432675a36cbc562e857cc98baf",
-          "version": "git:235fb1b5918f15432675a36cbc562e857cc98baf"
+          "blobSha": "722cc4a4bf89bbc162efbb880a96ea896bb4454d",
+          "version": "git:722cc4a4bf89bbc162efbb880a96ea896bb4454d"
         }
       ]
     },
@@ -610,6 +621,17 @@
           "path": "Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md",
           "blobSha": "ef3ea674e6ed56c7bf631d916e0c533332d18f99",
           "version": "git:ef3ea674e6ed56c7bf631d916e0c533332d18f99"
+        }
+      ]
+    },
+    {
+      "ruleId": "F30",
+      "authority": "canonical-owner",
+      "sourceFiles": [
+        {
+          "path": "Publications/F30-Licensing-and-Intellectual-Property.md",
+          "blobSha": "75268ff721e952b01dc2826e29a997977db5961a",
+          "version": "git:75268ff721e952b01dc2826e29a997977db5961a"
         }
       ]
     },
@@ -693,28 +715,6 @@
           "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
           "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
           "anchor": "R06 Probability reference"
-        }
-      ]
-    },
-    {
-      "ruleId": "F02",
-      "authority": "canonical-owner",
-      "sourceFiles": [
-        {
-          "path": "Rules/Foundation/F02-SETTING-STRUCTURE.md",
-          "blobSha": "dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3",
-          "version": "git:dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3"
-        }
-      ]
-    },
-    {
-      "ruleId": "F30",
-      "authority": "canonical-owner",
-      "sourceFiles": [
-        {
-          "path": "Publications/F30-Licensing-and-Intellectual-Property.md",
-          "blobSha": "75268ff721e952b01dc2826e29a997977db5961a",
-          "version": "git:75268ff721e952b01dc2826e29a997977db5961a"
         }
       ]
     }
@@ -3128,10 +3128,16 @@
       "sourceLine": 322
     },
     {
-      "id": "blackbox:f28:setting:f28-7:134-existing-npc-action-harm-assistance-rules",
+      "id": "blackbox:f28:setting:f28-7:134-f11-f12-f13-f14-r02-existing-npc-action-harm-pressure-and-assist",
       "family": "F28.7",
-      "ownerLabel": "Existing NPC action/harm/assistance rules",
-      "ownerRuleIds": [],
+      "ownerLabel": "F11/F12/F13/F14/R02 existing NPC action, harm, pressure and assistance rules",
+      "ownerRuleIds": [
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "R02"
+      ],
       "presetValues": {
         "quickStart": "Guided",
         "casual": "Compact",
@@ -3700,150 +3706,6 @@
       },
       "approvalStatus": "owner-governed",
       "sourceLine": 374
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:166-rules-family",
-      "family": "F28.8",
-      "ownerLabel": "Rules family",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "Detailed matrix",
-        "casual": "Quick Start",
-        "standard": "Casual",
-        "advanced": "Standard",
-        "simulation": "Advanced",
-        "custom": "Simulation"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 741
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:167-character-creation-occupations-skills-training-and-advancement",
-      "family": "F28.8",
-      "ownerLabel": "Character creation, occupations, skills, training and advancement",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.1",
-        "casual": "Guided creation/pregen; same valid character rules",
-        "standard": "Guided presentation; core rules",
-        "advanced": "Full core",
-        "simulation": "Full core plus approved detail only",
-        "custom": "Full core plus approved detail only"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 743
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:168-resolution-time-combat-harm-recovery-and-pressure",
-      "family": "F28.8",
-      "ownerLabel": "Resolution, time, combat, harm, recovery and pressure",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.2",
-        "casual": "Teach core procedures in play; compact records",
-        "standard": "Compact records; same core outcomes",
-        "advanced": "Complete core procedures",
-        "simulation": "Approved detail and richer records",
-        "custom": "Approved detail, linked records and resource/care detail"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 744
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:169-investigation-security-social-interaction-and-law",
-      "family": "F28.8",
-      "ownerLabel": "Investigation, security, social interaction and law",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.3",
-        "casual": "Guided when relevant",
-        "standard": "Compact when relevant",
-        "advanced": "Core procedures",
-        "simulation": "Approved evidence/relationship detail only",
-        "custom": "Approved procedural and linked records only"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 745
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:170-equipment-inventory-commerce-and-economics",
-      "family": "F28.8",
-      "ownerLabel": "Equipment, inventory, commerce and economics",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.4",
-        "casual": "Guided counts and transactions",
-        "standard": "Compact counts and transactions",
-        "advanced": "Core inventory and financial procedures",
-        "simulation": "Approved mass, maintenance and accounting detail",
-        "custom": "Component lots/logistics and approved economic detail"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 746
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:171-travel-survival-resources-and-environment",
-      "family": "F28.8",
-      "ownerLabel": "Travel, survival, resources and environment",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.5",
-        "casual": "Guided travel and survival references",
-        "standard": "Compact declared blocks and resource records",
-        "advanced": "Core travel and survival rules",
-        "simulation": "Approved segment, exertion and resource detail",
-        "custom": "Detailed linked travel/resource records"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 747
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:172-crafting-manufacturing-construction-settlements-and-property",
-      "family": "F28.8",
-      "ownerLabel": "Crafting, manufacturing, construction, settlements and property",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.6",
-        "casual": "Guided projects and completion",
-        "standard": "Compact project records",
-        "advanced": "Core project and facility rules",
-        "simulation": "Approved quality, component, capacity and schedule detail",
-        "custom": "Linked production, facility and infrastructure detail"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 748
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:173-factions-organizations-and-persistent-world",
-      "family": "F28.8",
-      "ownerLabel": "Factions, organizations and persistent world",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.7",
-        "casual": "Guided relevant world state",
-        "standard": "Compact relevant records",
-        "advanced": "Relevant objectives and events",
-        "simulation": "Detailed projects, resources and regional records",
-        "custom": "Linked regional flows and internal divisions where relevant"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 749
-    },
-    {
-      "id": "blackbox:f28:setting:f28-8:174-anomalies-adventures-campaign-design-and-homebrew",
-      "family": "F28.8",
-      "ownerLabel": "Anomalies, adventures, campaign design and homebrew",
-      "ownerRuleIds": [],
-      "presetValues": {
-        "quickStart": "F28.8",
-        "casual": "Anomalies off unless independently agreed; guided starter content; homebrew only if used",
-        "standard": "Same opt-in boundaries with compact content",
-        "advanced": "Narrative dossiers and concise scenarios; homebrew only if used",
-        "simulation": "Detailed investigation/branching/package records, without mandatory horror",
-        "custom": "Relevant event and persistent links only; no increased exposure or forced simulation"
-      },
-      "approvalStatus": "owner-governed",
-      "sourceLine": 750
     }
   ],
   "configurationOptions": [
@@ -3856,9 +3718,6 @@
       "status": "owner-governed",
       "selection": "Independent campaign/table agreement recorded before play; not derived from complexity.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 765,
       "dependencies": [
         {
@@ -3872,8 +3731,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:r02-push-and-r04-circumstance-d20",
@@ -3885,9 +3752,6 @@
       "status": "owner-governed",
       "selection": "Independent optional selections under their owning rules; never inferred from preset.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 766,
       "dependencies": [
         {
@@ -3901,8 +3765,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f12c-minor-npc-group-abstraction",
@@ -3913,9 +3785,6 @@
       "status": "owner-governed",
       "selection": "GM abstraction available where useful; named NPCs retain full records.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 767,
       "dependencies": [
         {
@@ -3924,8 +3793,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f12c-force-clashes",
@@ -3936,10 +3813,6 @@
       "status": "provisional",
       "selection": "Optional provisional use only under its recorded approval boundary; never a mandatory Simulation feature.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-approval",
-        "playtest-boundary"
-      ],
       "sourceLine": 768,
       "dependencies": [
         {
@@ -3958,8 +3831,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f14-persistent-pressure-conditions",
@@ -3970,9 +3851,6 @@
       "status": "owner-governed",
       "selection": "Requires player/GM agreement; no automatic diagnosis or forced behavior.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 769,
       "dependencies": [
         {
@@ -3981,8 +3859,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f16-contextual-standing-modifier-and-gm-18-starting-rank-table",
@@ -3993,9 +3879,6 @@
       "status": "owner-governed",
       "selection": "Independent choices; optional starting-rank use remains subject to its playtest status.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 770,
       "dependencies": [
         {
@@ -4004,8 +3887,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f17-optional-native-notifications",
@@ -4016,9 +3907,6 @@
       "status": "software-only",
       "selection": "User-controlled software preference, not a tabletop rules module.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 771,
       "dependencies": [
         {
@@ -4027,8 +3915,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f17a-encumbrance",
@@ -4039,9 +3935,6 @@
       "status": "approved",
       "selection": "Approved optional Advanced/Simulation detail; off in Quick Start/Casual/Standard; Custom may select compatible detail.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 772,
       "dependencies": [
         {
@@ -4070,8 +3963,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": true,
+        "simulation": true,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f18-means-0-6",
@@ -4082,9 +3983,6 @@
       "status": "owner-governed",
       "selection": "Independent campaign accounting alternative; mutually exclusive with cash accounting.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 773,
       "dependencies": [
         {
@@ -4093,6 +3991,7 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [
         {
           "type": "campaign-setting",
@@ -4100,7 +3999,14 @@
           "value": "cash"
         }
       ],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f18b-financing-numerical-defaults",
@@ -4111,10 +4017,6 @@
       "status": "proposed",
       "selection": "Proposed until expressly ratified; no preset activates them as approved numbers.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 774,
       "dependencies": [
         {
@@ -4123,8 +4025,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f19a-mounted-numerical-procedures",
@@ -4135,10 +4045,6 @@
       "status": "proposed",
       "selection": "Proposed; the horses-only riding restriction remains universal.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 775,
       "dependencies": [
         {
@@ -4157,8 +4063,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f19b-travel-detail",
@@ -4169,9 +4083,6 @@
       "status": "approved",
       "selection": "Use the approved travel reference where applicable; presentation/record depth may vary, without stacking load/exertion effects.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 776,
       "dependencies": [
         {
@@ -4190,8 +4101,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f19c-environmental-hazard-procedure",
@@ -4202,10 +4121,6 @@
       "status": "proposed",
       "selection": "Proposed; existing F12/F13/F14 rules remain applicable.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 777,
       "dependencies": [
         {
@@ -4234,8 +4149,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f19d-detailed-exploration-applications",
@@ -4246,10 +4169,6 @@
       "status": "proposed",
       "selection": "Scope approved; working applications remain proposed for playtest.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 778,
       "dependencies": [
         {
@@ -4278,8 +4197,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f20a-twelve-disease-profiles",
@@ -4290,10 +4217,6 @@
       "status": "proposed",
       "selection": "Catalogue inclusion retained; detailed disease parameters and epidemic clocks remain proposed; table boundaries apply.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 779,
       "dependencies": [
         {
@@ -4302,8 +4225,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f21-workmanship-quality-detail",
@@ -4314,9 +4245,6 @@
       "status": "approved",
       "selection": "Use only the approved D100 roll-under procedure and declared recipe consequences; playtest remains required.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 780,
       "dependencies": [
         {
@@ -4325,8 +4253,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f22a-optional-business-demand-roll",
@@ -4337,9 +4273,6 @@
       "status": "owner-governed",
       "selection": "Independent opt-in in any preset; not automatically enabled by Advanced/Simulation.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 781,
       "dependencies": [
         {
@@ -4363,8 +4296,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f23-optional-faction-progress-clocks",
@@ -4375,9 +4316,6 @@
       "status": "owner-governed",
       "selection": "Independent per-project use with a declared positive-integer target; no universal clock length.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 782,
       "dependencies": [
         {
@@ -4386,8 +4324,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f23a-helpers",
@@ -4398,10 +4344,6 @@
       "status": "proposed",
       "selection": "Proposed framework and numerical procedures; no official preset activates them pending ratification/playtest.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 783,
       "dependencies": [
         {
@@ -4430,8 +4372,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f25-anomaly-horror-content",
@@ -4442,9 +4392,6 @@
       "status": "owner-governed",
       "selection": "Independent campaign opt-in and Session Zero boundaries; off by default in every preset.",
       "defaultPolicy": "off",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 784,
       "dependencies": [
         {
@@ -4478,8 +4425,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f26-mission-board-generation",
@@ -4490,9 +4445,6 @@
       "status": "software-only",
       "selection": "Configurable software default only; two optional jobs per in-game week plus GM postings; not a paper-play obligation.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 785,
       "dependencies": [
         {
@@ -4501,8 +4453,16 @@
           "kind": "owner"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f26-collapse-overlays",
@@ -4513,9 +4473,6 @@
       "status": "owner-governed",
       "selection": "Independent campaign choice; never a compulsory era transition.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 786,
       "dependencies": [
         {
@@ -4534,8 +4491,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f27-homebrew-packages",
@@ -4546,9 +4511,6 @@
       "status": "owner-governed",
       "selection": "Only compatible, validated, data-only packages after preview, GM approval, snapshot and safe activation.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "owner-rule-approval"
-      ],
       "sourceLine": 787,
       "dependencies": [
         {
@@ -4567,8 +4529,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "explicit-selection"
+      }
     },
     {
       "id": "blackbox:f28:option:f28a-resolve",
@@ -4579,10 +4549,6 @@
       "status": "proposed",
       "selection": "Optional concept only; numerical procedure remains proposed and off in every official preset.",
       "defaultPolicy": "owner-governed",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 788,
       "dependencies": [
         {
@@ -4606,8 +4572,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     },
     {
       "id": "blackbox:f28:option:f28b-tone-lethality-dials",
@@ -4618,10 +4592,6 @@
       "status": "proposed",
       "selection": "Independent campaign agreement; not complexity settings and not approval of proposed F13A or F28A procedures.",
       "defaultPolicy": "independent-opt-in",
-      "activationRequires": [
-        "explicit-gm-playtest-authorization",
-        "table-agreement"
-      ],
       "sourceLine": 789,
       "dependencies": [
         {
@@ -4645,8 +4615,16 @@
           "kind": "canonical-prerequisite"
         }
       ],
+      "moduleDependencies": [],
       "conflicts": [],
-      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
+      "presetActivation": {
+        "quickStart": false,
+        "casual": false,
+        "standard": false,
+        "advanced": false,
+        "simulation": false,
+        "custom": "blocked-unless-explicit-playtest"
+      }
     }
   ],
   "moduleLifecycle": {
@@ -4655,7 +4633,7 @@
     "packageAndLayerResolver": "F27",
     "durableSchemaAndTransactions": "F31",
     "disablePolicy": "suspend-pending-events; preserve history and consequences",
-    "recoveryPolicy": "explicit GM review; validate prerequisites; no automatic catch-up or duplicate replay",
+    "recoveryPolicy": "explicit GM review; validate prerequisites; overdue events require review; no automatic catch-up or duplicate replay",
     "snapshotPolicy": "pre-migration full authoritative campaign snapshot; preserve GM-only state"
   },
   "unresolvedProductionGates": [
