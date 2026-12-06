@@ -27,6 +27,6 @@ test('per-era access procedure is identical in the rule owner and the catalogue 
 test('only the two inventory catalogues are classified authoritative; the equipment reference is not an inventory catalogue', () => {
   const idx = fs.readFileSync('World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md', 'utf8');
   assert.match(idx, /Authoritative \(exactly two\)/);
-  assert.match(idx, /EQUIPMENT-CATALOGUE\.md`[^\n]*not an authoritative inventory catalogue/);
+  assert.match(idx, /EQUIPMENT-CATALOGUE\.md`[^\n]*It is \*\*not\*\* an authoritative inventory catalogue/);
   assert.match(cat, /Not an inventory catalogue/);
 });
