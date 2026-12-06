@@ -34,10 +34,10 @@ function sourceMatrixIsValid(source) {
   for (const heading of required) assert.ok(source.includes(heading), `missing ${heading}`);
   for (const preset of presets) assert.ok(source.includes(preset), `missing preset ${preset}`);
   assert.ok(source.includes('Core resolution, agency, continuity and authoritative records remain enabled'), 'mandatory core floor missing');
-  const coverageHeader = source.split('\\n').find(line => line.startsWith('| Subsystem | Owner | Quick Start'));
+  const coverageHeader = source.split('\n').find(line => line.startsWith('| Subsystem | Owner | Quick Start'));
   assert.ok(coverageHeader, 'six-preset coverage register missing');
   for (const preset of presets) assert.ok(coverageHeader.includes(preset), `coverage register missing ${preset}`);
-  const masterHeader = source.slice(source.indexOf('### Master matrix index')).split('\\n').find(line => line.startsWith('| Rules family |'));
+  const masterHeader = source.slice(source.indexOf('### Master matrix index')).split('\n').find(line => line.startsWith('| Rules family |'));
   assert.ok(masterHeader, 'F28.9 master index missing');
   for (const preset of presets) assert.ok(masterHeader.includes(preset), `master index missing ${preset}`);
   for (const n of ['F28.1','F28.2','F28.3','F28.4','F28.5','F28.6','F28.7','F28.8']) {
