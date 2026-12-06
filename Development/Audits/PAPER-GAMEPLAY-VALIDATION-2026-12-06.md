@@ -38,10 +38,11 @@ Executed by `tools/integrity/paper_scenarios.py`, scenarios C1–C9. Per creator
 | C5 | Recovery R, stamina and hourly stamina recovery valid across legal attributes | VERIFIED |
 | C6 | Stress expected increments 3.05, 6.3 and 12.55 reproduce by enumerating all D100 results | VERIFIED |
 | C7a | Poison half-harm rule gives 0–3 | VERIFIED |
+| C7b | Fall distances resolve to exactly one band at and around every boundary | VERIFIED (after D14 table) |
 | C8 | F12A armor expected-loss table follows one consistent model; stacked armor capped at 3 | VERIFIED (internal consistency only) |
 
 **Flags (not defects, no values changed):**
-- **C7b — drafting ambiguity (needs an editorial or creator ruling):** F13's fall table writes 2–4 m, 4–8 m, 8–12 m and 12–20 m, so boundary distances 4, 8, 12 and 20 m are named by two rows or by none. Which band a boundary distance falls in is not stated.
+- **C7b — resolved (D14, 2026-12-06):** F13 now carries an exact band table. Each band includes its lower distance and excludes its upper; the 12–20 m band includes 20 m. Every 0.1 m step from 0 to 30 m resolves to exactly one band, and boundaries are tested below, at and above 2, 4, 8, 12 and 20 m. No harm value changed. C7b is now a PASS; the flag list is C5b and C9a.
 - **C5b — balance observation:** at 1 HP per eligible rest day, maximum HP 16 needs 16 days from zero (8 days at R60 or above). Human playtest to confirm campaign pacing.
 - **C9a — balance observation:** maximum single-hit harm is 10 while legal maximum HP runs 3–16; 14 of 24 firearms use the Extreme profile. F13 states this is intended. Human playtest for pacing and the lethality dial.
 

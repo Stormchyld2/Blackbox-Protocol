@@ -23,5 +23,9 @@ test('crafting blocker counts are as documented (23 runnable, 26 need a candidat
 });
 
 test('flagged items (balance observations and drafting ambiguities) match the documented list exactly', () => {
-  assert.deepEqual(results.filter((x) => x.status === 'FLAG').map((x) => x.id).sort(), ['C5b', 'C7b', 'C9a']);
+  assert.deepEqual(results.filter((x) => x.status === 'FLAG').map((x) => x.id).sort(), ['C5b', 'C9a']);
+});
+
+test('fall bands: every distance resolves to exactly one band (C7b passes)', () => {
+  assert.equal(results.find((x) => x.id === 'C7b').status, 'PASS');
 });

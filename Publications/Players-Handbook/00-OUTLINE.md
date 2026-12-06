@@ -325,7 +325,7 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 | 14.1 | How hazards work: signs, checks, harm, mitigation | HAZARDS-AND-ANIMALS.md intro; DN 4.2 environmental harm | Ready |
 | 14.2 | Fire, smoke and explosions | H-01, H-11, H-15 | Ready |
 | 14.3 | Water, flooding and drowning | H-02, H-18 | Ready |
-| 14.4 | Falling | H-17; PR #8 §5 (L1) | Ready / falls over 20 m **DESIGN NEEDED** |
+| 14.4 | Falling | H-17; PR #8 §5 (L1); F13 exact fall bands (D14, 2026-12-06) | Ready; falls over 20 m use the F13 exceptional-fall ruling (not automatic death) |
 | 14.5 | Heat, cold and weather | H-04, H-05, H-06; F19 exposure | Ready |
 | 14.6 | Darkness and light | H-22 | Ready |
 | 14.7 | Toxic and electrical hazards | H-08, H-09, H-10 | Ready (procedure depends on 13.14) |
