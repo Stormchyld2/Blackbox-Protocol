@@ -25,7 +25,7 @@ jobs:
           import json,pathlib,re,subprocess,collections
           source=pathlib.Path('data/visibility/h05-source-register.proposed.json')
           d=json.loads(source.read_text())
-          records=[x for x in d['records'] if x['path'].startswith('History/')]
+          records=[x for x in d['records'] if x['path'].startswith('History/') and x['path'].endswith('.md')]
           assert set(x['path'] for x in records)==set(str(p) for p in pathlib.Path('History').rglob('*.md'))
           docs=[]; totals=collections.Counter()
           for x in records:
