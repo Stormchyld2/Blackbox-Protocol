@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "purpose": "Ratchet baseline of existing mentions of restricted terms in non-GM-classified files, recorded 2026-12-06 (CICA Block 3). Counts may only go down. A new mention, or a mention in a new file, fails scripts/test_disclosure_coverage.py until reviewed. This file does not approve any listed mention: files whose register classification is public or player_safe_candidate must have zero mentions regardless of this file.",
+  "files": {
+    "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md": {
+      "terms": 5,
+      "dated": 0
+    },
+    "History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md": {
+      "terms": 3,
+      "dated": 0
+    },
+    "History/Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md": {
+      "terms": 2,
+      "dated": 0
+    },
+    "History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md": {
+      "terms": 1,
+      "dated": 0
+    },
+    "History/Core/HW-02-HALDEN-INSTITUTE-PUBLIC-HISTORY.md": {
+      "terms": 1,
+      "dated": 0
+    },
+    "History/Core/HW-03-INTERNATIONAL-PREPAREDNESS-PUBLIC-HISTORY.md": {
+      "terms": 1,
+      "dated": 0
+    },
+    "History/Core/Regional/G02-CARIBBEAN-PUBLIC-HISTORY.md": {
+      "terms": 1,
+      "dated": 0
+    },
+    "History/Core/Regional/G02-MX-PUBLIC-HISTORY.md": {
+      "terms": 1,
+      "dated": 0
+    },
+    "History/Shared/00-MASTER-HISTORICAL-TIMELINE.md": {
+      "terms": 25,
+      "dated": 0
+    },
+    "History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md": {
+      "terms": 3,
+      "dated": 0
+    },
+    "History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md": {
+      "terms": 1,
+      "dated": 0
+    },
+    "History/Shared/LIMITED-INTERVENTIONS-AND-BLOWBACK.md": {
+      "terms": 1,
+      "dated": 0
+    },
+    "Publications/Players-Handbook/00-OUTLINE.md": {
+      "terms": 0,
+      "dated": 1
+    },
+    "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md": {
+      "terms": 3,
+      "dated": 0
+    },
+    "World/Setting/CORPORATE-AND-RETAIL-GUIDE.md": {
+      "terms": 1,
+      "dated": 0
+    }
+  }
+}

@@ -69,7 +69,7 @@ Investigators and prosecutors established specific wrongdoing; legitimate carrie
 
 By 2026, remnants of the criminal network and its commercial relationships remain potential subjects for investigation. Other businesses once suspected of involvement were cleared. The crisis is independent of Blackbox. It supports transport, business, legal, investigative and fictional organized-crime campaigns without specifying real-world criminal methods. Exact districts and participants remain working details.
 
-**US-F11 | 2016–2019 | Harrowgate, Fragmentation Audit and legitimacy debate (ESTABLISHED FICTION, public portion).** Documented unlawful monitoring resulted in prosecutions and reforms. Public summaries of the subsequent audit revealed incomplete knowledge of inherited continuity arrangements. The wider classified findings remain restricted. See HW-07.
+**US-F11 | 2016–2019 | Harrowgate, public oversight debate and legitimacy debate (ESTABLISHED FICTION, public portion).** Documented unlawful monitoring resulted in prosecutions and reforms. Public oversight debate that followed raised questions about how well inherited continuity contracting was understood. See HW-07.
 
 ## 2020–January 2026: A functioning but less secure republic
 
