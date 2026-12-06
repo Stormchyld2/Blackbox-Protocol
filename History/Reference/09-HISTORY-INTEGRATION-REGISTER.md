@@ -104,6 +104,19 @@ GE04 public manuscript appended to `History/Website/Core/GLOBAL-EVENTS.md`. Cove
 
 Corporate continuity is aligned to the approved 05A 2011–2019 framework: everyday platform and delivery dependence; Cindrix's infrastructure and communications expansion; Veydran medical/materials competition; Vantrell financing; Harrowgate oversight consequences; and the independent retailer position. No unapproved corporate launch years or classified program details have been added.
 
+### GE04.2 — 2011 event research and reconciliation
+
+The following primary or institutional references were used to refine the public narrative for the 2011 block. They support the historical chronology and principal findings; they do not establish fictional setting developments.
+
+- **Arab Spring and country-specific outcomes:** US Department of State, *2011 Country Reports on Human Rights Practices*, introduction and country reports, https://2009-2017.state.gov/j/drl/rls/hrrpt/2011/frontmatter/186157.htm. This supports the differentiated sequence in Tunisia, Egypt, Libya, Yemen and Syria. The narrative deliberately avoids treating the region as a unified movement or assuming a common democratic outcome.
+- **Fukushima Daiichi:** International Atomic Energy Agency, *The Fukushima Daiichi Accident* (2015), https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1710-ReportByTheDG-Web.pdf. The narrative reflects the earthquake/tsunami sequence, loss of power and cooling, reactor damage, radioactive releases, displacement and the human, organizational and technical dimensions of the accident.
+- **Fukushima independent investigation:** National Diet of Japan, *The Official Report of the Fukushima Nuclear Accident Independent Investigation Commission*, https://gnssn.iaea.org/actionplan/Shared%20Documents/Action%2001%20-%20Safety%20Assessments/The%20National%20Diet%20of%20Japan.pdf. Used to avoid reducing the event to a single equipment failure and to preserve the findings concerning preparedness, oversight and institutional responsibility.
+- **South Sudan independence and UN admission:** United Nations, *South Sudan*, https://www.un.org/en/about-us/member-states/south-sudan; UN General Assembly resolution A/RES/65/308, https://documents.un.org/doc/undoc/gen/n11/418/47/pdf/n1141847.pdf. These establish independence on 9 July 2011 and UN admission on 14 July 2011. Outstanding border, resource and migration issues are consistent with contemporaneous UN statements.
+
+### GE04.2 editorial disposition
+
+The three 2011 public entries were revised to distinguish national political outcomes, the natural disaster from the institutional and technical dimensions of the Fukushima accident, and formal independence from the longer process of state-building in South Sudan. No Blackbox-related cause, corporate culpability or fictional intervention was added to these real-world events. Remaining research limitations for later GE04 entries remain open and are not closed by this block.
+
 ### GE04 principal factual references — editorial register
 
 - Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
