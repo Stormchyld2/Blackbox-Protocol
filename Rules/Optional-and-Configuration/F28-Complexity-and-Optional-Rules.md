@@ -860,3 +860,29 @@ F28 may be marked publication-ready only when all of the following are true:
 8. Full Node CI passes; F36 human tabletop testing validates fairness, usability, workload, accessibility and all six preset transitions; publication and print review are complete.
 
 **Final disposition:** F28-A inventory and the six-preset documentation matrix are consolidated. F28 is **not yet publication-ready** and PR #47 must remain open until the acceptance criteria above are evidenced. No source rule is approved, disabled or changed merely by this matrix.
+
+
+## F28.11 — Six-preset transition reference validation (2026-12-06)
+
+**Status: reference-model validation passed; production configuration/migration certification remains open.**
+
+Added tests/f28-preset-transition-audit.test.mjs with 20 F28-specific assertions. The suite reads this canonical F28 document directly and checks the six-preset matrix source, then exercises a clearly labeled equivalent-JavaScript reference model.
+
+| Validation area | Coverage | Result |
+|---|---|---|
+| Source/matrix integrity | F28.1–F28.10 sections; six named presets; all six columns in F28.1–F28.8 and F28.9; mandatory core floor; mutation of a deleted core statement and missing Custom column | Passed |
+| Preset transitions | All 30 directed transitions between distinct members of Quick Start, Casual, Standard, Advanced, Simulation and Custom | Passed |
+| Character continuity | Seven attributes, skills, competencies, CDR, HP, stamina, stress and injury state retained | Passed |
+| Campaign continuity | Campaign clock/deadlines, stock/reservations/journal, cash/bank/journal, project labor/materials, faction standing, event history, evidence custody and GM-only visibility retained | Passed |
+| Change authorization | All six source presets reject unapproved changes and mid-scene changes without mutating campaign state | Passed |
+| Custom dependency closure | Transitive dependencies included; unrelated modules not auto-enabled; unknown IDs, proposed modules, era-incompatible modules, cycles and conflicts rejected | Passed |
+| Atomic failure behavior | Invalid dependency/configuration does not produce a snapshot, audit entry or partial state mutation | Passed |
+| Pending event lifecycle | Disabling a module with pending events requires explicit review; reviewed events are suspended/audited, not deleted or replayed | Passed |
+| Historical consequences | Disabling detail does not restore stock, money, elapsed time or prior consequences; unknown historical values remain unknown | Passed |
+| Approval/visibility boundaries | Proposed F23A helper procedures remain blocked (Custom marked explicit playtest only); F25 anomalies remain independent opt-in; Custom cannot bypass F27 precedence | Passed |
+
+**CI evidence:** GitHub Actions Foundation reference suite on commit b4a4c35576d4d5fd7042beccc1ba858725e2c60c completed successfully: 553 tests, 553 passed, 0 failed. Blackbox automated assurance's reference-tests job also completed successfully on that commit. The pull-request event reruns and the H05/H04/GE03 workflows were still running or queued at the time this record was written; their results must be checked against the final head commit.
+
+**Scope limitation:** these tests validate F28 source consistency and an equivalent-JavaScript transition model. They do not call a production preset engine, persistent campaign database, real F27 resolver, F31 package schema, durable snapshot/rollback implementation, concurrent F24 scheduler or real offline clients. They do not establish F36 human playtest acceptance, user workload/accessibility, or publication readiness. No production implementation or approval status is inferred from passing reference tests.
+
+**Disposition:** the six-preset transition reference stage is passed. The next gate is production-path verification: bind the configuration manifest to real owner module IDs and approval states; run migration against persisted campaign fixtures; verify durable snapshot/rollback and event suspension/replay behavior; test F27 layer/dependency resolution and F31 schema; then complete F36 human tabletop and workload/accessibility validation. Keep PR #47 open until these gates and final CI are complete.
