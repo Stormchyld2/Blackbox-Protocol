@@ -1315,27 +1315,49 @@ The creation of South Sudan marked a major outcome of a negotiated peace process
 
 ## 2011–2019 — The Syrian Conflict and a Regional Humanitarian Crisis
 
-Peaceful demonstrations began in Syria in March 2011 amid wider regional unrest. The government's violent response, escalating armed opposition and fragmentation of political and military authority transformed the uprising into a prolonged conflict.
+Peaceful demonstrations began in Syria in March 2011 amid wider regional unrest. Participants raised demands involving political reform, civil liberties, corruption, economic conditions and the release of detainees. The government's violent response widened the protests and deepened the confrontation. Political opposition groups emerged, while military defections and the formation of armed opposition organizations contributed to the transformation of the crisis into an armed conflict.
 
-The conflict drew in regional and international actors, while armed organizations with different political and ideological objectives competed for territory and influence. The emergence and territorial expansion of the Islamic State organization added another dimension to the war and prompted an international military campaign against it.
+The conflict did not develop into a simple contest between two unified sides. The Syrian government and its allies, numerous opposition factions, Kurdish-led forces, extremist organizations and foreign governments pursued different and sometimes competing objectives. Alliances shifted, armed groups fragmented and local conditions varied considerably. The Islamic State (IS), a terrorist organization, seized territory in Syria and Iraq and imposed brutal rule on communities under its control. Other extremist organizations also operated within the wider conflict.
 
-### Civilian Life and Displacement
+### From Protest to Internationalized War
 
-Civilians endured violence, destruction of homes and public infrastructure, interrupted education and healthcare, and repeated displacement. Millions of Syrians sought refuge in neighboring countries or farther abroad. Host communities and humanitarian organizations faced sustained demands for shelter, medical care, education and other essential services.
+By 2012, fighting had spread and increasingly affected major population centers. The political opposition remained divided, while armed groups operated with differing leadership, priorities and external support. The Syrian government retained state institutions and substantial military capacity, but its authority over parts of the country was contested.
 
-The conflict also affected neighboring states through refugee movements, economic pressure, border security concerns and political disagreement over intervention. Humanitarian organizations repeatedly faced difficulties reaching people in need.
+The use of chemical weapons became a major international concern. United Nations investigations and international disarmament arrangements documented the issue and produced sustained debate over accountability, verification and the limits of international enforcement. The existence of a chemical-weapons agreement did not end the conflict or eliminate subsequent allegations and investigations.
 
-### International Response
+In 2014, the expansion of IS across Syria and Iraq changed the priorities of several governments. An international coalition began military operations against IS in Syria, while Kurdish-led forces and other local partners became central to efforts to remove the organization from territory it controlled. The campaign against IS was distinct from the wider political and military conflict over the future of the Syrian state.
 
-Diplomatic initiatives, sanctions, humanitarian assistance and military operations reflected competing national interests and sharply different assessments of the conflict. No single external actor controlled the full course of events, and international involvement did not produce a rapid political settlement.
+### Foreign Intervention and Competing Objectives
 
-### Lasting Influence
+Foreign involvement expanded the conflict's international dimensions. Iran and allied armed groups supported the Syrian government. Russia's military intervention in 2015 materially strengthened the government's position. Turkey pursued security objectives along its southern border and conducted operations in northern Syria, while also engaging with opposition groups. The United States and partner countries focused substantially on defeating IS and supporting selected local forces. Israel also conducted actions related to its stated security concerns.
 
-By the end of 2019, the conflict remained unresolved. Its consequences extended across the region and into Europe, influencing migration policy, international security debates and public discussion about the responsibilities of governments toward displaced populations.
+These policies did not form a single international strategy. Governments differed over the future of President Bashar al-Assad, the legitimacy and composition of opposition forces, Kurdish political and military organizations, counterterrorism priorities and the terms of any negotiated settlement. Their involvement reflected overlapping interests rather than unified command or agreement on Syria's political future.
+
+United Nations-led diplomatic efforts, including the Geneva process and Security Council Resolution 2254, sought a negotiated political settlement. Parallel diplomatic initiatives and ceasefire arrangements produced limited and uneven results. Agreements could reduce violence in particular areas or periods, but they did not resolve the underlying political dispute or provide a durable nationwide settlement.
+
+### Civilian Life, Displacement and Humanitarian Access
+
+Civilians bore the central burden of the conflict. Communities experienced bombardment, arbitrary detention, torture, enforced disappearance, destruction of homes and essential infrastructure, restrictions on movement and repeated displacement. Serious violations were reported by multiple parties. United Nations commissions and humanitarian organizations documented abuses and the consequences for civilian life.
+
+Healthcare and education were severely disrupted in many areas. Medical personnel and facilities faced threats and damage; shortages of medicine, electricity, clean water and basic supplies compounded the crisis. Siege conditions, access restrictions, insecurity and administrative barriers made it difficult for humanitarian organizations to reach some communities consistently. Aid workers and local responders operated under difficult and sometimes dangerous conditions.
+
+Millions of Syrians fled to neighboring countries, including Turkey, Lebanon, Jordan and Iraq, while others sought protection farther afield. Large numbers were displaced within Syria itself. Host communities and public services in neighboring countries faced prolonged pressure, while refugees confronted barriers involving legal status, employment, education, housing and the uncertainty of return. Displacement was not a single event but a continuing condition shaped by changing front lines, insecurity, economic hardship and the availability of protection.
+
+### Regional and International Consequences
+
+The conflict affected neighboring states through refugee movements, border insecurity, political tensions, economic strain and the activities of armed groups. It also influenced debates in Europe and elsewhere about asylum, migration, counterterrorism and the responsibilities of states toward people fleeing war.
+
+International humanitarian organizations faced persistent challenges involving access, funding, security and the politicization of aid. Diplomatic disagreements within the United Nations Security Council complicated efforts to establish common policy. Sanctions, military operations, humanitarian assistance and negotiations each formed part of a fragmented international response, with no single measure capable of ending the war.
+
+### The Situation by the End of 2019
+
+By the end of 2019, the Syrian government had regained control over much of the country's major population centers and territory, but the conflict remained unresolved. Areas in the northwest remained outside government control and faced continuing insecurity and displacement. The northeast had a distinct security and administrative landscape, while foreign forces and external influence remained significant. IS had lost its territorial control as a governing entity, but the defeat of its territorial project did not erase the organization or the wider conditions that had enabled its rise.
+
+The country faced extensive reconstruction needs, damaged infrastructure, weakened public services, economic hardship and unresolved questions of accountability, political representation, detainees, missing persons and safe return. A return to ordinary life was not equally possible for all communities, and the end of territorial control by one armed organization did not amount to a comprehensive peace.
 
 **HISTORICAL SIGNIFICANCE**
 
-The Syrian conflict became one of the defining humanitarian and geopolitical crises of the decade, demonstrating how domestic political violence could develop into a prolonged internationalized war.
+The Syrian conflict demonstrated how domestic demands for political change could develop into a prolonged, fragmented and internationalized war. Its legacy includes mass displacement, severe civilian harm, regional instability and enduring questions about sovereignty, humanitarian protection, accountability and the limits of external intervention.
 
 ## 2014 — Ukraine, Crimea and the European Security Order
 
