@@ -120,3 +120,11 @@ Scope: Rules/, Mechanics/, Resources/GM-Support/, Resources/Reference/ and the W
 
 - **Status: REQUIRES CREATOR DECISION.** Proposal `D13-BVU-ANCHOR-PROPOSAL-2026-12-06.md`: 31 anchor items priced from the catalogue's own relative-value ladder with one scale constant K = 4, a salvage rule reusing existing values, merchant capacity defaults (40/80/120 BVU per week) and the resulting arbitrage bound (20.00 BVU per merchant per week). Generator `tools/integrity/bvu_anchors.py`; test `tests/canonical-integrity-bvu-anchors.test.mjs`.
 - Findings: 57 of 121 Dead Zone kits contain items with no Dead Zone points (cannot be priced until catalogue reconciliation); services and labor have no points. Scenario S3c stays BLOCKED until K and the table are approved.
+
+## D13 revision log, block 1 (creator direction 2026-12-06 13:15 ET; applied 13:5x)
+
+- **Status: APPLIED (reference-scale and salvage/capacity rules); open items listed.** K = 4 recorded approved as the baseline reference scale; the long-gun statement corrected (affordable at Normal but consumes the entire 100 BVU allowance; unaffordable at Limited Supply or worse); 1 BVU recorded as the reference value of a standard adult daily food ration, with no nutritional bookkeeping and F20 daily demand unchanged; unspent Dead Zone BVU recorded as an accounting representation in F18.
+- Salvage: the weight-based fallback is rejected; replaced by the component-based procedure (`tools/integrity/bvu_salvage.py`, `tests/canonical-integrity-bvu-salvage.test.mjs`, mutations M39-M41). The mapping of check degree to recovered grade uses only existing D4 grades and is marked proposed (P).
+- Merchant capacity 40 / 80 / 120 approved as adjustable weekly purchasing expenditure capacity with one running total per proprietor, refusal, no subdivision and a seven-day refresh.
+- D5 guard: BVU is Dead Zone only; Signal Lost starting funds stay dollar-based (tested by M41). Shared market procedures must remain currency-neutral.
+- Open dependencies (not creator questions): labor-day model (next block), 57 unpriceable Dead Zone kits then S3c, BVU references for crafting material ids, per-item component records.

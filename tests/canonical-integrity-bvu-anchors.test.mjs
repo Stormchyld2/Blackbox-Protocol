@@ -40,7 +40,10 @@ test('arbitrage bound is stated and matches', () => {
 });
 
 test('proposal is marked proposed and avoids a dollar basis', () => {
-  assert.match(doc, /PROPOSED for single creator review/);
+  assert.match(doc, /K = 4 is approved as the baseline reference scale/);
+  assert.match(doc, /weight-based salvage rule is \*\*rejected\*\*/);
+  assert.match(doc, /consumes the entire allowance/);
+  assert.match(doc, /Scope: Dead Zone only/);
   assert.match(doc, /Dollar prices are not used/);
   assert.doesNotMatch(doc, /\$\d/);
 });

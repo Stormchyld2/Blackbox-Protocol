@@ -1,11 +1,11 @@
-# D13 — Dead Zone BVU anchor table, methodology, salvage and merchant capacity (proposal, 2026-12-06)
+# D13 — Dead Zone BVU anchor table, methodology, salvage and merchant capacity (2026-12-06; creator rulings applied)
 
-**Status: PROPOSED for single creator review. Not approved canon.** Every number below is derived by `tools/integrity/bvu_anchors.py` and pinned by `tests/canonical-integrity-bvu-anchors.test.mjs`. Built on the approved D4/D13 decisions recorded in `D4-DEAD-ZONE-BVU-ECONOMY-2026-12-06.md`. **Dollar prices are not used anywhere** and no software changes.
+**Status after creator direction (2026-12-06 13:15 ET).** **K = 4 is approved as the baseline reference scale.** That approves a reference scale, not a proof that every price is balanced: individual prices stay open to the labor-day, agriculture and facilities validation. The merchant capacities 40 / 80 / 120 are approved as defaults for adjustable weekly purchasing expenditure capacity. The earlier weight-based salvage rule is **rejected** and replaced by the component-based procedure in section 3 (the numeric mapping of check degree to recovered grade in section 3 is **proposed (P)**: it uses only existing D4 grades). Every number is derived by `tools/integrity/bvu_anchors.py` and `tools/integrity/bvu_salvage.py` and pinned by tests. **Dollar prices are not used anywhere**; no software changes. **Scope: Dead Zone only.** Signal Lost keeps its era-specific dollar economy (F18, D1); nothing in this record is a shared market constant, and shared market procedures (D5) must stay currency-neutral so BVU never appears in Signal Lost.
 
 ## 1. Methodology
 
-1. **One anchor, one scale constant.** The creator's anchor is: 1 BVU = one standard adult daily food ration. F20 keeps rations abstract and adopts no real-world quantities, so this proposal does not define a ration in pounds. It prices relative to the Dead Zone catalogue's own in-canon relative-value ladder (`basePoints`, "abstract effort and value bands, not currency"), which already ranks 109 shared items and 173 local items from 1 to 2,500.
-2. **Scale constant K = 4 (proposed).** Reference BVU = catalogue points ÷ K, rounded once to the quarter-BVU (halves up). K = 4 makes the cheapest staple units (hard bread, cornmeal, grain) cost 1 BVU, so a character's daily food costs about one staple unit. K is the single adjustable parameter; section 4 shows the effect of 3, 5 and 6.
+1. **One anchor, one scale constant.** The creator's anchor is: 1 BVU is the **reference value of a standard adult daily food ration**. A staple sale unit (a loaf of hard bread, a pound of cornmeal) is **not** thereby a nutritionally complete ration: the 1 BVU price of those units is a price anchor only. F20 keeps rations abstract (one abstract ration unit of food and one of water per character per eligible day) and adopts no real-world quantities, so this record defines no ration in pounds, tracks no calories or nutrition, and F20 daily demand is unchanged. A character who buys a staple unit for 1 BVU has bought food the GM treats as covering the abstract daily food ration only where the fiction says that unit is enough. It prices relative to the Dead Zone catalogue's own in-canon relative-value ladder (`basePoints`, "abstract effort and value bands, not currency"), which already ranks 109 shared items and 173 local items from 1 to 2,500.
+2. **Scale constant K = 4 (approved baseline).** Reference BVU = catalogue points ÷ K, rounded once to the quarter-BVU (halves up). K = 4 makes the cheapest staple units (hard bread, cornmeal, grain) cost 1 BVU, so a character's daily food costs about one staple unit. K is the single adjustable parameter; section 4 shows the effect of 3, 5 and 6.
 3. **Same ladder for everything.** Local goods, shared equipment and (later) services use the same points, so relative values stay consistent with the data the catalogue already carries. Market state (D4) and condition (D4) then apply on top; no other price modifier exists.
 4. **No dollar basis.** Core retail prices are never consulted.
 5. **Services and labor** are not priced here (no points exist for them); they need the same ladder extended by the creator or a labor-day rule (open item).
@@ -46,11 +46,27 @@
 | Riding horse and tack | each | 500 | 125.00 |
 | Farm tractor | each | 2500 | 625.00 |
 
-Reading it: a day of food ≈ 1 BVU; a hand tool 5; a first aid kit 8; a handgun 62.50; a hunting long gun 100; a farm tractor 625. The 100 BVU starting funds (D1) buy tools and supplies freely but cannot buy a long gun, horse or vehicle at start.
+Reading it: a day of food ≈ 1 BVU; a hand tool 5; a first aid kit 8; a handgun 62.50; a hunting long gun 100; a farm tractor 625. Under normal market conditions (Normal, ×1.00) the 100 BVU starting funds can buy a hunting long gun (100.00), but it consumes the entire allowance; at Limited Supply (×1.25) or worse it cannot be bought, and at Surplus (×0.75) it costs 75.00. A riding horse and tack (125.00) is affordable at start only at Surplus (93.75), again using nearly everything; a farm tractor (625.00) is never affordable at start. Tools and supplies are affordable freely.
 
-## 3. Salvage (proposed rule)
+## 3. Salvage: component-based procedure (replaces the rejected weight-based fallback)
 
-A **Beyond repair** item is salvage only (D4). Proposed value: for each material or component the catalogue or a recipe lists for the item, its reference BVU from this ladder (materials such as firewood, charcoal, copper wire, fasteners) times the Poor-condition factor **0.40**; where no components are listed, the item's weight in pounds times the lowest materials rate in the ladder (firewood, 0.25 BVU per pound) as generic scrap. A merchant then pays 75% of that value under the ordinary D4 rule, rounded once at the final transaction. No new numeric constant is introduced: 0.40 and 0.25 are existing values from D4 and the ladder. Items with no weight or components are worth 0.00.
+**Rule.** Salvage never converts weight into value. Value exists only for **identified recoverable components**: each recovered unit must be an item or material that has its own reference BVU in the ladder (a catalogue entry). Unidentified scrap has no value. Unrecoverable material is worth 0.00. A merchant pays the ordinary D4 rate (75% of reference × market × grade), rounded once at the final transaction.
+
+**Where the component list comes from.** In order: the item's catalogue component record (none exist yet); the inputs of the item's crafting recipe in `CRAFTING-RECIPES-CORE.json` (an item can yield at most its recipe inputs); components the dismantler actually identifies by an Investigation-type inspection, each of which must be a catalogue entry. Where none exists, the GM does not invent one: the item is worth only its own condition value, or nothing if beyond repair. Materials in the crafting material list (MAT ids) have no BVU yet; assigning them reference BVUs from the ladder is a dependency of the catalogue and crafting reconciliation (section 7).
+
+**Recovery classes.** Reusable functioning component; ferrous; nonferrous; electronic parts; wood; textile and leather; mixed or unseparated lot (no value until separated); hazardous or contaminated (value only with the competency, tools and a safe process the canon names; otherwise 0.00; a disposal charge exists only where the setting or settlement record states one, and no default charge is canon); unrecoverable (0.00).
+
+**Simplified paper procedure (use by default).**
+1. List the identified components, their units and their classes.
+2. The dismantler makes one check with the relevant competency and the tools the item needs. No tools or no competency: nothing is recovered.
+3. Read the degree: critical failure recovers nothing; failure recovers only robust classes (ferrous, nonferrous, wood, textile) at the Damaged but Repairable grade (0.20); standard success recovers every identified unit at Poor (0.40); strong at Fair (0.65); exceptional or critical at Good (0.85). A functioning component whose tested condition is lower keeps the lower grade.
+4. Value each component: reference BVU per unit × units × grade factor. Add them at full precision.
+5. **Cap:** the total can never exceed the whole item's own reference BVU at the item's grade (Poor for Beyond Repair items). Dismantling never creates value.
+6. Offer the result to a merchant (section 5): merchant pays 75% × market multiplier, rounded once.
+
+**Detailed optional procedure.** Separate checks per class (fragile components need a careful dismantle; robust classes survive rough work); time per class from the F11 work-time procedure; a processing step (cleaning, sorting, testing) per class before sale; merchant demand per class declared by the GM; repair-versus-salvage is a choice declared before work starts and cannot be reversed afterwards. The simplified cap and the grade table still apply.
+
+**Exploit tests** (`tests/canonical-integrity-bvu-salvage.test.mjs`): inflated component lists are capped at the item; dismantling then selling parts never beats selling the intact item; re-dismantling a recovered component never increases value; unidentified, mixed and unsafe hazardous lots are 0.00; failed careful dismantles destroy fragile parts. **Genuine component recovery** (identified, tested, graded components) is separated from **artificial exploits** (weight-based scrap, double counting the same component, splitting one item into artificial parts, selling a component and the item containing it).
 
 ## 4. Sensitivity of K (arithmetic only)
 
@@ -63,16 +79,32 @@ A **Beyond repair** item is salvage only (D4). Proposed value: for each material
 
 At K = 4 every priceable Dead Zone occupation kit costs less than the 100 BVU starting funds (kits are not deducted under D1; this checks that starting funds are never trivial or unreachable). At K = 3 the costliest kit would exceed them. Coverage gap: **57 of 121 Dead Zone kits contain items with no Dead Zone points** (archetypes missing from the Dead Zone product set); they cannot be priced until equipment and catalogue reconciliation completes.
 
-## 5. Merchant capacity and weekly refresh (proposed defaults)
+## 5. Merchant purchasing capacity (approved defaults; administration rules)
 
-A merchant buys at most a fixed value of goods per weekly refresh and then declines further purchases until the next refresh (no price decay, no extra bookkeeping beyond one running total per merchant). Proposed capacities in BVU of offers paid per week: **independent operator 40; specialist 80; chain branch 120**. Dead Zone supplier records already name the operating form. A merchant also will not buy goods it would not stock; refusal is allowed without a roll.
+Capacity is a **weekly purchasing expenditure capacity**, not stock, storage or wealth: the most BVU a merchant will pay out for goods in one weekly refresh. **Independent operator 40; specialist 80; chain branch 120.** Defaults are adjustable by the GM to the operating scale, settlement condition, historical availability, demand, restocking, infrastructure and resources recorded for that merchant.
+
+Administration (normal play uses only the first two lines):
+1. **One running total per active merchant**, counted in BVU actually paid after rounding. When the total reaches capacity the merchant buys nothing more until the next refresh; a final offer is cut to the quarter-BVU remaining.
+2. **Refresh is the in-fiction seven-day boundary** (the F17 restock cycle), never a re-visit, re-roll or wall-clock event. Travel and waiting spend real days, fuel, fees, cargo risk and spoilage, and the arbitrage rules treat them as costs.
+3. **Capacity belongs to the proprietor**, not the counter, stall, inventory record or name over the door: a merchant cannot be subdivided to multiply capacity. A chain with several branches has one capacity per branch as the supplier records already name them.
+4. **A merchant may refuse any goods** it would not stock, without a roll, and may decline goods whose demand is satisfied (the GM declares satisfied demand per item type; repeated sales to satisfied demand pay nothing further).
+5. Legitimate trade and arbitrage stay open: the bound in this section limits one trader per merchant per week, not the practice.
+
+Optional detail: per-class demand, perishable demand, and separate buying and selling capacities.
 
 **Arbitrage bound.** Buying at Surplus (×0.75) and selling to a Critical Shortage merchant (×2.00 × 0.75 = ×1.50) doubles the money on each trade. With a 40 BVU independent-operator capacity the most one trader can extract from that merchant is **20.00 BVU per week**, and only after paying for travel, tax and fees as separate charges. This is the intended brake; no multiplier changes.
 
-## 6. Decisions requested
+## 6. Creator rulings applied (2026-12-06)
 
-1. Approve or change **K** (proposed 4).
-2. Approve, change or reject the salvage rule (section 3).
-3. Approve or change the capacities 40 / 80 / 120 BVU per week.
-4. Decide how services and labor are priced (extend the ladder, or a labor-day rule).
-5. After approval I apply the table to the Dead Zone catalogue and re-run scenario S3c.
+1. K = 4: **approved** as the baseline reference scale.
+2. Salvage: the weight-based fallback is **rejected**; section 3 is the replacement (degree-to-grade mapping proposed (P)).
+3. Capacities 40 / 80 / 120: **approved** as adjustable weekly purchasing expenditure capacity with the administration in section 5.
+4. Services and labor: labor-day model approved in principle (2 / 3 / 5 / 8 / 12 BVU per day, labor only); applied in the next block (`D13-LABOR-DAY-MODEL`).
+5. Unspent Dead Zone starting BVU: approved as an accounting representation of tradeable wealth; applied to F18.
+
+## 7. Dependencies still open (reported, none a creator question)
+
+- Apply the table to the Dead Zone catalogue and resolve the 57 unpriceable kits (equipment reconciliation), then re-run S3c.
+- Reference BVUs for crafting material ids (MAT-001..085) and a component record per catalogue item.
+- Labor-day reconciliation with F11, services and agriculture.
+- No stock quantity is derived from prices anywhere.
