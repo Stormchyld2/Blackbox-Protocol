@@ -16,10 +16,11 @@ for(const sec of sections){
   eq(Object.keys(A).join(),'STR,CON,DEX,INT,PER,WIL,PRE',nm+' seven attributes');
   eq(Object.values(A).reduce((a,b)=>a+b,0),350,nm+' total');
   ok(Object.values(A).every(v=>v>=15&&v<=80),nm+' range');
-  const dtxt=sec.match(/\*\*Derived:\*\* (.*)/)[1];const D=Object.fromEntries([...dtxt.matchAll(/(Health|Stamina|Resilience|Initiative|Movement|Recovery|Carry kg|Walk m\/round) (\d+(?:\.\d)?)/g)].map(m=>[m[1],Number(m[2])]));
+  const dtxt=sec.match(/\*\*Derived:\*\* (.*)/)[1];const D=Object.fromEntries([...dtxt.matchAll(/(Health|Stamina|Resilience|Initiative|Movement|Recovery|Walk m\/round) (\d+(?:\.\d)?)/g)].map(m=>[m[1],Number(m[2])]));
   const {STR,CON,DEX,INT,PER,WIL}=A;const Mv=Math.floor((STR+DEX+CON)/3);
-  const exp={Health:Math.floor((STR+CON)/10),Stamina:Math.floor((CON+WIL)/2),Resilience:Math.floor((WIL+CON)/2),Initiative:Math.floor((DEX+PER)/2),Movement:Mv,Recovery:Math.floor((2*CON+WIL)/3),'Carry kg':STR*0.5,'Walk m/round':Math.max(1,Math.floor(Mv/5))};
+  const exp={Health:Math.floor((STR+CON)/10),Stamina:Math.floor((CON+WIL)/2),Resilience:Math.floor((WIL+CON)/2),Initiative:Math.floor((DEX+PER)/2),Movement:Mv,Recovery:Math.floor((2*CON+WIL)/3),'Walk m/round':Math.max(1,Math.floor(Mv/5))};
   for(const [k,v] of Object.entries(exp))eq(D[k],v,nm+' '+k);
+  const cm=dtxt.match(/Carry (\d+) lb (\d+) oz/);ok(cm,nm+' carry is recorded in pounds and ounces');if(cm)eq(Number(cm[1])*16+Number(cm[2]),Math.floor(STR*1.10231*16+1e-9),nm+' carry lb/oz = floor(STR x 1.10231 lb to the ounce)');ok(!/\bkg\b/.test(dtxt),nm+' no kilogram carry value');
   const sk=sec.match(/\*\*Skills \(underlying.*?\*\* (.*?)\n\*Others at base.*?\*\s*(.*?)\n/s);
   const S1=Object.fromEntries(pairs(sk[1],/([A-Za-z ]+?) (\d+)/g)),S2=Object.fromEntries(pairs(sk[2],/([A-Za-z ]+?) (\d+)/g));const all={...S1,...S2};
   for(const s of Object.keys(GOV))ok(s in all,nm+' has '+s);

@@ -244,7 +244,7 @@ Authoritative working specification: DESIGN-NOTES.md Section 3. Retain 30 genera
 | Psychological resilience | floor((WIL+CON)/2) |
 | Initiative | floor((DEX+PER)/2); encounter score = D20 + floor((Initiative−50)/10) |
 | Movement index | floor((STR+DEX+CON)/3) |
-| Carry reference (kg) | STR×0.5 |
+| Carry reference (lb, to the ounce, rounded down) | STR×1.10231 lb (original definition STR×0.5 kg) |
 | Recovery index | floor((2×CON+WIL)/3) |
 
 Movement: max(1,floor(M/5)) metres per 6-second unobstructed walking interval, zero if unable to move. Eligible stable rest: 1 HP per 24 hours if R<60, otherwise 2; injury rules govern eligibility. No free restoration on maximum increases. Health creation range 3–16; natural maximum 20. Zero HP invokes Section 4 injury resolution.
