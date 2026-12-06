@@ -117,6 +117,21 @@ The following primary or institutional references were used to refine the public
 
 The three 2011 public entries were revised to distinguish national political outcomes, the natural disaster from the institutional and technical dimensions of the Fukushima accident, and formal independence from the longer process of state-building in South Sudan. No Blackbox-related cause, corporate culpability or fictional intervention was added to these real-world events. Remaining research limitations for later GE04 entries remain open and are not closed by this block.
 
+
+### GE04.3 — Syrian conflict and regional humanitarian crisis
+
+The public Syrian-conflict entry was expanded to distinguish the protest movement, fragmented domestic armed and political actors, the rise and territorial defeat of IS, foreign intervention, UN diplomacy, civilian harm, displacement and the unresolved position at the end of 2019. References below support chronology, institutional findings and humanitarian context; they do not establish fictional setting events.
+
+- **Conflict chronology and external involvement:** Congressional Research Service, *Syria Conflict Overview: 2011–2021*, https://www.congress.gov/crs-product/IF11080. Used for the development of protests, opposition groupings, IS territorial expansion, coalition operations and the involvement of outside states. The manuscript's scope is limited to the 2011–2019 period.
+- **Contemporaneous policy and diplomatic chronology:** Congressional Research Service, *Armed Conflict in Syria: Overview and U.S. Response* (2018), https://www.everycrsreport.com/files/20181211_RL33487_52a0cdc36f0f27aec5d6c43542f635388b9fa156.pdf. Used to check the chronology of international policy and the distinction between counter-IS operations and the broader conflict.
+- **United Nations Commission of Inquiry:** UN Human Rights Council, *Report of the independent international commission of inquiry on the Syrian Arab Republic*, A/HRC/25/65, https://documents.un.org/doc/undoc/gen/g14/115/24/pdf/g1411524.pdf. Used for the transition from protests to armed conflict and the documented political and humanitarian context.
+- **UN diplomatic framework:** UN Special Envoy for Syria, *Background*, https://specialenvoysyria.unmissions.org/en/background-0. Used for the Geneva process, appointment of UN envoys and Security Council Resolution 2254 context.
+- **Displacement and regional consequences:** UNHCR, *History of UNHCR Syria*, https://www.unhcr.org/sy/history-unhcr-syria; Internal Displacement Monitoring Centre, *A Decade of Displacement*, https://www.justice.gov/eoir/page/file/1387131/dl. Used for internal displacement, refugee movements and the long-term humanitarian burden.
+
+### GE04.3 editorial disposition
+
+The entry avoids treating the conflict as a two-sided war or implying that foreign governments shared one objective. It distinguishes the campaign against IS from the wider conflict over Syria's government and political future. It does not attribute the actions of any real-world actor to fictional corporations or Blackbox organizations. Chemical-weapons use is discussed at the level of documented international concern and accountability; operational attack details are intentionally excluded. The 2019 endpoint is retained: the conflict was not resolved, and the end of IS territorial control did not mean the disappearance of the organization or a nationwide peace.
+
 ### GE04 principal factual references — editorial register
 
 - Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
