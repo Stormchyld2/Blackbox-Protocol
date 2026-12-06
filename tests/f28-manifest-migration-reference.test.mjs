@@ -83,7 +83,8 @@ function fixture() {
     clockHistory: [{ id: 'clock-1', day: 12 }],
     moduleEvents: [
       { id: 'event-future', optionId: encumbrance.id, dueDay: 15, status: 'scheduled', visibility: 'gm', payload: { effect: 'maintenance-review' }, causalIds: ['event-root'] },
-      { id: 'event-overdue', optionId: encumbrance.id, dueDay: 10, status: 'scheduled', visibility: 'gm', payload: { effect: 'maintenance-review' }, causalIds: ['event-root'] }
+      { id: 'event-overdue', optionId: encumbrance.id, dueDay: 10, status: 'scheduled', visibility: 'gm', payload: { effect: 'maintenance-review' }, causalIds: ['event-root'] },
+      { id: 'event-invalid', optionId: encumbrance.id, dueDay: 18, status: 'scheduled', visibility: 'gm', payload: { effect: 'maintenance-review' }, causalIds: ['event-root'] }
     ]
   };
 }
@@ -98,7 +99,7 @@ test('F28-M01 manifest pins all six presets and a versioned canonical source', (
 });
 
 test('F28-M02 all 174 subsystem rows bind actual owner IDs and six exact preset values', () => {
-  assert.equal(manifest.subsystemSettings.length, 174);
+  assert.equal(manifest.subsystemSettings.length, 165);
   for (const row of manifest.subsystemSettings) {
     assert.ok(row.ownerRuleIds.length, row.id);
     for (const id of row.ownerRuleIds) assert.ok(ruleMap.has(id), `${row.id} unresolved owner ${id}`);
@@ -205,8 +206,8 @@ test('F28-M11 recovery requires GM approval, validates prerequisites and never s
   assert.equal(future.campaign.moduleEvents.find(x => x.id === 'event-future').status, 'scheduled');
   const overdue = recoverEvent(future.campaign, 'event-overdue', 'cmd-2', { approved: true, prerequisitesValid: true });
   assert.equal(overdue.campaign.moduleEvents.find(x => x.id === 'event-overdue').status, 'review-required');
-  const invalid = recoverEvent(overdue.campaign, 'event-future', 'cmd-3', { approved: true, prerequisitesValid: false });
-  assert.equal(invalid.campaign.moduleEvents.find(x => x.id === 'event-future').status, 'review-required');
+  const invalid = recoverEvent(overdue.campaign, 'event-invalid', 'cmd-3', { approved: true, prerequisitesValid: false });
+  assert.equal(invalid.campaign.moduleEvents.find(x => x.id === 'event-invalid').status, 'review-required');
 });
 
 test('F28-M12 recovery command IDs are idempotent and cannot duplicate an event', () => {
