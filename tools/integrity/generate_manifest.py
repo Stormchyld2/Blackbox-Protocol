@@ -22,6 +22,7 @@ OUT = ROOT / "tests/fixtures/canonical-manifest.json"
 PROTECTED = {
     "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
     "Publications/Quick-Start-Rules/QUICK-START-RULES.md",
+    "Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md",
     "Publications/F29-Publication-Structure.md",
     "Publications/Players-Handbook/00-OUTLINE.md",
     "Publications/Players-Handbook/Chapters/22-history-2001-2010.md",

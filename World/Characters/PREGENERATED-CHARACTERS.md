@@ -8,7 +8,7 @@ Not included: the GM-validated starting funds, contact name and access record (2
 A former insurance claims examiner turned independent investigator. Patient, curious and persuasive, with a fraying relationship with the old employer.
 
 **Attributes:** STR 45, CON 50, DEX 45, INT 60, PER 60, WIL 50, PRE 40 (total 350).  
-**Derived:** Health 9, Stamina 50, Resilience 50, Initiative 52, Movement 46, Recovery 50, Walk m/round 9, Carry kg 22.5.
+**Derived:** Health 9, Stamina 50, Resilience 50, Initiative 52, Movement 46, Recovery 50, Walk m/round 9, Carry 49 lb 9 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 55; Surveillance 50; Streetwise 50; Computing 50; Persuasion 50; Research 45; Forensics 40; Communications 40; Vehicle Operation 37; Endurance 35; Deception 35; Stealth 32.  
 *Others at base (half the governing attribute):* Athletics 22; Close Combat 22; Firearms 22; Archery 22; Electronics 30; Mechanics 30; Science 30; Medicine 30; Crafting 22; Construction 30; Agriculture 30; Animal Husbandry 30; Survival 25; Navigation 30; Scavenging 30; Resource Management 30; Intimidation 20; Leadership 20.
@@ -41,7 +41,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **4900**.
 A county radio and communications specialist who maintains emergency repeaters. Practical, uneasy with office politics and quick to spot a bad install.
 
 **Attributes:** STR 40, CON 45, DEX 50, INT 65, PER 55, WIL 50, PRE 45 (total 350).  
-**Derived:** Health 8, Stamina 47, Resilience 47, Initiative 52, Movement 45, Recovery 46, Walk m/round 9, Carry kg 20.
+**Derived:** Health 8, Stamina 47, Resilience 47, Initiative 52, Movement 45, Recovery 46, Walk m/round 9, Carry 44 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Electronics 72; Mechanics 67; Communications 62; Research 57; Computing 57; Search 42; Resource Management 42; Persuasion 32; Athletics 30.  
 *Others at base (half the governing attribute):* Endurance 22; Close Combat 25; Firearms 25; Archery 25; Stealth 25; Vehicle Operation 25; Surveillance 27; Forensics 32; Streetwise 27; Science 32; Medicine 32; Crafting 25; Construction 32; Agriculture 32; Animal Husbandry 32; Survival 22; Navigation 27; Scavenging 27; Intimidation 22; Leadership 22; Deception 22.
@@ -76,7 +76,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **6000**.
 A volunteer-turned-career firefighter and EMT. Calm under pressure, blunt, protective of her crew.
 
 **Attributes:** STR 60, CON 60, DEX 50, INT 45, PER 50, WIL 55, PRE 30 (total 350).  
-**Derived:** Health 12, Stamina 57, Resilience 57, Initiative 50, Movement 56, Recovery 58, Walk m/round 11, Carry kg 30.
+**Derived:** Health 12, Stamina 57, Resilience 57, Initiative 50, Movement 56, Recovery 58, Walk m/round 11, Carry 66 lb 2 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 65; Medicine 57; Communications 52; Athletics 50; Leadership 45; Endurance 40; Mechanics 37; Resource Management 32; Persuasion 25.  
 *Others at base (half the governing attribute):* Close Combat 25; Firearms 25; Archery 25; Stealth 25; Vehicle Operation 25; Surveillance 25; Forensics 22; Research 22; Streetwise 25; Electronics 22; Computing 22; Science 22; Crafting 25; Construction 22; Agriculture 22; Animal Husbandry 22; Survival 30; Navigation 25; Scavenging 25; Intimidation 15; Deception 15.
@@ -110,7 +110,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **5800**.
 A restaurant chef who knows every supplier and half the town. Generous, observant and good with a crowd.
 
 **Attributes:** STR 50, CON 50, DEX 60, INT 40, PER 50, WIL 50, PRE 50 (total 350).  
-**Derived:** Health 10, Stamina 50, Resilience 50, Initiative 55, Movement 53, Recovery 50, Walk m/round 10, Carry kg 25.
+**Derived:** Health 10, Stamina 50, Resilience 50, Initiative 55, Movement 53, Recovery 50, Walk m/round 10, Carry 55 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Crafting 60; Persuasion 60; Science 45; Endurance 40; Vehicle Operation 40; Search 40; Streetwise 40; Resource Management 40; Leadership 40; Athletics 35; Research 30.  
 *Others at base (half the governing attribute):* Close Combat 30; Firearms 30; Archery 30; Stealth 30; Surveillance 25; Forensics 20; Electronics 20; Mechanics 20; Computing 20; Communications 20; Medicine 20; Construction 20; Agriculture 20; Animal Husbandry 20; Survival 25; Navigation 25; Scavenging 25; Intimidation 25; Deception 25.
@@ -143,7 +143,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **4900**.
 An automotive mechanic running her late father's garage. Methodical, funny, and short of patience for guesses.
 
 **Attributes:** STR 60, CON 55, DEX 55, INT 50, PER 50, WIL 45, PRE 35 (total 350).  
-**Derived:** Health 11, Stamina 50, Resilience 50, Initiative 52, Movement 56, Recovery 51, Walk m/round 11, Carry kg 30.
+**Derived:** Health 11, Stamina 50, Resilience 50, Initiative 52, Movement 56, Recovery 51, Walk m/round 11, Carry 66 lb 2 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 55; Mechanics 55; Crafting 52; Resource Management 50; Electronics 45; Construction 45; Athletics 40; Endurance 37; Streetwise 35; Navigation 35; Persuasion 27.  
 *Others at base (half the governing attribute):* Close Combat 27; Firearms 27; Archery 27; Stealth 27; Vehicle Operation 27; Surveillance 25; Forensics 25; Research 25; Computing 25; Science 25; Communications 25; Medicine 25; Agriculture 25; Animal Husbandry 25; Survival 27; Scavenging 25; Intimidation 17; Leadership 17; Deception 17.
@@ -177,7 +177,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **5600**.
 A hospital nurse who works night shifts and sees problems first. Steady, kind and stubborn about patient safety.
 
 **Attributes:** STR 40, CON 50, DEX 45, INT 65, PER 55, WIL 60, PRE 35 (total 350).  
-**Derived:** Health 9, Stamina 55, Resilience 55, Initiative 50, Movement 45, Recovery 53, Walk m/round 9, Carry kg 20.
+**Derived:** Health 9, Stamina 55, Resilience 55, Initiative 50, Movement 45, Recovery 53, Walk m/round 9, Carry 44 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 62; Medicine 62; Persuasion 62; Science 57; Resource Management 57; Research 47; Communications 42; Endurance 40.  
 *Others at base (half the governing attribute):* Athletics 20; Close Combat 22; Firearms 22; Archery 22; Stealth 22; Vehicle Operation 22; Surveillance 27; Forensics 32; Streetwise 27; Electronics 32; Mechanics 32; Computing 32; Crafting 22; Construction 32; Agriculture 32; Animal Husbandry 32; Survival 25; Navigation 27; Scavenging 27; Intimidation 17; Leadership 17; Deception 17.
@@ -213,7 +213,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **9000**.
 A patrol officer eleven years on the same beat. Calm, observant and well known on her streets, with a habit of keeping every promise she makes and few people close enough to keep promises to.
 
 **Attributes:** STR 55, CON 55, DEX 50, INT 40, PER 55, WIL 50, PRE 45 (total 350).  
-**Derived:** Health 11, Stamina 52, Resilience 52, Initiative 52, Movement 53, Recovery 53, Walk m/round 10, Carry kg 27.5.
+**Derived:** Health 11, Stamina 52, Resilience 52, Initiative 52, Movement 53, Recovery 53, Walk m/round 10, Carry 60 lb 10 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 57; Persuasion 47; Vehicle Operation 45; Firearms 45; Athletics 42; Endurance 42; Close Combat 40; Intimidation 37; Streetwise 37; Communications 35; Leadership 32; Forensics 30.  
 *Others at base (half the governing attribute):* Archery 25; Stealth 25; Surveillance 27; Research 20; Electronics 20; Mechanics 20; Computing 20; Science 20; Medicine 20; Crafting 25; Construction 20; Agriculture 20; Animal Husbandry 20; Survival 27; Navigation 27; Scavenging 27; Resource Management 20; Deception 22.
@@ -248,7 +248,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **6800**.
 A seasonal wilderness guide who knows the back country better than the roads. Quiet, practical and slow to trust clients who ignore weather.
 
 **Attributes:** STR 55, CON 65, DEX 50, INT 40, PER 55, WIL 55, PRE 30 (total 350).  
-**Derived:** Health 12, Stamina 60, Resilience 60, Initiative 52, Movement 56, Recovery 61, Walk m/round 11, Carry kg 27.5.
+**Derived:** Health 12, Stamina 60, Resilience 60, Initiative 52, Movement 56, Recovery 61, Walk m/round 11, Carry 60 lb 10 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Survival 62; Navigation 52; Endurance 52; Search 42; Scavenging 42; Medicine 40; Archery 40; Stealth 40; Crafting 40; Athletics 37; Firearms 35; Leadership 25.  
 *Others at base (half the governing attribute):* Close Combat 25; Vehicle Operation 25; Surveillance 27; Forensics 20; Research 20; Streetwise 27; Electronics 20; Mechanics 20; Computing 20; Science 20; Communications 20; Construction 20; Agriculture 20; Animal Husbandry 20; Resource Management 20; Persuasion 15; Intimidation 15; Deception 15.
@@ -282,7 +282,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **4400**.
 A third-generation crop farmer who reads soil and weather like other people read the news. Stubborn, dryly funny and unusually careful with money.
 
 **Attributes:** STR 60, CON 60, DEX 45, INT 60, PER 40, WIL 55, PRE 30 (total 350).  
-**Derived:** Health 12, Stamina 57, Resilience 57, Initiative 42, Movement 55, Recovery 58, Walk m/round 11, Carry kg 30.
+**Derived:** Health 12, Stamina 57, Resilience 57, Initiative 42, Movement 55, Recovery 58, Walk m/round 11, Carry 66 lb 2 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Agriculture 60; Animal Husbandry 55; Resource Management 50; Endurance 50; Mechanics 45; Athletics 45; Construction 45; Survival 40; Vehicle Operation 37; Crafting 32; Persuasion 30; Streetwise 30.  
 *Others at base (half the governing attribute):* Close Combat 22; Firearms 22; Archery 22; Stealth 22; Search 20; Surveillance 20; Forensics 30; Research 30; Electronics 30; Computing 30; Science 30; Communications 30; Medicine 30; Navigation 20; Scavenging 20; Intimidation 15; Leadership 15; Deception 15.
@@ -317,7 +317,7 @@ Personal competency points spent: **10 of 10**. Character CDR: **5900**.
 A small-time freight broker who moves awkward cargo past inconvenient paperwork. Charming, careful and always aware of the nearest exit.
 
 **Attributes:** STR 40, CON 45, DEX 55, INT 55, PER 55, WIL 50, PRE 50 (total 350).  
-**Derived:** Health 8, Stamina 47, Resilience 47, Initiative 55, Movement 46, Recovery 46, Walk m/round 9, Carry kg 20.
+**Derived:** Health 8, Stamina 47, Resilience 47, Initiative 55, Movement 46, Recovery 46, Walk m/round 9, Carry 44 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Resource Management 57; Streetwise 52; Vehicle Operation 47; Stealth 47; Persuasion 45; Navigation 42; Deception 40; Search 37; Communications 37; Electronics 37; Athletics 35; Intimidation 35.  
 *Others at base (half the governing attribute):* Endurance 22; Close Combat 27; Firearms 27; Archery 27; Surveillance 27; Forensics 27; Research 27; Mechanics 27; Computing 27; Science 27; Medicine 27; Crafting 27; Construction 27; Agriculture 27; Animal Husbandry 27; Survival 22; Scavenging 27; Leadership 25.

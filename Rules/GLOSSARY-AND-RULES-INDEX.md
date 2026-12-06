@@ -11,7 +11,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Assistance | Up to two helpers each +5 (total +10). | R02 |
 | Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation total 350, range 15–80. | 1.1 |
 | Blackbox Protocol era | The contemporary era (default year 2026). | 9.1 |
-| Carry reference | STR × 0.5 kg; not a hard maximum. | 3.4 |
+| Carry reference | STR × 1.10231 lb (original definition STR × 0.5 kg); not a hard maximum. | 3.4 |
 | CCDD | Career and Competency Development system. | CCDD-01 |
 | CDR | Accumulated non-spendable development rating awarded on approved competency completion; determines additional concurrent learning slots, never individual competency eligibility. | CCDD-12 |
 | Circumstance die | Optional D20 for an independent uncertainty. | R04 |

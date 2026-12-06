@@ -872,7 +872,7 @@
   },
   {
    "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
-   "minBytes": 8497,
+   "minBytes": 9464,
    "headings": [
     "F13 — Damage, Injuries and Recovery",
     "Health and injury",
@@ -1295,7 +1295,7 @@
   },
   {
    "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
-   "minBytes": 19814,
+   "minBytes": 19920,
    "headings": [
     "Chapter 12 — Creating a character",
     "12.1 Before you start",
@@ -1440,18 +1440,7 @@
   },
   {
    "path": "Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md",
-   "minBytes": 5891,
-   "headings": [
-    "The Late Return — a self-guided Blackbox introduction",
-    "1. An ordinary request",
-    "2. The receipt",
-    "3. The records",
-    "4. The volunteer",
-    "5. An optional independent circumstance",
-    "6. A decision",
-    "7. Debrief",
-    "Facilitator/production notes (read after play)"
-   ]
+   "existenceOnly": true
   },
   {
    "path": "Publications/Quick-Start-Rules/QUICK-START-RULES.md",
@@ -1868,8 +1857,17 @@
    ]
   },
   {
+   "path": "Resources/Reference/GENERIC-WEAPON-ARMOR-TABLE.md",
+   "minBytes": 1979,
+   "headings": [
+    "Generic weapon and armor table (derived reference)",
+    "Weapons by class",
+    "Armor"
+   ]
+  },
+  {
    "path": "Resources/Reference/MANUAL-CHARTS.md",
-   "minBytes": 14104,
+   "minBytes": 14162,
    "headings": [
     "Manual chart register",
     "MC-01 Catalogue coverage (Core, Signal Lost, Dead Zone)",
@@ -2220,7 +2218,7 @@
   },
   {
    "path": "Rules/GLOSSARY-AND-RULES-INDEX.md",
-   "minBytes": 11330,
+   "minBytes": 11364,
    "headings": [
     "Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)",
     "Part 1 — Glossary",
@@ -2549,7 +2547,7 @@
   },
   {
    "path": "Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md",
-   "minBytes": 4838,
+   "minBytes": 5386,
    "headings": [
     "F25 Anomalies and Optional Horror",
     "Optional module",
@@ -2627,7 +2625,7 @@
   },
   {
    "path": "World/Characters/NPC-ARCHETYPES.md",
-   "minBytes": 11167,
+   "minBytes": 11212,
    "headings": [
     "NPC archetypes — 12 archetypes at three tiers, 36 baseline profiles",
     "How NPC profiles work",
@@ -2647,7 +2645,7 @@
   },
   {
    "path": "World/Characters/PREGENERATED-CHARACTERS.md",
-   "minBytes": 39548,
+   "minBytes": 39587,
    "headings": [
     "Pregenerated characters — ten, with a validation report",
     "Dana Reyes — Private Investigator (Investigator, O-001)",
