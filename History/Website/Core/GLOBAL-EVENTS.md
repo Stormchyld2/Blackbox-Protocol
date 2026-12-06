@@ -1463,25 +1463,37 @@ The aftermath included survivor care, monitoring for possible flare-ups, rebuild
 
 The West African Ebola epidemic demonstrated how a dangerous infectious disease could become a regional humanitarian and economic emergency when surveillance, healthcare capacity and public trust were insufficient. It also showed that effective containment depends on capable national institutions, community partnership, rapid international support and long-term investment in public health—not emergency intervention alone.
 
-## 2015 — The European Refugee and Migration Crisis
+## 2015–2019 — The European Refugee and Migration Crisis
 
-Conflict, persecution, instability and economic hardship contributed to increased migration toward Europe during the middle of the decade. People arrived through multiple routes, including dangerous sea crossings across the Mediterranean. The Syrian conflict was a major factor, but the movement included people from several countries and circumstances.
+During 2015, the movement of refugees and migrants toward Europe increased sharply. War in Syria and Iraq, insecurity in Afghanistan, persecution and economic hardship elsewhere contributed to movements involving people with different circumstances and legal claims. By late December, UNHCR recorded more than one million Mediterranean sea arrivals during the year, predominantly in Greece and Italy. Thousands were reported dead or missing at sea.
 
-European governments faced difficult questions about asylum procedures, border management, humanitarian obligations and the distribution of responsibility among member states. National responses differed, and political disagreement intensified within the European Union.
+### Arrival and Reception
 
-### Humanitarian and Political Consequences
+The eastern Mediterranean became a principal route during 2015, while crossings from North Africa to Italy continued. Many arrivals traveled onward through the Western Balkans toward central and northern Europe. Reception facilities and national administrations struggled to accommodate the rapid changes in demand. Families separated during journeys, and unaccompanied children required particular protection.
 
-Local authorities, volunteer groups and humanitarian organizations provided reception, shelter, medical care and legal assistance. Conditions varied significantly between arrival points and destination countries. The risks faced by people attempting dangerous journeys remained severe.
+Local governments, volunteers, medical personnel and humanitarian agencies provided emergency accommodation, food, healthcare and legal assistance. Their ability to respond varied with available resources and national policies. The emergency highlighted the need for registration, individual assessment of protection claims and reliable coordination between jurisdictions.
 
-Public debate increasingly connected migration with national identity, economic pressures, security and confidence in political institutions. These discussions were often contentious and did not produce a common European approach.
+### Asylum and European Cooperation
 
-### Lasting Influence
+Refugees qualify for protection under applicable international or regional law; asylum seekers have requested protection and await a determination. Other migrants may move for employment, family or other reasons. Individual circumstances cannot be determined solely from nationality or method of arrival.
 
-The crisis placed migration policy and European cooperation at the center of political debate. It also demonstrated the importance of distinguishing refugees seeking protection from the wider range of people moving for other reasons.
+The European Union faced disagreement over responsibility for processing claims, relocation between member states and management of external borders. Germany and Sweden received substantial numbers of applications, while Greece and Italy faced particular pressures as countries of arrival. Some governments emphasized humanitarian admission and shared responsibility; others emphasized border controls, administrative capacity and national discretion.
+
+EU-supported reception and registration facilities in Greece and Italy sought to improve coordination. Their implementation revealed difficulties involving accommodation, processing delays and subsequent relocation or return arrangements. The March 2016 EU–Turkey arrangement was followed by a marked decline in arrivals through Greece, although migration continued through other routes. Its implementation raised questions about access to asylum, reception conditions and safeguards for people subject to return.
+
+### Social and Political Consequences
+
+The crisis intensified debates over integration, housing, education, employment, public expenditure and border security. Communities differed in their experiences and responses. Some mobilized substantial volunteer assistance; others expressed concern about the pace of arrivals and the capacity of public institutions. Political movements drew on these disagreements, while discrimination and hostility toward refugees and migrants became additional concerns.
+
+Language education, recognition of qualifications, family reunification and access to lawful employment shaped longer-term integration. Public confidence depended in part on whether authorities could administer fair procedures, explain decisions and maintain adequate services for both newcomers and established residents.
+
+### By the End of 2019
+
+Mediterranean arrivals had declined substantially from the 2015 peak, but underlying conflicts, displacement and disagreements over European asylum policy had not disappeared. Dangerous journeys continued, and responsibility for reception, rescue, protection and return remained contested. The reduction in arrivals did not establish that humanitarian needs had been resolved.
 
 **HISTORICAL SIGNIFICANCE**
 
-The European migration crisis tested humanitarian commitments and political cooperation while exposing the difficulty of coordinating asylum and border policy across multiple national governments.
+The European refugee and migration crisis tested the ability of national governments and shared European institutions to coordinate border administration, humanitarian protection and long-term integration while maintaining public confidence and respecting individual legal rights.
 
 ## 2015–2016 — The Paris Agreement and International Climate Commitments
 
