@@ -117,3 +117,7 @@ Era figures are lower-confidence than category figures because most scenarios ex
 - Re-score only on evidence: a merged change, a passing test of the thing itself, a scenario run, or a documented review. Record the evidence beside the new figure.
 - Approval raises D only. Merge raises M and C only if the content is complete and reconciled. Green CI raises R only. No simulation raises P.
 - Keep the 'previous' column fixed at the creator's original chart; move the 'now' column forward and append dated snapshots rather than overwriting this file's history.
+
+## Dated addendum — 2026-12-06 (late)
+
+Original baseline scores above are unchanged. Correction: the Quick Start critical path in this document omitted the unwritten Player and GM Quick-Start handbooks; see `QUICKSTART-READINESS-GAP-2026-12-06.md` for the corrected path. D14 (fall bands) merged and verified as part of the D and C dimensions for combat; no category score is re-scored until the next block assessment.
