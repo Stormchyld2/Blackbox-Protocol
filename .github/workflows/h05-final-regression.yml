@@ -10,6 +10,8 @@ on:
       - 'data/visibility/**'
       - 'History/Shared/00-MASTER-HISTORICAL-TIMELINE.md'
       - 'History/Shared/02-NOTABLE-PEOPLE.md'
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

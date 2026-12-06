@@ -54,6 +54,7 @@ jobs:
               assert len(rows)==len(actual)==len(canonical), 'Duplicate or missing catalogue proprietor'
               assert actual==canonical, 'Catalogue proprietor identity or assignment mismatch'
               return len(rows)
+          assert catalogue.is_file(), 'Missing authoritative catalogue projection'
           if catalogue.exists():
               cat=json.loads(catalogue.read_text())
               verified_references=validate_catalogue_references(cat)
