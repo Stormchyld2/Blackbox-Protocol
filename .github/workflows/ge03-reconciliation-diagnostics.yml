@@ -23,3 +23,4 @@ jobs:
               return False
           walk(c)
           PY
+          print('WORKFLOWS',sorted(str(p) for p in pathlib.Path('.github/workflows').glob('*')))
