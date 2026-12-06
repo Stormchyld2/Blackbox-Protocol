@@ -1405,25 +1405,63 @@ The crisis had altered European security planning and relations between Russia a
 
 The Ukraine crisis demonstrated the fragility of European security arrangements when territorial sovereignty, political orientation and military power came into direct conflict. The occupation and attempted annexation of Crimea, the war in eastern Ukraine and the international response reshaped European diplomacy, sanctions policy and defence planning, while leaving the central conflict unresolved at the end of the decade.
 
-## 2014–2016 — The West African Ebola Epidemic
+## 2013–2016 — The West African Ebola Epidemic
 
-An outbreak of Ebola virus disease identified in Guinea spread into Liberia and Sierra Leone during 2014. The epidemic became the largest recorded outbreak of the disease to that point and placed extraordinary pressure on already strained health systems.
+The epidemic that became the largest recorded outbreak of Ebola virus disease began in southeastern Guinea in December 2013. The World Health Organization publicly reported the outbreak in March 2014, after cases had spread within Guinea and into neighboring Liberia and Sierra Leone. The three countries most severely affected had limited public-health resources, uneven access to medical care and cross-border communities whose ordinary movement complicated efforts to identify and follow cases.
 
-The World Health Organization declared a Public Health Emergency of International Concern in August 2014. National health authorities, local healthcare workers, international organizations and community groups worked to identify cases, trace contacts, provide treatment and communicate public-health guidance.
+The outbreak grew rapidly during 2014. Cases reached major urban areas, including the capitals of the three most affected countries, making the emergency more difficult to contain. On August 8, 2014, the WHO Director-General declared the epidemic a Public Health Emergency of International Concern. The declaration recognized that the scale and geographic spread of the outbreak required an exceptional international response.
 
-### Health Systems and Community Response
+### The Course of the Epidemic
 
-The epidemic exposed weaknesses in surveillance, laboratory capacity, protective equipment, hospital resources and the ability to coordinate across borders. Fear and misinformation complicated response efforts, while restrictions and the loss of ordinary services affected education, employment and family life.
+Ebola virus disease was not a new illness, but the scale and duration of the West African epidemic were unprecedented. Earlier outbreaks had generally been more geographically limited. In this instance, sustained transmission occurred across rural districts, towns and densely populated urban areas. Delayed recognition, limited laboratory and surveillance capacity, shortages of trained personnel and treatment facilities, and difficulties coordinating responses across borders allowed transmission to continue.
 
-The response depended heavily on local healthcare workers and community cooperation. International assistance was important, but successful containment also required trusted communication and practical support within affected communities.
+The outbreak also reached several countries beyond Guinea, Liberia and Sierra Leone. Imported cases prompted responses in Nigeria, Senegal, Mali, the United States, Spain, the United Kingdom and Italy. Most of these events did not develop into sustained national epidemics. Nigeria and Senegal, in particular, contained their outbreaks through rapid public-health coordination, case identification, contact tracing and community engagement. These experiences demonstrated that importation did not inevitably lead to widespread transmission when response systems acted quickly and effectively.
 
-### Lasting Influence
+The West African epidemic must be distinguished from other Ebola outbreaks that occurred during the same period, including the separate 2014 outbreak in the Democratic Republic of the Congo. They were distinct events and were not part of the same chain of transmission.
 
-The epidemic prompted renewed investment and debate concerning international outbreak detection, emergency coordination and health-system resilience. The outbreak in West Africa was declared over in 2016, although later Ebola outbreaks in other locations demonstrated that preparedness remained necessary.
+### Health Systems Under Pressure
+
+The epidemic placed severe demands on hospitals, clinics, laboratories and public-health agencies. Facilities faced shortages of trained staff, protective equipment, beds, supplies and reliable diagnostic capacity. Some healthcare workers became infected while caring for patients, further reducing already limited staffing and weakening public confidence in the safety of medical facilities.
+
+The effects extended beyond people infected with Ebola. Routine services were interrupted as facilities closed, staff were reassigned and families avoided seeking care. Maternal and child health services, vaccination programs, treatment for malaria and other common illnesses, and emergency care were disrupted. These indirect effects demonstrated that an epidemic can damage public health far beyond the disease's direct transmission.
+
+The crisis also exposed weaknesses in disease surveillance and emergency coordination. Local authorities often had to work with incomplete information, while international organizations and partner governments faced difficult decisions about how quickly to deploy personnel, equipment and financial assistance. The response expanded to include treatment centers, diagnostic laboratories, emergency coordination structures, safer burial support, contact tracing and public information campaigns.
+
+### Communities, Trust and the Human Consequences
+
+Public cooperation was essential, but it could not be assumed. Communities faced fear, grief, economic insecurity and uncertainty about a disease that many people had never encountered. In some areas, mistrust of authorities and healthcare workers, confusing public messages and rumors made it harder to encourage early care-seeking and safe practices.
+
+Burial customs and family caregiving practices required sensitive engagement. Public-health measures that ignored local traditions or were imposed without explanation could deepen distrust. Response teams increasingly relied on local leaders, healthcare workers, religious figures, survivors and community organizations to explain risks and adapt practices in ways that protected people while respecting families and cultural obligations.
+
+Survivors and affected families could face stigma after the acute outbreak. People who recovered needed medical follow-up and social support, while children who lost parents and households that lost income faced long-term consequences. The end of transmission did not immediately end the epidemic's social and economic effects.
+
+### International Response and Coordination
+
+National governments led the response, supported by local medical staff, community organizations, the WHO, the United Nations, the African Union, humanitarian agencies, research institutions and partner states. International assistance included personnel, laboratories, treatment facilities, logistics, protective supplies, technical guidance and financial support.
+
+The scale of the emergency prompted debate over the speed and adequacy of the initial international response. The WHO's emergency coordination, the capacity of national health ministries and the responsibilities of governments and aid organizations all came under scrutiny. The crisis highlighted the importance of clear leadership, reliable information-sharing, trained local personnel and the ability to move resources quickly without undermining national institutions.
+
+Research and clinical work accelerated during the emergency. Investigations into vaccines, treatments, diagnostics and survivor health became more prominent, while the need to conduct research ethically during a public-health emergency received renewed attention. These efforts contributed to later improvements in preparedness, but they did not remove the need for strong routine health systems.
+
+### Economic and Regional Disruption
+
+The epidemic disrupted trade, transport, agriculture, mining, tourism and other economic activity in the most affected countries. Border measures, reduced travel, workplace closures and public fear affected businesses and household incomes. Farmers and traders faced difficulty moving goods, while workers and small enterprises lost income. Government revenues fell as economic activity weakened at the same time that health and emergency spending increased.
+
+The World Bank estimated substantial losses in economic output and fiscal capacity in Guinea, Liberia and Sierra Leone. The effects were not caused only by illness or deaths; they also reflected changes in behavior, disrupted supply chains, reduced investment and the avoidance of travel and commercial activity. Neighboring countries experienced concern and some economic spillover even where sustained transmission did not occur.
+
+The crisis therefore became both a public-health emergency and a development setback. Recovery required restoring medical services and public confidence as well as rebuilding livelihoods, trade, education and government capacity.
+
+### The End of the Emergency and Its Continuing Legacy
+
+By 2015 and 2016, intensified national and international efforts had sharply reduced transmission. The WHO's International Health Regulations Emergency Committee continued to review the situation, and the Public Health Emergency of International Concern was terminated on March 29, 2016. The three most affected countries subsequently reached milestones in ending transmission, although sporadic flare-ups required continued surveillance and response capacity. The WHO declared the West African outbreak over in June 2016.
+
+The epidemic's final toll exceeded 28,000 reported cases and 11,000 deaths, with Guinea, Liberia and Sierra Leone bearing the overwhelming burden. The figures reflect the limitations of reporting during a complex emergency and should be understood as reported estimates rather than a complete accounting of every infection or loss.
+
+The aftermath included survivor care, monitoring for possible flare-ups, rebuilding damaged health services, addressing stigma and restoring public confidence. The epidemic also renewed international attention to the need for resilient health systems, trained local response teams, laboratory networks, transparent reporting and sustained preparedness between emergencies rather than improvised capacity assembled only after a crisis begins.
 
 **HISTORICAL SIGNIFICANCE**
 
-The West African Ebola epidemic demonstrated that infectious disease response depends on strong local health systems, early detection, public trust and sustained international cooperation.
+The West African Ebola epidemic demonstrated how a dangerous infectious disease could become a regional humanitarian and economic emergency when surveillance, healthcare capacity and public trust were insufficient. It also showed that effective containment depends on capable national institutions, community partnership, rapid international support and long-term investment in public health—not emergency intervention alone.
 
 ## 2015 — The European Refugee and Migration Crisis
 
