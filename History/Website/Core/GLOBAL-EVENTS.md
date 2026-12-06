@@ -898,3 +898,123 @@ The growth of commercial contracting raised questions about the allocation of re
 **HISTORICAL SIGNIFICANCE**
 
 The Iraq War and the wider security environment accelerated the growth of specialist contracting and brought procurement, oversight and institutional accountability into sharper public focus.
+
+## 2004 — The Meridian Accords
+
+In the years following 2001, governments and public-service organizations increasingly confronted the difficulties of coordinating emergency assistance across national and administrative boundaries.
+
+Essential services relied upon equipment manufacturers, transport networks and technical specialists operating in different jurisdictions. Obtaining assistance during an emergency could require cooperation between institutions with different legal responsibilities, administrative procedures and commercial arrangements.
+
+### An International Framework
+
+The Meridian Accords of 2004 established a limited framework for cooperation in disaster resilience, infrastructure protection and emergency information sharing.
+
+The published agreement recognized the continuing authority and responsibilities of participating governments. It also emphasized the importance of retaining records sufficient for authorized review.
+
+Participation did not establish a government above the participating states. Governments could accept limited commitments or decline particular arrangements. The existence of restricted annexes was publicly acknowledged, although their contents were not generally available.
+
+### Cooperation and Public Responsibility
+
+Supporters argued that coordinated preparations could improve access to technical assistance and reduce administrative difficulties during emergencies.
+
+Critics questioned whether arrangements intended to facilitate temporary assistance might encourage long-term reliance upon commercial organizations. Particular concerns included the custody of technical records, the responsibilities of contractors and the ability of domestic authorities to exercise independent judgment.
+
+Personnel assisting another jurisdiction remained subject to the responsibilities and limits of their assignments. Shared professional procedures did not establish a common international command.
+
+### Lasting Influence
+
+The Accords provided one approach to international emergency cooperation. They did not replace existing humanitarian organizations, bilateral arrangements or independent professional relationships.
+
+Their public legacy includes both the practical benefits of cooperation and continuing debate over the preservation of domestic authority.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Meridian Accords established a limited framework for international emergency cooperation while bringing questions of sovereignty, institutional independence and public accountability into wider discussion.
+
+## 2004 — The Indian Ocean Earthquake and Tsunami
+
+On December 26, 2004, a powerful undersea earthquake off northern Sumatra generated a tsunami that devastated coastal communities across the Indian Ocean.
+
+Indonesia, Sri Lanka, India and Thailand were among the countries severely affected. Communities elsewhere around the Indian Ocean also experienced destructive waves and loss of life.
+
+Homes, fishing communities, transport infrastructure and public services were damaged or destroyed. Survivors faced displacement, interrupted livelihoods and difficulties obtaining clean water, shelter and medical assistance.
+
+### Humanitarian Response
+
+Affected communities, local authorities, national governments and international humanitarian organizations undertook extensive relief and recovery efforts.
+
+The scale and geographical distribution of the disaster created substantial logistical challenges. Damaged roads, communications systems and coastal infrastructure complicated the movement of supplies and the assessment of local needs.
+
+Recovery required more than the delivery of emergency supplies. Rebuilding homes, restoring livelihoods and addressing the needs of displaced communities continued long after the immediate response.
+
+### Disaster Preparedness
+
+The disaster accelerated international efforts to improve tsunami detection, warning systems and public education around the Indian Ocean.
+
+Effective warning arrangements required scientific monitoring as well as reliable communication with communities and practical knowledge of evacuation procedures.
+
+### Lasting Influence
+
+The tsunami demonstrated the importance of regional scientific cooperation, local preparedness and humanitarian coordination. It also highlighted the need to consider the circumstances and priorities of affected communities throughout reconstruction.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Indian Ocean tsunami transformed regional approaches to tsunami preparedness and reinforced the importance of connecting scientific warning systems with effective community-level emergency response.
+
+## 2004–2005 — The Domestic Reservations Debate
+
+The publication of the Meridian Accords prompted discussion within participating and prospective participating jurisdictions about the limits of international emergency cooperation.
+
+Legislators, public administrators and professional organizations examined how proposed arrangements might interact with domestic laws, procurement obligations and existing public-service responsibilities.
+
+### Different National Approaches
+
+The Domestic Reservations Debate did not produce a single international position.
+
+Some institutions sought stronger safeguards concerning records custody, contractor responsibilities and the scope of domestic authority before accepting particular arrangements. Others regarded the framework as a practical means of securing assistance when domestic resources were insufficient.
+
+The resulting commitments varied. Support for international cooperation did not necessarily imply acceptance of every proposed arrangement, and declining participation did not amount to opposition to disaster preparedness.
+
+### Administrative Independence
+
+A recurring question concerned whether authorities could retain sufficient technical knowledge and documentation to supervise the services for which they remained responsible.
+
+Maintaining independent capability required qualified personnel, training and administrative resources. Obtaining specialist assistance could be more economical in particular circumstances, but the long-term consequences depended upon the terms of the relationship.
+
+### Lasting Influence
+
+The debate established that emergency cooperation and domestic independence were not mutually exclusive. Different jurisdictions continued to balance the benefits of assistance against the costs and responsibilities of retaining independent capacity.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Domestic Reservations Debate demonstrated that international cooperation could accommodate different national approaches and that the practical ability to exercise public authority mattered alongside its formal legal recognition.
+
+## 2005 — Hurricane Katrina
+
+In August 2005, Hurricane Katrina struck the United States Gulf Coast, causing extensive destruction in Louisiana, Mississippi and surrounding areas.
+
+New Orleans experienced catastrophic flooding following failures of its levee and floodwall system. Across the affected region, residents lost homes, businesses and access to essential services.
+
+The disaster exposed substantial differences in the resources available to households preparing for evacuation and recovery. People without reliable transportation, adequate financial resources or suitable accommodation faced particular difficulties.
+
+### Emergency Response and Infrastructure
+
+Local, state and federal authorities, emergency personnel, voluntary organizations and residents participated in rescue, relief and recovery efforts.
+
+Disrupted communications, transportation and utility services complicated coordination. The response became the subject of extensive public scrutiny, including examination of preparedness, administrative responsibilities and the performance of protective infrastructure.
+
+### Reconstruction and Community Recovery
+
+Reconstruction extended well beyond the immediate emergency. Restoring housing, healthcare, education, employment and municipal services required sustained effort.
+
+Recovery proceeded unevenly. Displaced residents faced difficult decisions about returning, while communities confronted questions concerning redevelopment, access to services and the future of their neighborhoods.
+
+### Lasting Influence
+
+Katrina became a major reference point in American emergency-management reform, infrastructure planning and discussions of social vulnerability.
+
+The disaster demonstrated that technical preparations alone could not guarantee effective protection. Reliable institutions, accessible evacuation arrangements and the ability to reach vulnerable communities were also essential.
+
+**HISTORICAL SIGNIFICANCE**
+
+Hurricane Katrina exposed weaknesses in flood protection, emergency coordination and equitable access to assistance, influencing subsequent approaches to disaster preparedness and recovery.
