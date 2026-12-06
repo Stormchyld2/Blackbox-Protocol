@@ -1061,7 +1061,7 @@ Commercial organizations increasingly sought expertise that could be applied in 
 
 Following its establishment in Ottawa in 2003 and its initial commercial growth, Northreach Global Security entered a period of international expansion.
 
-In 2007, founding partner Richard Ashcombe developed relationships with British and European businesses, public agencies and independent contractors. Northreach initially supported its British activities from leased offices.
+In 2007, founding partner Edward Ashcombe developed relationships with British and European businesses, public agencies and independent contractors. Northreach initially supported its British activities from leased offices.
 
 The development reflected the company's gradual expansion beyond its original Canadian operations. Establishing a regional presence required administrative capacity and professional relationships as well as the expertise necessary to deliver contracted services.
 
@@ -1145,7 +1145,7 @@ The Vantrell Group expanded through acquisitions and restructuring during 2007â€
 
 Cindrix entered a broader period of diversification beginning in 2007. Its expansion beyond physical merchandise and traditional distribution would continue into the following decade, encompassing cloud computing, business procurement, digital payments and logistics services.
 
-Not every company pursued growth through acquisitions. Northreach Global Security acquired a rural property in Herefordshire in 2008 for its European satellite compound. Financial conditions encouraged staged redevelopment. The compound opened in 2009, with Richard Ashcombe directing United Kingdom and European operations.
+Not every company pursued growth through acquisitions. Northreach Global Security acquired a rural property in Herefordshire in 2008 for its European satellite compound. Financial conditions encouraged staged redevelopment. The compound opened in 2009, with Edward Ashcombe directing United Kingdom and European operations.
 
 ### The Consequences of Consolidation
 
