@@ -162,6 +162,12 @@ Principal factual references:
 
 Editorial disposition: the narrative distinguishes the West African epidemic from the separate 2014 DRC outbreak; distinguishes imported cases and contained national outbreaks from sustained transmission; and treats reported final totals as estimates rather than an exact census. It recognizes local healthcare workers, national authorities and community organizations as central responders rather than presenting the response as an exclusively external intervention. It avoids stigmatizing survivors or affected communities and records the need for survivor support and long-term health-system recovery.
 
+### GE04.6 — European refugee and migration crisis
+
+Reviewed institutional references: UNHCR, 30 December 2015, https://www.unhcr.org/node/17361 (sea arrivals, origins, deaths and missing persons); UNHCR, 2 March 2016, https://www.unhcr.org/uk/sites/uk/files/legacy-pdf/56d7fa116.pdf (applications and protection context); European Court of Auditors, Special Report 06/2017, https://op.europa.eu/webpub/eca/special-reports/refugee-crisis-hotspots-06-2017/en/ (reception and registration); Council of Europe, Doc. 14248, https://pace.coe.int/en/files/23374/html (2016 arrangement and changing arrivals); UNHCR Nordic regional submission, https://www.unhcr.org/sites/default/files/legacy-pdf/6336f9fe4.pdf (national policy differences); Oxford academic historical overview, https://academic.oup.com/book/46670/chapter/410146415 (2019 endpoint and mixed migration).
+
+Editorial disposition: distinguish arrivals from asylum applications and legal status, avoid conflating national responses, and distinguish reduced arrivals from resolution of displacement. No fictional causal attribution. Scope ends in 2019.
+
 ### GE04 principal factual references — editorial register
 
 - Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
