@@ -197,7 +197,7 @@ Source review: F17/F18 in Rules/World-Systems and F17A/F18A/F18B in Mechanics/Eq
 | F18 local quotes, currency and barter | Guided if relevant | Compact | Agreed exchange | Regional quotes and quantities | Optional economic detail | Core plus compatible detail |
 | F18 atomic purchases, resale and compensation | Guided | Compact | Core | Core | Core | Mandatory integrity |
 | F18/F18A starting funds and monthly accounting | Guided if applicable | Compact | Flat monthly cycle | Same | Same | Core cash accounting if selected |
-| F18A individual bills, tax and business detail | Off | Off | Off | Optional | Optional | Explicit compatible detail |
+| F18A lifestyle costs and net-income bands | Guided if applicable | Compact | Reference costs and net-income bands | Same | Same | Same owner-approved reference; Means campaigns use Means only |
 | F18 Means 0–6 alternative | Independent opt-in | Same | Same | Same | Same | Mutually exclusive with cash tracking |
 | F18 basic banking | Guided if accessible | Compact | Core cash feature | Same | Same | Cash mode and service access required |
 | F18B purchase financing | Guided if eligible | Compact | Core cash feature | Same | Same | Cash mode and service access required |
