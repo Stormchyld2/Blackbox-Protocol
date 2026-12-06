@@ -128,3 +128,9 @@ Scope: Rules/, Mechanics/, Resources/GM-Support/, Resources/Reference/ and the W
 - Merchant capacity 40 / 80 / 120 approved as adjustable weekly purchasing expenditure capacity with one running total per proprietor, refusal, no subdivision and a seven-day refresh.
 - D5 guard: BVU is Dead Zone only; Signal Lost starting funds stay dollar-based (tested by M41). Shared market procedures must remain currency-neutral.
 - Open dependencies (not creator questions): labor-day model (next block), 57 unpriceable Dead Zone kits then S3c, BVU references for crafting material ids, per-item component records.
+
+## D13 revision log, block 2: labor-day model (2026-12-06)
+
+- **Status: APPLIED; rates unchanged.** Labor-only baselines 2 / 3 / 5 / 8 / 12 BVU per labor day recorded in `D13-LABOR-DAY-MODEL-2026-12-06.md` and F18 (Dead Zone only). Mapped to competency levels I–V (proposed (P) mapping); one labor day = eight labor hours (F21 labor-hour unit; not an entitlement under F11); hourly and fractional valuation; one engagement is one transaction (hourly sub-transactions inflate pay, tested); labor never added to finished-item prices; materials, consumables, equipment, facility and transport separate.
+- Validated against subsistence, equipment affordability (days of labor) and merchant capacity. **Reported balance concerns (no change):** equipment cheap relative to labor (availability and capacity are the real limiters); one skilled worker's weekly wage nearly fills a 40 BVU merchant; starting funds may be generous against unskilled earning power. **Not yet validated:** agriculture, livestock, production costs (no Dead Zone yields or recipes in canon); Dead Zone monthly finances have no BVU form yet.
+- Tests and mutations: `tests/canonical-integrity-bvu-labor.test.mjs`, M42–M43.

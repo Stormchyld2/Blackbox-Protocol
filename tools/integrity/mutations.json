@@ -362,6 +362,24 @@
   "desc": "D5 guard: BVU leaks into Signal Lost starting funds"
  },
  {
+  "id": "M42",
+  "file": "tools/integrity/bvu_labor.py",
+  "op": "replace",
+  "old": "3: (\"Skilled trade\", D(\"5\"))",
+  "new": "3: (\"Skilled trade\", D(\"6\"))",
+  "expect": "caught",
+  "desc": "D13: change an approved labor-day rate"
+ },
+ {
+  "id": "M43",
+  "file": "tools/integrity/bvu_labor.py",
+  "op": "replace",
+  "old": "HOURS_PER_LABOR_DAY = 8",
+  "new": "HOURS_PER_LABOR_DAY = 10",
+  "expect": "caught",
+  "desc": "D13: change the labor-day length"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
