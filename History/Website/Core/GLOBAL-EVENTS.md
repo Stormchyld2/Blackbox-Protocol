@@ -1236,3 +1236,280 @@ Technological and professional cooperation expanded the capabilities available t
 Public reviews, professional initiatives and procurement reforms demonstrated that these challenges could be addressed, although their results varied considerably.
 
 The world entered the following decade with functioning institutions, expanding commercial networks and continuing debates over how essential services should be organized and supervised.
+
+# 2011–2019
+
+## 2011 — Uprisings and Political Change Across the Middle East and North Africa
+
+Beginning in late 2010 and continuing through 2011, demonstrations and popular movements spread across parts of the Middle East and North Africa. Their causes differed by country, but recurring concerns included political exclusion, corruption, economic hardship, unemployment and demands for greater accountability.
+
+Tunisia's political transition encouraged demonstrations elsewhere. Egypt experienced mass protests and a change of government, while Libya descended into armed conflict and international intervention. Other states experienced reforms, repression, political instability or prolonged disputes. The outcomes were not uniform, and the phrase Arab Spring could not describe a single movement with one leadership or a common political destination.
+
+### Regional Consequences
+
+The upheavals exposed the importance of local political institutions, economic conditions and public trust. Political transitions proved difficult to consolidate, and in several countries the initial demonstrations were followed by repression, renewed authoritarian rule or armed conflict.
+
+Regional governments and international organizations faced difficult questions about diplomacy, humanitarian access, sovereignty and the limits of external intervention. Communities experienced the consequences differently, depending on their location, resources and relationship with the state.
+
+### Lasting Influence
+
+The events of 2011 reshaped political debate across the region and beyond. They demonstrated that rapid mobilization could challenge established governments, but that removing a leader did not itself create durable institutions, security or economic opportunity.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Arab Spring was a series of distinct national movements whose divergent outcomes reshaped regional politics and renewed international debate about representation, state authority and political accountability.
+
+## 2011 — The Great East Japan Earthquake and Fukushima Daiichi
+
+On March 11, 2011, a powerful earthquake off the northeastern coast of Japan generated a destructive tsunami. Coastal communities suffered extensive damage, while transportation, power, communications and other essential infrastructure were disrupted.
+
+The tsunami overwhelmed protective systems at the Fukushima Daiichi nuclear power station. Loss of electrical power and cooling capacity contributed to a severe nuclear accident, requiring evacuations and a prolonged response. The disaster was not a single technological failure detached from its setting: the earthquake, tsunami, plant design, emergency arrangements and institutional decisions all formed part of the subsequent investigations.
+
+### Recovery and Public Confidence
+
+Japanese communities undertook a long process of recovery. Rebuilding homes, transport links and public services required sustained work, while displaced residents faced difficult decisions about returning and restoring livelihoods.
+
+The nuclear accident prompted reviews of reactor safety, emergency planning, regulatory independence and the communication of technical risks. Governments and operators reconsidered assumptions about extreme natural hazards and the ability of complex facilities to maintain essential functions during cascading failures.
+
+### Lasting Influence
+
+Fukushima became an international reference point in debates over nuclear energy, disaster preparedness and institutional transparency. The event reinforced the need to plan for interacting failures rather than evaluate critical infrastructure as isolated systems.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Great East Japan Earthquake and Fukushima Daiichi disaster demonstrated how a natural hazard could trigger cascading infrastructure failures and long-term social, environmental and regulatory consequences.
+
+## 2011 — South Sudan Becomes Independent
+
+On July 9, 2011, the Republic of South Sudan became an independent state following the referendum process established under the 2005 Comprehensive Peace Agreement. The United Nations admitted South Sudan as a member state later that month.
+
+Independence represented the culmination of a long struggle and created an opportunity for a new government to establish institutions, deliver public services and develop relations with neighboring countries. It did not remove the economic, political and security challenges inherited at independence.
+
+### State-Building and Continuing Conflict
+
+The new country faced difficult questions involving public administration, infrastructure, economic management, security and the distribution of resources. Political disputes and armed conflict later placed severe pressure on the state and its population.
+
+International assistance supported peacekeeping, humanitarian work and institutional development. The presence of outside assistance did not replace the responsibilities of South Sudanese institutions or resolve the political disagreements affecting the country.
+
+### Lasting Influence
+
+South Sudan's independence demonstrated both the possibilities and the difficulties of state formation after a negotiated peace process. Formal sovereignty was an essential milestone, but effective institutions and durable peace required sustained political work.
+
+**HISTORICAL SIGNIFICANCE**
+
+The creation of South Sudan changed the political map of Africa while illustrating that independence and the construction of stable public institutions are separate, demanding processes.
+
+## 2011–2019 — The Syrian Conflict and a Regional Humanitarian Crisis
+
+Peaceful demonstrations began in Syria in March 2011 amid wider regional unrest. The government's violent response, escalating armed opposition and fragmentation of political and military authority transformed the uprising into a prolonged conflict.
+
+The conflict drew in regional and international actors, while armed organizations with different political and ideological objectives competed for territory and influence. The emergence and territorial expansion of the Islamic State organization added another dimension to the war and prompted an international military campaign against it.
+
+### Civilian Life and Displacement
+
+Civilians endured violence, destruction of homes and public infrastructure, interrupted education and healthcare, and repeated displacement. Millions of Syrians sought refuge in neighboring countries or farther abroad. Host communities and humanitarian organizations faced sustained demands for shelter, medical care, education and other essential services.
+
+The conflict also affected neighboring states through refugee movements, economic pressure, border security concerns and political disagreement over intervention. Humanitarian organizations repeatedly faced difficulties reaching people in need.
+
+### International Response
+
+Diplomatic initiatives, sanctions, humanitarian assistance and military operations reflected competing national interests and sharply different assessments of the conflict. No single external actor controlled the full course of events, and international involvement did not produce a rapid political settlement.
+
+### Lasting Influence
+
+By the end of 2019, the conflict remained unresolved. Its consequences extended across the region and into Europe, influencing migration policy, international security debates and public discussion about the responsibilities of governments toward displaced populations.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Syrian conflict became one of the defining humanitarian and geopolitical crises of the decade, demonstrating how domestic political violence could develop into a prolonged internationalized war.
+
+## 2014 — Ukraine, Crimea and the European Security Order
+
+Political upheaval in Ukraine during 2013 and early 2014 led to a change of government and a period of acute instability. Russia subsequently occupied and annexed Crimea. The United Nations General Assembly affirmed Ukraine's territorial integrity and stated that the referendum held in Crimea could not provide a valid basis for changing the peninsula's status.
+
+Armed conflict also developed in eastern Ukraine. Diplomatic negotiations, international monitoring, sanctions and competing political claims shaped the response, but did not end the fighting.
+
+### International Consequences
+
+The events strained relations between Russia and many Western governments and prompted renewed attention to European security, territorial sovereignty and the limits of post-Cold War assumptions about regional stability.
+
+Economic sanctions and countermeasures affected trade and investment. European states reviewed defense planning and energy dependencies, while Ukraine faced the combined pressures of conflict, political reform and economic disruption.
+
+### Lasting Influence
+
+The crisis altered European security calculations and remained unresolved at the end of the decade. It demonstrated that the institutions and agreements developed after the Cold War could be challenged by renewed territorial conflict.
+
+**HISTORICAL SIGNIFICANCE**
+
+The events in Ukraine in 2014 reopened fundamental questions about sovereignty, territorial integrity and the security arrangements of Europe.
+
+## 2014–2016 — The West African Ebola Epidemic
+
+An outbreak of Ebola virus disease identified in Guinea spread into Liberia and Sierra Leone during 2014. The epidemic became the largest recorded outbreak of the disease to that point and placed extraordinary pressure on already strained health systems.
+
+The World Health Organization declared a Public Health Emergency of International Concern in August 2014. National health authorities, local healthcare workers, international organizations and community groups worked to identify cases, trace contacts, provide treatment and communicate public-health guidance.
+
+### Health Systems and Community Response
+
+The epidemic exposed weaknesses in surveillance, laboratory capacity, protective equipment, hospital resources and the ability to coordinate across borders. Fear and misinformation complicated response efforts, while restrictions and the loss of ordinary services affected education, employment and family life.
+
+The response depended heavily on local healthcare workers and community cooperation. International assistance was important, but successful containment also required trusted communication and practical support within affected communities.
+
+### Lasting Influence
+
+The epidemic prompted renewed investment and debate concerning international outbreak detection, emergency coordination and health-system resilience. The outbreak in West Africa was declared over in 2016, although later Ebola outbreaks in other locations demonstrated that preparedness remained necessary.
+
+**HISTORICAL SIGNIFICANCE**
+
+The West African Ebola epidemic demonstrated that infectious disease response depends on strong local health systems, early detection, public trust and sustained international cooperation.
+
+## 2015 — The European Refugee and Migration Crisis
+
+Conflict, persecution, instability and economic hardship contributed to increased migration toward Europe during the middle of the decade. People arrived through multiple routes, including dangerous sea crossings across the Mediterranean. The Syrian conflict was a major factor, but the movement included people from several countries and circumstances.
+
+European governments faced difficult questions about asylum procedures, border management, humanitarian obligations and the distribution of responsibility among member states. National responses differed, and political disagreement intensified within the European Union.
+
+### Humanitarian and Political Consequences
+
+Local authorities, volunteer groups and humanitarian organizations provided reception, shelter, medical care and legal assistance. Conditions varied significantly between arrival points and destination countries. The risks faced by people attempting dangerous journeys remained severe.
+
+Public debate increasingly connected migration with national identity, economic pressures, security and confidence in political institutions. These discussions were often contentious and did not produce a common European approach.
+
+### Lasting Influence
+
+The crisis placed migration policy and European cooperation at the center of political debate. It also demonstrated the importance of distinguishing refugees seeking protection from the wider range of people moving for other reasons.
+
+**HISTORICAL SIGNIFICANCE**
+
+The European migration crisis tested humanitarian commitments and political cooperation while exposing the difficulty of coordinating asylum and border policy across multiple national governments.
+
+## 2015–2016 — The Paris Agreement and International Climate Commitments
+
+On December 12, 2015, parties to the United Nations Framework Convention on Climate Change adopted the Paris Agreement. It established a common international framework under which countries would submit and strengthen national climate plans, with the stated objective of limiting global temperature increase and adapting to climate impacts.
+
+The agreement entered into force on November 4, 2016, after the required threshold of ratifications had been reached.
+
+### National Commitments and Practical Challenges
+
+The agreement relied on national plans, reporting and periodic review rather than a single international authority directing every country's energy policy. Governments retained different economic circumstances, energy systems and political priorities.
+
+Implementation raised questions about financing, technology transfer, industrial transition and the responsibilities of developed and developing countries. The agreement established a framework for cooperation, but did not itself guarantee that national commitments would be sufficient or fully achieved.
+
+### Lasting Influence
+
+Climate policy became an increasingly important consideration in investment, infrastructure, energy planning and public debate. The agreement provided a durable international framework, while the pace and adequacy of implementation remained contested.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Paris Agreement established a shared international framework for climate action while leaving implementation dependent on national policy, cooperation and sustained public accountability.
+
+## 2016 — The United Kingdom Votes to Leave the European Union
+
+On June 23, 2016, voters in the United Kingdom took part in a referendum on continued membership of the European Union. The official result was 51.9 percent for leaving and 48.1 percent for remaining, with turnout of 72.2 percent.
+
+The result exposed deep divisions within the United Kingdom concerning sovereignty, economic integration, immigration, political representation and the country's relationship with Europe. The referendum did not itself complete withdrawal; negotiations and domestic political disputes continued for several years.
+
+### Political and Economic Consequences
+
+Businesses and public institutions faced uncertainty about future trade arrangements, regulation, staffing and cross-border operations. Scotland and Northern Ireland experienced distinct political and constitutional implications, while the European Union prepared for the departure of one of its largest member states.
+
+The debate continued through elections, parliamentary votes and negotiations. Public opinion remained divided, and the process became a defining issue in British politics.
+
+### Lasting Influence
+
+The referendum demonstrated the capacity of a single national vote to reshape international relationships and domestic political institutions. Its consequences extended beyond the formal withdrawal process into debates about constitutional authority and the future of European cooperation.
+
+**HISTORICAL SIGNIFICANCE**
+
+The 2016 referendum began a prolonged political and economic transition in the United Kingdom and altered the institutional relationship between Britain and the European Union.
+
+## 2016 — The Harrowgate Affair and Public Oversight of Blackbox-Related Systems
+
+The Harrowgate Affair exposed unlawful monitoring by a contractor operating a Blackbox-related system. The public record identified the contractor and the individuals prosecuted. The affair became a major test of the legal and administrative safeguards surrounding systems used by public institutions.
+
+The case was not evidence that every organization involved in complex technical services had participated in wrongdoing. Its significance lay in the documented actions of the responsible parties and the questions raised about supervision, records and the exercise of public authority.
+
+### Oversight and Institutional Response
+
+Public debate focused on how monitoring activity had been authorized, how records were retained and whether affected individuals could obtain meaningful review. The affair contributed to demands for stronger audit trails, access restrictions and independent reporting duties.
+
+Organizations operating in related fields faced increased scrutiny and compliance costs. Public agencies and commercial providers were required to consider how technical capability could be reconciled with lawful authority and accountable practice.
+
+### Lasting Influence
+
+The affair reinforced the principle that technical access did not itself establish legal permission. Effective oversight required clear responsibility, reliable records and the ability to investigate misconduct independently.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Harrowgate Affair became a defining public accountability case in the Blackbox-related sector, demonstrating the consequences of unlawful monitoring and the importance of independent oversight.
+
+## 2017 — The Rohingya Refugee Emergency
+
+Violence in Myanmar's Rakhine State during 2017 forced large numbers of Rohingya people to flee across the border into Bangladesh. The movement followed decades of discrimination, restrictions and earlier displacement.
+
+Bangladesh received refugees in communities where local infrastructure and humanitarian services were already under pressure. International organizations and local groups worked to provide shelter, food, healthcare, sanitation and protection.
+
+### Regional and Humanitarian Consequences
+
+The emergency placed substantial demands on host communities and humanitarian agencies. Refugees faced difficult living conditions and uncertainty about their future, while efforts to establish safe, voluntary and dignified returns remained complicated by security and political conditions in Myanmar.
+
+The crisis prompted international scrutiny of the treatment of the Rohingya and renewed debate about citizenship, minority rights and accountability.
+
+### Lasting Influence
+
+The emergency remained unresolved at the end of the decade. It demonstrated the long-term consequences of statelessness, persecution and the absence of reliable protection for vulnerable populations.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Rohingya refugee emergency became a major humanitarian and human-rights crisis, highlighting the responsibilities of states and the importance of protection for displaced communities.
+
+## 2018–2019 — Trade Tensions and the Fragmentation of Global Commerce
+
+Trade tensions between the United States and China intensified during 2018 and 2019. Tariffs and retaliatory measures affected a wide range of goods and increased uncertainty for manufacturers, exporters, importers and consumers.
+
+The dispute reflected broader disagreements over market access, industrial policy, technology transfer, intellectual property and the strategic relationship between the two economies. Other countries and international businesses were affected through supply chains that crossed multiple jurisdictions.
+
+### Technology and Supply Chains
+
+Companies reconsidered sourcing, manufacturing locations and exposure to trade restrictions. The dispute also increased attention to the strategic importance of semiconductors, telecommunications equipment, digital infrastructure and other technologies.
+
+The consequences were not limited to large corporations. Smaller suppliers and workers could experience uncertainty when orders, prices or production arrangements changed.
+
+### Lasting Influence
+
+The dispute contributed to a wider reassessment of economic interdependence. Governments increasingly treated supply chains and advanced technology as matters of national resilience as well as commercial efficiency.
+
+**HISTORICAL SIGNIFICANCE**
+
+The trade tensions of 2018–2019 demonstrated that deep economic interdependence did not eliminate strategic competition and that disruptions in major trading relationships could affect global production networks.
+
+## 2019 — Protest Movements and Public Demands for Accountability
+
+During 2019, large demonstrations took place in several regions, including Hong Kong, parts of the Middle East, North Africa, Latin America and Europe. The causes differed considerably. Participants raised concerns about political representation, corruption, economic hardship, public services, legal authority and the conduct of governments.
+
+In Hong Kong, proposed extradition legislation prompted widespread demonstrations and developed into a broader movement concerning political freedoms, policing and the territory's relationship with mainland China. Elsewhere, protest movements reflected local grievances and distinct national histories.
+
+### Digital Communication and Public Mobilization
+
+Social media and encrypted communications helped participants share information, organize activities and document events. Governments and political groups also used digital platforms to communicate, contest narratives and influence public understanding.
+
+The same technologies created risks involving surveillance, misinformation, harassment and the rapid circulation of unverified material. Access to digital communication did not guarantee equal participation or reliable information.
+
+### Lasting Influence
+
+The demonstrations showed that public mobilization remained a significant force in political life. Their outcomes varied, and many underlying disputes continued beyond 2019.
+
+**HISTORICAL SIGNIFICANCE**
+
+The protest movements of 2019 demonstrated the continuing importance of public accountability and the growing role of digital communication in political mobilization and contested public narratives.
+
+## The World at the End of 2019
+
+The decade from 2011 to 2019 was marked by political transitions, prolonged conflicts, humanitarian emergencies, technological change and renewed debate over international cooperation.
+
+Natural disasters and public-health emergencies exposed weaknesses in infrastructure and response systems. Wars and displacement placed sustained pressure on neighboring countries and humanitarian organizations. Climate commitments, trade disputes and changes in political relationships challenged governments and businesses to reconsider long-term planning.
+
+Digital platforms became increasingly important to commerce, communication and public life. At the same time, dependence on interconnected services raised questions about privacy, security, access and institutional responsibility.
+
+The decade did not produce a single global crisis or a universal direction of political change. It left a world of functioning but contested institutions, expanding technological capabilities, uneven economic opportunity and unresolved regional conflicts.
+
