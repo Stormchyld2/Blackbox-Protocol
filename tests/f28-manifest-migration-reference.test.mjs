@@ -90,7 +90,7 @@ function fixture() {
 }
 
 test('F28-M01 manifest pins all six presets and a versioned canonical source', () => {
-  assert.equal(manifest.manifestVersion, '1.0.1');
+  assert.equal(manifest.manifestVersion, '1.0.2');
   assert.deepEqual(manifest.presets.map(x => x.id), presetIds);
   assert.equal(manifest.presets.filter(x => x.default).length, 1);
   assert.equal(manifest.presets.find(x => x.default).id, 'standard');
@@ -98,7 +98,7 @@ test('F28-M01 manifest pins all six presets and a versioned canonical source', (
   assert.match(manifest.canonicalSource.blobSha, /^[a-f0-9]{40}$/);
 });
 
-test('F28-M02 all 174 subsystem rows bind actual owner IDs and six exact preset values', () => {
+test('F28-M02 all 165 subsystem rows bind actual owner IDs and six exact preset values', () => {
   assert.equal(manifest.subsystemSettings.length, 165);
   for (const row of manifest.subsystemSettings) {
     assert.ok(row.ownerRuleIds.length, row.id);
