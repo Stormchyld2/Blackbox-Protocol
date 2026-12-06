@@ -101,3 +101,45 @@ F10/F10C: retain underlying values, eligible marks, actual hours, nonstacking cr
 F07A Gentle/No death selections depend on F13/F28B and recorded preplay agreement; detailed F13A lingering injury remains proposed. Language belongs on the printed sheet by owner ruling; do not turn provisional language hours or ratings into approved numerical rules. F10A scope approval is not procedure approval; ordinary activities still use existing F10/F11/F16–F24 owners. No objective reward, XP or additional learning pool.
 
 **Continuity:** retain character identity, attributes, skills, competencies, CDR, hours, qualifications, resources, career history and applicable deficits on preset changes; disabling disuse ends future optional reviews, not historical facts. Guided pregens transfer without recreation. No mandatory new numerical setting is introduced. The one-for-one occupation alternative rule is retained at its F07 owner; unresolved EQ-052 publication wording is not resolved by this matrix. Human workload/playtest and production manifest integration remain separate gates.
+
+## F28.2 — Resolution, time, combat, health and pressure configuration
+
+Source authority: [R01–R06](../../Development/DESIGN-NOTES.md#core-resolution-specification--audit-items-2126), F11/F11A, F12–F12C, F13/F13A and F14/F14A. This is a configuration reconciliation, not a new mechanical approval. Guided means teach the same applicable rule in scenario context; compact means reduce record presentation, never suppress a consequential effect. Custom selects compatible detail independently, retaining the core floor. Where an owner has no explicit preset assignment, the existing core procedure remains applicable; optional selections are not automatically enabled.
+
+| Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
+|---|---|---|---|---|---|---|
+| R01/R03/R06 checks, difficulty, degrees, opposition | Guided | Compact | Core | Core | Core | Mandatory core |
+| R02 assistance, retries, combined skills | Guided | Compact | Core | Core | Core | Mandatory core |
+| R02 extended tasks | Guided when relevant | Compact progress | Core progress | Detailed intervals | Detailed resource/time ledger | Core progress; compatible records |
+| R02 push | Explicit optional choice | Same | Same | Same | Same | Independent opt-in |
+| R04 circumstance D20 | Explicit optional choice | Same | Same | Same | Same | Independent opt-in |
+| R05 pressure die | Excluded | Excluded | Excluded | Excluded | Excluded | Excluded from canon |
+| F11 clock, deadlines, concurrency | Guided elapsed blocks | Compact blocks | Calendar and meaningful blocks | Individual schedules and interruptions | Event/resource ledger | Core clock; independent detail |
+| F11 action budget and initiative | Guided; quick initiative option available | Compact; quick option available | Rolled initiative default | Rolled default | Rolled default | Core budget; explicit quick option |
+| F11 surprise, delay/ready, joiners; F11A proposed additions | Provisional only | Provisional only | Provisional only | Provisional only | Provisional only | Explicit authorized playtest only |
+| F12 attacks, defense, grappling, chases, harm | Guided when relevant | Compact | Core | Core | Core | Mandatory when applicable |
+| F12/F12A range and ammunition | Abstract bands and encounter uses | Same | Same | Distance detail; defined capacity/load costs | Advanced plus resource ledger | Compatible abstract or detailed accounting |
+| F12/F12A armor, rapid fire | Guided when relevant | Compact | Core | Core | Core | Core; equipment prerequisites |
+| F12 functional objectives | Not default | Not default | Not default | Available | Available | Explicit compatible selection |
+| F12 equipment wear | No granular ledger | Same | Condition record | Detailed condition | Explicit wear events and resource records | Independent compatible detail |
+| F12B conditions, area effects, vehicle combat | Guided if relevant | Compact | Core if relevant | Detailed conditions | Detailed records | Core effects when applicable |
+| F12C minor NPCs and NPC Groups | Available GM abstraction | Available | Available | Available | Available | Independent GM selection |
+| F12C force clashes | Optional provisional use | Same | Same | Same | Same | Explicit opt-in |
+| F13 HP, severity, stability, deterioration, consciousness | Guided | Compact | HP and primary condition | Individual injury records | Advanced plus care capacity | Core outcomes; independent records |
+| F13 exposure, falls, recovery, stamina | Guided if relevant | Compact | Core | Detailed care/rest records | Provider, supply and time ledger | Core outcomes; compatible detail |
+| F13A lingering injuries | Proposed; off | Off | Off | Off | Off | Authorized playtest only |
+| F14 stress, resilience, bands, recovery | Guided | Compact | Stress and current band | Distinct event records | Longitudinal records and support availability | Core outcomes; compatible detail |
+| F14 persistent pressure conditions | Not default | Not default | Not default | Player/GM agreement | Player/GM agreement plus longitudinal detail | Explicit agreement |
+| F14A pressure examples | Proposed reference | Same | Same | Same | Same | Reference only; no new mechanics |
+| F07A mortality alternatives / F28B tone and lethality | Independent | Independent | Independent | Independent | Independent | Independent |
+
+### Invariants and dependencies
+
+- R01–R06: routine/impossible before dice; one lead check, full effective attribute for raw capacity, relevant skill for learned technique; one inherent difficulty, distinct modifiers, final target 1–99; natural 01/100 and highest applicable degree precedence. Opposition uses category then signed margin. Assistance is +5 per eligible helper, maximum +10. Retries require changed circumstances or declared cost; optional push only within R02 restrictions. Extended progress and costs remain identical. R04 is independent uncertainty, never reversal of the primary result. R05 rejects a separate pressure die; F14 owns stress.
+- F11: one authoritative clock; six-second rounds, one main action, movement and reaction, no banking. Rolled D20 initiative is canon; deterministic quick option is explicitly permitted by F11. Preserve original initiative die, spent actions, deadlines, unfinished work and unique event IDs. Provisional extensions remain identified as such even where F12 references them.
+- F12–F12B: retain the D100 attack/defense procedure and single D20 harm per hit, profile/degree adjustments, applicable stacked armor capped at 3, no minimum penetrating harm. Area effects and collisions use their owning shared-roll procedures; vehicle Hull is distinct from occupant HP. F12C approved group abstraction retains its own per-hit harm procedure and does not grant a numeric multiple-opponent attack bonus. Named NPCs retain full records. Force clashes remain optional and provisionally approved, not a mandatory Simulation subsystem.
+- F13: preserve penetrating harm separately from actual HP decrement, severity, relevant impairment, stability, consciousness, deterioration boxes, eligible rest and care. No automatic death at zero HP; F28B sets deterioration limits and F07A governs selected mortality alternatives. No automatic recovery or extra award from changing detail. F13A remains proposed despite references in the lethality dial.
+- F14: one WIL check per meaningful distinct pressure event, intensities 5/10/20, stress 0–100, applicable band and recovery unchanged. No compulsory extra checks, automatic sanity loss or loss of player agency. Persistent conditions require agreement; F14A examples do not change arithmetic.
+- Migration: retain actual ammunition and expenditure history; no universal conversion between encounter uses and individual loads, no free replenishment. Archive detailed conditions, Hull, injuries, pressure events, care and elapsed intervals when reducing detail; unknown historical detail stays unknown. Never reset HP, stamina, stress, deterioration or scheduled consequences. Preview dependencies and affected records before changing settings at an agreed meaningful boundary. F28A proposed Resolve procedures remain off by default. No era label changes the core arithmetic or independently activates an option.
+
+**Acceptance boundary:** this matrix reconciles the documented procedures and approval states for F28.2; it is not an executable manifest or evidence of human playtest. F36 workload/balance, durable migration and production integration remain open. No new numeric rules or source-rule amendments are made.
