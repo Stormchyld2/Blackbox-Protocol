@@ -1,6 +1,6 @@
 {
   "manifestId": "blackbox:f28:complexity-module-manifest",
-  "manifestVersion": "1.0.0",
+  "manifestVersion": "1.0.1",
   "schemaVersion": 1,
   "status": "canonical-reference-manifest",
   "canonicalSource": {
@@ -693,6 +693,28 @@
           "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
           "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
           "anchor": "R06 Probability reference"
+        }
+      ]
+    },
+    {
+      "ruleId": "F02",
+      "authority": "canonical-owner",
+      "sourceFiles": [
+        {
+          "path": "Rules/Foundation/F02-SETTING-STRUCTURE.md",
+          "blobSha": "dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3",
+          "version": "git:dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3"
+        }
+      ]
+    },
+    {
+      "ruleId": "F30",
+      "authority": "canonical-owner",
+      "sourceFiles": [
+        {
+          "path": "Publications/F30-Licensing-and-Intellectual-Property.md",
+          "blobSha": "75268ff721e952b01dc2826e29a997977db5961a",
+          "version": "git:75268ff721e952b01dc2826e29a997977db5961a"
         }
       ]
     }
@@ -3837,7 +3859,21 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 765
+      "sourceLine": 765,
+      "dependencies": [
+        {
+          "ruleId": "F07A",
+          "version": "git:8bb226c8fbad36bd285de295324db9a045b1ee07",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F13",
+          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:r02-push-and-r04-circumstance-d20",
@@ -3852,7 +3888,21 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 766
+      "sourceLine": 766,
+      "dependencies": [
+        {
+          "ruleId": "R02",
+          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "R04",
+          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f12c-minor-npc-group-abstraction",
@@ -3866,7 +3916,16 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 767
+      "sourceLine": 767,
+      "dependencies": [
+        {
+          "ruleId": "F12C",
+          "version": "git:2801843d6f90430959f391f5f7266c59be762c06",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f12c-force-clashes",
@@ -3881,7 +3940,26 @@
         "explicit-gm-approval",
         "playtest-boundary"
       ],
-      "sourceLine": 768
+      "sourceLine": 768,
+      "dependencies": [
+        {
+          "ruleId": "F12C",
+          "version": "git:2801843d6f90430959f391f5f7266c59be762c06",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F12",
+          "version": "git:d083350a4e316d9e64b6fbeda8d585f18229e8a1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F23",
+          "version": "git:19a35f0a61727c46dbb1bafd6bad66faef5e7440",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f14-persistent-pressure-conditions",
@@ -3895,7 +3973,16 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 769
+      "sourceLine": 769,
+      "dependencies": [
+        {
+          "ruleId": "F14",
+          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f16-contextual-standing-modifier-and-gm-18-starting-rank-table",
@@ -3909,7 +3996,16 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 770
+      "sourceLine": 770,
+      "dependencies": [
+        {
+          "ruleId": "F16",
+          "version": "git:457fbb0f561cc7b1d5283361cc56644e0433ce46",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f17-optional-native-notifications",
@@ -3923,7 +4019,16 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 771
+      "sourceLine": 771,
+      "dependencies": [
+        {
+          "ruleId": "F17",
+          "version": "git:d85c00ca08ba1593050fc9ecf64bdf22f9b724d5",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f17a-encumbrance",
@@ -3937,7 +4042,36 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 772
+      "sourceLine": 772,
+      "dependencies": [
+        {
+          "ruleId": "F17A",
+          "version": "git:be768daabd9faa7132f53a4d7fa561cff0a1931f",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F17",
+          "version": "git:d85c00ca08ba1593050fc9ecf64bdf22f9b724d5",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F19B",
+          "version": "git:87ca9de8e0d91d2eae7ec5ad1b9a881bd382c2f8",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F11",
+          "version": "git:fb5d7b5ee6299c8f953ca85b33336002ea17c6a3",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F12",
+          "version": "git:d083350a4e316d9e64b6fbeda8d585f18229e8a1",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f18-means-0-6",
@@ -3951,7 +4085,22 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 773
+      "sourceLine": 773,
+      "dependencies": [
+        {
+          "ruleId": "F18",
+          "version": "git:e67e30065937c1d9c24184a6b98c488d8479efd1",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [
+        {
+          "type": "campaign-setting",
+          "key": "accountingMode",
+          "value": "cash"
+        }
+      ],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f18b-financing-numerical-defaults",
@@ -3966,7 +4115,16 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 774
+      "sourceLine": 774,
+      "dependencies": [
+        {
+          "ruleId": "F18B",
+          "version": "git:a3e783228949726e939e42b93bcccee0e430deb9",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f19a-mounted-numerical-procedures",
@@ -3981,7 +4139,26 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 775
+      "sourceLine": 775,
+      "dependencies": [
+        {
+          "ruleId": "F19A",
+          "version": "git:4cb7787fd8a024b26790a26bb67713f90778e841",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F19",
+          "version": "git:1301f2377c922418c3774ee882886cc61b0bf6a1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F12B",
+          "version": "git:36ff6794e8649b0ebbe46c7c6585ae7f19843b4b",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f19b-travel-detail",
@@ -3995,7 +4172,26 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 776
+      "sourceLine": 776,
+      "dependencies": [
+        {
+          "ruleId": "F19B",
+          "version": "git:87ca9de8e0d91d2eae7ec5ad1b9a881bd382c2f8",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F19",
+          "version": "git:1301f2377c922418c3774ee882886cc61b0bf6a1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F17A",
+          "version": "git:be768daabd9faa7132f53a4d7fa561cff0a1931f",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f19c-environmental-hazard-procedure",
@@ -4010,7 +4206,36 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 777
+      "sourceLine": 777,
+      "dependencies": [
+        {
+          "ruleId": "F19C",
+          "version": "git:997e8fc62b1b9cac3294f637dd9051e0a73c5b25",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F19",
+          "version": "git:1301f2377c922418c3774ee882886cc61b0bf6a1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F12",
+          "version": "git:d083350a4e316d9e64b6fbeda8d585f18229e8a1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F13",
+          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F14",
+          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f19d-detailed-exploration-applications",
@@ -4025,7 +4250,36 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 778
+      "sourceLine": 778,
+      "dependencies": [
+        {
+          "ruleId": "F19D",
+          "version": "git:07a8b77c7323c57e61d97380214ffbf5f300604a",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F19",
+          "version": "git:1301f2377c922418c3774ee882886cc61b0bf6a1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F11",
+          "version": "git:fb5d7b5ee6299c8f953ca85b33336002ea17c6a3",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "R02",
+          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F15",
+          "version": "git:bdd746123ed1cbc6c59888cff412e2901b4038fa",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f20a-twelve-disease-profiles",
@@ -4040,7 +4294,16 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 779
+      "sourceLine": 779,
+      "dependencies": [
+        {
+          "ruleId": "F20A",
+          "version": "git:71b28ab65e88374c81bc7a7bdc3b0e0d2bf732df",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f21-workmanship-quality-detail",
@@ -4054,7 +4317,16 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 780
+      "sourceLine": 780,
+      "dependencies": [
+        {
+          "ruleId": "F21",
+          "version": "git:9b0e0c832eee55cfab7a3f5598e0e145d6a2d6e9",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f22a-optional-business-demand-roll",
@@ -4068,7 +4340,31 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 781
+      "sourceLine": 781,
+      "dependencies": [
+        {
+          "ruleId": "F22A",
+          "version": "git:b3def53e81b9bb5adbb3ab43ecab7b964414ff13",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F22",
+          "version": "git:b62b3ba5e5761dd32a3105b841a50a1aa7ff0d7f",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F18",
+          "version": "git:e67e30065937c1d9c24184a6b98c488d8479efd1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F20",
+          "version": "git:e7ccd93fc2325d7e8aa2ffba991636048e96e4a3",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f23-optional-faction-progress-clocks",
@@ -4082,7 +4378,16 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 782
+      "sourceLine": 782,
+      "dependencies": [
+        {
+          "ruleId": "F23",
+          "version": "git:19a35f0a61727c46dbb1bafd6bad66faef5e7440",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f23a-helpers",
@@ -4097,7 +4402,36 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 783
+      "sourceLine": 783,
+      "dependencies": [
+        {
+          "ruleId": "F23A",
+          "version": "git:003dcc29f172a74e84b2467554e01a27770fb675",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F23",
+          "version": "git:19a35f0a61727c46dbb1bafd6bad66faef5e7440",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F16",
+          "version": "git:457fbb0f561cc7b1d5283361cc56644e0433ce46",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F18",
+          "version": "git:e67e30065937c1d9c24184a6b98c488d8479efd1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F11",
+          "version": "git:fb5d7b5ee6299c8f953ca85b33336002ea17c6a3",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f25-anomaly-horror-content",
@@ -4111,7 +4445,41 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 784
+      "sourceLine": 784,
+      "dependencies": [
+        {
+          "ruleId": "F25",
+          "version": "git:7dbdbf24561cd8d25e7eec322ec1f073917cea46",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F15",
+          "version": "git:bdd746123ed1cbc6c59888cff412e2901b4038fa",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F14",
+          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F12",
+          "version": "git:d083350a4e316d9e64b6fbeda8d585f18229e8a1",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F13",
+          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F24",
+          "version": "git:156fba08aebee9a31ab755ccdbd997e30a6cb48b",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f26-mission-board-generation",
@@ -4125,7 +4493,16 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 785
+      "sourceLine": 785,
+      "dependencies": [
+        {
+          "ruleId": "F26",
+          "version": "git:9964a587fcbeb2b7ff55c67cd01012b96fc46b77",
+          "kind": "owner"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f26-collapse-overlays",
@@ -4139,7 +4516,26 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 786
+      "sourceLine": 786,
+      "dependencies": [
+        {
+          "ruleId": "F26",
+          "version": "git:9964a587fcbeb2b7ff55c67cd01012b96fc46b77",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F02",
+          "version": "git:dd9e28e2cd6df8c74cb52c2ae5c4df31a7f605d3",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F24",
+          "version": "git:156fba08aebee9a31ab755ccdbd997e30a6cb48b",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f27-homebrew-packages",
@@ -4153,7 +4549,26 @@
       "activationRequires": [
         "owner-rule-approval"
       ],
-      "sourceLine": 787
+      "sourceLine": 787,
+      "dependencies": [
+        {
+          "ruleId": "F27",
+          "version": "git:1caa4087f61fc7bdec5e8ef935f4458b82f23fea",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F30",
+          "version": "git:75268ff721e952b01dc2826e29a997977db5961a",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F31",
+          "version": "git:5e89f5f7d3819c7ec2df8c49832cc62424fd1888",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f28a-resolve",
@@ -4168,7 +4583,31 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 788
+      "sourceLine": 788,
+      "dependencies": [
+        {
+          "ruleId": "F28A",
+          "version": "git:a36b623ad548d115276b5d68b9a036a46b614c53",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "R02",
+          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "R04",
+          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F14",
+          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     },
     {
       "id": "blackbox:f28:option:f28b-tone-lethality-dials",
@@ -4183,7 +4622,31 @@
         "explicit-gm-playtest-authorization",
         "table-agreement"
       ],
-      "sourceLine": 789
+      "sourceLine": 789,
+      "dependencies": [
+        {
+          "ruleId": "F28B",
+          "version": "git:ef3ea674e6ed56c7bf631d916e0c533332d18f99",
+          "kind": "owner"
+        },
+        {
+          "ruleId": "F13",
+          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F14",
+          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "kind": "canonical-prerequisite"
+        },
+        {
+          "ruleId": "F25",
+          "version": "git:7dbdbf24561cd8d25e7eec322ec1f073917cea46",
+          "kind": "canonical-prerequisite"
+        }
+      ],
+      "conflicts": [],
+      "manifestSourceVersion": "49504ae2da9ca9f3fb58b04d82a6362fd926a7fe"
     }
   ],
   "moduleLifecycle": {
