@@ -1241,63 +1241,77 @@ The world entered the following decade with functioning institutions, expanding 
 
 ## 2011 — Uprisings and Political Change Across the Middle East and North Africa
 
-Beginning in late 2010 and continuing through 2011, demonstrations and popular movements spread across parts of the Middle East and North Africa. Their causes differed by country, but recurring concerns included political exclusion, corruption, economic hardship, unemployment and demands for greater accountability.
+Beginning in December 2010 in Tunisia, demonstrations and popular movements spread across parts of the Middle East and North Africa during 2011. Their causes were rooted in distinct national circumstances, but recurring grievances included political exclusion, corruption, unemployment, rising living costs, restrictions on civil liberties and the absence of meaningful avenues for public redress.
 
-Tunisia's political transition encouraged demonstrations elsewhere. Egypt experienced mass protests and a change of government, while Libya descended into armed conflict and international intervention. Other states experienced reforms, repression, political instability or prolonged disputes. The outcomes were not uniform, and the phrase Arab Spring could not describe a single movement with one leadership or a common political destination.
+The movements did not form a single organization, follow one political program or produce a common outcome. In Tunisia, President Zine el-Abidine Ben Ali left office in January 2011 and a political transition began, including elections for a constituent assembly. In Egypt, mass demonstrations preceded President Hosni Mubarak's resignation in February; the subsequent transition remained contested and the military retained substantial political influence. In Libya, protests escalated into armed conflict, followed by international military intervention under a United Nations mandate and the overthrow of Muammar Gaddafi's government. Yemen experienced a negotiated transfer of presidential power, but political and security conditions remained fragile. Bahrain's protests were met with a forceful state response, while governments elsewhere pursued combinations of limited reforms, concessions, repression or tighter controls.
 
-### Regional Consequences
+### Different National Trajectories
 
-The upheavals exposed the importance of local political institutions, economic conditions and public trust. Political transitions proved difficult to consolidate, and in several countries the initial demonstrations were followed by repression, renewed authoritarian rule or armed conflict.
+The events exposed the importance of national institutions, security forces, economic conditions and the ability of political systems to accommodate public demands. The removal or departure of a leader did not, by itself, establish stable democratic institutions or resolve longstanding social and economic grievances.
 
-Regional governments and international organizations faced difficult questions about diplomacy, humanitarian access, sovereignty and the limits of external intervention. Communities experienced the consequences differently, depending on their location, resources and relationship with the state.
+The effects also extended beyond the countries experiencing major demonstrations. Neighboring states assessed the consequences for regional security, migration, trade and diplomatic relationships. International governments and organizations faced difficult decisions about when to support political reform, when to condemn repression and how to respond to armed conflict without assuming that external intervention could determine a country's political future.
+
+### Public Information and Mobilization
+
+Television, mobile communications and online platforms helped circulate images, statements and reports beyond national borders. These tools supported rapid communication, but did not replace local organizing, labor action, professional networks or the risks taken by people participating in demonstrations. Digital media also carried rumors and unverified claims, making independent verification essential.
 
 ### Lasting Influence
 
-The events of 2011 reshaped political debate across the region and beyond. They demonstrated that rapid mobilization could challenge established governments, but that removing a leader did not itself create durable institutions, security or economic opportunity.
+The political consequences varied sharply. Tunisia's transition initially opened meaningful space for political competition; Egypt returned to authoritarian rule after a turbulent transition; Libya and Yemen experienced prolonged conflict; and other states followed different paths. The phrase Arab Spring is therefore a broad historical label, not a description of a unified movement or a guaranteed democratic transformation.
 
 **HISTORICAL SIGNIFICANCE**
 
-The Arab Spring was a series of distinct national movements whose divergent outcomes reshaped regional politics and renewed international debate about representation, state authority and political accountability.
+The uprisings of 2011 demonstrated the capacity of popular mobilization to challenge established governments, while their divergent outcomes showed that political change depends on national institutions, organized civic participation and the difficult work of building accountable systems.
 
 ## 2011 — The Great East Japan Earthquake and Fukushima Daiichi
 
-On March 11, 2011, a powerful earthquake off the northeastern coast of Japan generated a destructive tsunami. Coastal communities suffered extensive damage, while transportation, power, communications and other essential infrastructure were disrupted.
+On March 11, 2011, a magnitude 9.0 earthquake occurred off the northeastern coast of Japan. The earthquake and resulting tsunami caused catastrophic loss of life and extensive damage to coastal communities, transport links, utilities and other essential infrastructure.
 
-The tsunami overwhelmed protective systems at the Fukushima Daiichi nuclear power station. Loss of electrical power and cooling capacity contributed to a severe nuclear accident, requiring evacuations and a prolonged response. The disaster was not a single technological failure detached from its setting: the earthquake, tsunami, plant design, emergency arrangements and institutional decisions all formed part of the subsequent investigations.
+At the Fukushima Daiichi nuclear power station, the earthquake interrupted off-site electrical supply. The subsequent tsunami inundated critical equipment and disabled much of the plant's emergency power and cooling capability. The loss of power, instrumentation and cooling contributed to severe reactor damage and radioactive releases. The accident developed through the interaction of an extreme natural hazard with weaknesses in protective assumptions, plant design, emergency arrangements and institutional oversight.
 
-### Recovery and Public Confidence
+### Emergency Response and Displacement
 
-Japanese communities undertook a long process of recovery. Rebuilding homes, transport links and public services required sustained work, while displaced residents faced difficult decisions about returning and restoring livelihoods.
+Japanese emergency services, plant workers, national authorities and local communities confronted a rapidly changing disaster. Evacuations were ordered around the facility, and many residents faced prolonged displacement, uncertainty about returning home and disruption to employment, education and community life.
 
-The nuclear accident prompted reviews of reactor safety, emergency planning, regulatory independence and the communication of technical risks. Governments and operators reconsidered assumptions about extreme natural hazards and the ability of complex facilities to maintain essential functions during cascading failures.
+The wider earthquake and tsunami recovery involved rebuilding housing, transport, utilities and local economies. The nuclear accident added long-term work involving monitoring, decontamination, waste management, decommissioning and public communication about radiological risks. These were distinct but overlapping recovery challenges.
+
+### Safety, Regulation and Institutional Accountability
+
+Investigations examined the adequacy of tsunami risk assessments, the protection of backup power and cooling systems, emergency procedures, communication between operators and authorities, and the independence and effectiveness of regulatory oversight. The findings did not reduce the accident to a single equipment failure or a simple natural-disaster explanation.
+
+The event prompted nuclear operators and regulators internationally to reassess protection against extreme external hazards, extended loss of power, multi-unit emergencies and failures that affect several layers of safety at once.
 
 ### Lasting Influence
 
-Fukushima became an international reference point in debates over nuclear energy, disaster preparedness and institutional transparency. The event reinforced the need to plan for interacting failures rather than evaluate critical infrastructure as isolated systems.
+The earthquake and tsunami transformed affected communities and produced a continuing national debate in Japan over energy policy, nuclear safety, public trust and the responsibilities of operators and regulators. The long recovery also demonstrated that restoring infrastructure does not immediately restore livelihoods, confidence or a sense of security.
 
 **HISTORICAL SIGNIFICANCE**
 
-The Great East Japan Earthquake and Fukushima Daiichi disaster demonstrated how a natural hazard could trigger cascading infrastructure failures and long-term social, environmental and regulatory consequences.
+The Great East Japan Earthquake and Fukushima Daiichi accident demonstrated how an extreme natural hazard could trigger cascading infrastructure and institutional failures, with consequences extending well beyond the initial emergency.
 
 ## 2011 — South Sudan Becomes Independent
 
-On July 9, 2011, the Republic of South Sudan became an independent state following the referendum process established under the 2005 Comprehensive Peace Agreement. The United Nations admitted South Sudan as a member state later that month.
+On July 9, 2011, the Republic of South Sudan became independent following the referendum process established by the 2005 Comprehensive Peace Agreement. The United Nations General Assembly admitted South Sudan as its 193rd member state on July 14.
 
-Independence represented the culmination of a long struggle and created an opportunity for a new government to establish institutions, deliver public services and develop relations with neighboring countries. It did not remove the economic, political and security challenges inherited at independence.
+Independence followed decades of conflict and represented a major political milestone for the people of South Sudan. It created a sovereign state with responsibility for building national institutions, providing public services and negotiating its relationships with Sudan and neighboring countries.
 
-### State-Building and Continuing Conflict
+### State-Building and Unresolved Questions
 
-The new country faced difficult questions involving public administration, infrastructure, economic management, security and the distribution of resources. Political disputes and armed conflict later placed severe pressure on the state and its population.
+The new government faced substantial challenges from the outset. Public administration, infrastructure, healthcare, education and economic management required investment and trained personnel. Outstanding issues with Sudan included borders, citizenship, migration, oil revenues and the status of disputed areas.
 
-International assistance supported peacekeeping, humanitarian work and institutional development. The presence of outside assistance did not replace the responsibilities of South Sudanese institutions or resolve the political disagreements affecting the country.
+The country also faced internal political and security tensions. Independence did not resolve divisions among political leaders or communities, and subsequent conflict placed severe pressure on civilians and the new state's institutions.
+
+### International Engagement
+
+The United Nations, regional organizations, humanitarian agencies and bilateral partners supported peacebuilding, development and emergency assistance. Such support could provide resources and expertise, but it could not substitute for legitimate domestic institutions or settle political disagreements on its own.
 
 ### Lasting Influence
 
-South Sudan's independence demonstrated both the possibilities and the difficulties of state formation after a negotiated peace process. Formal sovereignty was an essential milestone, but effective institutions and durable peace required sustained political work.
+South Sudan's independence changed the political map of Africa and fulfilled a long-standing aspiration for self-government. The years that followed demonstrated the difference between achieving formal sovereignty and building durable institutions capable of delivering security, services and political inclusion.
 
 **HISTORICAL SIGNIFICANCE**
 
-The creation of South Sudan changed the political map of Africa while illustrating that independence and the construction of stable public institutions are separate, demanding processes.
+The creation of South Sudan marked a major outcome of a negotiated peace process, while the challenges that followed showed that independence is the beginning of state-building rather than its completion.
 
 ## 2011–2019 — The Syrian Conflict and a Regional Humanitarian Crisis
 
