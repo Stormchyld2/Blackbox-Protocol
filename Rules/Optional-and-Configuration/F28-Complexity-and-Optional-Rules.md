@@ -35,3 +35,39 @@ GM previews dependency closure and affected records, obtains table agreement whe
 The six-row matrix above describes **examples** of increasing detail from Standard to Advanced to Simulation; it is not an exhaustive list of all Blackbox Protocol systems or a complete settings table for Quick Start, Casual or Custom. A publication using Quick Start introduces only the core subsystems needed to play its guided scenarios, using their approved numbers, core D100 arithmetic and existing character records. Simplifying instructions, reference charts or tracking must not silently disable essential rules or overwrite approved injury, stress, evidence, equipment, time or advancement consequences. Optional detail is identified by its authoritative rule ID, not inferred from a matrix cell. F28A Resolve is an optional concept with proposed numerical procedures, not an automatic Quick-Start resource; F28B tone/lethality choices remain separate from the complexity preset and do not authorize unapproved optional mechanics. For the two Quick-Start handbooks, see [their shared publication program](../../Publications/Quick-Start-Rules/QUICK-START-RULES.md).
 
 A complete six-preset cross-subsystem mapping would be a distinct, reviewed extension to F28. Any such expansion must enumerate actual approved modules and explicit dependencies, clarify unsupported/irrelevant cases and validate conversion without altering authoritative mechanics. Do not interpret absence from the illustrative matrix as omission from the game.
+
+## Six-preset subsystem coverage register — 2026-12-06
+
+**Draft configuration expansion for owner review; no new mechanical approvals.** This register covers the gameplay families in the current Rules/README.md index, including its later expansion entries. The original six-row detail matrix remains authoritative within its stated scope. This register does not establish additional numerical settings or claim exhaustive individual module closure.
+
+Guided core means teach the existing required procedure; Core means retain all applicable approved requirements. Approved detail means only explicitly authorized optional procedures at the relevant level; where no such assignment exists, retain Core and flag the assignment unresolved rather than infer it. If relevant means scenario/era applicability, not permission to waive consequences. Independent means separate Session Zero selection, not a complexity-derived risk change. Custom preserves mandatory core and checks F27/F28 dependencies. Proposed procedures are excluded from every official preset until separately approved. Existing six-row detail selections continue to apply where relevant, subject to owning-rule approval boundaries.
+
+| Subsystem | Owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
+|---|---|---|---|---|---|---|---|
+| Creation, occupations, skills | F07–F09 | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Identity, age, succession, languages | F07A/B | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Advancement, training, competencies, downtime | F10–F10C | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Resolution, assistance, push, circumstances | R01–R06 | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Time, actions, initiative | F11/F11A | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Combat, weapons, armor, vehicles, NPC groups | F12–F12C | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Harm, treatment, recovery, mortality | F13/F07A/F28B | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Psychology and pressure | F14/F14A | Guided core | Core | Core | Core + approved detail | Core + approved detail | Core + compatible options |
+| Investigation and evidence | F15 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Security, technology, infiltration | F15A–C | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Social, reputation, law | F16/F16A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Equipment, ammunition, inventory, encumbrance | F17/F17A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Commerce, income, banking, financing | F18–F18B | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Travel, mounts, environment, exploration | F19–F19D | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Food, water, deprivation, disease | F20/F20A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Crafting, repairs, manufacturing | F21 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Construction, agriculture, settlements, property | F22/F22A/F20 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Factions, allies, hirelings | F23/F23A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Persistent world, events | F24 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Anomalies | F25 | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in |
+| Adventure, campaign, era continuity | F02/F26 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Homebrew and configuration | F27/F28 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Resolve | F28A | Off | Off | Off | Off | Off | Optional; proposed procedures excluded |
+| Tone and lethality | F28B | Independent | Independent | Independent | Independent | Independent | Independent |
+
+### Remaining configuration closure
+For each owner, enumerate actual optional module IDs, approved preset assignments, applicability, required records, dependencies, incompatibilities and migration effects. Unassigned options remain unassigned; no automatic activation. Validate each assignment against the owning rule and dated approval before software consumption. This coverage register is not yet an executable preset manifest or a completed exhaustive module matrix.
