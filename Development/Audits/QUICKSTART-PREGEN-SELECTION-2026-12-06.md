@@ -1,6 +1,6 @@
 # Quick Start pregenerated characters — selection proposal (2026-12-06)
 
-**Status.** Proposal for creator approval (QS-Q2). The other four characters are preserved for future use.
+**Status.** **Selection APPROVED by the creator 2026-12-06** (the original six: Dana, Marcus, Elena, Tomas, Priya, Samuel). Approval covers the selection, not the final mechanical validity of their statistics; see CONDITION-RATING-INVESTIGATION-2026-12-06.md section 3 for the provisional conventions. The other four characters are preserved for future use.
 
 ## Search for a prior authoritative selection
 

@@ -56,6 +56,9 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 | N-008 | GM Command rules coverage pinned to a stale commit (documented only; software out of scope) | RECORDED | n/a |
 | N-009 | Three Dice Tray copies, canonical unstated (documented only; software out of scope) | RECORDED | n/a |
 | N-010 | F28 matrix has 6 rows, no manifests | BLOCKED on owner (F28 workstream) | n/a |
+| N-011 | Condition Rating: no canonical source; D20 pressure die removed by R05; only a software mockup uses the term (see CONDITION-RATING-INVESTIGATION-2026-12-06.md) | REQUIRES CREATOR DECISION (material) | n/a |
+| N-012 | Resolve status: decision approved, numbers Proposed, Off in every preset, optional in Custom only | RECORDED (no change needed; do not treat sheet placement as approval) | n/a |
+| N-013 | Pregen and sheet conventions provisional (max-weight models, cash/bank split, income/lifestyle/debts, languages, specializations) | OPEN, scheduled after equipment, creation and economy reconciliation | n/a |
 
 ## Additional stale statements found
 
