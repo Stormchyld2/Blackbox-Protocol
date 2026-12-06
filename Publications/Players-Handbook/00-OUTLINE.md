@@ -44,7 +44,7 @@ Approved numeric rules are the current drafting baseline. Playtesting may identi
 | III | 12 | Combat | 5 | Core Ready; use current F11–F12C, not historical PR #8 |
 | III | 13 | Injury, conditions, recovery and stress | 6 | Ready; conditions appendix is CONTENT NEEDED |
 | III | 14 | Hazards and the environment † | — | Partly Ready |
-| IV Gear, money and travel | 15 | Equipment and inventory | 7 | Ready; generic weapon table not yet compiled (15.6) |
+| IV Gear, money and travel | 15 | Equipment and inventory | 7 | Ready; generic weapon table compiled (15.6) |
 | IV | 16 | Money, trade and Means | 8 | Ready |
 | IV | 17 | Travel and transportation | 9 (part) | Ready; F19B travel modifiers approved |
 | IV | 18 | Crafting, repair and building | 10 | Ready; F21 workmanship approved |
@@ -344,7 +344,7 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 | 15.3 | Condition, wear and maintenance | F17; DN 7.1 | Ready |
 | 15.4 | Tools and kits | DN 7.1 | Ready |
 | 15.5 | Weapons and armor: generic harm and protection categories | DN 7.1; DN 4.2 | Ready |
-| 15.6 | Generic weapon and armor table † | DN 7.1 categories exist; per-band difficulty and coverage defaults do not | **DESIGN NEEDED** (benchmark: every core book carries a basic weapons table) |
+| 15.6 | Generic weapon and armor table † | F12A §§1, 2, 4, 6, 7; derived table `Resources/Reference/GENERIC-WEAPON-ARMOR-TABLE.md` (drift-tested) | Ready (derived table compiled 2026-12-06; values approved 2026-11-30, playtest required) |
 | 15.7 | Consumables and ammunition | DN 7.3 other supplies | Ready |
 | 15.8 | Availability by era | DN 7.1 | Ready |
 | 15.9 | Vehicles: record format | SUPPORTING-CONTENT §2 | Ready |
@@ -512,7 +512,7 @@ Topics only; no text or mechanics from these books are used.
 | Sanity / stress | — | Central | — | 13.9–13.13 | Ready |
 | Conditions list | Appendix | — | Appendix | 13.16, App. A | Ready (F12B §1); appendix compilation is CONTENT NEEDED |
 | Environment and hazards | Yes | Partial | Yes (GM book) | 14 | Mostly Ready |
-| Equipment, prices, weapons table | Yes | Appendix | Yes | 15 | Generic table not yet compiled (15.6) |
+| Equipment, prices, weapons table | Yes | Appendix | Yes | 15 | Generic table compiled (15.6) |
 | Money and wealth | Coins | Credit Rating | Coins | 16 | Ready (Means ≈ wealth rating) |
 | Travel and mounts | Yes | — | Yes | 17 | Partial: F19A horses-only mounts (numbers Proposed); carts and pack animals open (17.7) |
 | Crafting | Downtime | — | Yes | 18 | Ready. F21 approved roll-under workmanship thresholds (2026-11-30); corrected 2026-12-06 |
