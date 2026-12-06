@@ -5,7 +5,11 @@ const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const json=p=>JSON.parse(read('Mechanics/Crafting-and-Construction/'+p+'.json'));
 test('F21 distinguishes approved roll-under rules from historical roll-high calibration',()=>{
  const s=read('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md');
- assert.match(s,/Historical D100 roll-high quality table \(not operational\)/);
+ // Block 5b (2026-12-06): the superseded roll-high table moved verbatim to the archive; it must not be in active rule text.
+ assert.doesNotMatch(s,/Historical D100 roll-high quality table/);
+ assert.match(s,/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25\.md/);
+ const h=read('Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md');
+ assert.match(h,/Historical D100 roll-high quality table \(not operational\)/);
  assert.match(s,/Approved roll-under workmanship thresholds/);
  assert.match(s,/35% and 15% margin boundaries were owner-approved/);
  assert.match(s,/Natural 100 is always critical failure and never Exceptional/);

@@ -966,7 +966,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-   "minBytes": 15808,
+   "minBytes": 9717,
    "headings": [
     "F21 Crafting and Manufacturing",
     "Project contract",
@@ -975,8 +975,7 @@
     "Modes and deliverables",
     "Approved calibration (2026-11-25)",
     "Progressive crafting expansion",
-    "Historical crafting quality calibration — superseded roll-high model, 2026-11-25",
-    "Canonical D100 reconciliation audit — 2026-11-25",
+    "Amendment history (moved)",
     "User decision — canonical roll-under quality resolution (2026-11-25)",
     "Approved roll-under workmanship thresholds — 2026-11-30",
     "Reference regression verification (2026-11-26)",
@@ -2203,6 +2202,20 @@
     "Consolidated foundation authorization — 2026-11-24",
     "Foundation review and standalone dice roller",
     "Reconciled current-state summary — 2026-11-27"
+   ]
+  },
+  {
+   "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+   "minBytes": 6563,
+   "headings": [
+    "R01–R06 Core resolution rules (rule owner)",
+    "Core resolution specification — audit items 2.1–2.6",
+    "R01 Direct attribute checks",
+    "R02 Assistance, retries and extended checks",
+    "R03 Difficulty and modifier handling",
+    "R04 Circumstance D20",
+    "R05 Psychological pressure",
+    "R06 Probability reference"
    ]
   },
   {
