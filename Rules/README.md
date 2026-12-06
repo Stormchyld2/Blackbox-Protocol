@@ -51,6 +51,7 @@ Investigation, social systems, equipment, survival, crafting, world and campaign
 - [F16-Social-Interaction-and-Reputation.md](World-Systems/F16-Social-Interaction-and-Reputation.md) — social interaction and reputation.
 - [F16A-Law-and-Legal-Consequences.md](World-Systems/F16A-Law-and-Legal-Consequences.md) — approved six-step procedure; granular calibrations Proposed.
 - [F17-Equipment-and-Inventory.md](World-Systems/F17-Equipment-and-Inventory.md) — equipment and inventory.
+- [F17A-Availability-Codes-and-Era-Access.md](World-Systems/F17A-Availability-Codes-and-Era-Access.md) — availability codes (C/R/Ra/U) and per-era access procedure.
 - [F17A Carry capacity and encumbrance](../Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md) — approved load bands and Athletics bonus.
 - [F18B Banking and purchase financing](../Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md) — approved banking and repossession closure; proposed numeric financing defaults.
 - [F18-Economics-and-Trade.md](World-Systems/F18-Economics-and-Trade.md) — economics and trade.

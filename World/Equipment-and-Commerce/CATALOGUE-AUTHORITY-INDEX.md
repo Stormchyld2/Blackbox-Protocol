@@ -24,11 +24,15 @@ Named by the directive as "legacy catalogues, expansion drafts and R7–R10 over
 
 These files are unchanged. They are classified here rather than edited in place because several are machine-read data.
 
+## Authoritative supporting equipment reference (owner ruling 2026-12-06)
+
+- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`: governs the 145 equipment archetypes, the `EQ-` identifiers and the supporting availability-code definitions (C/R/Ra/U). It is **not** an authoritative inventory catalogue and must not duplicate product pricing, stock or inventory records. The availability legend and per-era access procedure are owned by `Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md`.
+
 ## Not classified by the directive (owner confirmation requested)
 
-These are neither named as authoritative nor as legacy. The inventory owner should classify them:
+These are neither named as authoritative nor as legacy. The inventory owner should classify them (EQUIPMENT-CATALOGUE.md has now been classified above):
 
-- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`: the 145 equipment archetypes (`EQ-` IDs) that kits and catalogue products reference, plus the **availability code legend** (C, R, Ra, U and the per-era storefront procedure). The legend currently has no authoritative home outside this file.
+- *(Classified 2026-12-06: see the next section.)*
 - `World/Equipment-and-Commerce/MARKETPLACE-OPERATIONS.md`, `MARKETPLACE-TOOLS-EXPANSION.md`, `RETAILER-REGISTRY.json`.
 - `data/dead-zone/*.proposed.json`, `supplier-*.json`.
 - `World/Equipment-and-Commerce/STARTING-INVENTORIES.json` and `.md`: occupation kits (referenced by character creation; kept as the kit source).
