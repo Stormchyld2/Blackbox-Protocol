@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-06",
+ "method": "composite = 0.10 design + 0.30 implementation + 0.20 reconciliation + 0.10 regression + 0.30 paper executability; playtest and publication reported separately",
+ "categories": {
+  "Foundational game mechanics": {
+   "previous": 90,
+   "current": 91,
+   "projected": 96,
+   "confidence": "High",
+   "dims": {
+    "D": 100,
+    "M": 95,
+    "C": 90,
+    "R": 90,
+    "E": 85,
+    "P": 10,
+    "U": 70
+   }
+  },
+  "Worldbuilding and historical continuity": {
+   "previous": 85,
+   "current": 68,
+   "projected": 90,
+   "confidence": "Medium",
+   "dims": {
+    "D": 85,
+    "M": 80,
+    "C": 55,
+    "R": 65,
+    "E": 60,
+    "P": 0,
+    "U": 40
+   }
+  },
+  "Character creation and advancement": {
+   "previous": 85,
+   "current": 77,
+   "projected": 93,
+   "confidence": "Medium",
+   "dims": {
+    "D": 90,
+    "M": 80,
+    "C": 75,
+    "R": 80,
+    "E": 70,
+    "P": 10,
+    "U": 55
+   }
+  },
+  "Combat and injury mechanics": {
+   "previous": 85,
+   "current": 80,
+   "projected": 93,
+   "confidence": "Medium (balance: Low)",
+   "dims": {
+    "D": 90,
+    "M": 85,
+    "C": 75,
+    "R": 80,
+    "E": 75,
+    "P": 10,
+    "U": 45
+   }
+  },
+  "Equipment and inventory": {
+   "previous": 80,
+   "current": 69,
+   "projected": 90,
+   "confidence": "Medium",
+   "dims": {
+    "D": 85,
+    "M": 75,
+    "C": 65,
+    "R": 70,
+    "E": 60,
+    "P": 0,
+    "U": 50
+   }
+  },
+  "Competencies and occupations": {
+   "previous": 80,
+   "current": 72,
+   "projected": 90,
+   "confidence": "Medium-Low",
+   "dims": {
+    "D": 90,
+    "M": 80,
+    "C": 65,
+    "R": 70,
+    "E": 65,
+    "P": 5,
+    "U": 50
+   }
+  },
+  "Economic and market mechanics": {
+   "previous": 65,
+   "current": 44,
+   "projected": 85,
+   "confidence": "Medium",
+   "dims": {
+    "D": 75,
+    "M": 40,
+    "C": 45,
+    "R": 50,
+    "E": 35,
+    "P": 0,
+    "U": 25
+   }
+  },
+  "Crafting and manufacturing": {
+   "previous": 60,
+   "current": 56,
+   "projected": 88,
+   "confidence": "Medium",
+   "dims": {
+    "D": 85,
+    "M": 60,
+    "C": 55,
+    "R": 65,
+    "E": 40,
+    "P": 0,
+    "U": 35
+   }
+  },
+  "Agriculture and livestock": {
+   "previous": 45,
+   "current": 32,
+   "projected": 82,
+   "confidence": "Medium-Low",
+   "dims": {
+    "D": 70,
+    "M": 30,
+    "C": 35,
+    "R": 25,
+    "E": 20,
+    "P": 0,
+    "U": 10
+   }
+  },
+  "Property and settlement management": {
+   "previous": 50,
+   "current": 40,
+   "projected": 82,
+   "confidence": "Low",
+   "dims": {
+    "D": 70,
+    "M": 40,
+    "C": 45,
+    "R": 35,
+    "E": 30,
+    "P": 0,
+    "U": 15
+   }
+  },
+  "Canonical documentation and reconciliation": {
+   "previous": 70,
+   "current": 65,
+   "projected": 92,
+   "confidence": "Medium",
+   "dims": {
+    "D": 95,
+    "M": 65,
+    "C": 60,
+    "R": 75,
+    "E": 55,
+    "P": 0,
+    "U": 40
+   }
+  }
+ },
+ "overall": {
+  "previous": 75,
+  "current": 66,
+  "projected": 90
+ },
+ "playtesting": {
+  "previous": 10,
+  "current": 3,
+  "projected": 10
+ },
+ "eras": {
+  "Core": {
+   "current": 74,
+   "projected": 92
+  },
+  "Signal Lost": {
+   "current": 50,
+   "projected": 86
+  },
+  "Dead Zone": {
+   "current": 38,
+   "projected": 80
+  }
+ }
+}
