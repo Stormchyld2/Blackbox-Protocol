@@ -829,7 +829,7 @@ Governments introduced new security arrangements, expanded investigative capabil
 
 Public agencies required additional communications, transportation, technical and administrative support. Established suppliers and specialist businesses competed to meet these requirements, while governments retained responsibility for the exercise of public authority.
 
-The changing commercial environment benefited companies with existing logistical networks and technical expertise. In the same year, Malcolm Halden died, leaving Cindrix with established distribution and contracting operations and a growing electronic marketplace. The Halden Institute continued its research.
+The changing commercial environment benefited companies with existing logistical networks and technical expertise.
 
 ### Lasting Influence
 
@@ -889,7 +889,9 @@ The war generated sustained international debate about its justification, conduc
 
 Governments contracted for communications, logistics, engineering and other support. Cindrix expanded its contracting operations in Iraq from 2003, supporting government customers, reconstruction and civilian agencies. The work strengthened its security and field-service businesses and brought increased scrutiny of costs and accountability.
 
-A separate development occurred in Canada later that year. Northreach Global Security was incorporated in Ottawa by four retired military officers. Initially a modest independent enterprise, it sought commercial assignments in risk assessment, training, protective services and related professional support during the following years.
+Separately, Malcolm Halden died in 2001, leaving Cindrix with established distribution and contracting operations and a growing electronic marketplace. The Halden Institute continued its research.
+
+A separate development occurred in Canada in late 2003. Northreach Global Security was incorporated in Ottawa by four retired military officers. Initially a modest independent enterprise, it sought commercial assignments in risk assessment, training, protective services and related professional support during the following years.
 
 ### Lasting Influence
 
@@ -1049,34 +1051,6 @@ The declaration contributed to professional discussions concerning local mainten
 
 The Pacific Service Compatibility Declaration demonstrated that civilian professional cooperation could support international preparedness while preserving local technical capability and institutional independence.
 
-## 2007 — The Wren Sound Service Interruption
-
-During the winter of 2007, the British coastal district of Wren Sound experienced a prolonged interruption of essential services.
-
-The disruption placed considerable demands upon local public authorities and service providers. Restoring normal operations required coordination between the organizations responsible for the affected services and specialists capable of providing additional technical assistance.
-
-### Local Response and Outside Assistance
-
-Local authorities and service providers organized the recovery, supported by temporary outside technical assistance.
-
-The involvement of external personnel supplemented existing local responsibilities. The recovery demonstrated the practical value of obtaining specialist expertise when local resources were under pressure without transferring the underlying responsibilities of public institutions.
-
-### Records and Contractor Responsibilities
-
-Subsequent public reviews praised the availability of independently retained records. Documentation accessible to local organizations supported the assessment of work performed and the management of services following the immediate recovery.
-
-Reviewers also identified questions concerning the responsibilities of subcontractors after temporary assignments ended.
-
-The completion of emergency work did not necessarily resolve every question about continuing maintenance, contractual obligations or the custody of technical information. These matters became part of the wider professional discussion surrounding emergency assistance.
-
-### Lasting Influence
-
-Wren Sound became a useful example of outside expertise complementing local preparedness. Its public record demonstrated the importance of maintaining sufficient administrative and technical capacity to supervise recovery and manage the transition back to ordinary service arrangements.
-
-**HISTORICAL SIGNIFICANCE**
-
-The Wren Sound recovery demonstrated the benefits of temporary specialist assistance and independently retained records while highlighting the need for clear responsibilities after emergency contracts conclude.
-
 ## 2006–2007 — The International Market for Specialist Services
 
 By the middle of the decade, the market for specialist security, risk assessment, emergency preparedness and technical support extended across national boundaries.
@@ -1104,6 +1078,34 @@ International specialist contracting became an increasingly visible part of the 
 **HISTORICAL SIGNIFICANCE**
 
 The international growth of specialist service providers expanded access to professional expertise and increased the importance of clearly defined contractual and institutional responsibilities.
+
+## 2007 — The Wren Sound Service Interruption
+
+During the winter of 2007, the British coastal district of Wren Sound experienced a prolonged interruption of essential services.
+
+The disruption placed considerable demands upon local public authorities and service providers. Restoring normal operations required coordination between the organizations responsible for the affected services and specialists capable of providing additional technical assistance.
+
+### Local Response and Outside Assistance
+
+Local authorities and service providers organized the recovery, supported by temporary outside technical assistance.
+
+The involvement of external personnel supplemented existing local responsibilities. The recovery demonstrated the practical value of obtaining specialist expertise when local resources were under pressure without transferring the underlying responsibilities of public institutions.
+
+### Records and Contractor Responsibilities
+
+Subsequent public reviews praised the availability of independently retained records. Documentation accessible to local organizations supported the assessment of work performed and the management of services following the immediate recovery.
+
+Reviewers also identified questions concerning the responsibilities of subcontractors after temporary assignments ended.
+
+The completion of emergency work did not necessarily resolve every question about continuing maintenance, contractual obligations or the custody of technical information. These matters became part of the wider professional discussion surrounding emergency assistance.
+
+### Lasting Influence
+
+Wren Sound became a useful example of outside expertise complementing local preparedness. Its public record demonstrated the importance of maintaining sufficient administrative and technical capacity to supervise recovery and manage the transition back to ordinary service arrangements.
+
+**HISTORICAL SIGNIFICANCE**
+
+The Wren Sound recovery demonstrated the benefits of temporary specialist assistance and independently retained records while highlighting the need for clear responsibilities after emergency contracts conclude.
 
 ## 2007–2009 — The Global Financial Crisis
 
