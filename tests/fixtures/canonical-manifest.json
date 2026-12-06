@@ -1,0 +1,3144 @@
+{
+ "schemaVersion": 1,
+ "purpose": "Detects deleted files, deleted sections and large truncations in canonical documents. Regenerate with tools/integrity/generate_manifest.py only for an intentional restructure.",
+ "requiredHeadingsInFile": {
+  "Development/DESIGN-NOTES.md": [
+   "R01 Direct attribute checks",
+   "R02 Assistance, retries and extended checks",
+   "R03 Difficulty and modifier handling",
+   "R04 Circumstance D20",
+   "R05 Psychological pressure",
+   "R06 Probability reference"
+  ]
+ },
+ "files": [
+  {
+   "path": "AGENTS.md",
+   "minBytes": 7621,
+   "headings": [
+    "Development instructions",
+    "Standing publication and artwork rule",
+    "Standing editorial rule — Claude-authored writing as the style guardrail",
+    "Standing guardrail — Simplicity and scope control",
+    "Standing rule — canonical gameplay authority across repositories (2026-12-03)",
+    "Standing guardrail — definitive inventory catalogues (2026-12-05)",
+    "Standing guardrail — inventory automation and GM workload (2026-12-05)"
+   ]
+  },
+  {
+   "path": "Adventures/ADVENTURE-DESIGN-STANDARD.md",
+   "minBytes": 1691,
+   "headings": [
+    "Blackbox Protocol — Adventure Design Standard",
+    "Principles",
+    "GM support",
+    "Continuity and disclosure"
+   ]
+  },
+  {
+   "path": "Adventures/Core/BRIAR-HOLLOW-DESIGN-NOTES.md",
+   "minBytes": 2246,
+   "headings": [
+    "Briar Hollow — existing Core adventure notes",
+    "5.6 Briar Hollow, West Virginia — Fictional Appalachian town",
+    "9. First three sessions: Briar Hollow (ready-to-run narrative outline)"
+   ]
+  },
+  {
+   "path": "Adventures/Core/README.md",
+   "minBytes": 646,
+   "headings": [
+    "Core adventures"
+   ]
+  },
+  {
+   "path": "Adventures/Core/ZERO-DAY-BRIEF.md",
+   "minBytes": 356,
+   "headings": [
+    "Zero Day — design brief"
+   ]
+  },
+  {
+   "path": "Adventures/Dead-Zone/README.md",
+   "minBytes": 216,
+   "headings": [
+    "Dead Zone adventures"
+   ]
+  },
+  {
+   "path": "Adventures/Signal-Lost/FRACTURED-AUTHORITY-DESIGN-NOTES.md",
+   "minBytes": 2967,
+   "headings": [
+    "Signal Lost — Fractured Authority",
+    "Premise",
+    "Character continuity",
+    "Session structure",
+    "Mission design",
+    "Ending and GM handoff",
+    "Development deliverables",
+    "Outstanding decisions"
+   ]
+  },
+  {
+   "path": "Development/DESIGN-NOTES.md",
+   "minBytes": 256827,
+   "headings": [
+    "Blackbox Protocol — Design Notes and Decision Register",
+    "Immediate discussion: starting occupations (F08)",
+    "Historical mechanics proposals (superseded)",
+    "Setting allocation to refine",
+    "Publication ideas",
+    "Software and research",
+    "Licensing and naming",
+    "Foundation roadmap",
+    "Artwork and visual identity",
+    "Foundation review and standalone dice roller",
+    "Decision log",
+    "Register merge — 2026-11-24",
+    "Cross-cutting approved directions",
+    "Preliminary F02/F06/F08–F10 decisions — 2026-11-24",
+    "Consolidated foundation authorization — 2026-11-24",
+    "Delegated Sections 1.2–1.7 — working mechanical defaults",
+    "User confirmation and delegated transition deficits",
+    "Delegated completion of character and occupational design",
+    "Comprehensive foundation working notes",
+    "F01 — Identity and design philosophy",
+    "F01.01 — C: Modern investigation and survival RPG (Approved)",
+    "F01.02 — D: Adaptive modular realism (Approved)",
+    "F01.03 — D: Independent tabletop, digitally enhanced (Approved)",
+    "F01.04 — C: Occupation foundation with unrestricted evolution (Approved)",
+    "F01.05 — C: Modular genre integration (Approved)",
+    "F01.06 — D: Unified modular mechanics (Approved)",
+    "F01.07 — D: Narrative and simulation integration (Approved)",
+    "F01.08 — D: Progressive accessibility (Approved)",
+    "F01.09 — D: Official foundation with native homebrew (Approved)",
+    "F01.10 — D: Living game with stable foundation (Approved)",
+    "Approved development guardrails",
+    "Practical design implications",
+    "F02 — Setting structure and chronology",
+    "F02.01 — Three environments",
+    "F02.02 — Official world history and canon",
+    "F02.03 — Geographic scope",
+    "F02.04 — Collapse causes and initiating events",
+    "F02.05 — Setting transition requirements",
+    "F02.06 — Adaptation and continuity",
+    "F02.07 — Infrastructure progression",
+    "F02.08 — Chronology",
+    "F02.09 — Recovery and reconstruction",
+    "F02.10 — Independent and transitional support",
+    "F03 — Player agency and GM authority",
+    "F04–F10 — Historical initial proposals (superseded by later approved/delegated mechanics)",
+    "F11 — Time and action economy",
+    "F12 — Combat",
+    "F13 — Damage, injuries and recovery",
+    "F14 — Psychological mechanics",
+    "F15 — Investigation and evidence",
+    "F16 — Social interaction and reputation",
+    "F17 — Equipment and inventory",
+    "F18 — Economics and trade",
+    "F19 — Travel and environment",
+    "F20 — Survival and resources",
+    "F21 — Crafting and manufacturing",
+    "F22 — Construction and settlements",
+    "F23 — Factions and organizations",
+    "F24 — Persistent world simulation",
+    "F25 — Anomalies and optional horror",
+    "F26 — Adventures and campaign design",
+    "F27 — Homebrew and extensibility",
+    "F28 — Complexity and optional rules",
+    "F29 — Publication structure",
+    "F30 — Licensing and IP",
+    "F31 — Digital ecosystem architecture",
+    "F32 — BlackBox GM Command",
+    "F33 — BlackBox OS",
+    "F34 — BlackBox Player Display",
+    "F35 — Local networking and synchronization",
+    "F36 — Playtesting and balancing",
+    "F37 — Governance",
+    "Manuscript handoff and outstanding work",
+    "Approved character foundation — 2026-11-24",
+    "Allocation procedure and rationale",
+    "Delegated character mechanics — Sections 1.2–1.7",
+    "1.2 Derived statistics [Approved — retain defaults except documented audit corrections]",
+    "1.3 Skills [Deferred — resolve with section 8 and campaign design]",
+    "1.4 Dice [Approved — historical material labeled; precedence clarified]",
+    "1.5 Creation",
+    "1.6 Advancement",
+    "1.7 Transition",
+    "Remaining work",
+    "Transitional Skill Deficit System — delegated extension to 1.7",
+    "Approved manuscript example — Leadership across transitions",
+    "Occupational learning — approved direction and proposed training procedure",
+    "Approved Progressive Learning and Competency System",
+    "Section 2.2 — Provisionally approved occupational roster",
+    "Investigator",
+    "Law Enforcement",
+    "Military",
+    "Medical",
+    "Scientist",
+    "Technology Specialist",
+    "Engineer",
+    "Tradesperson",
+    "Outdoorsman",
+    "Agriculturalist",
+    "Emergency Responder",
+    "Criminal",
+    "Academic & Researcher",
+    "Civilian",
+    "Additional occupational rules",
+    "Delegated completion — Sections 2.3–2.9 and remaining character implementation defaults",
+    "2.3 Occupational skill budgets [Approved working default — see R01–R06]",
+    "2.4 Specialization budgets and mapping [Approved working default — see R01–R06]",
+    "2.5 Professional advantages [Approved working default — see R01–R06]",
+    "2.6 Starting equipment and resources [Approved working default — see R01–R06]",
+    "2.7 Setting variants",
+    "2.8 Careers, qualifications and advancement",
+    "2.9 Artwork and presentation",
+    "Remaining resolution defaults",
+    "Completion boundary",
+    "Occupational career examples — manuscript reference",
+    "Sourcebook handoff and precedence index",
+    "Outstanding work",
+    "1. Governance and approval authority",
+    "1.1 Who may decide remaining mechanics [Approved — delegated authority, user final]",
+    "1.2 Review of delegated defaults",
+    "1.3 Unconfirmed proposals [Resolved 2026-11-25; stale text marked 2026-11-30]",
+    "1.4 Superseded text still reading as current [Resolved 2026-11-30: each item marked below]",
+    "2. Core resolution",
+    "2.1 Attribute checks [Approved working default — see R01–R06]",
+    "2.2 Assistance, retries and extended tasks [Approved working default — see R01–R06]",
+    "2.3 Difficulty table gap [Resolved: −30 severe added, see R03]",
+    "2.4 D20 circumstance frequency [Approved working default: see R04; GM guidance in F28B tone dial]",
+    "2.5 Psychological pressure die [Resolved: removed, see R05]",
+    "2.6 Probability appendix [Done: R06 and MANUAL-CHARTS source tables 3 and 4]",
+    "3. Attributes, skills and derived statistics — resolved working specification",
+    "3.1 Governing attribute balance",
+    "3.2 Skill list gaps",
+    "3.3 Languages",
+    "3.4 Derived statistics",
+    "3.5 Health scale",
+    "Section 3 acceptance",
+    "4. Combat, injury and psychology — resolved working specification",
+    "4.1 Combat procedure",
+    "4.1A Initiative, surprise, delay/ready and joiners (added 2026-11-29, Jason's direction; rolled initiative approved as canon 2026-12-01; other values provisional, playtest required)",
+    "4.2 Damage and armor",
+    "4.2A Combat numbers pack (added 2026-11-30; all judgment calls approved by Jason 2026-11-30, playtest required)",
+    "4.2B Block 1 rules additions: what the game did not have at all (added 2026-11-30, Proposed; Jason review required)",
+    "4.2C Block 2 rules additions: finish items from the benchmark (added 2026-11-30; rulings 1 to 6 approved by Jason 2026-11-30, the rest Proposed)",
+    "4.2D Block 3 completion (Proposed; owner review required)",
+    "4.2E Block 4 — owner decisions and completion",
+    "4.3 Health depletion, dying and healing",
+    "4.4 Stress, fear and trauma",
+    "4.4a Major psychological events — approved direction (2026-11-26)",
+    "Section 4 acceptance",
+    "5. Character creation, advancement and transitions — resolved working specification",
+    "5.1 Transitional deficit milestones",
+    "5.2 Uncleared deficits",
+    "5.3 Deficit table semantics",
+    "5.4 Creating a transitional character at the start of play",
+    "5.5 Native versus transitional balance",
+    "5.6 Downtime and training conversion",
+    "5.7 Unified progress records",
+    "5.8 Advancement wording",
+    "Section 5 acceptance",
+    "6. Occupations and roster — working specification",
+    "6.1 Occupation IDs across settings",
+    "6.2 Specialization catalogue",
+    "6.3 Anomaly Researcher availability",
+    "6.4 Career example table",
+    "6.5 Individual occupation profiles",
+    "Section 6 acceptance",
+    "7. Equipment, economy and survival",
+    "7.1 Equipment statistics [Approved 2026-11-25; US customary units clarified by owner 2026-11-25 — provisional calibration, playtest required]",
+    "7.2 Currency and prices [Approved 2026-11-25 — user decision; provisional calibration, playtest required]",
+    "7.2a Standard-play arithmetic budget — owner approved 2026-11-26",
+    "7.3 Survival consumption [Original baseline approved 2026-11-25; correction approved by Jason 2026-11-30 for Advanced/Simulation, with a Standard whole-day lookup (see 4.2C and Development/Audits/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md); human playtest required]",
+    "7.4 Crafting and construction math [Approved 2026-11-25 — user decision; provisional calibration, playtest required]",
+    "8. World state, settings and continuity",
+    "8.1 Era thresholds [Approved 2026-11-25 — user decision; provisional calibration, playtest required]",
+    "8.2 Era chronology and Dead Zone timeframe [Approved 2026-12-02 — H04; supersedes earlier default]",
+    "8.3 Official collapse scenarios and canon [Approved 2026-11-25 — user decision; provisional, playtest required]",
+    "8.4 Settlements and factions [Approved 2026-11-25 — user decision; provisional, playtest required]",
+    "8.5 Contemporary setting home",
+    "9. Terminology and documentation",
+    "9.1 Game versus era name [Approved 2026-11-25 — user]",
+    "9.2 Software name capitalization [Approved 2026-11-25 — user]",
+    "9.3 Glossary [Approved sequencing 2026-11-25 — user]",
+    "9.4 Rules index and ownership",
+    "9.5 Foundation folder",
+    "9.6 Publication placeholders",
+    "9.7 Dice tray description [Approved direction 2026-11-25 — user]",
+    "9.8 Changelog",
+    "10. Sourcebook readiness",
+    "Core resolution specification — audit items 2.1–2.6",
+    "R01 Direct attribute checks",
+    "R02 Assistance, retries and extended checks",
+    "R03 Difficulty and modifier handling",
+    "R04 Circumstance D20",
+    "R05 Psychological pressure",
+    "R06 Probability reference",
+    "CCDD — Career and Competency Development System (2026-11-24)",
+    "CCDD-01 Scope and hierarchy",
+    "CCDD-02 Canonical catalogue",
+    "CCDD-03 Access gates",
+    "CCDD-04 Starting characters",
+    "CCDD-05 Training levels and resolution",
+    "CCDD-06 Learning resources and queue",
+    "CCDD-07 Career and world integration",
+    "CCDD-08 Publication and software",
+    "CCDD-09 Additional outstanding work (do not mark original audit items resolved)",
+    "CCDD-10 Dual learning tree presentation (user-approved direction)",
+    "CCDD-11 Approved progression architecture and provisional numerical defaults",
+    "CCDD-12 Mathematical reference and implementation contract",
+    "CCDD-13 Initial catalogue scope (approved)",
+    "CCDD-14 Setting-driven catalogue coverage rationale",
+    "CCDD-15 Game identity clarification (user reaffirmation; applies globally)",
+    "CCDD-16–18 Catalogue relocation and scope",
+    "Playtest simulation #6 — progression gate review (2026-11-25; proposed, not approved)",
+    "CCDD-19 historical CDR eligibility matrix — RETIRED; superseded by approved 2026-11-26 revision",
+    "F31/F33 extension — standalone Character Companion",
+    "CCDD-20 Universal competency modifier (user approved)",
+    "CCDD-21 Occupational mapping and balance audit work",
+    "CCDD-22 — Era-neutral professional qualification routes and prerequisite corrections",
+    "Section 2 — Competency system design sign-off",
+    "Open action — occupation allocation semantic audit (2026-11-25)",
+    "Canon principles numbering resolution (approved 2026-11-25)",
+    "Unit convention clarification — owner decision 2026-11-25",
+    "Approved supporting-prerequisite equivalency — 2026-11-26",
+    "CCDD-19 revision — approved simplified CDR eligibility (2026-11-26)",
+    "Approved training progression supersession — 2026-11-26",
+    "Approved open-learning parity — 2026-11-26",
+    "Approved comparative expansion — Blocks 5–7",
+    "Jason's creation rulings — 2026-12-01",
+    "Core financial system — purchase financing (owner direction, 2026-12-03)",
+    "Campaign finance dashboard and repossession (owner direction, 2026-12-03)",
+    "Basic banking and unified finance interface (owner-approved 2026-12-03)",
+    "Financial mechanics reconciliation (2026-12-03)",
+    "Owner decision log, 2026-12-02 to 03"
+   ]
+  },
+  {
+   "path": "Development/GAP-REGISTER.md",
+   "minBytes": 28239,
+   "headings": [
+    "Manual drafting gap register (remaining design backlog)",
+    "A. Equipment and economy",
+    "A1 Item records (historical decision record)",
+    "A2 Currency and prices (historical decision record)",
+    "A3 Signal Lost and Dead Zone economy",
+    "B. Survival and crafting",
+    "B1 Consumption and deprivation (historical decision record)",
+    "B2 Crafting and construction",
+    "C. World state and canon",
+    "C1 Era thresholds",
+    "C2 Dead Zone timeframe",
+    "C3 Official collapse scenarios and canon",
+    "C4 Settlements and factions",
+    "D. Original creative content",
+    "D1 Zero Day",
+    "D2 Anomalies",
+    "E. Terminology and housekeeping",
+    "F. Further content needs (added 2026-11-25, proposals)",
+    "Suggested order for group F",
+    "Cross-repository reconciliation (2026-12-03)"
+   ]
+  },
+  {
+   "path": "Development/HANDOFF-PROMPT.md",
+   "minBytes": 3711,
+   "headings": [
+    "Blackbox Protocol — current publication authoring handoff",
+    "Read first",
+    "Authoring rules",
+    "Current manuscript work"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/CAREER-INDEX.md",
+   "minBytes": 29296,
+   "headings": [
+    "Career discovery index — CCDD-21 extension",
+    "Occupation differentiation and credential review (2026-11-26)"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+   "minBytes": 15330,
+   "headings": [
+    "F07 — Character Creation: Remaining Requirements",
+    "F07.2 — Attribute Allocation",
+    "F07.3 — Occupation Selection",
+    "F07.4 — Skill Allocation",
+    "F07.5 — Competency Selection",
+    "F07.6 — Specializations",
+    "F07.7 — Derived Statistics",
+    "F07.8 — Starting Resources",
+    "F07.9 — Character Background",
+    "F07.10 — Character Validation",
+    "F07.11 — Worked Examples",
+    "Example A — Agricultural worker",
+    "Example B — Administrative worker",
+    "Example C — Revision and rejection",
+    "F07.12 — Documentation and Testing",
+    "Canonical reconciliation — controlling implementation references",
+    "Numerical verification fixtures",
+    "Validation disposition",
+    "Language capability"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/F08-Occupational-Framework.md",
+   "minBytes": 2588,
+   "headings": [
+    "F08 — Occupational framework and structural audit",
+    "Framework",
+    "Executed structural audit",
+    "Exceptions"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/F09-Skills-and-Specializations.md",
+   "minBytes": 6114,
+   "headings": [
+    "F09 — Skills and specializations: framework and catalogue arithmetic audit",
+    "Framework",
+    "Executed catalogue audit",
+    "Competency semantic correction pass — 2026-11-26",
+    "Occupation and manuscript concordance — 2026-11-26",
+    "Approved supporting-prerequisite equivalency — 2026-11-26",
+    "Approved CDR revision — 2026-11-26",
+    "Stage 1 reconciliation — historical 43 flags"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/F10B-Advancement-Checkpoints.md",
+   "minBytes": 6425,
+   "headings": [
+    "F10B — Advancement Checkpoints (skill checkpoint rolls and attribute advancement)",
+    "1. Three checkpoints",
+    "2. Skill checkpoint roll (restated from F10)",
+    "3. Attribute advancement",
+    "4. Order at a close *(approved 2026-12-01)*",
+    "5. Records for the shared development ledger",
+    "6. Examples",
+    "7. Judgment-call register"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md",
+   "minBytes": 3072,
+   "headings": [
+    "F10C: Competencies page reconciled with the training rules (2026-12-01)",
+    "What the mockup shows and what canon says",
+    "Differences to flag",
+    "Sheet fields for page 2 (all fill in)"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/OCCUPATION-INDEX.json",
+   "minBytes": 4484119,
+   "topLevelKeys": [
+    "careers",
+    "mappingPolicy",
+    "profiles",
+    "schemaVersion",
+    "source",
+    "status",
+    "tags"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/OCCUPATION-PACKAGES.md",
+   "minBytes": 326830,
+   "headings": [
+    "Occupational packages and career tracks — working data",
+    "O-001 — Private Investigator (Blackbox Protocol)",
+    "O-002 — Criminal Detective (Blackbox Protocol)",
+    "O-003 — Intelligence Analyst (Blackbox Protocol)",
+    "O-004 — Forensic Investigator (Blackbox Protocol)",
+    "O-005 — Investigative Journalist (Blackbox Protocol)",
+    "O-006 — Fraud Investigator (Blackbox Protocol)",
+    "O-007 — Corporate Investigator (Blackbox Protocol)",
+    "O-008 — Crisis Investigator (Signal Lost)",
+    "O-009 — Intelligence Coordinator (Signal Lost)",
+    "O-010 — Independent Correspondent (Signal Lost)",
+    "O-011 — Supply Investigator (Signal Lost)",
+    "O-012 — Missing Persons Specialist (Signal Lost)",
+    "O-013 — Settlement Investigator (Dead Zone)",
+    "O-014 — Independent Investigator (Dead Zone)",
+    "O-015 — Intelligence Gatherer (Dead Zone)",
+    "O-016 — Historical Investigator (Dead Zone)",
+    "O-017 — Community Chronicler (Dead Zone)",
+    "O-018 — Police Officer (Blackbox Protocol)",
+    "O-019 — Sheriff's Deputy (Blackbox Protocol)",
+    "O-020 — Federal Agent (Blackbox Protocol)",
+    "O-021 — Tactical Police Officer (Blackbox Protocol)",
+    "O-022 — Corrections Officer (Blackbox Protocol)",
+    "O-023 — Conservation Officer (Blackbox Protocol)",
+    "O-024 — Probation Officer (Blackbox Protocol)",
+    "O-025 — Crisis Sheriff (Signal Lost)",
+    "O-026 — Emergency Peace Officer (Signal Lost)",
+    "O-027 — Protective Services Officer (Signal Lost)",
+    "O-028 — Community Patrol Officer (Signal Lost)",
+    "O-029 — Detention Officer (Signal Lost)",
+    "O-030 — Settlement Marshal (Dead Zone)",
+    "O-031 — Community Constable (Dead Zone)",
+    "O-032 — Regional Peacekeeper (Dead Zone)",
+    "O-033 — Settlement Warden (Dead Zone)",
+    "O-034 — Frontier Law Officer (Dead Zone)",
+    "O-035 — Infantry Service Member (Blackbox Protocol)",
+    "O-036 — Military Officer (Blackbox Protocol)",
+    "O-037 — Special Operations Veteran (Blackbox Protocol)",
+    "O-038 — Military Intelligence Specialist (Blackbox Protocol)",
+    "O-039 — Military Engineer (Blackbox Protocol)",
+    "O-040 — Military Communications Specialist (Blackbox Protocol)",
+    "O-041 — Military Logistics Specialist (Blackbox Protocol)",
+    "O-042 — Military Medic (Blackbox Protocol)",
+    "O-043 — Military Aviation Specialist (Blackbox Protocol)",
+    "O-044 — National Guard Service Member (Signal Lost)",
+    "O-045 — Military Crisis Coordinator (Signal Lost)",
+    "O-046 — Independent Security Contractor (Signal Lost)",
+    "O-047 — Military Support Specialist (Signal Lost)",
+    "O-048 — Civil Defense Coordinator (Signal Lost)",
+    "O-049 — Community Defender (Dead Zone)",
+    "O-050 — Militia Officer (Dead Zone)",
+    "O-051 — Frontier Scout (Dead Zone)",
+    "O-052 — Independent Mercenary (Dead Zone)",
+    "O-053 — Defense Logistics Specialist (Dead Zone)",
+    "O-054 — Veteran Instructor (Dead Zone)",
+    "O-055 — Physician (Blackbox Protocol)",
+    "O-056 — Surgeon (Blackbox Protocol)",
+    "O-057 — Nurse (Blackbox Protocol)",
+    "O-058 — Paramedic (Blackbox Protocol)",
+    "O-059 — Pharmacist (Blackbox Protocol)",
+    "O-060 — Psychologist (Blackbox Protocol)",
+    "O-061 — Psychiatrist (Blackbox Protocol)",
+    "O-062 — Medical Examiner (Blackbox Protocol)",
+    "O-063 — Dentist (Blackbox Protocol)",
+    "O-064 — Veterinary Physician (Blackbox Protocol)",
+    "O-065 — Medical Laboratory Technician (Blackbox Protocol)",
+    "O-066 — Field Medic (Signal Lost)",
+    "O-067 — Triage Physician (Signal Lost)",
+    "O-068 — Emergency Nurse (Signal Lost)",
+    "O-069 — Mobile Healthcare Provider (Signal Lost)",
+    "O-070 — Crisis Counselor (Signal Lost)",
+    "O-071 — Public Health Specialist (Signal Lost)",
+    "O-072 — Emergency Pharmacist (Signal Lost)",
+    "O-073 — Settlement Physician (Dead Zone)",
+    "O-074 — Frontier Medic (Dead Zone)",
+    "O-075 — Settlement Nurse (Dead Zone)",
+    "O-076 — Midwife (Dead Zone)",
+    "O-077 — Apothecary (Dead Zone)",
+    "O-078 — Community Mental Health Practitioner (Dead Zone)",
+    "O-079 — Community Dentist (Dead Zone)",
+    "O-080 — Livestock Healthcare Practitioner (Dead Zone)",
+    "O-081 — Sanitation Specialist (Dead Zone)",
+    "O-082 — Biologist (Blackbox Protocol)",
+    "O-083 — Chemist (Blackbox Protocol)",
+    "O-084 — Physicist (Blackbox Protocol)",
+    "O-085 — Geologist (Blackbox Protocol)",
+    "O-086 — Environmental Scientist (Blackbox Protocol)",
+    "O-087 — Meteorologist (Blackbox Protocol)",
+    "O-088 — Epidemiologist (Blackbox Protocol)",
+    "O-089 — Botanist (Blackbox Protocol)",
+    "O-090 — Food Scientist (Blackbox Protocol)",
+    "O-091 — Laboratory Scientist (Blackbox Protocol)",
+    "O-092 — Disaster Scientist (Signal Lost)",
+    "O-093 — Water Quality Scientist (Signal Lost)",
+    "O-094 — Emergency Epidemiologist (Signal Lost)",
+    "O-095 — Applied Agricultural Scientist (Signal Lost)",
+    "O-096 — Environmental Hazard Specialist (Signal Lost)",
+    "O-097 — Independent Research Scientist (Signal Lost)",
+    "O-098 — Applied Scientist (Dead Zone)",
+    "O-099 — Naturalist (Dead Zone)",
+    "O-100 — Agricultural Scientist (Dead Zone)",
+    "O-101 — Water Scientist (Dead Zone)",
+    "O-102 — Weather Observer (Dead Zone)",
+    "O-103 — Settlement Researcher (Dead Zone)",
+    "O-104 — Anomaly Researcher (Dead Zone)",
+    "O-105 — Software Developer (Blackbox Protocol)",
+    "O-106 — IT Administrator (Blackbox Protocol)",
+    "O-107 — Cybersecurity Analyst (Blackbox Protocol)",
+    "O-108 — Telecommunications Technician (Blackbox Protocol)",
+    "O-109 — Electronics Technician (Blackbox Protocol)",
+    "O-110 — Radio Communications Specialist (Blackbox Protocol)",
+    "O-111 — Digital Intelligence Specialist (Blackbox Protocol)",
+    "O-112 — Automation Technician (Blackbox Protocol)",
+    "O-113 — Emergency Communications Technician (Signal Lost)",
+    "O-114 — Offline Systems Administrator (Signal Lost)",
+    "O-115 — Grid Communications Technician (Signal Lost)",
+    "O-116 — Independent Broadcaster (Signal Lost)",
+    "O-117 — Electronics Recovery Technician (Signal Lost)",
+    "O-118 — Emergency Information Specialist (Signal Lost)",
+    "O-119 — Signal Keeper (Dead Zone)",
+    "O-120 — Electronics Tinkerer (Dead Zone)",
+    "O-121 — Knowledge Systems Technician (Dead Zone)",
+    "O-122 — Instrument Technician (Dead Zone)",
+    "O-123 — Technology Restoration Specialist (Dead Zone)",
+    "O-124 — Settlement Broadcaster (Dead Zone)",
+    "O-125 — Civil Engineer (Blackbox Protocol)",
+    "O-126 — Mechanical Engineer (Blackbox Protocol)",
+    "O-127 — Electrical Engineer (Blackbox Protocol)",
+    "O-128 — Structural Engineer (Blackbox Protocol)",
+    "O-129 — Chemical Engineer (Blackbox Protocol)",
+    "O-130 — Environmental Engineer (Blackbox Protocol)",
+    "O-131 — Industrial Engineer (Blackbox Protocol)",
+    "O-132 — Energy Engineer (Blackbox Protocol)",
+    "O-133 — Infrastructure Engineer (Signal Lost)",
+    "O-134 — Emergency Power Engineer (Signal Lost)",
+    "O-135 — Water Systems Engineer (Signal Lost)",
+    "O-136 — Structural Assessment Engineer (Signal Lost)",
+    "O-137 — Emergency Manufacturing Engineer (Signal Lost)",
+    "O-138 — Transportation Infrastructure Engineer (Signal Lost)",
+    "O-139 — Reconstruction Engineer (Dead Zone)",
+    "O-140 — Off-Grid Energy Engineer (Dead Zone)",
+    "O-141 — Hydraulic Engineer (Dead Zone)",
+    "O-142 — Settlement Engineer (Dead Zone)",
+    "O-143 — Mechanical Systems Engineer (Dead Zone)",
+    "O-144 — Industrial Restoration Engineer (Dead Zone)",
+    "O-145 — Carpenter (Blackbox Protocol)",
+    "O-146 — Electrician (Blackbox Protocol)",
+    "O-147 — Plumber (Blackbox Protocol)",
+    "O-148 — Automotive Mechanic (Blackbox Protocol)",
+    "O-149 — Heavy Equipment Mechanic (Blackbox Protocol)",
+    "O-150 — Welder (Blackbox Protocol)",
+    "O-151 — Machinist (Blackbox Protocol)",
+    "O-152 — Mason (Blackbox Protocol)",
+    "O-153 — HVAC Technician (Blackbox Protocol)",
+    "O-154 — Blacksmith (Blackbox Protocol)",
+    "O-155 — Locksmith (Blackbox Protocol)",
+    "O-156 — Tailor (Blackbox Protocol)",
+    "O-157 — Leatherworker (Blackbox Protocol)",
+    "O-158 — Woodworker (Blackbox Protocol)",
+    "O-159 — Emergency Repair Technician (Signal Lost)",
+    "O-160 — Generator Mechanic (Signal Lost)",
+    "O-161 — Emergency Carpenter (Signal Lost)",
+    "O-162 — Utility Technician (Signal Lost)",
+    "O-163 — Salvage Mechanic (Signal Lost)",
+    "O-164 — Emergency Fabricator (Signal Lost)",
+    "O-165 — Textile Repair Specialist (Signal Lost)",
+    "O-166 — Blacksmith (Dead Zone)",
+    "O-167 — Carpenter (Dead Zone)",
+    "O-168 — Mason (Dead Zone)",
+    "O-169 — Fabricator (Dead Zone)",
+    "O-170 — Millwright (Dead Zone)",
+    "O-171 — Cooper (Dead Zone)",
+    "O-172 — Potter (Dead Zone)",
+    "O-173 — Leatherworker (Dead Zone)",
+    "O-174 — Weaver (Dead Zone)",
+    "O-175 — Wheelwright (Dead Zone)",
+    "O-176 — General Mechanic (Dead Zone)",
+    "O-177 — Handyman (Dead Zone)",
+    "O-178 — Toolmaker (Dead Zone)",
+    "O-179 — Glassworker (Dead Zone)",
+    "O-180 — Wilderness Guide (Blackbox Protocol)",
+    "O-181 — Hunter (Blackbox Protocol)",
+    "O-182 — Fisherman (Blackbox Protocol)",
+    "O-183 — Trapper (Blackbox Protocol)",
+    "O-184 — Park Ranger (Blackbox Protocol)",
+    "O-185 — Forestry Worker (Blackbox Protocol)",
+    "O-186 — Outdoor Survival Instructor (Blackbox Protocol)",
+    "O-187 — Expedition Specialist (Blackbox Protocol)",
+    "O-188 — Wilderness Scout (Signal Lost)",
+    "O-189 — Search and Rescue Guide (Signal Lost)",
+    "O-190 — Emergency Forager (Signal Lost)",
+    "O-191 — Evacuation Guide (Signal Lost)",
+    "O-192 — Remote Camp Specialist (Signal Lost)",
+    "O-193 — Hunter (Dead Zone)",
+    "O-194 — Trapper (Dead Zone)",
+    "O-195 — Forager (Dead Zone)",
+    "O-196 — Pathfinder (Dead Zone)",
+    "O-197 — Wilderness Guide (Dead Zone)",
+    "O-198 — Fisherman (Dead Zone)",
+    "O-199 — Woodsman (Dead Zone)",
+    "O-200 — Frontier Explorer (Dead Zone)",
+    "O-201 — Crop Farmer (Blackbox Protocol)",
+    "O-202 — Livestock Farmer (Blackbox Protocol)",
+    "O-203 — Rancher (Blackbox Protocol)",
+    "O-204 — Poultry Farmer (Blackbox Protocol)",
+    "O-205 — Horticulturist (Blackbox Protocol)",
+    "O-206 — Orchardist (Blackbox Protocol)",
+    "O-207 — Beekeeper (Blackbox Protocol)",
+    "O-208 — Agricultural Technician (Blackbox Protocol)",
+    "O-209 — Homesteader (Blackbox Protocol)",
+    "O-210 — Aquaculture Farmer (Blackbox Protocol)",
+    "O-211 — Emergency Food Producer (Signal Lost)",
+    "O-212 — Community Gardener (Signal Lost)",
+    "O-213 — Independent Livestock Keeper (Signal Lost)",
+    "O-214 — Agricultural Recovery Specialist (Signal Lost)",
+    "O-215 — Seed Steward (Signal Lost)",
+    "O-216 — Emergency Irrigation Specialist (Signal Lost)",
+    "O-217 — Homesteader (Dead Zone)",
+    "O-218 — Subsistence Farmer (Dead Zone)",
+    "O-219 — Market Gardener (Dead Zone)",
+    "O-220 — Livestock Keeper (Dead Zone)",
+    "O-221 — Shepherd (Dead Zone)",
+    "O-222 — Dairy Farmer (Dead Zone)",
+    "O-223 — Poultry Keeper (Dead Zone)",
+    "O-224 — Orchard Keeper (Dead Zone)",
+    "O-225 — Beekeeper (Dead Zone)",
+    "O-226 — Seed Keeper (Dead Zone)",
+    "O-227 — Agricultural Cooperative Manager (Dead Zone)",
+    "O-228 — Aquaculture Keeper (Dead Zone)",
+    "O-229 — Firefighter (Blackbox Protocol)",
+    "O-230 — Search and Rescue Specialist (Blackbox Protocol)",
+    "O-231 — Emergency Management Specialist (Blackbox Protocol)",
+    "O-232 — Emergency Dispatcher (Blackbox Protocol)",
+    "O-233 — Humanitarian Aid Worker (Blackbox Protocol)",
+    "O-234 — Hazardous Materials Technician (Blackbox Protocol)",
+    "O-235 — Disaster Relief Coordinator (Blackbox Protocol)",
+    "O-236 — Utility Emergency Responder (Blackbox Protocol)",
+    "O-237 — Disaster Response Coordinator (Signal Lost)",
+    "O-238 — Evacuation Coordinator (Signal Lost)",
+    "O-239 — Emergency Shelter Manager (Signal Lost)",
+    "O-240 — Relief Distribution Specialist (Signal Lost)",
+    "O-241 — Community Rescue Worker (Signal Lost)",
+    "O-242 — Crisis Communications Dispatcher (Signal Lost)",
+    "O-243 — Community Fire Warden (Dead Zone)",
+    "O-244 — Settlement Emergency Coordinator (Dead Zone)",
+    "O-245 — Rescue Specialist (Dead Zone)",
+    "O-246 — Humanitarian Organizer (Dead Zone)",
+    "O-247 — Community Safety Inspector (Dead Zone)",
+    "O-248 — Disaster Recovery Coordinator (Dead Zone)",
+    "O-249 — Burglar (Blackbox Protocol)",
+    "O-250 — Con Artist (Blackbox Protocol)",
+    "O-251 — Smuggler (Blackbox Protocol)",
+    "O-252 — Criminal Fixer (Blackbox Protocol)",
+    "O-253 — Organized Crime Associate (Blackbox Protocol)",
+    "O-254 — Cybercriminal (Blackbox Protocol)",
+    "O-255 — Illegal Gambling Operator (Blackbox Protocol)",
+    "O-256 — Fence (Blackbox Protocol)",
+    "O-257 — Black Market Trader (Signal Lost)",
+    "O-258 — Underground Fixer (Signal Lost)",
+    "O-259 — Independent Smuggler (Signal Lost)",
+    "O-260 — Opportunistic Criminal (Signal Lost)",
+    "O-261 — Criminal Organizer (Signal Lost)",
+    "O-262 — Black Market Merchant (Dead Zone)",
+    "O-263 — Smuggler (Dead Zone)",
+    "O-264 — Raider (Dead Zone)",
+    "O-265 — Outlaw (Dead Zone)",
+    "O-266 — Criminal Broker (Dead Zone)",
+    "O-267 — Underground Organizer (Dead Zone)",
+    "O-268 — Historian (Blackbox Protocol)",
+    "O-269 — Archaeologist (Blackbox Protocol)",
+    "O-270 — Anthropologist (Blackbox Protocol)",
+    "O-271 — Professor (Blackbox Protocol)",
+    "O-272 — Teacher (Blackbox Protocol)",
+    "O-273 — Librarian (Blackbox Protocol)",
+    "O-274 — Archivist (Blackbox Protocol)",
+    "O-275 — Linguist (Blackbox Protocol)",
+    "O-276 — Sociologist (Blackbox Protocol)",
+    "O-277 — Political Scientist (Blackbox Protocol)",
+    "O-278 — Theologian (Blackbox Protocol)",
+    "O-279 — Knowledge Preservation Specialist (Signal Lost)",
+    "O-280 — Emergency Educator (Signal Lost)",
+    "O-281 — Crisis Social Researcher (Signal Lost)",
+    "O-282 — Records Coordinator (Signal Lost)",
+    "O-283 — Interpreter (Signal Lost)",
+    "O-284 — Knowledge Keeper (Dead Zone)",
+    "O-285 — Settlement Teacher (Dead Zone)",
+    "O-286 — Vocational Instructor (Dead Zone)",
+    "O-287 — Historian (Dead Zone)",
+    "O-288 — Settlement Archivist (Dead Zone)",
+    "O-289 — Cultural Scholar (Dead Zone)",
+    "O-290 — Independent Scholar (Dead Zone)",
+    "O-291 — Chef (Blackbox Protocol)",
+    "O-292 — Baker (Blackbox Protocol)",
+    "O-293 — Butcher (Blackbox Protocol)",
+    "O-294 — Restaurant Manager (Blackbox Protocol)",
+    "O-295 — Business Owner (Blackbox Protocol)",
+    "O-296 — Accountant (Blackbox Protocol)",
+    "O-297 — Attorney (Blackbox Protocol)",
+    "O-298 — Administrator (Blackbox Protocol)",
+    "O-299 — Retail Worker (Blackbox Protocol)",
+    "O-300 — Warehouse Worker (Blackbox Protocol)",
+    "O-301 — Logistics Coordinator (Blackbox Protocol)",
+    "O-302 — Truck Driver (Blackbox Protocol)",
+    "O-303 — Pilot (Blackbox Protocol)",
+    "O-304 — Maritime Worker (Blackbox Protocol)",
+    "O-305 — Artist (Blackbox Protocol)",
+    "O-306 — Author (Blackbox Protocol)",
+    "O-307 — Musician (Blackbox Protocol)",
+    "O-308 — Photographer (Blackbox Protocol)",
+    "O-309 — Social Worker (Blackbox Protocol)",
+    "O-310 — Clergy Member (Blackbox Protocol)",
+    "O-311 — Homemaker (Blackbox Protocol)",
+    "O-312 — Student (Blackbox Protocol)",
+    "O-313 — General Laborer (Blackbox Protocol)",
+    "O-314 — Government Administrator (Blackbox Protocol)",
+    "O-315 — Unemployed (Blackbox Protocol)",
+    "O-316 — Retiree (Blackbox Protocol)",
+    "O-317 — Emergency Kitchen Manager (Signal Lost)",
+    "O-318 — Community Cook (Signal Lost)",
+    "O-319 — Food Preservation Specialist (Signal Lost)",
+    "O-320 — Emergency Logistics Coordinator (Signal Lost)",
+    "O-321 — Independent Transporter (Signal Lost)",
+    "O-322 — Community Organizer (Signal Lost)",
+    "O-323 — Relief Administrator (Signal Lost)",
+    "O-324 — Independent Merchant (Signal Lost)",
+    "O-325 — Community Caregiver (Signal Lost)",
+    "O-326 — Displaced Civilian (Signal Lost)",
+    "O-327 — Crisis Administrator (Signal Lost)",
+    "O-328 — Community Counselor (Signal Lost)",
+    "O-329 — Settlement Cook (Dead Zone)",
+    "O-330 — Baker (Dead Zone)",
+    "O-331 — Butcher (Dead Zone)",
+    "O-332 — Food Preserver (Dead Zone)",
+    "O-333 — Merchant (Dead Zone)",
+    "O-334 — Caravan Master (Dead Zone)",
+    "O-335 — Teamster (Dead Zone)",
+    "O-336 — Boatman (Dead Zone)",
+    "O-337 — Quartermaster (Dead Zone)",
+    "O-338 — Settlement Administrator (Dead Zone)",
+    "O-339 — Community Leader (Dead Zone)",
+    "O-340 — Mediator (Dead Zone)",
+    "O-341 — Innkeeper (Dead Zone)",
+    "O-342 — General Laborer (Dead Zone)",
+    "O-343 — Community Caregiver (Dead Zone)",
+    "O-344 — Artisan (Dead Zone)",
+    "O-345 — Storyteller (Dead Zone)",
+    "O-346 — Musician (Dead Zone)",
+    "O-347 — Spiritual Leader (Dead Zone)",
+    "O-348 — Settlement Diplomat (Dead Zone)",
+    "O-349 — Independent Survivor (Dead Zone)",
+    "O-350 — Refugee (Dead Zone)",
+    "O-351 — Apprentice (Dead Zone)",
+    "O-352 — Retired Specialist (Dead Zone)",
+    "Reverse career index",
+    "Prerequisite closure amendment",
+    "Career discovery extension",
+    "CCDD-22 prerequisite reconciliation",
+    "Mathematical regression checkpoint"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md",
+   "minBytes": 2827,
+   "headings": [
+    "Open learning and competency advancement — approved synchronization",
+    "Qualifying modes",
+    "Downtime and field ledger",
+    "Advancement",
+    "Reference",
+    "Integration status"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/SKILL-NOTES.md",
+   "minBytes": 1096771,
+   "headings": [
+    "Blackbox Protocol — Skill Notes",
+    "Approved training progression and active days (2026-11-26)",
+    "Universal competency modifier (CCDD-20)",
+    "Record conventions",
+    "Core — General",
+    "Core — Occupational",
+    "Signal Lost — General additions",
+    "Signal Lost — Occupational additions",
+    "Dead Zone — General additions",
+    "Dead Zone — Occupational additions",
+    "Section 2 prerequisite and overlap review"
+   ]
+  },
+  {
+   "path": "Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md",
+   "minBytes": 4348,
+   "headings": [
+    "Approved training progression revision — 2026-11-26",
+    "Base hours",
+    "Learning-credit modes",
+    "Time ledger and blended downtime",
+    "Certification and safeguards",
+    "Acceptance and tests",
+    "Open-learning parity"
+   ]
+  },
+  {
+   "path": "Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md",
+   "minBytes": 14592,
+   "headings": [
+    "F12A — Weapons, Ranges and Armor (combat numbers pack)",
+    "1. Harm profile by weapon class",
+    "2. Range-band modifiers",
+    "3. Handling",
+    "4. Firearm statistics, FW-001 to FW-024",
+    "5. Ammunition and reload (Advanced and Simulation)",
+    "6. Hand weapons, bows and thrown weapons",
+    "7. Armor",
+    "8. Analytical balance (exact enumeration, not playtest)",
+    "9. Judgment-call register (all approved 2026-11-30, playtest required)",
+    "10. Dependencies and tests"
+   ]
+  },
+  {
+   "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+   "minBytes": 8497,
+   "headings": [
+    "F13 — Damage, Injuries and Recovery",
+    "Health and injury",
+    "Zero HP and deterioration",
+    "Saving a fallen teammate (existing stabilization rules)",
+    "Falls and environmental harm (D20 conversion)",
+    "Poison, toxins, and illness (D100 resistance; D20 harm)",
+    "Recovery",
+    "Stamina and fatigue",
+    "Modes and records",
+    "Analytical validation and dependencies",
+    "Optional less-lethal table (approved 2026-12-01; playtest required)"
+   ]
+  },
+  {
+   "path": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
+   "minBytes": 3980,
+   "headings": [
+    "F14 — Psychological Mechanics",
+    "Pressure and resilience",
+    "Bands and functional effects",
+    "Recovery and support",
+    "Persistent conditions and safety",
+    "Modes and records",
+    "Analytical balance",
+    "Acceptance"
+   ]
+  },
+  {
+   "path": "Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json",
+   "minBytes": 8652,
+   "topLevelKeys": [
+    "firearms",
+    "status"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json",
+   "minBytes": 17246,
+   "topLevelKeys": [
+    "conditional_container_references",
+    "schema_version",
+    "source_blob",
+    "source_count",
+    "status",
+    "unconditional_consumable_conversions",
+    "unmapped_policy",
+    "unresolved_package_references"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json",
+   "minBytes": 37933,
+   "topLevelKeys": [
+    "disciplines",
+    "materials",
+    "schema_version",
+    "source_refs",
+    "status",
+    "units"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json",
+   "minBytes": 80904,
+   "topLevelKeys": [
+    "cost_policy",
+    "currency",
+    "material_packages",
+    "policy",
+    "schema_version",
+    "source",
+    "specialist_tool_candidates",
+    "status"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json",
+   "minBytes": 166848,
+   "topLevelKeys": [
+    "allocation",
+    "authority",
+    "output_definitions",
+    "recipe_count",
+    "recipes",
+    "schema_version",
+    "source_refs",
+    "status",
+    "validation"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
+   "minBytes": 15808,
+   "headings": [
+    "F21 Crafting and Manufacturing",
+    "Project contract",
+    "Procedure",
+    "Quality and failure",
+    "Modes and deliverables",
+    "Approved calibration (2026-11-25)",
+    "Progressive crafting expansion",
+    "Historical crafting quality calibration — superseded roll-high model, 2026-11-25",
+    "Canonical D100 reconciliation audit — 2026-11-25",
+    "User decision — canonical roll-under quality resolution (2026-11-25)",
+    "Approved roll-under workmanship thresholds — 2026-11-30",
+    "Reference regression verification (2026-11-26)",
+    "Canonical-resolution regression correction (2026-11-26)",
+    "Advanced reference acceptance (2026-11-26)",
+    "Proposed crafting data recovered from Stage 1 (2026-12-03)"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md",
+   "minBytes": 5042,
+   "headings": [
+    "F22 Construction and Settlements",
+    "Settlement record",
+    "Construction and operations",
+    "Governance and modes",
+    "Approved calibration (2026-11-25)",
+    "Reference verification (2026-11-26)",
+    "Advanced reference acceptance and F23 handoff (2026-11-26)",
+    "Current calibration pointer (2026-11-30 reconciliation)"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md",
+   "minBytes": 6719,
+   "headings": [
+    "Progressive Crafting, Repair and Manufacturing — mapping plan",
+    "Discipline map",
+    "Era progression",
+    "Equipment and repair mapping",
+    "Supplier contracts",
+    "Recipe record and dependencies",
+    "Work sequence"
+   ]
+  },
+  {
+   "path": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+   "minBytes": 6130,
+   "headings": [
+    "F17A: Carry capacity, weight classes and encumbrance",
+    "1. What already exists (kept)",
+    "2. Encumbrance bands (P)",
+    "3. Weight class (P): replaced by a derived field",
+    "4. Training to carry more: Athletics capacity bonus (P)",
+    "5. Worked example",
+    "6. Sheet fields (all fill in)",
+    "7. Rulings (2026-12-01)"
+   ]
+  },
+  {
+   "path": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
+   "minBytes": 5155,
+   "headings": [
+    "F18A — Lifestyle and Income Calibration",
+    "1. Monthly lifestyle reference cost",
+    "2. Net monthly income ladder",
+    "3. The monthly line",
+    "4. Other eras and Means",
+    "5. Judgment-call register",
+    "6. Acceptance",
+    "Purchase financing integration",
+    "Reconciled monthly processing"
+   ]
+  },
+  {
+   "path": "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md",
+   "minBytes": 8493,
+   "headings": [
+    "F18B — Cindrix Financial and purchase financing",
+    "1. Setting and scope",
+    "2. Eligibility and terms",
+    "3. Calculation",
+    "4. Monthly processing",
+    "5. Purchases and era",
+    "6. Software and verification",
+    "7. Repossession and campaign-scoped financial history (owner direction, 2026-12-03)",
+    "Unified banking interface",
+    "8. Reconciled financing boundaries"
+   ]
+  },
+  {
+   "path": "Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md",
+   "minBytes": 7491,
+   "headings": [
+    "F19B — Travel Speed and Exertion Calibration",
+    "1. Foot speed v",
+    "2. Pace and exertion",
+    "3. A day's journey",
+    "4. Other modes (speeds as multiples of v, or fixed)",
+    "5. Using it",
+    "6. Judgment-call register",
+    "7. Acceptance",
+    "Fractional-hour exertion accounting — owner-approved 2026-11-30"
+   ]
+  },
+  {
+   "path": "Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md",
+   "minBytes": 8903,
+   "headings": [
+    "F20A — Disease Catalogue",
+    "1. How an illness works",
+    "2. Effects *(P)*",
+    "3. The catalogue",
+    "4. Epidemic clock (settlement scale) *(P)*",
+    "5. Treatment details",
+    "6. Table safety",
+    "7. Judgment-call register",
+    "8. Acceptance"
+   ]
+  },
+  {
+   "path": "Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md",
+   "minBytes": 1899,
+   "headings": [
+    "Anomaly Compendium",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements",
+    "Block 3 production notes (Proposed)"
+   ]
+  },
+  {
+   "path": "Publications/Dead-Zone/DEAD-ZONE.md",
+   "minBytes": 1203,
+   "headings": [
+    "Blackbox Protocol: Dead Zone",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements"
+   ]
+  },
+  {
+   "path": "Publications/Divergent-Futures/DIVERGENT-FUTURES.md",
+   "minBytes": 1260,
+   "headings": [
+    "Blackbox Protocol: Divergent Futures — publication scope"
+   ]
+  },
+  {
+   "path": "Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md",
+   "minBytes": 3039,
+   "headings": [
+    "Equipment Compendium",
+    "Purpose and scope",
+    "Current source hierarchy",
+    "Editorial and mechanical boundaries",
+    "Remaining publication work",
+    "Shared requirements"
+   ]
+  },
+  {
+   "path": "Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md",
+   "minBytes": 40751,
+   "headings": [
+    "Blackbox Protocol — Core Equipment Manual",
+    "Using equipment",
+    "General equipment catalogue",
+    "Communications",
+    "Power",
+    "Lighting",
+    "Tools",
+    "Medical",
+    "Survival and shelter",
+    "Protection",
+    "Weapons (generic categories)",
+    "Vehicles and transport",
+    "Agriculture and livestock",
+    "Digital and investigation",
+    "Trade goods",
+    "Firearms",
+    "Accessories and compatibility",
+    "Ammunition and projectile inventory",
+    "Recoverable arrows and bolts",
+    "Knives and edged tools",
+    "Equipment checks, harm and protection",
+    "Purchasing and era access",
+    "Editorial and rules cross-reference status",
+    "Validation notes — 2026-11-25",
+    "Roster and harm-profile audit — 2026-11-25"
+   ]
+  },
+  {
+   "path": "Publications/F29-Publication-Structure.md",
+   "existenceOnly": true
+  },
+  {
+   "path": "Publications/F30-Licensing-and-Intellectual-Property.md",
+   "minBytes": 6120,
+   "headings": [
+    "F30 Licensing and Intellectual Property",
+    "Rights policy",
+    "Rights register and gate",
+    "Clearance procedure",
+    "Deliverables",
+    "Owner-directed licensing policy — 2026-11-24",
+    "Licensing implementation checkpoint",
+    "Initial dedicated rights-reference verification (2026-11-26)",
+    "Advanced dedicated rights-reference verification and F31 handoff (2026-11-26)"
+   ]
+  },
+  {
+   "path": "Publications/GM-Handbook/GM-HANDBOOK.md",
+   "minBytes": 5644,
+   "headings": [
+    "Game Master Handbook",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements",
+    "Block 3 production outline (Proposed)",
+    "Block 4 chapter development (owner-reviewed; playtest required)",
+    "People who work with the party",
+    "Authority and consequences",
+    "Encounters with crowds",
+    "Planning a protected-site operation",
+    "Random inspiration and compensation",
+    "Optional modules and props",
+    "Blocks 5–7 activity chapters (approved scope, proposed production placement)"
+   ]
+  },
+  {
+   "path": "Publications/Homebrew-Creators-Guide/HOMEBREW-CREATORS-GUIDE.md",
+   "minBytes": 1082,
+   "headings": [
+    "Homebrew Creator's Guide",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements"
+   ]
+  },
+  {
+   "path": "Publications/Investigation-Handbook/INVESTIGATION-HANDBOOK.md",
+   "minBytes": 1029,
+   "headings": [
+    "Investigation Handbook",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/00-OUTLINE.md",
+   "existenceOnly": true
+  },
+  {
+   "path": "Publications/Players-Handbook/CORE-RULEBOOK.md",
+   "minBytes": 5912,
+   "headings": [
+    "Blackbox Protocol Player's Handbook",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements",
+    "Earlier Block 3 rules references (mixed approval; follow owning sections)",
+    "Block 4 author handoff (mixed approval; follow owning sections)",
+    "Blocks 5–7 player-facing source map (approved scope; draft procedures)",
+    "Final authoring handoff — reconciliation 2026-12-03"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Chapters/01-what-this-game-is.md",
+   "minBytes": 2209,
+   "headings": [
+    "Chapter 1 — What this game is",
+    "Three eras",
+    "One rules system",
+    "Who decides",
+    "Ways to play",
+    "Grounded by design"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Chapters/01.01-welcome-to-blackbox-protocol.md",
+   "minBytes": 9281,
+   "headings": [
+    "1.1 — Welcome to Blackbox Protocol",
+    "A Familiar World with an Unfamiliar History",
+    "Ordinary People in Extraordinary Circumstances",
+    "More Than a Story of Survival",
+    "Knowledge, Judgment, and Consequences",
+    "A World That Continues Beyond Your Character",
+    "Your Story Begins Here"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Chapters/01.02-what-is-a-tabletop-roleplaying-game.md",
+   "minBytes": 8056,
+   "headings": [
+    "1.2 — What Is a Tabletop Roleplaying Game?",
+    "The Conversation at the Table",
+    "Playing a Character",
+    "The Purpose of Rules",
+    "The Shared World",
+    "Sessions, Adventures, and Campaigns",
+    "Cooperation Rather Than Competition",
+    "What Does It Mean to Succeed?"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Chapters/02-resolution.md",
+   "minBytes": 5737,
+   "headings": [
+    "Chapter 2 — Resolution",
+    "2.1 The core roll",
+    "2.2 Degrees of success",
+    "2.3 Targets: skills and attributes",
+    "2.4 Difficulty and modifiers (R03)",
+    "2.5 Helping, retrying and extended tasks (R02)",
+    "2.6 Opposed checks",
+    "2.7 The optional circumstance die (R04)",
+    "2.8 Probability reference (R06)"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+   "minBytes": 19814,
+   "headings": [
+    "Chapter 12 — Creating a character",
+    "12.1 Before you start",
+    "12.2 Who is your character?",
+    "12.3 Attributes",
+    "12.4 Derived statistics",
+    "12.5 Occupation",
+    "Occupational skill points",
+    "Professional advantage",
+    "12.6 Skills",
+    "12.7 Competencies",
+    "12.8 Languages [Proposed]",
+    "12.9 Starting funds and gear",
+    "12.10 Relationships, standing and Resolve",
+    "12.11 Check and finish",
+    "12.12 Worked example: Dana Reyes",
+    "12.13 Faster ways to start",
+    "Quick reference"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md",
+   "minBytes": 2440,
+   "headings": [
+    "THE HALDEN INSTITUTE"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Front-Matter/F03-credits-copyright-publication.md",
+   "minBytes": 1541,
+   "headings": [
+    "BLACKBOX PROTOCOL",
+    "PLAYER'S HANDBOOK",
+    "COPYRIGHT",
+    "SYSTEM REFERENCE DOCUMENT",
+    "FICTIONAL CONTENT NOTICE",
+    "READER NOTICE"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Front-Matter/F05-creators-foreword.md",
+   "minBytes": 2125,
+   "headings": [
+    "A Word from the Creator"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Front-Matter/F07-how-to-use-this-book.md",
+   "minBytes": 2773,
+   "headings": [
+    "How to Use This Book",
+    "The Organization of This Book",
+    "Understanding the Rules",
+    "Beyond This Handbook"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md",
+   "minBytes": 2509,
+   "headings": [
+    "What You Need to Play",
+    "The Essentials",
+    "Optional Play Materials",
+    "Digital Play"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/00-front-matter.md",
+   "minBytes": 2052,
+   "headings": [
+    "Front Matter — Layout Suggestions",
+    "F.01 art brief",
+    "Pending"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/01-how-to-play.md",
+   "minBytes": 1392,
+   "headings": [
+    "Part I — How to Play — Layout Suggestions",
+    "Chapter 1 — Introduction to Blackbox Protocol",
+    "Chapter 2 — Resolution"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/02-characters.md",
+   "minBytes": 644,
+   "headings": [
+    "Part II — Characters — Layout Suggestions"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/03-playing-the-game.md",
+   "minBytes": 586,
+   "headings": [
+    "Part III — Playing the Game — Layout Suggestions"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/04-gear-money-and-travel.md",
+   "minBytes": 502,
+   "headings": [
+    "Part IV — Gear, Money and Travel — Layout Suggestions"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/05-development.md",
+   "minBytes": 397,
+   "headings": [
+    "Part V — Development — Layout Suggestions"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/06-running-the-game.md",
+   "minBytes": 359,
+   "headings": [
+    "Part VI — Running the Game — Layout Suggestions"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/07-blackbox-protocol-era.md",
+   "minBytes": 576,
+   "headings": [
+    "Part VII — The Blackbox Protocol Era — Layout Suggestions"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/08-back-matter.md",
+   "minBytes": 516,
+   "headings": [
+    "Back Matter — Layout Suggestions"
+   ]
+  },
+  {
+   "path": "Publications/Players-Handbook/Layout/README.md",
+   "minBytes": 2697,
+   "headings": [
+    "Layout Suggestions",
+    "Established visual direction",
+    "Organization"
+   ]
+  },
+  {
+   "path": "Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md",
+   "minBytes": 5891,
+   "headings": [
+    "The Late Return — a self-guided Blackbox introduction",
+    "1. An ordinary request",
+    "2. The receipt",
+    "3. The records",
+    "4. The volunteer",
+    "5. An optional independent circumstance",
+    "6. A decision",
+    "7. Debrief",
+    "Facilitator/production notes (read after play)"
+   ]
+  },
+  {
+   "path": "Publications/Quick-Start-Rules/QUICK-START-RULES.md",
+   "existenceOnly": true
+  },
+  {
+   "path": "Publications/README.md",
+   "minBytes": 1429,
+   "headings": [
+    "Publication source index",
+    "Book specifications",
+    "Authoritative source folders",
+    "Player’s Handbook manuscript"
+   ]
+  },
+  {
+   "path": "Publications/Signal-Lost/SIGNAL-LOST.md",
+   "minBytes": 1151,
+   "headings": [
+    "Blackbox Protocol: Signal Lost",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements"
+   ]
+  },
+  {
+   "path": "Publications/Survival-Handbook/SURVIVAL-HANDBOOK.md",
+   "minBytes": 3453,
+   "headings": [
+    "Survival Handbook",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements",
+    "Hazard and animal catalogue outline (Proposed)",
+    "Block 4 catalogue completion (Proposed)",
+    "Horse travel, draft and pack transport",
+    "Disease and illness",
+    "Blocks 5–6 applications"
+   ]
+  },
+  {
+   "path": "Publications/Transition-Handbook/TRANSITION-HANDBOOK.md",
+   "minBytes": 1671,
+   "headings": [
+    "Blackbox Protocol: Transition Handbook",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements",
+    "Current source boundaries"
+   ]
+  },
+  {
+   "path": "Publications/Zero-Day/Manuscript/DEAD-AIR.md",
+   "minBytes": 11483,
+   "headings": [
+    "Zero Day",
+    "GM preparation",
+    "The situation",
+    "Opening — Thursday, March 12",
+    "People and motives",
+    "Investigation locations",
+    "Fenwick emergency operations center",
+    "Lindqvist's workspace and home",
+    "Hilltop 1 radio site",
+    "Contractor's regional depot",
+    "Essential conclusions",
+    "Deduction and optional circumstance die",
+    "Resolution and aftermath",
+    "Teaching check",
+    "Judgment-call register",
+    "Acceptance"
+   ]
+  },
+  {
+   "path": "Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md",
+   "minBytes": 3374,
+   "headings": [
+    "Zero Day — player handout pages",
+    "H-1 Alert log excerpt",
+    "H-2 Inspection records",
+    "H-3 Technician's notes",
+    "H-4 Parts invoice sheet",
+    "H-5 Email printouts",
+    "H-6 County map",
+    "H-7 Timeline board",
+    "Judgment-call register",
+    "Acceptance"
+   ]
+  },
+  {
+   "path": "Publications/Zero-Day/ZERO-DAY.md",
+   "minBytes": 1545,
+   "headings": [
+    "Blackbox Protocol: Zero Day",
+    "Purpose and scope",
+    "Shared requirements",
+    "Development status",
+    "Established foundation requirements",
+    "Block 3 manuscript (Proposed)"
+   ]
+  },
+  {
+   "path": "README.md",
+   "minBytes": 9551,
+   "headings": [
+    "Blackbox Protocol",
+    "Three eras, one world",
+    "Blackbox Protocol — Core, 2026–2030",
+    "Signal Lost — 2031–2045",
+    "Dead Zone — 2046 onward",
+    "The people at the center",
+    "Rules that serve the situation",
+    "A world of competing interests",
+    "Where to begin in this repository",
+    "Repository organization",
+    "Development direction",
+    "Original work and rights"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
+   "minBytes": 3848,
+   "headings": [
+    "GM-01 — Difficulty and Checks Quick Reference",
+    "Before the roll",
+    "Difficulty ladder (R03)",
+    "D100 outcome bands (R06)",
+    "Assistance and retry (R02)",
+    "Extended tasks (R02)",
+    "Optional independent circumstance D20 (R04)",
+    "Source-checked worked examples"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-02-COMBAT-AND-ENCOUNTER-REFERENCE.md",
+   "minBytes": 10593,
+   "headings": [
+    "GM-02 — Combat and Encounter Quick Reference",
+    "Encounter flow",
+    "Cover and attack modifiers",
+    "Damage: D20 only",
+    "Weapon, range and condition quick reference (approved 2026-11-30)",
+    "Saving a fallen teammate — quick procedure",
+    "Encounter record (one line per participant)",
+    "Simple encounter-scaling guidance (GM advice, not rules)",
+    "Encounter danger without a challenge rating (P)",
+    "Minor NPC and NPC Group quick reference (F12C)",
+    "Optional force-clash desk reference (F12C)"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-03-INJURY-AND-RECOVERY-REFERENCE.md",
+   "minBytes": 4155,
+   "headings": [
+    "GM-03 — Injury, Dying and Recovery Reference",
+    "Injury from penetrating harm",
+    "At zero HP",
+    "Recovery",
+    "Injury reassessment",
+    "Worked case",
+    "Illness and exposure record (F20A)"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-04-STRESS-AND-PSYCHOLOGICAL-PRESSURE-REFERENCE.md",
+   "minBytes": 3590,
+   "headings": [
+    "GM-04 — Psychology: Stress, Resilience and Major Events",
+    "1. Set up once per character",
+    "2. Meaningful pressure event: one WIL check",
+    "3. Apply the current band",
+    "4. Major psychological event: optional lasting consequence",
+    "5. Recovery table",
+    "6. Fast GM record"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-05-NPC-QUICK-BUILD-AND-ARCHETYPE-REFERENCE.md",
+   "minBytes": 3516,
+   "headings": [
+    "GM-05 — NPC Quick-Build and Archetype Reference",
+    "Fast NPC preparation — use existing archetypes",
+    "Existing tier reference (not a new NPC level system)",
+    "Archetype index",
+    "Derived stats — when a full NPC record is required",
+    "Ready example — NPC-03 security guard",
+    "Printable NPC card"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-06-INVESTIGATION-AND-EVIDENCE-REFERENCE.md",
+   "minBytes": 2189,
+   "headings": [
+    "GM-06 — Investigation and Evidence GM Tables",
+    "Run an investigation",
+    "Clue routing table",
+    "Evidence card"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-07-SOCIAL-INTERACTION-REFERENCE.md",
+   "minBytes": 3574,
+   "headings": [
+    "GM-07 — Social Interaction and Reputation GM Tables",
+    "Adjudicate social scenes",
+    "NPC attitude and faction standing (−10 to +10)",
+    "Keep these distinct",
+    "NPC social card",
+    "Legal consequences (F16A — procedure owner-approved; unreviewed granular values proposed; playtest required)"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-08-TRAVEL-AND-EXERTION-REFERENCE.md",
+   "minBytes": 2850,
+   "headings": [
+    "GM-08 — Travel and Exertion Reference",
+    "Travel resolution",
+    "Route worksheet",
+    "Standard foot travel desk table (F19B)",
+    "Fractional travel lookup (F19B, owner-approved)"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
+   "minBytes": 4901,
+   "headings": [
+    "GM-09 — Survival and Resource Reference",
+    "Daily baseline (approved)",
+    "Daily GM resource ledger",
+    "Deprivation quick reference — approved, playtest required",
+    "Environmental hazard quick reference (F19C — source status: proposed, playtest required)",
+    "Equipment and load desk reference (F17)"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-10-ECONOMY-SCARCITY-AND-MONTHLY-FINANCES.md",
+   "minBytes": 5145,
+   "headings": [
+    "GM-10 — Economy, Scarcity and Monthly Finances",
+    "Starting funds (contemporary US baseline, 2026)",
+    "Once-per-month accounting",
+    "Scarcity and access (F18)",
+    "Optional Means alternative (never combine with cash accounting)",
+    "Local market card",
+    "Purchase financing quick reference (F18B)",
+    "Exceptional repossession (F18B §7)",
+    "Basic banking quick reference",
+    "Unified monthly finance reminder",
+    "Optional business demand (approved 2026-11-30)"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-11-RANDOM-TABLES-AND-GENERATORS.md",
+   "minBytes": 9087,
+   "headings": [
+    "GM-11 — Random Tables and Generators",
+    "How to use",
+    "RT-01 — Scene complication",
+    "RT-02 — NPC demeanor",
+    "RT-03 — NPC want",
+    "RT-04 — Rumor or lead",
+    "RT-05 — Travel event",
+    "RT-06 — Weather",
+    "RT-07 — Settlement trouble",
+    "RT-08 — Found cache",
+    "RT-09 — Mission twist",
+    "RT-10 — Hazard picker",
+    "Quick generators",
+    "Acceptance"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md",
+   "minBytes": 5459,
+   "headings": [
+    "GM-12 — Rewards and Treasure Guidance",
+    "1. Principles",
+    "2. Kinds of reward",
+    "3. Sizes *(P)*",
+    "4. Learning as a reward",
+    "5. Planning a job's reward",
+    "6. Searches and finds",
+    "7. Judgment-call register",
+    "8. Acceptance"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-13-HANDOUTS-AND-PROPS.md",
+   "minBytes": 6983,
+   "headings": [
+    "GM-13 — Scenario Handouts and Props",
+    "1. Principles",
+    "2. A handout record",
+    "3. Templates",
+    "4. The Zero Day kit",
+    "H-1 Alert log excerpt (player-facing) — C1 route A",
+    "H-2 Inspection records (player-facing) — C3 route A",
+    "H-3 Technician's notes (player-facing) — C2 route A",
+    "H-4 Parts invoice sheet (player-facing) — C3 route B",
+    "H-5 Email printouts, two pages (player-facing) — C1 route C and a pressure thread",
+    "H-6 County map (player-facing)",
+    "H-7 Timeline board (player-facing, blank)",
+    "5. Clue coverage check",
+    "6. Using handouts at the table",
+    "7. Judgment-call register",
+    "8. Acceptance"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-14-FIRST-SESSION-CHECKLIST.md",
+   "minBytes": 2891,
+   "headings": [
+    "GM-14 — First-Session Checklist",
+    "1. Campaign frame",
+    "2. Party",
+    "3. Opening situation",
+    "4. GM readiness",
+    "5. Session close",
+    "Acceptance"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-15-RESOLUTION-DESK-REFERENCE-AND-EXAMPLE-OF-PLAY.md",
+   "minBytes": 5861,
+   "headings": [
+    "GM-15 — Resolution Desk Reference, Worked Examples and an Example of Play",
+    "1. Desk reference: one task in six steps",
+    "2. Six worked examples",
+    "3. An example of play",
+    "4. Judgment-call register",
+    "5. Acceptance"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-16-SESSION-ZERO.md",
+   "minBytes": 3271,
+   "headings": [
+    "GM-16 — Session Zero procedure and printable worksheet",
+    "GM Handbook procedure (P)",
+    "Printable worksheet — one-page layout source",
+    "Judgment-call register",
+    "Acceptance",
+    "Continuity reference (Block 4)"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md",
+   "minBytes": 29472,
+   "headings": [
+    "GM-17 — Optional circumstances and everyday activities",
+    "Reusable activity and downtime worksheet (F10A, F19D)",
+    "Property and organization record (F22A, F23A)",
+    "Faction extension to the organization record (F23)",
+    "Shared campaign event ledger (F24)",
+    "Project and development desk references",
+    "Era and mode transition check (F10, F18–F20, F24, F28)",
+    "Open-world play: everyday life and commerce (OW-1/2)",
+    "Everyday-life GM procedure",
+    "Business GM procedure",
+    "Optional business interval record (extension of existing property/finance records)",
+    "Campaign use and era continuity",
+    "Open-world exploration and adventure (OW-3)",
+    "Running an outing",
+    "Existing aids and optional route annotations",
+    "Open-world society and organizations (OW-4)",
+    "Civic and organizational play",
+    "Standing and independent action",
+    "Legal and institutional consequences",
+    "Campaign records and handoff",
+    "Open-world survival and reconstruction (OW-5)",
+    "Resources and subsistence",
+    "Farming, livestock and production",
+    "Craft, repair and construction",
+    "Settlement operation and rebuilding",
+    "GM records and era continuity"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md",
+   "minBytes": 14278,
+   "headings": [
+    "GM-18 — Campaign creation and continuity",
+    "What a campaign is",
+    "Quick start",
+    "Guided Campaign Creation — ten steps",
+    "Organizational authority (F16/F23)",
+    "Optional starting rank assignment (owner direction, 2026-11-30)",
+    "Concurrent activities (F11 §§1–3,5–8)",
+    "Ongoing campaign loop",
+    "Choose the support that matches the campaign",
+    "Session continuity",
+    "Group play and parallel activity — GM desk procedure",
+    "Worksheets (printable layout sources)",
+    "Reconstructed acceptance suite",
+    "Verification — 2026-12-01"
+   ]
+  },
+  {
+   "path": "Resources/GM-Support/OPEN-WORLD-CAMPAIGN-WALKTHROUGH.md",
+   "minBytes": 7947,
+   "headings": [
+    "Open-world campaign walkthrough — The Shared Workshop",
+    "Starting campaign",
+    "Session one — establishing choices",
+    "Session two — independent events and exploration",
+    "Session three — commerce and community",
+    "Session four — voluntary production and continuity (after the operating interval, if chosen)",
+    "Alternate starting eras",
+    "Desk acceptance",
+    "Campaign creation route parity and refusal audit"
+   ]
+  },
+  {
+   "path": "Resources/Reference/MANUAL-CHARTS.md",
+   "minBytes": 14233,
+   "headings": [
+    "Manual chart register",
+    "MC-01 Catalogue coverage (Core, Signal Lost, Dead Zone)",
+    "MC-02 Progression and proficiency (Core)",
+    "MC-03 Training hours by complexity (Core)",
+    "MC-04 Complexity 4 worked example (Core)",
+    "MC-05 Learning capacity by setting (Core/Transition)",
+    "MC-06 Learning queue and eligibility flow (Core/GM Handbook)",
+    "MC-07 Leadership transition example (Transition Handbook)",
+    "MC-08 Existing design-note numerical tables",
+    "Source table 1: Transitional Skill Deficit System — delegated extension to 1.7",
+    "Source table 2: Occupational career examples — manuscript reference",
+    "Source table 3: R06 Probability reference",
+    "Source table 4: R06 Probability reference",
+    "Source table 5: Variables and lookup tables",
+    "Source table 6: CDR and capacity",
+    "Source table 7: CDR and capacity",
+    "Source table 8: Eligibility and prerequisite efficiency",
+    "Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)",
+    "MC-09 Occupation reference tables",
+    "MC-10 Other illustration briefs",
+    "MC-11 Universal competency modifier (Core)",
+    "Section 3 reference — attributes, language and derived statistics",
+    "Section 4 reference — encounter and condition rules",
+    "Section 5 reference — creation, adaptation and advancement",
+    "MC-2026-11-26 publication correction",
+    "MC-03 approved training confirmation (2026-11-26)"
+   ]
+  },
+  {
+   "path": "Resources/Reference/MISSION-BOARDS.md",
+   "minBytes": 26982,
+   "headings": [
+    "Mission boards — 10 sample missions per era",
+    "Participation and useful skills (approved design direction, 2026-11-25)",
+    "Blackbox Protocol era",
+    "Core mission resolution notes (GM-facing draft, 2026-11-25)",
+    "Signal Lost",
+    "Signal Lost mission resolution notes (GM-facing draft, 2026-11-25)",
+    "Dead Zone",
+    "Dead Zone board as a survival economy (editorial implementation, 2026-11-25)",
+    "Dead Zone mission outcomes and livelihood links",
+    "Dead Zone community exchange and work postings (proposed GM examples)",
+    "Party-based jobs and cooperative play (design clarification, 2026-11-25)"
+   ]
+  },
+  {
+   "path": "Resources/Reference/SUPPORTING-CONTENT.md",
+   "minBytes": 7907,
+   "headings": [
+    "Supporting content: adventure seeds, vehicle format, event tables, homebrew data formats, art briefs",
+    "1. Adventure seeds (F26 template, abbreviated)",
+    "2. Vehicle record format",
+    "3. Event tables (F24, optional)",
+    "4. Homebrew data formats (F27)",
+    "5. Artwork briefs (F29)"
+   ]
+  },
+  {
+   "path": "Rules/CANON-AND-SESSION-ZERO.md",
+   "minBytes": 3445,
+   "headings": [
+    "F02.02 canon principles and Session Zero",
+    "Part 1 — The fifteen canon principles (approved 2026-11-25)",
+    "Part 2 — Session Zero (approved 2026-11-25)",
+    "Worksheet topics",
+    "Output"
+   ]
+  },
+  {
+   "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+   "minBytes": 10302,
+   "headings": [
+    "F07 — Character Creation",
+    "F07.1 — Character Creation Sequence",
+    "7.1.1 Purpose",
+    "7.1.2 Character Creation Stages",
+    "7.1.3 Campaign Configuration",
+    "7.1.4 Character Concept",
+    "7.1.5 Attribute Allocation",
+    "7.1.6 Occupational Selection",
+    "7.1.7 Occupational Grant Application",
+    "7.1.8 Personal Skill Allocation",
+    "7.1.9 Competency Development",
+    "7.1.10 Specialization Selection",
+    "7.1.11 Personal History and Occupational Advantages",
+    "7.1.12 Derived Statistics",
+    "7.1.13 Starting Resources",
+    "7.1.14 Character Validation",
+    "7.1.15 Dependency Management",
+    "7.1.16 Character Finalization",
+    "7.1.17 Acceptance Criteria"
+   ]
+  },
+  {
+   "path": "Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md",
+   "minBytes": 10773,
+   "headings": [
+    "F07A — Personal Identity, Age and Succession",
+    "1. Personal identity prompts (optional)",
+    "2. Age",
+    "2.1 Age is history, apart from the 2.4 trade *(P)*",
+    "2.2 Guidance for describing age",
+    "2.3 Optional: long-campaign aging review *(P)*",
+    "2.4 Starting age bands (standard, approved by Jason 2026-12-01)",
+    "3. Death, retirement and the successor",
+    "3.1 Defaults",
+    "3.2 Making the successor *(P)*",
+    "3.3 Retirement",
+    "3.4 Scheduling",
+    "4. Quick reference",
+    "5. Judgment-call register",
+    "6. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Characters/F07B-Languages.md",
+   "minBytes": 2712,
+   "headings": [
+    "F07B — Languages",
+    "Record what you can communicate",
+    "Learning and professional work",
+    "Character sheet field specification (P)",
+    "Judgment-call register",
+    "Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Characters/F09B-General-Skill-Examples.md",
+   "minBytes": 9903,
+   "headings": [
+    "F09B — Example Uses and Sample Difficulties for the 30 General Skills",
+    "1. Physical",
+    "2. Perception and investigation",
+    "3. Technical and scientific",
+    "4. Making and growing",
+    "5. Survival and resources",
+    "6. Social",
+    "7. Worked checks",
+    "8. Judgment-call register",
+    "9. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Characters/F10-Advancement-and-Career-Evolution.md",
+   "minBytes": 8684,
+   "headings": [
+    "F10 — Advancement and Career Evolution",
+    "1. General skill advancement",
+    "2. Attributes",
+    "3. Competency advancement",
+    "4. Adaptation",
+    "5. Shared development ledger",
+    "6. Career evolution",
+    "7. Worked examples",
+    "8. Analytical balance",
+    "9. Acceptance and dependencies",
+    "10. Validation addendum",
+    "Approved supporting-prerequisite equivalency — 2026-11-26",
+    "Approved CDR revision — 2026-11-26",
+    "Post-play corrections (P)"
+   ]
+  },
+  {
+   "path": "Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md",
+   "minBytes": 6656,
+   "headings": [
+    "F10A — Everyday life and personal development",
+    "1. Structured downtime (Block 5.1)",
+    "2. Personal and group objectives (Block 5.2)",
+    "3. Character connections (Block 5.3)",
+    "4. Professional credentials (Block 5.4)",
+    "5. Personal obligations and events (Block 5.5)",
+    "6. Record and playtest"
+   ]
+  },
+  {
+   "path": "Rules/Combat-and-Health/F11-Time-and-Action-Economy.md",
+   "minBytes": 9925,
+   "headings": [
+    "F11 — Time and Action Economy",
+    "1. Shared clock",
+    "2. Scales and transitions",
+    "3. Resolution procedure",
+    "4. Encounter action economy",
+    "4.1 Initiative roll (D20)",
+    "4.2 Surprise round",
+    "4.3 Delay and ready",
+    "4.4 Joining and leaving mid-encounter",
+    "5. Concurrent activity and interruptions",
+    "6. Downtime and training",
+    "7. Modes",
+    "8. Printable and digital records",
+    "9. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Combat-and-Health/F11A-Standard-Actions.md",
+   "minBytes": 6811,
+   "headings": [
+    "F11A — Standard Actions",
+    "1. The budget (existing rule, F11 section 4)",
+    "2. The list",
+    "3. New standard actions",
+    "3.1 Aim *(P)*",
+    "3.2 Help *(P)*",
+    "3.3 Hide *(P)*",
+    "3.4 Take cover *(P)*",
+    "3.5 Use item *(P)*",
+    "3.6 Operate or interact *(P)*",
+    "4. Quick reference",
+    "5. Judgment-call register",
+    "6. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Combat-and-Health/F12-Combat.md",
+   "minBytes": 9765,
+   "headings": [
+    "F12 — Combat",
+    "Encounter procedure",
+    "Resolution",
+    "Grappling and restraint (streamlined)",
+    "Chases (existing subsystem, D100)",
+    "Reloading and ammunition",
+    "Rapid fire",
+    "Harm and protection",
+    "Companion numbers and conditions (approved 2026-11-30; playtest required)",
+    "Modes and records",
+    "Analytical balance"
+   ]
+  },
+  {
+   "path": "Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md",
+   "minBytes": 11735,
+   "headings": [
+    "F12B — Conditions, Area Effects and Vehicle Combat",
+    "1. Conditions",
+    "2. Area effects (one rule)",
+    "3. Weapon-linked conditions",
+    "4. Vehicle combat",
+    "5. Judgment-call register (all approved 2026-11-30, playtest required)",
+    "6. Dependencies and tests"
+   ]
+  },
+  {
+   "path": "Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md",
+   "minBytes": 7094,
+   "headings": [
+    "F12C — Minor NPCs, NPC Groups and Group Conflict",
+    "1. Minor NPCs *(P)*",
+    "2. NPC Groups *(P)*",
+    "3. Defending against an NPC Group",
+    "4. Group conflict at scale: forces *(optional)* *(P)*",
+    "5. Quick reference",
+    "6. Judgment-call register",
+    "7. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Combat-and-Health/F13A-Lingering-Injuries.md",
+   "minBytes": 5707,
+   "headings": [
+    "F13A — Lingering Injuries (optional addendum)",
+    "1. When it applies *(P)*",
+    "2. The list",
+    "3. Recovery *(P)*",
+    "4. Optional: table-agreed lasting effect",
+    "5. Worked example",
+    "6. Judgment-call register",
+    "7. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Combat-and-Health/F14A-Fear-and-Pressure-Examples.md",
+   "minBytes": 5583,
+   "headings": [
+    "F14A — Fear and Pressure Examples",
+    "1. Choosing the intensity",
+    "2. Examples by intensity",
+    "Low pressure (intensity 5)",
+    "Moderate pressure (intensity 10)",
+    "High pressure (intensity 20)",
+    "3. Reading the result",
+    "4. Handling it at the table",
+    "5. Where this lives",
+    "6. Judgment-call register",
+    "7. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Foundation/F01-GAME-IDENTITY.md",
+   "minBytes": 11783,
+   "headings": [
+    "F01 — Game identity and design philosophy",
+    "F01.01 — C: Modern investigation and survival RPG (Approved)",
+    "F01.02 — D: Adaptive modular realism (Approved)",
+    "F01.03 — D: Independent tabletop, digitally enhanced (Approved)",
+    "F01.04 — C: Occupation foundation with unrestricted evolution (Approved)",
+    "F01.05 — C: Modular genre integration (Approved)",
+    "F01.06 — D: Unified modular mechanics (Approved)",
+    "F01.07 — D: Narrative and simulation integration (Approved)",
+    "F01.08 — D: Progressive accessibility (Approved)",
+    "F01.09 — D: Official foundation with native homebrew (Approved)",
+    "F01.10 — D: Living game with stable foundation (Approved)",
+    "Approved development guardrails",
+    "Current implementation reconciliation — 2026-11-27"
+   ]
+  },
+  {
+   "path": "Rules/Foundation/F02-SETTING-STRUCTURE.md",
+   "minBytes": 9282,
+   "headings": [
+    "F02 — Setting structure and timeline continuity",
+    "Preliminary cross-cutting decisions",
+    "F02.02 — Official world history and canon",
+    "F02.03 — Geographic scope",
+    "F02.04 — Collapse causes and initiating events",
+    "F02.05 — Setting transition requirements",
+    "F02.06–10",
+    "Current decisions and superseded pending notes — 2026-11-27",
+    "Campaign overlay concordance — 2026-12-03"
+   ]
+  },
+  {
+   "path": "Rules/Foundation/FOUNDATION-SUMMARY.md",
+   "minBytes": 6166,
+   "headings": [
+    "Blackbox Protocol — Foundation Summary",
+    "Consolidated foundation authorization — 2026-11-24",
+    "Foundation review and standalone dice roller",
+    "Reconciled current-state summary — 2026-11-27"
+   ]
+  },
+  {
+   "path": "Rules/GLOSSARY-AND-RULES-INDEX.md",
+   "minBytes": 11330,
+   "headings": [
+    "Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)",
+    "Part 1 — Glossary",
+    "Part 2 — Rules index and owning book",
+    "2026-11-26 rule update",
+    "Block 3 glossary supplement (P)",
+    "Block 3 ownership expansion (P)",
+    "Cross-application handbook source pointers (2026-12-03)"
+   ]
+  },
+  {
+   "path": "Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md",
+   "minBytes": 4321,
+   "headings": [
+    "F27 Homebrew and Extensibility",
+    "Layer resolution",
+    "Package contract",
+    "Creator workflow",
+    "Initial dedicated reference verification (2026-11-26)",
+    "Advanced dedicated reference verification and F28 handoff (2026-11-26)"
+   ]
+  },
+  {
+   "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+   "existenceOnly": true
+  },
+  {
+   "path": "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md",
+   "minBytes": 6542,
+   "headings": [
+    "F28A — Hero Resource Decision and the Optional Resolve Module",
+    "1. The question",
+    "2. What the game already has",
+    "3. Options",
+    "4. Decision (approved by Jason, 2026-11-30)",
+    "5. The Resolve module (optional, Proposed)",
+    "5.1 The pool",
+    "5.2 Spends",
+    "5.3 What Edge is worth",
+    "5.4 Shared party resource variant *(P)*",
+    "5.5 What it is not",
+    "6. Judgment-call register",
+    "7. Consistency with canon",
+    "8. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md",
+   "minBytes": 5015,
+   "headings": [
+    "F28B — Tone and Lethality Dials",
+    "1. The three dials",
+    "2. Tone dial",
+    "3. Lethality dial",
+    "4. Judgment-call register",
+    "5. Campaign agreement line",
+    "6. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/README.md",
+   "minBytes": 11849,
+   "headings": [
+    "Blackbox Protocol — rules document index",
+    "Authoring and production entry points",
+    "characters",
+    "core rules",
+    "world systems",
+    "publishing and tools",
+    "audits",
+    "Other important locations",
+    "Approved gameplay expansion (Blocks 5–7)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F15-Investigation-and-Evidence.md",
+   "minBytes": 1842,
+   "headings": [
+    "F15 Investigation and Evidence",
+    "Case construction",
+    "Evidence and puzzles",
+    "Procedure and modes"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F15A-Physical-Security-and-Entry.md",
+   "minBytes": 9682,
+   "headings": [
+    "F15A — Physical Security and Entry",
+    "1. Principles",
+    "2. The three parts of any security situation",
+    "3. Security grades *(P)*",
+    "4. Getting past a barrier",
+    "5. Detection and response",
+    "6. Forcing and breaching *(P)*",
+    "7. Worked example",
+    "8. Judgment-call register",
+    "9. Acceptance",
+    "Stage 1 owner ruling"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F15B-Technology-Intrusion.md",
+   "minBytes": 9381,
+   "headings": [
+    "F15B — Technology Intrusion",
+    "1. Principles",
+    "2. Skills",
+    "3. System grades *(P)*",
+    "4. The attempt",
+    "5. Alert *(P)*",
+    "6. Defense and recovery *(P)*",
+    "7. Evidence and consequences",
+    "8. Worked example",
+    "9. Judgment-call register",
+    "10. Acceptance",
+    "Stage 1 owner ruling — alert scope"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F15C-Infiltration-and-Heist.md",
+   "minBytes": 7671,
+   "headings": [
+    "F15C — Infiltration and Heist Subsystem",
+    "1. Principles",
+    "2. The five phases",
+    "3. Preparation *(P)*",
+    "4. Roles",
+    "5. Execution: beats *(P)*",
+    "6. Fallback and abort",
+    "7. Exit and aftermath",
+    "8. Worked example",
+    "9. Judgment-call register",
+    "10. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F16-Social-Interaction-and-Reputation.md",
+   "minBytes": 3348,
+   "headings": [
+    "F16 Social Interaction and Reputation",
+    "Social resolution",
+    "State and authority",
+    "Standing (numeric)",
+    "Modes and records",
+    "Optional rank assignment reference (approved 2026-11-30)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F16A-Law-and-Legal-Consequences.md",
+   "minBytes": 5743,
+   "headings": [
+    "F16A — Law and Legal Consequences",
+    "1. Principles",
+    "2. Three questions",
+    "3. Severity *(P)*",
+    "4. The ladder *(P)*",
+    "5. Defense and resolution",
+    "6. Era and setting",
+    "7. Table safety",
+    "8. Judgment-call register",
+    "9. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F17-Equipment-and-Inventory.md",
+   "minBytes": 6146,
+   "headings": [
+    "F17 Equipment and Inventory",
+    "Item and stock model",
+    "Capability and load",
+    "Modes and records",
+    "Approved calibration (2026-11-25)",
+    "Combat statistics (approved 2026-11-30, playtest required)",
+    "Cross-application inventory authority (owner-approved D1/D10, 2026-12-03)",
+    "Campaign retailer stock and weekly supply reports (owner-approved 2026-12-05)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md",
+   "minBytes": 7219,
+   "headings": [
+    "F17A Availability codes and era access",
+    "Availability codes",
+    "Restricted-equipment access across all three eras — marketplace rules (2026-11-25)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
+   "minBytes": 11713,
+   "headings": [
+    "F18 Economics and Trade",
+    "Markets and value",
+    "Transactions",
+    "Starting funds and standard monthly accounting (simplified; owner-approved 2026-11-26)",
+    "Approved calibration (2026-11-25)",
+    "Foundation verification status (2026-11-26)",
+    "Purchase financing (F18B)",
+    "Basic banking — Cindrix Financial (owner-approved 2026-12-03)",
+    "Unified financial procedure — reconciliation (2026-12-03)",
+    "Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F19-Travel-and-Environment.md",
+   "minBytes": 4029,
+   "headings": [
+    "F19 Travel and Environment",
+    "Route model",
+    "Gameplay procedure — F19B calibration approved 2026-11-30; playtest required",
+    "Modes and records",
+    "Cross-foundation reconciliation and verification (2026-11-26)",
+    "Core hazard reference"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
+   "minBytes": 6233,
+   "headings": [
+    "F19A — Mounts and Animal Travel",
+    "Owner ruling — horses only",
+    "1. How speed works",
+    "2. Animal stamina and rest *(P)*",
+    "3. Load",
+    "4. Riding and handling",
+    "5. The animal table",
+    "6. Feed, water and care *(P)*",
+    "7. Judgment-call register",
+    "8. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F19C-Core-Environmental-Hazards.md",
+   "minBytes": 2859,
+   "headings": [
+    "F19C — Core Environmental Hazards",
+    "Procedure (P)",
+    "Example",
+    "Judgment-call register",
+    "Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md",
+   "minBytes": 8356,
+   "headings": [
+    "F19D — Exploration and extended activities",
+    "1. Exploration activities (Block 6.1)",
+    "2. Extended research (Block 6.2)",
+    "3. Extended negotiations (Block 6.3)",
+    "4. Team exploration assistance (Block 6.4)",
+    "5. Regional exploration (Block 6.5)",
+    "6. Organized competitions (Block 6.6)",
+    "7. Social and professional gatherings (Block 6.7)",
+    "8. At-table reference and verification"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
+   "minBytes": 7035,
+   "headings": [
+    "F20 Survival and Resources",
+    "Resource accounting",
+    "Abstract consumption (current deprivation reference below governs)",
+    "Production and losses",
+    "Modes and records",
+    "Approved calibration (2026-11-25)",
+    "Reference verification and integration boundaries (2026-11-26)",
+    "Advanced resource-ledger acceptance (2026-11-26)",
+    "Cross-foundation closure for F21 handoff (2026-11-26)",
+    "Current deprivation reference (2026-11-30 balance revision)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
+   "minBytes": 4699,
+   "headings": [
+    "F22A — Property, businesses and headquarters",
+    "1. Establish the premises",
+    "2. Operating a property",
+    "3. Examples",
+    "4. Property card",
+    "Optional business demand generation — owner-approved 2026-11-30"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F23-Factions-and-Organizations.md",
+   "minBytes": 4975,
+   "headings": [
+    "F23 Factions and Organizations",
+    "Faction record",
+    "Standing",
+    "Independent actions",
+    "Change and continuity",
+    "Initial reference verification (2026-11-26)",
+    "Continuity verification and F24 handoff (2026-11-26)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md",
+   "minBytes": 5892,
+   "headings": [
+    "F23A — Followers, Allies and Hirelings",
+    "1. Four kinds of helper",
+    "2. In a scene",
+    "3. Cost *(P)*",
+    "4. Loyalty is standing",
+    "5. Acquiring and losing helpers",
+    "6. Quick reference",
+    "7. Judgment-call register",
+    "8. Acceptance"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F24-Persistent-World-Simulation.md",
+   "minBytes": 4855,
+   "headings": [
+    "F24 Persistent World Simulation",
+    "Authoritative state",
+    "Update cycle",
+    "Modes and continuity",
+    "Approved calibration (2026-11-25)",
+    "Initial reference verification (2026-11-26)",
+    "Advanced reference verification and F25 handoff (2026-11-26)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md",
+   "minBytes": 4838,
+   "headings": [
+    "F25 Anomalies and Optional Horror",
+    "Optional module",
+    "Dossier and resolution",
+    "Modes and example",
+    "Initial reference verification (2026-11-26)",
+    "Advanced catalogue-effect reference verification and F26 handoff (2026-11-26)",
+    "Owner-approved recovery reconciliation (Block 3)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F26-Adventures-and-Campaign-Design.md",
+   "minBytes": 6692,
+   "headings": [
+    "F26 Adventures and Campaign Design",
+    "Adventure contract",
+    "Preparation and play",
+    "Zero Day teaching sequence",
+    "Campaign records",
+    "Initial reference verification (2026-11-26)",
+    "Continuity verification and F21–F26 handoff (2026-11-26)",
+    "Block 3 manuscript pointer",
+    "Missions and ordinary employment (2026-12-03 approved product direction)",
+    "Open-world campaign creation procedure",
+    "Optional campaign overlays"
+   ]
+  },
+  {
+   "path": "World/Characters/CHARACTER-COMPANION.md",
+   "minBytes": 42997,
+   "headings": [
+    "BlackBox Character Companion — application design notes",
+    "Purpose and boundaries",
+    "Character records",
+    "Learning interface",
+    "Clock and countdown — explicit design distinction",
+    "Screens",
+    "Data and interoperability",
+    "Delivery phases",
+    "Publication charts",
+    "Implementation specification — Claude handoff",
+    "1. Scope, authority and preflight",
+    "2. Architecture and ownership",
+    "3. Canonical data contracts",
+    "4. Search and career explorer (required)",
+    "5. Screen requirements and interactions",
+    "6. Domain commands and formulas",
+    "7. Clock and countdown implementation",
+    "8. Persistence, privacy and portability",
+    "9. UI and accessibility",
+    "10. Build order and acceptance gates",
+    "11. Outstanding dependencies and handoff",
+    "Appendix A — Embedded learning mathematics and source tables",
+    "CCDD-12 Mathematical reference and implementation contract",
+    "CCDD-19 Training eligibility (supersedes retired global CDR gates)",
+    "A.1 Combined training eligibility pseudocode (CCDD-12 and revised CCDD-19)",
+    "Appendix B — Chart source data and layout references",
+    "MC-01 Catalogue coverage (Core, Signal Lost, Dead Zone)",
+    "MC-02 Progression and proficiency (Core)",
+    "MC-03 Training hours by complexity (Core)",
+    "MC-04 Complexity 4 worked example (Core)",
+    "MC-05 Learning capacity by setting (Core/Transition)",
+    "MC-06 Learning queue and eligibility flow (Core/GM Handbook)",
+    "MC-07 Leadership transition example (Transition Handbook)",
+    "B.1 Training days calculator (undiscounted complexity 4)",
+    "Appendix C — Learning system diagrams and interface wireframes",
+    "C.1 Two learning trees, one catalogue",
+    "C.2 Learning state and completion",
+    "C.3 Cumulative points and slots",
+    "C.4 Screen wireframes",
+    "C.5 Visual production requirements",
+    "Appendix D — CCDD-20 modifier implementation amendment",
+    "Appendix E — CCDD-22 professional access routes"
+   ]
+  },
+  {
+   "path": "World/Characters/NPC-ARCHETYPES.md",
+   "minBytes": 11167,
+   "headings": [
+    "NPC archetypes — 12 archetypes at three tiers, 36 baseline profiles",
+    "How NPC profiles work",
+    "NPC-01 Civilian",
+    "NPC-02 Emergency volunteer",
+    "NPC-03 Security guard",
+    "NPC-04 Law enforcement officer",
+    "NPC-05 Technician",
+    "NPC-06 Tradesperson",
+    "NPC-07 Medic",
+    "NPC-08 Community leader",
+    "NPC-09 Informant or fixer",
+    "NPC-10 Scavenger",
+    "NPC-11 Raider",
+    "NPC-12 Researcher"
+   ]
+  },
+  {
+   "path": "World/Characters/PREGENERATED-CHARACTERS.md",
+   "minBytes": 39548,
+   "headings": [
+    "Pregenerated characters — ten, with a validation report",
+    "Dana Reyes — Private Investigator (Investigator, O-001)",
+    "Character background, relationships and campaign hooks",
+    "Marcus Oyelaran — Radio Communications Specialist (Technology Specialist, O-110)",
+    "Character background, relationships and campaign hooks",
+    "Elena Vasquez — Firefighter (Emergency Responder, O-229)",
+    "Character background, relationships and campaign hooks",
+    "Tomas Whitfield — Chef (Civilian, O-291)",
+    "Character background, relationships and campaign hooks",
+    "Priya Nair — Automotive Mechanic (Tradesperson, O-148)",
+    "Character background, relationships and campaign hooks",
+    "Samuel Okafor — Nurse (Medical, O-057)",
+    "Character background, relationships and campaign hooks",
+    "Imani Brooks — Police Officer (Law Enforcement, O-018)",
+    "Character background, relationships and campaign hooks",
+    "Callum Reid — Wilderness Guide (Outdoorsman, O-180)",
+    "Character background, relationships and campaign hooks",
+    "Hannah Lindqvist — Crop Farmer (Agriculturalist, O-201)",
+    "Character background, relationships and campaign hooks",
+    "Rafael Duarte — Smuggler (Criminal, O-251)",
+    "Character background, relationships and campaign hooks",
+    "Starting equipment ownership, access and carry-location clarifications (2026-11-25)",
+    "Validation report"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md",
+   "minBytes": 2049,
+   "headings": [
+    "Inventory catalogue authority index",
+    "Authoritative (exactly two)",
+    "Legacy and historical provenance only (not runtime or rule sources)",
+    "Authoritative supporting equipment reference (owner ruling 2026-12-06)",
+    "Not classified by the directive (owner confirmation requested)"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json",
+   "minBytes": 3313576,
+   "topLevelKeys": [
+    "counts",
+    "currency",
+    "eras",
+    "listings",
+    "price_unit",
+    "products",
+    "reconciliation",
+    "retailers",
+    "schema_version",
+    "status",
+    "weight_unit"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
+   "minBytes": 116238,
+   "headings": [
+    "Equipment catalogue — initial list and research ledger",
+    "Two layers, kept separate",
+    "Availability codes",
+    "Historical research ledger (superseded by estimation policy)",
+    "Historical verification note",
+    "Estimation policy (approved 2026-11-25)",
+    "Items (145 in this first list)",
+    "Communications",
+    "Power",
+    "Lighting",
+    "Tools",
+    "Medical",
+    "Survival and shelter",
+    "Protection",
+    "Weapons (generic categories)",
+    "Vehicles and transport",
+    "Agriculture and livestock",
+    "Digital and investigation",
+    "Trade goods",
+    "Ammunition package and reload economy — proposed catalogue extension (2026-11-25)",
+    "Core firearms expansion — 24 fictional models (proposed, 2026-11-25)",
+    "Owner approval and accessory research register (2026-11-25)",
+    "Modular firearm accessories — complete first-pass catalogue (proposed 2026-11-25)",
+    "Marketplace storefront — Blackgate Armory (draft, 2026-11-25)",
+    "Blackgate Armory — economy and access balancing pass (2026-11-25)",
+    "Core ammunition compatibility and accessory fit matrix (draft 2026-11-25)",
+    "Caliber-specific ammunition packages and reusable projectile condition (2026-11-25)",
+    "Blackgate Armory — knives and edged tools (first-pass Core catalogue, 2026-11-25)",
+    "Knives & edged tools — Close Combat balance profile (2026-11-25)",
+    "Recoverable projectile durability — integrated rules draft (2026-11-25)",
+    "Blackgate Armory ammunition storefront — complete firearm coverage (2026-11-25)",
+    "Blackgate Standard Loads — projectile-type variants (2026-11-25)",
+    "Blackgate Standard Loads — expanded ammunition variants (owner-requested complete scope, 2026-11-25)",
+    "Ammunition variants — cross-category combat balance pass (2026-11-25)",
+    "Ammunition / armor / shotgun combat reconciliation (2026-11-25)",
+    "Restricted-equipment access across all three eras — marketplace rules (2026-11-25)",
+    "Full equipment catalogue audit — findings and publication gates (2026-11-25)",
+    "FW-020 chambering decision — owner direction (2026-11-25)",
+    "Owner-delegated catalogue closeout — 2026-11-25",
+    "Equipment specification and compatibility closeout — 2026-11-25",
+    "Owner approval of outstanding drafted equipment rules — 2026-11-25",
+    "Release-scope decision — streamlined ballistics (owner approved 2026-11-25)"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/MARKET-PRODUCTS.json",
+   "minBytes": 1256898,
+   "topLevelKeys": [
+    "counts",
+    "currency",
+    "manufacturers",
+    "price_unit",
+    "products",
+    "schema_version",
+    "status",
+    "weight_unit"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/MARKET-RECONCILIATION-R7.json",
+   "minBytes": 752143,
+   "topLevelKeys": [
+    "counts",
+    "records",
+    "schema_version",
+    "status"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/MARKET-RETAIL-ACCESS-R10.json",
+   "minBytes": 1046637,
+   "topLevelKeys": [
+    "counts",
+    "records",
+    "schema_version",
+    "status"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json",
+   "minBytes": 120771,
+   "topLevelKeys": [
+    "counts",
+    "currency",
+    "id_prefix",
+    "price_unit",
+    "products",
+    "schema_version",
+    "status",
+    "total",
+    "weight_unit"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json",
+   "minBytes": 44020,
+   "topLevelKeys": [
+    "counts",
+    "records",
+    "schema_version",
+    "status"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/MARKETPLACE-OPERATIONS.md",
+   "minBytes": 12956,
+   "headings": [
+    "Marketplace operations and standalone application specification",
+    "Catalogue",
+    "Checkout defaults",
+    "Logistics",
+    "Era behavior",
+    "Standalone local-browser software",
+    "Acceptance tests to implement",
+    "Cross-system reconciliation addendum",
+    "Tool integration — canonical marketplace dataset (2026-11-25)",
+    "Current catalogue integrity reconciliation — 2026-11-26",
+    "Cindrix Financial purchase financing (2026-12-03)",
+    "Repossession history and subsequent financing",
+    "Basic banking checkout",
+    "Unified financial transaction boundary",
+    "2026-12-03 reconciliation"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/MARKETPLACE-TOOLS-EXPANSION.md",
+   "minBytes": 5181,
+   "headings": [
+    "Marketplace tool expansion — department allocation and inventory plan",
+    "Store ownership",
+    "Shared products, without double counting",
+    "Expansion priorities",
+    "SKU specification checklist",
+    "Balancing and economic controls",
+    "Next execution gate"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/RETAIL-EXPANSION-R6.md",
+   "minBytes": 830,
+   "headings": [
+    "R6 canonical integration"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/RETAIL-EXPANSION-R7.md",
+   "minBytes": 1042,
+   "headings": [
+    "R7 reconciliation"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/RETAILER-REGISTRY.json",
+   "minBytes": 3849,
+   "topLevelKeys": [
+    "listing_contract",
+    "retailers",
+    "schema_version",
+    "status"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
+   "minBytes": 398284,
+   "topLevelKeys": [
+    "byOccupation",
+    "reconciliation",
+    "status"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+   "minBytes": 51855,
+   "headings": [
+    "Starting inventory packages",
+    "Six pregen-specific corrections (2026-11-25)",
+    "Rules this implements (DESIGN-NOTES 2.6, unchanged)",
+    "Package structure",
+    "Per-occupation kits (352)"
+   ]
+  },
+  {
+   "path": "World/Setting/ANOMALY-CATALOGUE.md",
+   "minBytes": 7177,
+   "headings": [
+    "Anomaly catalogue — twelve original anomalies (approved direction, 2026-11-25)",
+    "Template (F25 dossier, existing rules only)",
+    "Psychological",
+    "Technological",
+    "Biological",
+    "Environmental",
+    "Paranormal",
+    "Cosmic"
+   ]
+  },
+  {
+   "path": "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md",
+   "minBytes": 17554,
+   "headings": [
+    "BLACKBOX PROTOCOL: CORE — WORLD & CAMPAIGN FOUNDATION",
+    "1. The playable promise",
+    "2. History at a glance: public-facing 2026",
+    "3. World regions and agency",
+    "4. Organizations: power is not morality",
+    "5. Six starting locations",
+    "5.1 Pittsburgh, Pennsylvania — The River Exchange",
+    "5.2 Washington, D.C. — The Oversight Corridor",
+    "5.3 Manila, Philippines — The Harbor Ledger",
+    "5.4 London, United Kingdom — The Ledger House",
+    "5.5 Nairobi, Kenya — The Resilience Lab",
+    "5.6 Briar Hollow, West Virginia — Fictional Appalachian town",
+    "6. Recurring cast: relationships over alignment",
+    "7. Mystery architecture: clues, not rails",
+    "8. Campaign frameworks",
+    "9. First three sessions: Briar Hollow (ready-to-run narrative outline)",
+    "10. Living world without a new rules subsystem",
+    "11. Player-facing versus GM-only publishing boundary",
+    "12. Production roadmap and editorial checks"
+   ]
+  },
+  {
+   "path": "World/Setting/CORPORATE-AND-RETAIL-GUIDE.md",
+   "minBytes": 16322,
+   "headings": [
+    "Corporate powers, retailers and marketplace development guide",
+    "1. Setting purpose",
+    "2. The three corporate powers",
+    "Cindrix Corporation (ORG-04)",
+    "Veydran Group",
+    "Vantrell Group",
+    "Relationships and continuity",
+    "3. Retailer histories and identities",
+    "Cindrix Market",
+    "Ridgeline Outfitters",
+    "Sentinel Supply Co.",
+    "Ironfield Supply",
+    "Harvest & Homestead",
+    "CircuitPoint",
+    "4. Passive equipment navigation and product differentiation",
+    "Illustrative fictional listings (not balanced or final)",
+    "5. Catalogue and ordering architecture",
+    "6. Required retailer record standard",
+    "7. Foundation integration and outstanding work",
+    "8. Dead Zone commerce — future decision (discussion record)",
+    "Halden ownership reference (Core, 2026)",
+    "Cindrix Financial — global banking and finance"
+   ]
+  },
+  {
+   "path": "World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md",
+   "minBytes": 10330,
+   "headings": [
+    "Criminal organization classification standard",
+    "Activity taxonomy",
+    "Organization types",
+    "Dossier requirements",
+    "Retained South American roster",
+    "International development brief",
+    "Expanded dossiers and three-era evolution — creator direction 2026-12-05",
+    "Signal Lost as the organizational survival filter",
+    "Delegated historical survival decisions — creator authorization 2026-12-05",
+    "Creator-mandated survival exception — 2026-12-05"
+   ]
+  },
+  {
+   "path": "World/Setting/DEAD-ZONE-WORLD-EXPANSION.md",
+   "minBytes": 4221,
+   "headings": [
+    "Dead Zone worldwide expansion",
+    "Approved scope",
+    "Canonical Dead Zone world geography",
+    "Regional allocation (approved 2026-12-02)",
+    "Website filtering",
+    "Work blocks",
+    "Source relationships"
+   ]
+  },
+  {
+   "path": "World/Setting/HAZARDS-AND-ANIMALS.md",
+   "minBytes": 6233,
+   "headings": [
+    "Hazards and animals",
+    "Hazards",
+    "Animals",
+    "Travel cross-reference (Block 3)"
+   ]
+  },
+  {
+   "path": "World/Setting/ORGANIZATIONS.md",
+   "minBytes": 13959,
+   "headings": [
+    "Organizations and faction templates",
+    "ORG-01 Regional infrastructure contractor (optional name: CindrixOps)",
+    "ORG-02 Private security and logistics firm",
+    "ORG-03 Civic emergency volunteer network",
+    "ORG-04 Cindrix Corporation — corporate organization record",
+    "Approved brands and operating functions",
+    "Decision-making in play",
+    "Three-era organization record",
+    "GM procedure: use ORG-04 only when needed",
+    "Faction templates (four)",
+    "Criminal organization classification",
+    "Cross-era historical survival guardrail"
+   ]
+  },
+  {
+   "path": "World/Setting/REGIONS-AND-SETTLEMENTS.md",
+   "minBytes": 5632,
+   "headings": [
+    "Fictional regions and sample settlements",
+    "R1 Calder County",
+    "Fenwick (county seat)",
+    "Alder Crossing (farm town)",
+    "R2 Aldane Coast",
+    "Port Aldane",
+    "Kestrel Bay (fishing village)",
+    "R3 Ridgeback Highlands",
+    "Hollis Gap"
+   ]
+  },
+  {
+   "path": "data/dead-zone/DEAD-ZONE-CATALOGUE.json",
+   "minBytes": 1903456,
+   "topLevelKeys": [
+    "baselineYear",
+    "chains",
+    "commerceCoverage",
+    "counts",
+    "era",
+    "inventories",
+    "localItems",
+    "negotiatedBarterHolds",
+    "pricingCoverage",
+    "products",
+    "proprietorIdentities",
+    "schemaVersion",
+    "settlementPayments",
+    "settlementPricingProfiles",
+    "settlements",
+    "sharedProductSource",
+    "sourceMetadata",
+    "status",
+    "supplierOperations"
+   ]
+  },
+  {
+   "path": "data/dead-zone/commerce-channels.proposed.json",
+   "minBytes": 231212,
+   "topLevelKeys": [
+    "coverage",
+    "items",
+    "policy",
+    "schemaVersion",
+    "sources",
+    "status",
+    "totals"
+   ]
+  },
+  {
+   "path": "data/dead-zone/equipment-catalogue.proposed.json",
+   "minBytes": 253311,
+   "topLevelKeys": [
+    "baselineYear",
+    "legacyItems",
+    "localItems",
+    "policy",
+    "schemaVersion",
+    "sources",
+    "status"
+   ]
+  },
+  {
+   "path": "data/dead-zone/proprietor-identities.proposed.json",
+   "minBytes": 94574,
+   "topLevelKeys": [
+    "baselineYear",
+    "policy",
+    "proprietors",
+    "schemaVersion",
+    "sourceBlob",
+    "status"
+   ]
+  },
+  {
+   "path": "data/dead-zone/settlement-payments.proposed.json",
+   "minBytes": 60547,
+   "topLevelKeys": [
+    "baselineYear",
+    "policy",
+    "schemaVersion",
+    "settlements",
+    "sourceBlob",
+    "status"
+   ]
+  },
+  {
+   "path": "data/dead-zone/settlement-pricing.proposed.json",
+   "minBytes": 174192,
+   "topLevelKeys": [
+    "baselineYear",
+    "coverage",
+    "items",
+    "negotiatedBarterHolds",
+    "policy",
+    "schemaVersion",
+    "settlementProfiles",
+    "sources",
+    "status",
+    "totals"
+   ]
+  },
+  {
+   "path": "data/dead-zone/supplier-branches.json",
+   "minBytes": 61303,
+   "topLevelKeys": [
+    "approvedDate",
+    "baselineYear",
+    "chains",
+    "schemaVersion",
+    "settlements",
+    "source",
+    "status"
+   ]
+  },
+  {
+   "path": "data/dead-zone/supplier-master-inventories.json",
+   "minBytes": 383269,
+   "topLevelKeys": [
+    "inventories",
+    "localItems",
+    "schemaVersion",
+    "source",
+    "status"
+   ]
+  },
+  {
+   "path": "data/dead-zone/supplier-operations.proposed.json",
+   "minBytes": 240951,
+   "topLevelKeys": [
+    "baselineYear",
+    "branches",
+    "policy",
+    "schemaVersion",
+    "sources",
+    "status"
+   ]
+  }
+ ]
+}
