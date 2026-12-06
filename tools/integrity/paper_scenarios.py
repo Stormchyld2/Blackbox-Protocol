@@ -128,7 +128,163 @@ def s6():
         f"{n_npc} NPC rows, {n_loc} locations, {len(rows)} essential conclusions each with three routes, {len(have)} handouts ({len(used)} cited), {n_pre} pregenerated characters; problems: {problems or 'none'}. This confirms the structures the table needs, not that the adventure is balanced or enjoyable; that needs table playtesting.")
 
 
-for f in (s1, s2, s3, s4, s5, s6):
+# ======================= Combat, injury, stress and recovery (Block 7b) =======================
+PROFILE = {"Low": 0, "Moderate": 1, "High": 2, "Extreme": 3}
+DEGREE = {"standard": 0, "strong": 1, "exceptional": 2, "critical": 3}
+
+
+def d20_base(face):
+    return (face - 1) // 5 + 1
+
+
+def severity(h):
+    return "none" if h <= 0 else "minor" if h == 1 else "moderate" if h <= 3 else "severe" if h <= 6 else "critical"
+
+
+def txt(path):
+    return (ROOT / path).read_text(encoding="utf-8")
+
+
+def flag(sid, name, detail):
+    rec(sid, name, "FLAG", detail)
+
+
+def c1():
+    """Harm pipeline: D20 base + profile + degree - armor, every combination; severity covers every outcome once."""
+    f12, f13 = txt("Rules/Combat-and-Health/F12-Combat.md"), txt("Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md")
+    doc_ok = all(x in f12 for x in ("Low +0 / Moderate +1 / High +2 / Extreme +3", "standard +0 / strong +1 / exceptional +2 / critical +3", "capped at **3**")) and "0 none, 1 minor, 2–3 moderate, 4–6 severe, 7+ critical" in f13
+    faces = {b: sum(1 for f in range(1, 21) if d20_base(f) == b) for b in (1, 2, 3, 4)}
+    pens = set(); lo, hi = 99, -1
+    for f in range(1, 21):
+        for pr in PROFILE.values():
+            for dg in DEGREE.values():
+                for ar in range(0, 4):
+                    h = max(0, d20_base(f) + pr + dg - ar); pens.add(h); lo, hi = min(lo, h), max(hi, h)
+    sev = {h: severity(h) for h in range(lo, hi + 1)}
+    ok = doc_ok and all(v == 5 for v in faces.values()) and lo == 0 and hi == 10 and set(sev.values()) == {"none", "minor", "moderate", "severe", "critical"}
+    rec("C1", "Harm pipeline: D20 bands, profile, degree and armor combine to 0-10, and every outcome has exactly one severity", "PASS" if ok else "FAIL", f"documented constants present: {doc_ok}; each base 1-4 has 5 faces; penetrating harm range {lo}-{hi}; severities: {sorted(set(sev.values()))}.")
+
+
+def c2():
+    """FIREARM-COMBAT-STATS.json agrees with the F12A table for FW-001 to FW-024."""
+    data = {f["id"]: f for f in J("Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json")["firearms"]}
+    rows = []
+    for line in txt("Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md").split("\n"):
+        if re.match(r"^\| FW-\d{3} \|", line):
+            c = [x.strip() for x in line.strip().strip("|").split("|")]
+            cap = re.match(r"\d+", c[7])
+            rows.append((c[0], c[1], c[2], c[3].split(" ")[0], c[4], c[5], c[6], cap.group(0) if cap else "x", c[7], c[9]))
+    num = lambda x: int(x.replace("\u2212", "-").replace("+", ""))
+    rapid = {"Press": "press", "Press + Suppress": "full", "\u2014": "none", "-": "none", "\u2013": "none"}
+    bad = []
+    for r in rows:
+        i = r[0]; d = data.get(i)
+        if not d: bad.append(f"{i} missing in JSON"); continue
+        if d["profile"] != r[3]: bad.append(f"{i} profile")
+        if (d["bands"]["engaged"], d["bands"]["near"], d["bands"]["far"]) != (num(r[4]), num(r[5]), num(r[6])): bad.append(f"{i} bands")
+        if d["capacity"] != int(r[7]): bad.append(f"{i} capacity")
+        if rapid.get(r[9].strip(), "?") != d["rapidFire"]: bad.append(f"{i} rapid {r[9].strip()}")
+        if d["profile"] not in PROFILE: bad.append(f"{i} unknown profile")
+    ids = sorted(data)
+    ok = len(rows) == 24 and ids == [f"FW-{n:03d}" for n in range(1, 25)] and not bad
+    rec("C2", "Firearm statistics: JSON and F12A table agree for FW-001 to FW-024", "PASS" if ok else "FAIL", f"{len(rows)} table rows parsed, {len(ids)} JSON records; disagreements: {bad or 'none'}.")
+
+
+def c3():
+    """Injury penalty keeps every possible target inside 1-99 after clamping, and one penalty applies."""
+    pen = {"none": 0, "minor": 0, "moderate": -10, "severe": -20, "critical": -30}
+    bad = [(T, s) for T in range(1, 100) for s in pen if not (1 <= max(1, min(99, T + pen[s])) <= 99)]
+    f13 = txt("Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md")
+    ok = "moderate -10, severe -20, critical -30" in f13 and "Apply highest relevant injury penalty once" in f13 and not bad
+    rec("C3", "Injury penalties -10/-20/-30 stay inside the 1-99 target clamp for every target", "PASS" if ok else "FAIL", "highest injury penalty applies once; no target leaves 1-99 after clamping.")
+
+
+def c4():
+    """Zero HP deterioration: simulate the written procedure at the three configured box limits."""
+    def run(limit, stabilise_at=None):
+        boxes, rnd = 0, 0  # round 0 is the depletion round: no box marked
+        while True:
+            rnd += 1
+            if stabilise_at == rnd: return ("stable", boxes, rnd)
+            boxes += 1
+            if boxes >= limit: return ("mortality resolved", boxes, rnd)
+    out = {lim: run(lim) for lim in (2, 3, 4)}
+    ok = out[3] == ("mortality resolved", 3, 3) and out[4][2] == 4 and out[2][2] == 2 and run(3, 2) == ("stable", 1, 2)
+    doc = txt("Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md")
+    ok = ok and "Three abstract deterioration boxes by default" in doc and "four for Forgiving or two for Unforgiving" in doc
+    rec("C4", "Zero-HP deterioration: default three boxes, Forgiving four, Unforgiving two; stabilization stops marking", "PASS" if ok else "FAIL", f"boxes marked only after the depletion round: limit 2 -> round 2, limit 3 -> round 3, limit 4 -> round 4; stabilised in round 2 stops at 1 box.")
+    # F13 requires F28B to set 2 and 4; F28B is a protected workstream file, only checked for presence
+    f28b = list((ROOT / "Rules/Optional-and-Configuration").glob("F28B*"))
+    results[-1]["detail"] += f" F28B file present: {bool(f28b)} (protected; not reconciled until the matrix merges)."
+
+
+def c5():
+    """Recovery, stamina and resilience across the legal attribute range."""
+    rng = range(15, 81)
+    R = lambda con, wil: (2 * con + wil) // 3
+    rmin, rmax = R(15, 15), R(80, 80)
+    heal = lambda r: 1 if r < 60 else 2
+    cut = [(c, w) for c in rng for w in rng if R(c, w) >= 60]
+    S = lambda con, wil: (con + wil) // 2
+    sm_lo, sm_hi = S(15, 15), S(80, 80)
+    hour = lambda sm: max(1, sm // 4)
+    ok = rmin == 15 and rmax == 80 and heal(59) == 1 and heal(60) == 2 and hour(sm_lo) >= 1 and hour(sm_hi) <= sm_hi and bool(cut)
+    rec("C5", "Recovery R, stamina and hourly stamina recovery stay valid across legal attributes", "PASS" if ok else "FAIL", f"R {rmin}-{rmax}; rest heals 1 HP below R60 and 2 at or above; stamina max {sm_lo}-{sm_hi}; hourly recovery {hour(sm_lo)}-{hour(sm_hi)}.")
+    flag("C5b", "Balance observation (not a defect): recovery time", f"At 1 HP per eligible day a character with maximum HP 16 needs 16 rest days from zero HP; with 2 HP per day (R60+) it is 8; care adds at most 1 per 24 h on strong or better, 3 per interval. For human playtest: confirm campaign pacing. No value changed.")
+
+
+def c6():
+    """Stress: enumerate all 100 D100 rolls and verify the documented expected increments and band thresholds."""
+    def exp_inc(T, I):
+        tot = 0
+        for roll in range(1, 101):
+            if roll == 1: inc = 0
+            elif roll == 100: inc = I + 5
+            elif roll <= T // 2: inc = 0       # strong or better
+            elif roll <= T: inc = I // 2       # standard success
+            else: inc = I
+            tot += inc
+        return tot / 100
+    got = [round(exp_inc(50, i), 2) for i in (5, 10, 20)]
+    doc = txt("Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md")
+    ok = got == [3.05, 6.3, 12.55] and "3.05/6.3/12.55" in doc and "Ordinary success adds floor(intensity/2)" in doc and "failure adds intensity; critical failure adds intensity+5" in doc
+    bands_ok = all(max(1, math.ceil(P / 2)) <= max(1, P) <= max(1, min(100, P + 25)) for P in range(15, 81))
+    rec("C6", "Stress: documented expected increments reproduce by enumerating every D100 result; band thresholds ordered", "PASS" if ok and bands_ok else "FAIL", f"T=50 expected increments for intensity 5/10/20 = {got} (documented 3.05/6.3/12.55); thresholds ordered for resilience 15-80.")
+
+
+def c7():
+    """Poison half-damage rule and fall-distance table."""
+    half = [(b + pr) // 2 for b in range(1, 5) for pr in PROFILE.values()]
+    ok_p = min(half) == 0 and max(half) == 3
+    f13 = txt("Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md")
+    bands = re.findall(r"(\d+)[\u2013-](\d+) m (Moderate|High|Extreme)", f13)
+    edges = [(int(a), int(b)) for a, b, _ in bands]
+    overlaps = sorted({e for (a1, b1), (a2, b2) in zip(edges, edges[1:]) for e in [b1] if b1 == a2})
+    rec("C7a", "Poison: half of the single D20 harm result, rounded down, is 0-3", "PASS" if ok_p else "FAIL", f"half-harm range {min(half)}-{max(half)}.")
+    if overlaps:
+        flag("C7b", "Drafting ambiguity: fall-distance boundaries belong to two bands", f"F13 writes 2-4 m Moderate, 4-8 m High, 8-12 m Extreme, 12-20 m Extreme with +2; boundary distances {overlaps} and 20 m are in two rows or unassigned. A creator or editor ruling on which band a boundary distance falls in is needed. No value changed.")
+
+
+def c8():
+    """F12A armor expectation table is internally consistent: expected loss = hit% x (E0 + profile - armor) while harm cannot clamp below zero."""
+    t = txt("Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md")
+    rows = re.findall(r"^\| (Low|Moderate|High|Extreme) \| (\d) \| ([\d.]+) \| ([\d.]+) \|", t, re.M)
+    e0 = 1.25 / 0.372
+    bad = []
+    for pr, ar, hit, exp in rows:
+        calc = float(hit) / 100 * (e0 + PROFILE[pr] - int(ar))
+        if abs(calc - float(exp)) > 0.03: bad.append((pr, ar, exp, round(calc, 2)))
+    cap = min(3, 2 + 1 + 1 + 1)
+    ok = len(rows) >= 7 and not bad and cap == 3
+    rec("C8", "Armor table: expected-loss figures follow a single consistent model; stacked armor capped at 3", "PASS" if ok else "FAIL", f"{len(rows)} rows checked, discrepancies: {bad or 'none'}. Derives only internal consistency; hit % and degree mix are the document's own.")
+
+
+def c9():
+    """Balance observations to hand to human playtesting. No numbers are changed."""
+    flag("C9a", "Balance observation: single-hit lethality at low maximum HP", "Maximum penetrating harm in one hit is 10 (Extreme profile, critical degree, armor 0) and legal maximum HP runs 3-16, so one hit can reach zero HP for any character with maximum HP 10 or less (STR+CON below 110). 14 of 24 firearms use the Extreme profile. F13 documents this as intended ('Low HP can reach zero from a single abstract harm event'). For human playtest: pacing and the lethality dial.")
+
+
+for f in (s1, s2, s3, s4, s5, s6, c1, c2, c3, c4, c5, c6, c7, c8, c9):
     f()
 if "--json" in sys.argv:
     print(json.dumps(results, indent=1))

@@ -209,6 +209,51 @@
   "desc": "restore the retired table heading into active MANUAL-CHARTS"
  },
  {
+  "id": "M25",
+  "file": "Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json",
+  "op": "replace",
+  "old": "\"profile\": \"High\"",
+  "new": "\"profile\": \"Low\"",
+  "expect": "caught",
+  "desc": "change a firearm harm profile in the JSON only"
+ },
+ {
+  "id": "M26",
+  "file": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
+  "op": "replace",
+  "old": "floor(intensity/2)",
+  "new": "floor(intensity/3)",
+  "expect": "caught",
+  "desc": "change ordinary-success stress increment text"
+ },
+ {
+  "id": "M27",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "4\u20136 severe, 7+ critical",
+  "new": "4\u20135 severe, 6+ critical",
+  "expect": "caught",
+  "desc": "change injury severity thresholds"
+ },
+ {
+  "id": "M28",
+  "file": "Rules/Combat-and-Health/F12-Combat.md",
+  "op": "replace",
+  "old": "capped at **3** total",
+  "new": "capped at **4** total",
+  "expect": "caught",
+  "desc": "change the stacked-armor cap"
+ },
+ {
+  "id": "M29",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "Three abstract deterioration boxes by default",
+  "new": "Four abstract deterioration boxes by default",
+  "expect": "caught",
+  "desc": "change default deterioration boxes"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
