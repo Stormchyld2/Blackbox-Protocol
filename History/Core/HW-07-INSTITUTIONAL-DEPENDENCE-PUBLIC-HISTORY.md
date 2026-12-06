@@ -19,8 +19,6 @@ The Harrowgate Affair of 2016 exposed unlawful monitoring by a contractor. Techn
 
 For affected civilians, the affair was a violation of their rights, not simply an administrative dispute. For public authorities, it raised questions about how activities could be reviewed when responsibility was divided among several institutions.
 
-The following year's Fragmentation Audit was conducted under restricted arrangements. Public summaries and subsequent reporting established its broad finding that no single authority could produce a complete account of the systems inherited from earlier continuity programs. Its detailed findings were not made generally available.
-
 ### Reform and recovery
 
 Public debates during 2018–2019 produced contract cancellations and stronger disclosure requirements in some jurisdictions. Other organizations retained existing arrangements while making improvements. The history of reform was uneven rather than uniformly unsuccessful.
@@ -43,4 +41,4 @@ The longer-term consequences of international assistance are another aspect of i
 
 ## Editorial boundary
 
-Player-safe companion to HW-07. Public audit summaries do not disclose its restricted inventory or particular installations. Internal institutional relationships, Continuity Zero, restricted follow-up projects and classified evidence remain GM-only. New public events are working fictional history. No future collapse is established.
+Player-safe companion to HW-07. Restricted historical events, internal institutional relationships and classified evidence remain GM-only; public accounts do not establish their existence or findings. New public events are working fictional history. No future collapse is established.
