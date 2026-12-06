@@ -81,7 +81,7 @@
   },
   {
    "path": "Development/DESIGN-NOTES.md",
-   "minBytes": 256827,
+   "minBytes": 256993,
    "headings": [
     "Blackbox Protocol — Design Notes and Decision Register",
     "Immediate discussion: starting occupations (F08)",
@@ -2269,7 +2269,7 @@
   },
   {
    "path": "Rules/README.md",
-   "minBytes": 11849,
+   "minBytes": 12032,
    "headings": [
     "Blackbox Protocol — rules document index",
     "Authoring and production entry points",

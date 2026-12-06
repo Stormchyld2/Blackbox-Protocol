@@ -1475,6 +1475,8 @@ Approved creative directions 2026-11-25 — user:
 Status as of the 2026-11-24 review. Homebrew Creator's Guide: mostly ready (needs F30 licensing and data formats). GM Handbook: advisory chapters ready (needs world-state thresholds, faction and event procedures). Investigation Handbook: partly (needs 3.2 and clue procedures). Transition Handbook: partly (needs 5.1–5.6). Core Rulebook, Quick-Start Rules, Equipment Compendium, Survival Handbook, Signal Lost, Dead Zone, Zero Day and Anomaly Compendium: blocked on sections 2–8 and on Zero Day's plot, NPCs and clue graph and on anomaly definitions.
 
 
+> **Rule owner (2026-12-06):** the section below is owned by `Rules/Foundation/R01-R06-CORE-RESOLUTION.md`. It is retained here verbatim for provenance; a test requires the two copies to match.
+
 ## Core resolution specification — audit items 2.1–2.6
 Status: delegated working rules, subject to playtest. Owns universal resolution; combat, psychology and project-specific systems reference these rules rather than duplicate them.
 ### R01 Direct attribute checks

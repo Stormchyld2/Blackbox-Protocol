@@ -306,6 +306,16 @@
      "path": "Resources/Reference/MANUAL-CHARTS.md",
      "pattern": "\\+30,\\s?\\+20,\\s?\\+10,\\s?0,\\s?-10,\\s?-20,\\s?-30,\\s?-40",
      "flags": "i"
+    },
+    {
+     "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+     "pattern": "\\+30 very easy,\\s*\\+20 easy,\\s*\\+10 favorable,\\s*0 standard,\\s*-10 challenging,\\s*-20 difficult,\\s*-30 severe,\\s*-40 extreme",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+     "pattern": "Clamp final target 1–99 only after sum",
+     "flags": "i"
     }
    ],
    "forbidden": []
@@ -337,6 +347,11 @@
     {
      "path": "Resources/Reference/MANUAL-CHARTS.md",
      "pattern": "Critical success",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+     "pattern": "exceptional max\\(0,floor\\(T/5\\)-1\\)%",
      "flags": "i"
     }
    ],

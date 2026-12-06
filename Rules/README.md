@@ -105,6 +105,7 @@ Historical validation and balance reports; not independent game rules.
 ## Other important locations
 
 - [Foundation](Foundation/) — identity and setting foundations.
+- [R01-R06-CORE-RESOLUTION.md](Foundation/R01-R06-CORE-RESOLUTION.md) — rule owner for universal resolution (R01–R06): checks, assistance and retries, difficulty ladder, circumstance D20, pressure, probability.
 - [Character sheet and trackers](../Resources/Character-Sheets/) — regenerated and CI-validated 2026-12-03; physical print test needed.
 - [Block 2 decision sheet](../Development/Audits/BLOCK2-PROVISIONAL-ITEMS-DECISION-SHEET.md) — historical decision evidence; later approvals supersede open rows.
 - [GM support](../Resources/GM-Support/) — at-table quick references and tools; GM-11 random tables, GM-12 rewards, GM-13 handouts, GM-14 first-session checklist and GM-15 resolution desk reference with an example of play are proposed additions.
