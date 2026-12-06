@@ -1,0 +1,474 @@
+{
+ "schemaVersion": 1,
+ "purpose": "Constants that more than one canonical document states. Each required pattern must still match in its document; no document in scope may state a contradictory value. Update a constant only with creator approval and change every document in the same commit.",
+ "constants": [
+  {
+   "id": "starting-funds",
+   "description": "Blackbox Protocol starting funds are $2,500 total (F07.1 7.1.13). Signal Lost and Dead Zone are undefined and must not be given a number without creator approval.",
+   "required": [
+    {
+     "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+     "pattern": "\\$2,500",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "\\$2,500",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
+     "pattern": "\\$2,500",
+     "flags": "i"
+    },
+    {
+     "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+     "pattern": "\\$2,500",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+     "pattern": "\\$2,500",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/GM-Support/GM-10-ECONOMY-SCARCITY-AND-MONTHLY-FINANCES.md",
+     "pattern": "\\$2,500",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
+     "pattern": "\\$2,500",
+     "flags": "i"
+    }
+   ],
+   "forbidden": [
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "\\$(?!2,500\\b)\\d[\\d,]*\\s+total accessible",
+     "note": "a different starting-funds total"
+    },
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "(?:Signal Lost|Dead Zone) starting funds[^.\\n]{0,30}\\$\\d",
+     "note": "a Signal Lost or Dead Zone starting-funds number (undecided)"
+    }
+   ]
+  },
+  {
+   "id": "attribute-allocation",
+   "description": "Seven attributes start at 30, 140 points to spend, reclaim up to 15, total exactly 350, each 15-80 at creation.",
+   "required": [
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "\\*\\*30\\*\\*",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "\\*\\*140\\*\\*",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "\\*\\*350\\*\\*",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "\\*\\*15 to 80\\*\\*",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+     "pattern": "\\*\\*140\\*\\*",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+     "pattern": "\\*\\*350\\*\\*",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+     "pattern": "\\b140 additional points",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+     "pattern": "350",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/Reference/MANUAL-CHARTS.md",
+     "pattern": "350",
+     "flags": "i"
+    }
+   ],
+   "forbidden": [
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "15\\s*(?:to|[–-])\\s*(?!80\\b)\\d{2,3}\\s*(?:at creation|creation limit)",
+     "note": "a different creation range"
+    },
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "attributes?[^.\\n|]{0,40}(?:total|totals|sum)[^.\\n|]{0,12}\\b(?!350\\b)3\\d\\d\\b",
+     "note": "a different attribute total"
+    }
+   ]
+  },
+  {
+   "id": "era-dates",
+   "description": "Core 2026-2030, Signal Lost 2031-2045, Dead Zone 2046 onward.",
+   "required": [
+    {
+     "path": "Rules/Foundation/F02-SETTING-STRUCTURE.md",
+     "pattern": "2026\\s*[–-]\\s*2030",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/Foundation/F02-SETTING-STRUCTURE.md",
+     "pattern": "2031\\s*[–-]\\s*2045",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/Foundation/F02-SETTING-STRUCTURE.md",
+     "pattern": "2046",
+     "flags": "i"
+    },
+    {
+     "path": "README.md",
+     "pattern": "2026\\s*[–-]\\s*2030",
+     "flags": "i"
+    },
+    {
+     "path": "README.md",
+     "pattern": "2031\\s*[–-]\\s*2045",
+     "flags": "i"
+    },
+    {
+     "path": "README.md",
+     "pattern": "2046",
+     "flags": "i"
+    },
+    {
+     "path": "Development/HANDOFF-PROMPT.md",
+     "pattern": "2026\\s*[–-]\\s*2030",
+     "flags": "i"
+    },
+    {
+     "path": "Development/HANDOFF-PROMPT.md",
+     "pattern": "2031\\s*[–-]\\s*2045",
+     "flags": "i"
+    },
+    {
+     "path": "Development/HANDOFF-PROMPT.md",
+     "pattern": "2046",
+     "flags": "i"
+    }
+   ],
+   "forbidden": [
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "Signal Lost[^.\\n|]{0,25}\\b20\\d\\d\\s*[–-]\\s*(?!2045\\b)20\\d\\d",
+     "note": "a different Signal Lost end year"
+    },
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "Core[^.\\n|]{0,15}\\b2026\\s*[–-]\\s*(?!2030\\b)20\\d\\d",
+     "note": "a different Core end year"
+    },
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "Signal Lost[^.\\n|]{0,25}\\b(?!2031\\b)20\\d\\d\\s*[–-]\\s*2045",
+     "note": "a different Signal Lost start year"
+    },
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "Dead Zone[^.\\n|]{0,30}(?:begins|starts|starting)\\b[^.\\n|]{0,12}\\b(?!2046\\b)20\\d\\d\\b",
+     "note": "a different Dead Zone start year"
+    }
+   ]
+  },
+  {
+   "id": "difficulty-ladder",
+   "description": "R03 ladder: +30 very easy to -40 extreme; final target clamped 1-99 after summing.",
+   "required": [
+    {
+     "path": "Publications/Players-Handbook/Chapters/02-resolution.md",
+     "pattern": "very easy[^\\n]{0,30}\\+30",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/02-resolution.md",
+     "pattern": "extreme[^\\n]{0,30}[−-]\\s?40",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/02-resolution.md",
+     "pattern": "1\\s*[–-]\\s*99",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
+     "pattern": "very easy[^\\n]{0,30}\\+30",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
+     "pattern": "extreme[^\\n]{0,30}[−-]\\s?40",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
+     "pattern": "1\\s*[–-]\\s*99",
+     "flags": "i"
+    },
+    {
+     "path": "Development/DESIGN-NOTES.md",
+     "pattern": "\\+30 very easy,\\s*\\+20 easy,\\s*\\+10 favorable,\\s*0 standard,\\s*-10 challenging,\\s*-20 difficult,\\s*-30 severe,\\s*-40 extreme",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/Reference/MANUAL-CHARTS.md",
+     "pattern": "\\+30,\\s?\\+20,\\s?\\+10,\\s?0,\\s?-10,\\s?-20,\\s?-30,\\s?-40",
+     "flags": "i"
+    }
+   ],
+   "forbidden": []
+  },
+  {
+   "id": "degrees-of-success",
+   "description": "Critical success on 01; exceptional to floor(T/5); strong to floor(T/2); standard to T; critical failure on 100.",
+   "required": [
+    {
+     "path": "Publications/Players-Handbook/Chapters/02-resolution.md",
+     "pattern": "floor\\(T\\s?/\\s?5\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/02-resolution.md",
+     "pattern": "floor\\(T\\s?/\\s?2\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
+     "pattern": "floor\\(T\\s?/\\s?5\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
+     "pattern": "floor\\(T\\s?/\\s?2\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/Reference/MANUAL-CHARTS.md",
+     "pattern": "Critical success",
+     "flags": "i"
+    }
+   ],
+   "forbidden": []
+  },
+  {
+   "id": "derived-statistics",
+   "description": "Health, stamina, resilience, initiative and initiative modifier formulas.",
+   "required": [
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "floor\\(\\(STR\\+CON\\)/10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "stamina=floor\\(\\(CON\\+WIL\\)/2\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "resilience=floor\\(\\(WIL\\+CON\\)/2\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "initiative=floor\\(\\(DEX\\+PER\\)/2\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "IM=floor\\(\\(Initiative[−-]50\\)/10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/Reference/MANUAL-CHARTS.md",
+     "pattern": "floor\\(\\(DEX\\+PER\\)/2\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/Reference/MANUAL-CHARTS.md",
+     "pattern": "floor\\(\\(STR\\s?\\+\\s?CON\\)\\s?/\\s?10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Resources/GM-Support/GM-02-COMBAT-AND-ENCOUNTER-REFERENCE.md",
+     "pattern": "floor\\(\\(Initiative [−-] 50\\)/10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
+     "pattern": "P=floor\\(\\(effective WIL\\+effective CON\\)/2\\)",
+     "flags": "i"
+    }
+   ],
+   "forbidden": []
+  },
+  {
+   "id": "occupational-budgets",
+   "description": "Occupational points total 100: BP primary 100 (30/25/20/15/10); SL 80 (25/20/15/10/10) plus one secondary 20; DZ 60 (20/15/10/10/5) plus two secondary 20 each; per-skill occupational cap 30; creation ceiling 85.",
+   "required": [
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "BP primary 100 \\(30/25/20/15/10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "SL primary 80 \\(25/20/15/10/10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "DZ primary 60 \\(20/15/10/10/5\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+     "pattern": "100 \\(30 / 25 / 20 / 15 / 10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+     "pattern": "80 \\(25 / 20 / 15 / 10 / 10\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+     "pattern": "60 \\(20 / 15 / 10 / 10 / 5\\)",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "underlying creation cap 85",
+     "flags": "i"
+    },
+    {
+     "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
+     "pattern": "at most \\*\\*30\\*\\*",
+     "flags": "i"
+    }
+   ],
+   "forbidden": []
+  },
+  {
+   "id": "competency-budgets",
+   "description": "Personal competency budget BP 10, SL 15, DZ 20; cost = complexity x [M(L)-M(O)] with M(L)=2^(L-1).",
+   "required": [
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "BP\\s?10\\s?/\\s?SL\\s?15\\s?/\\s?DZ\\s?20",
+     "flags": "i"
+    },
+    {
+     "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
+     "pattern": "M\\(L\\)=2\\^\\(L-1\\)",
+     "flags": "i"
+    }
+   ],
+   "forbidden": []
+  },
+  {
+   "id": "survival-ration",
+   "description": "One abstract ration unit of food and one of water per character per day (F20, GM-09).",
+   "required": [
+    {
+     "path": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
+     "pattern": "1 ration unit per character per day",
+     "flags": "i"
+    }
+   ],
+   "forbidden": []
+  }
+ ]
+}
