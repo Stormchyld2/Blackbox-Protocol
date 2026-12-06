@@ -35,3 +35,6 @@ GM manuscript: GM role, first session, Session Zero, adjudication, investigation
 
 ## Outstanding verification
 Exact F28 preset, full owning-rule cross-reference audit, existing tutorial review, pregen mechanical validation, manuscript assembly, rights/accessibility, paper-only human playtest and release approval remain outstanding. QS01 is not closed until source reconciliation and CI are verified. No claim of completed manuscripts or software verification.
+
+## Editorial and layout reference approach
+Creator authorizes using Dungeons & Dragons and other TTRPG quick-start guides as inspiration for teaching sequence, information hierarchy, examples, reference tables, navigation, printable aids and introductory scenario presentation. Candidate comparative references: D&D, Call of Cthulhu, Delta Green, Traveller, Twilight: 2000, Cyberpunk RED, Pathfinder and Alien RPG. These are proposed research targets, not a completed review. Study legitimately accessible editions and record source/edition and transferable editorial lessons before layout production. Preserve Blackbox Protocol's original prose, mechanics, branding, approved covers and publication standards; do not copy third-party text, artwork, distinctive page designs or proprietary assets. External references are editorial inspiration, never canonical rules authority.
