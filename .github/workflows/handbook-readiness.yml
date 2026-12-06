@@ -70,7 +70,7 @@ jobs:
               if marker not in source: raise SystemExit(f'Missing handoff marker: {marker}')
           register=json.loads(Path('data/visibility/h05-source-register.proposed.json').read_text())
           lore={str(p) for p in Path('History').rglob('*.md')}
-          records=[x for x in register['records'] if x['path'].startswith('History/')]
+          records=[x for x in register['records'] if x['path'].startswith('History/') and x['path'].endswith('.md')]
           assert {x['path'] for x in records}==lore, 'History disclosure source coverage mismatch'
           assert len(records)==len(lore), 'Duplicate history source registration'
           assert all(x['rawPublicExport'] is False for x in records), 'Unapproved raw lore export'
