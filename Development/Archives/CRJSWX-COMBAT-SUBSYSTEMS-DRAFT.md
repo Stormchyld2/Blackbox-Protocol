@@ -2,9 +2,9 @@
 
 # Combat subsystems — draft (2026-11-25)
 
-**Status: DRAFT for Jason's review. Nothing here is approved.** Every number is provisional and comes from simulation only ([tools/playtest_sim/sim_missing_combat.py](../tools/playtest_sim/sim_missing_combat.py), output in [out_sim_missing_combat.md](../tools/playtest_sim/out_sim_missing_combat.md)). No approved section of DESIGN-NOTES, F12, F13 or the SRD is changed. Once a ruling is made, the approved wording goes into DESIGN-NOTES 4.x and F12/F13 as the single authoritative source and this file becomes history.
+**Status: DRAFT for Jason's review. Nothing here is approved.** Every number is provisional and comes from simulation only ([tools/playtest_sim/sim_missing_combat.py](crjswx/sim_missing_combat.py), output in [out_sim_missing_combat.md](crjswx/out_sim_missing_combat.md)). No approved section of DESIGN-NOTES, F12, F13 or the SRD is changed. Once a ruling is made, the approved wording goes into DESIGN-NOTES 4.x and F12/F13 as the single authoritative source and this file becomes history.
 
-Fills the six Priority 3 gaps from [PLAYTEST-SIMULATION-1.md](PLAYTEST-SIMULATION-1.md): grappling, chases, reloading, rapid fire, falling and poison.
+Fills the six Priority 3 gaps from [PLAYTEST-SIMULATION-1.md](../Playtesting/PLAYTEST-SIMULATION-1.md): grappling, chases, reloading, rapid fire, falling and poison.
 
 ## Ground rules every draft follows
 
