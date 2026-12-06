@@ -71,3 +71,33 @@ Guided core means teach the existing required procedure; Core means retain all a
 
 ### Remaining configuration closure
 For each owner, enumerate actual optional module IDs, approved preset assignments, applicability, required records, dependencies, incompatibilities and migration effects. Unassigned options remain unassigned; no automatic activation. Validate each assignment against the owning rule and dated approval before software consumption. This coverage register is not yet an executable preset manifest or a completed exhaustive module matrix.
+
+
+## F28.1 — Character systems reconciliation (2026-12-06)
+Source review: F07.1, F07.2–12, F07A/B, F08, F09/B, F10/A/B/C on main. This detailed mapping supersedes the generic character-family rows above. Guided means presentation only; all applicable approved rules and records remain intact. P means proposed and not activated by any official preset. Optional means a documented choice, not automatic activation.
+
+| Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
+|---|---|---|---|---|---|---|
+| F07 creation and validation | Guided or validated pregen | Guided | Full | Full | Full | Full; authorized campaign restrictions |
+| F07A starting age | Standard | Standard | Standard | Standard | Standard | Standard |
+| F08 occupations and grants | Guided selection | Full | Full | Full | Full | Authorized catalogue choices |
+| F09 skills, competencies, specializations | Guided | Full | Full | Full | Full | Full |
+| F10 skill and attribute advancement; F10B approved checkpoints | When earned | Same | Same | Same | Same | Same |
+| F09/F10/F10C training and assessment | When undertaken | Same | Same | Same | Same | Same |
+| F10 era adaptation and career history | When applicable | Same | Same | Same | Same | Same |
+| F10 disuse review | Off | Off | Off | Optional | Optional | Optional Advanced/Simulation detail |
+| F07A identity prompts | Optional narrative | Optional narrative | Optional narrative | Optional narrative | Optional narrative | Optional narrative |
+| F07A mortality alternatives | Independent | Independent | Independent | Independent | Independent | Independent |
+| F07A long-campaign aging and detailed succession procedures | P | P | P | P | P | P |
+| F07B language calibration and detailed procedure | P | P | P | P | P | P |
+| F09B skill examples | P | P | P | P | P | P |
+| F10A detailed downtime/objective procedures | P | P | P | P | P | P |
+| F10B proposed evidence reuse and detailed ledger fields; F10 correction addendum | P | P | P | P | P | P |
+
+**Required records and dependencies.** F07: ruleset/era, identity, age and elected trade, seven attributes totaling 350 (15–80 at creation), derived statistics, allocation provenance, occupation IDs and qualifications, grants, skills, competencies, specializations, resources and validation. F08/F09: occupation and competency catalogue IDs, prerequisite or scoped approved equivalency evidence, acquisition route, level, costs and grant provenance. Preserve era-specific occupation budgets BP100/SL80/DZ60 and personal competency budgets BP10/SL15/DZ20; secondary background and personal skill allocations follow F07/F08. No preset grants fresh creation points on transition. Starting funds BP $2,500 total; SL/DZ placeholders are not defaults. F07A age trade is a player choice within standard creation, including the age-50+ one-skill 25-point exception within the 100-point personal pool and 85 ceiling. F09 underlying skill base is floor(attribute/2), creation cap85, advancement cap99; no global CDR gate.
+
+F10/F10C: retain underlying values, eligible marks, actual hours, nonstacking credit mode (1/1.25/1.5/1.75/2), effective hours, project target, prerequisites, slots, evidence, assessment and earned CDR. Intensive requires preapproval and qualified supervision/resources. CDR is earned only on approved completion and affects extra learning slots, not level eligibility. F11 supplies elapsed time; no duplicate credit. F10B approved 20-active-hour monthly floor, 30-day sustained development, skill-before-attribute order and consecutive nominations apply unchanged. Proposed detailed ledger schema and failed-check evidence reuse restriction are not ratified here. Disuse review after six months is optional Advanced/Simulation contextual unfamiliarity, with optional -5 contextual penalty; never underlying skill loss. Custom may select that existing detail, not invent a new penalty.
+
+F07A Gentle/No death selections depend on F13/F28B and recorded preplay agreement; detailed F13A lingering injury remains proposed. Language belongs on the printed sheet by owner ruling; do not turn provisional language hours or ratings into approved numerical rules. F10A scope approval is not procedure approval; ordinary activities still use existing F10/F11/F16–F24 owners. No objective reward, XP or additional learning pool.
+
+**Continuity:** retain character identity, attributes, skills, competencies, CDR, hours, qualifications, resources, career history and applicable deficits on preset changes; disabling disuse ends future optional reviews, not historical facts. Guided pregens transfer without recreation. No mandatory new numerical setting is introduced. The one-for-one occupation alternative rule is retained at its F07 owner; unresolved EQ-052 publication wording is not resolved by this matrix. Human workload/playtest and production manifest integration remain separate gates.
