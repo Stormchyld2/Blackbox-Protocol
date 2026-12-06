@@ -191,6 +191,24 @@
   "desc": "overstuff a Blackbox Protocol kit so it exceeds the $2,500 starting funds"
  },
  {
+  "id": "M23",
+  "file": "Development/Archives/EQUIPMENT-CATALOGUE-RESEARCH-LEDGER-HISTORY-2026-11-25.md",
+  "op": "replace",
+  "old": "Searched 2026-11-25",
+  "new": "Searched 2026-11-26",
+  "expect": "caught",
+  "desc": "alter archived equipment research ledger text"
+ },
+ {
+  "id": "M24",
+  "file": "Resources/Reference/MANUAL-CHARTS.md",
+  "op": "replace",
+  "old": "### Source table 9 (retired, moved)",
+  "new": "### Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)",
+  "expect": "caught",
+  "desc": "restore the retired table heading into active MANUAL-CHARTS"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

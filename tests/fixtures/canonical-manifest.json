@@ -1869,7 +1869,7 @@
   },
   {
    "path": "Resources/Reference/MANUAL-CHARTS.md",
-   "minBytes": 14233,
+   "minBytes": 14104,
    "headings": [
     "Manual chart register",
     "MC-01 Catalogue coverage (Core, Signal Lost, Dead Zone)",
@@ -1888,7 +1888,7 @@
     "Source table 6: CDR and capacity",
     "Source table 7: CDR and capacity",
     "Source table 8: Eligibility and prerequisite efficiency",
-    "Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)",
+    "Source table 9 (retired, moved)",
     "MC-09 Occupation reference tables",
     "MC-10 Other illustration briefs",
     "MC-11 Universal competency modifier (Core)",
@@ -2704,13 +2704,12 @@
   },
   {
    "path": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
-   "minBytes": 116238,
+   "minBytes": 114942,
    "headings": [
     "Equipment catalogue — initial list and research ledger",
     "Two layers, kept separate",
     "Availability codes",
-    "Historical research ledger (superseded by estimation policy)",
-    "Historical verification note",
+    "Amendment history (moved)",
     "Estimation policy (approved 2026-11-25)",
     "Items (145 in this first list)",
     "Communications",
@@ -2903,7 +2902,7 @@
   },
   {
    "path": "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md",
-   "minBytes": 17554,
+   "minBytes": 18048,
    "headings": [
     "BLACKBOX PROTOCOL: CORE — WORLD & CAMPAIGN FOUNDATION",
     "1. The playable promise",

@@ -14,6 +14,31 @@
    "blockBytes": 7523,
    "pointerHeading": "## Amendment history (moved)",
    "date": "2026-12-06"
+  },
+  {
+   "id": "MV-02",
+   "activeFile": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
+   "archiveFile": "Development/Archives/EQUIPMENT-CATALOGUE-RESEARCH-LEDGER-HISTORY-2026-11-25.md",
+   "movedHeadings": [
+    "## Historical research ledger (superseded by estimation policy)",
+    "## Historical verification note"
+   ],
+   "blockSha256": "affa203ac66a32cf8fbfe1d1cbd471473f75aff108218cd05fc7535b6ab91e3e",
+   "blockBytes": 1874,
+   "pointerHeading": "## Amendment history (moved)",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "MV-03",
+   "activeFile": "Resources/Reference/MANUAL-CHARTS.md",
+   "archiveFile": "Development/Archives/MANUAL-CHARTS-RETIRED-CCDD19-TABLE-2026-12-06.md",
+   "movedHeadings": [
+    "### Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)"
+   ],
+   "blockSha256": "d45862afb0f1ed8b314962c2fba05bf0e59f65c2136cd0c02a503d5fd415014d",
+   "blockBytes": 455,
+   "pointerHeading": "### Source table 9 (retired, moved)",
+   "date": "2026-12-06"
   }
  ]
 }
