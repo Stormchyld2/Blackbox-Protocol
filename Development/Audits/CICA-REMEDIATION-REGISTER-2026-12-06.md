@@ -82,3 +82,9 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 ## Block 2, 3 and rulings log (2026-12-06)
 - Block 2 (PR #52, merged): documentation and link corrections; catalogue authority index; creator ruling classifying `EQUIPMENT-CATALOGUE.md` as an authoritative supporting equipment reference, with the availability legend and per-era access procedure owned by `Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md`.
 - Block 3 (PR #53): disclosure coverage, ratchet baseline and exception register. Creator ruling: Project Looking Glass and the Blackbox Architecture are not public knowledge in 2026; the 1991 Initiative's authorization, scope and operations stay classified. 05A, 03A and the Foundation mystery hook were reconciled; GM history unchanged. Files still carrying mentions are listed as `under_review` in `data/visibility/disclosure-exceptions.proposed.json` and are not approved.
+
+## D4 log (Dead Zone BVU economy, 2026-12-06)
+
+- **Status: REQUIRES CREATOR DECISION (partly).** Creator approved the unit, market multipliers, 75% merchant buy-back, condition factors and rounding. Implementation and verification are pending.
+- Record: `Development/Audits/D4-DEAD-ZONE-BVU-ECONOMY-2026-12-06.md`; arithmetic `tools/integrity/bvu.py`; test `tests/canonical-integrity-bvu.test.mjs`.
+- Open: BVU reference prices not assigned (no method given); R1/R2 scarcity and settlement-factor overlap; condition mapping (Good/Fair split); three exploit observations (free tiny-item round trip, splitting, cross-market arbitrage). No number changed. Historical catalogue applicability remains a separate pending decision.
