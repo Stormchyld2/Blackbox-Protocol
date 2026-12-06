@@ -15,7 +15,7 @@ test('no scenario FAILs', () => {
   assert.deepEqual(results.filter((x) => x.status === 'FAIL').map((x) => `${x.id}: ${x.detail}`), []);
 });
 test('blocked scenarios match the documented missing creator decisions exactly', () => {
-  assert.deepEqual(results.filter((x) => x.status === 'BLOCKED').map((x) => x.id).sort(), ['S3c', 'S4']);
+  assert.deepEqual(results.filter((x) => x.status === 'BLOCKED').map((x) => x.id).sort(), ['S4']);
 });
 test('crafting blocker counts are as documented (23 runnable, 26 need a candidate tool, 1 blocked)', () => {
   const s4 = results.find((x) => x.id === 'S4');
@@ -23,7 +23,7 @@ test('crafting blocker counts are as documented (23 runnable, 26 need a candidat
 });
 
 test('flagged items (balance observations and drafting ambiguities) match the documented list exactly', () => {
-  assert.deepEqual(results.filter((x) => x.status === 'FLAG').map((x) => x.id).sort(), ['C5b', 'C9a']);
+  assert.deepEqual(results.filter((x) => x.status === 'FLAG').map((x) => x.id).sort(), ['C5b', 'C9a', 'S3c']);
 });
 
 test('fall bands: every distance resolves to exactly one band (C7b passes)', () => {

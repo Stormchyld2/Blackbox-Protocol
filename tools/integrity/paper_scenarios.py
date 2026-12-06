@@ -74,7 +74,12 @@ def s3():
         rec("S3b", "Signal Lost starting funds ($1,500, D1; kits not deducted)", "PASS", f"{len(sl)} kits; costliest ${max(sl.values()):,.2f} at the cheapest Core catalogue listing, so even buying a full kit leaves at least ${1500 - max(sl.values()):,.2f} (Signal Lost scarcity multipliers not applied; kits are not deducted anyway).")
     else:
         rec("S3b", "Signal Lost starting funds ($1,500)", "FAIL", f"worst kit ${max(sl.values()) if sl else 'n/a'}")
-    rec("S3c", "Dead Zone starting funds (100 BVU, D1) against kit and goods prices", "BLOCKED", "Funds are set (100 BVU) but the Dead Zone catalogue has no BVU prices until the D13 anchor table is approved, so affordability cannot be tested (121 Dead Zone occupation kits).")
+    import subprocess, json as _j
+    k = _j.loads(subprocess.check_output([sys.executable, "-I", str(ROOT / "tools/integrity/dz_kits.py")], text=True))
+    if k["kitsAtOrAboveFundsTotal"] == 0 and k["unknownItems"] == 0:
+        rec("S3c", "Dead Zone starting funds (100 BVU, D1) against kit prices (D13 K = 4)", "FLAG", f"{k['kits']} kits; {k['fullyCataloguePriced']} priced entirely from the Dead Zone catalogue (min {k['minCatalogueOnlyBVU']}, max {k['maxCatalogueOnlyBVU']} BVU); {k['needProposedArchetype']} also use nine omitted archetypes valued only through the proposed functional-equivalent record (provisional; overall min {k['minTotalBVU']}, median {k['medianTotalBVU']}, max {k['maxTotalBVU']} BVU, none reach 100). Kits are not deducted. {k['kitsWithRareDeadZoneItems']} kits include items coded rare (Ra) and {k['kitsWithRestrictedDeadZoneItems']} include items coded restricted (R) in the Dead Zone: reported, not changed.")
+    else:
+        rec("S3c", "Dead Zone starting funds (100 BVU) against kit prices", "FAIL", f"{k['kitsAtOrAboveFundsTotal']} kits reach 100 BVU or contain unresolved items")
 
 
 # --- S4: Core recipes the table could actually run ---------------------------------------------

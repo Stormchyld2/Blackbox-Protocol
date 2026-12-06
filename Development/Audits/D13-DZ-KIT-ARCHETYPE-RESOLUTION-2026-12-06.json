@@ -1,0 +1,60 @@
+{
+ "status": "PROPOSED functional equivalents; not catalogue entries; no dollar prices used; provisional values for kit affordability only; creator confirmation requested in the consolidated report",
+ "method": "Each omitted archetype is valued at the Dead Zone ladder points of one named functional equivalent that is already priced. Rarity is expressed by availability code and market state, never by price. No equivalent is applied silently: every use is listed in the kit report.",
+ "archetypes": {
+  "EQ-052": {
+   "equivalent": "EQ-037",
+   "points": 20,
+   "rationale": "catalogue omission: Dead Zone availability code C yet absent from the Dead Zone product set; compact precision hand-tool set valued as the assorted screwdrivers set",
+   "disposition": "Add archetype to the Dead Zone product set"
+  },
+  "EQ-091": {
+   "equivalent": "EQ-048",
+   "points": 12,
+   "rationale": "Dead Zone code R; simple protective work accessory valued as work gloves",
+   "disposition": "Add as restricted archetype, or leave out of ordinary kit"
+  },
+  "EQ-064": {
+   "equivalent": "EQ-058",
+   "points": 12,
+   "rationale": "Dead Zone code Ra; small packaged medical consumables valued as packaged wound-care supplies; rarity is carried by availability, not price",
+   "disposition": "Add as rare archetype"
+  },
+  "EQ-130": {
+   "equivalent": "EQ-002",
+   "points": 100,
+   "rationale": "Dead Zone code Ra; powered complex portable electronic device with battery, valued as the most complex powered portable device in the ladder (handheld with battery)",
+   "disposition": "Add as rare archetype, or substitute in kits by creator decision"
+  },
+  "EQ-132": {
+   "equivalent": "EQ-018",
+   "points": 24,
+   "rationale": "Dead Zone code Ra; small electronic accessory valued as four rechargeable cells",
+   "disposition": "Add as rare archetype"
+  },
+  "EQ-133": {
+   "equivalent": "EQ-082",
+   "points": 50,
+   "rationale": "Dead Zone code Ra; portable optical device valued as general outdoor binoculars",
+   "disposition": "Add as rare archetype"
+  },
+  "EQ-134": {
+   "equivalent": "EQ-019",
+   "points": 40,
+   "rationale": "Dead Zone code Ra; small powered electronic device valued as manual emergency charger",
+   "disposition": "Add as rare archetype"
+  },
+  "EQ-137": {
+   "equivalent": "EQ-023",
+   "points": 40,
+   "rationale": "Dead Zone code Ra; hand lens with UV light valued as handheld LED light with batteries",
+   "disposition": "Add as rare archetype"
+  },
+  "EQ-135": {
+   "equivalent": "EQ-055",
+   "points": 32,
+   "rationale": "Dead Zone code Ra (Core R, Signal Lost R); packaged collection supplies valued as a general first aid kit",
+   "disposition": "Add as rare archetype"
+  }
+ }
+}
