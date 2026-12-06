@@ -8,11 +8,11 @@ const doc = readFileSync('Development/Audits/D4-DEAD-ZONE-BVU-ECONOMY-2026-12-06
 
 test('BVU worked examples are pinned', () => {
   const r = Object.fromEntries(run('--examples').map((e) => [e.id, e.result]));
-  assert.deepEqual(r, { E1: '12.00', E2: '18.00', E3: '24.00', E4: '9.00', E5: '1.75', E6: '0.50', E7: '0.25', E8: '0.25', E9: '0.00' });
+  assert.deepEqual(r, { E1: '12.00', E2: '18.00', E3: '24.00', E4: '9.00', E5: '1.75', E6: '0.50', E7: '0.25', E8: '0.00', E9: '0.00' });
 });
 
 test('every pinned example appears in the D4 document', () => {
-  for (const row of ['| 12 daily rations, Normal | 12 | 12.00 |', '| 12 rations, Critical Shortage | 24 | 24.00 |', '1.828125 | 1.75', '| Halfway 0.375 | 0.375 | 0.50 |', '| Positive 0.05 | 0.05 | 0.25 |']) {
+  for (const row of ['| 12 daily rations, Normal | 12 | 12.00 |', '| 12 rations, Critical Shortage | 24 | 24.00 |', '1.828125 | 1.75', '| Halfway 0.375 | 0.375 | 0.50 |', '| Positive 0.05 (worthless) | 0.05 | 0.00 |']) {
     assert.ok(doc.includes(row), row);
   }
 });
@@ -25,10 +25,16 @@ test('approved multipliers and condition factors are stated in the document', ()
 
 test('exploit findings match the arithmetic', () => {
   const x = run('--exploits');
-  assert.deepEqual(x.splitting, { individually: '2.50', singleTransaction: '0.50' });
+  assert.deepEqual(x.splitting, { individually: '0.00', bundle: '0.50' });
   assert.deepEqual(x.crossMarketMargin, { cost: '7.50', sale: '15.00', marginPercent: '100' });
-  assert.ok(x.roundTripZeroLoss.length > 0);
   assert.ok(x.roundTripZeroLoss.every((w) => Number(w.ref) <= 0.5 && Number(w.paid) <= 0.5));
+  assert.ok(x.roundTripZeroLoss.every((w) => Number(w.sellback) <= Number(w.paid)), 'no profit on a same-market round trip');
+});
+
+test('D13 supplement: bundles round once and worthless goods have no minimum', () => {
+  assert.match(doc, /no minimum/i);
+  assert.match(doc, /bundle/i);
+  assert.match(doc, /dollar prices (must not|are not)/i);
 });
 
 test('document states pending status and assigns no prices', () => {

@@ -85,7 +85,7 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 
 ## D4 log (Dead Zone BVU economy, 2026-12-06)
 
-- **Status: REQUIRES CREATOR DECISION (partly).** Creator approved the unit, market multipliers, 75% merchant buy-back, condition factors and rounding. Implementation and verification are pending.
+- **Status: IN PROGRESS (D13 supplement recorded 2026-12-06).** Creator approved the unit, market multipliers, 75% merchant buy-back, condition factors, rounding, and the D13 supplement (market states replace scarcity ranges, bundles rounded once, no minimum, dollar prices not the basis). R1 to R5 resolved; splitting and tiny-item round trips closed by arithmetic. Open: anchor table, methodology, salvage and merchant capacity defaults for single creator review; cross-market arbitrage bounded only once capacity defaults are approved.
 - Record: `Development/Audits/D4-DEAD-ZONE-BVU-ECONOMY-2026-12-06.md`; arithmetic `tools/integrity/bvu.py`; test `tests/canonical-integrity-bvu.test.mjs`.
 - Open: BVU reference prices not assigned (no method given); R1/R2 scarcity and settlement-factor overlap; condition mapping (Good/Fair split); three exploit observations (free tiny-item round trip, splitting, cross-market arbitrage). No number changed. Historical catalogue applicability remains a separate pending decision.
 

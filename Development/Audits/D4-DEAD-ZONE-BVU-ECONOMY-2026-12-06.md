@@ -1,6 +1,6 @@
 # D4 — Dead Zone BVU economy: reconciliation and paper procedure (2026-12-06)
 
-**Status.** Creator-approved decisions (2026-12-06). Implementation and verification are **pending**. This file is the audit-side record and a draft procedure. It is not yet an owner rule document and does not override F18, F18A or GM-10 until the creator approves the merge of its procedure into them.
+**Status.** Creator-approved decisions D4 and the D13 supplement (2026-12-06). Implementation and verification are **pending**. This file is the audit-side record and a draft procedure. It is not yet an owner rule document and does not override F18, F18A or GM-10 until the creator approves the merge of its procedure into them.
 
 ## 1. Approved decisions (verbatim substance)
 
@@ -17,6 +17,13 @@
 11. Paper procedures, tables and worked examples, no software.
 
 Prohibitions: no automatic dollar-to-BVU conversion; companion software is untouched. Historical catalogue applicability is a separate pending decision.
+
+### D13 supplement (creator, 2026-12-06)
+
+12. The five market states replace conflicting scarcity ranges for Dead Zone; scarcity is never counted twice. Transport, tax and fees may remain as separate charges.
+13. Rounding happens **once, at the final transaction**; bundles are priced at full precision and rounded as one bundle; there is **no minimum** transaction, so worthless goods may be worth 0.00 BVU.
+14. Dollar prices must not be the basis of BVU prices. Prices come from about 30 anchor items, a stated methodology, salvage value derived from materials and components, and merchant capacity defaults, delivered for single creator review (not yet produced).
+15. Regional-arbitrage and low-value-rounding safeguards are part of the system (section 6).
 
 ## 2. Draft paper procedure (decisions 3–8 only)
 
@@ -40,38 +47,36 @@ Condition mapping to existing mechanics (decision 6): F17 and the catalogue alre
 | Illustrative 3 BVU item, Fair, sold in Limited Supply (3 × 1.25 × 0.65 × 0.75) | 1.828125 | 1.75 |
 | Halfway 0.375 | 0.375 | 0.50 |
 | Halfway 0.125 | 0.125 | 0.25 |
-| Positive 0.05 | 0.05 | 0.25 |
+| Positive 0.05 (worthless) | 0.05 | 0.00 |
 | Zero | 0 | 0.00 |
 
 The 3 BVU item is illustrative only, not a catalogue price.
 
-## 4. Reconciliation: conflicts with existing canon
+## 4. Reconciliation: conflicts with existing canon (rulings from D4 and D13)
 
-| # | Existing canon | Conflict with D4 | Needed ruling |
+| # | Existing canon | Ruling | Remaining action |
 |---|---|---|---|
-| R1 | F18 and F18A line 51 (SL and DZ): scarcity plentiful ×1, short ×2–5, scarce ×5–20; GM-10 repeats this and says Dead Zone uses barter and local accounting | D4 sets Dead Zone multipliers to ×0.75–×2.00. The two ranges cannot both apply. Proposed reading: D4 governs Dead Zone, and the ×2–5 / ×5–20 ranges remain Signal Lost only. | Confirm that reading. |
-| R2 | `settlement-pricing.proposed.json`: quote = ceil(basePoints × settlement category factor/100 × localScale); factors 85–115 per settlement; the F18A "single campaign-wide local factor" | These are a second, per-settlement price modifier. If the settlement factor and the D4 market state both apply, scarcity is counted twice. | Choose: D4 market states replace settlement factors, or factors only set which state applies. Until then the two must not both be applied. |
-| R3 | F18 quotes in integer smallest units, rounding at quote stage | D4 rounds once at the final transaction, in 0.25 BVU steps | Confirm D4 supersedes for Dead Zone BVU. |
-| R4 | F20 and GM-09: 1 ration unit per character per day; a retail package is not a ration | Consistent with 1 BVU = one daily food ration. Water is a separate ration line, and D4 says nothing about its price. | Confirm whether 1 BVU covers food only (decision 1 says food). |
-| R5 | `basePoints` (6 to 2,500 across 631 products): "abstract effort/value bands, not currency, no USD exchange rate" | The product points cannot be read as BVU. No automatic conversion is allowed, so these values are not prices. | Creator supplies or approves a BVU pricing method (section 5). |
-| R6 | Commercial vs functional condition (MARKETPLACE-OPERATIONS) | D4's five valuation grades need the mapping in section 2 | Confirm mapping and the Good/Fair split. |
-| R7 | F18 resale/barter section (owner-approved 2026-12-03) | Overlaps D4 decision 4 (75%) | Read the 2026-12-03 text against D4 before merging it into the owner file. |
+| R1 | F18/F18A line 51 and GM-10: scarcity ×2–5 and ×5–20 | **Resolved by D13:** the five market states replace those ranges for Dead Zone. The ranges remain Signal Lost only until D5 supplies the Signal Lost market mechanics. | Edit F18, F18A and GM-10 when the procedure is merged into the owner files |
+| R2 | `settlement-pricing.proposed.json` per-settlement factors (85–115) and the F18A campaign-wide local factor | **Resolved by D13:** no double-counting; market states replace the conflicting factors for Dead Zone. Transport, tax and fees stay as separate charges. | Classify the proposed JSON as superseded for Dead Zone pricing |
+| R3 | F18 integer smallest-unit quotes | **Resolved:** Dead Zone BVU rounds once at the final transaction in 0.25 BVU steps | Note in F18 |
+| R4 | F20/GM-09 ration unit | **Resolved by D13:** 1 BVU = one standard adult daily food ration. Water is not priced by this decision. | Water price belongs in the anchor table |
+| R5 | `basePoints` abstract values | **Resolved by D13:** dollar prices and basePoints are not the basis. | Anchor table and methodology |
+| R6 | Commercial vs functional condition | Valuation grades are a price descriptor only (section 2); no new mechanic | Creator may adjust the Good/Fair mapping |
+| R7 | F18 resale/barter (2026-12-03) | Overlaps D4 decision 4 (75%); compare before merging into F18 | Merge step |
 
 ## 5. Not done, and why
 
-- **Reference prices.** The creator gave no method for the ~631 products, 176 local items and services. Inventing prices is new numeric canon, so none are assigned. Next step: the creator supplies anchor prices (food rations, water, a few tools and weapons) or approves a derivation method, then the full table can be produced and checked.
-- **Purchasing power, equipment affordability, agricultural economics, crafting profitability:** BLOCKED until prices exist. Starting funds for SL and DZ are also undefined (scenario S3b).
-- **Merchant transaction and exploit checks:** the arithmetic can be checked now, without prices (section 6).
+- **Anchor table, methodology, salvage rules and merchant capacity defaults (decision 14).** These are new numeric canon for single creator review. They are the next deliverable and the only thing that unblocks reference prices. Not produced here, so no reference prices exist and none are assigned.
+- **Purchasing power, equipment affordability, agricultural economics, crafting profitability:** blocked until the anchor table and D1 starting wealth (100 BVU Dead Zone) are applied to the catalogue.
+- Starting funds for Signal Lost and Dead Zone: set by D1 (2026-12-06); scenario S3b can be re-run after D1 is merged.
 
-## 6. Exploit findings from the approved arithmetic (no number changed)
+## 6. Safeguards and remaining observations (arithmetic checked by test; no number changed)
 
-1. **Free round trips on tiny items.** Anything whose exact buy price is at or below about 0.375 BVU costs 0.25, and the merchant also pays 0.25, so the character loses nothing on a buy-and-sell loop. Larger items always lose at least about 25%. Effect is small, but it gives a free repeat transaction.
-2. **Splitting.** Ten items each worth 0.05 BVU sell for 0.25 each, 2.50 BVU in total, if sold one at a time, but 0.50 BVU as one transaction. Needs a ruling on whether the transaction is the single sale or the whole lot, with a "total per visit" rule most likely.
-3. **Cross-market arbitrage.** Buying in a Surplus market (×0.75) and selling to a merchant in a Critical Shortage market (×2.00 × 0.75) returns a 100% margin on a New item (7.50 paid, 15.00 received for a reference price of 10). Travel cost and risk are the only limit. This follows from the approved multipliers, so I am flagging it as a design observation for playtesting, not changing any number.
+1. **Free round trips on tiny items (resolved by D13 arithmetic).** With no minimum transaction, goods whose price rounds to 0.00 are free to buy and worth nothing to sell. A same-market round trip never returns more than was paid, and loses about 25% on ordinary items.
+2. **Splitting (resolved by D13 arithmetic).** Ten items each worth 0.05 BVU are priced as one bundle (0.50 BVU), not 0.25 each. Selling them one at a time yields 0.00.
+3. **Cross-market arbitrage (design observation, safeguard required).** Buying in a Surplus market and selling in a Critical Shortage market returns a 100% margin on a New item (cost 7.50, receipt 15.00 for reference price 10) with no cost but travel. Required safeguards: merchant capacity defaults (a merchant buys only a limited quantity per visit, to be set in the D13 anchor deliverable), transport, tax and fees kept as separate charges, no double-counted scarcity, and GM authority to adjust for exceptional circumstances. The arithmetic is unchanged; the margin is bounded by capacity and costs once those defaults are approved.
 
 ## 7. Questions for the creator
 
-1. R1 and R2: D4 replaces the scarcity ranges and settlement factors for Dead Zone?
-2. Section 5: anchor prices or a derivation method?
-3. Section 2: confirm the condition mapping and say how Good and Fair are chosen.
-4. Section 6: should the minimum transaction apply per item or per sale, and is cross-market arbitrage intended?
+1. Review the anchor table, methodology, salvage rules and merchant capacity defaults when delivered (the next deliverable).
+2. Confirm or adjust the Good/Fair condition mapping (section 2).
