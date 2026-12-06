@@ -257,12 +257,21 @@ def c7():
     half = [(b + pr) // 2 for b in range(1, 5) for pr in PROFILE.values()]
     ok_p = min(half) == 0 and max(half) == 3
     f13 = txt("Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md")
-    bands = re.findall(r"(\d+)[\u2013-](\d+) m (Moderate|High|Extreme)", f13)
-    edges = [(int(a), int(b)) for a, b, _ in bands]
-    overlaps = sorted({e for (a1, b1), (a2, b2) in zip(edges, edges[1:]) for e in [b1] if b1 == a2})
     rec("C7a", "Poison: half of the single D20 harm result, rounded down, is 0-3", "PASS" if ok_p else "FAIL", f"half-harm range {min(half)}-{max(half)}.")
-    if overlaps:
-        flag("C7b", "Drafting ambiguity: fall-distance boundaries belong to two bands", f"F13 writes 2-4 m Moderate, 4-8 m High, 8-12 m Extreme, 12-20 m Extreme with +2; boundary distances {overlaps} and 20 m are in two rows or unassigned. A creator or editor ruling on which band a boundary distance falls in is needed. No value changed.")
+    simple = "2\u20134 m Moderate; 4\u20138 m High; 8\u201312 m Extreme; 12\u201320 m Extreme with **+2 situational harm**" in f13
+    rows = re.findall(r"^\| (\d+) m up to (but not including|and including) (\d+) m \| [^|]+ \| (None[^|]*|Moderate|High|Extreme) \| ([^|]+) \|$", f13, re.M)
+    bands = [(int(lo), int(hi), kind == "and including", prof.split(" ")[0], sit.strip()) for lo, kind, hi, prof, sit in rows]
+
+    def classify(d10):  # distance in tenths of a metre, integers avoid float edge cases
+        hits = [b for b in bands if b[0] * 10 <= d10 and (d10 <= b[1] * 10 if b[2] else d10 < b[1] * 10)]
+        return hits
+    over20 = "More than 20 m" in f13
+    bad = [d for d in range(0, 301) if (len(classify(d)) != 1 if d <= 200 else len(classify(d)) != 0)]
+    expect = {19: "None", 20: "Moderate", 39: "Moderate", 40: "High", 79: "High", 80: "Extreme", 119: "Extreme", 120: "Extreme", 200: "Extreme"}
+    mism = [(d, classify(d)[0][3] if classify(d) else None, e) for d, e in expect.items() if not classify(d) or classify(d)[0][3] != e]
+    plus2 = [d for d in (119, 120, 200) if bool(classify(d)) and classify(d)[0][4].startswith("+2")]
+    ok7b = simple and len(bands) == 5 and over20 and not bad and not mism and plus2 == [120, 200] and not classify(201)
+    rec("C7b", "Fall distances resolve to exactly one band; boundaries tested below, at and above 2, 4, 8, 12 and 20 m", "PASS" if ok7b else "FAIL", f"{len(bands)} bands parsed; every 0.1 m step from 0 to 30 m checked (unassigned or doubly assigned: {bad[:5] or 'none'}); boundary mismatches: {mism or 'none'}; +2 applies from exactly 12 m through exactly 20 m; over 20 m falls to the exceptional-fall ruling.")
 
 
 def c8():

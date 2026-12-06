@@ -254,6 +254,24 @@
   "desc": "change default deterioration boxes"
  },
  {
+  "id": "M30",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "| 4 m up to but not including 8 m |",
+  "new": "| 4 m up to and including 8 m |",
+  "expect": "caught",
+  "desc": "Fall bands: make 8 m belong to two bands"
+ },
+ {
+  "id": "M31",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "| 12 m up to and including 20 m |",
+  "new": "| 12 m up to but not including 20 m |",
+  "expect": "caught",
+  "desc": "Fall bands: leave exactly 20 m unassigned"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
