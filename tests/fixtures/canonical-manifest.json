@@ -319,7 +319,7 @@
   },
   {
    "path": "Development/GAP-REGISTER.md",
-   "minBytes": 28239,
+   "minBytes": 28308,
    "headings": [
     "Manual drafting gap register (remaining design backlog)",
     "A. Equipment and economy",
@@ -2218,7 +2218,7 @@
   },
   {
    "path": "Rules/GLOSSARY-AND-RULES-INDEX.md",
-   "minBytes": 11364,
+   "minBytes": 11560,
    "headings": [
     "Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)",
     "Part 1 — Glossary",
