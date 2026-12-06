@@ -97,3 +97,26 @@ Additional references retrieved and reviewed on 2026-12-06:
 - Hurricane Katrina: National Weather Service, https://www.weather.gov/lix/katrina_anniversary and https://www.weather.gov/safety/flood-states-ms — August 2005 Gulf Coast destruction, levee failures, flooding and displacement.
 
 All six real-event entries now have principal-event reference coverage. These references substantiate the specified historical facts, not every generalized interpretive statement or fictional development. Earlier unverified citation labels are not evidence. Fictional claims derive from HW-05, HW-06 and current corporate dossiers, not external sources. Prior GE01/02 text verified against main before editorial changes, ignoring trailing whitespace. CI is not a substitute for semantic review.
+
+## GE04.1 — Public global history draft, 2011–2019 — 2026-12-06
+
+GE04 public manuscript appended to `History/Website/Core/GLOBAL-EVENTS.md`. Coverage includes the Arab Spring and differentiated national outcomes; the Great East Japan Earthquake and Fukushima Daiichi; South Sudan's independence; the Syrian conflict; Ukraine and Crimea; the West African Ebola epidemic; European migration; the Paris Agreement; the United Kingdom's EU referendum; the public Harrowgate Affair; the Rohingya refugee emergency; US–China trade tensions; and 2019 protest movements. The section closes with a 2019 world-state synthesis.
+
+Corporate continuity is aligned to the approved 05A 2011–2019 framework: everyday platform and delivery dependence; Cindrix's infrastructure and communications expansion; Veydran medical/materials competition; Vantrell financing; Harrowgate oversight consequences; and the independent retailer position. No unapproved corporate launch years or classified program details have been added.
+
+### GE04 principal factual references — editorial register
+
+- Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
+- Great East Japan Earthquake and Fukushima Daiichi: International Atomic Energy Agency, The Fukushima Daiichi Accident, https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1710-ReportByTheDG-Web.pdf
+- South Sudan independence and UN admission: United Nations, South Sudan, https://www.un.org/en/about-us/member-states/south-sudan
+- Syrian demonstrations and conflict chronology: United Nations documents, A/66/354/Add.7, https://documents.un.org/api/symbol/access?l=en&s=A%2F66%2F354%2FAdd.7&t=pdf
+- Ukraine and Crimea: UN General Assembly resolution A/RES/68/262, https://digitallibrary.un.org/record/767883/
+- West African Ebola epidemic: World Health Organization, Ebola outbreak 2014–2016, https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-West-Africa
+- Paris Agreement adoption and entry into force: United Nations Treaty Collection, https://treaties.un.org/pages/ViewDetails.aspx?chapter=27&clang=_en&mtdsg_no=XXVII-7-d&src=treaty
+- United Kingdom EU referendum result: Electoral Commission, https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/report-23-june-2016-referendum-uks-membership-european-union
+- Rohingya refugee emergency: UNHCR, https://www.unhcr.org/emergencies/myanmar-emergency
+- US–China trade measures: UNCTAD, Trade and trade diversion effects of United States tariffs on China, https://unctad.org/system/files/official-document/ser-rp-2019d9_en.pdf; World Bank, Global Trade Watch 2018, https://thedocs.worldbank.org/en/doc/551481559151814109-0090022019/original/globaltradewatch2018.pdf
+
+### GE04 editorial limitations
+
+These sources establish principal event facts, not every interpretive statement or all country-specific consequences in the narrative. The 2019 protest-movement synthesis requires country-level source supplementation before final publication. The Harrowgate entry must be reconciled against the exact approved public companion and disclosure controls; it must not expose restricted 2017 material or findings. Corporate details remain subordinate to 05A and the approved corporate dossiers. This is a working manuscript, not publication approval.
