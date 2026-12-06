@@ -320,7 +320,7 @@ Source review: Rules/World-Systems/F23-Factions-and-Organizations.md, F23A-Follo
 | F23A command limits and direction | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
 | F23A pay ratios and provisions | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
 | F23A loyalty defaults and departure thresholds | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
-| Existing NPC action/harm/assistance rules | Guided | Compact | Owning rules | Same | Same | Mandatory when applicable |
+| F11/F12/F13/F14/R02 existing NPC action, harm, pressure and assistance rules | Guided | Compact | Owning rules | Same | Same | Mandatory when applicable |
 | F24 authoritative entity references | Guided | Compact | Relevant state | Regional records | Linked flows | No shadow ledgers |
 | F24 campaign clock and event queue | Guided | Compact | Relevant event list | Regional clocks | Linked events | F11 authority |
 | F24 prerequisites and blocked events | Guided | Compact | Event review | Dependency detail | Linked dependencies | Mandatory |
