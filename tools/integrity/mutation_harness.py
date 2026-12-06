@@ -12,7 +12,7 @@ SRC = pathlib.Path(__file__).resolve().parents[2]
 MUTS = json.loads((pathlib.Path(__file__).parent / "mutations.json").read_text())
 TESTS = ["tests/canonical-integrity-manifest.test.mjs", "tests/canonical-integrity-links.test.mjs",
          "tests/canonical-integrity-constants.test.mjs", "tests/canonical-integrity-data.test.mjs",
-         "tests/canonical-integrity-resolution.test.mjs", "tests/canonical-integrity-availability.test.mjs", "tests/canonical-integrity-moves.test.mjs", "tests/canonical-crafting-restoration.test.mjs", "tests/canonical-integrity-bvu-anchors.test.mjs", "tests/canonical-integrity-condition-coverage.test.mjs", "tests/canonical-integrity-proposed.test.mjs", "tests/canonical-integrity-scenarios.test.mjs", "tests/canonical-integrity-outline.test.mjs"]
+         "tests/canonical-integrity-resolution.test.mjs", "tests/canonical-integrity-availability.test.mjs", "tests/canonical-integrity-moves.test.mjs", "tests/canonical-crafting-restoration.test.mjs", "tests/canonical-integrity-bvu-anchors.test.mjs", "tests/canonical-integrity-condition-coverage.test.mjs", "tests/canonical-integrity-bvu-salvage.test.mjs", "tests/canonical-integrity-proposed.test.mjs", "tests/canonical-integrity-scenarios.test.mjs", "tests/canonical-integrity-outline.test.mjs"]
 
 
 def sh(cmd, cwd, **k):
