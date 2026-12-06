@@ -105,6 +105,74 @@
   "desc": "change initiative formula in MANUAL-CHARTS"
  },
  {
+  "id": "M13",
+  "file": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+  "op": "replace",
+  "old": "-30 severe",
+  "new": "-35 severe",
+  "expect": "caught",
+  "desc": "change difficulty ladder in R01-R06 owner document"
+ },
+ {
+  "id": "M14",
+  "file": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+  "op": "delete_file",
+  "expect": "caught",
+  "desc": "delete R01-R06 owner document"
+ },
+ {
+  "id": "M15",
+  "file": "Development/DESIGN-NOTES.md",
+  "op": "replace",
+  "old": "Critical success +4 progress",
+  "new": "Critical success +5 progress",
+  "expect": "caught",
+  "desc": "change extended-task progress in DESIGN-NOTES only"
+ },
+ {
+  "id": "M16",
+  "file": "Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md",
+  "op": "replace",
+  "old": "quality table (not operational)",
+  "new": "quality table (operational)",
+  "expect": "caught",
+  "desc": "alter preserved archive text"
+ },
+ {
+  "id": "M17",
+  "file": "Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md",
+  "op": "delete_file",
+  "expect": "caught",
+  "desc": "delete the F21 archive"
+ },
+ {
+  "id": "M18",
+  "file": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
+  "op": "replace",
+  "old": "## Amendment history (moved)",
+  "new": "## Canonical D100 reconciliation audit \u2014 2026-11-25\n\n## Amendment history (moved)",
+  "expect": "caught",
+  "desc": "restore a moved heading into active F21"
+ },
+ {
+  "id": "M19",
+  "file": "Rules/README.md",
+  "op": "replace",
+  "old": "# Blackbox Protocol \u2014 rules document index",
+  "new": "# Blackbox Protocol \u2014 rules document index\n\n**Status:** proposed draft",
+  "expect": "caught",
+  "desc": "a document becomes proposed without a register entry"
+ },
+ {
+  "id": "M20",
+  "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
+  "op": "replace",
+  "old": "- **Recommendation (suggestion only):** (a) or (c). The $-to-barter",
+  "new": "- **Note:** (a) or (c). The $-to-barter",
+  "expect": "caught",
+  "desc": "remove a labelled recommendation from a decision brief"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

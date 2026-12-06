@@ -1,0 +1,19 @@
+{
+ "schemaVersion": 1,
+ "purpose": "Records text moved verbatim out of active rule documents into archives. Each entry stores the sha256 of the moved block so the archive must still contain it unchanged and the active file must no longer contain its heading.",
+ "moves": [
+  {
+   "id": "MV-01",
+   "activeFile": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
+   "archiveFile": "Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md",
+   "movedHeadings": [
+    "## Historical crafting quality calibration — superseded roll-high model, 2026-11-25",
+    "## Canonical D100 reconciliation audit — 2026-11-25"
+   ],
+   "blockSha256": "a6b619377ad77c33927acdd266ef7be3ae9ea2d47a860f9192710f128eba5966",
+   "blockBytes": 7523,
+   "pointerHeading": "## Amendment history (moved)",
+   "date": "2026-12-06"
+  }
+ ]
+}
