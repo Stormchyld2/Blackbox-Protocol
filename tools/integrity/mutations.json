@@ -317,6 +317,24 @@
   "desc": "D1: change Signal Lost starting funds"
  },
  {
+  "id": "M37",
+  "file": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
+  "op": "replace",
+  "old": "## Recovery and support",
+  "new": "## Recovery notes",
+  "expect": "caught",
+  "desc": "N-011: rename the stress recovery section the coverage matrix relies on"
+ },
+ {
+  "id": "M38",
+  "file": "Development/Audits/CONDITION-FUNCTIONAL-COVERAGE-2026-12-06.md",
+  "op": "replace",
+  "old": "| Deprivation |",
+  "new": "| Hunger |",
+  "expect": "caught",
+  "desc": "N-011: delete a required function row from the coverage matrix"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
