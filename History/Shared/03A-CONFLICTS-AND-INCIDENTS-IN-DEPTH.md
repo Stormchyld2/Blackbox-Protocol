@@ -41,15 +41,15 @@ Following F15, this register separates:
 
 ### The Continuity and Custody Schism, 1970s (fictional, partly public)
 
-**Background.** Inside Project Looking Glass, two schools of thought split over a single question: should emergency systems keep operating when no lawful authority can be reached?
+**Background.** Inside Cold War emergency-continuity research (no formal programme name is public), two schools of thought split over a single question: should emergency systems keep operating when no lawful authority can be reached?
 
-**Parties.** The **custodial school**, which demanded strict civilian control, documented authority and automatic expiry of emergency powers; and the **continuity school**, which argued that some essential functions had to survive even a total breakdown of institutions. Civilian legal advisers sided mostly with the custodians.
+**Parties.** The **civil-control position**, which demanded strict civilian control, documented authority and automatic expiry of emergency powers; and the **survivability position**, which argued that some essential functions had to survive even a total breakdown of institutions. Civilian legal advisers sided mostly with the custodians.
 
 **Public course.** Nothing was public at the time. The split became known in fragments from the 1990s onward, through declassified studies, memoirs and court filings.
 
 **Outcome.** No settlement. Some proposals were rejected, some rewritten, a few kept as theoretical contingencies.
 
-**Competing accounts.** Reform advocates in 2026 treat the custodial school as prophets. Continuity professionals say the continuity school was solving a real problem that the custodians never answered: what to do when there is genuinely no one to ask.
+**Competing accounts.** Reform advocates in 2026 treat the civil-control position as prophetic. Continuity professionals say the survivability position was solving a real problem that its critics never answered: what to do when there is genuinely no one to ask.
 
 **What survives.** Declassified study abstracts; two memoirs by former analysts (proposed); a phrase, "last-resort continuity authority", that appears in court filings without a definition.
 

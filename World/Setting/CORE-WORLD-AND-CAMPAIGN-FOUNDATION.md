@@ -120,7 +120,7 @@ Characters have goals and limits; none is guaranteed to be correct. Introduce re
 
 **The phantom shipment:** A container is listed at two ports on the same date. Possible truths: reused tracking ID; smuggling; deliberately falsified customs records. Do not assume a geopolitical plot.
 
-**The old designation:** A declassified document uses 'Blackbox Initiative' while later papers use 'Blackbox Protocol'. This is a legitimate historical breadcrumb, not proof of wrongdoing. It may lead to Looking Glass archives only after corroboration.
+**The old designation:** A declassified document uses 'Blackbox Initiative' while later papers use 'Blackbox Protocol'. This is an unexplained naming discrepancy, not proof of a connection or of wrongdoing. Possible truths include a draft title, a drafting error, a mislabelled archive or a genuine predecessor; the GM chooses before play, within H05 limits. Corroboration may lead to further declassified archives, but this document does not state what they contain. GM-facing clue design: do not reproduce in player-facing text.
 
 Every mystery must have: a factual GM answer, at least three independently discoverable clues, a plausible innocent explanation until disproven, and consequences for mistaken accusations. No required skill check should be the only route to essential evidence; use existing adjudication rules.
 
