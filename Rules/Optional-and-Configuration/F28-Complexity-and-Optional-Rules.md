@@ -143,3 +143,37 @@ Source authority: [R01–R06](../../Development/DESIGN-NOTES.md#core-resolution-
 - Migration: retain actual ammunition and expenditure history; no universal conversion between encounter uses and individual loads, no free replenishment. Archive detailed conditions, Hull, injuries, pressure events, care and elapsed intervals when reducing detail; unknown historical detail stays unknown. Never reset HP, stamina, stress, deterioration or scheduled consequences. Preview dependencies and affected records before changing settings at an agreed meaningful boundary. F28A proposed Resolve procedures remain off by default. No era label changes the core arithmetic or independently activates an option.
 
 **Acceptance boundary:** this matrix reconciles the documented procedures and approval states for F28.2; it is not an executable manifest or evidence of human playtest. F36 workload/balance, durable migration and production integration remain open. No new numeric rules or source-rule amendments are made.
+
+## F28.3 — Investigation, security, social interaction and law (2026-12-06)
+
+Source review: F15, F15A–C, F16 and F16A in Rules/World-Systems on the publication branch. This mapping supersedes the corresponding broad coverage rows without ratifying new procedures. Guided and compact presentation preserve applicable core outcomes and visibility. P denotes proposed detail, excluded from official defaults; Custom does not confer approval.
+
+| Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
+|---|---|---|---|---|---|---|
+| F15 essential conclusions and independent routes | Guided | Compact | Core | Core | Core | Mandatory core |
+| F15 observation, interpretation and verification | Guided | Compact | Core | Core | Core | Mandatory core |
+| F15 evidence records | Guided clue cards | Compact clue cards | Clue cards | Custody and competing hypotheses | Detailed fictional procedure | Core plus compatible detail |
+| F15 visibility and GM truth separation | Mandatory | Mandatory | Mandatory | Mandatory | Mandatory | Mandatory |
+| F15/F19D sustained research | Guided if relevant | Compact progress | R02 progress | Detailed intervals | Time/resource records | Core plus compatible detail |
+| F15A approved task scope and authorization distinction | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |
+| F15A detailed security grades, intervals and response proposals | P | P | P | P | P | Authorized playtest only |
+| F15B approved alert-state scope and fictional causality | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |
+| F15B granular intrusion and alert-effect proposals | P | P | P | P | P | Authorized playtest only |
+| F15C optional operation procedure | P | P | P | P | P | Authorized playtest only |
+| F16 social resolution and player agency | Guided | Compact | Core | Core | Core | Mandatory core |
+| F16 attitude, standing and reputation | Guided | Compact | Qualitative NPC cards; faction standing | Relationship and faction records | Evolving networks | Core plus compatible detail |
+| F16 optional contextual standing modifier | Independent opt-in | Same | Same | Same | Same | Independent opt-in |
+| F16 authority and obligations | Guided if relevant | Compact | Core records | Detailed relationships | Network and obligation records | Core plus compatible detail |
+| F16/GM-18 optional starting rank | Independent opt-in | Same | Same | Same | Same | Independent opt-in |
+| F16A approved six-step legal procedure and era adaptation | Guided if relevant | Compact | Core | Core | Core | Mandatory when applicable |
+| F16A unreviewed granular numerical subproposals | P | P | P | P | P | Authorized playtest only |
+| F16A safety and off-screen presentation | Independent table agreement | Same | Same | Same | Same | Independent table agreement |
+
+### Invariants, records and dependencies
+
+- F15: retain objective truth separately from player knowledge; at least two independent discovery routes per essential conclusion, preferably three. Reveal obvious accessible clues without rolling; uncertainty may cost declared time, detail or reliability, never erase an obvious clue. Preserve evidence IDs, source, observation/discovery times, provenance, epistemic status, reliability rationale, links, access and custody history. Compact cards may summarize these records but cannot erase consequential custody gaps or contradictory accounts. No automatic truth detection or player export of GM-only truth. F11 owns elapsed time, R02 extended progress, F26 adventure content.
+- F15A/B: retain approved task-based skill scope, authorization separate from capability, and existing competency prerequisites and nonstacking under F09. EQ-052 alternative-skill concordance remains unresolved; no highest-skill substitution is authorized here. Preserve applicable fictional access, detection and response state; F15B Quiet/Noticed/Locked down scope follows plausible causality, not automatic escalation or duplicate events. Network availability follows the actual era and setting. Detailed grades, intervals, modifiers and response schedules remain proposals. P-105/P-106 retain authorized defensive scope. F15C does not introduce approved preparation bonuses, mandatory phases or new tracks through any preset.
+- F16: retain NPC goals, boundaries, relationships, trust, affiliation, obligations, authority and scoped reputation. Faction standing remains -10 to +10, starts at 0, and changes once per evidenced event by the owning minor/significant/major tiers (+/-1/2/3), clamped to bounds. Individual numeric standing is optional. Bands are cues, not automatic modifiers; the existing optional contextual R03 step remains independent. Preserve event ID, audience, scope, source, date, verification, before/after, rationale and visibility. No mind control, automatic concessions, global morality score or automatic rank grant. GM-assigned rank remains default; GM-18 optional starting rank is approved pending playtest, never reroll existing appointments.
+- F16A: retain approved Notice, Contact, Penalty, Detention, Charge or judgment, Sanction framework with evidence, motivated enforcer, jurisdiction and adjudication. No automatic escalation; preserve defense and resolution opportunities. Core uses functioning institutions; Signal Lost permits skipped/delayed steps where disrupted; Dead Zone uses local settlement/faction authority. Unreviewed numerical subproposals are not ratified by this mapping. F15 owns evidence, F16 standing/authority, F17 custody, F18 financial obligations, F23 faction clocks and F24 propagation; do not duplicate consequences across owners. Table safety and off-screen presentation are independent of complexity.
+
+**Migration:** preserve evidence, truth visibility, access and custody, open research progress, alert state, scoped standing, appointments, obligations, pending legal events and elapsed time. Archive detail rather than delete; unknown history stays unknown. Disabling optional detail does not erase evidence, reset standing or alert, cancel lawful obligations or reverse sanctions. No new numeric rule, competency, mandatory module or source amendment. F36 human workload, solvability, agency and pacing tests and production dependency/migration integration remain separate gates.
