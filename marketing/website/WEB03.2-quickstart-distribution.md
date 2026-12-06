@@ -1,0 +1,11 @@
+# WEB03.2 Quick-Start distribution
+
+Approved: Quick-Start Handbook and GM Quick-Start Handbook are free downloads; full Player’s Handbook and GM Handbook are paid publications. No required accounts or subscriptions. Coming soon until PDFs are ready. Website cover assets pending binary upload, with temporary text fallback.
+
+```html
+<aside class="quickstart" aria-label="Free Quick-Start Handbooks"><p class="era-footer"><span>Start playing for free</span></p><div class="quickstart-books"><article class="quickstart-book game-flash"><img src="images/book-covers/quick-start-handbook.webp" alt="Quick-Start Handbook cover" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false" ><div class="quickstart-placeholder" hidden>Quick-Start Handbook</div><h3>Quick-Start Handbook</h3><p>FREE DOWNLOAD — COMING SOON</p></article><article class="quickstart-book game-flash"><img src="images/book-covers/gm-quick-start-handbook.webp" alt="GM Quick-Start Handbook cover" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false" ><div class="quickstart-placeholder" hidden>GM Quick-Start Handbook</div><h3>GM Quick-Start Handbook</h3><p>FREE DOWNLOAD — COMING SOON</p></article></div></aside>
+```
+
+```css
+.game-core-details{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center;margin:1.5rem 0}.game-core-details .game-copy{max-width:none;margin:0;font-size:1.05rem}.game-core-details .game-copy p{max-width:none}.quickstart-books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.quickstart-book{text-align:center;padding:10px;border-radius:12px}.quickstart-book img{display:block;width:min(100%,17rem);aspect-ratio:3/4;object-fit:contain;margin:auto;filter:drop-shadow(5px 9px 7px rgba(0,0,0,.55)) drop-shadow(1px 2px 2px rgba(0,0,0,.35))}.quickstart-book h3{font-size:1rem;margin:.75rem 0 .25rem}.quickstart-book p{font-size:.8rem;color:var(--muted);margin:0 auto}.quickstart-placeholder{display:grid;place-content:center;aspect-ratio:3/4;width:min(100%,17rem);margin:auto;background:linear-gradient(135deg,#24262a,#08090a);border:1px solid #a52b25;padding:1rem;text-transform:uppercase;font-weight:bold;box-shadow:5px 9px 7px #0008}.quickstart .era-footer{margin:0 0 1rem}@media(max-width:850px){.game-core-details{grid-template-columns:1fr}}
+```
