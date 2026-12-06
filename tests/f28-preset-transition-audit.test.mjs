@@ -276,7 +276,7 @@ test('F28-V18 proposed F23A helper mechanics remain excluded from every preset',
   const body = section('## F28.7 — Factions, organizations and persistent world systems (2026-12-06)');
   const row = body.split('\n').find(line => line.includes('F23A helper classifications and acquisition'));
   assert.ok(row);
-  for (const preset of presets) assert.match(row, /Proposed/);
+  assert.match(row, /\\| Proposed \\| Proposed \\| Proposed \\| Proposed \\| Proposed \\| Explicit playtest only \\|/);
   assert.match(row, /Proposed \| Proposed \| Proposed \| Proposed \| Proposed \| Proposed/);
 });
 
