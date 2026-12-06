@@ -4,7 +4,7 @@
  "constants": [
   {
    "id": "starting-funds",
-   "description": "Blackbox Protocol starting funds are $2,500 total (F07.1 7.1.13). Signal Lost and Dead Zone are undefined and must not be given a number without creator approval.",
+   "description": "Starting funds are $2,500 total (Blackbox Protocol, F07.1 7.1.13), $1,500 total (Signal Lost) and 100 BVU (Dead Zone) per creator decision D1, 2026-12-06 (F18). No other number may be stated without creator approval.",
    "required": [
     {
      "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
@@ -40,6 +40,21 @@
      "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
      "pattern": "\\$2,500",
      "flags": "i"
+    },
+    {
+     "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
+     "pattern": "\\$1,500\\*\\* total accessible",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
+     "pattern": "\\*\\*100 BVU\\*\\*",
+     "flags": "i"
+    },
+    {
+     "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+     "pattern": "100 BVU",
+     "flags": "i"
     }
    ],
    "forbidden": [
@@ -54,7 +69,7 @@
       "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
       "Adventures/"
      ],
-     "pattern": "\\$(?!2,500\\b)\\d[\\d,]*\\s+total accessible",
+     "pattern": "\\$(?!2,500\\b|1,500\\b)\\d[\\d,]*\\s+total accessible",
      "note": "a different starting-funds total"
     },
     {
@@ -68,8 +83,22 @@
       "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
       "Adventures/"
      ],
-     "pattern": "(?:Signal Lost|Dead Zone) starting funds[^.\\n]{0,30}\\$\\d",
-     "note": "a Signal Lost or Dead Zone starting-funds number (undecided)"
+     "pattern": "Signal Lost starting funds[^.\\n]{0,30}\\$(?!1,500\\b)\\d",
+     "note": "a Signal Lost starting-funds number other than the approved $1,500"
+    },
+    {
+     "scope": [
+      "Rules/",
+      "Mechanics/",
+      "Resources/",
+      "Publications/",
+      "World/Setting/",
+      "World/Characters/",
+      "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+      "Adventures/"
+     ],
+     "pattern": "Dead Zone starting funds[^.\\n]{0,30}\\$\\d",
+     "note": "Dead Zone starting funds are stated in BVU, never dollars"
     }
    ]
   },

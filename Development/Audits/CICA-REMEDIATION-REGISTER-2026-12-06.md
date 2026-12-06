@@ -111,3 +111,8 @@ Scope: Rules/, Mechanics/, Resources/GM-Support/, Resources/Reference/ and the W
 - Consequence to report: an exact boundary distance falls in the higher-harm band (for example exactly 4 m is High). The alternative (upper bound inclusive) would be gentler; it was not chosen because the source wording points the other way. Reverse by editing the table and test only if the creator prefers it.
 - Verification: scenario C7b is now a PASS over every 0.1 m step from 0 to 30 m; mutations M30 and M31 (double-assigned and unassigned boundary) are caught; Players Handbook outline 14.4 updated (the over-20 m rule exists in F13).
 - Measurement note: falls are the only metre-based rule in F13; inventory and the approved agriculture design use US customary units. Not changed; feet equivalents added as reference. Revisit during the agriculture and unit-consistency pass.
+
+## D1 log (starting wealth, 2026-12-06)
+
+- **Status: CORRECTED (rule text), one proposal open.** F18 now states $2,500 / $1,500 / 100 BVU, kits not deducted, no new allowance on era change. F07.1, F07.2 and PHB chapter 12 point to it; DESIGN-NOTES decision-log line marked superseded. Scenario S3b (Signal Lost) is PASS; the Dead Zone check is split out as S3c (BLOCKED on D13 anchor prices).
+- Open for creator review: the unspent-BVU record (F18, marked proposed): one balance in quarter-BVU steps, no cash/bank split.

@@ -152,7 +152,7 @@ Record each language separately, with a rating from 0 to 5 for speaking and unde
 ## 12.9 Starting funds and gear
 **Funds.** In the Blackbox Protocol era you begin with **$2,500 total**. You divide it between cash in hand and money in a bank account, however you like. It is one allowance, not $2,500 of each. The GM may change the amount for the campaign. Extra savings, property, vehicles and debts must come from your history with the GM's approval. Your occupation does not multiply your funds, and kit items are never turned into cash.
 
-*[Signal Lost starting funds: not yet defined.]* *[Dead Zone starting funds: not yet defined.]* A character who moves between eras gets no new grant; they keep what they actually have.
+In Signal Lost you begin with **$1,500**; in Dead Zone, **100 BVU** (one BVU is one standard adult daily food ration). Starting kits are never deducted. A character who moves between eras gets no new grant; they keep what they actually have.
 
 **Kit.** Your occupation provides a modest personal kit from the equipment catalogue: ordinary clothing, personal effects, and basic portable tools for your work. The resource tier decides how complete it is:
 

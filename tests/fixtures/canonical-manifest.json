@@ -81,7 +81,7 @@
   },
   {
    "path": "Development/DESIGN-NOTES.md",
-   "minBytes": 256993,
+   "minBytes": 257071,
    "headings": [
     "Blackbox Protocol — Design Notes and Decision Register",
     "Immediate discussion: starting occupations (F08)",
@@ -363,7 +363,7 @@
   },
   {
    "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
-   "minBytes": 15330,
+   "minBytes": 15328,
    "headings": [
     "F07 — Character Creation: Remaining Requirements",
     "F07.2 — Attribute Allocation",
@@ -1295,7 +1295,7 @@
   },
   {
    "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
-   "minBytes": 19920,
+   "minBytes": 19969,
    "headings": [
     "Chapter 12 — Creating a character",
     "12.1 Before you start",
@@ -1939,7 +1939,7 @@
   },
   {
    "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
-   "minBytes": 10302,
+   "minBytes": 10332,
    "headings": [
     "F07 — Character Creation",
     "F07.1 — Character Creation Sequence",
@@ -2408,7 +2408,7 @@
   },
   {
    "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-   "minBytes": 11713,
+   "minBytes": 12584,
    "headings": [
     "F18 Economics and Trade",
     "Markets and value",

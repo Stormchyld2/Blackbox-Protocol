@@ -69,7 +69,12 @@ def s3():
         rec("S3a", "Blackbox Protocol occupation kits fit $2,500 starting funds (cheapest listing)", "PASS", f"{len(bp)} kits; most expensive ${worst:,.2f}; remaining funds at least ${2500 - worst:,.2f}.")
     else:
         rec("S3a", "Blackbox Protocol kits fit $2,500", "FAIL", f"worst kit ${worst:,.2f}")
-    rec("S3b", "Signal Lost and Dead Zone native character starting funds", "BLOCKED", "Rules state starting funds are undefined for Signal Lost and Dead Zone (creator decision D1). Kits exist (86 SL, 121 DZ occupations) but no funding rule says what a native character may spend. Dead Zone catalogue has no prices (D4).")
+    sl = {k: sum(cheap[i] for i in v["items"]) / 100 for k, v in kits.items() if v["setting"] == "Signal Lost"}
+    if sl and max(sl.values()) <= 1500:
+        rec("S3b", "Signal Lost starting funds ($1,500, D1; kits not deducted)", "PASS", f"{len(sl)} kits; costliest ${max(sl.values()):,.2f} at the cheapest Core catalogue listing, so even buying a full kit leaves at least ${1500 - max(sl.values()):,.2f} (Signal Lost scarcity multipliers not applied; kits are not deducted anyway).")
+    else:
+        rec("S3b", "Signal Lost starting funds ($1,500)", "FAIL", f"worst kit ${max(sl.values()) if sl else 'n/a'}")
+    rec("S3c", "Dead Zone starting funds (100 BVU, D1) against kit and goods prices", "BLOCKED", "Funds are set (100 BVU) but the Dead Zone catalogue has no BVU prices until the D13 anchor table is approved, so affordability cannot be tested (121 Dead Zone occupation kits).")
 
 
 # --- S4: Core recipes the table could actually run ---------------------------------------------
