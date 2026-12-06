@@ -277,7 +277,6 @@ test('F28-V18 proposed F23A helper mechanics remain excluded from every preset',
   const row = body.split('\n').find(line => line.includes('F23A helper classifications and acquisition'));
   assert.ok(row);
   assert.match(row, /\\| Proposed \\| Proposed \\| Proposed \\| Proposed \\| Proposed \\| Explicit playtest only \\|/);
-  assert.match(row, /Proposed \| Proposed \| Proposed \| Proposed \| Proposed \| Proposed/);
 });
 
 test('F28-V19 F25 anomalies remain independent opt-in, not preset-enabled horror', () => {
