@@ -9,13 +9,13 @@ const r = spawnSync('python3', ['-I', 'tools/integrity/paper_scenarios.py', '--j
 const results = r.stdout ? JSON.parse(r.stdout) : [];
 
 test('scenario runner produced results for S1-S6', () => {
-  assert.ok(['S1', 'S2', 'S3a', 'S3b', 'S4', 'S5', 'S6', 'C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7a', 'C8'].every((id) => results.some((x) => x.id === id)), r.stderr);
+  assert.ok(['S1', 'S2', 'S3a', 'S3b', 'S3c', 'S4', 'S5', 'S6', 'C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7a', 'C8'].every((id) => results.some((x) => x.id === id)), r.stderr);
 });
 test('no scenario FAILs', () => {
   assert.deepEqual(results.filter((x) => x.status === 'FAIL').map((x) => `${x.id}: ${x.detail}`), []);
 });
 test('blocked scenarios match the documented missing creator decisions exactly', () => {
-  assert.deepEqual(results.filter((x) => x.status === 'BLOCKED').map((x) => x.id).sort(), ['S3b', 'S4']);
+  assert.deepEqual(results.filter((x) => x.status === 'BLOCKED').map((x) => x.id).sort(), ['S3c', 'S4']);
 });
 test('crafting blocker counts are as documented (23 runnable, 26 need a candidate tool, 1 blocked)', () => {
   const s4 = results.find((x) => x.id === 'S4');

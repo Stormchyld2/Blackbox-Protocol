@@ -29,7 +29,7 @@ assert.equal(Math.max(2,4),4);
 import fs from 'node:fs';
 const ch12=fs.readFileSync(new URL('../Publications/Players-Handbook/Chapters/12-creating-a-character.md',import.meta.url),'utf8');
 const f071=fs.readFileSync(new URL('../Rules/Characters/F07.1-Character-Creation-Sequence.md',import.meta.url),'utf8');
-for(const t of ['**350**','$2,500','not yet defined','one-for-one'])assert(ch12.includes(t)||f071.includes(t),t);
+for(const t of ['**350**','$2,500','$1,500','100 BVU','one-for-one'])assert(ch12.includes(t)||f071.includes(t),t);
 assert(/\*\*140\*\*/.test(f071)&&/\*\*350\*\*/.test(f071));
 assert(!/permitted options associated with the selected occupation/.test(f071));
 const dana=[45,50,45,60,60,50,40];assert(validAttributes(dana));
