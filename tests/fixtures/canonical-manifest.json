@@ -81,7 +81,7 @@
   },
   {
    "path": "Development/DESIGN-NOTES.md",
-   "minBytes": 256827,
+   "minBytes": 256993,
    "headings": [
     "Blackbox Protocol — Design Notes and Decision Register",
     "Immediate discussion: starting occupations (F08)",
@@ -872,7 +872,7 @@
   },
   {
    "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
-   "minBytes": 8497,
+   "minBytes": 9464,
    "headings": [
     "F13 — Damage, Injuries and Recovery",
     "Health and injury",
@@ -966,7 +966,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-   "minBytes": 15808,
+   "minBytes": 9717,
    "headings": [
     "F21 Crafting and Manufacturing",
     "Project contract",
@@ -975,8 +975,7 @@
     "Modes and deliverables",
     "Approved calibration (2026-11-25)",
     "Progressive crafting expansion",
-    "Historical crafting quality calibration — superseded roll-high model, 2026-11-25",
-    "Canonical D100 reconciliation audit — 2026-11-25",
+    "Amendment history (moved)",
     "User decision — canonical roll-under quality resolution (2026-11-25)",
     "Approved roll-under workmanship thresholds — 2026-11-30",
     "Reference regression verification (2026-11-26)",
@@ -1296,7 +1295,7 @@
   },
   {
    "path": "Publications/Players-Handbook/Chapters/12-creating-a-character.md",
-   "minBytes": 19814,
+   "minBytes": 19920,
    "headings": [
     "Chapter 12 — Creating a character",
     "12.1 Before you start",
@@ -1441,18 +1440,7 @@
   },
   {
    "path": "Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md",
-   "minBytes": 5891,
-   "headings": [
-    "The Late Return — a self-guided Blackbox introduction",
-    "1. An ordinary request",
-    "2. The receipt",
-    "3. The records",
-    "4. The volunteer",
-    "5. An optional independent circumstance",
-    "6. A decision",
-    "7. Debrief",
-    "Facilitator/production notes (read after play)"
-   ]
+   "existenceOnly": true
   },
   {
    "path": "Publications/Quick-Start-Rules/QUICK-START-RULES.md",
@@ -1869,8 +1857,17 @@
    ]
   },
   {
+   "path": "Resources/Reference/GENERIC-WEAPON-ARMOR-TABLE.md",
+   "minBytes": 1979,
+   "headings": [
+    "Generic weapon and armor table (derived reference)",
+    "Weapons by class",
+    "Armor"
+   ]
+  },
+  {
    "path": "Resources/Reference/MANUAL-CHARTS.md",
-   "minBytes": 14233,
+   "minBytes": 14162,
    "headings": [
     "Manual chart register",
     "MC-01 Catalogue coverage (Core, Signal Lost, Dead Zone)",
@@ -1889,7 +1886,7 @@
     "Source table 6: CDR and capacity",
     "Source table 7: CDR and capacity",
     "Source table 8: Eligibility and prerequisite efficiency",
-    "Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)",
+    "Source table 9 (retired, moved)",
     "MC-09 Occupation reference tables",
     "MC-10 Other illustration briefs",
     "MC-11 Universal competency modifier (Core)",
@@ -2206,8 +2203,22 @@
    ]
   },
   {
+   "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+   "minBytes": 6563,
+   "headings": [
+    "R01–R06 Core resolution rules (rule owner)",
+    "Core resolution specification — audit items 2.1–2.6",
+    "R01 Direct attribute checks",
+    "R02 Assistance, retries and extended checks",
+    "R03 Difficulty and modifier handling",
+    "R04 Circumstance D20",
+    "R05 Psychological pressure",
+    "R06 Probability reference"
+   ]
+  },
+  {
    "path": "Rules/GLOSSARY-AND-RULES-INDEX.md",
-   "minBytes": 11330,
+   "minBytes": 11364,
    "headings": [
     "Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)",
     "Part 1 — Glossary",
@@ -2269,7 +2280,7 @@
   },
   {
    "path": "Rules/README.md",
-   "minBytes": 11849,
+   "minBytes": 12032,
    "headings": [
     "Blackbox Protocol — rules document index",
     "Authoring and production entry points",
@@ -2536,7 +2547,7 @@
   },
   {
    "path": "Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md",
-   "minBytes": 4838,
+   "minBytes": 5386,
    "headings": [
     "F25 Anomalies and Optional Horror",
     "Optional module",
@@ -2614,7 +2625,7 @@
   },
   {
    "path": "World/Characters/NPC-ARCHETYPES.md",
-   "minBytes": 11167,
+   "minBytes": 11212,
    "headings": [
     "NPC archetypes — 12 archetypes at three tiers, 36 baseline profiles",
     "How NPC profiles work",
@@ -2634,7 +2645,7 @@
   },
   {
    "path": "World/Characters/PREGENERATED-CHARACTERS.md",
-   "minBytes": 39548,
+   "minBytes": 39587,
    "headings": [
     "Pregenerated characters — ten, with a validation report",
     "Dana Reyes — Private Investigator (Investigator, O-001)",
@@ -2691,13 +2702,12 @@
   },
   {
    "path": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
-   "minBytes": 116238,
+   "minBytes": 114942,
    "headings": [
     "Equipment catalogue — initial list and research ledger",
     "Two layers, kept separate",
     "Availability codes",
-    "Historical research ledger (superseded by estimation policy)",
-    "Historical verification note",
+    "Amendment history (moved)",
     "Estimation policy (approved 2026-11-25)",
     "Items (145 in this first list)",
     "Communications",
@@ -2890,7 +2900,7 @@
   },
   {
    "path": "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md",
-   "minBytes": 17554,
+   "minBytes": 18048,
    "headings": [
     "BLACKBOX PROTOCOL: CORE — WORLD & CAMPAIGN FOUNDATION",
     "1. The playable promise",

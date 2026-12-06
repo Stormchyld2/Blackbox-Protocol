@@ -1,0 +1,44 @@
+{
+ "schemaVersion": 1,
+ "purpose": "Records text moved verbatim out of active rule documents into archives. Each entry stores the sha256 of the moved block so the archive must still contain it unchanged and the active file must no longer contain its heading.",
+ "moves": [
+  {
+   "id": "MV-01",
+   "activeFile": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
+   "archiveFile": "Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md",
+   "movedHeadings": [
+    "## Historical crafting quality calibration — superseded roll-high model, 2026-11-25",
+    "## Canonical D100 reconciliation audit — 2026-11-25"
+   ],
+   "blockSha256": "a6b619377ad77c33927acdd266ef7be3ae9ea2d47a860f9192710f128eba5966",
+   "blockBytes": 7523,
+   "pointerHeading": "## Amendment history (moved)",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "MV-02",
+   "activeFile": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
+   "archiveFile": "Development/Archives/EQUIPMENT-CATALOGUE-RESEARCH-LEDGER-HISTORY-2026-11-25.md",
+   "movedHeadings": [
+    "## Historical research ledger (superseded by estimation policy)",
+    "## Historical verification note"
+   ],
+   "blockSha256": "affa203ac66a32cf8fbfe1d1cbd471473f75aff108218cd05fc7535b6ab91e3e",
+   "blockBytes": 1874,
+   "pointerHeading": "## Amendment history (moved)",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "MV-03",
+   "activeFile": "Resources/Reference/MANUAL-CHARTS.md",
+   "archiveFile": "Development/Archives/MANUAL-CHARTS-RETIRED-CCDD19-TABLE-2026-12-06.md",
+   "movedHeadings": [
+    "### Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)"
+   ],
+   "blockSha256": "d45862afb0f1ed8b314962c2fba05bf0e59f65c2136cd0c02a503d5fd415014d",
+   "blockBytes": 455,
+   "pointerHeading": "### Source table 9 (retired, moved)",
+   "date": "2026-12-06"
+  }
+ ]
+}

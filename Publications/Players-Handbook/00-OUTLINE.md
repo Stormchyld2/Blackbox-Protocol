@@ -42,9 +42,9 @@ Approved numeric rules are the current drafting baseline. Playtesting may identi
 | III | 10 | Social interaction and reputation † | — (missing) | Ready |
 | III | 11 | Investigation essentials | — | Ready (summary only) |
 | III | 12 | Combat | 5 | Core Ready; use current F11–F12C, not historical PR #8 |
-| III | 13 | Injury, conditions, recovery and stress | 6 | Ready; conditions list DESIGN NEEDED |
+| III | 13 | Injury, conditions, recovery and stress | 6 | Ready; conditions appendix is CONTENT NEEDED |
 | III | 14 | Hazards and the environment † | — | Partly Ready |
-| IV Gear, money and travel | 15 | Equipment and inventory | 7 | Ready; generic weapon table DESIGN NEEDED |
+| IV Gear, money and travel | 15 | Equipment and inventory | 7 | Ready; generic weapon table compiled (15.6) |
 | IV | 16 | Money, trade and Means | 8 | Ready |
 | IV | 17 | Travel and transportation | 9 (part) | Ready; F19B travel modifiers approved |
 | IV | 18 | Crafting, repair and building | 10 | Ready; F21 workmanship approved |
@@ -280,19 +280,19 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 | 12.4 | Surprise and awareness | DN 4.1 | Ready |
 | 12.5 | Attacking | DN 4.1 | Ready |
 | 12.6 | Defending: evasion at half DEX, close-combat defense | Current F12 and F13 on `main` (PR #7 superseded; retain full-DEX evasion) | Ready after verification against current F12/F13 |
-| 12.7 | Range bands: engaged, near, far, out of reach | DN 4.1; DN 7.1 | Ready / inherent difficulty per band **DESIGN NEEDED** (7.1 says per item; no defaults set) |
+| 12.7 | Range bands: engaged, near, far, out of reach | DN 4.1; DN 7.1; F12A §2 | Ready. Per-band modifiers by weapon class are in F12A §2 (approved 2026-11-30, playtest required); outline status corrected 2026-12-06 reconciliation |
 | 12.8 | Cover | DN 4.1 | Ready |
 | 12.9 | Harm dice and degree bonus | DN 4.2 | Ready |
 | 12.10 | Armor | DN 4.2 | Ready |
 | 12.11 | Nonlethal intent and strain damage | DN 4.2 | Ready |
 | 12.12 | Targeted effects (Advanced) | DN 4.2 | Ready |
 | 12.13 | Retreat, surrender and ending an encounter | DN 4.1 | Ready |
-| 12.14 | Grappling and restraint | PR #8 COMBAT-SUBSYSTEMS-DRAFT §1 (G1, G2) | **DESIGN NEEDED** (draft awaiting Jason) |
-| 12.15 | Chases | PR #8 §2 (C1, C2). Benchmark: CoC has a full chase chapter | **DESIGN NEEDED** |
-| 12.16 | Ammunition and reloading | DN 7.3 (uses); PR #8 §3 (R1–R3) | Uses Ready / reloading **DESIGN NEEDED** |
-| 12.17 | Rapid fire and suppression | PR #8 §4 (F1, F2) | **DESIGN NEEDED** |
-| 12.18 | Area effects and explosives † | None (H-11 is a hazard, not an attack) | **DESIGN NEEDED** |
-| 12.19 | Vehicles in conflict and collisions † | H-12 (collision harm only); SUPPORTING-CONTENT §2 vehicle record | **DESIGN NEEDED** (benchmark: Pathfinder vehicle rules, CoC chases) |
+| 12.14 | Grappling and restraint | PR #8 COMBAT-SUBSYSTEMS-DRAFT §1 (G1, G2); F12 Grappling and restraint | Ready. F12 "Grappling and restraint (streamlined)" (approved 2026-11-30, playtest required); outline status corrected 2026-12-06 reconciliation |
+| 12.15 | Chases | PR #8 §2 (C1, C2). Benchmark: CoC has a full chase chapter; F12 Chases | Ready. F12 "Chases (existing subsystem, D100)"; outline status corrected 2026-12-06 reconciliation |
+| 12.16 | Ammunition and reloading | DN 7.3 (uses); PR #8 §3 (R1–R3); F12; F12A §5 | Ready. F12 "Reloading and ammunition" plus F12A §5 feed and reload costs; outline status corrected 2026-12-06 reconciliation |
+| 12.17 | Rapid fire and suppression | PR #8 §4 (F1, F2); F12 Rapid fire; F12A §4–5 | Ready. F12 "Rapid fire" (Press, Suppress) plus F12A weapon tags; outline status corrected 2026-12-06 reconciliation |
+| 12.18 | Area effects and explosives † | None (H-11 is a hazard, not an attack); F12B §2 | Ready. F12B §2 "Area effects (one rule)" (approved 2026-11-30, playtest required); outline status corrected 2026-12-06 reconciliation |
+| 12.19 | Vehicles in conflict and collisions † | H-12 (collision harm only); SUPPORTING-CONTENT §2 vehicle record; F12B §4 | Ready. F12B §4 "Vehicle combat" with hull and speed-class table; outline status corrected 2026-12-06 reconciliation |
 | 12.20 | Standard, Advanced and Simulation combat | DN 4.1–4.2; F28 | Ready |
 | 12.21 | Worked conflict example | PLAYTEST-SIMULATION-1 (PR #6) session log as a reference only | CONTENT NEEDED |
 
@@ -307,15 +307,15 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 | 13.5 | Natural recovery and medical care | DN 4.3; DN 3.4 | Ready |
 | 13.6 | Clearing injuries | DN 4.3 | Ready |
 | 13.7 | Stamina, exhaustion and rest | DN 4.2; DN 4.3 | Ready |
-| 13.8 | Exertion costs (forced pace, heavy labour) † | DN 4.3 says "Section 7 governs exertion"; DN 7 does not define it | **DESIGN NEEDED** |
+| 13.8 | Exertion costs (forced pace, heavy labour) † | DN 4.3 says "Section 7 governs exertion"; DN 7 does not define it; F19B §2 | PARTIAL. F19B §2 gives pace and stamina per hour for travel (numbers marked Proposed); heavy labour outside travel is not defined. Remaining gap logged in the outline reconciliation register 2026-12-06 reconciliation |
 | 13.9 | Psychological stress: triggering events and canonical check | Current approved psychology revision; verify F14 and GM reference | VERIFY |
 | 13.10 | Stress bands and penalties | DN 4.4 | Ready |
 | 13.11 | Overwhelmed: player-chosen responses | DN 4.4 | Ready |
 | 13.12 | Recovering from stress | DN 4.4 | Ready |
 | 13.13 | Persistent trauma (Advanced) and safety | DN 4.4; F14 | Ready |
-| 13.14 | Poison, toxins and illness | PR #8 §6 (P1, P2); H-07, H-08, H-20, H-21 | **DESIGN NEEDED** (draft awaiting Jason) |
+| 13.14 | Poison, toxins and illness | PR #8 §6 (P1, P2); H-07, H-08, H-20, H-21; F13 Poison, toxins, and illness | Ready. F13 "Poison, toxins, and illness" (D100 CON resistance, D20 harm); outline status corrected 2026-12-06 reconciliation |
 | 13.15 | Less lethal campaign variant | F13; F07A §3.1; F28B | Approved optional mortality variants and configured deterioration limits; proposed modules remain separate |
-| 13.16 | Conditions reference † | Defined now: incapacitated, unstable, stable, exhausted, deprived / severely / critical, stress bands, degraded (items), surprised/unaware. Not defined: unconscious (DN 4.3 calls it "separate"), held/restrained (PR #8), prone, blinded/darkness beyond H-22 | Compile defined ones: CONTENT NEEDED. Missing ones: **DESIGN NEEDED** (benchmark: D&D and Pathfinder conditions appendices) |
+| 13.16 | Conditions reference † | Defined now: incapacitated, unstable, stable, exhausted, deprived / severely / critical, stress bands, degraded (items), surprised/unaware. Not defined: unconscious (DN 4.3 calls it "separate"), held/restrained (PR #8), prone, blinded/darkness beyond H-22 | Ready. F12B §1 defines prone, dim light, dark, blinded, deafened, dazed, burning, held and restrained, suppressed, exhausted, helpless and unconscious; the book needs a compiled appendix (CONTENT NEEDED); outline status corrected 2026-12-06 reconciliation |
 | 13.17 | Worked recovery examples | DN 4.3 | CONTENT NEEDED |
 
 ### Chapter 14 — Hazards and the environment † (Core owns hazard rules; Survival Handbook owns the catalogue)
@@ -325,7 +325,7 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 | 14.1 | How hazards work: signs, checks, harm, mitigation | HAZARDS-AND-ANIMALS.md intro; DN 4.2 environmental harm | Ready |
 | 14.2 | Fire, smoke and explosions | H-01, H-11, H-15 | Ready |
 | 14.3 | Water, flooding and drowning | H-02, H-18 | Ready |
-| 14.4 | Falling | H-17; PR #8 §5 (L1) | Ready / falls over 20 m **DESIGN NEEDED** |
+| 14.4 | Falling | H-17; PR #8 §5 (L1); F13 exact fall bands (D14, 2026-12-06) | Ready; falls over 20 m use the F13 exceptional-fall ruling (not automatic death) |
 | 14.5 | Heat, cold and weather | H-04, H-05, H-06; F19 exposure | Ready |
 | 14.6 | Darkness and light | H-22 | Ready |
 | 14.7 | Toxic and electrical hazards | H-08, H-09, H-10 | Ready (procedure depends on 13.14) |
@@ -344,7 +344,7 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 | 15.3 | Condition, wear and maintenance | F17; DN 7.1 | Ready |
 | 15.4 | Tools and kits | DN 7.1 | Ready |
 | 15.5 | Weapons and armor: generic harm and protection categories | DN 7.1; DN 4.2 | Ready |
-| 15.6 | Generic weapon and armor table † | DN 7.1 categories exist; per-band difficulty and coverage defaults do not | **DESIGN NEEDED** (benchmark: every core book carries a basic weapons table) |
+| 15.6 | Generic weapon and armor table † | F12A §§1, 2, 4, 6, 7; derived table `Resources/Reference/GENERIC-WEAPON-ARMOR-TABLE.md` (drift-tested) | Ready (derived table compiled 2026-12-06; values approved 2026-11-30, playtest required) |
 | 15.7 | Consumables and ammunition | DN 7.3 other supplies | Ready |
 | 15.8 | Availability by era | DN 7.1 | Ready |
 | 15.9 | Vehicles: record format | SUPPORTING-CONTENT §2 | Ready |
@@ -374,7 +374,7 @@ Rules index (GLOSSARY-AND-RULES-INDEX.md Part 2) needs a row: Social interaction
 | 17.4 | Expanded transport: rail, air, water | CORE-TRAVEL expanded table | Ready |
 | 17.5 | Era application | CORE-TRAVEL Era application | Ready |
 | 17.6 | Terrain, weather, load and fatigue adjustments | F17A; F19B; F19C | Approved terrain, pace, encumbrance and cumulative exertion; granular hazards follow source status |
-| 17.7 | Animal-powered and mounted travel † | Not in the 26 modes (no horse, cart, pack animal) | **DESIGN NEEDED** (important for Dead Zone) |
+| 17.7 | Animal-powered and mounted travel † | Not in the 26 modes (no horse, cart, pack animal); F19A | PARTIAL. F19A defines horses-only mounted and animal travel (owner-approved restriction; detailed numbers Proposed). Carts and pack animals are not defined. Logged 2026-12-06 reconciliation |
 | 17.8 | Navigation and getting lost | F19; Navigation skill (DN 1.3) | Ready (procedure); tables in Survival Handbook |
 | 17.9 | Example journey times | CORE-TRAVEL quick-reference | Ready |
 
@@ -497,25 +497,25 @@ Topics only; no text or mechanics from these books are used.
 | Species / ancestry | Yes | — | Yes | — | Not applicable (grounded humans) |
 | Class / occupation | Classes | Occupations | Classes | 6 | Ready |
 | Background, backstory, connections | Yes | Yes | Yes | 8 | Partly CONTENT NEEDED |
-| Age effects | — | Yes | — | 4.9 | DESIGN NEEDED |
+| Age effects | — | Yes | — | 4.9 | Ready. F07A ruled 2026-12-01: starting age bands are standard (small total-neutral attribute trade); no other age penalties (corrected 2026-12-06) |
 | Feats / talents | Feats | — | Feats | 7 (competencies), 6.7 (advantages) | Ready |
 | Multiclass / multiple roles | Yes | — | Archetypes | 6.3, 19.14 | Ready |
 | Ability checks and skills | Yes | Yes | Yes | 2, 5 | Drafted / Ready |
-| Hero resource (Luck, Inspiration, Hero Points) | Inspiration | Luck | Hero Points | 2.10 | DESIGN NEEDED |
+| Hero resource (Luck, Inspiration, Hero Points) | Inspiration | Luck | Hero Points | 2.10 | Decided. F28A (approved 2026-11-30): no hero resource in Core; Resolve is an optional module with Proposed numbers (corrected 2026-12-06) |
 | Time, exploration, downtime | Yes | Partial | Yes | 9 | Ready; downtime menu CONTENT NEEDED |
 | Social interaction | Yes | Partial | Yes (GM book) | 10 | Ready (was missing) |
 | Investigation and clues | Light | Central | Light | 11 | Summary Ready |
 | Combat core | Yes | Yes | Yes | 12 | Ready |
-| Grapple, chases, firearms details | Yes | Yes | Yes | 12.14–12.17 | DESIGN NEEDED (PR #8) |
-| Area effects, vehicles | Yes | Partial | Yes | 12.18–12.19 | DESIGN NEEDED |
+| Grapple, chases, firearms details | Yes | Yes | Yes | 12.14–12.17 | Ready (F12, F12A; approved, playtest required; corrected 2026-12-06) |
+| Area effects, vehicles | Yes | Partial | Yes | 12.18–12.19 | Ready (F12B; approved, playtest required; corrected 2026-12-06) |
 | Damage, dying, healing | Yes | Yes | Yes | 13 | Ready |
 | Sanity / stress | — | Central | — | 13.9–13.13 | Ready |
-| Conditions list | Appendix | — | Appendix | 13.16, App. A | DESIGN NEEDED (partial) |
+| Conditions list | Appendix | — | Appendix | 13.16, App. A | Ready (F12B §1); appendix compilation is CONTENT NEEDED |
 | Environment and hazards | Yes | Partial | Yes (GM book) | 14 | Mostly Ready |
-| Equipment, prices, weapons table | Yes | Appendix | Yes | 15 | Generic table DESIGN NEEDED |
+| Equipment, prices, weapons table | Yes | Appendix | Yes | 15 | Generic table compiled (15.6) |
 | Money and wealth | Coins | Credit Rating | Coins | 16 | Ready (Means ≈ wealth rating) |
-| Travel and mounts | Yes | — | Yes | 17 | Modifiers and mounts DESIGN NEEDED |
-| Crafting | Downtime | — | Yes | 18 | Workmanship DESIGN NEEDED |
+| Travel and mounts | Yes | — | Yes | 17 | Partial: F19A horses-only mounts (numbers Proposed); carts and pack animals open (17.7) |
+| Crafting | Downtime | — | Yes | 18 | Ready. F21 approved roll-under workmanship thresholds (2026-11-30); corrected 2026-12-06 |
 | Advancement | Levels | Experience checks | Levels | 19 | Ready; gate decision open |
 | Magic | Yes | Yes | Yes | 23.5 | Optional, Anomaly Compendium |
 | GM / Keeper guidance | DMG | Yes | GM Core | 20 | Partly Ready |

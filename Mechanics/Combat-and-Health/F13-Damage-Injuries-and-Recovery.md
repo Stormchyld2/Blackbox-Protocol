@@ -18,6 +18,19 @@ Falls use the **same single D20 harm roll** as other environmental hazards: D20 
 
 For a simple reference: under 2 m generally no harm unless a hazardous landing is established; 2–4 m Moderate; 4–8 m High; 8–12 m Extreme; 12–20 m Extreme with **+2 situational harm**. These are game abstractions, not real-world fall-survival predictions. Aware characters with a feasible means to affect the landing may attempt one ordinary D100 Athletics check; success reduces severity by one profile band (Extreme to High, High to Moderate, Moderate to Low); failure leaves the hazard unchanged. Soft landing surfaces or genuine fall protection may mitigate or prevent harm as the fiction establishes. Do not stack the same mitigation twice.
 
+**Exact fall bands (2026-12-06 boundary reconciliation; no harm values changed).** Measure the vertical drop in metres; metres govern and the feet column is a reference only. Every distance falls in exactly one row. A band includes its lower distance and excludes its upper distance, except the 12–20 m band, which includes 20 m (the ruling below applies only to drops of **more than** 20 m).
+
+| Vertical drop | Approx. feet | Harm profile | Situational harm |
+|---|---|---|---|
+| 0 m up to but not including 2 m | 0–6.6 ft | None unless a hazardous landing is established | None |
+| 2 m up to but not including 4 m | 6.6–13 ft | Moderate | None |
+| 4 m up to but not including 8 m | 13–26 ft | High | None |
+| 8 m up to but not including 12 m | 26–39 ft | Extreme | None |
+| 12 m up to and including 20 m | 39–66 ft | Extreme | +2 situational harm |
+| More than 20 m | Over 66 ft | Exceptional-fall ruling below | See ruling |
+
+Examples: exactly 4 m is High; exactly 8 m is Extreme; exactly 12 m is Extreme with +2; exactly 20 m is Extreme with +2; 20.1 m uses the exceptional-fall ruling; 1.9 m is under the 2 m threshold.
+
 For a fall over 20 m, resolve the fictional circumstances before rolling. If there is no credible mitigating circumstance, treat it as a life-threatening event causing zero HP and instability under the existing deterioration rules, **not automatic death**. If substantial mitigation is established, use the Extreme D20 profile and existing situational adjustments instead. This is an exceptional hazard ruling, not a general override of the D20 harm procedure.
 
 ## Poison, toxins, and illness (D100 resistance; D20 harm)

@@ -105,6 +105,191 @@
   "desc": "change initiative formula in MANUAL-CHARTS"
  },
  {
+  "id": "M13",
+  "file": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+  "op": "replace",
+  "old": "-30 severe",
+  "new": "-35 severe",
+  "expect": "caught",
+  "desc": "change difficulty ladder in R01-R06 owner document"
+ },
+ {
+  "id": "M14",
+  "file": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+  "op": "delete_file",
+  "expect": "caught",
+  "desc": "delete R01-R06 owner document"
+ },
+ {
+  "id": "M15",
+  "file": "Development/DESIGN-NOTES.md",
+  "op": "replace",
+  "old": "Critical success +4 progress",
+  "new": "Critical success +5 progress",
+  "expect": "caught",
+  "desc": "change extended-task progress in DESIGN-NOTES only"
+ },
+ {
+  "id": "M16",
+  "file": "Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md",
+  "op": "replace",
+  "old": "quality table (not operational)",
+  "new": "quality table (operational)",
+  "expect": "caught",
+  "desc": "alter preserved archive text"
+ },
+ {
+  "id": "M17",
+  "file": "Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md",
+  "op": "delete_file",
+  "expect": "caught",
+  "desc": "delete the F21 archive"
+ },
+ {
+  "id": "M18",
+  "file": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
+  "op": "replace",
+  "old": "## Amendment history (moved)",
+  "new": "## Canonical D100 reconciliation audit \u2014 2026-11-25\n\n## Amendment history (moved)",
+  "expect": "caught",
+  "desc": "restore a moved heading into active F21"
+ },
+ {
+  "id": "M19",
+  "file": "Rules/README.md",
+  "op": "replace",
+  "old": "# Blackbox Protocol \u2014 rules document index",
+  "new": "# Blackbox Protocol \u2014 rules document index\n\n**Status:** proposed draft",
+  "expect": "caught",
+  "desc": "a document becomes proposed without a register entry"
+ },
+ {
+  "id": "M20",
+  "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
+  "op": "replace",
+  "old": "- **Recommendation (suggestion only):** (a) or (c). The $-to-barter",
+  "new": "- **Note:** (a) or (c). The $-to-barter",
+  "expect": "caught",
+  "desc": "remove a labelled recommendation from a decision brief"
+ },
+ {
+  "id": "M21",
+  "file": "Publications/Zero-Day/Manuscript/DEAD-AIR.md",
+  "op": "replace",
+  "old": "| Varga's H-5 incident email |",
+  "new": "|  |",
+  "expect": "caught",
+  "desc": "remove an independent route from a Zero Day essential conclusion"
+ },
+ {
+  "id": "M22",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
+  "op": "regex",
+  "old": "\"items\": \\[",
+  "new": "\"items\": [\"EQ-113\",\"EQ-113\",",
+  "expect": "caught",
+  "desc": "overstuff a Blackbox Protocol kit so it exceeds the $2,500 starting funds"
+ },
+ {
+  "id": "M23",
+  "file": "Development/Archives/EQUIPMENT-CATALOGUE-RESEARCH-LEDGER-HISTORY-2026-11-25.md",
+  "op": "replace",
+  "old": "Searched 2026-11-25",
+  "new": "Searched 2026-11-26",
+  "expect": "caught",
+  "desc": "alter archived equipment research ledger text"
+ },
+ {
+  "id": "M24",
+  "file": "Resources/Reference/MANUAL-CHARTS.md",
+  "op": "replace",
+  "old": "### Source table 9 (retired, moved)",
+  "new": "### Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)",
+  "expect": "caught",
+  "desc": "restore the retired table heading into active MANUAL-CHARTS"
+ },
+ {
+  "id": "M25",
+  "file": "Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json",
+  "op": "replace",
+  "old": "\"profile\": \"High\"",
+  "new": "\"profile\": \"Low\"",
+  "expect": "caught",
+  "desc": "change a firearm harm profile in the JSON only"
+ },
+ {
+  "id": "M26",
+  "file": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
+  "op": "replace",
+  "old": "floor(intensity/2)",
+  "new": "floor(intensity/3)",
+  "expect": "caught",
+  "desc": "change ordinary-success stress increment text"
+ },
+ {
+  "id": "M27",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "4\u20136 severe, 7+ critical",
+  "new": "4\u20135 severe, 6+ critical",
+  "expect": "caught",
+  "desc": "change injury severity thresholds"
+ },
+ {
+  "id": "M28",
+  "file": "Rules/Combat-and-Health/F12-Combat.md",
+  "op": "replace",
+  "old": "capped at **3** total",
+  "new": "capped at **4** total",
+  "expect": "caught",
+  "desc": "change the stacked-armor cap"
+ },
+ {
+  "id": "M29",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "Three abstract deterioration boxes by default",
+  "new": "Four abstract deterioration boxes by default",
+  "expect": "caught",
+  "desc": "change default deterioration boxes"
+ },
+ {
+  "id": "M30",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "| 4 m up to but not including 8 m |",
+  "new": "| 4 m up to and including 8 m |",
+  "expect": "caught",
+  "desc": "Fall bands: make 8 m belong to two bands"
+ },
+ {
+  "id": "M31",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "| 12 m up to and including 20 m |",
+  "new": "| 12 m up to but not including 20 m |",
+  "expect": "caught",
+  "desc": "Fall bands: leave exactly 20 m unassigned"
+ },
+ {
+  "id": "M32",
+  "file": "Rules/Combat-and-Health/F12-Combat.md",
+  "op": "replace",
+  "old": "## Chases (existing subsystem, D100)",
+  "new": "## Pursuit",
+  "expect": "caught",
+  "desc": "Outline reconciliation: rename the F12 chase procedure the outline cites"
+ },
+ {
+  "id": "M33",
+  "file": "Publications/Players-Handbook/00-OUTLINE.md",
+  "op": "replace",
+  "old": "| Ready. F12 \"Chases (existing subsystem, D100)\"; outline status corrected 2026-12-06 reconciliation |",
+  "new": "| **DESIGN NEEDED** |",
+  "expect": "caught",
+  "desc": "Outline reconciliation: revert a corrected row to DESIGN NEEDED"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

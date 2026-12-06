@@ -1,47 +1,101 @@
-# The Late Return — a self-guided Blackbox introduction
+# The Late Return — a solo introduction to Blackbox Protocol
 
-Status: original optional tutorial draft, scope approved; publication placement proposed. Not a full solo campaign engine. Core 2026, no required horror, combat or collapse. Paper, pencil, D100 and optional D20. Play the numbered sections in order when directed; do not read ahead. No GM necessary for this bounded teaching scenario. Use a completed character or the fixed tutorial targets below; fixed targets are instructional fixtures, not a substitute for F07 character creation.
+*An optional first scenario for one player. You do not need it to play Zero Day.*
+
+Status: Quick Start tutorial, revised 2026-12-06 after review (see `Development/Audits/QUICKSTART-TUTORIAL-REVIEW-2026-12-06.md`). Scope approved; print layout, artwork and human playtest are pending.
+
+This short scenario teaches the one thing you do most in Blackbox Protocol: roll percentile dice against a target number and read the result. It is set in the ordinary 2026 world. There is no combat, no danger and no Game Master. Nobody can be hurt, and the problem can be solved without a single lucky roll.
+
+## What you need
+
+- A pencil, paper and a percentile die: two ten-sided dice, one for tens and one for units (a **00** and a **0** together mean **100**). A twenty-sided die for the optional extra roll in section 2.
+- Either a finished character (a pregenerated one is fine) or the two **tutorial targets** below. Tutorial targets are teaching numbers only; they do not change any character.
+
+**Tutorial targets:** Research 55 and Persuasion 50.
+
+## How a roll works
+
+You roll the percentile die and try to roll **equal to or below your target**. A target of 55 means a roll of 1 to 55 is a success. Better results sit lower:
+
+| Result | Roll (target 55) | Roll (target 50) |
+|---|---|---|
+| Critical success | 01 | 01 |
+| Exceptional | 02–11 | 02–10 |
+| Strong | 12–27 | 11–25 |
+| Standard success | 28–55 | 26–50 |
+| Failure | 56–99 | 51–99 |
+| Critical failure | 100 | 100 |
+
+(If you use a character, your target is the skill value, adjusted for the situation. Exceptional is a roll at or below one fifth of the target, strong is at or below half, standard is at or below the target. The best category you reach counts. Roll 01 is always a critical success and 100 is always a critical failure.)
+
+Write down your tutorial targets, then begin.
 
 ## 1. An ordinary request
 
-The public library has received a box of donated neighborhood photographs. One envelope bears a name but no return address, and the donor's receipt was filed under the wrong date. The librarian asks whether you can identify the owner before the library closes. There is no allegation of wrongdoing; someone has simply misplaced a record. You may be a librarian, student, retired worker or visitor.
+The public library has received a box of donated neighborhood photographs. One envelope bears a name but no return address, and the donor's receipt was filed under the wrong date. The librarian asks whether you can work out who the owner is before the library closes. Nobody has done anything wrong; someone has simply misplaced a record.
 
-Write your character's name, why they agreed to help, and one optional connection or personal goal. For a full character use F07's seven attributes and 350-point allocation, then the established occupational/personal allocations, competencies, starting assets and derived statistics. Do not change them for this tutorial. If playing immediately without a full sheet, use tutorial Research 55 and Persuasion 50; these are final unmodified example targets, not awarded skills. Write the two targets and proceed to 2.
+Write down your character's name, why they agreed to help, and (if you like) one connection or personal goal. You may be a librarian, student, retired worker or visitor. Then go to 2.
 
-## 2. The receipt
+## 2. The receipt, and the optional extra roll
 
-The librarian shows you the envelope and the publicly available donation receipt. Both have the same accession number and the receipt lists the neighborhood association as donor. This is essential evidence, available without a roll. Write it in your notes.
+The librarian shows you the envelope and the receipt. Both carry the same accession number, and the receipt names the neighborhood association as the donor. This is the key fact and you learn it without rolling. Write it down.
 
-You can compare dated meeting records (go to 3), or speak with an association volunteer (go to 4). Either can establish the owner. You may choose both; record each approach once.
+**The optional extra roll.** Some questions are about luck rather than skill. Here the question is: *will the librarian be free right now to arrange contact?* You may choose to settle it with a twenty-sided die. If you want to, declare the question now and roll the D20 together with your first percentile roll in section 3 or 4. Roll it once only. If you do not want to, skip it; the scenario works either way.
+
+| D20 | What happens |
+|---|---|
+| 1–3 | The librarian is unavailable for the rest of today. Contact has to wait until the next opening day. |
+| 4–7 | The librarian finishes a routine duty first, so there is a short delay. |
+| 8–17 | No change. |
+| 18–20 | A second chance opens: the association holds a public meeting where you can meet people. |
+
+This die never overrules your percentile roll, and it never takes away what you already know.
+
+You can look at the association's records (go to 3) or speak to an association volunteer (go to 4). Either one is enough to find the owner, and you may do both. Do each once.
 
 ## 3. The records
 
-The association's public meeting minutes mention a photograph collection assembled by local resident Ruth Calder. A note refers to an updated contact list held by the librarian; the librarian can contact Ruth on your behalf. The identity is established without a roll. You may make a Research check at standard difficulty to discover optional context: why the collection was assembled. Before rolling, choose whether to use the optional circumstance in section 5; read that section now if you do, then return here. Roll D100 (00 represents 100). For a full character calculate the effective target according to R01/R03; for the tutorial use 55.
+The association's public meeting minutes mention a photograph collection put together by a local resident, Ruth Calder. A note says the librarian holds an updated contact list and can reach Ruth for you. You know who owns the photographs. No roll is needed for that.
 
-Roll 01: critical success. Otherwise at or below floor(target/5): exceptional; at or below floor(target/2): strong; at or below target: standard. Above target up to 99: failure; 100: critical failure. Highest success category takes precedence. For target 55: 01 critical, 02–11 exceptional, 12–27 strong, 28–55 standard, 56–99 failure, 100 critical failure.
+You may roll **Research** (target 55) to find out something extra: why Ruth assembled the collection.
 
-On success, the minutes say Ruth assembled the photographs for a local anniversary; strong or better also reveals a publicly advertised exhibition date. On failure, the optional context remains unclear; the owner is still known. On critical failure, the librarian points out that an unrelated note was misread; cross it out and keep verified facts. No automatic injury. You may visit 4 if not yet visited, or proceed to 5.
+- **Critical success, exceptional, strong or standard:** the minutes say Ruth assembled the photographs for a local anniversary. On a **strong or better** result you also find the date of a publicly advertised exhibition.
+- **Failure:** the reason stays unclear. You still know the owner.
+- **Critical failure:** the librarian points out you misread an unrelated note. Cross it out and keep only the facts you have checked.
+
+Nobody is hurt by any result. Go to 4 if you have not been there, or to 5.
 
 ## 4. The volunteer
 
-The volunteer remembers Ruth Calder donating the collection and confirms the matching accession number. The librarian may contact Ruth. No roll required for identity. If you ask whether the volunteer can help arrange an introduction, make a standard Persuasion check if feasible and uncertain. Before rolling, you may read section 5 and declare its optional circumstance if not already resolved, then return here. Tutorial target 50; use your actual effective target with a full character. On success, the volunteer offers to pass along your request; strong or better also offers a public meeting time. On failure, the librarian still has the independent contact route. On critical failure, the volunteer has to return to a prior commitment; no coercion or automatic loss of standing. If not yet visited, you may go to 3; otherwise go to 5.
+The volunteer remembers Ruth donating the collection and confirms the accession number. You know who owns the photographs. No roll is needed for that.
 
-## 5. An optional independent circumstance
+You may ask the volunteer to help arrange an introduction. Roll **Persuasion** (target 50).
 
-Before making the optional Research or Persuasion check in section 3 or 4, you may elect to use R04 alongside that check. Declare the independent question: will the librarian be available immediately to arrange contact? Roll D20 at the same time or immediately after D100, not retroactively after choosing to use it. If you already completed the checks without declaring this die, skip the roll now.
+- **Critical success, exceptional, strong or standard:** the volunteer offers to pass your request along. On a **strong or better** result the volunteer also gives you the time of a public meeting.
+- **Failure:** the librarian still has their own way to reach Ruth.
+- **Critical failure:** the volunteer has to leave for another commitment. You lose nothing else.
 
-1–3: librarian unavailable for the remainder of today; arrange contact next opening day. 4–7: librarian finishes a routine duty first. 8–17: no change. 18–20: a separate public contact opportunity is available through a scheduled association meeting. Respect the original D100 result; the essential identity remains known. If reading before the check, return to section 3 or 4 and resolve the declared dice together; after completing your chosen approaches, proceed to 6.
+Go to 3 if you have not been there, or to 5.
 
-## 6. A decision
+## 5. A decision
 
-You have two independent routes to the same identity. You may ask the librarian to contact Ruth and hold the envelope securely, or leave your contact details for a future meeting. Do not publish a private address or assume permission to take the collection. Record your choice. If you decline the original request, the librarian retains the receipt and can pursue the contact later.
+You now have two independent routes to the same owner. Either ask the librarian to contact Ruth and hold the envelope safely, or leave your contact details for a future meeting. Do not give out a private address and do not take the collection. Write down your choice. If you decline the request, the librarian keeps the receipt and can follow it up later.
 
-## 7. Debrief
+## 6. What you learned
 
-Record the established fact, optional discoveries, any delay and accepted commitments. Your character solved the small problem by observation and choice, not by defeating an opponent. There is no automatic XP, free competency level or reward. For a full campaign character F10 reviews actual qualifying evidence; tutorial-only play does not change a campaign character. Ask yourself what would have happened if both optional checks failed: the donor identity would still be accessible. That is the F15 principle.
+Write down the fact you established, anything extra you found, any delay, and any promise you made. You solved the problem by looking and choosing. You did not defeat anyone.
 
-End of tutorial. For group play, see Zero Day: Dead Air and the Player Handbook. This tutorial is deliberately bounded; it does not authorize a universal solo oracle, random plot generator or new Core mechanic.
+- Rolling is for **uncertain, interesting** questions. The owner's name needed no roll at all.
+- A bad roll costs time or detail. It does not end the story. If both of your rolls had failed, you would still have known who owned the photographs.
+- Results come in degrees. The better the roll, the more you get.
 
-## Facilitator/production notes (read after play)
+Nothing in this tutorial changes a campaign character, and it awards no points or levels. When you are ready to play with a group, move on to the Zero Day adventure.
 
-Before rolling in section 3 or 4, read section 5 if electing the optional die. One optional circumstance declaration per selected check only when the same availability question has not already been resolved; never roll twice for the same uncertainty. All routes lead to a conclusion without a required successful roll; no new setting organization or global canon implied. F36 checks new-player comprehension, D100 boundaries, accessible clue flow and optional circumstance declaration. Print-ready layout, artwork and human playtest remain pending.
+---
+
+## Production notes (remove before print)
+
+- The one-line rule that the Game Master declares the extra D20 question is adapted here: with no GM, the player declares the question once, before rolling, and never to reverse a result.
+- Mechanics verified against the R01–R06 owner document: critical on 01, floor(target/5) exceptional, floor(target/2) strong, target standard, 100 critical failure; extra D20 bands 1–3, 4–7, 8–17, 18–20. Both tables above are checked by `tests/canonical-integrity-quickstart.test.mjs`.
+- Ruth Calder matches an existing canonical resident (a local historian). No place name is given, so no history is disclosed or implied.
+- Open: print layout, artwork and a new-player comprehension test (human playtest).

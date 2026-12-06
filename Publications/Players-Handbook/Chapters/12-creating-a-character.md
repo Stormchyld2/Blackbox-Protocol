@@ -66,7 +66,7 @@ Work these out from your attributes after you finish allocating them. Use effect
 | Resilience | floor((WIL + CON) / 2) | Pressure reference; not a pool you spend |
 | Initiative | floor((DEX + PER) / 2) | Turn order (below) |
 | Movement index | floor((STR + DEX + CON) / 3) | Walk distance per round is the larger of 1 and floor(index / 5) metres |
-| Carrying reference | STR × 0.5 kg (about STR × 1.1 lb) | Load comparison; not a hard limit |
+| Carrying reference | STR × 1.10231 lb, printed to the ounce and rounded down (the original definition is STR × 0.5 kg) | Load comparison; not a hard limit |
 | Recovery index | floor((2 × CON + WIL) / 3) | Rest recovery (Chapter 6) |
 
 Stamina and resilience can have the same value but they are different things. If an attribute later drops, the maxima drop with it, and a current value above the new maximum is lowered to it. A rise in a maximum never refills a pool.
@@ -199,7 +199,7 @@ Dana is the first of the pregenerated characters, a private investigator who use
 
 **Attributes.** STR 45, CON 50, DEX 45, INT 60, PER 60, WIL 50, PRE 40. They total 350, all between 15 and 80.
 
-**Derived.** Health floor(95 / 10) = 9. Stamina floor(100 / 2) = 50. Resilience 50. Initiative floor(105 / 2) = 52, so IM = floor(2 / 10) = 0. Movement index floor(140 / 3) = 46, so Dana walks floor(46 / 5) = 9 m per round. Recovery floor(150 / 3) = 50. Carrying reference 22.5 kg.
+**Derived.** Health floor(95 / 10) = 9. Stamina floor(100 / 2) = 50. Resilience 50. Initiative floor(105 / 2) = 52, so IM = floor(2 / 10) = 0. Movement index floor(140 / 3) = 46, so Dana walks floor(46 / 5) = 9 m per round. Recovery floor(150 / 3) = 50. Carrying reference 49 lb 9 oz (45 × 1.10231 lb = 49.604 lb, rounded down to the ounce).
 
 **Occupation.** Private Investigator (Investigator family). Occupational points: Persuasion +30, Search +25, Computing +20, Research +15, Forensics +10, which is 100.
 

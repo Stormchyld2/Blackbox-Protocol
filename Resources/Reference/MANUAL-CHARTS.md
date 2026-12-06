@@ -206,18 +206,9 @@ Adaptation mechanics remain subject to outstanding audit. Visual: line graph sho
 | IV | III | III | III |
 | V | IV | IV | IV |
 
-### Source table 9: RETIRED CCDD-19 global eligibility matrix (historical only; not applicable)
+### Source table 9 (retired, moved)
 
-| Complexity | I | II | III | IV | V |
-|---|---:|---:|---:|---:|---:|
-| 1 | 0 | 100 | 500 | 1500 | 3000 |
-| 2 | 0 | 200 | 1000 | 3000 | 6000 |
-| 3 | 0 | 500 | 2500 | 7500 | 15000 |
-| 4 | 0 | 1000 | 5000 | 15000 | 30000 |
-| 5 | 2500 | 5000 | 10000 | 30000 | 60000 |
-| 6 | 5000 | 10000 | 25000 | 60000 | 120000 |
-| 7 | 10000 | 25000 | 50000 | 120000 | 250000 |
-
+The retired CCDD-19 global eligibility matrix (historical only, not applicable) was moved verbatim to [MANUAL-CHARTS-RETIRED-CCDD19-TABLE-2026-12-06.md](../../Development/Archives/MANUAL-CHARTS-RETIRED-CCDD19-TABLE-2026-12-06.md). It is not used for any current rule.
 
 ## MC-09 Occupation reference tables
 The 42 occupation/specialization tables remain in DESIGN-NOTES.md, Section 2, organized by 14 families and three settings. Use directly from source for manuals; do not reproduce obsolete specialization count rules. Skill-level tables (550) are in SKILL-NOTES.md. No separate copy here.
@@ -253,7 +244,7 @@ Authoritative working specification: DESIGN-NOTES.md Section 3. Retain 30 genera
 | Psychological resilience | floor((WIL+CON)/2) |
 | Initiative | floor((DEX+PER)/2); encounter score = D20 + floor((Initiative−50)/10) |
 | Movement index | floor((STR+DEX+CON)/3) |
-| Carry reference (kg) | STR×0.5 |
+| Carry reference (lb, to the ounce, rounded down) | STR×1.10231 lb (original definition STR×0.5 kg) |
 | Recovery index | floor((2×CON+WIL)/3) |
 
 Movement: max(1,floor(M/5)) metres per 6-second unobstructed walking interval, zero if unable to move. Eligible stable rest: 1 HP per 24 hours if R<60, otherwise 2; injury rules govern eligibility. No free restoration on maximum increases. Health creation range 3–16; natural maximum 20. Zero HP invokes Section 4 injury resolution.
