@@ -173,6 +173,24 @@
   "desc": "remove a labelled recommendation from a decision brief"
  },
  {
+  "id": "M21",
+  "file": "Publications/Zero-Day/Manuscript/DEAD-AIR.md",
+  "op": "replace",
+  "old": "| Varga's H-5 incident email |",
+  "new": "|  |",
+  "expect": "caught",
+  "desc": "remove an independent route from a Zero Day essential conclusion"
+ },
+ {
+  "id": "M22",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
+  "op": "regex",
+  "old": "\"items\": \\[",
+  "new": "\"items\": [\"EQ-113\",\"EQ-113\",",
+  "expect": "caught",
+  "desc": "overstuff a Blackbox Protocol kit so it exceeds the $2,500 starting funds"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
