@@ -1359,25 +1359,51 @@ The country faced extensive reconstruction needs, damaged infrastructure, weaken
 
 The Syrian conflict demonstrated how domestic demands for political change could develop into a prolonged, fragmented and internationalized war. Its legacy includes mass displacement, severe civilian harm, regional instability and enduring questions about sovereignty, humanitarian protection, accountability and the limits of external intervention.
 
-## 2014 — Ukraine, Crimea and the European Security Order
+## 2013–2019 — Ukraine, Crimea and the European Security Order
 
-Political upheaval in Ukraine during 2013 and early 2014 led to a change of government and a period of acute instability. Russia subsequently occupied and annexed Crimea. The United Nations General Assembly affirmed Ukraine's territorial integrity and stated that the referendum held in Crimea could not provide a valid basis for changing the peninsula's status.
+Ukraine's political crisis deepened in late 2013 after President Viktor Yanukovych's government suspended preparations for signing an Association Agreement with the European Union. Demonstrations began in Kyiv and spread, with participants expressing different but overlapping demands concerning Ukraine's political direction, corruption, government accountability and relations with Europe and Russia. The protests became known as Euromaidan. After months of confrontation and deadly violence, Yanukovych left Kyiv in February 2014. Ukraine's parliament voted that he was no longer exercising his constitutional responsibilities and called an early presidential election. The legitimacy and circumstances of the political transition were disputed by Russia and other actors, and the country entered a period of acute instability.
 
-Armed conflict also developed in eastern Ukraine. Diplomatic negotiations, international monitoring, sanctions and competing political claims shaped the response, but did not end the fighting.
+### Crimea and the Question of Territorial Integrity
 
-### International Consequences
+In February and March 2014, Russian forces took control of key sites in Crimea. A referendum was held on March 16 under the presence of those forces and amid the breakdown of Ukrainian authority on the peninsula. Russia subsequently incorporated Crimea and Sevastopol into the Russian Federation. Ukraine and most states did not recognize the change in status.
 
-The events strained relations between Russia and many Western governments and prompted renewed attention to European security, territorial sovereignty and the limits of post-Cold War assumptions about regional stability.
+On March 27, 2014, the United Nations General Assembly adopted Resolution 68/262, affirming Ukraine's sovereignty and territorial integrity within its internationally recognized borders. The resolution stated that the referendum had no validity and could not form the basis for altering the status of Crimea or Sevastopol. The General Assembly called on states and international organizations not to recognize a change in the peninsula's status on that basis.
 
-Economic sanctions and countermeasures affected trade and investment. European states reviewed defense planning and energy dependencies, while Ukraine faced the combined pressures of conflict, political reform and economic disruption.
+The change in control had serious consequences for residents. The Crimean Tatar community, which had a distinct history and political identity on the peninsula, raised concerns about representation, property, freedom of expression and the ability to maintain its institutions. Human-rights organizations and international bodies documented restrictions and abuses affecting people with differing political views and affiliations. The peninsula's status remained a central point of international disagreement through the end of the decade.
 
-### Lasting Influence
+### Conflict in Eastern Ukraine
 
-The crisis altered European security calculations and remained unresolved at the end of the decade. It demonstrated that the institutions and agreements developed after the Cold War could be challenged by renewed territorial conflict.
+Armed conflict developed in parts of the Donetsk and Luhansk regions in spring 2014. Armed groups seized government buildings and challenged Ukrainian authority. The Ukrainian government launched operations to re-establish control, while Russia provided political, material and military support to separatist forces; Russian military involvement became an increasingly central issue in international assessments of the conflict. The fighting caused civilian deaths, damage to homes and infrastructure, economic disruption and displacement.
+
+The Organization for Security and Co-operation in Europe deployed an unarmed Special Monitoring Mission in March 2014 at the request of Ukraine and by consensus of participating states. Its role was to observe and report impartially on the security situation and facilitate dialogue. The mission's access and ability to monitor conditions were affected by insecurity, restrictions and the contested environment in which it operated.
+
+The downing of Malaysia Airlines Flight MH17 over eastern Ukraine on July 17, 2014, killed all those aboard and became an international investigation and accountability issue. The crash site was in an active conflict area, complicating access and evidence collection. The tragedy intensified international scrutiny of the conflict and contributed to diplomatic pressure for accountability. It also underscored the danger that armed conflict poses to civilian aviation and people far removed from the immediate political dispute.
+
+### Ceasefire Efforts and the Minsk Agreements
+
+Diplomatic efforts produced the September 2014 Minsk Protocol and a further package of measures in February 2015, commonly called Minsk II. The agreements set out ceasefire provisions, withdrawal of heavy weapons, monitoring arrangements and political steps intended to address the conflict. Implementation remained incomplete and contested. Ceasefires repeatedly broke down, violence continued along the contact line, and disagreements over sequencing, security, elections, constitutional arrangements and control of the border prevented a durable settlement.
+
+The OSCE monitoring mission reported on security conditions and the implementation environment, but it could not enforce the agreements. The Minsk process reduced or interrupted fighting at certain moments without resolving the fundamental dispute over sovereignty, security and political authority in eastern Ukraine.
+
+### International Response and European Security
+
+The European Union, United States and other governments introduced diplomatic and economic measures in response to Russia's actions in Crimea and the conflict in eastern Ukraine. EU measures included travel restrictions and asset freezes against designated individuals and entities, restrictions on economic relations with Crimea and Sevastopol, and sectoral measures affecting selected areas of trade, finance and technology. Sanctions were expanded and renewed as the conflict continued. Their stated purpose was to impose costs and signal non-recognition of the territorial changes and destabilizing actions; they did not by themselves resolve the conflict.
+
+Ukraine signed the political and economic parts of its Association Agreement with the European Union in 2014. The agreement represented a major reorientation of Ukraine's formal economic and political relationship with the EU, while also becoming part of the wider geopolitical dispute over the country's future direction. Ukraine faced the difficult tasks of political reform, economic stabilization, anti-corruption measures and security-sector change while fighting continued in the east.
+
+NATO's 2014 Wales Summit approved a Readiness Action Plan intended to strengthen the Alliance's readiness and responsiveness. The plan included measures to improve collective defence, increase the pace at which forces could respond and reassure member states in eastern Europe. NATO also expanded practical support for Ukraine's defence and security-sector reforms. These steps reflected a reassessment of the European security environment; they did not make Ukraine a NATO member or extend NATO's collective-defence guarantee to Ukraine.
+
+The crisis also renewed debate about energy dependence, infrastructure security, defence spending, sanctions policy and the resilience of European economies. Governments and businesses reassessed exposure to political risk and the reliability of cross-border trade and energy relationships. These changes developed unevenly across countries, reflecting different energy mixes, commercial ties and security priorities.
+
+### The European Security Order by the End of 2019
+
+By the end of 2019, Crimea remained under Russian control and was not recognized by Ukraine or most states as part of Russia. Armed conflict continued in eastern Ukraine despite repeated diplomatic initiatives and ceasefire commitments. The OSCE monitoring mission remained active, and the Minsk agreements had not produced a comprehensive settlement.
+
+The crisis had altered European security planning and relations between Russia and many Western governments. It weakened assumptions that territorial borders in Europe would remain insulated from coercive change and renewed attention to deterrence, alliance readiness, political resilience and the security of critical infrastructure. Ukraine continued to pursue domestic reforms and closer relations with European institutions while confronting unresolved territorial and security challenges.
 
 **HISTORICAL SIGNIFICANCE**
 
-The events in Ukraine in 2014 reopened fundamental questions about sovereignty, territorial integrity and the security arrangements of Europe.
+The Ukraine crisis demonstrated the fragility of European security arrangements when territorial sovereignty, political orientation and military power came into direct conflict. The occupation and attempted annexation of Crimea, the war in eastern Ukraine and the international response reshaped European diplomacy, sanctions policy and defence planning, while leaving the central conflict unresolved at the end of the decade.
 
 ## 2014–2016 — The West African Ebola Epidemic
 
