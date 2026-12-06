@@ -272,6 +272,24 @@
   "desc": "Fall bands: leave exactly 20 m unassigned"
  },
  {
+  "id": "M32",
+  "file": "Rules/Combat-and-Health/F12-Combat.md",
+  "op": "replace",
+  "old": "## Chases (existing subsystem, D100)",
+  "new": "## Pursuit",
+  "expect": "caught",
+  "desc": "Outline reconciliation: rename the F12 chase procedure the outline cites"
+ },
+ {
+  "id": "M33",
+  "file": "Publications/Players-Handbook/00-OUTLINE.md",
+  "op": "replace",
+  "old": "| Ready. F12 \"Chases (existing subsystem, D100)\"; outline status corrected 2026-12-06 reconciliation |",
+  "new": "| **DESIGN NEEDED** |",
+  "expect": "caught",
+  "desc": "Outline reconciliation: revert a corrected row to DESIGN NEEDED"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
