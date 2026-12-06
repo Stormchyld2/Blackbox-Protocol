@@ -81,3 +81,19 @@ Creator-approved exception: `Publications/Players-Handbook/Front-Matter/F01-reco
 ## GE03 regression reconciliation
 
 The historical source inventory must cover every tracked History source without stale paths. The proprietor collision audit validates the exact catalogue identity projection before excluding that projection alone from the name scan. Neither check authorizes public disclosure or changes established identities. Standalone publication readiness and historical disclosure inventory checks remain required before integration.
+
+## GE03-V01–V04 editorial verification — 2026-12-06
+
+V01: September 11 entry retains factual treatment; Halden's 2001 death and corporate continuity are retained separately in the commercial history discussion. V02: overlapping 2006–2007 specialist market entry precedes the 2007 Wren Sound entry. V04: HW-07 public narrative no longer identifies the restricted 2017 event or its findings; GM sources are unchanged.
+
+V03 external factual reference register (editorial only):
+- Iraq invasion and transition: US Department of State, Office of the Historian, https://history.state.gov/countries/iraq — March 2003 invasion, occupation and reconstruction context.
+- Indian Ocean tsunami: NOAA NCEI, https://www.ncei.noaa.gov/products/natural-hazards/tsunamis-earthquakes-volcanoes/tsunamis/recent-significant-events — date, origin and affected countries; NOAA https://www.noaa.gov/jetstream/2004tsu_max — warning and preparedness improvements.
+- Financial crisis: Federal Reserve History, https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath — mortgage losses, September 2008 Lehman bankruptcy, policy response and economic contraction.
+
+Additional references retrieved and reviewed on 2026-12-06:
+- September 11: National September 11 Memorial & Museum, historical exhibition, https://www.911memorial.org/visit/museum/Exhibitions/historical-exhibition-september-11-2001 — date, rescue and recovery, enduring security and civil-liberties debates.
+- Afghanistan: US Department of State, Office of the Historian, https://history.state.gov/countries/afghanistan — October 2001 coalition intervention and displacement of Taliban government.
+- Hurricane Katrina: National Weather Service, https://www.weather.gov/lix/katrina_anniversary and https://www.weather.gov/safety/flood-states-ms — August 2005 Gulf Coast destruction, levee failures, flooding and displacement.
+
+All six real-event entries now have principal-event reference coverage. These references substantiate the specified historical facts, not every generalized interpretive statement or fictional development. Earlier unverified citation labels are not evidence. Fictional claims derive from HW-05, HW-06 and current corporate dossiers, not external sources. Prior GE01/02 text verified against main before editorial changes, ignoring trailing whitespace. CI is not a substitute for semantic review.
