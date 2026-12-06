@@ -90,3 +90,22 @@ Every item below is a decision only the creator can make. Status for all: **REQU
 ## Not decided here (for the record)
 - The status of the files listed `under_review` in the disclosure exception register belongs to the creator and the Global History owner.
 - Any change to R01–R06, character creation constants or derived-statistic formulas. These are protected by the constants and owner-document tests and need explicit approval.
+
+## Blocking and dependency map (auditor's assessment)
+"Blocks" is what stops: **G** = paper gameplay, **P** = publication. Sources are the canonical files that hold the gap; the briefs above give the deficiency, options and recommendation.
+
+| ID | Canonical sources | Blocks | Depends on / consequence |
+|---|---|---|---|
+| D1 | `Rules/Characters/F07.1`, `Mechanics/Characters/F07.2-F07.12`, `Rules/World-Systems/F18` | G and P (Signal Lost and Dead Zone character creation) | Constrains D4 and D5; changes the funds constant in `tests/fixtures/constants-register.json` |
+| D2 | `Rules/World-Systems/F20` production section | G (farming) and P (Survival Handbook, Dead Zone, F28 Agriculture row) | Feeds D7 settlement production; F28 is protected |
+| D4 | `data/dead-zone/DEAD-ZONE-CATALOGUE.json`, `F18A` | G and P (Dead Zone purchasing) | Depends on D1; the catalogue is a protected inventory artifact |
+| D5 | `F18A §4`, `Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md`, `CORE-INVENTORY-CATALOGUE.json` | G and P (Signal Lost purchasing) | Depends on D1; related to D12 |
+| D6 | `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` | P (book scope); Core play unaffected | Sets the work for D8, D11 |
+| D7 | `Rules/World-Systems/F22A-Property-and-Headquarters.md`, `F22` open gates | G (settlement play) and P | Depends on D2 |
+| D8 | `CRAFTING-RECIPES-CORE.json`, `CRAFTING-PURCHASE-REFERENCES.json` | G (Core crafting) and P | Depends on D10, D11; recipe counts are pinned by tests |
+| D9 | `Publications/Players-Handbook/00-OUTLINE.md` rows 12.7 and 15.6, `Mechanics/Combat-and-Health/F12A` | P (chapters 12 and 15); specific weapons are already playable | The outline is protected |
+| D10 | `CRAFTING-RECIPES-CORE.json` (CR-BP-045) | G and P for one recipe | Part of D8 |
+| D11 | `CRAFTING-PURCHASE-REFERENCES.json` `specialist_tool_candidates` | G (26 of 50 Core recipes) | Needs the inventory-engine owner; part of D8 |
+| D12 | branch `chatgpt/r11-market-defaults` (PR #42) | P (Core catalogue completeness); play can use F17A category defaults | Related to D5; inventory-engine workstream |
+
+Findings that also need a creator or history-owner decision: the ten `under_review` files in `data/visibility/disclosure-exceptions.proposed.json` (EX-06 to EX-15), and a stale `MARKET-TOOLS-PRODUCTS.json` reference in the crafting source references.
