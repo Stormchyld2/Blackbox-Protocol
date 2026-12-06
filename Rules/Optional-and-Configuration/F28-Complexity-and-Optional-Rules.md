@@ -730,3 +730,89 @@ The first cross-check of the detailed six-preset sections (F28.1–F28.8) agains
 
 
 **F28-A.6 source clarification (2026-12-06):** The F23A helper reference to seven attributes and PRE has been checked against current F07.1 and F07.2–F07.12. The schema is consistent (STR, CON, DEX, INT, PER, WIL, PRE); there is no attribute-name discrepancy. This does not approve the proposed helper command limit or any other F23A proposed values. The remaining F23A gate is owner ratification and F36 playtesting, not attribute-schema reconciliation.
+
+
+## F28.9 — Consolidated six-preset master matrix and closure rules (2026-12-06)
+
+**Purpose and authority.** F28.1–F28.8 are the detailed six-column configuration matrices. This section is their consolidated index and governing interpretation, not a replacement for their owner-specific rows. F28-A.1–A.8 are the supporting source inventories. If a summary conflicts with a detailed owner row or the owning rule, the current owning rule and its explicit approval record prevail; the discrepancy must be logged and corrected rather than guessed. No matrix entry creates a new mechanic or changes a source rule.
+
+### Master matrix index
+
+| Rules family | Detailed matrix | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
+|---|---|---|---|---|---|---|---|
+| Character creation, occupations, skills, training and advancement | F28.1 | Guided creation/pregen; same valid character rules | Guided presentation; core rules | Full core | Full core plus approved detail only | Full core plus approved detail only | Full core plus compatible, approved options |
+| Resolution, time, combat, harm, recovery and pressure | F28.2 | Teach core procedures in play; compact records | Compact records; same core outcomes | Complete core procedures | Approved detail and richer records | Approved detail, linked records and resource/care detail | Core floor plus independently selected compatible detail |
+| Investigation, security, social interaction and law | F28.3 | Guided when relevant | Compact when relevant | Core procedures | Approved evidence/relationship detail only | Approved procedural and linked records only | Core floor plus compatible approved detail |
+| Equipment, inventory, commerce and economics | F28.4 | Guided counts and transactions | Compact counts and transactions | Core inventory and financial procedures | Approved mass, maintenance and accounting detail | Component lots/logistics and approved economic detail | Core integrity plus compatible independent detail |
+| Travel, survival, resources and environment | F28.5 | Guided travel and survival references | Compact declared blocks and resource records | Core travel and survival rules | Approved segment, exertion and resource detail | Detailed linked travel/resource records | Core consequences plus compatible detail |
+| Crafting, manufacturing, construction, settlements and property | F28.6 | Guided projects and completion | Compact project records | Core project and facility rules | Approved quality, component, capacity and schedule detail | Linked production, facility and infrastructure detail | Core gates plus compatible approved options |
+| Factions, organizations and persistent world | F28.7 | Guided relevant world state | Compact relevant records | Relevant objectives and events | Detailed projects, resources and regional records | Linked regional flows and internal divisions where relevant | Mandatory identity, provenance, privacy and event integrity plus compatible detail |
+| Anomalies, adventures, campaign design and homebrew | F28.8 | Anomalies off unless independently agreed; guided starter content; homebrew only if used | Same opt-in boundaries with compact content | Narrative dossiers and concise scenarios; homebrew only if used | Detailed investigation/branching/package records, without mandatory horror | Relevant event and persistent links only; no increased exposure or forced simulation | Independent consent and campaign choices; strict compatibility, provenance and safe activation |
+
+### Preset semantics
+
+- **Quick Start:** a teaching/presentation route through the same approved core rules. It may use pregenerated characters, guided examples, concise records and scenario-relevant procedures. It may not remove an applicable core consequence, change arithmetic, grant free resources, make an essential rule optional or force a particular occupation/adventure.
+- **Casual:** reduces bookkeeping and display detail. It does not reduce harm, pressure, time, costs, evidence standards, resource consumption, player agency or other applicable core outcomes.
+- **Standard:** the complete default tabletop experience using all applicable approved core procedures. A rule does not become optional merely because it is not called out in a Standard row.
+- **Advanced:** enables only owner-approved optional detail explicitly assigned to Advanced or independently selected by the table. Proposed procedures remain proposed.
+- **Simulation:** adds linked accounting and persistent detail only where the owning rule authorizes it and the GM/table elects it. It does not mandate autonomous world simulation, additional harm, more pressure, scarcity, hostile NPC behavior or automatic event resolution.
+- **Custom:** selects compatible, approved options independently. It cannot bypass mandatory core rules, source approval, prerequisites, F27 layer precedence, dependency closure, incompatibility checks, consent, information boundaries or migration safety. A proposed procedure is not made approved by selecting Custom.
+
+### Independent selections and non-preset controls
+
+| Selection / control | Governing treatment |
+|---|---|
+| F07A Gentle death / No death | Independent campaign/table agreement recorded before play; not derived from complexity. |
+| R02 Push and R04 circumstance D20 | Independent optional selections under their owning rules; never inferred from preset. |
+| F12C minor NPC/group abstraction | GM abstraction available where useful; named NPCs retain full records. |
+| F12C force clashes | Optional provisional use only under its recorded approval boundary; never a mandatory Simulation feature. |
+| F14 persistent pressure conditions | Requires player/GM agreement; no automatic diagnosis or forced behavior. |
+| F16 contextual standing modifier and GM-18 starting-rank table | Independent choices; optional starting-rank use remains subject to its playtest status. |
+| F17 optional native notifications | User-controlled software preference, not a tabletop rules module. |
+| F17A encumbrance | Approved optional Advanced/Simulation detail; off in Quick Start/Casual/Standard; Custom may select compatible detail. |
+| F18 Means 0–6 | Independent campaign accounting alternative; mutually exclusive with cash accounting. |
+| F18B financing numerical defaults | Proposed until expressly ratified; no preset activates them as approved numbers. |
+| F19A mounted numerical procedures | Proposed; the horses-only riding restriction remains universal. |
+| F19B travel detail | Use the approved travel reference where applicable; presentation/record depth may vary, without stacking load/exertion effects. |
+| F19C environmental hazard procedure | Proposed; existing F12/F13/F14 rules remain applicable. |
+| F19D detailed exploration applications | Scope approved; working applications remain proposed for playtest. |
+| F20A twelve disease profiles | Catalogue inclusion retained; detailed disease parameters and epidemic clocks remain proposed; table boundaries apply. |
+| F21 workmanship/quality detail | Use only the approved D100 roll-under procedure and declared recipe consequences; playtest remains required. |
+| F22A optional business-demand roll | Independent opt-in in any preset; not automatically enabled by Advanced/Simulation. |
+| F23 optional faction progress clocks | Independent per-project use with a declared positive-integer target; no universal clock length. |
+| F23A helpers | Proposed framework and numerical procedures; no official preset activates them pending ratification/playtest. |
+| F25 anomaly/horror content | Independent campaign opt-in and Session Zero boundaries; off by default in every preset. |
+| F26 mission-board generation | Configurable software default only; two optional jobs per in-game week plus GM postings; not a paper-play obligation. |
+| F26 collapse overlays | Independent campaign choice; never a compulsory era transition. |
+| F27 homebrew packages | Only compatible, validated, data-only packages after preview, GM approval, snapshot and safe activation. |
+| F28A Resolve | Optional concept only; numerical procedure remains proposed and off in every official preset. |
+| F28B tone/lethality dials | Independent campaign agreement; not complexity settings and not approval of proposed F13A or F28A procedures. |
+
+### Universal invariants across all six presets
+
+1. **Core arithmetic and source authority:** one canonical D100 resolution system, one authoritative clock, existing harm/stress/recovery rules, and owner-controlled procedures. Presentation changes do not create alternate mechanics.
+2. **Character continuity:** preserve identity, attributes, skills, competencies, qualifications, advancement/CDR, resources and history. A preset change never recreates a character or grants fresh creation/advancement points.
+3. **Time and event integrity:** preserve elapsed time, deadlines, completed work, event IDs, causal links and scheduled consequences. No wall-clock advancement, replayed event or duplicate outcome.
+4. **Evidence and agency:** preserve objective truth versus character knowledge, independent routes to essential discoveries, consent, player agency, GM-only information and agreed safety boundaries.
+5. **Inventory and economics:** one authoritative stock/custody ledger and one financial journal; no duplicate grants, restocks, transactions, income, consumption, reservations or settlements.
+6. **Resource and project integrity:** actual inputs, labor, capacity, time, prerequisites and output are recorded once. A repair does not create an item; a completed project does not bypass facility handover or operational capacity.
+7. **World continuity:** faction, settlement, regional and era state use authoritative records. Eligibility does not force a transition; recovery does not reverse an established era.
+8. **Optional-module lifecycle:** disabling an option stops future optional effects only after dependency/event review. It never restores spent resources, reverses consequences, erases history or deletes required records.
+9. **Unknown historical data:** when detail increases, unknown values remain unknown or are explicitly established by GM adjudication with provenance. Never infer zero, fabricate past events or retroactively apply a newly enabled procedure.
+10. **Homebrew integrity:** official source records remain immutable; campaign overrides are namespaced, versioned, compatible, approved and auditable. No imported executable code or unsafe asset path.
+11. **Era applicability:** Core, Signal Lost and Dead Zone availability, chronology, starting resources, occupations, supply, services and campaign transitions follow their owning rules. A complexity preset never changes era eligibility.
+12. **Publication and implementation status:** a matrix assignment does not certify manuscript completeness, code implementation, regression coverage, F36 balance or human tabletop acceptance. These remain separately gated.
+
+### Dependency and incompatibility closure requirements
+
+Before a campaign preset or Custom configuration is activated, its effective configuration must be resolved from the canonical owner records and F27 layer hierarchy. For each selected module the executable manifest must identify: stable owner/module ID and version; approval state; preset assignment or independent opt-in; era applicability; required records and inputs; prerequisites; dependencies; incompatibilities; event/clock ownership; migration behavior; disclosure/safety boundaries; and rollback behavior. Unknown IDs, proposed modules presented as approved, missing dependencies, conflicting same-layer overrides, unsupported eras and unsafe migrations block activation. The GM receives a preview of affected characters, records, queued events and irreversible historical facts before approving a change at a meaningful campaign boundary.
+
+### Consolidation disposition
+
+- **F28-A inventory:** all eight planned source-family blocks A.1–A.8 are recorded. This closes the planned inventory pass, subject to the cross-system audit and source corrections below.
+- **Detailed six-preset mapping:** F28.1–F28.8 provide the owner-family matrices; this F28.9 section indexes and governs them.
+- **Known correction made during audit:** F23 clock tier wording corrected to match canonical F23: 4 minor, 6 significant, 8 or 12 major; project target remains declared per clock.
+- **Schema cross-check:** F23A's seven attributes and PRE reference match F07's STR/CON/DEX/INT/PER/WIL/PRE schema. F23A mechanics remain proposed.
+- **Not yet certified:** complete row-by-row contradiction audit, machine-readable module manifest, executable dependency/incompatibility solver, durable preview/snapshot/rollback, dependency-safe handling of queued events, full Node CI, F36 human playtests, accessibility/workload testing and final publication review.
+
+**F28 matrix status: consolidated draft, not closed for publication.** Do not merge or mark complete until the remaining audit and validation gates are satisfied.
