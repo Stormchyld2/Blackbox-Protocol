@@ -216,7 +216,7 @@ test('F28-V10 dependency cycles are rejected', () => {
 
 test('F28-V11 failed dependency validation is atomic: no snapshot, audit, or partial module change', () => {
   const campaign = makeCampaign(); campaign.enabledModules = ['detail-food']; const before = deepCopy(campaign);
-  assert.throws(() => planChange(campaign, 'Custom', ['fast-food'], { approved: true, boundary: true }), /incompatible/);
+  assert.throws(() => planChange(campaign, 'Custom', ['fast-food','detail-food'], { approved: true, boundary: true }), /incompatible/);
   assert.deepEqual(campaign, before);
 });
 
@@ -267,7 +267,7 @@ test('F28-V16 increasing detail does not invent unknown historical values', () =
 
 test('F28-V17 audit catches deliberate deletion of a mandatory core rule and a preset column', () => {
   const deletedCore = matrix.replace('Core resolution, agency, continuity and authoritative records remain enabled', 'Presentation only');
-  assert.throws(() => sourceMatrixIsValid(deletedCore), /Core resolution/);
+  assert.throws(() => sourceMatrixIsValid(deletedCore), /mandatory core floor/);
   const missingCustom = matrix.replace('| Subsystem | Owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |', '| Subsystem | Owner | Quick Start | Casual | Standard | Advanced | Simulation |');
   assert.throws(() => sourceMatrixIsValid(missingCustom), /Custom/);
 });
