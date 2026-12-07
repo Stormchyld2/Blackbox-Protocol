@@ -533,6 +533,24 @@
   "desc": "S3c: kits valued at the funds turn the scenario into a failure again"
  },
  {
+  "id": "M61",
+  "file": "tools/integrity/dz_history.py",
+  "op": "replace",
+  "old": "    return F[sid] <= year",
+  "new": "    return F[sid] < year",
+  "expect": "caught",
+  "desc": "DZ history: a settlement exists only the year after its founding year (boundary off by one)"
+ },
+ {
+  "id": "M62",
+  "file": "tools/integrity/dz_history.py",
+  "op": "replace",
+  "old": "    if not settlement_exists(CHAIN[op[\"chainId\"]][\"foundingSettlementId\"], year):\n        return \"ineligible\"\n",
+  "new": "",
+  "expect": "caught",
+  "desc": "DZ history: a branch is eligible before its chain's founding settlement exists"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
