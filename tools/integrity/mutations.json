@@ -767,6 +767,33 @@
   "desc": "The Inspector recommendation points at the Rare magnifier instead of the Restricted binoculars"
  },
  {
+  "id": "M88",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "UPKEEP_FRACTION = D(\"0.10\")",
+  "new": "UPKEEP_FRACTION = D(\"0.20\")",
+  "expect": "caught",
+  "desc": "Monthly upkeep fraction differs from the approved 10% of construction labor hours"
+ },
+ {
+  "id": "M89",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "return [\"usable\", \"degraded\", \"unusable\"][min(months_without_upkeep, 2)]",
+  "new": "return [\"usable\", \"degraded\", \"unusable\"][min(months_without_upkeep, 1)]",
+  "expect": "caught",
+  "desc": "A facility never becomes unusable without upkeep"
+ },
+ {
+  "id": "M90",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "return D(materials_bvu) + D(labor_hours) / HOURS_PER_WORKDAY * WAGE_BVU[level]",
+  "new": "return D(materials_bvu) + D(labor_hours) * WAGE_BVU[level]",
+  "expect": "caught",
+  "desc": "Replacement cost charges labor per hour instead of per 8-hour labor day"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

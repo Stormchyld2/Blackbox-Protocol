@@ -2544,6 +2544,18 @@
    ]
   },
   {
+   "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
+   "minBytes": 2984,
+   "headings": [
+    "F22B — Property acquisition and operating costs (PROPOSED)",
+    "1. What already exists and is reused unchanged",
+    "2. Acquisition routes (a character acquires a property by exactly one of these)",
+    "3. Operating costs (per review interval)",
+    "4. Eras",
+    "5. Open decisions for the creator"
+   ]
+  },
+  {
    "path": "Rules/World-Systems/F23-Factions-and-Organizations.md",
    "minBytes": 4975,
    "headings": [
