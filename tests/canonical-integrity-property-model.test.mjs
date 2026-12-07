@@ -57,3 +57,16 @@ test('F22C proposes an annual 10% interval, seasonal distribution never multipli
   assert.match(notes, /10% of their construction labor hours per month/, 'approved text is not edited');
   assert.match(doc, /proposed F22C/);
 });
+
+test('F22E ownership procedure is proposed, covers each era, stays minimal and adds no numbers, dice or classified history', () => {
+  const o = readFileSync('Rules/World-Systems/F22E-Ownership-and-Claims.md', 'utf8');
+  assert.match(o, /Status: \*\*Proposed \(P\), not canonical\.\*\*/);
+  for (const k of ['Core', 'Signal Lost', 'Dead Zone', 'title', 'access', 'use', 'Abandonment', 'Dead Zone claim ladder', 'Agreement', 'Settlement ruling', 'GM adjudication']) assert.ok(o.includes(k), k);
+  assert.match(o, /a full maintenance year with no routine maintenance \(F22C\)/);
+  assert.match(o, /never converted from dollars/);
+  assert.match(o, /no dice, no new prices and no new numbers/);
+  assert.match(o, /No title-search, deed, tax or insurance mechanics/);
+  assert.doesNotMatch(o, /Looking Glass|Blackbox Initiative|Continuity Zero/);
+  assert.match(o, /F22C/);
+  assert.match(readFileSync('Rules/World-Systems/F22A-Property-and-Headquarters.md', 'utf8'), /no automatic confiscation or transfer on era transition/);
+});

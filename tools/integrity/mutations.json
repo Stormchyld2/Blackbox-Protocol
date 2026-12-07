@@ -983,6 +983,24 @@
   "desc": "The clinic complexity factor is quietly lowered"
  },
  {
+  "id": "M112",
+  "file": "Rules/World-Systems/F22E-Ownership-and-Claims.md",
+  "op": "replace",
+  "old": "a full maintenance year with no routine maintenance (F22C)",
+  "new": "a full maintenance month with no routine maintenance (F22C)",
+  "expect": "caught",
+  "desc": "Abandonment interval is quietly shortened to a month"
+ },
+ {
+  "id": "M113",
+  "file": "Rules/World-Systems/F22E-Ownership-and-Claims.md",
+  "op": "replace",
+  "old": "price in labor, goods or agreement, never converted from dollars",
+  "new": "price converted from dollars",
+  "expect": "caught",
+  "desc": "Dead Zone transfer price is converted from dollars"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
