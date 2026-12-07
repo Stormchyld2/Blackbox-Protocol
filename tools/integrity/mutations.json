@@ -668,6 +668,33 @@
   "desc": "Candle making is governed by workshop safety instead of the mapped competency"
  },
  {
+  "id": "M77",
+  "file": "tools/integrity/dz_cross_skill.py",
+  "op": "replace",
+  "old": "\"EQ-051\": \"multitool\", ",
+  "new": "",
+  "expect": "caught",
+  "desc": "The multitool is no longer a recognised general-utility item, so cross-skill kits lose their justification"
+ },
+ {
+  "id": "M78",
+  "file": "tools/integrity/dz_cross_skill.py",
+  "op": "replace",
+  "old": "\"Animal Husbandry\": {\"EQ-119\", \"EQ-123\", \"EQ-124\", \"EQ-125\", \"EQ-122\"}",
+  "new": "\"Animal Husbandry\": {\"EQ-119\", \"EQ-123\", \"EQ-124\", \"EQ-125\", \"EQ-122\", \"EQ-120\", \"EQ-045\"}",
+  "expect": "caught",
+  "desc": "Garden tools and rope are accepted as animal-husbandry equipment, hiding a deficient kit"
+ },
+ {
+  "id": "M79",
+  "file": "tools/integrity/dz_cross_skill.py",
+  "op": "replace",
+  "old": "\"ownershipConfersCompetency\": False",
+  "new": "\"ownershipConfersCompetency\": True",
+  "expect": "caught",
+  "desc": "A kit record claims that owning equipment confers competency"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

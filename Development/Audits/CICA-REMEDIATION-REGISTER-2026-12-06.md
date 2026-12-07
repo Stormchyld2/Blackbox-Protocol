@@ -185,3 +185,7 @@ S4 blockers identified exactly (`tools/integrity/crafting_s4.py`, `S4-DEPENDENCY
 ## D10 and D11 applied (2026-12-07)
 
 Creator approvals applied (D10-D11-CRAFTING-RECONCILIATION-2026-12-07.md): 3 candidates consolidated to catalogued ids (CT-008 to EQ-128, CT-009 to EXP-1376, CT-013 to TL-0064 plus EXP-1430), 13 added as Proposed records in `specialistCraftingTools` with R11 category availability, candle making mapped to DZ-G-096 (no new competency). S4 structural check now PASS (50 of 50), explicitly not a completeness claim. The earlier S4 analysis record is superseded. Open: eligibility dates for the 13 tools (gap), materials and gameplay validation (next block).
+
+## Cross-skill kit validation (2026-12-07)
+
+All 53 cross-skill kits validated individually (`tools/integrity/dz_cross_skill.py`, `DZ-CROSS-SKILL-KIT-VALIDATION-2026-12-07.md`): 160 cross-skill items all justified, references canonical, no era or duplicate problems, no kit near funds. Six kits have an individual deficiency (O-080, O-222, O-225, O-247, O-335, O-342); corrections are proposed and await author approval because the kit file is author-approved and regenerated from the catalogue. One clarifying line added to STARTING-INVENTORIES.md: ownership confers no competency. Decision log: creator approved cross-skill kits in principle (2026-12-07).

@@ -1,0 +1,2856 @@
+{
+ "status": "proposed validation record; no kit changed",
+ "summary": {
+  "kitsValidated": 53,
+  "validated": 47,
+  "deficiencyFound": 6,
+  "crossSkillItems": 160,
+  "justification": {
+   "family-purpose": 1,
+   "general-utility": 144,
+   "skill-alias": 15
+  },
+  "kitsSharingFamilyBundle": 34,
+  "kitsWithElectricNeedingExternalPower": 11,
+  "itemsRemoved": 0,
+  "kitsEditedByReview": 0,
+  "deficientKits": [
+   "O-080",
+   "O-222",
+   "O-225",
+   "O-247",
+   "O-335",
+   "O-342"
+  ]
+ },
+ "kits": {
+  "O-017": {
+   "name": "Community Chronicler",
+   "family": "Investigator",
+   "bvu": "74.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-134"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-032": {
+   "name": "Regional Peacekeeper",
+   "family": "Law Enforcement",
+   "bvu": "40.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-034": {
+   "name": "Frontier Law Officer",
+   "family": "Law Enforcement",
+   "bvu": "58.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-001",
+     "name": "GMRS handheld radio pair",
+     "needs": [
+      "Communications"
+     ],
+     "justification": "family-purpose"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-052": {
+   "name": "Independent Mercenary",
+   "family": "Military",
+   "bvu": "54.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-053": {
+   "name": "Defense Logistics Specialist",
+   "family": "Military",
+   "bvu": "54.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-079": {
+   "name": "Community Dentist",
+   "family": "Medical",
+   "bvu": "55.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-080": {
+   "name": "Livestock Healthcare Practitioner",
+   "family": "Medical",
+   "bvu": "52.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-045",
+     "name": "Rope 15 m",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [
+    "Animal Husbandry"
+   ],
+   "proposedCorrection": {
+    "add": [],
+    "why": "no catalogued archetype is a veterinary or animal-handling tool; the medical items and rope in the kit already serve the practice, so the Animal Husbandry lead skill is a catalogue gap, not a kit error"
+   },
+   "ownershipConfersCompetency": false,
+   "deficiencies": [
+    "lead-skill-equipment-missing"
+   ],
+   "verdict": "deficiency-found"
+  },
+  "O-101": {
+   "name": "Water Scientist",
+   "family": "Scientist",
+   "bvu": "84.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-029",
+     "name": "Claw hammer",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-044",
+     "name": "Tape measure and level",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-120": {
+   "name": "Electronics Tinkerer",
+   "family": "Technology Specialist",
+   "bvu": "91.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-038",
+     "name": "Multimeter",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130",
+     "EQ-038"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-122": {
+   "name": "Instrument Technician",
+   "family": "Technology Specialist",
+   "bvu": "89.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-038",
+     "name": "Multimeter",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130",
+     "EQ-038"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-124": {
+   "name": "Settlement Broadcaster",
+   "family": "Technology Specialist",
+   "bvu": "99.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-038",
+     "name": "Multimeter",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130",
+     "EQ-038"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-139": {
+   "name": "Reconstruction Engineer",
+   "family": "Engineer",
+   "bvu": "64.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-130",
+     "name": "Laptop",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-140": {
+   "name": "Off-Grid Energy Engineer",
+   "family": "Engineer",
+   "bvu": "89.50",
+   "crossSkillItems": [
+    {
+     "id": "EQ-130",
+     "name": "Laptop",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "skill-alias"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130",
+     "EQ-038"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-141": {
+   "name": "Hydraulic Engineer",
+   "family": "Engineer",
+   "bvu": "78.50",
+   "crossSkillItems": [
+    {
+     "id": "EQ-130",
+     "name": "Laptop",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "skill-alias"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-142": {
+   "name": "Settlement Engineer",
+   "family": "Engineer",
+   "bvu": "59.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-130",
+     "name": "Laptop",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-143": {
+   "name": "Mechanical Systems Engineer",
+   "family": "Engineer",
+   "bvu": "78.50",
+   "crossSkillItems": [
+    {
+     "id": "EQ-130",
+     "name": "Laptop",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "skill-alias"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-144": {
+   "name": "Industrial Restoration Engineer",
+   "family": "Engineer",
+   "bvu": "76.50",
+   "crossSkillItems": [
+    {
+     "id": "EQ-130",
+     "name": "Laptop",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [
+     "EQ-130"
+    ],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": "cheapest listed power source 6 BVU against 100 BVU funds"
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-199": {
+   "name": "Woodsman",
+   "family": "Outdoorsman",
+   "bvu": "84.50",
+   "crossSkillItems": [
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-029",
+     "name": "Claw hammer",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-044",
+     "name": "Tape measure and level",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-222": {
+   "name": "Dairy Farmer",
+   "family": "Agriculturalist",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-048",
+     "name": "Work gloves",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-045",
+     "name": "Rope 15 m",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [
+    "Animal Husbandry"
+   ],
+   "proposedCorrection": {
+    "add": [
+     "EQ-124"
+    ],
+    "why": "a Dairy Farmer kit has no animal-care supply; one feed bag (EQ-124, consumable) serves the Animal Husbandry lead skill"
+   },
+   "ownershipConfersCompetency": false,
+   "deficiencies": [
+    "lead-skill-equipment-missing"
+   ],
+   "verdict": "deficiency-found"
+  },
+  "O-225": {
+   "name": "Beekeeper",
+   "family": "Agriculturalist",
+   "bvu": "43.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [
+    "Animal Husbandry"
+   ],
+   "proposedCorrection": {
+    "add": [
+     "EQ-125"
+    ],
+    "why": "a Beekeeper kit has no beehive kit (EQ-125, common in all eras, 560 oz class modest); the seed packet set is a family-template carry-over"
+   },
+   "ownershipConfersCompetency": false,
+   "deficiencies": [
+    "lead-skill-equipment-missing"
+   ],
+   "verdict": "deficiency-found"
+  },
+  "O-228": {
+   "name": "Aquaculture Keeper",
+   "family": "Agriculturalist",
+   "bvu": "38.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-247": {
+   "name": "Community Safety Inspector",
+   "family": "Emergency Responder",
+   "bvu": "70.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-029",
+     "name": "Claw hammer",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-044",
+     "name": "Tape measure and level",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [
+    "Search"
+   ],
+   "proposedCorrection": {
+    "add": [
+     "EQ-137"
+    ],
+    "why": "a Community Safety Inspector kit has no inspection aid for the Search lead skill; the magnifier and UV light serves"
+   },
+   "ownershipConfersCompetency": false,
+   "deficiencies": [
+    "lead-skill-equipment-missing"
+   ],
+   "verdict": "deficiency-found"
+  },
+  "O-248": {
+   "name": "Disaster Recovery Coordinator",
+   "family": "Emergency Responder",
+   "bvu": "53.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-262": {
+   "name": "Black Market Merchant",
+   "family": "Criminal",
+   "bvu": "40.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-046",
+     "name": "Duct tape and zip ties",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-052",
+     "name": "Lock pick set",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-263": {
+   "name": "Smuggler",
+   "family": "Criminal",
+   "bvu": "40.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-046",
+     "name": "Duct tape and zip ties",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-052",
+     "name": "Lock pick set",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-264": {
+   "name": "Raider",
+   "family": "Criminal",
+   "bvu": "56.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-046",
+     "name": "Duct tape and zip ties",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-052",
+     "name": "Lock pick set",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-265": {
+   "name": "Outlaw",
+   "family": "Criminal",
+   "bvu": "56.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-046",
+     "name": "Duct tape and zip ties",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-052",
+     "name": "Lock pick set",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-266": {
+   "name": "Criminal Broker",
+   "family": "Criminal",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-046",
+     "name": "Duct tape and zip ties",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-052",
+     "name": "Lock pick set",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-267": {
+   "name": "Underground Organizer",
+   "family": "Criminal",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-046",
+     "name": "Duct tape and zip ties",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-052",
+     "name": "Lock pick set",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "skill-alias"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-329": {
+   "name": "Settlement Cook",
+   "family": "Civilian",
+   "bvu": "53.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-330": {
+   "name": "Baker",
+   "family": "Civilian",
+   "bvu": "48.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-331": {
+   "name": "Butcher",
+   "family": "Civilian",
+   "bvu": "48.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-332": {
+   "name": "Food Preserver",
+   "family": "Civilian",
+   "bvu": "53.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-333": {
+   "name": "Merchant",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-334": {
+   "name": "Caravan Master",
+   "family": "Civilian",
+   "bvu": "48.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-335": {
+   "name": "Teamster",
+   "family": "Civilian",
+   "bvu": "53.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-045",
+     "name": "Rope 15 m",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [
+    "Animal Husbandry"
+   ],
+   "proposedCorrection": {
+    "add": [
+     "EQ-124"
+    ],
+    "why": "a Teamster kit has no animal-care supply; the animal itself is an asset reached by funds or GM-free access rules, not a kit item"
+   },
+   "ownershipConfersCompetency": false,
+   "deficiencies": [
+    "lead-skill-equipment-missing"
+   ],
+   "verdict": "deficiency-found"
+  },
+  "O-336": {
+   "name": "Boatman",
+   "family": "Civilian",
+   "bvu": "48.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-337": {
+   "name": "Quartermaster",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-338": {
+   "name": "Settlement Administrator",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-339": {
+   "name": "Community Leader",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-340": {
+   "name": "Mediator",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-341": {
+   "name": "Innkeeper",
+   "family": "Civilian",
+   "bvu": "45.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-342": {
+   "name": "General Laborer",
+   "family": "Civilian",
+   "bvu": "57.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-029",
+     "name": "Claw hammer",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-044",
+     "name": "Tape measure and level",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [
+    "Search"
+   ],
+   "proposedCorrection": {
+    "add": [
+     "EQ-137"
+    ],
+    "why": "a General Laborer kit has no observation aid for the Search lead skill; the magnifier and UV light serves, or the author may accept the lead skill as unequipped"
+   },
+   "ownershipConfersCompetency": false,
+   "deficiencies": [
+    "lead-skill-equipment-missing"
+   ],
+   "verdict": "deficiency-found"
+  },
+  "O-343": {
+   "name": "Community Caregiver",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-344": {
+   "name": "Artisan",
+   "family": "Civilian",
+   "bvu": "55.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-029",
+     "name": "Claw hammer",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-044",
+     "name": "Tape measure and level",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-345": {
+   "name": "Storyteller",
+   "family": "Civilian",
+   "bvu": "45.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-346": {
+   "name": "Musician",
+   "family": "Civilian",
+   "bvu": "45.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-347": {
+   "name": "Spiritual Leader",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-348": {
+   "name": "Settlement Diplomat",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-349": {
+   "name": "Independent Survivor",
+   "family": "Civilian",
+   "bvu": "56.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-030",
+     "name": "Hand saw",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-050",
+     "name": "Utility knife",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": false,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-350": {
+   "name": "Refugee",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-351": {
+   "name": "Apprentice",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  },
+  "O-352": {
+   "name": "Retired Specialist",
+   "family": "Civilian",
+   "bvu": "37.00",
+   "crossSkillItems": [
+    {
+     "id": "EQ-051",
+     "name": "Multitool",
+     "needs": [
+      "Mechanics"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms",
+     "needs": [
+      "Computing",
+      "Search"
+     ],
+     "justification": "general-utility"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit",
+     "needs": [
+      "Medicine"
+     ],
+     "justification": "general-utility"
+    }
+   ],
+   "references": {
+    "allCanonical": true,
+    "quantityPerItem": 1,
+    "duplicates": false
+   },
+   "era": {
+    "unavailableItems": [],
+    "unavailableInEra": []
+   },
+   "sharedFamilyBundle": true,
+   "execution": {
+    "electricItemsNeedingExternalPower": [],
+    "powerSourceInKit": false,
+    "purchasablePowerPath": null
+   },
+   "leadSkillEquipmentMissing": [],
+   "proposedCorrection": null,
+   "ownershipConfersCompetency": false,
+   "deficiencies": [],
+   "verdict": "validated"
+  }
+ }
+}
