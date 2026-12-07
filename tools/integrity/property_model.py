@@ -43,6 +43,34 @@ def monthly_upkeep_hours(construction_hours, medium_or_larger=True):
     return construction_hours * UPKEEP_FRACTION if medium_or_larger else D(0)
 
 
+ANNUAL_UPKEEP_FRACTION = D("0.10")  # PROPOSED (author decision 2026-12-07): replaces 10% per month; annual, never multiplied by seasonal distribution
+SEASONS = 4
+MAINTENANCE_CLASSES = ["routine maintenance", "consumables", "deterioration", "damage repair", "major renovation"]
+
+
+def annual_upkeep_hours(construction_hours, medium_or_larger=True):
+    return D(construction_hours) * ANNUAL_UPKEEP_FRACTION if medium_or_larger else D(0)
+
+
+def seasonal_hours(construction_hours, seasons=SEASONS):
+    """Seasonal distribution: equal parts that sum back to the annual requirement exactly (no multiplication)."""
+    a = annual_upkeep_hours(construction_hours)
+    return [a / seasons] * seasons
+
+
+def maintenance_year_outcome(required_hours, done_hours):
+    """PROPOSED deterioration: a step down when less than half of the annual requirement was done; none otherwise. Damage repair and renovation never count."""
+    if D(required_hours) == 0:
+        return "no step"
+    return "step down" if D(done_hours) * 2 < D(required_hours) else "no step"
+
+
+def monthly_lease_annual_upkeep(price, construction_hours, level):
+    """Lease under the proposed annual interval: one twelfth of the annual upkeep labor at the wage, plus price / 120 months."""
+    up = annual_upkeep_hours(construction_hours) / 12 / HOURS_PER_WORKDAY * WAGE_BVU[level]
+    return up + D(price) / LEASE_MONTHS
+
+
 def replacement_cost_bvu(materials_bvu, labor_hours, level):
     return D(materials_bvu) + D(labor_hours) / HOURS_PER_WORKDAY * WAGE_BVU[level]
 
@@ -70,6 +98,15 @@ def summary():
             "expectedDemandMultiplier": str(expected_demand_multiplier()), "fullTimeWorkdaysPerWeek": WEEKLY_FULL_TIME // HOURS_PER_WORKDAY,
             "illustrativeReplacementBVU": str(ex), "illustrativePurchaseWorn": str(purchase_price(ex, 2)), "illustrativeMonthlyLease": str(monthly_lease(ex, 2).quantize(D("0.01"))),
             "leaseMonths": LEASE_MONTHS, "wagesBVU": {k: str(v) for k, v in WAGE_BVU.items()}, "conditionFactors": [str(c) for c in CONDITION],
+            "proposedAnnualInterval": {"annualUpkeepHours400": str(annual_upkeep_hours(400)), "seasonalHours400": [str(h) for h in seasonal_hours(400)],
+                                       "seasonalSumEqualsAnnual": sum(seasonal_hours(400)) == annual_upkeep_hours(400),
+                                       "monthlyEquivalentHours400": str((annual_upkeep_hours(400) / 12).quantize(D("0.01"))),
+                                       "approvedMonthlyHours400": str(monthly_upkeep_hours(400)), "reductionFactor": str(monthly_upkeep_hours(400) * 12 / annual_upkeep_hours(400)),
+                                       "classes": MAINTENANCE_CLASSES,
+                                       "halfDoneOutcome": maintenance_year_outcome(40, 20), "lessThanHalfOutcome": maintenance_year_outcome(40, 19), "smallPropertyNoUpkeep": str(annual_upkeep_hours(400, False)),
+                                       "leaseApprovedMonthlyLabor": str(monthly_lease(ex, monthly_upkeep_hours(400) / HOURS_PER_WORKDAY * WAGE_BVU[2]).quantize(D("0.01"))),
+                                       "leaseAnnualInterval": str(monthly_lease_annual_upkeep(ex, 400, 2).quantize(D("0.01"))),
+                                       "upkeepShareOfLeaseAnnual": str(((annual_upkeep_hours(400) / 12 / HOURS_PER_WORKDAY * WAGE_BVU[2]) / monthly_lease_annual_upkeep(ex, 400, 2)).quantize(D("0.01")))},
             "facilityConstructionHoursDefined": False, "note": "illustrative inputs only; construction labor hours per facility type are not defined (D7)"}
 
 
