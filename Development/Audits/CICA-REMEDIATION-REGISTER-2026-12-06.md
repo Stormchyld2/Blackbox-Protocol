@@ -193,3 +193,7 @@ All 53 cross-skill kits validated individually (`tools/integrity/dz_cross_skill.
 ## Crafting materials reconciliation (2026-12-07)
 
 Block A (`tools/integrity/crafting_materials.py`, `CRAFTING-MATERIALS-RECONCILIATION-2026-12-07.md`): 85 materials, 85 packages and 50 recipes reconcile (units, cost arithmetic, outputs, labor, competencies, tools; no circular chains). 170 placeholder availabilities ("GM-established") replaced by R11 category availability (Proposed). Open: DZ BVU reference values and component records for materials, 38 unused materials, playtest of recipe numbers, historical eligibility. Not declared complete.
+
+## Agriculture (2026-12-07)
+
+Block B audit: no season calendar, yield, spoilage or ration conversion existed anywhere in the rules (F20 states only the accounting). Added **F20A Agricultural production procedure, Proposed** (D2 option a) with a reference model (`tools/integrity/agri_model.py`): a plot is 24 worker-days for 120 rations, one harvest per year, loss fractions by storage class, abstract livestock. Executable and internally consistent; balance finding: a two-worker household of four uses 364 of 365 available days. All numbers need creator approval; ration BVU anchor still undefined. Competencies and equipment verified to exist. Not declared complete.
