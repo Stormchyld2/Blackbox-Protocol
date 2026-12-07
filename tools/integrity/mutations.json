@@ -578,6 +578,33 @@
   "desc": "N-010: an owner file changes without its F28 manifest pin being refreshed"
  },
  {
+  "id": "M67",
+  "file": "tools/integrity/dz_archetypes.py",
+  "op": "replace",
+  "old": "\"ordinaryMarketplaceAcquisition\": False,",
+  "new": "\"ordinaryMarketplaceAcquisition\": True,",
+  "expect": "caught",
+  "desc": "Unresolved historical eligibility starts permitting ordinary marketplace acquisition"
+ },
+ {
+  "id": "M68",
+  "file": "tools/integrity/dz_archetypes.py",
+  "op": "replace",
+  "old": "\"supplierAssignments\": [],",
+  "new": "\"supplierAssignments\": [\"DZ-CHAIN-01\"],",
+  "expect": "caught",
+  "desc": "An omitted archetype is automatically assigned to a supplier"
+ },
+ {
+  "id": "M69",
+  "file": "tools/integrity/dz_history.py",
+  "op": "replace",
+  "old": "    if route == \"owned\" or route == \"scenario_provenance\":\n        return True",
+  "new": "    if route == \"scenario_provenance\":\n        return True",
+  "expect": "caught",
+  "desc": "F17B: owned equipment is no longer preserved across years"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

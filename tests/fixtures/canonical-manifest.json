@@ -2409,12 +2409,13 @@
   },
   {
    "path": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
-   "minBytes": 2674,
+   "minBytes": 3581,
    "headings": [
     "F17B Dead Zone campaign-date applicability",
     "1. What is filtered, and by what",
     "2. Owned equipment and era transitions",
-    "3. Representative dates"
+    "3. Representative dates",
+    "4. Archetypes whose Dead Zone eligibility is unresolved"
    ]
   },
   {
@@ -3050,7 +3051,7 @@
   },
   {
    "path": "data/dead-zone/DEAD-ZONE-CATALOGUE.json",
-   "minBytes": 1903456,
+   "minBytes": 1917974,
    "topLevelKeys": [
     "baselineYear",
     "chains",
@@ -3063,6 +3064,7 @@
     "pricingCoverage",
     "products",
     "proprietorIdentities",
+    "referenceArchetypes",
     "schemaVersion",
     "settlementPayments",
     "settlementPricingProfiles",

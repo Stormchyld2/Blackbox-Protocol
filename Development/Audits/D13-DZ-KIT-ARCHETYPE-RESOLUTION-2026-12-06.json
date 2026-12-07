@@ -1,5 +1,5 @@
 {
- "status": "PROPOSED reference-value anchors, verified 2026-12-07 under the creator's conditional approval; never mechanical equipment substitutions. Adding the archetypes to the Dead Zone catalogue is deferred to the historical-catalogue block.",
+ "status": "PROPOSED reference-value anchors, verified 2026-12-07 under the creator's conditional approval; never mechanical equipment substitutions. The archetypes are recorded in the Dead Zone catalogue section `referenceArchetypes` (2026-12-07) with unresolved eligibility.",
  "method": "Each omitted archetype is valued at the Dead Zone ladder points of one named functional equivalent that is already priced. Rarity is expressed by availability code and market state, never by price. No equivalent is applied silently: every use is listed in the kit report.",
  "archetypes": {
   "EQ-052": {

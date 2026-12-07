@@ -30,3 +30,12 @@ test('existing EQ archetype classifications are untouched', () => {
   assert.equal(cat.products.filter((p) => p.archetype && p.availability_status).length, 0);
   assert.equal(cat.products.filter((p) => p.archetype && !p.availability).length, 0);
 });
+
+test('the complete facility-asset exception list is published with a rationale for each of the 33 items', () => {
+  const ex = cat.products.filter((p) => (p.availability_rule || '').startsWith('FX-'));
+  assert.equal(ex.length, 33);
+  const doc = readFileSync('Development/Audits/R11-FACILITY-EXCEPTIONS-2026-12-07.md', 'utf8');
+  for (const p of ex) assert.ok(doc.includes(`| ${p.id} | ${p.name} |`), p.id);
+  assert.match(doc, /26 keep the category default R\/Ra/);
+  assert.match(doc, /\*\*Proposed\*\*/);
+});
