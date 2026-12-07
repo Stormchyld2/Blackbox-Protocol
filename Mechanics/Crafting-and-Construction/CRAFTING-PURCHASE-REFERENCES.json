@@ -1486,12 +1486,16 @@
       "scope": "Hand tools suited to nonhazardous leather goods; patterns and stock separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
-      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-001"
+      ]
     },
     {
       "id": "CT-002",
@@ -1503,12 +1507,16 @@
       "scope": "Dedicated fabric cutting and measuring tools",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
-      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-002"
+      ]
     },
     {
       "id": "CT-003",
@@ -1520,12 +1528,16 @@
       "scope": "Requires compatible power and needles; no automatic bonus",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
-      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "overlap_review": "TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-003"
+      ]
     },
     {
       "id": "CT-004",
@@ -1537,11 +1549,15 @@
       "scope": "Appropriate yarn and pattern separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-004"
+      ]
     },
     {
       "id": "CT-005",
@@ -1553,11 +1569,15 @@
       "scope": "Clay working tools only; kiln and suitable facility separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-005"
+      ]
     },
     {
       "id": "CT-006",
@@ -1569,11 +1589,15 @@
       "scope": "Facility, power where required and supervision separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-006"
+      ]
     },
     {
       "id": "CT-007",
@@ -1585,11 +1609,15 @@
       "scope": "Prepared reed and suitable workspace separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-007"
+      ]
     },
     {
       "id": "CT-008",
@@ -1601,11 +1629,11 @@
       "scope": "Compatible grain and appropriate food-contact condition required",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see canonical ids",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "retired duplicate candidate; use existing EQ-128 and actual SKU",
+      "market_disposition": "consolidated into catalogued equipment (D11, 2026-12-07): duplicate of the catalogued hand grain mill (EQ-128); same purpose, one canonical id",
       "existing_refs": [
         "EQ-128",
         "SKU-0507",
@@ -1613,6 +1641,10 @@
         "SKU-0509",
         "SKU-0510",
         "SKU-EQ-128"
+      ],
+      "disposition": "consolidated",
+      "canonical_ids": [
+        "EQ-128"
       ]
     },
     {
@@ -1625,11 +1657,15 @@
       "scope": "Mass measurement; no automatic food safety",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see canonical ids",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "consolidated into catalogued equipment (D11, 2026-12-07): functional equivalent: the catalogued commercial digital portion scale measures food mass for preparation; EXP-1052 (shipping scale) is an acceptable alternate",
+      "disposition": "consolidated",
+      "canonical_ids": [
+        "EXP-1376"
+      ]
     },
     {
       "id": "CT-010",
@@ -1641,12 +1677,16 @@
       "scope": "Suitable food-grade equipment; no real-world preservation procedure",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
-      "overlap_review": "EQ-127 preserving kit may overlap; confirm actual vessel before purchase"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "overlap_review": "EQ-127 preserving kit may overlap; confirm actual vessel before purchase",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-010"
+      ]
     },
     {
       "id": "CT-011",
@@ -1658,11 +1698,15 @@
       "scope": "Reusable trays; seeds and medium separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-011"
+      ]
     },
     {
       "id": "CT-012",
@@ -1674,11 +1718,15 @@
       "scope": "Material suitability remains a prerequisite",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-012"
+      ]
     },
     {
       "id": "CT-013",
@@ -1690,12 +1738,17 @@
       "scope": "Species-appropriate feed and animal access required",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see canonical ids",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU",
-      "overlap_review": "TL-0064 grain scoop may be suitable for some tasks; do not require a second scoop if compatible"
+      "market_disposition": "consolidated into catalogued equipment (D11, 2026-12-07): set decomposed into catalogued items: manual grain scoop (TL-0064) and food-grade 5 gal bucket (EXP-1430)",
+      "overlap_review": "TL-0064 grain scoop may be suitable for some tasks; do not require a second scoop if compatible",
+      "disposition": "consolidated",
+      "canonical_ids": [
+        "TL-0064",
+        "EXP-1430"
+      ]
     },
     {
       "id": "CT-014",
@@ -1707,11 +1760,15 @@
       "scope": "Suitable site and material separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-014"
+      ]
     },
     {
       "id": "CT-015",
@@ -1723,11 +1780,15 @@
       "scope": "Nonhazardous craft use; soap or candle competency remains task-specific",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-015"
+      ]
     },
     {
       "id": "CT-016",
@@ -1739,11 +1800,15 @@
       "scope": "Suitable supervised workshop and other prerequisites separate",
       "status": "proposed",
       "package": "one named tool or set; no separate component stock",
-      "availability": "GM-established",
+      "availability": "see CORE-INVENTORY-CATALOGUE.json specialistCraftingTools",
       "price_basis": "fictional estimate",
       "inventory_kind": "equipment",
       "mechanics": "existing F21 tool adequacy only",
-      "market_disposition": "distinct candidate at catalogue-title screening level; not approved SKU"
+      "market_disposition": "added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)",
+      "disposition": "added",
+      "canonical_ids": [
+        "CT-016"
+      ]
     }
   ],
   "policy": "CM IDs identify proposed generic purchase profiles, not SKU or owned inventory. CT IDs are candidates pending semantic comparison and approval. Existing SKU quotes take precedence where equivalent; do not double count. Net contents separate from package/shipping mass. Some profiles overlap current equipment and food/feed retail categories and require listing-level review. No sale, stock or new recipe output guaranteed.",

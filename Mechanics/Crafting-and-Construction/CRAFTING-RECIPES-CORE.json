@@ -2143,7 +2143,7 @@
       ],
       "tools": [
         "EQ-076",
-        "CT-009"
+        "EXP-1376"
       ],
       "workspace": "Suitable kitchen; potable water; energy",
       "capacity": {
@@ -2215,7 +2215,7 @@
         }
       ],
       "tools": [
-        "CT-009",
+        "EXP-1376",
         "EQ-076"
       ],
       "workspace": "Suitable baking kitchen; energy",
@@ -2299,7 +2299,7 @@
       ],
       "tools": [
         "EQ-076",
-        "CT-009"
+        "EXP-1376"
       ],
       "workspace": "Suitable kitchen; energy",
       "capacity": {
@@ -2377,7 +2377,7 @@
       ],
       "tools": [
         "EQ-076",
-        "CT-009"
+        "EXP-1376"
       ],
       "workspace": "Suitable kitchen; energy",
       "capacity": {
@@ -2450,7 +2450,7 @@
       ],
       "tools": [
         "EQ-076",
-        "CT-009"
+        "EXP-1376"
       ],
       "workspace": "Suitable bulk kitchen; adequate capacity and energy",
       "capacity": {
@@ -2533,7 +2533,7 @@
       ],
       "tools": [
         "CT-010",
-        "CT-009"
+        "EXP-1376"
       ],
       "workspace": "Suitable food-production workspace; validated process",
       "capacity": {
@@ -2611,7 +2611,7 @@
       ],
       "tools": [
         "CT-010",
-        "CT-009"
+        "EXP-1376"
       ],
       "workspace": "Suitable dairy workspace; validated process and storage",
       "capacity": {
@@ -2939,7 +2939,8 @@
       },
       "additional_gates": [],
       "tools": [
-        "CT-013"
+        "TL-0064",
+        "EXP-1430"
       ],
       "workspace": "Clean feed workspace",
       "capacity": {
@@ -2998,7 +2999,8 @@
       },
       "additional_gates": [],
       "tools": [
-        "CT-013"
+        "TL-0064",
+        "EXP-1430"
       ],
       "workspace": "Clean husbandry workspace",
       "capacity": {
@@ -3228,17 +3230,17 @@
       "version": 1,
       "name": "Prepared-wax candle batch",
       "discipline_id": "CRD-14",
-      "status": "blocked_owner_ruling",
+      "status": "proposed",
       "publication": "Core",
       "era_feasibility": "Core where actual materials, competency access, workspace and resources exist; later eras contextual",
-      "lead_competency": null,
-      "additional_gates": [
-        {
-          "id": "G-060",
-          "min_level": 1,
-          "reason": "Workshop safety only; does not establish candle-making qualification"
-        }
-      ],
+      "lead_competency": {
+        "id": "DZ-G-096",
+        "name": "Traditional soap making",
+        "min_level": 2,
+        "governing_skill": "Crafting (DEX)",
+        "canonical_supporting_prerequisites": "none proposed"
+      },
+      "additional_gates": [],
       "tools": [
         "CT-015"
       ],
@@ -3271,7 +3273,7 @@
         "unit": "count",
         "description": "Two decorative candles"
       },
-      "quality_acceptance": "Candidate only; candle-making qualification requires owner ruling",
+      "quality_acceptance": "Fictional usable decorative candles from prepared wax; no chemical process directions",
       "quality_policy": "F21 tier cap; Basic only if usable within declared acceptance; no automatic value or stats bonus",
       "failure": {
         "ordinary": "pause incomplete; no completed output; retain unconsumed reservations; actual spent labor retained",
@@ -3286,7 +3288,7 @@
       "estimated_full_package_cost_cents": 1698,
       "price_status": "planning estimates only; actual F18 quotes govern",
       "supplier": "potential only; acceptance specification and actual buyer required; no automatic sale",
-      "notes": "No governing competency is approved for this task; blocked pending owner ruling. Workshop safety is not a substitute.",
+      "notes": "Candle making is retained. Governing competency DZ-G-096 (CRD-14 pairs soap and candle making; prepared-wax work shares the mold, melt and set procedure of the prepared-base soap recipe CR-BP-044). No new competency; workshop safety G-060 remains a safety prerequisite, not the qualification. Proposed. No real-world fabrication instructions; numerical content proposed.",
       "cost_status_note": "Estimate excludes labor, utilities, freight, tax, overhead and facility cost."
     },
     {
