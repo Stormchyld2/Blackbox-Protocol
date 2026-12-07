@@ -10,46 +10,81 @@ from decimal import Decimal as D
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from bvu import CONDITION, MARKET, MERCHANT_BUY, transaction, fmt  # noqa: E402
 
-# Recovery classes (D13 salvage). "value_class" says whether a recovered unit can carry value.
+# Recovery classes (D13 salvage). Fragile classes can be damaged or destroyed by extraction; robust classes cannot be damaged.
 CLASSES = {
-    "functioning": "reusable functioning component (graded by its own tested condition)",
+    "functioning": "reusable functioning component (kept at its verified actual condition when recovered undamaged)",
     "ferrous": "ferrous metal", "nonferrous": "nonferrous metal", "electronics": "electronic parts",
     "wood": "wood", "textile": "textile and leather", "mixed": "mixed or unseparated lot",
     "hazardous": "hazardous or contaminated", "unrecoverable": "unrecoverable",
 }
-# Fragile classes need a successful careful dismantle; robust classes survive rough work.
 FRAGILE = {"functioning", "electronics"}
-# Degree of the dismantling check -> best grade a recovered unit can reach (existing D4 grades only).
-DEGREE_GRADE = {"critical failure": None, "failure": "Damaged but Repairable", "standard": "Poor", "strong": "Fair", "exceptional": "Good", "critical": "Good"}
+GRADES = ["New", "Good", "Fair", "Poor", "Damaged but Repairable"]  # the existing D4 condition scale, best to worst
+UNVERIFIED = "Poor"  # a recovered line whose record states no verified condition is valued at Poor
+# Degree of the dismantling check -> (extraction succeeds, share of the units recovered, damage to fragile lines).
+# Damage: "destroyed" = lost; "one step" = condition falls one grade step on the D4 scale (below Damaged = destroyed); None = none.
+DEGREE = {
+    "critical failure": {"success": False, "share": D("0"), "fragile": "destroyed"},
+    "failure": {"success": False, "share": D("0.5"), "fragile": "destroyed"},
+    "standard": {"success": True, "share": D("1"), "fragile": "one step"},
+    "strong": {"success": True, "share": D("1"), "fragile": None},
+    "exceptional": {"success": True, "share": D("1"), "fragile": None},
+    "critical": {"success": True, "share": D("1"), "fragile": None},
+}
 
 
-def component_value(c, degree, tools_ok=True, competent=True, safe_process=True):
-    """Exact BVU value of one component line. c: dict(ref unit BVU, units, cls, intact_grade optional)."""
+def step_down(grade):
+    i = GRADES.index(grade)
+    return GRADES[i + 1] if i + 1 < len(GRADES) else None
+
+
+def recovered(c, degree, tools_ok=True, competent=True, safe_process=True):
+    """Recovered units (integer) and final grade of one recorded content line, or (0, None). c: dict(ref unit BVU, units, cls,
+    grade = verified actual condition, optional). The check cannot add lines or units; it only decides what of the record survives."""
     cls = c["cls"]
-    if cls in ("unrecoverable", "mixed"):  # mixed lots have no value until separated into classes
-        return D("0")
-    if cls == "hazardous" and not (safe_process and tools_ok and competent):
-        return D("0")
+    if cls in ("unrecoverable", "mixed"):
+        return 0, None
     if not (tools_ok and competent):
-        return D("0")
-    grade = DEGREE_GRADE.get(degree)
-    if grade is None:
-        return D("0")
-    if cls in FRAGILE and degree == "failure":
-        return D("0")  # a failed careful dismantle destroys fragile parts
-    best = grade
-    own = c.get("grade")  # tested condition of a functioning component may be lower, never higher than the degree allows
-    if own and CONDITION[own] < CONDITION[best]:
-        best = own
-    return D(c["ref"]) * D(c["units"]) * CONDITION[best]
+        return 0, None
+    if cls == "hazardous" and not safe_process:
+        return 0, None
+    d = DEGREE[degree]
+    grade = c.get("grade") or UNVERIFIED
+    if cls in FRAGILE:
+        if d["fragile"] == "destroyed":
+            return 0, None
+        units = int(D(c["units"]) * d["share"])
+        if d["fragile"] == "one step":
+            grade = step_down(grade)
+            if grade is None:
+                return 0, None
+        return units, grade
+    return int(D(c["units"]) * d["share"]), grade
 
 
-def salvage_exact(item_ref_bvu, item_grade, components, degree, **kw):
-    """Total exact salvage value, capped so dismantling never creates value: the sum cannot exceed the whole item's
-    reference value at the item's own grade (beyond-repair items are valued at Poor)."""
+def component_value(c, degree, **kw):
+    """Exact BVU value of one content line after the check."""
+    units, grade = recovered(c, degree, **kw)
+    return D("0") if units == 0 or grade is None else D(c["ref"]) * D(units) * CONDITION[grade]
+
+
+class Item:
+    """An item with its recorded recoverable contents. One dismantling per item: contents not recovered are lost."""
+    def __init__(self, ref_bvu, contents):
+        self.ref, self.contents, self.dismantled = D(ref_bvu), contents, False
+
+    def dismantle(self, degree, **kw):
+        if self.dismantled:
+            raise ValueError("already dismantled: no second recovery from the same item")
+        self.dismantled = True
+        return salvage_exact(self.ref, self.contents, degree, **kw)
+
+
+def salvage_exact(item_ref_bvu, components, degree, **kw):
+    """Total exact salvage value. Lines come only from the item's record. Cap: the total never exceeds the whole item's reference
+    BVU at New condition (the best intact sale), so dismantling cannot create value, while functioning components of damaged or
+    unusable equipment are still recovered at their own verified condition."""
     total = sum((component_value(c, degree, **kw) for c in components), D("0"))
-    cap = D(item_ref_bvu) * CONDITION["Poor" if item_grade == "Beyond Repair" else item_grade]
-    return min(total, cap)
+    return min(total, D(item_ref_bvu))
 
 
 def merchant_pays_exact(exact_value, market):
@@ -75,10 +110,13 @@ class Merchant:
 
 def examples():
     out = []
-    gear = [{"ref": "1.00", "units": 10, "cls": "nonferrous"}, {"ref": "2.00", "units": 1, "cls": "ferrous"}, {"ref": "5.00", "units": 1, "cls": "electronics"}]
+    gear = [{"ref": "1.00", "units": 10, "cls": "nonferrous", "grade": "Fair"}, {"ref": "2.00", "units": 1, "cls": "ferrous"},
+            {"ref": "5.00", "units": 1, "cls": "electronics", "grade": "Good"}]
     for deg in ("critical failure", "failure", "standard", "strong", "exceptional"):
-        ex = salvage_exact("62.50", "Beyond Repair", gear, deg)
-        out.append({"id": "S-" + deg.replace(" ", "-"), "case": f"Beyond-repair item (ref 62.50), 10 ft copper wire + one lot of bolts + one battery lot, dismantle {deg}", "exact": str(ex), "merchantPaysAtNormal": fmt(transaction(merchant_pays_exact(ex, "Normal")))})
+        ex = salvage_exact("62.50", gear, deg)
+        out.append({"id": "S-" + deg.replace(" ", "-"), "case": f"Item (ref 62.50): 10 ft copper wire (Fair), one lot of bolts (no verified condition), one battery lot (Good), dismantle {deg}", "exact": str(ex), "merchantPaysAtNormal": fmt(transaction(merchant_pays_exact(ex, "Normal")))})
+    keep = salvage_exact("30.00", [{"ref": "20.00", "units": 1, "cls": "functioning", "grade": "New"}], "strong")
+    out.append({"id": "S-keeps-condition", "case": "Beyond-repair item (ref 30.00) holding one New functioning component (ref 20.00), strong success: component keeps New", "exact": str(keep), "merchantPaysAtNormal": fmt(transaction(merchant_pays_exact(keep, "Normal")))})
     out.append({"id": "S-unident", "case": "Unidentified scrap pile (no catalogue entry)", "exact": "0", "merchantPaysAtNormal": "0.00"})
     out.append({"id": "S-hazard-unsafe", "case": "Hazardous component, no safe process", "exact": str(component_value({"ref": "8", "units": 1, "cls": "hazardous"}, "strong", safe_process=False)), "merchantPaysAtNormal": "0.00"})
     out.append({"id": "S-mixed", "case": "Mixed lot not separated", "exact": str(component_value({"ref": "8", "units": 3, "cls": "mixed"}, "strong")), "merchantPaysAtNormal": "0.00"})
@@ -87,18 +125,23 @@ def examples():
 
 def exploits():
     r = {}
-    # (a) dismantling never beats selling the intact item at the same condition
-    comps = [{"ref": "62.50", "units": 3, "cls": "functioning"}]  # deliberately inflated component list
-    r["inflatedComponentsCappedAtItem"] = str(salvage_exact("10.00", "Good", comps, "exceptional"))
-    # (b) buy low, dismantle, sell high never exceeds merchant arbitrage on the intact item
-    cost = D("62.50") * MARKET["Surplus"]
-    best_parts = salvage_exact("62.50", "New", [{"ref": "62.50", "units": 1, "cls": "functioning"}], "exceptional")
-    r["dismantleVsIntactCritical"] = {"dismantled": str(merchant_pays_exact(best_parts, "Critical Shortage")), "intact": str(merchant_pays_exact(D("62.50"), "Critical Shortage"))}
-    # (c) repeated processing: a recovered component re-dismantled is a new item, still capped by its own reference
-    first = salvage_exact("5.00", "Beyond Repair", [{"ref": "5.00", "units": 1, "cls": "electronics"}], "strong")
-    second = salvage_exact("5.00", "Beyond Repair", [{"ref": "5.00", "units": 1, "cls": "electronics"}], "strong") * CONDITION["Poor"]
-    r["repeatedProcessingNeverIncreases"] = second <= first
-    # (d) merchant capacity: many small offers, subdividing the sale, repeated refresh within the week
+    # (a) inflated component lists never exceed the item's reference value at New
+    comps = [{"ref": "62.50", "units": 3, "cls": "functioning", "grade": "New"}]
+    r["inflatedComponentsCappedAtItem"] = str(salvage_exact("10.00", comps, "exceptional"))
+    # (b) dismantling then selling never beats selling the intact item at the same market
+    best = salvage_exact("62.50", [{"ref": "62.50", "units": 1, "cls": "functioning", "grade": "New"}], "exceptional")
+    r["dismantleVsIntactCritical"] = {"dismantled": str(merchant_pays_exact(best, "Critical Shortage")), "intact": str(merchant_pays_exact(D("62.50"), "Critical Shortage"))}
+    # (c) one dismantling per item: a second attempt on the same record is refused
+    it = Item("5.00", [{"ref": "5.00", "units": 1, "cls": "electronics", "grade": "Good"}])
+    it.dismantle("strong")
+    try:
+        it.dismantle("strong")
+        r["secondDismantleRefused"] = False
+    except ValueError:
+        r["secondDismantleRefused"] = True
+    # (d) a legitimate recovery from a beyond-repair item is not suppressed
+    r["functioningComponentFromWreck"] = str(salvage_exact("30.00", [{"ref": "20.00", "units": 1, "cls": "functioning", "grade": "New"}], "strong"))
+    # (e) merchant capacity: many small offers, subdividing the sale, repeated refresh within the week
     m = Merchant("40")
     paid = sum((m.offer(D("1.00")) for _ in range(100)), D("0"))
     r["splitSalesCappedByRunningTotal"] = fmt(paid)

@@ -18,12 +18,28 @@ test('coverage: 121 kits, 64 catalogue-only, 57 use the nine omitted archetypes,
   assert.equal(Object.keys(res.archetypes).length, 9);
 });
 
-test('valuation: ranges, no kit reaches the 100 BVU funds, doc figures equal the generator', () => {
+test('valuation: ranges, kits at the funds are reported not hidden, doc figures equal the generator', () => {
   const s = run();
-  assert.equal(s.kitsAtOrAboveFundsTotal, 0);
-  assert.ok(Number(s.maxTotalBVU) < 100);
+  assert.equal(s.kitsAtOrAboveFundsTotal, 2);
+  assert.deepEqual(s.kitsAtOrAboveFunds, ['Intelligence Gatherer', 'Technology Restoration Specialist']);
+  assert.equal(s.maxTotalBVU, '101.00');
+  assert.equal(s.kitsAtOrAboveFundsCatalogueOnly, 0);
   for (const k of ['minCatalogueOnlyBVU', 'maxCatalogueOnlyBVU', 'minTotalBVU', 'medianTotalBVU', 'maxTotalBVU']) assert.ok(doc.includes(s[k]), `${k} ${s[k]}`);
-  assert.equal(s.maxCatalogueOnlyBVU, '84.50'); // matches the D13 anchor sensitivity table at K = 4
+  assert.equal(s.minCatalogueOnlyBVU, '32.00'); // the 64 catalogue-priced kits only, matching the K = 4 row of the anchor sensitivity table
+  assert.equal(s.maxCatalogueOnlyBVU, '84.50');
+  const anchor = readFileSync('Development/Audits/D13-BVU-ANCHOR-PROPOSAL-2026-12-06.md', 'utf8');
+  assert.ok(anchor.includes('| 4 | 64 | 32.00 | 84.50 |'));
+});
+
+test('each of the nine mappings carries a verification verdict; unsuitable ones were re-anchored with the previous value kept', () => {
+  const v = Object.entries(res.archetypes);
+  assert.equal(v.length, 9);
+  for (const [k, r] of v) { assert.ok(r.verification && r.verification.verdict && r.verification.reasoning.length > 40, k); assert.ok(doc.includes(`| ${k} | ${r.verification.verdict} |`), k); }
+  const re = v.filter(([, r]) => r.verification.verdict === 're-anchored').map(([k]) => k).sort();
+  assert.deepEqual(re, ['EQ-064', 'EQ-132', 'EQ-133']);
+  for (const k of re) assert.ok(res.archetypes[k].previous && res.archetypes[k].previous.equivalent !== res.archetypes[k].equivalent, k);
+  assert.match(doc, /not mechanical equipment substitutions/);
+  assert.match(doc, /not to be removed automatically/);
 });
 
 test('every equivalent is an already-priced Dead Zone archetype, uses its exact points, and the table matches the generator', () => {

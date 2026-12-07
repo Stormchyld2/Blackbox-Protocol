@@ -48,25 +48,39 @@
 
 Reading it: a day of food ≈ 1 BVU; a hand tool 5; a first aid kit 8; a handgun 62.50; a hunting long gun 100; a farm tractor 625. Under normal market conditions (Normal, ×1.00) the 100 BVU starting funds can buy a hunting long gun (100.00), but it consumes the entire allowance; at Limited Supply (×1.25) or worse it cannot be bought, and at Surplus (×0.75) it costs 75.00. A riding horse and tack (125.00) is affordable at start only at Surplus (93.75), again using nearly everything; a farm tractor (625.00) is never affordable at start. Tools and supplies are affordable freely.
 
-## 3. Salvage: component-based procedure (replaces the rejected weight-based fallback)
+## 3. Salvage: component-based procedure (replaces the rejected weight-based fallback; framework amended 2026-12-07)
+
+**Status.** Creator-approved framework with amendments (2026-12-07). The degree table below is the recovery framework; its specific shares and one-step damage are proposed (P) numbers for playtesting. Dead Zone only; Signal Lost never uses it.
 
 **Rule.** Salvage never converts weight into value. Value exists only for **identified recoverable components**: each recovered unit must be an item or material that has its own reference BVU in the ladder (a catalogue entry). Unidentified scrap has no value. Unrecoverable material is worth 0.00. A merchant pays the ordinary D4 rate (75% of reference × market × grade), rounded once at the final transaction.
 
-**Where the component list comes from.** In order: the item's catalogue component record (none exist yet); the inputs of the item's crafting recipe in `CRAFTING-RECIPES-CORE.json` (an item can yield at most its recipe inputs); components the dismantler actually identifies by an Investigation-type inspection, each of which must be a catalogue entry. Where none exists, the GM does not invent one: the item is worth only its own condition value, or nothing if beyond repair. Materials in the crafting material list (MAT ids) have no BVU yet; assigning them reference BVUs from the ladder is a dependency of the catalogue and crafting reconciliation (section 7).
+**Where the component list comes from.** In order: the item's catalogue component record (none exist yet); the inputs of the item's crafting recipe in `CRAFTING-RECIPES-CORE.json` (an item can yield at most its recipe inputs); components the dismantler actually identifies by an Investigation-type inspection, each of which must be a catalogue entry. The list is fixed **before** the dismantling check and records, for each line, its units and, for a functioning component, its **verified actual condition**. The check cannot add a line, add a unit, or invent a component; where no record exists the GM does not invent one: the item is worth only its own condition value, or nothing if beyond repair. Materials in the crafting material list (MAT ids) have no BVU yet; assigning reference BVUs to them and writing per-item component records are dependencies of the crafting and catalogue reconciliation (section 7).
 
-**Recovery classes.** Reusable functioning component; ferrous; nonferrous; electronic parts; wood; textile and leather; mixed or unseparated lot (no value until separated); hazardous or contaminated (value only with the competency, tools and a safe process the canon names; otherwise 0.00; a disposal charge exists only where the setting or settlement record states one, and no default charge is canon); unrecoverable (0.00).
+**Recovery classes.** Reusable functioning component; ferrous; nonferrous; electronic parts; wood; textile and leather; mixed or unseparated lot (no value until separated); hazardous or contaminated (value only with the competency, tools and a safe process the canon names; otherwise 0.00; a disposal charge exists only where the setting or settlement record states one, and no default charge is canon); unrecoverable (0.00). **Fragile** classes (functioning components and electronic parts) can be damaged by extraction; **robust** classes (metals, wood, textile) cannot.
 
 **Simplified paper procedure (use by default).**
-1. List the identified components, their units and their classes.
-2. The dismantler makes one check with the relevant competency and the tools the item needs. No tools or no competency: nothing is recovered.
-3. Read the degree: critical failure recovers nothing; failure recovers only robust classes (ferrous, nonferrous, wood, textile) at the Damaged but Repairable grade (0.20); standard success recovers every identified unit at Poor (0.40); strong at Fair (0.65); exceptional or critical at Good (0.85). A functioning component whose tested condition is lower keeps the lower grade.
-4. Value each component: reference BVU per unit × units × grade factor. Add them at full precision.
-5. **Cap:** the total can never exceed the whole item's own reference BVU at the item's grade (Poor for Beyond Repair items). Dismantling never creates value.
-6. Offer the result to a merchant (section 5): merchant pays 75% × market multiplier, rounded once.
+1. List the recorded contents: component, units, class and, where relevant, verified condition.
+2. The dismantler makes one check with the relevant competency and the tools the item needs. No tools or no competency: nothing is attempted and nothing is recovered.
+3. The degree of the check decides three things, extraction, quantity and damage:
 
-**Detailed optional procedure.** Separate checks per class (fragile components need a careful dismantle; robust classes survive rough work); time per class from the F11 work-time procedure; a processing step (cleaning, sorting, testing) per class before sale; merchant demand per class declared by the GM; repair-versus-salvage is a choice declared before work starts and cannot be reversed afterwards. The simplified cap and the grade table still apply.
+| Degree | Extraction | Units recovered | Fragile components |
+|---|---|---|---|
+| Critical failure | fails | none | destroyed |
+| Failure | fails | half of each robust line, rounded down | destroyed |
+| Standard success | succeeds | every recorded unit | each loses one condition step (New, Good, Fair, Poor, Damaged but Repairable; below Damaged it is destroyed) |
+| Strong success | succeeds | every recorded unit | undamaged: keep their verified condition |
+| Exceptional or critical success | succeeds | every recorded unit (never more than recorded) | undamaged: keep their verified condition |
 
-**Exploit tests** (`tests/canonical-integrity-bvu-salvage.test.mjs`): inflated component lists are capped at the item; dismantling then selling parts never beats selling the intact item; re-dismantling a recovered component never increases value; unidentified, mixed and unsafe hazardous lots are 0.00; failed careful dismantles destroy fragile parts. **Genuine component recovery** (identified, tested, graded components) is separated from **artificial exploits** (weight-based scrap, double counting the same component, splitting one item into artificial parts, selling a component and the item containing it).
+4. A component recovered without damage **keeps its verified actual condition**; the check never sets a condition. A line whose record states no verified condition is valued at Poor. Robust material keeps its recorded condition (Poor if none), because extraction cannot damage it.
+5. Value each recovered line: reference BVU per unit × units recovered × the condition factor of its final condition. Add them at full precision.
+6. **Cap:** the total never exceeds the whole item's own reference BVU at New condition, which is what the intact item would sell for at best. This prevents artificial value creation without suppressing legitimate recovery: a functioning component of a damaged or beyond-repair item is worth its own verified condition, not the wreck's condition.
+7. Offer the result to a merchant (section 5): merchant pays 75% × market multiplier, rounded once.
+
+**Anti-exploit controls.** One dismantling per item: the record is marked dismantled, contents not recovered are lost, and a second attempt on the same item is refused. A recovered component is its own item and can be dismantled only into its own recorded contents. An item is dismantled or sold, never both, and a component and the item that contained it are never both counted. No unrecorded line, unit or material counts; a MAT material without a reference BVU is worth 0.00; unidentified or unrecoverable scrap is 0.00.
+
+**Detailed optional procedure.** Separate checks per class (fragile components need a careful dismantle; robust classes survive rough work); time per class from the F11 work-time procedure; a processing step (cleaning, sorting, testing) per class before sale; merchant demand per class declared by the GM; repair-versus-salvage is a choice declared before work starts and cannot be reversed afterwards. The simplified cap and the degree table still apply.
+
+**Exploit tests** (`tests/canonical-integrity-bvu-salvage.test.mjs`): inflated component lists are capped at the item; dismantling then selling parts never beats selling the intact item; a second dismantling is refused; unidentified, mixed and unsafe hazardous lots are 0.00; failed careful dismantles destroy fragile parts; a New functioning component recovered undamaged stays New and is not suppressed when the item is beyond repair.
 
 ## 4. Sensitivity of K (arithmetic only)
 
@@ -97,7 +111,7 @@ Optional detail: per-class demand, perishable demand, and separate buying and se
 ## 6. Creator rulings applied (2026-12-06)
 
 1. K = 4: **approved** as the baseline reference scale.
-2. Salvage: the weight-based fallback is **rejected**; section 3 is the replacement (degree-to-grade mapping proposed (P)).
+2. Salvage: the weight-based fallback is **rejected**; section 3 is the replacement. On 2026-12-07 the creator approved the recovery framework with amendments (verified condition retained, no automatic degradation, cap amended), applied in section 3.
 3. Capacities 40 / 80 / 120: **approved** as adjustable weekly purchasing expenditure capacity with the administration in section 5.
 4. Services and labor: labor-day model approved in principle (2 / 3 / 5 / 8 / 12 BVU per day, labor only); applied in the next block (`D13-LABOR-DAY-MODEL`).
 5. Unspent Dead Zone starting BVU: approved as an accounting representation of tradeable wealth; applied to F18.

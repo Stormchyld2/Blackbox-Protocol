@@ -54,7 +54,7 @@ def summary():
     ra_kits = [o for o, it in kit_items.items() if any(acc.get(i) == "Ra" for i in it)]
     r_kits = [o for o, it in kit_items.items() if any(acc.get(i) == "R" for i in it)]
     totals = [e["total"] for e in ev.values()]
-    cat_only = [e["catalogue"] for e in ev.values()]
+    cat_only = [e["catalogue"] for e in ev.values() if not e["proposedItems"]]  # the fully catalogue-priced kits only
     needing = [o for o, e in ev.items() if e["proposedItems"]]
     q = sorted(totals)
     q1, q3 = statistics.quantiles([float(t) for t in totals], n=4)[0], statistics.quantiles([float(t) for t in totals], n=4)[2]
@@ -63,7 +63,7 @@ def summary():
         "kits": len(ev), "fullyCataloguePriced": len(ev) - len(needing), "needProposedArchetype": len(needing), "unknownItems": sum(len(e["unknown"]) for e in ev.values()),
         "duplicatesInKit": sum(e["duplicates"] for e in ev.values()), "eraUnavailableListed": sum(bool(e["era_unavailable"]) for e in ev.values()),
         "minTotalBVU": f"{min(totals):.2f}", "maxTotalBVU": f"{max(totals):.2f}", "minCatalogueOnlyBVU": f"{min(cat_only):.2f}", "maxCatalogueOnlyBVU": f"{max(cat_only):.2f}",
-        "kitsAtOrAboveFundsTotal": sum(t >= FUNDS for t in totals), "kitsAtOrAboveFundsCatalogueOnly": sum(c >= FUNDS for c in cat_only),
+        "kitsAtOrAboveFundsTotal": sum(t >= FUNDS for t in totals), "kitsAtOrAboveFunds": [e["name"] for e in ev.values() if e["total"] >= FUNDS], "kitsAtOrAboveFundsCatalogueOnly": sum(c >= FUNDS for c in cat_only),
         "outlierFenceBVU": f"{fence:.2f}", "outliers": [o for o, e in ev.items() if float(e["total"]) > fence],
         "kitsWithRareDeadZoneItems": len(ra_kits), "kitsWithRestrictedDeadZoneItems": len(r_kits), "medianTotalBVU": f"{statistics.median([float(t) for t in totals]):.2f}",
     }

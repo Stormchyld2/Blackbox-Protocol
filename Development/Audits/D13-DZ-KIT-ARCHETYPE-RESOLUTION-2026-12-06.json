@@ -1,60 +1,117 @@
 {
- "status": "PROPOSED functional equivalents; not catalogue entries; no dollar prices used; provisional values for kit affordability only; creator confirmation requested in the consolidated report",
+ "status": "PROPOSED reference-value anchors, verified 2026-12-07 under the creator's conditional approval; never mechanical equipment substitutions. Adding the archetypes to the Dead Zone catalogue is deferred to the historical-catalogue block.",
  "method": "Each omitted archetype is valued at the Dead Zone ladder points of one named functional equivalent that is already priced. Rarity is expressed by availability code and market state, never by price. No equivalent is applied silently: every use is listed in the kit report.",
  "archetypes": {
   "EQ-052": {
    "equivalent": "EQ-037",
    "points": 20,
    "rationale": "catalogue omission: Dead Zone availability code C yet absent from the Dead Zone product set; compact precision hand-tool set valued as the assorted screwdrivers set",
-   "disposition": "Add archetype to the Dead Zone product set"
+   "disposition": "Add archetype to the Dead Zone product set",
+   "verification": {
+    "verdict": "confirmed",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "Lock pick set vs screwdriver set: precision steel hand tools, low technology, high durability, one machinist or smith to replace. Comparable."
+   }
   },
   "EQ-091": {
    "equivalent": "EQ-048",
    "points": 12,
    "rationale": "Dead Zone code R; simple protective work accessory valued as work gloves",
-   "disposition": "Add as restricted archetype, or leave out of ordinary kit"
+   "disposition": "Add as restricted archetype, or leave out of ordinary kit",
+   "verification": {
+    "verdict": "confirmed",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "Hi-visibility vest vs work gloves: sewn protective accessory, low technology, low durability, replaceable by hand sewing. Comparable."
+   }
   },
   "EQ-064": {
-   "equivalent": "EQ-058",
-   "points": 12,
-   "rationale": "Dead Zone code Ra; small packaged medical consumables valued as packaged wound-care supplies; rarity is carried by availability, not price",
-   "disposition": "Add as rare archetype"
+   "equivalent": "EQ-055",
+   "points": 32,
+   "rationale": "Dead Zone code Ra; re-anchored 2026-12-07 after verification to general first aid kit",
+   "disposition": "Add as rare archetype",
+   "verification": {
+    "verdict": "re-anchored",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "Common medications are pharmaceuticals: finite shelf life and no Dead Zone production route, unlike wound-care textile supplies. The general first aid kit (the ladder's anchor that includes over-the-counter medicines) is the closest comparable replacement value."
+   },
+   "previous": {
+    "equivalent": "EQ-058",
+    "points": 12
+   }
   },
   "EQ-130": {
    "equivalent": "EQ-002",
    "points": 100,
    "rationale": "Dead Zone code Ra; powered complex portable electronic device with battery, valued as the most complex powered portable device in the ladder (handheld with battery)",
-   "disposition": "Add as rare archetype, or substitute in kits by creator decision"
+   "disposition": "Add as rare archetype, or substitute in kits by creator decision",
+   "verification": {
+    "verdict": "confirmed, lower bound",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "Laptop vs handheld radio with battery: both powered, semiconductor-dependent and irreplaceable after the collapse. The ladder has no electronics anchor above 100 points, so this is a floor, not an overvaluation; it needs power and a charger to be usable."
+   }
   },
   "EQ-132": {
-   "equivalent": "EQ-018",
-   "points": 24,
-   "rationale": "Dead Zone code Ra; small electronic accessory valued as four rechargeable cells",
-   "disposition": "Add as rare archetype"
+   "equivalent": "EQ-038",
+   "points": 64,
+   "rationale": "Dead Zone code Ra; re-anchored 2026-12-07 after verification to digital multimeter",
+   "disposition": "Add as rare archetype",
+   "verification": {
+    "verdict": "re-anchored",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "A storage drive depends on semiconductor or disc manufacture, a higher technology than rechargeable cells. The digital multimeter is the ladder's closest unpowered-by-cell digital electronic device."
+   },
+   "previous": {
+    "equivalent": "EQ-018",
+    "points": 24
+   }
   },
   "EQ-133": {
-   "equivalent": "EQ-082",
-   "points": 50,
-   "rationale": "Dead Zone code Ra; portable optical device valued as general outdoor binoculars",
-   "disposition": "Add as rare archetype"
+   "equivalent": "EQ-002",
+   "points": 100,
+   "rationale": "Dead Zone code Ra; re-anchored 2026-12-07 after verification to handheld with battery",
+   "disposition": "Add as rare archetype",
+   "verification": {
+    "verdict": "re-anchored",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "A camera combines optics and an electronic sensor with a battery; binoculars carry only the optics. The handheld radio with battery is the closest ladder anchor for a battery-powered portable electronic device with an added lens."
+   },
+   "previous": {
+    "equivalent": "EQ-082",
+    "points": 50
+   }
   },
   "EQ-134": {
    "equivalent": "EQ-019",
    "points": 40,
    "rationale": "Dead Zone code Ra; small powered electronic device valued as manual emergency charger",
-   "disposition": "Add as rare archetype"
+   "disposition": "Add as rare archetype",
+   "verification": {
+    "verdict": "confirmed",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "Voice recorder vs hand-crank charger: small battery-powered electronics, comparable technology, durability and scarcity of replacement."
+   }
   },
   "EQ-137": {
    "equivalent": "EQ-023",
    "points": 40,
    "rationale": "Dead Zone code Ra; hand lens with UV light valued as handheld LED light with batteries",
-   "disposition": "Add as rare archetype"
+   "disposition": "Add as rare archetype",
+   "verification": {
+    "verdict": "confirmed",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "Magnifier with UV light vs LED flashlight: an LED lamp with a lens, comparable technology, production and durability."
+   }
   },
   "EQ-135": {
    "equivalent": "EQ-055",
    "points": 32,
    "rationale": "Dead Zone code Ra (Core R, Signal Lost R); packaged collection supplies valued as a general first aid kit",
-   "disposition": "Add as rare archetype"
+   "disposition": "Add as rare archetype",
+   "verification": {
+    "verdict": "confirmed",
+    "criteria": "utility, production requirement, durability, technology, replacement value",
+    "reasoning": "Evidence collection supplies vs first aid kit: packaged field kit of consumables, comparable production and replacement."
+   }
   }
  }
 }
