@@ -20,44 +20,44 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 
 | ID | Finding | Status at `6eb2030b` | Planned block | Authorization |
 |---|---|---|---|---|
-| F-001 | Classified 1962 and 1991 history in a public-facing section (`World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md:14`) | OPEN | 3 | Reword only to the established public-safe wording; else decision brief |
-| F-002 | Public history states a classified 1991 arrangement (`History/Core/HW-04-CONTINUITY-ECONOMY-PUBLIC-HISTORY.md:6`) | OPEN | 3 | Same |
-| F-003 | Register and gate omit lore files | OPEN | 3 | Authorized |
-| F-004 | Looking Glass named in a player-safe candidate (`History/Shared/02-NOTABLE-PEOPLE.md:5`) | OPEN | 3 | Same as F-001 |
-| F-005 | SL and DZ starting funds undefined | REQUIRES CREATOR DECISION | 6 | Decision brief |
-| F-006 | Agriculture and livestock numbers undefined | REQUIRES CREATOR DECISION | 6 | Decision brief |
-| F-007 | CI passes after large content loss | OPEN | 4 | Authorized |
-| F-008 | Kit availability check can never fail (`unavailableInEra` empty in all 352 kits) | OPEN | 4 | Authorized |
+| F-001 | Classified 1962 and 1991 history in a public-facing section (`World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md:14`) | CORRECTED for cited file (#53); further mentions under_review, not approved (D15) | 3 | Reword only to the established public-safe wording; else decision brief |
+| F-002 | Public history states a classified 1991 arrangement (`History/Core/HW-04-CONTINUITY-ECONOMY-PUBLIC-HISTORY.md:6`) | CORRECTED for cited file (#53); see D15 | 3 | Same |
+| F-003 | Register and gate omit lore files | CORRECTED (#53) | 3 | Authorized |
+| F-004 | Looking Glass named in a player-safe candidate (`History/Shared/02-NOTABLE-PEOPLE.md:5`) | CORRECTED for cited file (#53); see D15 | 3 | Same as F-001 |
+| F-005 | SL and DZ starting funds undefined | CORRECTED (D1, #68) | 6 | Decision brief |
+| F-006 | Agriculture and livestock numbers undefined | OPEN: design approved in outline, numbers not yet authored | 6 | Decision brief |
+| F-007 | CI passes after large content loss | CORRECTED (#54) | 4 | Authorized |
+| F-008 | Kit availability check can never fail (`unavailableInEra` empty in all 352 kits) | CORRECTED (#54) | 4 | Authorized |
 | F-009 | No full manuscript (corrected: starter adventures and 10 pregens exist; unplaytested) | OPEN (publication work) | 6 | Tracked, not remediable here |
-| F-010 | 55% of Core products lack era availability and stock | BLOCKED on owner (R11 unmerged) | n/a | Owner workstream |
-| F-011 | DZ prices, stock, currencies unresolved | REQUIRES CREATOR DECISION | 6 | Decision brief |
-| F-012 | DZ data at 2051; era begins 2046 | REQUIRES CREATOR DECISION | 6 | Decision brief |
-| F-013 | Legacy catalogues unmarked; handoff cites them | OPEN | 2 | Authorized |
-| F-014 | Crafting Core-only and proposed; 45 conversions | REQUIRES CREATOR DECISION | 6 | Decision brief |
-| F-015 | Kit file says funds come from history (A2) | OPEN | 2 | Authorized (align to F07.1) |
-| F-016 | Core resolution has no `Rules/` owner | OPEN | 5 | Authorized |
-| F-017 | Duplicate `ZERO-DAY-BRIEF.md` | OPEN | 2 | Authorized |
-| F-018 | Broken links; unlinked files | OPEN | 2 and 4 | Authorized |
+| F-010 | 55% of Core products lack era availability and stock | OPEN: R11 reconciliation against the definitive catalogue pending (next block); never derive stock from prices | n/a | Owner workstream |
+| F-011 | DZ prices, stock, currencies unresolved | IN PROGRESS: scale, labor, salvage, capacity, kit valuation done (#69, #71-#73); catalogue ingest and D5 market procedure pending | 6 | Decision brief |
+| F-012 | DZ data at 2051; era begins 2046 | OPEN: historical applicability of the 2051 catalogue is a creator decision | 6 | Decision brief |
+| F-013 | Legacy catalogues unmarked; handoff cites them | CORRECTED (#52) | 2 | Authorized |
+| F-014 | Crafting Core-only and proposed; 45 conversions | OPEN: competencies, occupations, crafting dependencies | 6 | Decision brief |
+| F-015 | Kit file says funds come from history (A2) | CORRECTED (#52, #68) | 2 | Authorized (align to F07.1) |
+| F-016 | Core resolution has no `Rules/` owner | CORRECTED (#55) | 5 | Authorized |
+| F-017 | Duplicate `ZERO-DAY-BRIEF.md` | CORRECTED (#52) | 2 | Authorized |
+| F-018 | Broken links; unlinked files | CORRECTED (#52, #54) | 2 and 4 | Authorized |
 | F-019 | Preservation index thematic | OBSERVATION, no action | n/a | n/a |
-| F-020 | GM-only history public on GitHub | REQUIRES CREATOR DECISION | 6 | Decision brief |
+| F-020 | GM-only history public on GitHub | OPEN: D15 disclosure reconciliation, then #50 ownership handoff | 6 | Decision brief |
 | F-021 | No human playtest evidence | OPEN (needs people) | n/a | Not remediable here |
 
 ## Additional findings
 
 | ID | Finding | Status | Block |
 |---|---|---|---|
-| N-001 | 59 of 87 reference tests read no repository file | OPEN | 4 |
-| N-002 | Deleting rule files or sections is invisible to CI | OPEN | 4 |
-| N-003 | Contradictory constants undetected across documents | OPEN | 4 |
-| N-004 | Recipe tool and material IDs not validated | OPEN | 4 |
-| N-005 | Relative-link breakage not gated | OPEN | 4 |
-| N-006 | F22 capacity formula not tested against its document | OPEN | 4 |
-| N-007 | Software hard-codes SL/DZ "no funds" (documented only) | REQUIRES CREATOR DECISION (with F-005) | 6 |
+| N-001 | 59 of 87 reference tests read no repository file | CORRECTED (#54) | 4 |
+| N-002 | Deleting rule files or sections is invisible to CI | CORRECTED (#54) | 4 |
+| N-003 | Contradictory constants undetected across documents | CORRECTED (#54) | 4 |
+| N-004 | Recipe tool and material IDs not validated | CORRECTED (#54) | 4 |
+| N-005 | Relative-link breakage not gated | CORRECTED (#54) | 4 |
+| N-006 | F22 capacity formula not tested against its document | CORRECTED (#54) | 4 |
+| N-007 | Software hard-codes SL/DZ "no funds" (documented only) | RESOLVED in rule text by D1; software hard-coding is a software adaptation entry | 6 |
 | N-008 | GM Command rules coverage pinned to a stale commit (documented only; software out of scope) | RECORDED | n/a |
 | N-009 | Three Dice Tray copies, canonical unstated (documented only; software out of scope) | RECORDED | n/a |
-| N-010 | F28 matrix has 6 rows, no manifests | BLOCKED on owner (F28 workstream) | n/a |
-| N-011 | Condition Rating: no canonical source; D20 pressure die removed by R05; only a software mockup uses the term (see CONDITION-RATING-INVESTIGATION-2026-12-06.md) | REQUIRES CREATOR DECISION (material) | n/a |
-| N-012 | Resolve status: decision approved, numbers Proposed, Off in every preset, optional in Custom only | RECORDED (no change needed; do not treat sheet placement as approval) | n/a |
+| N-010 | F28 matrix has 6 rows, no manifests | F28 matrix and manifest merged (#60); post-merge reconciliation pending | n/a |
+| N-011 | Condition Rating: no canonical source; D20 pressure die removed by R05; only a software mockup uses the term (see CONDITION-RATING-INVESTIGATION-2026-12-06.md) | CLOSED, Option B: Condition Rating retired, coverage matrix (#70) | n/a |
+| N-012 | Resolve status: decision approved, numbers Proposed, Off in every preset, optional in Custom only | OPEN: reconcile F28B Forgiving dial with the F28 manifest; complete and validate Resolve (optional, off by default) | n/a |
 | N-013 | Pregen and sheet conventions provisional (max-weight models, cash/bank split, income/lifestyle/debts, languages, specializations) | OPEN, scheduled after equipment, creation and economy reconciliation | n/a |
 
 ## Additional stale statements found
