@@ -1109,6 +1109,15 @@
   "desc": "A backlog-limit step does not settle the backlog"
  },
  {
+  "id": "M126",
+  "file": "Development/DESIGN-NOTES.md",
+  "op": "replace",
+  "old": "10% of their construction labor hours per maintenance year, labor only",
+  "new": "10% of their construction labor hours per month, labor only",
+  "expect": "caught",
+  "desc": "The reconciled approved upkeep text reverts to the monthly interval"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

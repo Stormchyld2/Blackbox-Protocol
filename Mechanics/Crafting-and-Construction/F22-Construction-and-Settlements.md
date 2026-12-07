@@ -32,3 +32,6 @@ User-approved numbers for this foundation are recorded in Development/DESIGN-NOT
 
 ## Current calibration pointer (2026-11-30 reconciliation)
 DESIGN-NOTES §8.4 contains the owner-approved working service-unit, service-rating, labor, upkeep, morale and review defaults. Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.
+
+## Maintenance interval pointer (2026-12-07)
+Routine maintenance is annual, 10% of construction labor hours, labor only, with the backlog and recovery procedure of Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md. DESIGN-NOTES 8.4 was amended to match by author decision.

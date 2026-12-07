@@ -25,7 +25,8 @@ test('the model reproduces approved mechanics and their sources agree', () => {
   assert.equal(m.fullTimeWorkdaysPerWeek, 5);
   assert.equal(m.upkeepHours, '40.00');
   assert.equal(m.smallHasNoUpkeep, '0');
-  assert.match(notes, /10% of their construction labor hours per month/);
+  assert.match(notes, /10% of their construction labor hours per maintenance year/);
+  assert.match(notes, /the 2026-11-25 text said 10% per month/);
   assert.match(notes, /default 40 for a full-time worker/);
   assert.match(f22a, /expected multiplier is 1\.0/);
 });
@@ -68,7 +69,8 @@ test('F22C proposes an annual 10% interval, seasonal distribution never multipli
   assert.equal(a.smallPropertyNoUpkeep, '0');
   assert.equal(a.leaseApprovedMonthlyLabor, '17.08');
   assert.equal(a.leaseAnnualInterval, '3.33');
-  assert.match(notes, /10% of their construction labor hours per month/, 'approved text is not edited');
+  assert.doesNotMatch(notes, /need 10% of their construction labor hours per month as a B2/, 'monthly wording is reconciled');
+  assert.match(readFileSync('Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md', 'utf8'), /Maintenance interval pointer/);
   assert.match(doc, /annual under F22C, approved/);
 });
 
