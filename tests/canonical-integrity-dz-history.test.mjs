@@ -30,10 +30,25 @@ test('exact historical boundaries: a settlement is absent the year before its fo
 });
 
 test('no date is invented: gaps are counted and registered, and the rule keeps owned equipment', () => {
-  assert.deepEqual(s.chronologyGaps, { chainFoundingDates: 15, localItemProductionStart: 176, productClassTransitionDates: 3 });
+  assert.deepEqual(s.chronologyGaps, { chainFoundingDates: 15, localItemProductionStart: 176, productClassTransitionDates: 3, archetypeEligibilityDates: 9 });
   assert.match(gaps, /No date was invented/);
   assert.ok(gaps.includes('| Supplier chain founding dates | 15 |') && gaps.includes('| Local item production start | 176 |'));
   assert.match(rule, /never makes every product, manufacturer, supplier or settlement retroactively available/);
   assert.match(rule, /Historical restrictions govern \*\*acquisition and provenance\*\*, never confiscation/);
   assert.match(rule, /Actual local inventory and access/);
+});
+
+test('nine omitted archetypes: unresolved eligibility blocks ordinary acquisition in every year, ownership continues, no supplier or stock', () => {
+  const a = s.archetypes;
+  assert.equal(a.count, 9);
+  for (const y of ['2046', '2047', '2048', '2049', '2050', '2051']) {
+    assert.deepEqual(a.ordinaryMarketplaceByYear[y], [], `ordinary acquisition ${y}`);
+    assert.equal(a.ownedKeptByYear[y], true, `ownership ${y}`);
+  }
+  assert.deepEqual(a.inAnySupplierInventory, []);
+  assert.deepEqual(a.withStockOrSupplier, []);
+  assert.equal(s.branches, 283); // supplier boundaries unchanged by the archetypes
+  assert.match(rule, /unresolved eligibility \*\*never permits ordinary marketplace acquisition\*\*/);
+  assert.match(rule, /lower bound for that settlement's operations, not proof that a product was available from that date/);
+  assert.ok(gaps.includes('| Archetype post-collapse availability and manufacture dates | 9 |'));
 });

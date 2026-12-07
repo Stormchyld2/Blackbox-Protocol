@@ -25,3 +25,7 @@ A character keeps what they own. Historical restrictions govern **acquisition an
 ## 3. Representative dates
 
 The reference figures in `tools/integrity/dz_history.py` are checked at 2046, 2047, 2048, 2049, 2050 and 2051, and at each founding year's exact boundary (absent the year before, present in it).
+
+## 4. Archetypes whose Dead Zone eligibility is unresolved
+
+The catalogue section `referenceArchetypes` holds the nine archetypes the product set omitted. Each record keeps five things apart: catalogue identity, reference valuation (an anchor only), historical eligibility, local stock and acquisition authorization. Where canon shows the archetype existed before the collapse (the 2026 Core catalogue lists it), that provenance is recorded and surviving or restored units are distinguished from new manufacture; where Dead Zone availability or manufacture cannot be established the status stays **unresolved**, and unresolved eligibility **never permits ordinary marketplace acquisition**. A settlement's founding year is only a lower bound for that settlement's operations, not proof that a product was available from that date. Nothing is assigned to a supplier and no stock is generated. A character keeps any unit they own, and a scenario may establish provenance (F17A, section 2 above). The outstanding dependencies are registered as gaps for Global History.
