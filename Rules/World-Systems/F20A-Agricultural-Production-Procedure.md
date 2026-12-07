@@ -41,7 +41,7 @@ Core, Signal Lost and Dead Zone use the same procedure. Seed, tools and containe
 | Commercial settlement farm, 12 workers feeding 30 | 58.4 | 32,850 vs 10,950 (surplus 21,900) | 185 vs 477 | 396 |
 | Poor harvest, household of four, all crops unfavorable | 3.1 | 1,051 vs 1,460 (short 409) | n/a | n/a |
 | Partial failure, potatoes only | 3.1 | 1,472 vs 1,460 | n/a | n/a |
-| Recovery | 3.1 | normal-year surplus 292; deficit 409 takes 1.4 years; one normal year's store does not cover a second poor year (short 117) | n/a | n/a |
+| Recovery | 3.1 | a poor year leaves 409 rations unmet (shortfall, not debt); one normal year rebuilds a store of 263 after a 10% carry loss; two normal years cover a repeat poor year; a repeat after one normal year is short 146 | n/a | n/a |
 
 ## 9. What this shows, and does not show
 Crop labor is a small share of a household's time (about 5% to 11% of productive days); the binding limits are **land, seed, tools, weather risk and storage**, not field labor, and a second poor year in a row starves a household that has only one normal year of surplus. That is the intended pressure: survival needs land, a margin and a store, and it is never trivial, but it is not a full-time grind either. The model proves the procedure is executable and internally consistent. It does not prove historical accuracy for any Dead Zone settlement or table balance, which needs playtesting.

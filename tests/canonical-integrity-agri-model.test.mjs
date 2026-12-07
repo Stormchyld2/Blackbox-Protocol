@@ -37,7 +37,23 @@ test('the six scenarios behave as documented: feasible labor, no trivial surviva
   assert.equal(s4.marketableSurplusRations, '21900');
   assert.equal(m.s5_poor.allUnfavorableBalance, '-409');
   assert.equal(m.s5_poor.potatoFailureBalance, '12');
-  assert.equal(m.s6_recovery.yearsToCoverDeficitFromSurplus, '1.4');
-  assert.equal(m.s6_recovery.carryoverBuffersNextPoorYear, '-117');
+  assert.equal(m.s6_recovery.normalYearsToCoverRepeatPoorYear, '2');
+  assert.equal(m.s6_recovery.repeatPoorAfterOneNormalYearShortfall, '146');
+  assert.equal(m.s6_recovery.shortfallAfterPoorYear, '409');
   assert.equal(m.dairyAnimal.calorieNetPositive, false);
+});
+
+test('assumption table: gross vs usable, consecutive years and sensitivity match fresh tool output', () => {
+  const full = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/agri_model.py', '--full'], { encoding: 'utf8' }));
+  const g = full.grossVsUsable;
+  assert.equal(g.grain.grossRationsPerAcre, '675');
+  assert.equal(g.grain.usableRationsPerAcre, '547');
+  assert.equal(g.potatoes.storageSpoilageLoss, '133');
+  assert.equal(full.sequences.NNPP.totalShortfallRations, '328');
+  assert.equal(full.sequences.PP.totalShortfallRations, '818');
+  assert.equal(full.sequences.NPNP.totalShortfallRations, '292');
+  assert.equal(full.sensitivity.unfavorableMultiplier.low.poorYearBalance, '-672');
+  assert.equal(full.sensitivity.unfavorableMultiplier.high.NNPPshortfall, '0');
+  const doc = readFileSync('Development/Audits/F20A-ASSUMPTION-TABLE-2026-12-07.md', 'utf8');
+  for (const needle of ['| Grain | 675 | 68 | 30 | 30 | 547 | 81% |', '409, 409', 'Most sensitive parameter', 'ASSUMPTION', 'SOURCE', '818', '146']) assert.ok(doc.includes(needle), needle);
 });
