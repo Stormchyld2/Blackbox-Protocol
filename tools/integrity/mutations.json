@@ -398,6 +398,24 @@
   "desc": "D13: starting funds threshold lowered so kits reach it"
  },
  {
+  "id": "M46",
+  "file": "tools/integrity/r11_gaps.py",
+  "op": "replace",
+  "old": "nullA = [p for p in P if not p[\"availability\"]]",
+  "new": "nullA = []",
+  "expect": "caught",
+  "desc": "F-010: availability gap measurement removed"
+ },
+ {
+  "id": "M47",
+  "file": "Development/Audits/R11-CATALOGUE-RECONCILIATION-2026-12-07.md",
+  "op": "replace",
+  "old": "1. **Stock (1,415 listings): do not adopt.**",
+  "new": "1. **Stock (1,415 listings): adopt.**",
+  "expect": "caught",
+  "desc": "F-010: price-derived R11 stock must not be adopted"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

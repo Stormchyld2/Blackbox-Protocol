@@ -29,7 +29,7 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 | F-007 | CI passes after large content loss | CORRECTED (#54) | 4 | Authorized |
 | F-008 | Kit availability check can never fail (`unavailableInEra` empty in all 352 kits) | CORRECTED (#54) | 4 | Authorized |
 | F-009 | No full manuscript (corrected: starter adventures and 10 pregens exist; unplaytested) | OPEN (publication work) | 6 | Tracked, not remediable here |
-| F-010 | 55% of Core products lack era availability and stock | OPEN: R11 reconciliation against the definitive catalogue pending (next block); never derive stock from prices | n/a | Owner workstream |
+| F-010 | 55% of Core products lack era availability and stock | OPEN: R11 reconciled (see 2026-12-07 report); stock blocked on D5, availability awaits creator approval of category rules | n/a | Owner workstream |
 | F-011 | DZ prices, stock, currencies unresolved | IN PROGRESS: scale, labor, salvage, capacity, kit valuation done (#69, #71-#73); catalogue ingest and D5 market procedure pending | 6 | Decision brief |
 | F-012 | DZ data at 2051; era begins 2046 | OPEN: historical applicability of the 2051 catalogue is a creator decision | 6 | Decision brief |
 | F-013 | Legacy catalogues unmarked; handoff cites them | CORRECTED (#52) | 2 | Authorized |
@@ -141,3 +141,7 @@ Scope: Rules/, Mechanics/, Resources/GM-Support/, Resources/Reference/ and the W
 - S3c re-run: BLOCKED to **FLAG** (provisional pass). Tests `canonical-integrity-dz-kits`, mutations M44-M45.
 - **Reported, not changed:** 76 kits include items coded Rare and all 121 include items coded Restricted in the Dead Zone, so free kits grant goods an ordinary buyer could not purchase (27 include a laptop). Referred to the occupations block.
 - **Creator confirmation (consolidated report):** the nine functional equivalents and ingesting the nine archetypes into the Dead Zone product set.
+
+## R11 reconciliation (2026-12-07)
+
+PR #42 compared with the definitive Core catalogue: see `R11-CATALOGUE-RECONCILIATION-2026-12-07.md`. Stock fills are not adopted (price-derived; blocked on D5); Dead Zone codes discarded; the 1,244 availability fills wait on creator approval of five category rules. #42 stays open and unmerged. Mutations M46-M47.
