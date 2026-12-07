@@ -956,6 +956,33 @@
   "desc": "The deterioration threshold is quietly changed"
  },
  {
+  "id": "M109",
+  "file": "tools/integrity/construction_ladder.py",
+  "op": "replace",
+  "old": "HPSF_LOW_MECH = D(\"2.0\")",
+  "new": "HPSF_LOW_MECH = D(\"0.82\")",
+  "expect": "caught",
+  "desc": "Hand building is quietly priced at the mechanized hours per square foot"
+ },
+ {
+  "id": "M110",
+  "file": "tools/integrity/construction_ladder.py",
+  "op": "replace",
+  "old": "8: (3000, 8, \"V\")",
+  "new": "8: (1200, 8, \"V\")",
+  "expect": "caught",
+  "desc": "The extended ladder is squeezed back under the 1,200-hour ceiling"
+ },
+ {
+  "id": "M111",
+  "file": "tools/integrity/construction_ladder.py",
+  "op": "replace",
+  "old": "\"clinic\":                    (1500, \"1.50\"",
+  "new": "\"clinic\":                    (1500, \"0.75\"",
+  "expect": "caught",
+  "desc": "The clinic complexity factor is quietly lowered"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
