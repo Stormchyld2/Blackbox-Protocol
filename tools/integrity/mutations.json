@@ -1001,6 +1001,33 @@
   "desc": "Dead Zone transfer price is converted from dollars"
  },
  {
+  "id": "M114",
+  "file": "tools/integrity/construction_materials.py",
+  "op": "replace",
+  "old": "\"glazing\": ([], \"window glass or glazing\"",
+  "new": "\"glazing\": ([\"MAT-051\"], None",
+  "expect": "caught",
+  "desc": "A ceramic glaze is mistaken for window glass"
+ },
+ {
+  "id": "M115",
+  "file": "tools/integrity/construction_materials.py",
+  "op": "replace",
+  "old": "NAHB_BOARD_FEET = 15000",
+  "new": "NAHB_BOARD_FEET = 1500",
+  "expect": "caught",
+  "desc": "The lumber quantity per house is quietly cut tenfold"
+ },
+ {
+  "id": "M116",
+  "file": "Development/Audits/CONSTRUCTION-MATERIALS-RECONCILIATION-2026-12-07.md",
+  "op": "replace",
+  "old": "A feed bag does not resolve the underlying deficiency",
+  "new": "A feed bag resolves the underlying deficiency",
+  "expect": "caught",
+  "desc": "The O-080 record is reversed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
