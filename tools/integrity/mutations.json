@@ -416,6 +416,42 @@
   "desc": "F-010: price-derived R11 stock must not be adopted"
  },
  {
+  "id": "M48",
+  "file": "tools/integrity/sl_market.py",
+  "op": "replace",
+  "old": "\"Short\": D(\"3\")",
+  "new": "\"Short\": D(\"6\")",
+  "expect": "caught",
+  "desc": "D5: Short factor leaves the F18 range"
+ },
+ {
+  "id": "M49",
+  "file": "tools/integrity/sl_market.py",
+  "op": "replace",
+  "old": "(\"Cut\", \"None\"): \"Unavailable\"",
+  "new": "(\"Cut\", \"None\"): \"Scarce\"",
+  "expect": "caught",
+  "desc": "D5: Cut route with no local supply still sells"
+ },
+ {
+  "id": "M50",
+  "file": "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md",
+  "op": "replace",
+  "old": "Prices, funds, wages and purchases stay in dollars (cents)",
+  "new": "Prices, funds, wages and purchases are quoted in BVU",
+  "expect": "caught",
+  "desc": "D5 guard: BVU leaks into the Signal Lost market procedure"
+ },
+ {
+  "id": "M51",
+  "file": "tools/integrity/sl_market.py",
+  "op": "replace",
+  "old": "exact.quantize(D(\"1\"), rounding=ROUND_HALF_UP)",
+  "new": "exact.quantize(D(\"1\"), rounding=\"ROUND_DOWN\")",
+  "expect": "caught",
+  "desc": "D5: rounding stops rounding halves up"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
