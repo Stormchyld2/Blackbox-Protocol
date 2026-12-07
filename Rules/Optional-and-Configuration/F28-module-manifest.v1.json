@@ -8,7 +8,7 @@
     "branch": "qs01-publication-reconciliation-mainline",
     "commit": "54f6ab10eb38d3c91eb633a8a207a545577924df",
     "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-    "blobSha": "ea9f2e6d381eb5e11b19b8aa6cda1810bc790d01",
+    "blobSha": "ee831d159df57c343ce9b8d79df18e97b04c1fb9",
     "authority": "F28 with owner-rule sources; F27 governs layers/packages; F31 governs executable implementation"
   },
   "invariants": [
@@ -75,13 +75,13 @@
       "sourceFiles": [
         {
           "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
-          "blobSha": "682c3082980e1dba9675adca7824105f664b56e6",
-          "version": "git:682c3082980e1dba9675adca7824105f664b56e6"
+          "blobSha": "31e7288cb7fe9c7c68d3e6211e8d06fcd895e0e6",
+          "version": "git:31e7288cb7fe9c7c68d3e6211e8d06fcd895e0e6"
         },
         {
           "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
-          "blobSha": "78f93ceb663e90584d0eeeb1ee353818de18d850",
-          "version": "git:78f93ceb663e90584d0eeeb1ee353818de18d850"
+          "blobSha": "6072f8a14ec58e0ced67d2bd8696810b113b8f3d",
+          "version": "git:6072f8a14ec58e0ced67d2bd8696810b113b8f3d"
         }
       ]
     },
@@ -256,8 +256,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
-          "blobSha": "e5894ae5dba51ffdf55352713207e685ffc362cc",
-          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc"
+          "blobSha": "2e4cbf4ceb8d535b2f5e4f26811ba4eb231923fd",
+          "version": "git:2e4cbf4ceb8d535b2f5e4f26811ba4eb231923fd"
         }
       ]
     },
@@ -388,8 +388,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-          "blobSha": "e67e30065937c1d9c24184a6b98c488d8479efd1",
-          "version": "git:e67e30065937c1d9c24184a6b98c488d8479efd1"
+          "blobSha": "6a05778d494db826b910d336b3ee123b0a6a84e2",
+          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2"
         }
       ]
     },
@@ -399,8 +399,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
-          "blobSha": "959fc1e688097d228df6e3976f2e8303d3fd58c7",
-          "version": "git:959fc1e688097d228df6e3976f2e8303d3fd58c7"
+          "blobSha": "b967436664596a11ffce4b7219009b7e739c78e3",
+          "version": "git:b967436664596a11ffce4b7219009b7e739c78e3"
         }
       ]
     },
@@ -498,8 +498,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-          "blobSha": "9b0e0c832eee55cfab7a3f5598e0e145d6a2d6e9",
-          "version": "git:9b0e0c832eee55cfab7a3f5598e0e145d6a2d6e9"
+          "blobSha": "b46d80a7016a85264ced738fa3396ff71ba23af0",
+          "version": "git:b46d80a7016a85264ced738fa3396ff71ba23af0"
         }
       ]
     },
@@ -597,8 +597,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-          "blobSha": "ea9f2e6d381eb5e11b19b8aa6cda1810bc790d01",
-          "version": "git:ea9f2e6d381eb5e11b19b8aa6cda1810bc790d01"
+          "blobSha": "ee831d159df57c343ce9b8d79df18e97b04c1fb9",
+          "version": "git:ee831d159df57c343ce9b8d79df18e97b04c1fb9"
         }
       ]
     },
@@ -608,8 +608,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md",
-          "blobSha": "a36b623ad548d115276b5d68b9a036a46b614c53",
-          "version": "git:a36b623ad548d115276b5d68b9a036a46b614c53"
+          "blobSha": "1f2d0a3005ac846695ae0f203fe690e61187a529",
+          "version": "git:1f2d0a3005ac846695ae0f203fe690e61187a529"
         }
       ]
     },
@@ -619,8 +619,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md",
-          "blobSha": "ef3ea674e6ed56c7bf631d916e0c533332d18f99",
-          "version": "git:ef3ea674e6ed56c7bf631d916e0c533332d18f99"
+          "blobSha": "b4efa5a30c1160ac1cc3bcf963e58f29f9c27138",
+          "version": "git:b4efa5a30c1160ac1cc3bcf963e58f29f9c27138"
         }
       ]
     },
@@ -651,9 +651,9 @@
       "authority": "canonical-owner",
       "sourceFiles": [
         {
-          "path": "Development/DESIGN-NOTES.md",
-          "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+          "blobSha": "ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "anchor": "R01 Direct attribute checks"
         }
       ]
@@ -663,9 +663,9 @@
       "authority": "canonical-owner",
       "sourceFiles": [
         {
-          "path": "Development/DESIGN-NOTES.md",
-          "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+          "blobSha": "ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "anchor": "R02 Assistance, retries and extended checks"
         }
       ]
@@ -675,9 +675,9 @@
       "authority": "canonical-owner",
       "sourceFiles": [
         {
-          "path": "Development/DESIGN-NOTES.md",
-          "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+          "blobSha": "ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "anchor": "R03 Difficulty and modifier handling"
         }
       ]
@@ -687,9 +687,9 @@
       "authority": "canonical-owner",
       "sourceFiles": [
         {
-          "path": "Development/DESIGN-NOTES.md",
-          "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+          "blobSha": "ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "anchor": "R04 Circumstance D20"
         }
       ]
@@ -699,9 +699,9 @@
       "authority": "canonical-owner",
       "sourceFiles": [
         {
-          "path": "Development/DESIGN-NOTES.md",
-          "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+          "blobSha": "ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "anchor": "R05 Psychological pressure"
         }
       ]
@@ -711,9 +711,9 @@
       "authority": "canonical-owner",
       "sourceFiles": [
         {
-          "path": "Development/DESIGN-NOTES.md",
-          "blobSha": "53b8a194d902613e81c8943cc67dcf1b002a955e",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "path": "Rules/Foundation/R01-R06-CORE-RESOLUTION.md",
+          "blobSha": "ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "anchor": "R06 Probability reference"
         }
       ]
@@ -3727,7 +3727,7 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "version": "git:2e4cbf4ceb8d535b2f5e4f26811ba4eb231923fd",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -3758,12 +3758,12 @@
       "dependencies": [
         {
           "ruleId": "R02",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "kind": "owner"
         },
         {
           "ruleId": "R04",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4007,7 +4007,7 @@
       "dependencies": [
         {
           "ruleId": "F18",
-          "version": "git:e67e30065937c1d9c24184a6b98c488d8479efd1",
+          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2",
           "kind": "owner"
         }
       ],
@@ -4168,7 +4168,7 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "version": "git:2e4cbf4ceb8d535b2f5e4f26811ba4eb231923fd",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4218,7 +4218,7 @@
         },
         {
           "ruleId": "R02",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4283,7 +4283,7 @@
       "dependencies": [
         {
           "ruleId": "F21",
-          "version": "git:9b0e0c832eee55cfab7a3f5598e0e145d6a2d6e9",
+          "version": "git:b46d80a7016a85264ced738fa3396ff71ba23af0",
           "kind": "owner"
         }
       ],
@@ -4323,7 +4323,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:e67e30065937c1d9c24184a6b98c488d8479efd1",
+          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4403,7 +4403,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:e67e30065937c1d9c24184a6b98c488d8479efd1",
+          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4458,7 +4458,7 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "version": "git:2e4cbf4ceb8d535b2f5e4f26811ba4eb231923fd",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4603,17 +4603,17 @@
       "dependencies": [
         {
           "ruleId": "F28A",
-          "version": "git:a36b623ad548d115276b5d68b9a036a46b614c53",
+          "version": "git:1f2d0a3005ac846695ae0f203fe690e61187a529",
           "kind": "owner"
         },
         {
           "ruleId": "R02",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "kind": "canonical-prerequisite"
         },
         {
           "ruleId": "R04",
-          "version": "git:53b8a194d902613e81c8943cc67dcf1b002a955e",
+          "version": "git:ee75eb0fbe4e5367dedda1bc071e9f278ae171a4",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4648,12 +4648,12 @@
       "dependencies": [
         {
           "ruleId": "F28B",
-          "version": "git:ef3ea674e6ed56c7bf631d916e0c533332d18f99",
+          "version": "git:b4efa5a30c1160ac1cc3bcf963e58f29f9c27138",
           "kind": "owner"
         },
         {
           "ruleId": "F13",
-          "version": "git:e5894ae5dba51ffdf55352713207e685ffc362cc",
+          "version": "git:2e4cbf4ceb8d535b2f5e4f26811ba4eb231923fd",
           "kind": "canonical-prerequisite"
         },
         {

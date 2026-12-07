@@ -2247,7 +2247,7 @@
   },
   {
    "path": "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md",
-   "minBytes": 6542,
+   "minBytes": 8556,
    "headings": [
     "F28A — Hero Resource Decision and the Optional Resolve Module",
     "1. The question",
@@ -2260,6 +2260,7 @@
     "5.3 What Edge is worth",
     "5.4 Shared party resource variant *(P)*",
     "5.5 What it is not",
+    "5.6 Completion rules (2026-12-07, Proposed)",
     "6. Judgment-call register",
     "7. Consistency with canon",
     "8. Acceptance"
@@ -2267,7 +2268,7 @@
   },
   {
    "path": "Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md",
-   "minBytes": 5015,
+   "minBytes": 5332,
    "headings": [
     "F28B — Tone and Lethality Dials",
     "1. The three dials",

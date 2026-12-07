@@ -34,12 +34,12 @@ Lethality is how close harm brings a character to death and how much it costs af
 |---|---|---|---|
 | Deterioration boxes for an unstable character (F13) | **4** | **3** | **2** |
 | Lingering injuries (F13A) | Off | Off, GM may turn on | On |
-| Resolve module (F28A) | On, the individual pool | Off | Off |
+| Resolve module (F28A) | Intended on, the individual pool, once F28A is completed and approved; until then only as an explicit playtest (Custom) selection with table agreement | Off | Off |
 | NPC morale and surrender | NPCs break off or surrender after a clear loss of one participant or the leader (GM judgment, no roll) | GM judgment | NPCs fight on unless there is a reason not to |
 | Stabilizing (F13) | Medicine check gets +10 *(P)* | As canon | As canon |
 | Stress | Unchanged (always fully recoverable) | Unchanged | Unchanged |
 
-The approved dial settings identify intended module selections; they do not independently ratify F28A Resolve or F13A lingering-injury procedures, which remain proposed. Use those detailed procedures only as explicitly agreed playtest content or authorized house rules until approved. F07A's approved optional Gentle and No death alternatives govern the outcome at the configured deterioration limit when selected; the dial governs the box count and stabilization modifier.
+The F28 manifest keeps the Resolve option proposed and off in every preset (Custom only as an explicit playtest), so choosing Forgiving does not switch Resolve on by itself; the dial then still sets the box count and the stabilization modifier. The approved dial settings identify intended module selections; they do not independently ratify F28A Resolve or F13A lingering-injury procedures, which remain proposed. Use those detailed procedures only as explicitly agreed playtest content or authorized house rules until approved. F07A's approved optional Gentle and No death alternatives govern the outcome at the configured deterioration limit when selected; the dial governs the box count and stabilization modifier.
 
 Two safeguards hold on every setting.
 
