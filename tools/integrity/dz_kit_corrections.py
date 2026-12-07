@@ -26,6 +26,8 @@ OPTIONS = {
     "O-342": [("A", None, None, "recommended: no change, general labor needs no observation aid"), ("B", "kit", "EQ-082", "add binoculars"), ("C", "kit", "EQ-137", "add magnifier and UV light")],
     "O-080": [("A", None, None, "recommended: no change, the medical items and rope already serve the practice; a veterinary archetype would be a catalogue addition"), ("B", "kit", "EQ-124", "carry one feed bag")],
 }
+APPROVED = {"O-225": "A", "O-222": "A", "O-335": "A", "O-247": "A", "O-342": "A", "O-080": "A"}  # creator decisions 2026-12-07
+APPLIED_CARRIED = {"O-247": "EQ-082"}  # carried additions already in the kit record; the table shows the state before them
 NAME = {"O-225": "Beekeeper", "O-222": "Dairy Farmer", "O-335": "Teamster", "O-247": "Community Safety Inspector", "O-342": "General Laborer", "O-080": "Livestock Healthcare Practitioner"}
 
 
@@ -45,6 +47,10 @@ def build():
     for o, opts in OPTIONS.items():
         k, raw = kits[o], INV[o]
         base = {"weightOz": raw["referenceTotals"]["ordinary"]["weightOz"], "minCents": raw["referenceTotals"]["ordinary"]["referenceMinCents"], "maxCents": raw["referenceTotals"]["ordinary"]["referenceMaxCents"], "bvu": ev[o]["total"]}
+        applied = APPLIED_CARRIED.get(o)
+        if applied and applied in raw["items"]:
+            it0 = item(applied)
+            base = {"weightOz": base["weightOz"] - it0["weightOz"], "minCents": base["minCents"] - it0["minCents"], "maxCents": base["maxCents"] - it0["maxCents"], "bvu": base["bvu"] - it0["bvu"]}
         rows = []
         for key, mode, a, why in opts:
             r = {"option": key, "mode": mode, "why": why}
@@ -59,7 +65,8 @@ def build():
             else:
                 r.update({"item": None, "quantity": 0, "kitDelta": {"weightOz": 0, "minCents": 0, "maxCents": 0, "bvu": "0"}, "newKitBvu": str(base["bvu"]), "newKitWeightOz": base["weightOz"]})
             rows.append(r)
-        out[o] = {"name": NAME[o], "family": k["family"], "leadSkills": k["leadSkills"], "existingItems": [{"id": x["id"], "name": x["name"]} for x in k["items"]], "existingAccessCandidates": [a["id"] for a in raw["accessCandidates"]],
+        out[o] = {"name": NAME[o], "family": k["family"], "leadSkills": k["leadSkills"], "existingItems": [{"id": x["id"], "name": x["name"]} for x in k["items"] if x["id"] != applied], "existingAccessCandidates": [a["id"] for a in raw["accessCandidates"] if not (o in ("O-225", "O-222", "O-335") and a["source"] == "ordinary" and a["id"] in ("EQ-125", "EQ-124"))],
+                  "approvedOption": APPROVED[o], "approvedBy": "creator, 2026-12-07",
                   "currentKit": {"weightOz": base["weightOz"], "minCents": base["minCents"], "maxCents": base["maxCents"], "bvu": str(base["bvu"])}, "options": rows}
     return out
 

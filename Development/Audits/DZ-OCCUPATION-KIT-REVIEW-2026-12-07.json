@@ -13703,7 +13703,7 @@
    "id": "O-247",
    "name": "Community Safety Inspector",
    "family": "Emergency Responder",
-   "bvu": "70.00",
+   "bvu": "82.50",
    "provisionalBvu": true,
    "atOrAboveFunds": false,
    "leadSkills": [
@@ -13864,12 +13864,27 @@
      "consumable": false,
      "maintenance": false,
      "powerSource": false
+    },
+    {
+     "id": "EQ-082",
+     "name": "Binoculars",
+     "section": "Survival and shelter",
+     "dzAccess": "R",
+     "alignment": "general-support",
+     "needsSkill": [
+      "Survival"
+     ],
+     "electric": false,
+     "fuel": false,
+     "consumable": false,
+     "maintenance": false,
+     "powerSource": false
     }
    ],
    "counts": {
-    "items": 10,
+    "items": 11,
     "rare": 2,
-    "restricted": 7,
+    "restricted": 8,
     "electric": 2,
     "consumable": 1,
     "maintenance": 0

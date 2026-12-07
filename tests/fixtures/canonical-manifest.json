@@ -2920,7 +2920,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
-   "minBytes": 398284,
+   "minBytes": 398988,
    "topLevelKeys": [
     "byOccupation",
     "reconciliation",
@@ -2929,7 +2929,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
-   "minBytes": 52103,
+   "minBytes": 52130,
    "headings": [
     "Starting inventory packages",
     "Six pregen-specific corrections (2026-11-25)",

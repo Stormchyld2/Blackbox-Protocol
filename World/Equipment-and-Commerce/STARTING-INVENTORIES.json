@@ -13962,6 +13962,11 @@
      "id": "EQ-122",
      "source": "well_supported",
      "reason": "asset, controlled gear or bulky shared equipment; GM access only"
+    },
+    {
+     "id": "EQ-124",
+     "source": "ordinary",
+     "reason": "bulky shared equipment; shared access, not carried (creator decision 2026-12-07)"
     }
    ],
    "availabilityReview": [
@@ -14192,6 +14197,11 @@
      "id": "EQ-122",
      "source": "well_supported",
      "reason": "asset, controlled gear or bulky shared equipment; GM access only"
+    },
+    {
+     "id": "EQ-125",
+     "source": "ordinary",
+     "reason": "bulky shared equipment; shared access, not carried (creator decision 2026-12-07)"
     }
    ],
    "availabilityReview": [
@@ -15567,7 +15577,8 @@
     "EQ-092",
     "EQ-023",
     "EQ-029",
-    "EQ-044"
+    "EQ-044",
+    "EQ-082"
    ],
    "unavailableInEra": [],
    "wellSupportedExtras": [
@@ -15623,6 +15634,11 @@
      "requiresGM": true
     },
     {
+     "id": "EQ-082",
+     "availability": "R",
+     "requiresGM": true
+    },
+    {
      "id": "EQ-056",
      "availability": "Ra",
      "requiresGM": true
@@ -15635,16 +15651,16 @@
    ],
    "referenceTotals": {
     "ordinary": {
-     "weightOz": 210,
-     "weightKg": 5.953,
-     "referenceMinCents": 20300,
-     "referenceMaxCents": 58000
+     "weightOz": 234,
+     "weightKg": 6.634,
+     "referenceMinCents": 25300,
+     "referenceMaxCents": 78000
     },
     "wellSupported": {
-     "weightOz": 258,
-     "weightKg": 7.314,
-     "referenceMinCents": 29300,
-     "referenceMaxCents": 86000
+     "weightOz": 282,
+     "weightKg": 7.995,
+     "referenceMinCents": 34300,
+     "referenceMaxCents": 106000
     }
    }
   },
@@ -20101,6 +20117,11 @@
      "id": "EQ-108",
      "source": "well_supported",
      "reason": "asset, controlled gear or bulky shared equipment; GM access only"
+    },
+    {
+     "id": "EQ-124",
+     "source": "ordinary",
+     "reason": "bulky shared equipment; shared access, not carried (creator decision 2026-12-07)"
     }
    ],
    "availabilityReview": [
@@ -21337,8 +21358,9 @@
   "duplicatesRemoved": 10,
   "unavailableRemoved": 0,
   "accessCandidatesMoved": 175,
-  "restrictedFlags": 965,
+  "restrictedFlags": 966,
   "rareFlags": 222,
-  "notes": "Reference totals are not starting cash or actual carried load. Restricted and rare items require GM approval. Shared access candidates are excluded from personal totals. Constrained kit removes two GM-selected items; recalculate after selection."
+  "notes": "Reference totals are not starting cash or actual carried load. Restricted and rare items require GM approval. Shared access candidates are excluded from personal totals. Constrained kit removes two GM-selected items; recalculate after selection.",
+  "correctionNote": "2026-12-07 creator-approved corrections: O-225 EQ-125, O-222 and O-335 EQ-124 as shared access; O-247 adds EQ-082; O-342 and O-080 unchanged."
  }
 }

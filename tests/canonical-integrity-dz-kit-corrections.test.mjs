@@ -10,13 +10,21 @@ const base = JSON.parse(readFileSync('Development/Audits/DZ-CROSS-SKILL-KIT-VALI
 
 test('decision table covers exactly the six deficient kits and matches a fresh computation', () => {
   assert.deepEqual(rec, full);
-  assert.deepEqual(Object.keys(full).sort(), base.deficientKits);
+  assert.deepEqual(Object.keys(full).sort(), ['O-080', 'O-222', 'O-225', 'O-247', 'O-335', 'O-342']);
+  for (const v of Object.values(full)) assert.equal(v.approvedOption.length, 1);
 });
 
-test('the kit records are untouched: the proposed items are not in the kits and no option removes anything', () => {
-  assert.ok(!inv['O-225'].items.includes('EQ-125'));
-  assert.ok(!inv['O-222'].items.includes('EQ-124'));
-  assert.ok(!inv['O-247'].items.includes('EQ-082') && !inv['O-247'].items.includes('EQ-137'));
+test('approved corrections are applied exactly: shared access not carried, binoculars carried, no tools, no removal', () => {
+  const ca = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/kit_corrections_apply.py'], { encoding: 'utf8' }));
+  assert.deepEqual(ca.sharedAccess, { 'O-225': true, 'O-222': true, 'O-335': true });
+  assert.deepEqual(ca.carried, { 'O-247': true });
+  assert.deepEqual(ca.toolsInKits, []);
+  assert.deepEqual(ca.noChangeItems, { 'O-342': 9, 'O-080': 8 });
+  assert.deepEqual(ca.mdListsAccess, { 'O-225': true, 'O-222': true, 'O-335': true, 'O-247': true });
+  assert.ok(!inv['O-225'].items.includes('EQ-125') && !inv['O-222'].items.includes('EQ-124') && !inv['O-335'].items.includes('EQ-124'));
+  assert.equal(inv['O-342'].items.length, 9);
+  assert.equal(inv['O-080'].items.length, 8);
+  assert.deepEqual(ca.inspectorTotals, { weightOz: 234, weightKg: 6.634, referenceMinCents: 25300, referenceMaxCents: 78000 });
   for (const v of Object.values(full)) for (const r of v.options) assert.ok(r.kitDelta.weightOz >= 0 && r.kitDelta.minCents >= 0 && Number(r.kitDelta.bvu) >= 0);
 });
 
@@ -24,6 +32,7 @@ test('numbers are pinned: shared-access options change nothing carried, kit opti
   const o = full['O-225'].options;
   assert.deepEqual([o[0].kitDelta.weightOz, o[0].newKitBvu, o[1].kitDelta.weightOz, o[1].newKitBvu], [0, '43', 560, '63']);
   assert.equal(full['O-247'].options[0].newKitBvu, '82.5');
+  assert.equal(Number(full['O-247'].currentKit.bvu), 70);
   assert.equal(full['O-247'].options[0].eraCodes.deadZone, 'R');
   for (const v of Object.values(full)) for (const r of v.options) assert.ok(Number(r.newKitBvu) < 100);
 });

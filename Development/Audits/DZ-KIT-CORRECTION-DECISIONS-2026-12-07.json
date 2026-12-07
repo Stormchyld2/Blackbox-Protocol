@@ -50,6 +50,8 @@
     "EQ-118",
     "EQ-122"
    ],
+   "approvedOption": "A",
+   "approvedBy": "creator, 2026-12-07",
    "currentKit": {
     "weightOz": 281,
     "minCents": 15300,
@@ -173,6 +175,8 @@
     "EQ-118",
     "EQ-122"
    ],
+   "approvedOption": "A",
+   "approvedBy": "creator, 2026-12-07",
    "currentKit": {
     "weightOz": 263,
     "minCents": 14000,
@@ -303,6 +307,8 @@
    "existingAccessCandidates": [
     "EQ-108"
    ],
+   "approvedOption": "A",
+   "approvedBy": "creator, 2026-12-07",
    "currentKit": {
     "weightOz": 186.2,
     "minCents": 19095,
@@ -435,11 +441,13 @@
     }
    ],
    "existingAccessCandidates": [],
+   "approvedOption": "A",
+   "approvedBy": "creator, 2026-12-07",
    "currentKit": {
     "weightOz": 210,
     "minCents": 20300,
     "maxCents": 58000,
-    "bvu": "70"
+    "bvu": "70.0"
    },
    "options": [
     {
@@ -492,7 +500,7 @@
       "maxCents": 6000,
       "bvu": "10"
      },
-     "newKitBvu": "80",
+     "newKitBvu": "80.0",
      "newKitWeightOz": 218,
      "eraCodes": {
       "blackboxProtocol": "C",
@@ -512,7 +520,7 @@
       "maxCents": 0,
       "bvu": "0"
      },
-     "newKitBvu": "70",
+     "newKitBvu": "70.0",
      "newKitWeightOz": 210
     }
    ]
@@ -565,6 +573,8 @@
    "existingAccessCandidates": [
     "EQ-108"
    ],
+   "approvedOption": "A",
+   "approvedBy": "creator, 2026-12-07",
    "currentKit": {
     "weightOz": 204,
     "minCents": 17000,
@@ -689,6 +699,8 @@
     }
    ],
    "existingAccessCandidates": [],
+   "approvedOption": "A",
+   "approvedBy": "creator, 2026-12-07",
    "currentKit": {
     "weightOz": 198,
     "minCents": 16500,
