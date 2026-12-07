@@ -605,6 +605,33 @@
   "desc": "F17B: owned equipment is no longer preserved across years"
  },
  {
+  "id": "M70",
+  "file": "tools/integrity/dz_occupations.py",
+  "op": "replace",
+  "old": "\"EQ-130\", \"EQ-131\", \"EQ-133\"",
+  "new": "\"EQ-131\", \"EQ-133\"",
+  "expect": "caught",
+  "desc": "Laptop is no longer treated as an electric (power-dependent) item"
+ },
+ {
+  "id": "M71",
+  "file": "tools/integrity/dz_occupations.py",
+  "op": "replace",
+  "old": "\"itemsRemovedByReview\": 0",
+  "new": "\"itemsRemovedByReview\": 1",
+  "expect": "caught",
+  "desc": "The occupation review reports an item removed"
+ },
+ {
+  "id": "M72",
+  "file": "tools/integrity/dz_occupations.py",
+  "op": "replace",
+  "old": "GENERAL_SECTIONS = {\"Lighting\", \"Protection\", \"Survival and shelter\", ",
+  "new": "GENERAL_SECTIONS = {\"Lighting\", \"Protection\", ",
+  "expect": "caught",
+  "desc": "Survival and shelter items are treated as cross-skill instead of general support"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
