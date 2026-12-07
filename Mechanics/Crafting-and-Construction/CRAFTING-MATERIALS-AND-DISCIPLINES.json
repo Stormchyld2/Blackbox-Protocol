@@ -746,8 +746,10 @@
       "family": "Wood",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-002",
@@ -755,8 +757,10 @@
       "family": "Wood",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-003",
@@ -764,8 +768,10 @@
       "family": "Wood",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-004",
@@ -773,8 +779,10 @@
       "family": "Wood",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-005",
@@ -782,8 +790,10 @@
       "family": "Wood",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-006",
@@ -791,8 +801,10 @@
       "family": "Metal",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-007",
@@ -800,8 +812,10 @@
       "family": "Metal",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-008",
@@ -809,8 +823,10 @@
       "family": "Metal",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-009",
@@ -818,8 +834,10 @@
       "family": "Metal",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-010",
@@ -827,8 +845,10 @@
       "family": "Metal",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-011",
@@ -836,8 +856,10 @@
       "family": "Metal",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-012",
@@ -845,8 +867,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-013",
@@ -854,8 +878,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-014",
@@ -863,8 +889,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-015",
@@ -872,8 +900,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-016",
@@ -881,8 +911,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-017",
@@ -890,8 +922,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-018",
@@ -899,8 +933,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-019",
@@ -908,8 +944,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-020",
@@ -917,8 +955,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-021",
@@ -926,8 +966,10 @@
       "family": "Hardware",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-022",
@@ -935,8 +977,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-023",
@@ -944,8 +988,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-024",
@@ -953,8 +999,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-025",
@@ -962,8 +1010,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-026",
@@ -971,8 +1021,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-027",
@@ -980,8 +1032,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-028",
@@ -989,8 +1043,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-029",
@@ -998,8 +1054,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-030",
@@ -1007,8 +1065,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-031",
@@ -1016,8 +1076,10 @@
       "family": "Textile and leather",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-032",
@@ -1025,8 +1087,10 @@
       "family": "Adhesives and finish",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-033",
@@ -1034,8 +1098,10 @@
       "family": "Adhesives and finish",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-034",
@@ -1043,8 +1109,10 @@
       "family": "Adhesives and finish",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-035",
@@ -1052,8 +1120,10 @@
       "family": "Adhesives and finish",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-036",
@@ -1061,8 +1131,10 @@
       "family": "Adhesives and finish",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-037",
@@ -1070,8 +1142,10 @@
       "family": "Adhesives and finish",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-038",
@@ -1079,8 +1153,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-039",
@@ -1088,8 +1164,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-040",
@@ -1097,8 +1175,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-041",
@@ -1106,8 +1186,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-042",
@@ -1115,8 +1197,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-043",
@@ -1124,8 +1208,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-044",
@@ -1133,8 +1219,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-045",
@@ -1142,8 +1230,10 @@
       "family": "Electronics and service parts",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-046",
@@ -1151,8 +1241,10 @@
       "family": "Masonry and ceramics",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-047",
@@ -1160,8 +1252,10 @@
       "family": "Masonry and ceramics",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-048",
@@ -1169,8 +1263,10 @@
       "family": "Masonry and ceramics",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-049",
@@ -1178,8 +1274,10 @@
       "family": "Masonry and ceramics",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-050",
@@ -1187,8 +1285,10 @@
       "family": "Masonry and ceramics",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-051",
@@ -1196,8 +1296,10 @@
       "family": "Masonry and ceramics",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-052",
@@ -1205,8 +1307,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-053",
@@ -1214,8 +1318,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-054",
@@ -1223,8 +1329,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-055",
@@ -1232,8 +1340,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-056",
@@ -1241,8 +1351,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-057",
@@ -1250,8 +1362,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-058",
@@ -1259,8 +1373,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-059",
@@ -1268,8 +1384,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-060",
@@ -1277,8 +1395,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-061",
@@ -1286,8 +1406,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-062",
@@ -1295,8 +1417,10 @@
       "family": "Food and processing",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-063",
@@ -1304,8 +1428,10 @@
       "family": "Food and garden containers",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-064",
@@ -1313,8 +1439,10 @@
       "family": "Food and garden containers",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-065",
@@ -1322,8 +1450,10 @@
       "family": "Food and garden containers",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-066",
@@ -1331,8 +1461,10 @@
       "family": "Food and garden containers",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-067",
@@ -1340,8 +1472,10 @@
       "family": "Food and garden containers",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-068",
@@ -1349,8 +1483,10 @@
       "family": "Food and garden containers",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-069",
@@ -1358,8 +1494,10 @@
       "family": "Food and garden containers",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-070",
@@ -1367,8 +1505,10 @@
       "family": "Agriculture and husbandry",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-071",
@@ -1376,8 +1516,10 @@
       "family": "Agriculture and husbandry",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-072",
@@ -1385,8 +1527,10 @@
       "family": "Agriculture and husbandry",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-073",
@@ -1394,8 +1538,10 @@
       "family": "Agriculture and husbandry",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-074",
@@ -1403,8 +1549,10 @@
       "family": "Agriculture and husbandry",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-075",
@@ -1412,8 +1560,10 @@
       "family": "Agriculture and husbandry",
       "unit": "oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/Ra",
+      "lot_required": true,
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-076",
@@ -1421,8 +1571,10 @@
       "family": "Water and liquid service inputs",
       "unit": "fl_oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-077",
@@ -1430,8 +1582,10 @@
       "family": "Water and liquid service inputs",
       "unit": "fl_oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-078",
@@ -1439,8 +1593,10 @@
       "family": "Water and liquid service inputs",
       "unit": "fl_oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-079",
@@ -1448,8 +1604,10 @@
       "family": "Water and liquid service inputs",
       "unit": "fl_oz",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-080",
@@ -1457,8 +1615,10 @@
       "family": "Miscellaneous workshop",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-081",
@@ -1466,8 +1626,10 @@
       "family": "Miscellaneous workshop",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-082",
@@ -1475,8 +1637,10 @@
       "family": "Miscellaneous workshop",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-083",
@@ -1484,8 +1648,10 @@
       "family": "Miscellaneous workshop",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-084",
@@ -1493,8 +1659,10 @@
       "family": "Miscellaneous workshop",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     },
     {
       "id": "MAT-085",
@@ -1502,8 +1670,10 @@
       "family": "Miscellaneous workshop",
       "unit": "count",
       "status": "proposed",
-      "availability": "contextual GM-established; no fixed era stock",
-      "lot_required": true
+      "availability": "C/C",
+      "lot_required": true,
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock'"
     }
   ]
 }
