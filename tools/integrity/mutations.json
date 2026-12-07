@@ -632,6 +632,33 @@
   "desc": "Survival and shelter items are treated as cross-skill instead of general support"
  },
  {
+  "id": "M73",
+  "file": "tools/integrity/crafting_s4.py",
+  "op": "replace",
+  "old": "\"CT-016\": \"facility_specialist_vehicle\"",
+  "new": "\"CT-016\": \"durable_general\"",
+  "expect": "caught",
+  "desc": "The anvil is proposed as an ordinary general tool, losing its facility and specialist category"
+ },
+ {
+  "id": "M74",
+  "file": "tools/integrity/crafting_s4.py",
+  "op": "replace",
+  "old": "\"currentAvailabilityIsPlaceholder\": c[\"availability\"] == \"GM-established\"",
+  "new": "\"currentAvailabilityIsPlaceholder\": False",
+  "expect": "caught",
+  "desc": "The GM-established placeholder availability is no longer detected"
+ },
+ {
+  "id": "M75",
+  "file": "tools/integrity/paper_scenarios.py",
+  "op": "replace",
+  "old": "\"BLOCKED\" if no_tool or blocked else \"PASS\"",
+  "new": "\"PASS\"",
+  "expect": "caught",
+  "desc": "S4 is declared PASS while specialist tools and a competency are still unresolved"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
