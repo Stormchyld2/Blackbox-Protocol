@@ -2399,11 +2399,21 @@
   },
   {
    "path": "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md",
-   "minBytes": 7397,
+   "minBytes": 7547,
    "headings": [
     "F17A Availability codes and era access",
     "Availability codes",
     "Restricted-equipment access across all three eras — marketplace rules (2026-11-25)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
+   "minBytes": 2674,
+   "headings": [
+    "F17B Dead Zone campaign-date applicability",
+    "1. What is filtered, and by what",
+    "2. Owned equipment and era transitions",
+    "3. Representative dates"
    ]
   },
   {
