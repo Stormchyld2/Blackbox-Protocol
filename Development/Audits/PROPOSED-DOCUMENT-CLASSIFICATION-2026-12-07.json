@@ -262,7 +262,7 @@
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "**Proposed (P), not canonical.** Written under the creator's direction of 2026-12-07 (block B) to make agriculture executable. It answers decision D2 with the r"
+   "headerEvidence": "**Proposed (P), not canonical. The numbers are NOT approved.** Revision 2 (2026-12-07) replaces the first abstract draft, which the creator rejected as a baseli"
   },
   "Rules/World-Systems/F22A-Property-and-Headquarters.md": {
    "class": "requires_reconciliation",

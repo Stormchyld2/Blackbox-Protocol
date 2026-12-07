@@ -150,7 +150,7 @@
   "file": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
   "op": "replace",
   "old": "## Amendment history (moved)",
-  "new": "## Canonical D100 reconciliation audit — 2026-11-25\n\n## Amendment history (moved)",
+  "new": "## Canonical D100 reconciliation audit \u2014 2026-11-25\n\n## Amendment history (moved)",
   "expect": "caught",
   "desc": "restore a moved heading into active F21"
  },
@@ -158,8 +158,8 @@
   "id": "M19",
   "file": "Rules/README.md",
   "op": "replace",
-  "old": "# Blackbox Protocol — rules document index",
-  "new": "# Blackbox Protocol — rules document index\n\n**Status:** proposed draft",
+  "old": "# Blackbox Protocol \u2014 rules document index",
+  "new": "# Blackbox Protocol \u2014 rules document index\n\n**Status:** proposed draft",
   "expect": "caught",
   "desc": "a document becomes proposed without a register entry"
  },
@@ -230,8 +230,8 @@
   "id": "M27",
   "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
   "op": "replace",
-  "old": "4–6 severe, 7+ critical",
-  "new": "4–5 severe, 6+ critical",
+  "old": "4\u20136 severe, 7+ critical",
+  "new": "4\u20135 severe, 6+ critical",
   "expect": "caught",
   "desc": "change injury severity thresholds"
  },
@@ -725,28 +725,28 @@
   "id": "M83",
   "file": "tools/integrity/agri_model.py",
   "op": "replace",
-  "old": "return int(P[\"yield\"] * P[\"cond\"][cond]) if done_days >= plot_days() else 0",
-  "new": "return int(P[\"yield\"] * P[\"cond\"][cond])",
+  "old": "\"unfavorable\": D(\"0.60\")",
+  "new": "\"unfavorable\": D(\"0.90\")",
   "expect": "caught",
-  "desc": "A plot yields before all its worker-days are done"
+  "desc": "Unfavorable conditions barely reduce yield, hiding poor-harvest risk"
  },
  {
   "id": "M84",
   "file": "tools/integrity/agri_model.py",
   "op": "replace",
-  "old": "\"loss\": {\"fresh\": 0.5, \"dry\": 0.10, \"processed\": 0.02}",
-  "new": "\"loss\": {\"fresh\": 0.0, \"dry\": 0.10, \"processed\": 0.02}",
+  "old": "\"animal\": D(\"0.65\")",
+  "new": "\"animal\": D(\"0.95\")",
   "expect": "caught",
-  "desc": "Fresh produce no longer spoils"
+  "desc": "Animal power saves almost no labor"
  },
  {
   "id": "M85",
   "file": "tools/integrity/agri_model.py",
   "op": "replace",
-  "old": "\"yield\": 120,",
-  "new": "\"yield\": 240,",
+  "old": "USABLE_FRACTION = D(6) / 7 * D(\"0.85\")",
+  "new": "USABLE_FRACTION = D(1)",
   "expect": "caught",
-  "desc": "Plot yield doubled, hiding the labor-intensity finding"
+  "desc": "Worker-days are treated as 365 calendar days"
  },
  {
   "id": "M86",
