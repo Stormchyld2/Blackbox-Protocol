@@ -2518,6 +2518,20 @@
    ]
   },
   {
+   "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+   "minBytes": 3441,
+   "headings": [
+    "F20A — Agricultural production procedure (PROPOSED)",
+    "1. Units",
+    "2. Crops",
+    "3. Storage and spoilage (per season in storage, recorded once as a loss)",
+    "4. Livestock (abstract)",
+    "5. Economy",
+    "6. Eras",
+    "7. Open decisions for the creator"
+   ]
+  },
+  {
    "path": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
    "minBytes": 4699,
    "headings": [

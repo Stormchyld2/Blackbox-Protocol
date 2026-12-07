@@ -722,6 +722,33 @@
   "desc": "Electronics and service parts lose their specialist availability category"
  },
  {
+  "id": "M83",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "return int(P[\"yield\"] * P[\"cond\"][cond]) if done_days >= plot_days() else 0",
+  "new": "return int(P[\"yield\"] * P[\"cond\"][cond])",
+  "expect": "caught",
+  "desc": "A plot yields before all its worker-days are done"
+ },
+ {
+  "id": "M84",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "\"loss\": {\"fresh\": 0.5, \"dry\": 0.10, \"processed\": 0.02}",
+  "new": "\"loss\": {\"fresh\": 0.0, \"dry\": 0.10, \"processed\": 0.02}",
+  "expect": "caught",
+  "desc": "Fresh produce no longer spoils"
+ },
+ {
+  "id": "M85",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "\"yield\": 120,",
+  "new": "\"yield\": 240,",
+  "expect": "caught",
+  "desc": "Plot yield doubled, hiding the labor-intensity finding"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
