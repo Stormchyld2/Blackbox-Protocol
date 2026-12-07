@@ -1,0 +1,319 @@
+{
+ "materials": 85,
+ "packages": 85,
+ "recipes": 50,
+ "inputs": 84,
+ "outputDefinitions": 33,
+ "materialsWithoutPackage": [],
+ "unusedMaterials": 38,
+ "multiPackageRecipes": [
+  "CR-BP-032",
+  "CR-BP-033",
+  "CR-BP-039"
+ ],
+ "problems": {},
+ "circularMaterialsEqualOutputs": [],
+ "outputModes": {
+  "manufacture": 33,
+  "repair": 11,
+  "existing_stock_transform": 6
+ },
+ "placeholderMaterialAvailability": 0,
+ "placeholderPackageAvailability": 0,
+ "recipeDeadZoneAccess": {
+  "C": 10,
+  "R": 2,
+  "Ra": 38
+ },
+ "recipeEra": {
+  "CR-BP-001": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-002": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-003": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-004": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-005": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-006": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-007": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-008": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-009": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-010": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-011": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-012": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-013": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-014": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-015": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-016": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-017": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-018": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-019": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-020": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-021": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-022": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-023": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-024": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-025": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-026": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-027": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-028": {
+   "signalLost": "C",
+   "deadZone": "R"
+  },
+  "CR-BP-029": {
+   "signalLost": "C",
+   "deadZone": "R"
+  },
+  "CR-BP-030": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-031": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-032": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-033": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-034": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-035": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-036": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-037": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-038": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-039": {
+   "signalLost": "C",
+   "deadZone": "Ra"
+  },
+  "CR-BP-040": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-041": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-042": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-043": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-044": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-045": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-046": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-047": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-048": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  },
+  "CR-BP-049": {
+   "signalLost": "C",
+   "deadZone": "C"
+  },
+  "CR-BP-050": {
+   "signalLost": "R",
+   "deadZone": "Ra"
+  }
+ },
+ "categories": {
+  "MAT-001": "durable_general",
+  "MAT-002": "durable_general",
+  "MAT-003": "durable_general",
+  "MAT-004": "durable_general",
+  "MAT-005": "durable_general",
+  "MAT-006": "durable_general",
+  "MAT-007": "durable_general",
+  "MAT-008": "durable_general",
+  "MAT-009": "durable_general",
+  "MAT-010": "durable_general",
+  "MAT-011": "durable_general",
+  "MAT-012": "durable_general",
+  "MAT-013": "durable_general",
+  "MAT-014": "durable_general",
+  "MAT-015": "durable_general",
+  "MAT-016": "durable_general",
+  "MAT-017": "durable_general",
+  "MAT-018": "durable_general",
+  "MAT-019": "durable_general",
+  "MAT-020": "durable_general",
+  "MAT-021": "durable_general",
+  "MAT-022": "durable_general",
+  "MAT-023": "durable_general",
+  "MAT-024": "durable_general",
+  "MAT-025": "durable_general",
+  "MAT-026": "durable_general",
+  "MAT-027": "durable_general",
+  "MAT-028": "durable_general",
+  "MAT-029": "durable_general",
+  "MAT-030": "durable_general",
+  "MAT-031": "durable_general",
+  "MAT-032": "durable_general",
+  "MAT-033": "durable_general",
+  "MAT-034": "durable_general",
+  "MAT-035": "durable_general",
+  "MAT-036": "durable_general",
+  "MAT-037": "durable_general",
+  "MAT-038": "specialist_power",
+  "MAT-039": "specialist_power",
+  "MAT-040": "specialist_power",
+  "MAT-041": "specialist_power",
+  "MAT-042": "specialist_power",
+  "MAT-043": "specialist_power",
+  "MAT-044": "specialist_power",
+  "MAT-045": "specialist_power",
+  "MAT-046": "durable_general",
+  "MAT-047": "durable_general",
+  "MAT-048": "durable_general",
+  "MAT-049": "durable_general",
+  "MAT-050": "durable_general",
+  "MAT-051": "durable_general",
+  "MAT-052": "durable_general",
+  "MAT-053": "durable_general",
+  "MAT-054": "durable_general",
+  "MAT-055": "cold_chain",
+  "MAT-056": "durable_general",
+  "MAT-057": "durable_general",
+  "MAT-058": "durable_general",
+  "MAT-059": "durable_general",
+  "MAT-060": "cold_chain",
+  "MAT-061": "cold_chain",
+  "MAT-062": "cold_chain",
+  "MAT-063": "durable_general",
+  "MAT-064": "durable_general",
+  "MAT-065": "durable_general",
+  "MAT-066": "durable_general",
+  "MAT-067": "durable_general",
+  "MAT-068": "durable_general",
+  "MAT-069": "cold_chain",
+  "MAT-070": "durable_general",
+  "MAT-071": "durable_general",
+  "MAT-072": "durable_general",
+  "MAT-073": "durable_general",
+  "MAT-074": "durable_general",
+  "MAT-075": "cold_chain",
+  "MAT-076": "durable_general",
+  "MAT-077": "durable_general",
+  "MAT-078": "durable_general",
+  "MAT-079": "durable_general",
+  "MAT-080": "durable_general",
+  "MAT-081": "durable_general",
+  "MAT-082": "durable_general",
+  "MAT-083": "durable_general",
+  "MAT-084": "durable_general",
+  "MAT-085": "durable_general"
+ },
+ "bvuReferenceValuesForMaterials": 0,
+ "bvuGap": "DZ BVU reference values and per-item component records for materials are not defined; never derive from dollar prices"
+}

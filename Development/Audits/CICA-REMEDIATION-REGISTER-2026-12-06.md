@@ -189,3 +189,7 @@ Creator approvals applied (D10-D11-CRAFTING-RECONCILIATION-2026-12-07.md): 3 can
 ## Cross-skill kit validation (2026-12-07)
 
 All 53 cross-skill kits validated individually (`tools/integrity/dz_cross_skill.py`, `DZ-CROSS-SKILL-KIT-VALIDATION-2026-12-07.md`): 160 cross-skill items all justified, references canonical, no era or duplicate problems, no kit near funds. Six kits have an individual deficiency (O-080, O-222, O-225, O-247, O-335, O-342); corrections are proposed and await author approval because the kit file is author-approved and regenerated from the catalogue. One clarifying line added to STARTING-INVENTORIES.md: ownership confers no competency. Decision log: creator approved cross-skill kits in principle (2026-12-07).
+
+## Crafting materials reconciliation (2026-12-07)
+
+Block A (`tools/integrity/crafting_materials.py`, `CRAFTING-MATERIALS-RECONCILIATION-2026-12-07.md`): 85 materials, 85 packages and 50 recipes reconcile (units, cost arithmetic, outputs, labor, competencies, tools; no circular chains). 170 placeholder availabilities ("GM-established") replaced by R11 category availability (Proposed). Open: DZ BVU reference values and component records for materials, 38 unused materials, playtest of recipe numbers, historical eligibility. Not declared complete.

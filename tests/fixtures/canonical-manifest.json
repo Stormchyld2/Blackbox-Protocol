@@ -925,7 +925,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json",
-   "minBytes": 37973,
+   "minBytes": 49432,
    "topLevelKeys": [
     "disciplines",
     "materials",
@@ -937,7 +937,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json",
-   "minBytes": 83240,
+   "minBytes": 93407,
    "topLevelKeys": [
     "cost_policy",
     "currency",

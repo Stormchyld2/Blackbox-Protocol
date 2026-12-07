@@ -14,12 +14,14 @@
       "price_cents": 1499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-002",
@@ -31,12 +33,14 @@
       "price_cents": 1799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-003",
@@ -48,12 +52,14 @@
       "price_cents": 1999,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-004",
@@ -65,12 +71,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-005",
@@ -82,12 +90,14 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-006",
@@ -99,12 +109,14 @@
       "price_cents": 1899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-007",
@@ -116,12 +128,14 @@
       "price_cents": 1599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-008",
@@ -133,12 +147,14 @@
       "price_cents": 1899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-009",
@@ -150,12 +166,14 @@
       "price_cents": 1699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-010",
@@ -167,12 +185,14 @@
       "price_cents": 1499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-011",
@@ -184,12 +204,14 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-012",
@@ -201,12 +223,14 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-013",
@@ -218,12 +242,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-014",
@@ -235,12 +261,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-015",
@@ -252,12 +280,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-016",
@@ -269,12 +299,14 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-017",
@@ -286,12 +318,14 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-018",
@@ -303,12 +337,14 @@
       "price_cents": 799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-019",
@@ -320,12 +356,14 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-020",
@@ -337,12 +375,14 @@
       "price_cents": 1299,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-021",
@@ -354,7 +394,7 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
@@ -362,7 +402,9 @@
         "EQ-046",
         "EQ-143"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-022",
@@ -374,12 +416,14 @@
       "price_cents": 999,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-023",
@@ -391,12 +435,14 @@
       "price_cents": 1799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-024",
@@ -408,12 +454,14 @@
       "price_cents": 1699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-025",
@@ -425,12 +473,14 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-026",
@@ -442,12 +492,14 @@
       "price_cents": 2499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-027",
@@ -459,12 +511,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-028",
@@ -476,12 +530,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-029",
@@ -493,12 +549,14 @@
       "price_cents": 799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-030",
@@ -510,12 +568,14 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-031",
@@ -527,12 +587,14 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-032",
@@ -544,12 +606,14 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-033",
@@ -561,12 +625,14 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-034",
@@ -578,12 +644,14 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-035",
@@ -595,12 +663,14 @@
       "price_cents": 999,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-036",
@@ -612,12 +682,14 @@
       "price_cents": 1299,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-037",
@@ -629,12 +701,14 @@
       "price_cents": 1199,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-038",
@@ -646,12 +720,14 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-039",
@@ -663,12 +739,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-040",
@@ -680,14 +758,16 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-008"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-041",
@@ -699,12 +779,14 @@
       "price_cents": 2499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-042",
@@ -716,14 +798,16 @@
       "price_cents": 1299,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-071"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-043",
@@ -735,12 +819,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-044",
@@ -752,12 +838,14 @@
       "price_cents": 1599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-045",
@@ -769,14 +857,16 @@
       "price_cents": 799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-143"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "specialist_power",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-046",
@@ -788,12 +878,14 @@
       "price_cents": 1299,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-047",
@@ -805,12 +897,14 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-048",
@@ -822,12 +916,14 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-049",
@@ -839,12 +935,14 @@
       "price_cents": 999,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-050",
@@ -856,12 +954,14 @@
       "price_cents": 799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-051",
@@ -873,12 +973,14 @@
       "price_cents": 1299,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-052",
@@ -890,12 +992,14 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-053",
@@ -907,12 +1011,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-054",
@@ -924,12 +1030,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-055",
@@ -941,12 +1049,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-056",
@@ -958,7 +1068,7 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Specify actual ingredient; price applies only to declared illustrative grade, not every ingredient.",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
@@ -966,7 +1076,9 @@
         "EQ-077",
         "EQ-078"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-057",
@@ -978,14 +1090,16 @@
       "price_cents": 199,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-141"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-058",
@@ -997,12 +1111,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-059",
@@ -1014,12 +1130,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-060",
@@ -1031,12 +1149,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-061",
@@ -1048,12 +1168,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-062",
@@ -1065,12 +1187,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-063",
@@ -1082,7 +1206,7 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Define container capacity and closure; reusable vessel is equipment, not consumed unless actual disposition changes.",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
@@ -1090,7 +1214,9 @@
         "EQ-072",
         "EQ-073"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-064",
@@ -1102,12 +1228,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-065",
@@ -1119,12 +1247,14 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-066",
@@ -1136,12 +1266,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-067",
@@ -1153,14 +1285,16 @@
       "price_cents": 299,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-089"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-068",
@@ -1172,14 +1306,16 @@
       "price_cents": 299,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Specify species and verified seed count; cannot assume viability from sealed packet.",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-089"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-069",
@@ -1191,12 +1327,14 @@
       "price_cents": 349,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-070",
@@ -1208,12 +1346,14 @@
       "price_cents": 799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-071",
@@ -1225,14 +1365,16 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-129"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-072",
@@ -1244,12 +1386,14 @@
       "price_cents": 599,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-073",
@@ -1261,14 +1405,16 @@
       "price_cents": 1199,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [
         "EQ-124"
       ],
-      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both"
+      "market_disposition": "conditional overlap; use existing verified compatible lot or distinct net-content quote, never both",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-074",
@@ -1280,12 +1426,14 @@
       "price_cents": 999,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-075",
@@ -1297,12 +1445,14 @@
       "price_cents": 799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/Ra",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "cold_chain",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-076",
@@ -1314,12 +1464,14 @@
       "price_cents": 199,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-077",
@@ -1331,12 +1483,14 @@
       "price_cents": 149,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-078",
@@ -1348,12 +1502,14 @@
       "price_cents": 799,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-079",
@@ -1365,12 +1521,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-080",
@@ -1382,12 +1540,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-081",
@@ -1399,12 +1559,14 @@
       "price_cents": 699,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-082",
@@ -1416,12 +1578,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-083",
@@ -1433,12 +1597,14 @@
       "price_cents": 899,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-084",
@@ -1450,12 +1616,14 @@
       "price_cents": 499,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     },
     {
       "id": "CM-085",
@@ -1467,12 +1635,14 @@
       "price_cents": 399,
       "price_basis": "fictional 2026 USD game estimate per package; not live or researched retail price",
       "shipping_mass_oz": null,
-      "availability": "GM-established; modern catalogue reference only",
+      "availability": "C/C",
       "status": "proposed",
       "qualification": "actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions",
       "fulfillment": "no stock grant; F18 quote and F17/F20 actual lot",
       "existing_archetype_overlap": [],
-      "market_disposition": "generic quote reference only; not active SKU"
+      "market_disposition": "generic quote reference only; not active SKU",
+      "availability_category": "durable_general",
+      "availability_basis": "R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'"
     }
   ],
   "specialist_tool_candidates": [

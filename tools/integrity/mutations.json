@@ -695,6 +695,33 @@
   "desc": "A kit record claims that owning equipment confers competency"
  },
  {
+  "id": "M80",
+  "file": "tools/integrity/crafting_materials.py",
+  "op": "replace",
+  "old": "PERISHABLE = {\"MAT-055\", ",
+  "new": "PERISHABLE = {",
+  "expect": "caught",
+  "desc": "Fresh produce is no longer treated as a perishable cold-chain input"
+ },
+ {
+  "id": "M81",
+  "file": "tools/integrity/crafting_materials.py",
+  "op": "replace",
+  "old": "math.ceil(i[\"quantity\"] / P[i[\"material_id\"]][\"net_quantity\"])",
+  "new": "(i[\"quantity\"] // P[i[\"material_id\"]][\"net_quantity\"])",
+  "expect": "caught",
+  "desc": "Full-package cost rounds packages down, so multi-package recipes are mispriced"
+ },
+ {
+  "id": "M82",
+  "file": "tools/integrity/crafting_materials.py",
+  "op": "replace",
+  "old": "SPECIALIST_FAMILIES = {\"Electronics and service parts\"}",
+  "new": "SPECIALIST_FAMILIES = set()",
+  "expect": "caught",
+  "desc": "Electronics and service parts lose their specialist availability category"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
