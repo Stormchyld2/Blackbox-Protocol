@@ -794,6 +794,42 @@
   "desc": "Replacement cost charges labor per hour instead of per 8-hour labor day"
  },
  {
+  "id": "M91",
+  "file": "tools/integrity/disclosure_surfaces.py",
+  "op": "replace",
+  "old": "SEP = r\"[\\s_\\-.]*\"",
+  "new": "SEP = r\"[\\s]*\"",
+  "expect": "caught",
+  "desc": "Underscore, hyphen and camel-case variants of restricted terms are no longer detected"
+ },
+ {
+  "id": "M92",
+  "file": "tools/integrity/disclosure_surfaces.py",
+  "op": "replace",
+  "old": "SKIP = (\"History/GM-Classified/\", \"History/Reference/\", \"Development/\",",
+  "new": "SKIP = (\"World/\", \"History/GM-Classified/\", \"History/Reference/\", \"Development/\",",
+  "expect": "caught",
+  "desc": "World files are excluded from the disclosure scan"
+ },
+ {
+  "id": "M93",
+  "file": "tools/integrity/disclosure_surfaces.py",
+  "op": "replace",
+  "old": "return bool(BROAD.search(path))",
+  "new": "return False",
+  "expect": "caught",
+  "desc": "Path and file names are no longer checked for restricted terms"
+ },
+ {
+  "id": "M94",
+  "file": "tools/integrity/disclosure_surfaces.py",
+  "op": "replace",
+  "old": "\"README.md\": 1,",
+  "new": "\"README.md\": 2,",
+  "expect": "caught",
+  "desc": "A new reference from a player-reachable file to GM-classified material is silently accepted"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
