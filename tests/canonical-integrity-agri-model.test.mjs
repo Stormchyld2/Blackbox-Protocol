@@ -5,31 +5,39 @@ import { readFileSync } from 'node:fs';
 
 const m = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/agri_model.py'], { encoding: 'utf8' }));
 const doc = readFileSync('Rules/World-Systems/F20A-Agricultural-Production-Procedure.md', 'utf8');
+const rep = readFileSync('Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md', 'utf8');
 
-test('F20A is proposed, not canonical, and documents its decisions', () => {
-  assert.match(doc, /Status: \*\*Proposed \(P\), not canonical\.\*\*/);
+test('F20A stays Proposed and unapproved, and distinguishes worker-days from calendar days', () => {
+  assert.match(doc, /Proposed \(P\), not canonical\. The numbers are NOT approved\./);
+  assert.match(doc, /A worker-day is not a calendar day/);
   assert.match(doc, /Open decisions for the creator/);
   assert.match(doc, /must not be derived from dollars/);
-  assert.match(doc, /120 ration units/);
+  assert.match(rep, /ASSUMPTION/);
+  assert.match(rep, /SOURCE/);
 });
 
-test('procedure is executable: plot completes at 24 worker-days, no early harvest, stock conserved', () => {
-  assert.equal(m.plotWorkerDays, 24);
-  assert.equal(m.plotYield, 120);
-  assert.equal(m.incompletePlotYield, 0);
-  assert.equal(m.conserved, true);
-  assert.equal(m.competenciesExist, true);
-  assert.equal(m.equipmentExists, true);
+test('annual labor assumptions and per-crop tables match the documented numbers', () => {
+  assert.equal(m.usableDaysPerWorkerYear, '266');
+  assert.equal(m.productiveDaysPerWorkerYear, '160');
+  assert.equal(m.fieldDaysPerWorkerQuarter, '39.8');
+  assert.deepEqual(m.netRationsPerAcre, { grain: '547', potatoes: '756', beans: '482' });
+  assert.deepEqual(m.fieldDaysPerAcreHuman, { grain: '7.0', potatoes: '23.8', beans: '14.8' });
+  assert.deepEqual(m.methodLaborMultipliers, { human: '1.00', animal: '0.65', machine: '0.33' });
+  assert.deepEqual(m.conditions, { favorable: '1.25', normal: '1.00', unfavorable: '0.60', failure: '0.20' });
+  assert.match(doc, /\| Grain \(wheat-type staple\) \| 547 \| 7\.0 \|/);
 });
 
-test('spoilage and household feasibility are as documented, and the balance finding is pinned', () => {
-  assert.equal(m.freshLosesHalf, 50);
-  assert.equal(m.processedKeeps, 98);
-  assert.equal(m.minPlotsHouseholdOf4, 13);
-  assert.equal(m.household4Feasible, true);
-  assert.equal(m.household4.laborWorkerDays, 364);
-  assert.equal(m.singleWorkerCannotFeedFour, true);
-  assert.equal(m.poorSeasonHouseholdShortfall, true);
-  assert.equal(m.laborParityBVUPerRation, 0.6);
-  assert.match(doc, /364 of its 365/);
+test('the six scenarios behave as documented: feasible labor, no trivial survival, recovery takes time', () => {
+  const s1 = m.s1_individual, s2 = m.s2_household4, s3 = m.s3_cooperative, s4 = m.s4_commercial;
+  for (const s of [s1, s2, s3, s4]) { assert.equal(s.peakFits, 'True'); assert.ok(Number(s.balance) >= 0); assert.ok(Number(s.spareDaysYear) > 0); }
+  assert.equal(s1.balance, '0');
+  assert.equal(s2.production, '1752');
+  assert.equal(s2.fieldShareOfProductive, '0.11');
+  assert.equal(Number(s3.draftAnimals), 2);
+  assert.equal(s4.marketableSurplusRations, '21900');
+  assert.equal(m.s5_poor.allUnfavorableBalance, '-409');
+  assert.equal(m.s5_poor.potatoFailureBalance, '12');
+  assert.equal(m.s6_recovery.yearsToCoverDeficitFromSurplus, '1.4');
+  assert.equal(m.s6_recovery.carryoverBuffersNextPoorYear, '-117');
+  assert.equal(m.dairyAnimal.calorieNetPositive, false);
 });

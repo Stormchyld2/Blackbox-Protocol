@@ -2519,16 +2519,19 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 3441,
+   "minBytes": 4972,
    "headings": [
-    "F20A — Agricultural production procedure (PROPOSED)",
+    "F20A — Agricultural production procedure (PROPOSED, revision 2)",
     "1. Units",
-    "2. Crops",
-    "3. Storage and spoilage (per season in storage, recorded once as a loss)",
-    "4. Livestock (abstract)",
-    "5. Economy",
-    "6. Eras",
-    "7. Open decisions for the creator"
+    "2. Crops (normal year, human-powered, after seed retention and storage loss)",
+    "3. Growing conditions",
+    "4. Methods (field labor multiplier)",
+    "5. Household, surplus and other work",
+    "6. Livestock",
+    "7. Eras",
+    "8. Reference scenarios (from `tools/integrity/agri_model.py`)",
+    "9. What this shows, and does not show",
+    "10. Open decisions for the creator"
    ]
   },
   {
