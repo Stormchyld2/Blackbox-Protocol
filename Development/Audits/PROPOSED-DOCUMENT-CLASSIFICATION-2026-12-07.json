@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 69,
+  "documents": 70,
   "approved_canonical": 9,
   "requires_reconciliation": 6,
-  "requires_author_approval": 47,
+  "requires_author_approval": 48,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -125,6 +125,12 @@
    "decisionOwner": "auditor",
    "rationale": "Header still says 49 proposed and one blocked; CR-BP-045 is now mapped to DZ-G-096 and the header is stale. Recipe approval (D8) remains the creator's.",
    "headerEvidence": "proposed Core recipe draft; 49 proposed, one blocked; no new mechanics; not production or playtest certified"
+  },
+  "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 (\"approved to develop, not automatically approved as final mechanics\"). DES"
   },
   "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md": {
    "class": "requires_reconciliation",
