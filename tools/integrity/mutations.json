@@ -884,6 +884,24 @@
   "desc": "The Livestock Healthcare Practitioner no-change decision is dropped from the record"
  },
  {
+  "id": "M101",
+  "file": "tools/integrity/property_audit.py",
+  "op": "replace",
+  "old": "UPKEEP = D(\"0.10\")",
+  "new": "UPKEEP = D(\"0.03\")",
+  "expect": "caught",
+  "desc": "The upkeep fraction is quietly changed in the audit evidence"
+ },
+ {
+  "id": "M102",
+  "file": "tools/integrity/property_audit.py",
+  "op": "replace",
+  "old": "LADDER = {1: 2, 2: 6, 3: 16, 4: 40, 5: 120, 6: 400, 7: 1200}",
+  "new": "LADDER = {1: 2, 2: 6, 3: 16, 4: 40, 5: 120, 6: 400, 7: 4000}",
+  "expect": "caught",
+  "desc": "The construction ladder cap is quietly raised in the audit evidence"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
