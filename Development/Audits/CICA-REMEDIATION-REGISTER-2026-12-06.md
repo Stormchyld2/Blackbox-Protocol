@@ -222,3 +222,6 @@ Applied as a separate PR (`tools/integrity/kit_corrections_apply.py`): O-225 Bee
 
 ## F20A revision for approval (2026-12-07)
 Creator rejected the 364-of-365-day model. Revision 2 separates worker-days from calendar days (266 usable, 160 productive per worker-year), models three staple crops, human/animal/machine labor, four conditions, and six scenarios. Report: Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md. Status: PROPOSED; parameters tagged ASSUMPTION await creator approval. Verification: 732 node tests pass, 101 mutations 0 unexpected. Still open: material BVU valuation, recipe gameplay validation, ration BVU anchor, specialist tool campaign-date eligibility, F20A approval, O-080 decision.
+
+## Independent property audit (2026-12-07)
+Report: Development/Audits/PROPERTY-AUDIT-2026-12-07.md; evidence tool tools/integrity/property_audit.py. 11 findings (P1 to P11); most consequential: upkeep of 10% of construction labor per month equals the build labor in 10 months (P3), construction ladder capped at 1,200 hours with no facility mapping (P2/D7), and zero building-material products in the market catalogues (P4). No rule text changed, no anchor introduced, no valuation resolved. All findings open.
