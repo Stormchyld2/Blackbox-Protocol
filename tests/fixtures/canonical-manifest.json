@@ -2548,7 +2548,7 @@
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
-   "minBytes": 2984,
+   "minBytes": 3122,
    "headings": [
     "F22B — Property acquisition and operating costs (PROPOSED)",
     "1. What already exists and is reused unchanged",
@@ -2556,6 +2556,20 @@
     "3. Operating costs (per review interval)",
     "4. Eras",
     "5. Open decisions for the creator"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+   "minBytes": 3400,
+   "headings": [
+    "F22C — Property maintenance, deterioration, damage and renovation (PROPOSED)",
+    "1. Five kinds of cost, kept apart",
+    "2. Routine maintenance interval (replaces the monthly interval)",
+    "3. Deterioration (replaces one step per month)",
+    "4. Consumables and damage",
+    "5. Major renovation",
+    "6. Eras",
+    "7. Open decisions"
    ]
   },
   {

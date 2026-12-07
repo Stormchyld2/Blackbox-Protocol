@@ -929,6 +929,33 @@
   "desc": "Grain processing loss silently removed"
  },
  {
+  "id": "M106",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "ANNUAL_UPKEEP_FRACTION = D(\"0.10\")",
+  "new": "ANNUAL_UPKEEP_FRACTION = D(\"0.20\")",
+  "expect": "caught",
+  "desc": "The proposed annual upkeep fraction is doubled"
+ },
+ {
+  "id": "M107",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "return [a / seasons] * seasons",
+  "new": "return [a] * seasons",
+  "expect": "caught",
+  "desc": "Seasonal distribution multiplies the annual requirement"
+ },
+ {
+  "id": "M108",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "\"step down\" if D(done_hours) * 2 < D(required_hours)",
+  "new": "\"step down\" if D(done_hours) * 4 < D(required_hours)",
+  "expect": "caught",
+  "desc": "The deterioration threshold is quietly changed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

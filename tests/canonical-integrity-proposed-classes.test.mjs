@@ -26,7 +26,7 @@ test('nothing is promoted without authority: approved canonical needs an approva
 test('rejections need a creator ruling (none), superseded needs the authority index, and the pinned counts hold', () => {
   const s = full.summary;
   assert.equal(s.rejected, 0);
-  assert.deepEqual([s.approved_canonical, s.requires_reconciliation, s.requires_author_approval, s.superseded, s.reference_only], [9, 6, 46, 3, 4]);
+  assert.deepEqual([s.approved_canonical, s.requires_reconciliation, s.requires_author_approval, s.superseded, s.reference_only], [9, 6, 47, 3, 4]);
   const idx = readFileSync('World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md', 'utf8');
   for (const [p, v] of Object.entries(full.documents)) if (v.class === 'superseded') assert.ok(idx.includes(p.split('/').pop()), p);
 });

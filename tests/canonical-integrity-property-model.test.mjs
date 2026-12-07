@@ -38,3 +38,22 @@ test('proposed cost formulas use the approved BVU wages and condition factors, a
   assert.equal(m.leaseMonths, 120);
   assert.equal(m.facilityConstructionHoursDefined, false);
 });
+
+test('F22C proposes an annual 10% interval, seasonal distribution never multiplies it, and the five cost kinds stay distinct', () => {
+  const c = readFileSync('Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md', 'utf8');
+  assert.match(c, /Status: \*\*Proposed \(P\), not canonical\.\*\*/);
+  assert.match(c, /10% of the facility's construction labor hours per maintenance year/);
+  assert.match(c, /never multiplies it/);
+  for (const k of ['Routine maintenance', 'Consumables', 'Deterioration', 'Damage repair', 'Major renovation']) assert.ok(c.includes(k), k);
+  const a = m.proposedAnnualInterval;
+  assert.equal(a.annualUpkeepHours400, '40.00');
+  assert.equal(a.seasonalSumEqualsAnnual, true);
+  assert.equal(a.reductionFactor, '12');
+  assert.equal(a.halfDoneOutcome, 'no step');
+  assert.equal(a.lessThanHalfOutcome, 'step down');
+  assert.equal(a.smallPropertyNoUpkeep, '0');
+  assert.equal(a.leaseApprovedMonthlyLabor, '17.08');
+  assert.equal(a.leaseAnnualInterval, '3.33');
+  assert.match(notes, /10% of their construction labor hours per month/, 'approved text is not edited');
+  assert.match(doc, /proposed F22C/);
+});

@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 68,
+  "documents": 69,
   "approved_canonical": 9,
   "requires_reconciliation": 6,
-  "requires_author_approval": 46,
+  "requires_author_approval": 47,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -275,6 +275,12 @@
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
    "headerEvidence": "**Proposed (P), not canonical.** Written under the creator's direction of 2026-12-07 (block C) to close the acquisition, ownership, rental and operating-cost ga"
+  },
+  "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Written under the author's decision of 2026-12-07 to replace the monthly 10% construction-labor upkeep interval with a proposed"
   },
   "World/Characters/CHARACTER-COMPANION.md": {
    "class": "reference_only",
