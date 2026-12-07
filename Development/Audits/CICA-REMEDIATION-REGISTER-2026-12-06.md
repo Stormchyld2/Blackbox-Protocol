@@ -55,9 +55,9 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 | N-007 | Software hard-codes SL/DZ "no funds" (documented only) | RESOLVED in rule text by D1; software hard-coding is a software adaptation entry | 6 |
 | N-008 | GM Command rules coverage pinned to a stale commit (documented only; software out of scope) | RECORDED | n/a |
 | N-009 | Three Dice Tray copies, canonical unstated (documented only; software out of scope) | RECORDED | n/a |
-| N-010 | F28 matrix has 6 rows, no manifests | F28 matrix and manifest merged (#60); post-merge reconciliation pending | n/a |
+| N-010 | F28 matrix has 6 rows, no manifests | CORRECTED: F28 matrix and manifest merged (#60); pins and stale text reconciled 2026-12-07 | n/a |
 | N-011 | Condition Rating: no canonical source; D20 pressure die removed by R05; only a software mockup uses the term (see CONDITION-RATING-INVESTIGATION-2026-12-06.md) | CLOSED, Option B: Condition Rating retired, coverage matrix (#70) | n/a |
-| N-012 | Resolve status: decision approved, numbers Proposed, Off in every preset, optional in Custom only | OPEN: reconcile F28B Forgiving dial with the F28 manifest; complete and validate Resolve (optional, off by default) | n/a |
+| N-012 | Resolve status: decision approved, numbers Proposed, Off in every preset, optional in Custom only | PARTLY CORRECTED 2026-12-07: dial reconciled, completion rules and reference model added; Resolve stays Proposed, off by default, numbers need playtest and creator approval | n/a |
 | N-013 | Pregen and sheet conventions provisional (max-weight models, cash/bank split, income/lifestyle/debts, languages, specializations) | OPEN, scheduled after equipment, creation and economy reconciliation | n/a |
 
 ## Additional stale statements found
@@ -165,3 +165,7 @@ Creator decisions applied: nine kit mappings verified as reference-value anchors
 ## Historical Dead Zone catalogue applicability (2026-12-07)
 
 Creator decision applied: one authoritative Dead Zone catalogue filtered by campaign year (new F17B, Proposed; `tools/integrity/dz_history.py`). Only the 78 approved settlement founding years are used (21/18/12/9/7/4 founded 2046-2051, 7 before the era); exact boundaries and 2046-2051 representative years verified; branches need their settlement and their chain founding settlement. No date invented: 15 chain founding dates, 176 local-item production starts and 3 product-class transition dates registered in `DZ-CHRONOLOGY-GAPS-2026-12-07.md` for Global History. The nine omitted archetypes are not yet added to the catalogue: their products need eligibility metadata that canon does not establish (the pricing, commerce and listing records mirror source files), so that step stays open pending a creator decision on how to date them. Mutations M61-M62.
+
+## F28 and Resolve reconciliation (2026-12-07)
+
+N-010 post-merge reconciliation done: 15 manifest pins were stale (F07.1, F07.2-12, F13, F18, F18A, F21, F28, F28A, F28B and R01-R06); each owner change was checked against the options that cite it (D1 funds, D14 fall bands, F18B and D13 pricing, F21 history move) and the pins refreshed; R01-R06 re-pointed to their rule owner. Stale F28 text corrected (starting funds by era, Signal Lost scarcity now F18B). Manifest version stays 1.0.3 (a software contract); `tools/integrity/f28_manifest_refresh.py` and a currency test keep pins honest. N-012: F28B Forgiving dial no longer switches the proposed Resolve module on by itself; F28A section 5.6 closes scene, accepted-complication, timing, stacking, persistence and Team Resolve gaps (all Proposed, off in every preset); reference-model test `canonical-integrity-resolve`. Mutations M63-M65. Resolve itself still needs playtest and creator approval of its numbers.

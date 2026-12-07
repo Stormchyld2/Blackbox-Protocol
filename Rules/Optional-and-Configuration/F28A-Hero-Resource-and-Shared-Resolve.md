@@ -74,6 +74,19 @@ A table may use **Team Resolve** instead: one pool for the whole party, set at t
 ### 5.5 What it is not
 Resolve is not luck, which has no in-fiction reason to run out, and it is not a gambling mechanic. It is a bounded, visible commitment: a player who spends it is saying that this roll is the one that matters. Nothing about it affects stress, injury, recovery or the F10 competency record.
 
+### 5.6 Completion rules (2026-12-07, Proposed)
+
+These close the places where 5.1 to 5.5 left the table to improvise. They change no number above.
+
+- **Scene.** A scene is one continuous stretch of play in one place with one immediate purpose, as the GM frames and closes it. A change of place or of purpose ends it. The "one Resolve per scene" limit counts per scene so defined.
+- **Accepted complication.** The GM offers it before a roll or outside any roll and states a concrete cost in time, resources, position or comfort. It must not be a consequence already due from a roll, any harm, stress or injury, or a cost the character could not reasonably accept. Refusing costs nothing and cannot be pressed. The Resolve is earned only when the cost actually applies in play.
+- **Timing.** Edge is declared before the dice on one check and applies to that roll. A Push reroll (R02) is another roll of the same check: Edge does not carry to it and cannot be spent again. Steady is spent once per pressure event, after the WIL check has resolved, and only on the stress that event gave.
+- **Stacking.** Edge is a distinct R03 modifier. It adds to assistance (R02) and to any dial modifier such as the Forgiving +10 to stabilize (F28B), and the final target is clamped to 1 to 99 once, after all modifiers.
+- **Never spent on.** Death, deterioration boxes or any mortality outcome; a critical result; a clue; an impossible act; someone else's check. A medic may spend their own Edge on their own stabilization check.
+- **Persistence.** The pool is written on the sheet as "Resolve __ / 3" and carries between sessions. The session refresh only raises a pool below 2 to 2; it never lowers one. Turning the module off preserves the written value but it cannot be spent; turning it on again resumes it.
+- **Team Resolve.** The pool is set at the start of each session to the number of player characters present at that session start, with maximum one more. A campaign uses individual pools or Team Resolve, never both, and changes only at Session Zero or a campaign boundary.
+- **Approval.** These rules and every number in section 5 remain Proposed. The module is off in every preset; Custom may switch it on only as explicit playtest content with table agreement (F28 manifest), including when the Forgiving dial intends it.
+
 ## 6. Judgment-call register
 
 1. **The default is "no hero resource" for Core, with Resolve as an optional module. Approved by Jason 2026-11-30.** The remaining numbers are Proposed.
@@ -92,4 +105,4 @@ Resolve is not luck, which has no in-fiction reason to run out, and it is not a 
 
 ## 8. Acceptance
 
-`tests/block1-reference.test.mjs` enumerates the Edge effect against the R06 category table across targets 1 to 99, checks the clamp and the halving rule, and checks that Resolve caps hold. Not playtested; F36 must test whether Edge is used too often, too rarely, or only at the last moment.
+`tests/block1-reference.test.mjs` and `tests/canonical-integrity-resolve.test.mjs` enumerate the Edge effect against the R06 category table across targets 1 to 99, checks the clamp and the halving rule, and checks that Resolve caps hold. Not playtested; F36 must test whether Edge is used too often, too rarely, or only at the last moment.

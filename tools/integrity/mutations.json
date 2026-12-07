@@ -551,6 +551,33 @@
   "desc": "DZ history: a branch is eligible before its chain's founding settlement exists"
  },
  {
+  "id": "M63",
+  "file": "Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md",
+  "op": "replace",
+  "old": "| Resolve module (F28A) | Intended on, the individual pool, once F28A is completed and approved; until then only as an explicit playtest (Custom) selection with table agreement | Off | Off |",
+  "new": "| Resolve module (F28A) | On, the individual pool | Off | Off |",
+  "expect": "caught",
+  "desc": "N-012: the Forgiving dial switches the proposed Resolve module on by itself again"
+ },
+ {
+  "id": "M64",
+  "file": "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md",
+  "op": "replace",
+  "old": "Edge does not carry to it and cannot be spent again",
+  "new": "Edge carries to it",
+  "expect": "caught",
+  "desc": "N-012: Edge applies to the Push reroll as well, doubling its effect"
+ },
+ {
+  "id": "M65",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "There is no universal exchange rate.",
+  "new": "There is no universal exchange rate!",
+  "expect": "caught",
+  "desc": "N-010: an owner file changes without its F28 manifest pin being refreshed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
