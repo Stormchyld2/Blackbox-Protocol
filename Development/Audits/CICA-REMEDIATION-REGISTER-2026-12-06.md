@@ -207,3 +207,7 @@ Accepted at current documented validation status: D10, D11 and the crafting mate
 ## Property (2026-12-07)
 
 Block C audit: capacity, upkeep, decay, service rating, review interval and demand mechanics exist and reconcile (reference model `tools/integrity/property_model.py` reproduces them and checks their sources). Gaps found: F22A gives no acquisition procedure ("The GM approves any starting asset" is a GM-authority placeholder), no rent or price, and construction labor hours per facility type are undefined (D7). Added **F22B Property acquisition and operating costs, Proposed** (custody, lease, purchase at replacement cost, construction; dollars for Core and Signal Lost, BVU or labor for Dead Zone; no conversion). Open: all F22B parameters need approval; facility construction hours and service-unit conversions (D7); integration with crafting workshops and agricultural plots is stated, not playtested. Not declared complete.
+
+## D15 disclosure (2026-12-07)
+
+Block D (`tools/integrity/disclosure_surfaces.py`, `D15-DISCLOSURE-RECONCILIATION-2026-12-07.md`): the existing gate passes; a wider lexical audit (all extensions, PDF text, paths, variants, GM-link ratchet of 11 references in 5 files, all 21 GM-classified files gm_only) found no leak and no growth. EX-06 to EX-15 remain under_review: classification belongs to the creator and the Global History owner (recommendations recorded, nothing decided); PR #50 stays suspended. Not covered: semantic disclosure, built handbooks, website and software runtime output. Not declared complete.
