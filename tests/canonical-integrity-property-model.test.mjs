@@ -41,28 +41,46 @@ test('proposed cost formulas use the approved BVU wages and condition factors, a
 
 test('F22C proposes an annual 10% interval, seasonal distribution never multiplies it, and the five cost kinds stay distinct', () => {
   const c = readFileSync('Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md', 'utf8');
-  assert.match(c, /Status: \*\*Proposed \(P\), not canonical\.\*\*/);
+  assert.match(c, /Status: \*\*Annual interval approved by the author \(2026-12-07\); backlog and recovery procedure PROPOSED \(P\)\.\*\*/);
   assert.match(c, /10% of the facility's construction labor hours per maintenance year/);
-  assert.match(c, /never multiplies it/);
-  for (const k of ['Routine maintenance', 'Consumables', 'Deterioration', 'Damage repair', 'Major renovation']) assert.ok(c.includes(k), k);
+  assert.match(c, /labor only, never a share of material value or purchase price/);
+  assert.match(c, /never multiplies the requirement/);
+  assert.match(c, /Backlog belongs to the facility, not the holder or the year/);
+  assert.match(c, /A major renovation restarts the maintenance year but leaves backlog unchanged/);
+  assert.match(c, /household maintenance allowance already used in F20A \(60 worker-days/);
+  for (const k of ['Routine maintenance', 'Consumables', 'Deterioration', 'Event damage', 'Major renovation']) assert.ok(c.includes(k), k);
   const a = m.proposedAnnualInterval;
   assert.equal(a.annualUpkeepHours400, '40.00');
   assert.equal(a.seasonalSumEqualsAnnual, true);
   assert.equal(a.reductionFactor, '12');
-  assert.equal(a.halfDoneOutcome, 'no step');
+  assert.equal(a.halfDoneOutcome, 'carry');
   assert.equal(a.lessThanHalfOutcome, 'step down');
+  assert.equal(a.fullOutcome, 'no step');
+  const steps = (k) => a.sequences[k].map((y) => y.step);
+  assert.deepEqual(steps('steady60'), [false, false, true, false, true]);
+  assert.deepEqual(a.sequences.steady60.map((y) => y.backlogAfter), ['40.0', '80.0', '20.0', '60.0', '0.0']);
+  assert.deepEqual(steps('steady50'), [false, true, false, true]);
+  assert.deepEqual(steps('steady45'), [true, true, true]);
+  assert.deepEqual(steps('full'), [false, false, false]);
+  assert.deepEqual(steps('catchUp'), [false, false, false, false]);
+  assert.equal(a.sequences.catchUp[3].backlogAfter, '20.0');
+  assert.equal(a.sequences.renovationKeepsBacklog, '40');
   assert.equal(a.smallPropertyNoUpkeep, '0');
   assert.equal(a.leaseApprovedMonthlyLabor, '17.08');
   assert.equal(a.leaseAnnualInterval, '3.33');
   assert.match(notes, /10% of their construction labor hours per month/, 'approved text is not edited');
-  assert.match(doc, /proposed F22C/);
+  assert.match(doc, /annual under F22C, approved/);
 });
 
 test('F22E ownership procedure is proposed, covers each era, stays minimal and adds no numbers, dice or classified history', () => {
   const o = readFileSync('Rules/World-Systems/F22E-Ownership-and-Claims.md', 'utf8');
-  assert.match(o, /Status: \*\*Proposed \(P\), not canonical\.\*\*/);
+  assert.match(o, /Status: \*\*Bases of holding and era procedures approved by the author \(2026-12-07\)/);
   for (const k of ['Core', 'Signal Lost', 'Dead Zone', 'title', 'access', 'use', 'Abandonment', 'Dead Zone claim ladder', 'Agreement', 'Settlement ruling', 'GM adjudication']) assert.ok(o.includes(k), k);
-  assert.match(o, /a full maintenance year with no routine maintenance \(F22C\)/);
+  assert.match(o, /one full maintenance year without contact, occupation or maintenance \(F22C\) gives \*\*grounds for an abandonment claim\*\*/);
+  assert.match(o, /does not extinguish ownership automatically/);
+  assert.match(o, /imprisonment, medical circumstances/);
+  assert.match(o, /recognition is \*\*required\*\*/);
+  assert.match(o, /documented possession and witnessed agreements may establish a legitimate claim/);
   assert.match(o, /never converted from dollars/);
   assert.match(o, /no dice, no new prices and no new numbers/);
   assert.match(o, /No title-search, deed, tax or insurance mechanics/);

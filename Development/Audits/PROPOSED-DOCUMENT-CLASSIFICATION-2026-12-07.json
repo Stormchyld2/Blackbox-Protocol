@@ -286,13 +286,13 @@
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "**Proposed (P), not canonical.** Written under the author's decision of 2026-12-07 to replace the monthly 10% construction-labor upkeep interval with a proposed"
+   "headerEvidence": "**Annual interval approved by the author (2026-12-07); backlog and recovery procedure PROPOSED (P).**"
   },
   "Rules/World-Systems/F22E-Ownership-and-Claims.md": {
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "**Proposed (P), not canonical.** Written under the author's decision of 2026-12-07 to give each era a minimal procedure for ownership and claims without a prope"
+   "headerEvidence": "**Bases of holding and era procedures approved by the author (2026-12-07); amendments below are author-directed; the Dead Zone claim ladder details remain PROPO"
   },
   "World/Characters/CHARACTER-COMPANION.md": {
    "class": "reference_only",
