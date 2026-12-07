@@ -15,11 +15,19 @@ test('Core inventory preserves canonical product and seller identities and recon
   const x=a.get(p.id),y=b.get(p.id),expected={...p,...x};
   if(x)expected.availability=x.era_availability;
   if(y)Object.assign(expected,{...y,vehicle_profile_candidate:y.profile_candidate,vehicle_profile_status:y.profile_status});
-  assert.deepEqual(products.get(p.id),expected,p.id);
+  const got={...products.get(p.id)};
+  if(!expected.availability){ // expansion product: creator-approved category default, Proposed (2026-12-07)
+   assert.equal(got.availability_status,'proposed',p.id);assert.ok(got.availability_category&&got.availability_rule,p.id);
+   expected.availability=got.availability;
+  }
+  delete got.availability_status;delete got.availability_category;delete got.availability_rule;
+  assert.deepEqual(got,expected,p.id);
  }
  for(const l of r6.listings){
   const access=c.get(pair(l));assert.ok(access);
-  assert.deepEqual(listings.get(pair(l)),{...l,...access});
+  const pl=products.get(l.product_id),want={...l,...access};
+  if(!want.era_availability)want.era_availability=pl.availability;
+  assert.deepEqual(listings.get(pair(l)),want);
   assert.equal(access.live_stock,null);assert.equal(access.public_checkout,false);assert.equal(access.brand_review,false);
   assert.ok(products.has(l.product_id));
  }
