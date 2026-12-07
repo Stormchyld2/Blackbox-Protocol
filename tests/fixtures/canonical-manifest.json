@@ -2560,7 +2560,7 @@
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
-   "minBytes": 3122,
+   "minBytes": 3140,
    "headings": [
     "F22B — Property acquisition and operating costs (PROPOSED)",
     "1. What already exists and is reused unchanged",
@@ -2572,28 +2572,30 @@
   },
   {
    "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
-   "minBytes": 3400,
+   "minBytes": 4922,
    "headings": [
-    "F22C — Property maintenance, deterioration, damage and renovation (PROPOSED)",
+    "F22C — Property maintenance, deterioration, damage and renovation",
     "1. Five kinds of cost, kept apart",
-    "2. Routine maintenance interval (replaces the monthly interval)",
-    "3. Deterioration (replaces one step per month)",
-    "4. Consumables and damage",
-    "5. Major renovation",
-    "6. Eras",
-    "7. Open decisions"
+    "2. Routine maintenance (approved)",
+    "3. Deterioration thresholds (approved)",
+    "4. Backlog and recovery (PROPOSED)",
+    "5. Small residences (simplified; PROPOSED)",
+    "6. Consumables and damage",
+    "7. Eras"
    ]
   },
   {
    "path": "Rules/World-Systems/F22E-Ownership-and-Claims.md",
-   "minBytes": 3009,
+   "minBytes": 3543,
    "headings": [
-    "F22E — Minimal ownership and claim procedure (PROPOSED)",
+    "F22E — Minimal ownership and claim procedure",
     "1. What is recorded (all eras)",
     "2. The three procedures",
     "3. Dead Zone claim ladder",
+    "3a. Legitimate explanations",
+    "3b. Jurisdiction",
     "4. Limits",
-    "5. Open decisions"
+    "5. Open"
    ]
   },
   {

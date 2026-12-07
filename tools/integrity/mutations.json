@@ -950,10 +950,10 @@
   "id": "M108",
   "file": "tools/integrity/property_model.py",
   "op": "replace",
-  "old": "\"step down\" if D(done_hours) * 2 < D(required_hours)",
-  "new": "\"step down\" if D(done_hours) * 4 < D(required_hours)",
+  "old": "    if current * 2 < r:",
+  "new": "    if current * 4 < r:",
   "expect": "caught",
-  "desc": "The deterioration threshold is quietly changed"
+  "desc": "The under-50% deterioration threshold is quietly changed"
  },
  {
   "id": "M109",
@@ -986,10 +986,10 @@
   "id": "M112",
   "file": "Rules/World-Systems/F22E-Ownership-and-Claims.md",
   "op": "replace",
-  "old": "a full maintenance year with no routine maintenance (F22C)",
-  "new": "a full maintenance month with no routine maintenance (F22C)",
+  "old": "one full maintenance year without contact, occupation or maintenance (F22C) gives **grounds for an abandonment claim**",
+  "new": "one full maintenance month without contact, occupation or maintenance (F22C) gives **grounds for an abandonment claim**",
   "expect": "caught",
-  "desc": "Abandonment interval is quietly shortened to a month"
+  "desc": "The abandonment interval is quietly shortened to a month"
  },
  {
   "id": "M113",
@@ -1071,6 +1071,42 @@
   "new": "**the paper rules are complete.**",
   "expect": "caught",
   "desc": "The audit report declares the rules complete"
+ },
+ {
+  "id": "M122",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "    b -= min(d - current, b)\n",
+  "new": "        pass\n",
+  "expect": "caught",
+  "desc": "Surplus hours no longer pay down the carried backlog"
+ },
+ {
+  "id": "M123",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "    return D(backlog)\n",
+  "new": "    return D(0)\n",
+  "expect": "caught",
+  "desc": "A renovation erases the carried backlog"
+ },
+ {
+  "id": "M124",
+  "file": "Rules/World-Systems/F22E-Ownership-and-Claims.md",
+  "op": "replace",
+  "old": "It does not extinguish ownership automatically",
+  "new": "It extinguishes ownership automatically",
+  "expect": "caught",
+  "desc": "Abandonment extinguishes ownership automatically"
+ },
+ {
+  "id": "M125",
+  "file": "tools/integrity/property_model.py",
+  "op": "replace",
+  "old": "        b -= r\n",
+  "new": "        pass\n",
+  "expect": "caught",
+  "desc": "A backlog-limit step does not settle the backlog"
  },
  {
   "id": "C01",

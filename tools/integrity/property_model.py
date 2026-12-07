@@ -58,11 +58,44 @@ def seasonal_hours(construction_hours, seasons=SEASONS):
     return [a / seasons] * seasons
 
 
+def assess_year(required_hours, done_hours, backlog_in=0):
+    """Annual assessment (author decisions 2026-12-07). Hours first meet this year's requirement; surplus pays the carried backlog (oldest first).
+    Completed in full: no maintenance deterioration. 50% to under 100%: the shortfall is carried forward as backlog. Under 50%: one deterioration step, and that
+    year's shortfall is settled by the step (not also carried). Whenever the carried backlog reaches one full annual requirement, one step occurs and that much
+    backlog is settled. At most one step per assessment (PROPOSED cap). Renovation and transfer never clear backlog (see renovation_keeps_backlog)."""
+    r, d, b = D(required_hours), D(done_hours), D(backlog_in)
+    if r == 0:
+        return {"step": False, "backlogAfter": D(0), "completion": D(1)}
+    current = min(d, r)
+    b -= min(d - current, b)
+    step = False
+    if current * 2 < r:
+        step = True
+    elif current < r:
+        b += r - current
+    if not step and b >= r:
+        step = True
+        b -= r
+    return {"step": step, "backlogAfter": b, "completion": current / r}
+
+
+def renovation_keeps_backlog(backlog):
+    """A major renovation restarts the maintenance year and restores condition through its own project, but the carried backlog is unchanged."""
+    return D(backlog)
+
+
 def maintenance_year_outcome(required_hours, done_hours):
-    """PROPOSED deterioration: a step down when less than half of the annual requirement was done; none otherwise. Damage repair and renovation never count."""
-    if D(required_hours) == 0:
-        return "no step"
-    return "step down" if D(done_hours) * 2 < D(required_hours) else "no step"
+    r = assess_year(required_hours, done_hours)
+    return "step down" if r["step"] else "carry" if r["completion"] < 1 else "no step"
+
+
+def run_years(required, hours_each_year):
+    b, out = D(0), []
+    for h in hours_each_year:
+        r = assess_year(required, h, b)
+        b = r["backlogAfter"]
+        out.append({"done": str(h), "step": r["step"], "backlogAfter": str(b.quantize(D("0.1")))})
+    return out
 
 
 def monthly_lease_annual_upkeep(price, construction_hours, level):
@@ -103,7 +136,8 @@ def summary():
                                        "monthlyEquivalentHours400": str((annual_upkeep_hours(400) / 12).quantize(D("0.01"))),
                                        "approvedMonthlyHours400": str(monthly_upkeep_hours(400)), "reductionFactor": str(monthly_upkeep_hours(400) * 12 / annual_upkeep_hours(400)),
                                        "classes": MAINTENANCE_CLASSES,
-                                       "halfDoneOutcome": maintenance_year_outcome(40, 20), "lessThanHalfOutcome": maintenance_year_outcome(40, 19), "smallPropertyNoUpkeep": str(annual_upkeep_hours(400, False)),
+                                       "halfDoneOutcome": maintenance_year_outcome(40, 20), "lessThanHalfOutcome": maintenance_year_outcome(40, 19), "fullOutcome": maintenance_year_outcome(40, 40),
+                                       "sequences": {"steady60": run_years(100, [60] * 5), "steady50": run_years(100, [50] * 4), "steady45": run_years(100, [45] * 3), "full": run_years(100, [100] * 3), "catchUp": run_years(100, [60, 60, 160, 100]), "renovationKeepsBacklog": str(renovation_keeps_backlog(40))}, "smallPropertyNoUpkeep": str(annual_upkeep_hours(400, False)),
                                        "leaseApprovedMonthlyLabor": str(monthly_lease(ex, monthly_upkeep_hours(400) / HOURS_PER_WORKDAY * WAGE_BVU[2]).quantize(D("0.01"))),
                                        "leaseAnnualInterval": str(monthly_lease_annual_upkeep(ex, 400, 2).quantize(D("0.01"))),
                                        "upkeepShareOfLeaseAnnual": str(((annual_upkeep_hours(400) / 12 / HOURS_PER_WORKDAY * WAGE_BVU[2]) / monthly_lease_annual_upkeep(ex, 400, 2)).quantize(D("0.01")))},
