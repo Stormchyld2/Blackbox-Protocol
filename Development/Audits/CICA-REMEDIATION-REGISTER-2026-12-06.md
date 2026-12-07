@@ -29,7 +29,7 @@ No branch other than these changes the targets of Blocks 2 to 5 (`HANDOFF-PROMPT
 | F-007 | CI passes after large content loss | CORRECTED (#54) | 4 | Authorized |
 | F-008 | Kit availability check can never fail (`unavailableInEra` empty in all 352 kits) | CORRECTED (#54) | 4 | Authorized |
 | F-009 | No full manuscript (corrected: starter adventures and 10 pregens exist; unplaytested) | OPEN (publication work) | 6 | Tracked, not remediable here |
-| F-010 | 55% of Core products lack era availability and stock | OPEN: R11 reconciled (see 2026-12-07 report); stock blocked on D5, availability awaits creator approval of category rules | n/a | Owner workstream |
+| F-010 | 55% of Core products lack era availability and stock | PARTLY CORRECTED: 1,244 availability fills applied as Proposed (creator-approved categories, 2026-12-07); stock still unknown, blocked on an approved stock and replenishment procedure | n/a | Owner workstream |
 | F-011 | DZ prices, stock, currencies unresolved | IN PROGRESS: scale, labor, salvage, capacity, kit valuation done (#69, #71-#73); catalogue ingest and D5 market procedure pending | 6 | Decision brief |
 | F-012 | DZ data at 2051; era begins 2046 | OPEN: historical applicability of the 2051 catalogue is a creator decision | 6 | Decision brief |
 | F-013 | Legacy catalogues unmarked; handoff cites them | CORRECTED (#52) | 2 | Authorized |
@@ -149,3 +149,7 @@ PR #42 compared with the definitive Core catalogue: see `R11-CATALOGUE-RECONCILI
 ## D5 log: Signal Lost market procedure (2026-12-07)
 
 New `Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md` (Proposed, dollars only): market state from route and local supply, price factors x1 / x3 / x10 inside the F18 ranges, per-cycle purchase limits, merchant buy at 75% by condition, one rounding, GM worksheet. F18 and F18A now point to it. Reference arithmetic `tools/integrity/sl_market.py`; mutations M48-M51 (M50 guards BVU out of Signal Lost). Carried-over proportions (75%, condition factors) and all numbers are proposed for creator review.
+
+## R11 availability applied (2026-12-07)
+
+Creator decision 2026-12-07 applied: category defaults written to the 1,244 EXP products as Proposed with category, rule and source (`tools/integrity/r11_classify.py`, catalogue `availability_rules`); Dead Zone codes discarded; stock untouched. Mutations M52-M53; M46 retargeted.

@@ -401,10 +401,10 @@
   "id": "M46",
   "file": "tools/integrity/r11_gaps.py",
   "op": "replace",
-  "old": "nullA = [p for p in P if not p[\"availability\"]]",
-  "new": "nullA = []",
+  "old": "sum(1 for p in exp if p.get(\"availability_status\") == \"proposed\" and p[\"availability\"])",
+  "new": "0",
   "expect": "caught",
-  "desc": "F-010: availability gap measurement removed"
+  "desc": "F-010: proposed availability count removed"
  },
  {
   "id": "M47",
@@ -450,6 +450,24 @@
   "new": "exact.quantize(D(\"1\"), rounding=\"ROUND_DOWN\")",
   "expect": "caught",
   "desc": "D5: rounding stops rounding halves up"
+ },
+ {
+  "id": "M52",
+  "file": "tools/integrity/r11_classify.py",
+  "op": "replace",
+  "old": "\"durable_general\": \"C/C\"",
+  "new": "\"durable_general\": \"C/R\"",
+  "expect": "caught",
+  "desc": "R11: shortage-style Restricted code leaks into the durable general category"
+ },
+ {
+  "id": "M53",
+  "file": "tools/integrity/r11_classify.py",
+  "op": "replace",
+  "old": "\"Mobile medical clinic van\"}",
+  "new": "\"Mobile medical clinic van\", \"Light box truck\"}",
+  "expect": "caught",
+  "desc": "R11: an ordinary vehicle is reclassified as a specialist vehicle"
  },
  {
   "id": "C01",

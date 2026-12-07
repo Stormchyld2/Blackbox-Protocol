@@ -32,3 +32,11 @@ Every product that has an EQ archetype already carries its code from `EQUIPMENT-
 ## Creator decision (one item)
 
 Approve, amend or reject the five availability category rules above for Core and Signal Lost, to be applied to the 1,244 `EXP-*` products as Proposed values.
+
+## Creator decision applied (2026-12-07)
+
+The creator approved the category methodology with amended Core and Signal Lost defaults: cold-chain C/Ra, durable food and general equipment C/C, specialist equipment and power C/Ra, facility assets and specialist vehicles R/Ra, ordinary vehicles C/Ra. Restricted means authorization, credentials, allocation or an approved contact (F17A), never shortage; Rare means a specific source; local shortage and actual stock stay separate. R11's Dead Zone codes are discarded and its price-derived stock is not adopted.
+
+Applied by `tools/integrity/r11_classify.py` to the 1,244 `EXP-*` products as **Proposed** values: each carries `availability_status`, `availability_category` and `availability_rule`; the catalogue's `availability_rules` table records the source and the justification per category. Codes have two positions (Core, Signal Lost) because the Core catalogue declares those two eras; Dead Zone codes live in the Dead Zone catalogue. EQ-archetype codes are untouched and stock stays null (1,329 products).
+
+Category membership was reviewed by item. Counts by category: durable and general 1,018, cold-chain 105, specialist equipment and power 71, facility assets and specialist vehicles 38, ordinary vehicles 12. The catalogue's `facility_asset` kind was not applied blindly: 33 of the 59 items of that kind were assigned another category and recorded as named exceptions (18 household appliances, 8 power assets, 3 ordinary medical furniture items, 2 clinical furniture items and 2 bulk foods), leaving 26 commercial kitchen and equipment assets at R/Ra. Specialist vehicles are the 12 emergency, refrigerated, recovery, tractor, dump and generator-chassis units. These are substantive-verification candidates for the creator.
