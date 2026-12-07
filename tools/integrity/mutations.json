@@ -1028,6 +1028,33 @@
   "desc": "The O-080 record is reversed"
  },
  {
+  "id": "M117",
+  "file": "tools/integrity/lease_validation.py",
+  "op": "replace",
+  "old": "LEASE_MONTHS = 120",
+  "new": "LEASE_MONTHS = 240",
+  "expect": "caught",
+  "desc": "The lease divisor is quietly changed"
+ },
+ {
+  "id": "M118",
+  "file": "tools/integrity/lease_validation.py",
+  "op": "replace",
+  "old": "UPKEEP_ANNUAL = D(\"0.10\")",
+  "new": "UPKEEP_ANNUAL = D(\"1.20\")",
+  "expect": "caught",
+  "desc": "The old monthly upkeep (120% a year) is silently restored in the lease validation"
+ },
+ {
+  "id": "M119",
+  "file": "Development/Audits/F22B-LEASE-VALIDATION-2026-12-07.md",
+  "op": "replace",
+  "old": "F22B lease formula: **not approved, open**",
+  "new": "F22B lease formula: **approved**",
+  "expect": "caught",
+  "desc": "The lease formula is marked approved in the validation report"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
