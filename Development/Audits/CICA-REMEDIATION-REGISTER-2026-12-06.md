@@ -181,3 +181,7 @@ All 121 Dead Zone kits reviewed (`tools/integrity/dz_occupations.py`, report `DZ
 ## S4 dependency analysis (2026-12-07)
 
 S4 blockers identified exactly (`tools/integrity/crafting_s4.py`, `S4-DEPENDENCY-RESOLUTION-2026-12-07.md`): 12 specialist `CT-` tools block 26 recipes (all carry the placeholder availability "GM-established"; one has an adequate catalogued equivalent) and CR-BP-045 has no competency. Resolution proposed (add the tools as Proposed records with R11 category availability; remove or assign CR-BP-045). S4 stays BLOCKED pending creator approval of D10 and D11.
+
+## D10 and D11 applied (2026-12-07)
+
+Creator approvals applied (D10-D11-CRAFTING-RECONCILIATION-2026-12-07.md): 3 candidates consolidated to catalogued ids (CT-008 to EQ-128, CT-009 to EXP-1376, CT-013 to TL-0064 plus EXP-1430), 13 added as Proposed records in `specialistCraftingTools` with R11 category availability, candle making mapped to DZ-G-096 (no new competency). S4 structural check now PASS (50 of 50), explicitly not a completeness claim. The earlier S4 analysis record is superseded. Open: eligibility dates for the 13 tools (gap), materials and gameplay validation (next block).

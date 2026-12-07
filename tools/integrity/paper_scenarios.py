@@ -85,20 +85,21 @@ def s3():
 # --- S4: Core recipes the table could actually run ---------------------------------------------
 def s4():
     recipes = J("Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json")["recipes"]
-    core = J("World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json")["products"]
+    cat = J("World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json")
+    core = cat["products"]
     bp_ok = set()
     for p in core:
         a = p.get("availability")
         if a and a.split("/")[0] != "U":
             bp_ok.add(p["archetype"])
-    owned_ids = {p["archetype"] for p in core} | {p["id"] for p in core}
+    owned_ids = {p["archetype"] for p in core} | {p["id"] for p in core} | {t["id"] for t in cat.get("specialistCraftingTools", [])}
     runnable, no_tool, blocked = [], [], []
     for r in recipes:
         if str(r["status"]).startswith("blocked") or not (r.get("lead_competency") or {}).get("id"):
             blocked.append(r["id"]); continue
         missing = [t for t in r["tools"] if t not in owned_ids]
         (no_tool if missing else runnable).append((r["id"], missing))
-    detail = f"{len(recipes)} Core recipes: {len(runnable)} runnable from catalogued tools and packaged materials, {len(no_tool)} need a specialist tool that is not in the authoritative catalogue (D11), {len(blocked)} blocked by a missing governing competency (D10: {', '.join(blocked)}). Dependencies are analysed and a resolution is proposed in Development/Audits/S4-DEPENDENCY-RESOLUTION-2026-12-07.md; S4 stays BLOCKED until D10 and D11 are approved."
+    detail = f"{len(recipes)} Core recipes: {len(runnable)} have every tool and a governing competency resolved, {len(no_tool)} need a tool missing from the catalogue, {len(blocked)} lack a governing competency ({', '.join(blocked) or 'none'}). Structural check only: the 13 specialist tools (D11) are Proposed catalogue records and candle making maps to DZ-G-096 (D10, Proposed); materials, quantities, production chains and gameplay execution are validated in the crafting-materials block, so this is not a statement that crafting is complete."
     rec("S4", "Core crafting recipes: tools and materials obtainable at the table", "BLOCKED" if no_tool or blocked else "PASS", detail)
     results[-1]["runnable"] = len(runnable); results[-1]["needTool"] = len(no_tool); results[-1]["blocked"] = len(blocked)
 

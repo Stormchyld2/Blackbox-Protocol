@@ -15,11 +15,11 @@ test('no scenario FAILs', () => {
   assert.deepEqual(results.filter((x) => x.status === 'FAIL').map((x) => `${x.id}: ${x.detail}`), []);
 });
 test('blocked scenarios match the documented missing creator decisions exactly', () => {
-  assert.deepEqual(results.filter((x) => x.status === 'BLOCKED').map((x) => x.id).sort(), ['S4']);
+  assert.deepEqual(results.filter((x) => x.status === 'BLOCKED').map((x) => x.id).sort(), []);
 });
-test('crafting blocker counts are as documented (23 runnable, 26 need a candidate tool, 1 blocked)', () => {
+test('crafting blocker counts are as documented (50 resolved, none missing a tool or competency)', () => {
   const s4 = results.find((x) => x.id === 'S4');
-  assert.deepEqual([s4.runnable, s4.needTool, s4.blocked], [23, 26, 1]);
+  assert.deepEqual([s4.runnable, s4.needTool, s4.blocked], [50, 0, 0]);
 });
 
 test('flagged items (balance observations and drafting ambiguities) match the documented list exactly', () => {

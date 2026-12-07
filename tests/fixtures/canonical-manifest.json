@@ -925,7 +925,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json",
-   "minBytes": 37933,
+   "minBytes": 37973,
    "topLevelKeys": [
     "disciplines",
     "materials",
@@ -937,7 +937,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json",
-   "minBytes": 80904,
+   "minBytes": 83240,
    "topLevelKeys": [
     "cost_policy",
     "currency",
@@ -951,7 +951,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json",
-   "minBytes": 166848,
+   "minBytes": 167183,
    "topLevelKeys": [
     "allocation",
     "authority",
@@ -2710,7 +2710,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json",
-   "minBytes": 3447341,
+   "minBytes": 3456067,
    "topLevelKeys": [
     "availability_rules",
     "counts",
@@ -2722,6 +2722,8 @@
     "reconciliation",
     "retailers",
     "schema_version",
+    "specialistCraftingTools",
+    "specialistToolConsolidations",
     "status",
     "weight_unit"
    ]
