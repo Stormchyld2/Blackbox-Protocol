@@ -31,7 +31,7 @@ The first draft assumed work on 364 of 365 days and treated every calendar day a
 | S3 cooperative, 5 households, 20 people, 2 draft animals | 15.56 | 8,760 vs 7,300 | 999 |
 | S4 commercial settlement farm, 12 workers, 30 people, 8 animals | 58.4 | 32,850 vs 10,950 (surplus 21,900 marketable) | 396 |
 | S5 poor harvest (S2, all unfavorable) | 3.11 | balance -409 rations; potato-only failure +12 | n/a |
-| S6 recovery | n/a | deficit 409; surplus 292 per normal year; 1.4 years to recover; a second poor year after one normal year still ends at -117 | n/a |
+| S6 recovery | n/a | CORRECTED in F20A-ASSUMPTION-TABLE-2026-12-07.md: shortfall 409 is unmet need, not debt; with a 10% carry loss, one normal year stores 263, two normal years cover a repeat poor year, and a repeat after one normal year is short 146 (the earlier 1.4 years and -117 used a debt model without carry loss) | n/a |
 
 ## Mechanical consequences
 - Crop field labor is only 5-11% of productive time for subsistence households (22% commercial). Land, seed, tools, weather risk and storage are the binding limits, not field hours. This matches the historical record that survival farming is risky rather than labor-impossible.

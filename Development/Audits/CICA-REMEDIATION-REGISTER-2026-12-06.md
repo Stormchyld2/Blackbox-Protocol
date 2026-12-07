@@ -225,3 +225,6 @@ Creator rejected the 364-of-365-day model. Revision 2 separates worker-days from
 
 ## Independent property audit (2026-12-07)
 Report: Development/Audits/PROPERTY-AUDIT-2026-12-07.md; evidence tool tools/integrity/property_audit.py. 11 findings (P1 to P11); most consequential: upkeep of 10% of construction labor per month equals the build labor in 10 months (P3), construction ladder capped at 1,200 hours with no facility mapping (P2/D7), and zero building-material products in the market catalogues (P4). No rule text changed, no anchor introduced, no valuation resolved. All findings open.
+
+## F20A assumption table and consecutive-year verification (2026-12-07)
+Author accepted the worker-day method in principle; F20A stays Proposed. Added gross versus usable rations (loss split into processing and storage, totals unchanged), eight consecutive-year sequences with a non-negative store and 10% carry loss, and one-at-a-time sensitivity. Corrected the earlier recovery figures (1.4 years, -117) which used a debt model: shortfall is unmet need; one poor year leaves 409 of 1,460 rations unmet; two normal years rebuild a covering store. Most sensitive parameter: the unfavorable multiplier (0.60). Table: Development/Audits/F20A-ASSUMPTION-TABLE-2026-12-07.md. Final approval not requested yet; open: ration BVU anchor and hunger consequences.

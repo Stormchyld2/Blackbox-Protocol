@@ -902,6 +902,33 @@
   "desc": "The construction ladder cap is quietly raised in the audit evidence"
  },
  {
+  "id": "M103",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "CARRY_LOSS = D(\"0.10\")",
+  "new": "CARRY_LOSS = D(\"0.00\")",
+  "expect": "caught",
+  "desc": "Stored surplus no longer loses anything between harvests"
+ },
+ {
+  "id": "M104",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "short = max(D(0), need - avail)",
+  "new": "short = D(0)",
+  "expect": "caught",
+  "desc": "Unmet need is no longer recorded in consecutive-year runs"
+ },
+ {
+  "id": "M105",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "\"seed\": D(\"0.10\"), \"process\": D(\"0.05\"), \"storage\": D(\"0.05\")",
+  "new": "\"seed\": D(\"0.10\"), \"process\": D(\"0.00\"), \"storage\": D(\"0.05\")",
+  "expect": "caught",
+  "desc": "Grain processing loss silently removed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
