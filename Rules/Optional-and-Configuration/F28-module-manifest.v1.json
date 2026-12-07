@@ -509,8 +509,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md",
-          "blobSha": "b62b3ba5e5761dd32a3105b841a50a1aa7ff0d7f",
-          "version": "git:b62b3ba5e5761dd32a3105b841a50a1aa7ff0d7f"
+          "blobSha": "eae76a23b104ed61ef8544b0f075907db7dc6bc6",
+          "version": "git:eae76a23b104ed61ef8544b0f075907db7dc6bc6"
         }
       ]
     },
@@ -4318,7 +4318,7 @@
         },
         {
           "ruleId": "F22",
-          "version": "git:b62b3ba5e5761dd32a3105b841a50a1aa7ff0d7f",
+          "version": "git:eae76a23b104ed61ef8544b0f075907db7dc6bc6",
           "kind": "canonical-prerequisite"
         },
         {
