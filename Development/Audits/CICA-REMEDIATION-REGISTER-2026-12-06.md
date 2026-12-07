@@ -153,3 +153,7 @@ New `Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md` (Proposed, dollar
 ## R11 availability applied (2026-12-07)
 
 Creator decision 2026-12-07 applied: category defaults written to the 1,244 EXP products as Proposed with category, rule and source (`tools/integrity/r11_classify.py`, catalogue `availability_rules`); Dead Zone codes discarded; stock untouched. Mutations M52-M53; M46 retargeted.
+
+## D5 amendment (2026-12-07)
+
+F18B amended under the creator decision: five approved market states (x0.75 / x1.00 / x1.25 / x1.50 / x2.00) plus Unavailable, 4x4 route and local-supply matrix, x3 and x10 kept as exceptional crisis options, category-specific limits replacing the universal 4 and 1, 75% merchant rate as adjustable baseline with demand, funds and anti-exploit bounds; F17, F17A, F18, F18A references reconciled. Mutations M48-M50 retargeted, M54-M55 added. Not touched: GM-10 and GM-12 handbook-support files still quote the older x2-5 and x5-20 ranges (handbook scope, frozen).
