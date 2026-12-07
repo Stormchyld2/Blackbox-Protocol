@@ -338,7 +338,7 @@
   "id": "M39",
   "file": "tools/integrity/bvu_salvage.py",
   "op": "replace",
-  "old": "    cap = D(item_ref_bvu) * CONDITION[\"Poor\" if item_grade == \"Beyond Repair\" else item_grade]\n    return min(total, cap)",
+  "old": "    return min(total, D(item_ref_bvu))",
   "new": "    return total",
   "expect": "caught",
   "desc": "D13: remove the cap so dismantling can create value"
@@ -486,6 +486,51 @@
   "new": "        if False:",
   "expect": "caught",
   "desc": "D5: crisis pricing becomes available from any state at any factor"
+ },
+ {
+  "id": "M56",
+  "file": "tools/integrity/bvu_salvage.py",
+  "op": "replace",
+  "old": "\"standard\": {\"success\": True, \"share\": D(\"1\"), \"fragile\": \"one step\"}",
+  "new": "\"standard\": {\"success\": True, \"share\": D(\"1\"), \"fragile\": None}",
+  "expect": "caught",
+  "desc": "D13: standard extraction stops damaging fragile components"
+ },
+ {
+  "id": "M57",
+  "file": "tools/integrity/bvu_salvage.py",
+  "op": "replace",
+  "old": "UNVERIFIED = \"Poor\"",
+  "new": "UNVERIFIED = \"Good\"",
+  "expect": "caught",
+  "desc": "D13: unverified components valued above Poor"
+ },
+ {
+  "id": "M58",
+  "file": "tools/integrity/bvu_salvage.py",
+  "op": "replace",
+  "old": "        if self.dismantled:",
+  "new": "        if False:",
+  "expect": "caught",
+  "desc": "D13: an item can be dismantled repeatedly"
+ },
+ {
+  "id": "M59",
+  "file": "tools/integrity/dz_kits.py",
+  "op": "replace",
+  "old": "if not e[\"proposedItems\"]]  # the fully catalogue-priced kits only",
+  "new": "]",
+  "expect": "caught",
+  "desc": "D13: catalogue-only kit range again mixes partial values of equivalent-using kits"
+ },
+ {
+  "id": "M60",
+  "file": "tools/integrity/paper_scenarios.py",
+  "op": "replace",
+  "old": "    if k[\"unknownItems\"] == 0:",
+  "new": "    if k[\"unknownItems\"] == 0 and k[\"kitsAtOrAboveFundsTotal\"] == 0:",
+  "expect": "caught",
+  "desc": "S3c: kits valued at the funds turn the scenario into a failure again"
  },
  {
   "id": "C01",

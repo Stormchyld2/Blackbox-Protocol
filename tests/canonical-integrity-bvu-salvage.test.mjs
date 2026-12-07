@@ -18,21 +18,26 @@ test('no weight-based salvage anywhere: no per-pound scrap value, unidentified s
   assert.equal(ex['S-hazard-unsafe'].exact, '0');
 });
 
-test('degree of the dismantling check scales recovery with existing D4 grades only', () => {
+test('the check decides extraction, damage and quantity; undamaged components keep their verified condition', () => {
   const ex = Object.fromEntries(run('--examples').map((e) => [e.id, e]));
   assert.equal(ex['S-critical-failure'].exact, '0');
-  const v = ['S-failure', 'S-standard', 'S-strong', 'S-exceptional'].map((k) => Number(ex[k].exact));
+  assert.equal(ex['S-failure'].exact, '3.2500'); // half of the robust wire at Fair; fragile battery destroyed; bolts rounded down to 0
+  assert.equal(ex['S-standard'].exact, '10.5500'); // battery loses one step (Good to Fair); no automatic degrade of the others
+  assert.equal(ex['S-strong'].exact, '11.5500'); // battery keeps verified Good
+  assert.equal(ex['S-exceptional'].exact, ex['S-strong'].exact); // the check never adds contents
+  const v = ['S-failure', 'S-standard', 'S-strong'].map((k) => Number(ex[k].exact));
   assert.deepEqual(v, [...v].sort((a, b) => a - b));
-  assert.ok(v[0] > 0);
-  assert.equal(ex['S-standard'].exact, '6.8000'); // (10*1 + 2*1 + 5*1) x 0.40
-  assert.equal(ex['S-standard'].merchantPaysAtNormal, '5.00');
+  assert.equal(ex['S-keeps-condition'].exact, '20.0000'); // New functioning component from a beyond-repair item, not suppressed
+  assert.equal(ex['S-standard'].merchantPaysAtNormal, '8.00');
+  for (const t of ['| Failure | fails |', '| Standard success | succeeds |', 'keep their verified condition', 'never sets a condition', 'One dismantling per item', 'never exceeds the whole item\'s own reference BVU at New condition']) assert.ok(doc.includes(t), t);
 });
 
-test('exploit bounds: cap at the item, dismantle never beats intact, repeats never increase, running total binds', () => {
+test('exploit bounds: cap at the item at New, dismantle never beats intact, no second dismantling, running total binds', () => {
   const x = run('--exploits');
-  assert.equal(x.inflatedComponentsCappedAtItem, '8.5000');
+  assert.equal(x.inflatedComponentsCappedAtItem, '10.00');
   assert.ok(Number(x.dismantleVsIntactCritical.dismantled) <= Number(x.dismantleVsIntactCritical.intact));
-  assert.equal(x.repeatedProcessingNeverIncreases, true);
+  assert.equal(x.secondDismantleRefused, true);
+  assert.equal(x.functioningComponentFromWreck, '20.0000');
   assert.equal(x.splitSalesCappedByRunningTotal, '40.00');
   assert.equal(x.oneBigSaleCapped, '40.00');
   assert.equal(x.afterCapacityNoFurtherPurchase, '0.00');

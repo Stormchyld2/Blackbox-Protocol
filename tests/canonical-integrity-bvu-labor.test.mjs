@@ -38,7 +38,15 @@ test('validation table matches the arithmetic and concerns are reported without 
 test('labor model is Dead Zone only and F18 states the rule', () => {
   assert.match(doc, /\*\*Dead Zone only\.\*\*/);
   assert.match(doc, /Labor is never added to the price of a finished catalogue item/);
-  assert.match(f18, /Dead Zone labor valuation \(creator-approved baselines, 2026-12-06\)/);
+  assert.match(f18, /Dead Zone labor valuation \(creator-approved baselines, 2026-12-06; level mapping, eight-active-hour accounting unit and rounding approved 2026-12-07\)/);
   const sl = f18.slice(f18.indexOf('Signal Lost:'), f18.indexOf('Dead Zone: **100 BVU**'));
   assert.doesNotMatch(sl, /BVU/);
+});
+
+test('mapping, eight-hour unit and rounding are recorded as creator-approved; classification follows the work; monthly finances stay unresolved', () => {
+  assert.match(doc, /creator-approved \(rates 2026-12-06; mapping, unit and rounding 2026-12-07\)/);
+  assert.doesNotMatch(doc, /\(P\)/);
+  assert.match(doc, /not the worker's job title or highest qualification/);
+  assert.match(doc, /monthly finances and living-expense procedures/);
+  assert.match(f18, /not the worker's highest qualification/);
 });

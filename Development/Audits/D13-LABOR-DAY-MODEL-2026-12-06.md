@@ -1,6 +1,6 @@
 # D13 — Dead Zone labor-day valuation model (2026-12-06)
 
-**Status.** The five rates are creator-approved labor-only baselines. The level mapping, the labor-day length and the settlement rules below are the reconciliation work that applies them; they are marked **(P)** where they add a mapping the creator has not yet seen. Every number is derived by `tools/integrity/bvu_labor.py` and pinned by `tests/canonical-integrity-bvu-labor.test.mjs`. **Dead Zone only.** Signal Lost and Blackbox Protocol labor stays in their dollar economies (F18); no BVU appears there. No rate has been changed.
+**Status.** The five rates, the competency-level mapping, the eight-active-hour accounting unit, fractional-hour valuation and final engagement-level rounding are **creator-approved (rates 2026-12-06; mapping, unit and rounding 2026-12-07)**. Every number is derived by `tools/integrity/bvu_labor.py` and pinned by `tests/canonical-integrity-bvu-labor.test.mjs`. **Dead Zone only.** Signal Lost and Blackbox Protocol labor stays in their dollar economies (F18); no BVU appears there. No rate has been changed or silently rebalanced.
 
 ## 1. Rates (labor only, BVU per labor day)
 
@@ -12,11 +12,11 @@
 | IV (advanced) | Advanced technical | 8.00 | 1 |
 | V (mastery) | Specialist professional | 12.00 | 1.5 |
 
-**(P) Level mapping.** The tier follows the canonical competency level (I–V, DESIGN-NOTES Competencies) of the lead competency the work actually requires, not the worker's job title: a skilled trade worker doing carrying is paid as unskilled for that work. The 50 Core recipes in `CRAFTING-RECIPES-CORE.json` require levels I and II only, so they price at the first two tiers.
+**Level mapping (approved 2026-12-07).** The tier follows the canonical competency level (I–V, DESIGN-NOTES Competencies) of the lead competency the work actually requires, not the worker's job title or highest qualification: a skilled trade worker doing carrying is paid as unskilled for that work. The 50 Core recipes in `CRAFTING-RECIPES-CORE.json` require levels I and II only, so they price at the first two tiers.
 
 ## 2. Reconciliation with time and work procedures
 
-- **One labor day = 8 labor hours of active work** **(P)**: the accounting unit of F21 recipes (labor minutes and labor hours). It is a valuation unit, **not an entitlement**: F11 section 6 says available active time is the interval minus sleep, duties, travel, recovery and other exclusive commitments, with no universal daily allowance, and an actor cannot allocate overlapping exclusive work.
+- **One labor day = 8 labor hours of active work** (approved 2026-12-07 as the accounting unit): the accounting unit of F21 recipes (labor minutes and labor hours). It is a valuation unit, **not an entitlement**: F11 section 6 says available active time is the interval minus sleep, duties, travel, recovery and other exclusive commitments, with no universal daily allowance, and an actor cannot allocate overlapping exclusive work.
 - **Fractional and hourly valuation.** Value = rate × hours ÷ 8 at full precision (0.25, 0.375, 0.625, 1, 1.5 BVU per hour). Part-hours are allowed; nothing is rounded until the final transaction.
 - **One engagement, one transaction.** Pay for one engagement (a job, a day, a week) is summed at full precision and rounded once at the quarter-BVU, half up (D4/D13). Paying hour by hour would round each hour separately and inflate pay (general experienced: 4.00 BVU for eight single-hour payments against 3.00 for the day), so it is not the procedure.
 - **No double counting.** Labor is never added to the price of a finished catalogue item (the ladder already prices finished goods). Labor-only value covers services and the labor of a project; **materials, consumables, equipment use, facility use and transport are separate charges**. Concurrent workers are paid for their own hours; F11 counts the elapsed clock as the union of concurrent intervals, not the sum, and payment follows each worker's own exclusive hours.
@@ -48,3 +48,7 @@ Days of labor to afford a ladder item (one labor-day rate; see `--validate` for 
 3. Unskilled labor has almost no surplus above subsistence, while the 100 BVU starting funds equal fifty days of such work: starting funds may be generous relative to earning power. K = 4 was approved as a baseline, not as proof of balance, so this is recorded for the F36 calibration.
 4. **Not validated:** agricultural output, livestock yield, and production costs (no Dead Zone yields or recipes exist in canon). These check against this model only after the agriculture and crafting blocks.
 5. Dead Zone monthly finances: F18's monthly pay-less-lifestyle step is dollar-based and has no Dead Zone BVU equivalent yet; this is an open item for the agriculture/property block, not a creator decision.
+
+## 5. Recorded for the appropriate reconciliation block (2026-12-07)
+
+Economic validation continues against agriculture, livestock, manufacturing, repairs, construction, settlement demand, merchant purchasing capacity and subsistence. **Unresolved, not decided here:** Dead Zone monthly finances and living-expense procedures (no monthly BVU step, yields or recipes exist in canon); they belong to the agriculture, property and economy reconciliation blocks. Rates are not to be rebalanced silently; any change goes through a creator decision.
