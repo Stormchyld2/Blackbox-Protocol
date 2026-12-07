@@ -243,3 +243,6 @@ Author opened a dedicated block. Audit only: Development/Audits/CONSTRUCTION-MAT
 
 ## F22B lease validation (2026-12-07)
 Author deferred approval of the lease formula until costs, upkeep, valuation and materials reconcile. Validated against four Dead Zone examples (family house, restaurant, barn, industrial hall) with Proposed F22D hours and F22C upkeep: Development/Audits/F22B-LEASE-VALIDATION-2026-12-07.md. The formula is a constant 20% of replacement cost a year, cannot distinguish uses, makes upkeep half the lease, and costs a level III worker 45% of usable days for a house; replacement cost is a labor-only lower bound; Core and Signal Lost cannot be computed (no wage, material or land anchor). F22B lease formula remains not approved; four options recorded, none chosen.
+
+## Comprehensive audit (2026-12-07)
+Development/Audits/COMPREHENSIVE-AUDIT-2026-12-07.md with evidence tool tools/integrity/comprehensive_audit.py. Verdict: not complete. 71 documents classified (9 approved canonical, 49 awaiting author approval); 19 paper scenarios 16 PASS, 3 FLAG (C5b, C9a, S3c); disclosure scan 440 files, no leaks, EX-06 to EX-15 under review; two GM-authority placeholders remain (F22A starting-asset wording; 173 Dead Zone local candidates), the second needs an author decision; no human playtest has been run. All findings stay open.

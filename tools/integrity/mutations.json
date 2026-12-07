@@ -1055,6 +1055,24 @@
   "desc": "The lease formula is marked approved in the validation report"
  },
  {
+  "id": "M120",
+  "file": "tools/integrity/comprehensive_audit.py",
+  "op": "replace",
+  "old": "\"data/dead-zone/DEAD-ZONE-CATALOGUE.json\": r\"production and actual availability remain GM-established\"",
+  "new": "\"data/dead-zone/DEAD-ZONE-CATALOGUE.json\": r\"production and actual availability remain GM-establishedX\"",
+  "expect": "caught",
+  "desc": "The Dead Zone local-candidate placeholder count is hidden from the audit"
+ },
+ {
+  "id": "M121",
+  "file": "Development/Audits/COMPREHENSIVE-AUDIT-2026-12-07.md",
+  "op": "replace",
+  "old": "**the paper rules are not complete.**",
+  "new": "**the paper rules are complete.**",
+  "expect": "caught",
+  "desc": "The audit report declares the rules complete"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
