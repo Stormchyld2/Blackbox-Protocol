@@ -1,0 +1,257 @@
+{
+ "status": "proposed resolution; S4 stays BLOCKED until D10 and D11 are approved",
+ "recipes": 50,
+ "runnable": 23,
+ "specialistToolsUsed": 12,
+ "recipesBlockedByTool": 26,
+ "toolsWithPlaceholderAvailability": 12,
+ "toolsWithAdequateSubstitute": 1,
+ "blockedByCompetency": [
+  {
+   "recipe": "CR-BP-045",
+   "name": "Prepared-wax candle batch",
+   "needs": "a governing competency (D10)",
+   "tools": [
+    "CT-015"
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "CT-001",
+   "name": "Leatherworking hand tool set",
+   "discipline": "CRD-04",
+   "recipes": [
+    "CR-BP-014",
+    "CR-BP-015",
+    "CR-BP-016"
+   ],
+   "priceCents": 3999,
+   "weightOz": 24,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-002",
+   "name": "Textile shears and measuring set",
+   "discipline": "CRD-05",
+   "recipes": [
+    "CR-BP-017",
+    "CR-BP-018",
+    "CR-BP-020"
+   ],
+   "priceCents": 2499,
+   "weightOz": 16,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-003",
+   "name": "Household sewing machine",
+   "discipline": "CRD-05",
+   "recipes": [
+    "CR-BP-020"
+   ],
+   "priceCents": 15999,
+   "weightOz": 192,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "specialist_power",
+   "proposedAvailability": "C/Ra",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-005",
+   "name": "Pottery hand tool set",
+   "discipline": "CRD-13",
+   "recipes": [
+    "CR-BP-042",
+    "CR-BP-043"
+   ],
+   "priceCents": 2499,
+   "weightOz": 12,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-007",
+   "name": "Basket weaving tool set",
+   "discipline": "CRD-16",
+   "recipes": [
+    "CR-BP-049"
+   ],
+   "priceCents": 2999,
+   "weightOz": 16,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-009",
+   "name": "Food preparation scale",
+   "discipline": "CRD-09",
+   "recipes": [
+    "CR-BP-029",
+    "CR-BP-030",
+    "CR-BP-031",
+    "CR-BP-032",
+    "CR-BP-033",
+    "CR-BP-034",
+    "CR-BP-035"
+   ],
+   "priceCents": 2499,
+   "weightOz": 24,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": "EXP-1052",
+    "name": "Shipping scale, 25 lb capacity",
+    "verdict": "adequate for mass measurement; the tool's scope is mass measurement with no automatic food safety"
+   }
+  },
+  {
+   "id": "CT-010",
+   "name": "Food fermentation vessel set",
+   "discipline": "CRD-10",
+   "recipes": [
+    "CR-BP-034",
+    "CR-BP-035"
+   ],
+   "priceCents": 3999,
+   "weightOz": 48,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-012",
+   "name": "Manual soil sieve",
+   "discipline": "CRD-11",
+   "recipes": [
+    "CR-BP-036"
+   ],
+   "priceCents": 2499,
+   "weightOz": 32,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-013",
+   "name": "Animal feed scoop and measuring pail",
+   "discipline": "CRD-12",
+   "recipes": [
+    "CR-BP-040",
+    "CR-BP-041"
+   ],
+   "priceCents": 2499,
+   "weightOz": 32,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": "TL-0064",
+    "name": "Manual grain scoop",
+    "verdict": "partial: covers the scoop, not the measuring pail; not a full equivalent"
+   }
+  },
+  {
+   "id": "CT-014",
+   "name": "Nonstructural masonry hand tool set",
+   "discipline": "CRD-15",
+   "recipes": [
+    "CR-BP-047",
+    "CR-BP-048"
+   ],
+   "priceCents": 4999,
+   "weightOz": 64,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-015",
+   "name": "Prepared-base craft mold set",
+   "discipline": "CRD-14",
+   "recipes": [
+    "CR-BP-044",
+    "CR-BP-045"
+   ],
+   "priceCents": 1999,
+   "weightOz": 16,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "durable_general",
+   "proposedAvailability": "C/C",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  },
+  {
+   "id": "CT-016",
+   "name": "Workshop bench anvil",
+   "discipline": "CRD-02",
+   "recipes": [
+    "CR-BP-006",
+    "CR-BP-007",
+    "CR-BP-008",
+    "CR-BP-009"
+   ],
+   "priceCents": 19999,
+   "weightOz": 800,
+   "currentAvailability": "GM-established",
+   "currentAvailabilityIsPlaceholder": true,
+   "proposedRule": "facility_specialist_vehicle",
+   "proposedAvailability": "R/Ra",
+   "substitution": {
+    "candidate": null,
+    "verdict": "no catalogued equivalent"
+   }
+  }
+ ]
+}

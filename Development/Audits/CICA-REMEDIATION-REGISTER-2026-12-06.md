@@ -177,3 +177,7 @@ Creator direction applied: the nine archetypes are in the definitive Dead Zone c
 ## Occupation kit holistic review (2026-12-07)
 
 All 121 Dead Zone kits reviewed (`tools/integrity/dz_occupations.py`, report `DZ-OCCUPATION-KIT-REVIEW-2026-12-07.md`): 76 with Rare, 121 with Restricted, 27 with a laptop, 2 at or above 100 BVU (provisional). No item removed; kits stay free; S3c stays FLAG. Findings (proposed): 53 kits with a cross-skill item, 44 kits whose electric items depend on external power, three flexible occupations without a baseline competency. Dependencies handed to the crafting and power reconciliation. Tests 706, mutations M70 to M72 caught.
+
+## S4 dependency analysis (2026-12-07)
+
+S4 blockers identified exactly (`tools/integrity/crafting_s4.py`, `S4-DEPENDENCY-RESOLUTION-2026-12-07.md`): 12 specialist `CT-` tools block 26 recipes (all carry the placeholder availability "GM-established"; one has an adequate catalogued equivalent) and CR-BP-045 has no competency. Resolution proposed (add the tools as Proposed records with R11 category availability; remove or assign CR-BP-045). S4 stays BLOCKED pending creator approval of D10 and D11.

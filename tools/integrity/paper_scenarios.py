@@ -98,7 +98,7 @@ def s4():
             blocked.append(r["id"]); continue
         missing = [t for t in r["tools"] if t not in owned_ids]
         (no_tool if missing else runnable).append((r["id"], missing))
-    detail = f"{len(recipes)} Core recipes: {len(runnable)} runnable from catalogued tools and packaged materials, {len(no_tool)} need a specialist tool that is not in the authoritative catalogue (D11), {len(blocked)} blocked by a missing governing competency (D10: {', '.join(blocked)})."
+    detail = f"{len(recipes)} Core recipes: {len(runnable)} runnable from catalogued tools and packaged materials, {len(no_tool)} need a specialist tool that is not in the authoritative catalogue (D11), {len(blocked)} blocked by a missing governing competency (D10: {', '.join(blocked)}). Dependencies are analysed and a resolution is proposed in Development/Audits/S4-DEPENDENCY-RESOLUTION-2026-12-07.md; S4 stays BLOCKED until D10 and D11 are approved."
     rec("S4", "Core crafting recipes: tools and materials obtainable at the table", "BLOCKED" if no_tool or blocked else "PASS", detail)
     results[-1]["runnable"] = len(runnable); results[-1]["needTool"] = len(no_tool); results[-1]["blocked"] = len(blocked)
 
