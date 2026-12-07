@@ -419,17 +419,17 @@
   "id": "M48",
   "file": "tools/integrity/sl_market.py",
   "op": "replace",
-  "old": "\"Short\": D(\"3\")",
-  "new": "\"Short\": D(\"6\")",
+  "old": "\"Shortage\": D(\"1.50\")",
+  "new": "\"Shortage\": D(\"1.75\")",
   "expect": "caught",
-  "desc": "D5: Short factor leaves the F18 range"
+  "desc": "D5: Shortage factor leaves the approved progression"
  },
  {
   "id": "M49",
   "file": "tools/integrity/sl_market.py",
   "op": "replace",
-  "old": "(\"Cut\", \"None\"): \"Unavailable\"",
-  "new": "(\"Cut\", \"None\"): \"Scarce\"",
+  "old": "\"Cut\": (\"Limited\", \"Shortage\", \"Critical\", \"Unavailable\")",
+  "new": "\"Cut\": (\"Limited\", \"Shortage\", \"Critical\", \"Critical\")",
   "expect": "caught",
   "desc": "D5: Cut route with no local supply still sells"
  },
@@ -468,6 +468,24 @@
   "new": "\"Mobile medical clinic van\", \"Light box truck\"}",
   "expect": "caught",
   "desc": "R11: an ordinary vehicle is reclassified as a specialist vehicle"
+ },
+ {
+  "id": "M54",
+  "file": "tools/integrity/sl_market.py",
+  "op": "replace",
+  "old": "HOUSEHOLD_DAYS = {\"Surplus\": None, \"Normal\": None, \"Limited\": 14, \"Shortage\": 7, \"Critical\": 3}",
+  "new": "HOUSEHOLD_DAYS = {\"Surplus\": None, \"Normal\": None, \"Limited\": 4, \"Shortage\": 4, \"Critical\": 1}",
+  "expect": "caught",
+  "desc": "D5: a universal four-and-one weekly limit replaces the category limits"
+ },
+ {
+  "id": "M55",
+  "file": "tools/integrity/sl_market.py",
+  "op": "replace",
+  "old": "        if st != \"Critical\" or D(crisis) not in CRISIS:",
+  "new": "        if False:",
+  "expect": "caught",
+  "desc": "D5: crisis pricing becomes available from any state at any factor"
  },
  {
   "id": "C01",

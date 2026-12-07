@@ -2385,7 +2385,7 @@
   },
   {
    "path": "Rules/World-Systems/F17-Equipment-and-Inventory.md",
-   "minBytes": 6146,
+   "minBytes": 6258,
    "headings": [
     "F17 Equipment and Inventory",
     "Item and stock model",
@@ -2399,7 +2399,7 @@
   },
   {
    "path": "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md",
-   "minBytes": 7219,
+   "minBytes": 7397,
    "headings": [
     "F17A Availability codes and era access",
     "Availability codes",
@@ -2408,7 +2408,7 @@
   },
   {
    "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-   "minBytes": 13618,
+   "minBytes": 13781,
    "headings": [
     "F18 Economics and Trade",
     "Markets and value",
@@ -2424,15 +2424,14 @@
   },
   {
    "path": "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md",
-   "minBytes": 4012,
+   "minBytes": 7083,
    "headings": [
     "F18B Signal Lost market procedure and GM worksheet",
-    "1. Market state (set once per market and supply category)",
+    "1. Market state (per market and supply category)",
     "2. Price",
-    "3. Selling to a market",
-    "4. Availability, access and stock",
-    "5. Restock and the weekly cycle",
-    "6. GM worksheet",
+    "3. Purchase and rationing limits by category",
+    "4. Selling to a market",
+    "5. GM worksheet",
     "Validation cases (all in dollars)"
    ]
   },
