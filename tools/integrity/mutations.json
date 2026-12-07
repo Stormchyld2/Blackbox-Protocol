@@ -830,6 +830,33 @@
   "desc": "A new reference from a player-reachable file to GM-classified material is silently accepted"
  },
  {
+  "id": "M95",
+  "file": "tools/integrity/proposed_classes.py",
+  "op": "replace",
+  "old": "put(RA, \"creator\", \"Proposed by this audit under creator decisions; numbers need creator approval.\",",
+  "new": "put(AC, \"creator\", \"Proposed by this audit under creator decisions; numbers need creator approval.\",",
+  "expect": "caught",
+  "desc": "Proposed rules written by this audit are classified as approved canonical content"
+ },
+ {
+  "id": "M96",
+  "file": "tools/integrity/proposed_classes.py",
+  "op": "replace",
+  "old": "put(SU, \"inventory owner\", \"Legacy per CATALOGUE-AUTHORITY-INDEX.md: superseded by the two authoritative catalogues; kept as provenance.\", \"World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json\", ",
+  "new": "put(AC, \"inventory owner\", \"Legacy per CATALOGUE-AUTHORITY-INDEX.md: superseded by the two authoritative catalogues; kept as provenance.\", \"World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json\", ",
+  "expect": "caught",
+  "desc": "A legacy superseded catalogue file is promoted to approved canonical"
+ },
+ {
+  "id": "M97",
+  "file": "tools/integrity/proposed_classes.py",
+  "op": "replace",
+  "old": "put(RR, \"creator\", \"Scarcity wording disagrees with the authoritative F18B (publication register PR-002); handbook text is frozen.\", \"Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md\")",
+  "new": "",
+  "expect": "caught",
+  "desc": "A proposed document is left unclassified"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

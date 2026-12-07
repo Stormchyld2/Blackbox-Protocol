@@ -211,3 +211,7 @@ Block C audit: capacity, upkeep, decay, service rating, review interval and dema
 ## D15 disclosure (2026-12-07)
 
 Block D (`tools/integrity/disclosure_surfaces.py`, `D15-DISCLOSURE-RECONCILIATION-2026-12-07.md`): the existing gate passes; a wider lexical audit (all extensions, PDF text, paths, variants, GM-link ratchet of 11 references in 5 files, all 21 GM-classified files gm_only) found no leak and no growth. EX-06 to EX-15 remain under_review: classification belongs to the creator and the Global History owner (recommendations recorded, nothing decided); PR #50 stays suspended. Not covered: semantic disclosure, built handbooks, website and software runtime output. Not declared complete.
+
+## Proposed-document classification (2026-12-07)
+
+Block E (`tools/integrity/proposed_classes.py`, `PROPOSED-DOCUMENT-CLASSIFICATION-2026-12-07.md`): 68 documents classified individually: 9 approved canonical (approval recorded in their own headers), 6 require reconciliation, 46 require author approval, 3 superseded (legacy catalogue files per the authority index), 0 rejected (no creator ruling), 4 reference-only. Nothing promoted. Findings: two documents are both named F18B; CRAFTING-RECIPES-CORE.json header is stale; the glossary must track new Proposed rules once approved. Unresolved author decisions remain in this register and the creator-decision briefs.

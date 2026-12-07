@@ -1,0 +1,424 @@
+{
+ "status": "classification record; records existing approvals, promotes nothing",
+ "summary": {
+  "documents": 68,
+  "approved_canonical": 9,
+  "requires_reconciliation": 6,
+  "requires_author_approval": 46,
+  "superseded": 3,
+  "rejected": 0,
+  "reference_only": 4,
+  "unclassified": [],
+  "classifiedButNotProposed": []
+ },
+ "documents": {
+  "Adventures/Core/BRIAR-HOLLOW-DESIGN-NOTES.md": {
+   "class": "reference_only",
+   "decisionOwner": "auditor",
+   "rationale": "Verbatim extracts of the world foundation kept as design notes, not an independent source.",
+   "headerEvidence": "Proposed, as in source. Verbatim extracts from `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md`; original retained. Separate concept from the approved Zero"
+  },
+  "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Expanded draft. Supplements `05-CORPORATE-HISTORY.md`, `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` and `World/Setting/ORGANIZATIONS.md`; replaces none of them"
+  },
+  "History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Working organizational dossier and F23 integration plan. Existing corporate leadership, governance, ownership and ORG-01 through ORG-04 identities are preserved"
+  },
+  "History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Expanded draft. Supplements `06-EVERYDAY-LIFE-AND-CULTURE.md`; does not replace it. Items marked **(proposed)** are new and editable. Fictional media names stil"
+  },
+  "History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Header: proposed setting canon for editorial approval.",
+   "headerEvidence": "Proposed setting canon for editorial approval; not yet a replacement for existing repository canon."
+  },
+  "History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "GM-facing proposed canon for review; never player-facing.",
+   "headerEvidence": "Proposed GM-facing canon for review, not a modification of existing game mechanics"
+  },
+  "History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md": {
+   "class": "reference_only",
+   "decisionOwner": "Global History owner",
+   "rationale": "Planning notes that capture directions, not canon.",
+   "headerEvidence": "Planning notes, 2026-11-28. Captures creator-approved directions and proposed development topics; not a completed history, new canon event register or authoriza"
+  },
+  "History/Reference/CORE-SETTING-CANON-DECISIONS.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: the decisions are approved; newly proposed incidents in other drafts stay provisional.",
+   "headerEvidence": "The **decisions** below are approved; any newly proposed named incidents/NPCs in other drafts remain provisional until reconciled."
+  },
+  "History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Expanded draft. This document builds on `01-GLOBAL-EVENTS.md`, which it supplements and does not replace. It sits beside the full player-safe manuscript, `Histo"
+  },
+  "History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Expanded draft. Supplements `02-NOTABLE-PEOPLE.md` and the people sections of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`; replaces neither. The manus"
+  },
+  "History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Expanded draft. Supplements `03-CONFLICTS-AND-INCIDENTS.md` and the Core manuscript; replaces neither. The manuscript wins any conflict. Details marked **(propo"
+  },
+  "History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Expanded draft. Supplements `04-HISTORICAL-LOCATIONS.md`, the places section of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `World/Setting/CORE-WORLD"
+  },
+  "History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md": {
+   "class": "requires_reconciliation",
+   "decisionOwner": "Global History owner",
+   "rationale": "Creative direction approved, but dates and local names are working continuity pending era chronology; also exception EX-12 under review.",
+   "headerEvidence": "Approved creative direction; detailed dates and local names are working continuity pending full era chronology reconciliation."
+  },
+  "History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
+   "headerEvidence": "Expanded draft. This document builds on `07-SIGNAL-LOST-HISTORY.md`, which it supplements and does not replace. Approved dates and story direction are used as w"
+  },
+  "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: F07.1 approved 2026-12-01; the subsections implement it and carry the canonical numbers.",
+   "headerEvidence": "F07.1 approved by Jason 2026-12-01; these subsections implement it and carry the canonical numbers. Catalogue-level examples and playtest acceptance (F36) are s"
+  },
+  "Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Recipes, materials and purchase references are proposed; D10/D11 accepted at validation status only, D8 recipe approval pending.",
+   "headerEvidence": "proposed crosswalk; no inventory or price changes"
+  },
+  "Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Recipes, materials and purchase references are proposed; D10/D11 accepted at validation status only, D8 recipe approval pending.",
+   "headerEvidence": "proposed content; no new mechanics or prices"
+  },
+  "Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Recipes, materials and purchase references are proposed; D10/D11 accepted at validation status only, D8 recipe approval pending.",
+   "headerEvidence": "proposed quote reference; 85 material profiles, 15 retained specialty tool candidates, one retired duplicate; not active SKU additions"
+  },
+  "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json": {
+   "class": "requires_reconciliation",
+   "decisionOwner": "auditor",
+   "rationale": "Header still says 49 proposed and one blocked; CR-BP-045 is now mapped to DZ-G-096 and the header is stale. Recipe approval (D8) remains the creator's.",
+   "headerEvidence": "proposed Core recipe draft; 49 proposed, one blocked; no new mechanics; not production or playtest certified"
+  },
+  "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md": {
+   "class": "requires_reconciliation",
+   "decisionOwner": "creator",
+   "rationale": "Design direction approved but numerical defaults proposed, and its F18B name collides with the Signal Lost F18B market procedure.",
+   "headerEvidence": "Owner-directed Core financial feature, 2026-12-03. Design direction approved; numerical defaults below are proposed working defaults pending explicit numerical "
+  },
+  "Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Publication concept approved; the data authority lies elsewhere and the book text awaits approval.",
+   "headerEvidence": "Approved publication concept; **working 145-item game-reference catalogue and Core equipment draft exist**, but the Equipment Compendium is not a finished, play"
+  },
+  "Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "manuscript workstream",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest.",
+   "headerEvidence": "Quick Start tutorial, revised 2026-12-06 after review (see `Development/Audits/QUICKSTART-TUTORIAL-REVIEW-2026-12-06.md`). Scope approved; print layout, artwork"
+  },
+  "Publications/Quick-Start-Rules/QUICK-START-RULES.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "manuscript workstream",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest.",
+   "headerEvidence": "Creator-approved scope; manuscript development and release verification pending. This existing publication directory is retained to avoid duplicate outlines."
+  },
+  "Publications/Zero-Day/Manuscript/DEAD-AIR.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "manuscript workstream",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest.",
+   "headerEvidence": "Proposed, playtest required.** GM manuscript, not player-facing. Fictional contemporary adventure in Calder County, March 2026. Based on the approved `Developme"
+  },
+  "Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "manuscript workstream",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest.",
+   "headerEvidence": "Proposed, playtest required.** Player-facing extracts of the GM-13 kit. All names and documents are fictional. GM keeps the original reliability notes and relea"
+  },
+  "Resources/GM-Support/GM-11-RANDOM-TABLES-AND-GENERATORS.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed GM aid awaiting approval and playtest.",
+   "headerEvidence": "Proposed GM aid; no new mechanics.** Original tables for the GM, using one D20 each (the same die the game already uses for harm and initiative). Rolls are insp"
+  },
+  "Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md": {
+   "class": "requires_reconciliation",
+   "decisionOwner": "creator",
+   "rationale": "Scarcity wording disagrees with the authoritative F18B (publication register PR-002); handbook text is frozen.",
+   "headerEvidence": "Proposed GM guidance.** Companion to F10 (advancement), F17 (equipment), F18 (economics), F22, F23, F24 and F26, and to GM-10 (finances). Amounts are Proposed a"
+  },
+  "Resources/GM-Support/GM-13-HANDOUTS-AND-PROPS.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed GM aid awaiting approval and playtest.",
+   "headerEvidence": "Proposed GM aid; no new mechanics.** Companion to F15 (clue routes), F26 (adventure design), `Development/ZERO-DAY-BRIEF.md` and GM-11. It says how to make and "
+  },
+  "Resources/GM-Support/GM-16-SESSION-ZERO.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed GM aid awaiting approval and playtest.",
+   "headerEvidence": "Proposed, playtest required.** The approved questions and campaign agreement are owned by Rules/CANON-AND-SESSION-ZERO.md; this aid preserves them verbatim. F03"
+  },
+  "Resources/GM-Support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed GM aid awaiting approval and playtest.",
+   "headerEvidence": "approved scope, proposed publication guidance. Block 7.1. R04 owns the optional D20: declare independent uncertainty before D100; 1–3 major complication, 4–7 mi"
+  },
+  "Resources/Reference/MISSION-BOARDS.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Core and Signal Lost boards approved, Dead Zone board still proposed.",
+   "headerEvidence": "**Core and Signal Lost mission boards approved by project owner 2026-11-25; Dead Zone board remains proposed pending approval.** A mission board presents choice"
+  },
+  "Resources/Reference/RANDOM-TABLES.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed GM aid awaiting approval and playtest.",
+   "headerEvidence": "Proposed"
+  },
+  "Resources/Reference/SUPPORTING-CONTENT.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: approved by Jason 2026-11-25.",
+   "headerEvidence": "**Approved by Jason 2026-11-25 (proceed with adventure seeds, vehicle records, event tables, homebrew data formats and artwork briefs, reusing existing record f"
+  },
+  "Rules/Characters/F07B-Languages.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed, playtest required.",
+   "headerEvidence": "Proposed, playtest required.** Player-facing restatement of DESIGN-NOTES §3.3, the authoritative language specification. No new numerical calibration or general"
+  },
+  "Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed, playtest required.",
+   "headerEvidence": "scope approved by Jason; working procedures proposed for tabletop playtest. F07A, F10, F11, F16, F17, F18, F21–24 remain the authorities for their mechanics. No"
+  },
+  "Rules/Foundation/F01-GAME-IDENTITY.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: approved design philosophy (reconciled 2026-11-27).",
+   "headerEvidence": "(reconciled 2026-11-27):** Approved design philosophy. Detailed mechanics now reside in the current F07–F28 rules and Design Notes; historical development-order"
+  },
+  "Rules/GLOSSARY-AND-RULES-INDEX.md": {
+   "class": "requires_reconciliation",
+   "decisionOwner": "auditor",
+   "rationale": "Definitions approved but its Proposed references must track the new Proposed rules (F17B, F18B, F20A, F22B, Resolve).",
+   "headerEvidence": "**Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate DESIGN-NOTES and add no rules. Update this file wh"
+  },
+  "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Resolve is an optional module: Proposed and disabled in every preset; the reference model is not final approval.",
+   "headerEvidence": "# F28A — Hero Resource Decision and the Optional Resolve Module  Fictional tabletop reference. Companion to F28 (complexity and optional rules), R02 (retries an"
+  },
+  "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue (`data/dead-zone/DEAD-ZONE-CATALOGUE.json`, reference basel"
+  },
+  "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "Proposed (P). First written 2026-12-07 (D5); amended the same day under the creator's decisions, which fixed the five-state price progression and the market-sta"
+  },
+  "Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed, playtest required.",
+   "headerEvidence": "scope approved by Jason; working applications proposed for tabletop playtest. R01–R06, F11, F15, F16, F19, F20, F23 and F26 remain authoritative. No new skill, "
+  },
+  "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Written under the creator's direction of 2026-12-07 (block B) to make agriculture executable. It answers decision D2 with the r"
+  },
+  "Rules/World-Systems/F22A-Property-and-Headquarters.md": {
+   "class": "requires_reconciliation",
+   "decisionOwner": "auditor",
+   "rationale": "Approved scope, but 'The GM approves any starting asset' is a GM-authority placeholder; F22B proposes the replacement.",
+   "headerEvidence": "scope and optional business demand generation (2026-11-30) approved by Jason; other working procedures remain proposed, playtest required. An application of F17"
+  },
+  "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Written under the creator's direction of 2026-12-07 (block C) to close the acquisition, ownership, rental and operating-cost ga"
+  },
+  "World/Characters/CHARACTER-COMPANION.md": {
+   "class": "reference_only",
+   "decisionOwner": "auditor",
+   "rationale": "Software companion concept; software is out of scope.",
+   "headerEvidence": "user requested standalone Windows and Android companion; name, UI organization and implementation details proposed under delegation. No software implemented. Ex"
+  },
+  "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json": {
+   "class": "superseded",
+   "decisionOwner": "inventory owner",
+   "rationale": "Legacy per CATALOGUE-AUTHORITY-INDEX.md: superseded by the two authoritative catalogues; kept as provenance.",
+   "headerEvidence": "Proposed new tool SKUs; estimated game values; no new mechanics"
+  },
+  "World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json": {
+   "class": "superseded",
+   "decisionOwner": "inventory owner",
+   "rationale": "Legacy per CATALOGUE-AUTHORITY-INDEX.md: superseded by the two authoritative catalogues; kept as provenance.",
+   "headerEvidence": "Proposed R9 overlay; existing F12B profiles only, no new mechanics or automatic approval"
+  },
+  "World/Equipment-and-Commerce/MARKETPLACE-TOOLS-EXPANSION.md": {
+   "class": "reference_only",
+   "decisionOwner": "inventory owner",
+   "rationale": "Merchandising and authoring plan, not a data authority.",
+   "headerEvidence": "proposed expansion, 2026-11-25. This is a merchandising and product-authoring plan, **not** a claim that the additional SKUs already exist. All measurements in "
+  },
+  "World/Equipment-and-Commerce/RETAIL-EXPANSION-DRAFT.json": {
+   "class": "superseded",
+   "decisionOwner": "inventory owner",
+   "rationale": "Legacy per CATALOGUE-AUTHORITY-INDEX.md: superseded by the two authoritative catalogues; kept as provenance.",
+   "headerEvidence": "Proposed initial expansion; prices and masses are authoring estimates, not market quotations. Cross-listings require brand exclusivity review. New archetype map"
+  },
+  "World/Equipment-and-Commerce/RETAILER-REGISTRY.json": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: approved retailer names; inventory targets are planning targets only, not stock.",
+   "headerEvidence": "Approved retailer names; new inventory targets are planning targets, not existing stock. New histories and ownership pending history reconciliation."
+  },
+  "World/Equipment-and-Commerce/STARTING-INVENTORIES.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: approved by Jason 2026-11-25.",
+   "headerEvidence": "**Approved by Jason 2026-11-29** (proposed 2026-11-25 at his request). Kits remain subject to GM approval and actual carried load, as stated below. Reusable inv"
+  },
+  "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Proposed Core setting expansion for editorial review; also carries reviewed disclosure items.",
+   "headerEvidence": "Proposed Core setting expansion for editorial review, 2026-11-25. **Core-only**; no Signal Lost or Dead Zone lore is established here."
+  },
+  "World/Setting/DEAD-ZONE-WORLD-EXPANSION.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "Global History owner",
+   "rationale": "Approved scope; new individual content remains proposed until reviewed.",
+   "headerEvidence": "Owner-approved scope, 2026-12-02. New individual content remains proposed until reviewed."
+  },
+  "World/Setting/HAZARDS-AND-ANIMALS.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: approved by Jason 2026-11-25.",
+   "headerEvidence": "**Approved by Jason 2026-11-25 (about twenty grounded hazards; representative real-world animal profiles); content drafted as the working basis, provisional unt"
+  },
+  "World/Setting/ORGANIZATIONS.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: approved by Jason 2026-11-25.",
+   "headerEvidence": "**Approved by Jason 2026-11-25 (nine records for the three established organizations across three eras, plus four generic templates); content drafted as the wor"
+  },
+  "World/Setting/REGIONS-AND-SETTLEMENTS.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: approved by Jason 2026-11-25.",
+   "headerEvidence": "**Approved by Jason 2026-11-25 (three fictional regions, five sample settlements); content drafted as the working basis and provisional.** Owning book: GM Handb"
+  },
+  "data/dead-zone/commerce-channels.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates.",
+   "headerEvidence": "proposed"
+  },
+  "data/dead-zone/equipment-catalogue.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates.",
+   "headerEvidence": "proposed"
+  },
+  "data/dead-zone/proprietor-identities.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates.",
+   "headerEvidence": "proposed"
+  },
+  "data/dead-zone/settlement-payments.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates.",
+   "headerEvidence": "proposed"
+  },
+  "data/dead-zone/settlement-pricing.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates.",
+   "headerEvidence": "proposed"
+  },
+  "data/dead-zone/supplier-operations.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates.",
+   "headerEvidence": "proposed"
+  },
+  "data/visibility/disclosure-exceptions.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved.",
+   "headerEvidence": "proposed"
+  },
+  "data/visibility/h05-cross-application-contract.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved.",
+   "headerEvidence": "proposed"
+  },
+  "data/visibility/h05-economic-projection.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved.",
+   "headerEvidence": "proposed"
+  },
+  "data/visibility/h05-editorial-decisions.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved.",
+   "headerEvidence": "proposed"
+  },
+  "data/visibility/h05-source-register.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved.",
+   "headerEvidence": "proposed"
+  },
+  "data/visibility/player-facing-disclosure-baseline.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved.",
+   "headerEvidence": "proposed"
+  }
+ }
+}
