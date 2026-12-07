@@ -2724,7 +2724,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json",
-   "minBytes": 3456067,
+   "minBytes": 3457043,
    "topLevelKeys": [
     "availability_rules",
     "counts",

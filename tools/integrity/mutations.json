@@ -749,6 +749,24 @@
   "desc": "Plot yield doubled, hiding the labor-intensity finding"
  },
  {
+  "id": "M86",
+  "file": "tools/integrity/dz_kit_corrections.py",
+  "op": "replace",
+  "old": "\"kitDelta\": {\"weightOz\": it[\"weightOz\"] if carried else 0,",
+  "new": "\"kitDelta\": {\"weightOz\": it[\"weightOz\"],",
+  "expect": "caught",
+  "desc": "A shared-access option is shown as adding carried weight"
+ },
+ {
+  "id": "M87",
+  "file": "tools/integrity/dz_kit_corrections.py",
+  "op": "replace",
+  "old": "(\"A\", \"kit\", \"EQ-082\", \"recommended: binoculars",
+  "new": "(\"A\", \"kit\", \"EQ-137\", \"recommended: binoculars",
+  "expect": "caught",
+  "desc": "The Inspector recommendation points at the Rare magnifier instead of the Restricted binoculars"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

@@ -1,0 +1,746 @@
+{
+ "status": "decision aid; kit records unchanged",
+ "kits": {
+  "O-225": {
+   "name": "Beekeeper",
+   "family": "Agriculturalist",
+   "leadSkills": [
+    "Animal Husbandry",
+    "Science"
+   ],
+   "existingItems": [
+    {
+     "id": "EQ-072",
+     "name": "Water bottle or bladder"
+    },
+    {
+     "id": "EQ-026",
+     "name": "Oil lamp"
+    },
+    {
+     "id": "EQ-087",
+     "name": "Wool blanket"
+    },
+    {
+     "id": "EQ-120",
+     "name": "Hand tool set (garden)"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves"
+    },
+    {
+     "id": "EQ-089",
+     "name": "Seed packet set"
+    },
+    {
+     "id": "EQ-045",
+     "name": "Rope 15 m"
+    },
+    {
+     "id": "EQ-093",
+     "name": "Safety glasses"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms"
+    }
+   ],
+   "existingAccessCandidates": [
+    "EQ-118",
+    "EQ-122"
+   ],
+   "currentKit": {
+    "weightOz": 281,
+    "minCents": 15300,
+    "maxCents": 42000,
+    "bvu": "43"
+   },
+   "options": [
+    {
+     "option": "A",
+     "mode": "access",
+     "why": "recommended: the hive is stationary apiary equipment, so list it as shared access",
+     "item": {
+      "id": "EQ-125",
+      "name": "Beehive kit",
+      "avail": "C/C/C",
+      "weightOz": 560,
+      "minCents": 10000,
+      "maxCents": 25000,
+      "bvu": "20",
+      "provisionalBvu": false
+     },
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "43",
+     "newKitWeightOz": 281,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "C"
+     }
+    },
+    {
+     "option": "B",
+     "mode": "kit",
+     "why": "carry it in the kit",
+     "item": {
+      "id": "EQ-125",
+      "name": "Beehive kit",
+      "avail": "C/C/C",
+      "weightOz": 560,
+      "minCents": 10000,
+      "maxCents": 25000,
+      "bvu": "20",
+      "provisionalBvu": false
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 560,
+      "minCents": 10000,
+      "maxCents": 25000,
+      "bvu": "20"
+     },
+     "newKitBvu": "63",
+     "newKitWeightOz": 841,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "C"
+     }
+    },
+    {
+     "option": "C",
+     "mode": null,
+     "why": "no change",
+     "item": null,
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "43",
+     "newKitWeightOz": 281
+    }
+   ]
+  },
+  "O-222": {
+   "name": "Dairy Farmer",
+   "family": "Agriculturalist",
+   "leadSkills": [
+    "Animal Husbandry",
+    "Agriculture"
+   ],
+   "existingItems": [
+    {
+     "id": "EQ-072",
+     "name": "Water bottle or bladder"
+    },
+    {
+     "id": "EQ-026",
+     "name": "Oil lamp"
+    },
+    {
+     "id": "EQ-087",
+     "name": "Wool blanket"
+    },
+    {
+     "id": "EQ-120",
+     "name": "Hand tool set (garden)"
+    },
+    {
+     "id": "EQ-048",
+     "name": "Work gloves"
+    },
+    {
+     "id": "EQ-089",
+     "name": "Seed packet set"
+    },
+    {
+     "id": "EQ-045",
+     "name": "Rope 15 m"
+    }
+   ],
+   "existingAccessCandidates": [
+    "EQ-118",
+    "EQ-122"
+   ],
+   "currentKit": {
+    "weightOz": 263,
+    "minCents": 14000,
+    "maxCents": 37500,
+    "bvu": "37"
+   },
+   "options": [
+    {
+     "option": "A",
+     "mode": "access",
+     "why": "recommended: a 50 lb feed bag is a bulk consumable, so list it as shared access",
+     "item": {
+      "id": "EQ-124",
+      "name": "Livestock feed (bag)",
+      "avail": "C/C/C",
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5",
+      "provisionalBvu": false
+     },
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "37",
+     "newKitWeightOz": 263,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "C"
+     }
+    },
+    {
+     "option": "B",
+     "mode": "kit",
+     "why": "carry one bag",
+     "item": {
+      "id": "EQ-124",
+      "name": "Livestock feed (bag)",
+      "avail": "C/C/C",
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5",
+      "provisionalBvu": false
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5"
+     },
+     "newKitBvu": "42",
+     "newKitWeightOz": 1063,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "C"
+     }
+    },
+    {
+     "option": "C",
+     "mode": null,
+     "why": "no change",
+     "item": null,
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "37",
+     "newKitWeightOz": 263
+    }
+   ]
+  },
+  "O-335": {
+   "name": "Teamster",
+   "family": "Civilian",
+   "leadSkills": [
+    "Survival",
+    "Animal Husbandry"
+   ],
+   "existingItems": [
+    {
+     "id": "EQ-072",
+     "name": "Water bottle or bladder"
+    },
+    {
+     "id": "EQ-026",
+     "name": "Oil lamp"
+    },
+    {
+     "id": "EQ-087",
+     "name": "Wool blanket"
+    },
+    {
+     "id": "EQ-051",
+     "name": "Multitool"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit"
+    },
+    {
+     "id": "EQ-083",
+     "name": "Fire starter kit and lighter"
+    },
+    {
+     "id": "EQ-071",
+     "name": "Water filter (pump or squeeze)"
+    },
+    {
+     "id": "EQ-045",
+     "name": "Rope 15 m"
+    }
+   ],
+   "existingAccessCandidates": [
+    "EQ-108"
+   ],
+   "currentKit": {
+    "weightOz": 186.2,
+    "minCents": 19095,
+    "maxCents": 48099,
+    "bvu": "53"
+   },
+   "options": [
+    {
+     "option": "A",
+     "mode": "access",
+     "why": "recommended: bulk consumable as shared access; the animal itself is an asset reached through funds",
+     "item": {
+      "id": "EQ-124",
+      "name": "Livestock feed (bag)",
+      "avail": "C/C/C",
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5",
+      "provisionalBvu": false
+     },
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "53",
+     "newKitWeightOz": 186.2,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "C"
+     }
+    },
+    {
+     "option": "B",
+     "mode": "kit",
+     "why": "carry one bag",
+     "item": {
+      "id": "EQ-124",
+      "name": "Livestock feed (bag)",
+      "avail": "C/C/C",
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5",
+      "provisionalBvu": false
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5"
+     },
+     "newKitBvu": "58",
+     "newKitWeightOz": 986.2,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "C"
+     }
+    },
+    {
+     "option": "C",
+     "mode": null,
+     "why": "no change",
+     "item": null,
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "53",
+     "newKitWeightOz": 186.2
+    }
+   ]
+  },
+  "O-247": {
+   "name": "Community Safety Inspector",
+   "family": "Emergency Responder",
+   "leadSkills": [
+    "Search",
+    "Construction"
+   ],
+   "existingItems": [
+    {
+     "id": "EQ-072",
+     "name": "Water bottle or bladder"
+    },
+    {
+     "id": "EQ-026",
+     "name": "Oil lamp"
+    },
+    {
+     "id": "EQ-087",
+     "name": "Wool blanket"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit"
+    },
+    {
+     "id": "EQ-001",
+     "name": "GMRS handheld radio pair"
+    },
+    {
+     "id": "EQ-091",
+     "name": "Hi-visibility vest"
+    },
+    {
+     "id": "EQ-092",
+     "name": "Hard hat"
+    },
+    {
+     "id": "EQ-023",
+     "name": "LED flashlight"
+    },
+    {
+     "id": "EQ-029",
+     "name": "Claw hammer"
+    },
+    {
+     "id": "EQ-044",
+     "name": "Tape measure and level"
+    }
+   ],
+   "existingAccessCandidates": [],
+   "currentKit": {
+    "weightOz": 210,
+    "minCents": 20300,
+    "maxCents": 58000,
+    "bvu": "70"
+   },
+   "options": [
+    {
+     "option": "A",
+     "mode": "kit",
+     "why": "recommended: binoculars (Surveillance, Search), Restricted rather than Rare in the Dead Zone",
+     "item": {
+      "id": "EQ-082",
+      "name": "Binoculars",
+      "avail": "C/C/R",
+      "weightOz": 24,
+      "minCents": 5000,
+      "maxCents": 20000,
+      "bvu": "12.5",
+      "provisionalBvu": false
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 24,
+      "minCents": 5000,
+      "maxCents": 20000,
+      "bvu": "12.5"
+     },
+     "newKitBvu": "82.5",
+     "newKitWeightOz": 234,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "R"
+     }
+    },
+    {
+     "option": "B",
+     "mode": "kit",
+     "why": "magnifier and UV light, Rare in the Dead Zone",
+     "item": {
+      "id": "EQ-137",
+      "name": "Magnifier and UV light",
+      "avail": "C/R/Ra",
+      "weightOz": 8,
+      "minCents": 2000,
+      "maxCents": 6000,
+      "bvu": "10",
+      "provisionalBvu": true
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 8,
+      "minCents": 2000,
+      "maxCents": 6000,
+      "bvu": "10"
+     },
+     "newKitBvu": "80",
+     "newKitWeightOz": 218,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "R",
+      "deadZone": "Ra"
+     }
+    },
+    {
+     "option": "C",
+     "mode": null,
+     "why": "no change",
+     "item": null,
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "70",
+     "newKitWeightOz": 210
+    }
+   ]
+  },
+  "O-342": {
+   "name": "General Laborer",
+   "family": "Civilian",
+   "leadSkills": [
+    "Construction",
+    "Search"
+   ],
+   "existingItems": [
+    {
+     "id": "EQ-072",
+     "name": "Water bottle or bladder"
+    },
+    {
+     "id": "EQ-026",
+     "name": "Oil lamp"
+    },
+    {
+     "id": "EQ-087",
+     "name": "Wool blanket"
+    },
+    {
+     "id": "EQ-051",
+     "name": "Multitool"
+    },
+    {
+     "id": "EQ-138",
+     "name": "Notebook and printed forms"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit"
+    },
+    {
+     "id": "EQ-029",
+     "name": "Claw hammer"
+    },
+    {
+     "id": "EQ-044",
+     "name": "Tape measure and level"
+    },
+    {
+     "id": "EQ-023",
+     "name": "LED flashlight"
+    }
+   ],
+   "existingAccessCandidates": [
+    "EQ-108"
+   ],
+   "currentKit": {
+    "weightOz": 204,
+    "minCents": 17000,
+    "maxCents": 50500,
+    "bvu": "57"
+   },
+   "options": [
+    {
+     "option": "A",
+     "mode": null,
+     "why": "recommended: no change, general labor needs no observation aid",
+     "item": null,
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "57",
+     "newKitWeightOz": 204
+    },
+    {
+     "option": "B",
+     "mode": "kit",
+     "why": "add binoculars",
+     "item": {
+      "id": "EQ-082",
+      "name": "Binoculars",
+      "avail": "C/C/R",
+      "weightOz": 24,
+      "minCents": 5000,
+      "maxCents": 20000,
+      "bvu": "12.5",
+      "provisionalBvu": false
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 24,
+      "minCents": 5000,
+      "maxCents": 20000,
+      "bvu": "12.5"
+     },
+     "newKitBvu": "69.5",
+     "newKitWeightOz": 228,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "R"
+     }
+    },
+    {
+     "option": "C",
+     "mode": "kit",
+     "why": "add magnifier and UV light",
+     "item": {
+      "id": "EQ-137",
+      "name": "Magnifier and UV light",
+      "avail": "C/R/Ra",
+      "weightOz": 8,
+      "minCents": 2000,
+      "maxCents": 6000,
+      "bvu": "10",
+      "provisionalBvu": true
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 8,
+      "minCents": 2000,
+      "maxCents": 6000,
+      "bvu": "10"
+     },
+     "newKitBvu": "67",
+     "newKitWeightOz": 212,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "R",
+      "deadZone": "Ra"
+     }
+    }
+   ]
+  },
+  "O-080": {
+   "name": "Livestock Healthcare Practitioner",
+   "family": "Medical",
+   "leadSkills": [
+    "Animal Husbandry",
+    "Medicine"
+   ],
+   "existingItems": [
+    {
+     "id": "EQ-072",
+     "name": "Water bottle or bladder"
+    },
+    {
+     "id": "EQ-026",
+     "name": "Oil lamp"
+    },
+    {
+     "id": "EQ-087",
+     "name": "Wool blanket"
+    },
+    {
+     "id": "EQ-055",
+     "name": "First aid kit"
+    },
+    {
+     "id": "EQ-060",
+     "name": "Stethoscope and thermometer"
+    },
+    {
+     "id": "EQ-065",
+     "name": "Hygiene and sanitation kit"
+    },
+    {
+     "id": "EQ-064",
+     "name": "Common medications (assorted)"
+    },
+    {
+     "id": "EQ-045",
+     "name": "Rope 15 m"
+    }
+   ],
+   "existingAccessCandidates": [],
+   "currentKit": {
+    "weightOz": 198,
+    "minCents": 16500,
+    "maxCents": 49000,
+    "bvu": "52"
+   },
+   "options": [
+    {
+     "option": "A",
+     "mode": null,
+     "why": "recommended: no change, the medical items and rope already serve the practice; a veterinary archetype would be a catalogue addition",
+     "item": null,
+     "quantity": 0,
+     "kitDelta": {
+      "weightOz": 0,
+      "minCents": 0,
+      "maxCents": 0,
+      "bvu": "0"
+     },
+     "newKitBvu": "52",
+     "newKitWeightOz": 198
+    },
+    {
+     "option": "B",
+     "mode": "kit",
+     "why": "carry one feed bag",
+     "item": {
+      "id": "EQ-124",
+      "name": "Livestock feed (bag)",
+      "avail": "C/C/C",
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5",
+      "provisionalBvu": false
+     },
+     "quantity": 1,
+     "kitDelta": {
+      "weightOz": 800,
+      "minCents": 1500,
+      "maxCents": 3500,
+      "bvu": "5"
+     },
+     "newKitBvu": "57",
+     "newKitWeightOz": 998,
+     "eraCodes": {
+      "blackboxProtocol": "C",
+      "signalLost": "C",
+      "deadZone": "C"
+     }
+    }
+   ]
+  }
+ }
+}

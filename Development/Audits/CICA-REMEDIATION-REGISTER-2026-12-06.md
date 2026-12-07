@@ -197,3 +197,9 @@ Block A (`tools/integrity/crafting_materials.py`, `CRAFTING-MATERIALS-RECONCILIA
 ## Agriculture (2026-12-07)
 
 Block B audit: no season calendar, yield, spoilage or ration conversion existed anywhere in the rules (F20 states only the accounting). Added **F20A Agricultural production procedure, Proposed** (D2 option a) with a reference model (`tools/integrity/agri_model.py`): a plot is 24 worker-days for 120 rations, one harvest per year, loss fractions by storage class, abstract livestock. Executable and internally consistent; balance finding: a two-worker household of four uses 364 of 365 available days. All numbers need creator approval; ration BVU anchor still undefined. Competencies and equipment verified to exist. Not declared complete.
+
+## Creator acceptance and open items (2026-12-07, 04:31Z)
+
+Accepted at current documented validation status: D10, D11 and the crafting materials reconciliation; the 47 clean cross-skill kits. Retained as **Proposed** (not promoted to the canonical product catalogue, wording corrected in the catalogue section): the 13 specialist crafting tools. Decision table for the six deficient kits: `DZ-KIT-CORRECTION-DECISIONS-2026-12-07.md`; no kit record modified pending approval.
+
+**Explicitly open, not resolved by structural testing or arbitrary values:** (1) Dead Zone BVU reference values and component records for the 85 crafting materials; (2) gameplay validation of the 50 recipes (difficulty, labor, quality, coverage) by table playtest; (3) the ration unit's BVU anchor and the F20A agricultural numbers (agriculture block); (4) campaign-date eligibility of the 13 tools and the materials. Validation levels are kept distinct: structural (data resolves), mechanical consistency (arithmetic and rules agree), substantive gameplay completeness (needs playtesting and author judgement); only the first two have been exercised.

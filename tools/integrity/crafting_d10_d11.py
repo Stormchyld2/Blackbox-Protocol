@@ -39,7 +39,7 @@ def build_section(cands, comp):
         if c["id"] in CONSOLIDATE:
             continue
         rule = RULE.get(c["id"], "durable_general")
-        out.append({"id": c["id"], "name": c["name"], "status": "proposed", "decision": "creator-approved addition 2026-12-07 (D11); availability proposed",
+        out.append({"id": c["id"], "name": c["name"], "status": "proposed", "decision": "approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue",
                     "retailer": c["retailer"], "discipline_id": c["discipline_id"], "competencies": comp[c["discipline_id"]],
                     "scope": c["scope"], "package": c["package"], "price_cents": c["price_cents"], "weight_oz": c["weight_oz"],
                     "availability": CODE[rule], "availability_category": rule, "availability_basis": "R11 category rule (proposed); not GM-established",
