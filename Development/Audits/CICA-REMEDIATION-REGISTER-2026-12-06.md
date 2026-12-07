@@ -173,3 +173,7 @@ N-010 post-merge reconciliation done: 15 manifest pins were stale (F07.1, F07.2-
 ## Nine omitted Dead Zone archetypes (2026-12-07)
 
 Creator direction applied: the nine archetypes are in the definitive Dead Zone catalogue section `referenceArchetypes` with identity, reference valuation (anchor only), historical eligibility (pre-collapse existence established from the 2026 Core catalogue; Dead Zone acquisition and new manufacture unresolved, no date assigned), no stock, no supplier and no ordinary marketplace acquisition; ownership and scenario provenance preserved. They are not in `products` because the H05 audits require every product to be stocked by an inventory and assignment to suppliers is forbidden; promote once eligibility is resolved. Nine archetype dependencies added to `DZ-CHRONOLOGY-GAPS-2026-12-07.md` for Global History. Mutations M67-M69.
+
+## Occupation kit holistic review (2026-12-07)
+
+All 121 Dead Zone kits reviewed (`tools/integrity/dz_occupations.py`, report `DZ-OCCUPATION-KIT-REVIEW-2026-12-07.md`): 76 with Rare, 121 with Restricted, 27 with a laptop, 2 at or above 100 BVU (provisional). No item removed; kits stay free; S3c stays FLAG. Findings (proposed): 53 kits with a cross-skill item, 44 kits whose electric items depend on external power, three flexible occupations without a baseline competency. Dependencies handed to the crafting and power reconciliation. Tests 706, mutations M70 to M72 caught.
