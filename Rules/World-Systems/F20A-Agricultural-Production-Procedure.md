@@ -1,6 +1,6 @@
-# F20A — Agricultural production procedure (PROPOSED, revision 2)
+# F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversions and livestock PROPOSED, revision 3)
 
-Status: **Proposed (P), not canonical. The numbers are NOT approved.** Revision 2 (2026-12-07) replaces the first abstract draft, which the creator rejected as a baseline (a two-worker household of four consumed 364 of 365 labor days). Parameters now come from cited historical labor and yield data for human-powered farming where available, and from stated assumptions otherwise; each is tagged in [F20A-REVISION-FOR-APPROVAL-2026-12-07.md](../../Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md). F20 owns food units and stock accounting, F17 physical stock, F21 and F22 production projects and facilities, F18 sales. No real-world farming instructions are given.
+Status: **Proposed (P) for sections 5a, 5b and 6. The reference parameters (2,000 kcal production ration, 266 usable worker-days, 40% household share, 1.25/1.00/0.60/0.20 condition multipliers, 10% annual carry loss, yields, seed, processing and storage losses, method multipliers, crop mix, 1.5 holding factor, household maintenance and draft-animal assumptions) were approved by the author on 2026-12-07 as adjustable reference defaults. The 20% planning margin is a planning assumption, not a rule. Sections 5a, 5b and 6 (conversions, shortage handling, livestock) are Proposed (P) and await approval.** Revision 2 (2026-12-07) replaces the first abstract draft, which the creator rejected as a baseline (a two-worker household of four consumed 364 of 365 labor days). Parameters now come from cited historical labor and yield data for human-powered farming where available, and from stated assumptions otherwise; each is tagged in [F20A-REVISION-FOR-APPROVAL-2026-12-07.md](../../Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md). F20 owns food units and stock accounting, F17 physical stock, F21 and F22 production projects and facilities, F18 sales. No real-world farming instructions are given.
 
 ## 1. Units
 - **Ration unit** (F20): one person-day of food, defined for this procedure as **2,000 kcal** from a balanced diet (assumption).
@@ -24,10 +24,49 @@ Declared for the region by the world-state indicators (F24), never by a roll: **
 Human-powered ×1.00 (hand tools, EQ-120). Animal-assisted ×0.65 (a draft animal for each 8 cultivated acres, care 0.25 worker-day per day). Mechanically assisted ×0.33 needs a tractor (EQ-114, Rare in the Dead Zone) and fuel, so it is an exception and is not part of ordinary Dead Zone farming.
 
 ## 5. Household, surplus and other work
-A household needs 1 ration per person per day. A cultivated area is chosen to cover need times a margin. Production above need is the **marketable surplus**, in rations; this procedure sets **no price** (the ration's Dead Zone BVU anchor does not exist and must not be derived from dollars). Each household also owes about 60 worker-days a year to building, tool and fence repair and trade trips. Labor left after field work and those obligations is spare for crafting, construction, livestock and trade.
+A household needs 1 ration per person per day. The 2,000 kcal ration is a **production-modelling unit only**: play never requires counting calories. A cultivated area is chosen to cover need times a margin (the 20% margin is a planning assumption). Production above need is the **marketable surplus**, in rations. Each household also owes about 60 worker-days a year to building, tool and fence repair and trade trips. Labor left after field work and those obligations is spare for crafting, construction, livestock and trade.
 
-## 6. Livestock
-Livestock are a supplement, not the staple. A dairy animal needs 2 fields of forage and about 68 worker-days a year, and gives about 780 rations a year, which is less than the 1,094 rations the same forage would give as grain: livestock are valuable for protein, traction, fertilizer and hides, not as a calorie source.
+**Ration anchor (approved):** 1 BVU is the reference value of a standard adult daily food ration. Dead Zone values must not be derived from dollars.
+
+## 5a. Production, ration and sale units (PROPOSED)
+Three units are kept apart. **Production rations** are what the field model yields. **Abstract ration units** are what F20 counts in stock. **Sale units** are what a catalogue item sells in (lb, dozen). A sale unit is **not** assumed to be a complete ration: a pound of grain is 0.750 of a ration by energy alone, and a complete daily ration needs a mix (F20A section 2 shares). To convert, use the table (kcal per sale unit divided by 2,000). A ration-equivalent is an energy equivalent only; it ignores protein and variety.
+
+| Item | Catalogue id | Sale unit | Catalogue BVU per unit | Ration-equivalents per unit | Catalogue BVU per ration-equivalent |
+|---|---|---|---|---|---|
+| Grain | DZ-LOCAL-066 | lb | 1.00 | 0.750 | 1.33 |
+| Wheat grain | DZ-LOCAL-162 | lb | 1.00 | 0.750 | 1.33 |
+| Cornmeal | DZ-LOCAL-033 | lb | 1.00 | 0.750 | 1.33 |
+| Flour | DZ-LOCAL-058 | lb | 1.25 | 0.750 | 1.67 |
+| Oats | DZ-LOCAL-099 | lb | 1.00 | 0.750 | 1.33 |
+| Potatoes | DZ-LOCAL-109 | lb | 0.75 | 0.175 | 4.29 |
+| Dried beans | DZ-LOCAL-037 | lb | 1.25 | 0.775 | 1.61 |
+| Dried peas | DZ-LOCAL-043 | lb | 1.25 | 0.775 | 1.61 |
+| Eggs | DZ-LOCAL-046 | dozen | 2.00 | 0.420 | 4.76 |
+
+The catalogue values are reported, not changed: potatoes (about 4.3 BVU per ration-equivalent) and eggs cost much more per unit of energy than grain (about 1.3), because the catalogue prices them as foods, not as energy. Foods in the catalogue with no stated energy basis (26 items, for example dried meat, honey, hay) are **not converted**: their conversion stays an open item until an energy basis is cited.
+
+## 5b. When production falls short (PROPOSED; no new hunger system)
+Unmet rations are **recorded shortages**, not negative stock and not debt to repay. The household's store never goes below zero. A shortage is handled with F20 as it stands (DESIGN-NOTES 7.3): daily review of rationing, food access, preservation, trade, foraging and recovery. F20 adds the missing fraction of a ration to a shortage counter each day and removes 0.25 on each full-ration day; the food thresholds are deprived at 4, severely deprived at 7, critical at 21.
+
+Check from `tools/integrity/agri_reconcile.py`: a poor year leaves 409 of 1460 rations unmet, an average missing fraction of 0.28 a day. Spread evenly, that reaches the critical threshold in 75 days. So a poor year **cannot** be absorbed by eating a little less every day: the household must ration unevenly, buy, trade, forage, slaughter stock or draw on a store, which are choices F20 already resolves. This procedure adds no counter and no new condition.
+
+## 6. Livestock (PROPOSED)
+Livestock are a supplement, not the staple. Reference defaults per animal (from `tools/integrity/agri_reconcile.py`; the forage and hen feed values cite extension sources, the rest are ASSUMPTION):
+
+| Animal | Forage acres | Care worker-days/yr | Water units/yr | Mortality/yr | Weaned young per female/yr | Usable rations/yr |
+|---|---|---|---|---|---|---|
+| draft animal | 1 | 91 | 2920 | 0.02 | 0.42 | 0 |
+| dairy cow | 2 | 68 | 2920 | 0.03 | 0.85 | 691 |
+| goat | 0.2 | 23 | 365 | 0.05 | 1.20 | 165 |
+| sheep | 0.2 | 11 | 365 | 0.05 | 1.02 | 22 |
+| laying hen | 0 | 2 | 36 | 0.20 | 0.00 | 6 |
+
+- **Feed and water:** forage acres come from the holding; hens need bought or grown grain (60 rations a year each). Water is counted in units per year and is a care obligation (F20 water).
+- **Seasons:** output and births follow the quarter shares in the tool (dairy and goats peak in spring and summer, sheep lamb in spring, hens lay mostly in spring and summer). Winter needs stored feed; without it treat the animal as underfed.
+- **Underfeeding:** fed at least three quarters: full output. Below half: output 40%, no births that year, mortality doubled. Between: output 75%.
+- **Losses:** annual mortality above, plus the 10% carry loss for stored products. Usable output is gross output less processing and spoilage.
+- **Herd growth:** a goat herd of ten grows to about 24.02 and 37.24 animals in years two and three if fed, which in practice the holding's forage caps.
+- **Calories:** only goats are energy-positive against the forage given up; dairy cow, sheep and hens are valued for protein, variety, traction, fertilizer and fibre.
 
 ## 7. Eras
 Core, Signal Lost and Dead Zone use the same procedure. Seed, tools and containers follow the catalogue codes of the cited items for the era. In the Dead Zone, mechanical farming is exceptional and fuel-dependent.
@@ -47,4 +86,4 @@ Core, Signal Lost and Dead Zone use the same procedure. Seed, tools and containe
 Crop labor is a small share of a household's time (about 5% to 11% of productive days); the binding limits are **land, seed, tools, weather risk and storage**, not field labor, and a second poor year in a row starves a household that has only one normal year of surplus. That is the intended pressure: survival needs land, a margin and a store, and it is never trivial, but it is not a full-time grind either. The model proves the procedure is executable and internally consistent. It does not prove historical accuracy for any Dead Zone settlement or table balance, which needs playtesting.
 
 ## 10. Open decisions for the creator
-Approve or change each parameter tagged ASSUMPTION in the revision report; the ration definition (2,000 kcal); the 1.5 holding factor; the condition multipliers; the 40% household share; and the ration BVU anchor.
+The reference parameters are approved. Still open: approval of the conversion table (5a), the shortage handling (5b) and the livestock defaults (6); an energy basis for the unconverted foods; whether the catalogue energy-price disparity (potatoes, eggs) should be revisited; and the dating of livestock availability in each era.

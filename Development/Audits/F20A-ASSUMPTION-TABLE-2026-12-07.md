@@ -1,6 +1,6 @@
 # F20A consolidated assumption table (2026-12-07)
 
-Status: PROPOSED, for author approval. The worker-day methodology is accepted in principle (author decision 2026-12-07); the numbers are not approved and F20A stays Proposed. Every figure here is reproducible with `python3 -I tools/integrity/agri_model.py --full`. Sensitivity is for the household-of-four scenario (two workers, 20% margin) with one parameter moved at a time.
+Status: reference parameters APPROVED by the author on 2026-12-07 (21:57Z) as adjustable defaults; the 20% margin is a planning assumption. Conversions, shortage handling and livestock are in F20A sections 5a, 5b, 6 and remain Proposed. Every figure here is reproducible with `python3 -I tools/integrity/agri_model.py --full`. Sensitivity is for the household-of-four scenario (two workers, 20% margin) with one parameter moved at a time.
 
 ## 1. Gross production versus usable rations (per cultivated acre, normal year)
 | Crop | Gross rations | Seed kept | Processing loss | Storage and spoilage loss | Usable rations | Usable share of gross |
@@ -52,4 +52,4 @@ Results. One poor year leaves 409 of 1,460 rations (28%) unmet and a normal year
 4. No hunger consequence is defined here; shortfall maps onto the F20 deprivation tracking.
 
 ## 5. Not decided here
-The ration BVU anchor, any DZ BVU price for food, and the F20 hunger consequences remain open.
+The ration BVU anchor (1 BVU = a standard adult daily food ration) is approved and retained. Conversions and the F20 shortage link are in F20A 5a and 5b (Proposed); see `tools/integrity/agri_reconcile.py`.

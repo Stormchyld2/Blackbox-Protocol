@@ -1118,6 +1118,60 @@
   "desc": "The reconciled approved upkeep text reverts to the monthly interval"
  },
  {
+  "id": "M127",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "FOOD_COUNTERS = {\"deprived\": 4, \"severelyDeprived\": 7, \"critical\": 21}",
+  "new": "FOOD_COUNTERS = {\"deprived\": 4, \"severelyDeprived\": 7, \"critical\": 30}",
+  "expect": "caught",
+  "desc": "Critical food counter threshold drifts from F20 (21)"
+ },
+ {
+  "id": "M128",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "RECOVER_PER_FULL_DAY = D(\"0.25\")",
+  "new": "RECOVER_PER_FULL_DAY = D(\"0.5\")",
+  "expect": "caught",
+  "desc": "Recovery per full-ration day drifts from F20 (0.25)"
+ },
+ {
+  "id": "M129",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "\"mortalityFactor\": \"x2\" if f < FED_THRESHOLD",
+  "new": "\"mortalityFactor\": \"x1\" if f < FED_THRESHOLD",
+  "expect": "caught",
+  "desc": "Underfed animals lose their doubled mortality"
+ },
+ {
+  "id": "M130",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "\"DZ-LOCAL-109\": (D(AM.CROPS[\"potatoes\"][\"kcalLb\"])",
+  "new": "\"DZ-LOCAL-109\": (D(AM.CROPS[\"beans\"][\"kcalLb\"])",
+  "expect": "caught",
+  "desc": "Potato energy basis replaced by beans"
+ },
+ {
+  "id": "M131",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "adds no counter and no new condition",
+  "new": "adds a new hunger counter",
+  "expect": "caught",
+  "desc": "Rule doc introduces a new hunger system"
+ },
+ {
+  "id": "M132",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "is **not** assumed to be a complete ration",
+  "new": "is assumed to be a complete ration",
+  "expect": "caught",
+  "desc": "Sale unit treated as a complete ration"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
