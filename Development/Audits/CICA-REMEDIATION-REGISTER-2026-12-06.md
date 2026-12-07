@@ -145,3 +145,7 @@ Scope: Rules/, Mechanics/, Resources/GM-Support/, Resources/Reference/ and the W
 ## R11 reconciliation (2026-12-07)
 
 PR #42 compared with the definitive Core catalogue: see `R11-CATALOGUE-RECONCILIATION-2026-12-07.md`. Stock fills are not adopted (price-derived; blocked on D5); Dead Zone codes discarded; the 1,244 availability fills wait on creator approval of five category rules. #42 stays open and unmerged. Mutations M46-M47.
+
+## D5 log: Signal Lost market procedure (2026-12-07)
+
+New `Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md` (Proposed, dollars only): market state from route and local supply, price factors x1 / x3 / x10 inside the F18 ranges, per-cycle purchase limits, merchant buy at 75% by condition, one rounding, GM worksheet. F18 and F18A now point to it. Reference arithmetic `tools/integrity/sl_market.py`; mutations M48-M51 (M50 guards BVU out of Signal Lost). Carried-over proportions (75%, condition factors) and all numbers are proposed for creator review.

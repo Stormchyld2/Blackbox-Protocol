@@ -1027,7 +1027,7 @@
   },
   {
    "path": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
-   "minBytes": 5155,
+   "minBytes": 5208,
    "headings": [
     "F18A — Lifestyle and Income Calibration",
     "1. Monthly lifestyle reference cost",
@@ -2408,7 +2408,7 @@
   },
   {
    "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-   "minBytes": 13539,
+   "minBytes": 13618,
    "headings": [
     "F18 Economics and Trade",
     "Markets and value",
@@ -2420,6 +2420,20 @@
     "Basic banking — Cindrix Financial (owner-approved 2026-12-03)",
     "Unified financial procedure — reconciliation (2026-12-03)",
     "Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md",
+   "minBytes": 4012,
+   "headings": [
+    "F18B Signal Lost market procedure and GM worksheet",
+    "1. Market state (set once per market and supply category)",
+    "2. Price",
+    "3. Selling to a market",
+    "4. Availability, access and stock",
+    "5. Restock and the weekly cycle",
+    "6. GM worksheet",
+    "Validation cases (all in dollars)"
    ]
   },
   {
