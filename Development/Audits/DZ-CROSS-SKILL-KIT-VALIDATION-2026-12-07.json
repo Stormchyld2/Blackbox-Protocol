@@ -2,8 +2,9 @@
  "status": "proposed validation record; no kit changed",
  "summary": {
   "kitsValidated": 53,
-  "validated": 47,
-  "deficiencyFound": 6,
+  "validated": 51,
+  "deficiencyFound": 0,
+  "acceptedNoChange": 2,
   "crossSkillItems": 160,
   "justification": {
    "family-purpose": 1,
@@ -14,12 +15,9 @@
   "kitsWithElectricNeedingExternalPower": 11,
   "itemsRemoved": 0,
   "kitsEditedByReview": 0,
-  "deficientKits": [
+  "deficientKits": [],
+  "acceptedNoChangeKits": [
    "O-080",
-   "O-222",
-   "O-225",
-   "O-247",
-   "O-335",
    "O-342"
   ]
  },
@@ -65,6 +63,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -101,6 +100,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -136,6 +136,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -172,6 +173,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -208,6 +210,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -251,6 +254,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -291,11 +295,12 @@
     "add": [],
     "why": "no catalogued archetype is a veterinary or animal-handling tool; the medical items and rope in the kit already serve the practice, so the Animal Husbandry lead skill is a catalogue gap, not a kit error"
    },
+   "creatorDecision": "approved: no change until a canonical catalogue item exists (sixth kit; decision stays open per creator)",
    "ownershipConfersCompetency": false,
    "deficiencies": [
     "lead-skill-equipment-missing"
    ],
-   "verdict": "deficiency-found"
+   "verdict": "accepted-no-change"
   },
   "O-101": {
    "name": "Water Scientist",
@@ -338,6 +343,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -400,6 +406,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -446,6 +453,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -492,6 +500,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -539,6 +548,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -578,6 +588,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -616,6 +627,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -663,6 +675,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -701,6 +714,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -748,6 +762,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -807,6 +822,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -848,20 +864,17 @@
     "powerSourceInKit": false,
     "purchasablePowerPath": null
    },
-   "leadSkillEquipmentMissing": [
-    "Animal Husbandry"
-   ],
+   "leadSkillEquipmentMissing": [],
    "proposedCorrection": {
     "add": [
      "EQ-124"
     ],
     "why": "a Dairy Farmer kit has no animal-care supply; one feed bag (EQ-124, consumable) serves the Animal Husbandry lead skill"
    },
+   "creatorDecision": "approved: Option A, feed bag EQ-124 as shared access",
    "ownershipConfersCompetency": false,
-   "deficiencies": [
-    "lead-skill-equipment-missing"
-   ],
-   "verdict": "deficiency-found"
+   "deficiencies": [],
+   "verdict": "validated"
   },
   "O-225": {
    "name": "Beekeeper",
@@ -893,20 +906,17 @@
     "powerSourceInKit": false,
     "purchasablePowerPath": null
    },
-   "leadSkillEquipmentMissing": [
-    "Animal Husbandry"
-   ],
+   "leadSkillEquipmentMissing": [],
    "proposedCorrection": {
     "add": [
      "EQ-125"
     ],
     "why": "a Beekeeper kit has no beehive kit (EQ-125, common in all eras, 560 oz class modest); the seed packet set is a family-template carry-over"
    },
+   "creatorDecision": "approved: Option A, hive EQ-125 as shared access",
    "ownershipConfersCompetency": false,
-   "deficiencies": [
-    "lead-skill-equipment-missing"
-   ],
-   "verdict": "deficiency-found"
+   "deficiencies": [],
+   "verdict": "validated"
   },
   "O-228": {
    "name": "Aquaculture Keeper",
@@ -940,6 +950,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -947,7 +958,7 @@
   "O-247": {
    "name": "Community Safety Inspector",
    "family": "Emergency Responder",
-   "bvu": "70.00",
+   "bvu": "82.50",
    "crossSkillItems": [
     {
      "id": "EQ-029",
@@ -981,20 +992,17 @@
     "powerSourceInKit": false,
     "purchasablePowerPath": null
    },
-   "leadSkillEquipmentMissing": [
-    "Search"
-   ],
+   "leadSkillEquipmentMissing": [],
    "proposedCorrection": {
     "add": [
      "EQ-137"
     ],
     "why": "a Community Safety Inspector kit has no inspection aid for the Search lead skill; the magnifier and UV light serves"
    },
+   "creatorDecision": "approved: add binoculars EQ-082 (70 to 82.5 BVU)",
    "ownershipConfersCompetency": false,
-   "deficiencies": [
-    "lead-skill-equipment-missing"
-   ],
-   "verdict": "deficiency-found"
+   "deficiencies": [],
+   "verdict": "validated"
   },
   "O-248": {
    "name": "Disaster Recovery Coordinator",
@@ -1028,6 +1036,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1096,6 +1105,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1164,6 +1174,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1239,6 +1250,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1314,6 +1326,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1373,6 +1386,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1432,6 +1446,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1500,6 +1515,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1568,6 +1584,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1636,6 +1653,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1704,6 +1722,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1756,6 +1775,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1808,6 +1828,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1866,20 +1887,17 @@
     "powerSourceInKit": false,
     "purchasablePowerPath": null
    },
-   "leadSkillEquipmentMissing": [
-    "Animal Husbandry"
-   ],
+   "leadSkillEquipmentMissing": [],
    "proposedCorrection": {
     "add": [
      "EQ-124"
     ],
     "why": "a Teamster kit has no animal-care supply; the animal itself is an asset reached by funds or GM-free access rules, not a kit item"
    },
+   "creatorDecision": "approved: Option A, feed bag EQ-124 as shared access",
    "ownershipConfersCompetency": false,
-   "deficiencies": [
-    "lead-skill-equipment-missing"
-   ],
-   "verdict": "deficiency-found"
+   "deficiencies": [],
+   "verdict": "validated"
   },
   "O-336": {
    "name": "Boatman",
@@ -1929,6 +1947,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -1981,6 +2000,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2033,6 +2053,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2085,6 +2106,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2137,6 +2159,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2205,6 +2228,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2271,11 +2295,12 @@
     ],
     "why": "a General Laborer kit has no observation aid for the Search lead skill; the magnifier and UV light serves, or the author may accept the lead skill as unequipped"
    },
+   "creatorDecision": "approved: no change",
    "ownershipConfersCompetency": false,
    "deficiencies": [
     "lead-skill-equipment-missing"
    ],
-   "verdict": "deficiency-found"
+   "verdict": "accepted-no-change"
   },
   "O-343": {
    "name": "Community Caregiver",
@@ -2317,6 +2342,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2401,6 +2427,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2469,6 +2496,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2528,6 +2556,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2572,6 +2601,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2624,6 +2654,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2692,6 +2723,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2744,6 +2776,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2796,6 +2829,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"
@@ -2848,6 +2882,7 @@
    },
    "leadSkillEquipmentMissing": [],
    "proposedCorrection": null,
+   "creatorDecision": null,
    "ownershipConfersCompetency": false,
    "deficiencies": [],
    "verdict": "validated"

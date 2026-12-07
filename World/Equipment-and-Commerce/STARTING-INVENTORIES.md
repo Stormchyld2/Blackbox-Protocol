@@ -287,10 +287,10 @@ Columns: occupation, family, lead skills, kit as item IDs (see the catalogue for
 | O-219 | Market Gardener | Dead Zone | Agriculturalist | Agriculture, Animal Husbandry | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045 |
 | O-220 | Livestock Keeper | Dead Zone | Agriculturalist | Animal Husbandry, Agriculture | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045 |
 | O-221 | Shepherd | Dead Zone | Agriculturalist | Animal Husbandry, Agriculture | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045 |
-| O-222 | Dairy Farmer | Dead Zone | Agriculturalist | Animal Husbandry, Agriculture | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045 |
+| O-222 | Dairy Farmer | Dead Zone | Agriculturalist | Animal Husbandry, Agriculture | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045, EQ-124 |
 | O-223 | Poultry Keeper | Dead Zone | Agriculturalist | Animal Husbandry, Agriculture | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045 |
 | O-224 | Orchard Keeper | Dead Zone | Agriculturalist | Agriculture, Animal Husbandry | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045 |
-| O-225 | Beekeeper | Dead Zone | Agriculturalist | Animal Husbandry, Science | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045, EQ-093, EQ-138 |
+| O-225 | Beekeeper | Dead Zone | Agriculturalist | Animal Husbandry, Science | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045, EQ-093, EQ-138, EQ-125 |
 | O-226 | Seed Keeper | Dead Zone | Agriculturalist | Agriculture, Animal Husbandry | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-045 |
 | O-227 | Agricultural Cooperative Manager | Dead Zone | Agriculturalist | Leadership, Agriculture | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118 |
 | O-228 | Aquaculture Keeper | Dead Zone | Agriculturalist | Agriculture, Science | EQ-072, EQ-026, EQ-087, EQ-120, EQ-048, EQ-089, EQ-118, EQ-093, EQ-138 |
@@ -312,7 +312,7 @@ Columns: occupation, family, lead skills, kit as item IDs (see the catalogue for
 | O-244 | Settlement Emergency Coordinator | Dead Zone | Emergency Responder | Leadership, Resource Management | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-001‡, EQ-091, EQ-092, EQ-138 |
 | O-245 | Rescue Specialist | Dead Zone | Emergency Responder | Leadership, Search | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-001‡, EQ-091, EQ-092, EQ-023 |
 | O-246 | Humanitarian Organizer | Dead Zone | Emergency Responder | Leadership, Resource Management | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-001‡, EQ-091, EQ-092, EQ-138 |
-| O-247 | Community Safety Inspector | Dead Zone | Emergency Responder | Search, Construction | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-001‡, EQ-091, EQ-092, EQ-023, EQ-029, EQ-044 |
+| O-247 | Community Safety Inspector | Dead Zone | Emergency Responder | Search, Construction | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-001‡, EQ-091, EQ-092, EQ-023, EQ-029, EQ-044, EQ-082 |
 | O-248 | Disaster Recovery Coordinator | Dead Zone | Emergency Responder | Leadership, Resource Management | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-001‡, EQ-091, EQ-092, EQ-138 |
 | O-249 | Burglar | Blackbox Protocol | Criminal | Search, Resource Management | EQ-005, EQ-023, EQ-072, EQ-051, EQ-046, EQ-048, EQ-052, EQ-138 |
 | O-250 | Con Artist | Blackbox Protocol | Criminal | Persuasion, Streetwise | EQ-005, EQ-023, EQ-072, EQ-051, EQ-046, EQ-048, EQ-052 |
@@ -400,7 +400,7 @@ Columns: occupation, family, lead skills, kit as item IDs (see the catalogue for
 | O-332 | Food Preserver | Dead Zone | Civilian | Crafting, Agriculture | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡, EQ-030, EQ-050, EQ-120 |
 | O-333 | Merchant | Dead Zone | Civilian | Leadership, Resource Management | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡ |
 | O-334 | Caravan Master | Dead Zone | Civilian | Research, Survival | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡, EQ-083, EQ-071 |
-| O-335 | Teamster | Dead Zone | Civilian | Survival, Animal Husbandry | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡, EQ-083, EQ-071, EQ-045 |
+| O-335 | Teamster | Dead Zone | Civilian | Survival, Animal Husbandry | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡, EQ-083, EQ-071, EQ-045, EQ-124 |
 | O-336 | Boatman | Dead Zone | Civilian | Vehicle Operation, Survival | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡, EQ-083, EQ-071 |
 | O-337 | Quartermaster | Dead Zone | Civilian | Resource Management, Leadership | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡ |
 | O-338 | Settlement Administrator | Dead Zone | Civilian | Leadership, Resource Management | EQ-072, EQ-026, EQ-087, EQ-051, EQ-138, EQ-055‡ |

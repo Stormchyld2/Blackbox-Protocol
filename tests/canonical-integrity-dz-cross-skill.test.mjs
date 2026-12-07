@@ -29,9 +29,10 @@ test('no cross-skill item is unjustified, none is removed, no kit is edited by t
   }
 });
 
-test('the six deficient kits are pinned with proposed corrections, and the ownership clarification exists', () => {
-  assert.deepEqual(s.deficientKits, ['O-080', 'O-222', 'O-225', 'O-247', 'O-335', 'O-342']);
-  assert.equal(s.validated, 47);
-  for (const o of s.deficientKits) assert.ok(rec.kits[o].proposedCorrection.why.length > 20, o);
+test('the six originally deficient kits carry the creator decisions: four corrected, two accepted unchanged, ownership clarification exists', () => {
+  assert.deepEqual(s.deficientKits, []);
+  assert.deepEqual(s.acceptedNoChangeKits, ['O-080', 'O-342']);
+  assert.equal(s.validated, 51);
+  for (const o of ['O-080', 'O-222', 'O-225', 'O-247', 'O-335', 'O-342']) { assert.ok(rec.kits[o].proposedCorrection.why.length > 20, o); assert.match(rec.kits[o].creatorDecision, /^approved/, o); }
   assert.match(inv, /Ownership confers no competency/);
 });

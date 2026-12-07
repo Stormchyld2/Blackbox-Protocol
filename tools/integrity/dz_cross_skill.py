@@ -28,6 +28,8 @@ STARTING_FUNDS = 100
 # lead skills whose practice needs equipment in the kit, and the catalogue items that serve each; skills not listed need no kit equipment
 LEAD_EQUIPMENT = {"Animal Husbandry": {"EQ-119", "EQ-123", "EQ-124", "EQ-125", "EQ-122"}, "Search": {"EQ-137", "EQ-082", "EQ-135", "EQ-136", "EQ-079", "EQ-081"}}
 # Vehicle Operation is exempt: a vehicle is not a kit item (STARTING-INVENTORIES.md, rules this implements)
+DECISIONS = {"O-225": "approved: Option A, hive EQ-125 as shared access", "O-222": "approved: Option A, feed bag EQ-124 as shared access", "O-335": "approved: Option A, feed bag EQ-124 as shared access",
+             "O-247": "approved: add binoculars EQ-082 (70 to 82.5 BVU)", "O-342": "approved: no change", "O-080": "approved: no change until a canonical catalogue item exists (sixth kit; decision stays open per creator)"}
 # proposed corrections for author approval: the kit record itself is an author-approved canonical file and is NOT edited by this review
 PROPOSED_CORRECTIONS = {
     "O-225": {"add": ["EQ-125"], "why": "a Beekeeper kit has no beehive kit (EQ-125, common in all eras, 560 oz class modest); the seed packet set is a family-template carry-over"},
@@ -79,7 +81,8 @@ def validate():
             deficiencies.append("kit-item-repeated-in-extras")
         if any(x["dzAccess"] == "U" for x in kit["items"]) or raw["unavailableInEra"]:
             deficiencies.append("unavailable-in-era")
-        lead_missing = [sk for sk in kit["leadSkills"] if sk in LEAD_EQUIPMENT and not (LEAD_EQUIPMENT[sk] & set(ids))]
+        reach = set(ids) | {a["id"] for a in raw["accessCandidates"] if a["source"] == "ordinary"}  # carried or ordinary shared access
+        lead_missing = [sk for sk in kit["leadSkills"] if sk in LEAD_EQUIPMENT and not (LEAD_EQUIPMENT[sk] & reach)]
         if lead_missing:
             deficiencies.append("lead-skill-equipment-missing")
         if float(kit["bvu"]) >= STARTING_FUNDS:
@@ -90,17 +93,17 @@ def validate():
                   "sharedFamilyBundle": groups[tuple(sorted(ids))] > 1,
                   "execution": {"electricItemsNeedingExternalPower": electric, "powerSourceInKit": has_source,
                                 "purchasablePowerPath": f"cheapest listed power source {cheapest:g} BVU against {STARTING_FUNDS} BVU funds" if electric and not has_source else None},
-                  "leadSkillEquipmentMissing": lead_missing, "proposedCorrection": PROPOSED_CORRECTIONS.get(o), "ownershipConfersCompetency": False, "deficiencies": deficiencies, "verdict": "validated" if not deficiencies else "deficiency-found"}
+                  "leadSkillEquipmentMissing": lead_missing, "proposedCorrection": PROPOSED_CORRECTIONS.get(o), "creatorDecision": DECISIONS.get(o), "ownershipConfersCompetency": False, "deficiencies": deficiencies, "verdict": "validated" if not deficiencies else ("accepted-no-change" if DECISIONS.get(o, "").endswith("no change") or "no change" in DECISIONS.get(o, "") else "deficiency-found")}
     return out
 
 
 def summary(v):
     just = collections.Counter(c["justification"] for k in v.values() for c in k["crossSkillItems"])
-    return {"kitsValidated": len(v), "validated": sum(k["verdict"] == "validated" for k in v.values()), "deficiencyFound": sum(k["verdict"] != "validated" for k in v.values()),
+    return {"kitsValidated": len(v), "validated": sum(k["verdict"] == "validated" for k in v.values()), "deficiencyFound": sum(k["verdict"] == "deficiency-found" for k in v.values()), "acceptedNoChange": sum(k["verdict"] == "accepted-no-change" for k in v.values()),
             "crossSkillItems": sum(len(k["crossSkillItems"]) for k in v.values()), "justification": dict(sorted(just.items())),
             "kitsSharingFamilyBundle": sum(k["sharedFamilyBundle"] for k in v.values()),
             "kitsWithElectricNeedingExternalPower": sum(bool(k["execution"]["electricItemsNeedingExternalPower"]) and not k["execution"]["powerSourceInKit"] for k in v.values()),
-            "itemsRemoved": 0, "kitsEditedByReview": 0, "deficientKits": sorted(o for o, k in v.items() if k["verdict"] != "validated")}
+            "itemsRemoved": 0, "kitsEditedByReview": 0, "deficientKits": sorted(o for o, k in v.items() if k["verdict"] == "deficiency-found"), "acceptedNoChangeKits": sorted(o for o, k in v.items() if k["verdict"] == "accepted-no-change")}
 
 
 if __name__ == "__main__":

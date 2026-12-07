@@ -857,6 +857,33 @@
   "desc": "A proposed document is left unclassified"
  },
  {
+  "id": "M98",
+  "file": "tools/integrity/kit_corrections_apply.py",
+  "op": "replace",
+  "old": "CARRY = {\"O-247\": \"EQ-082\"}",
+  "new": "CARRY = {\"O-247\": \"EQ-137\"}",
+  "expect": "caught",
+  "desc": "The Inspector approved binoculars are swapped for the Rare magnifier"
+ },
+ {
+  "id": "M99",
+  "file": "tools/integrity/kit_corrections_apply.py",
+  "op": "replace",
+  "old": "ACCESS = {\"O-225\": \"EQ-125\", \"O-222\": \"EQ-124\", \"O-335\": \"EQ-124\"}",
+  "new": "ACCESS = {\"O-225\": \"EQ-125\", \"O-222\": \"EQ-124\"}",
+  "expect": "caught",
+  "desc": "The Teamster shared-access correction is dropped"
+ },
+ {
+  "id": "M100",
+  "file": "tools/integrity/kit_corrections_apply.py",
+  "op": "replace",
+  "old": "NO_CHANGE = [\"O-342\", \"O-080\"]",
+  "new": "NO_CHANGE = [\"O-342\"]",
+  "expect": "caught",
+  "desc": "The Livestock Healthcare Practitioner no-change decision is dropped from the record"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
