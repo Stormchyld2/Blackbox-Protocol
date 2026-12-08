@@ -1,6 +1,6 @@
 {
  "status": "Review record; nothing is approved or promoted",
- "count": 57,
+ "count": 58,
  "documents": [
   {
    "path": "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md",
@@ -336,6 +336,14 @@
    "decides": "reference valuation and rent procedure",
    "dependsOn": "Core dollar package prices; wire valuation; land procedure for Core and Signal Lost",
    "recommendation": "hold the numbers; approve the procedure shape",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json",
+   "owner": "creator",
+   "decides": "researched energy bases for 26 catalogue foods (DR-01 Option B)",
+   "dependsOn": "author review of each value; jam jar size; dried meat reference; hard bread unit weight",
+   "recommendation": "review value by value; RF-12 stays open until accepted",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
   },
   {

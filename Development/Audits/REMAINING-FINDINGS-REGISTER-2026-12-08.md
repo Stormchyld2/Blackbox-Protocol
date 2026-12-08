@@ -15,7 +15,7 @@ Status: every finding stays open until the evidence closes it. Rows marked DR ne
 | RF-09 | 176 local-item and 15 chain production dates not established | chronology | DR-19 | Global History owner |
 | RF-10 | nine reference archetypes: Dead Zone eligibility unresolved | eligibility | F17B 4 | creator dating decision |
 | RF-11 | 13 specialist crafting tools Proposed; campaign-date eligibility open | eligibility | D11 | creator decision |
-| RF-12 | 26 catalogue foods have no energy basis for ration conversion | completeness | DR-01 | supply bases |
+| RF-12 | 26 catalogue foods have no approved energy basis for ration conversion; energy bases for all 26 are now researched and Proposed (F20A 5c) | completeness | DR-01 | **open** until the author reviews and accepts the Proposed values; also open: dried meat reference, jam jar size, hard bread unit weight, in-shell shellfish |
 | RF-13 | recipe gameplay validation (50 recipes) | validation | DR-21 | human crafting playtest |
 | RF-14 | EX-06 to EX-15 disclosure exceptions under review | disclosure | DR-23 | Global History handoff |
 | RF-15 | 12 Global History drafts and 4 manuscripts await approval | approval | AUTHOR-APPROVAL-DOCUMENT-REVIEW | owners decide |

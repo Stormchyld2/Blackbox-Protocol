@@ -20,6 +20,7 @@ SPECIFIC = {
  "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md": ("crew mix, era factors, site factors, infrastructure rates (scales already approved)", "playtest", "approve the structure; adjust rates after play"),
  "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md": ("17 material forms, trade units, six equipment records, DZ BVU", "Core dollar prices; date eligibility; wire valuation", "approve forms; hold prices and the wire value"),
  "Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json": ("the data behind F22H", "F22H", "approve with F22H"),
+ "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json": ("researched energy bases for 26 catalogue foods (DR-01 Option B)", "author review of each value; jam jar size; dried meat reference; hard bread unit weight", "review value by value; RF-12 stays open until accepted"),
  "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json": ("50 Core recipes (D8)", "gameplay validation of recipes", "approve after a human crafting playtest"),
  "Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json": ("85 materials with R11 availability", "material BVU values", "approve for Core and Signal Lost; hold Dead Zone values"),
  "Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json": ("85 reference packages and 15 tool candidates", "package price review", "approve as reference quotes only"),

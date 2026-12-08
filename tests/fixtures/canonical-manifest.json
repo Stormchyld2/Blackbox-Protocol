@@ -2585,7 +2585,7 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 9176,
+   "minBytes": 11497,
    "headings": [
     "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversions and livestock PROPOSED, revision 3)",
     "1. Units",
@@ -2595,6 +2595,7 @@
     "5. Household, surplus and other work",
     "5a. Production, ration and sale units (PROPOSED)",
     "5b. When production falls short (PROPOSED; no new hunger system)",
+    "5c. Proposed energy bases for the other 26 catalogue foods (PROPOSED; author review pending)",
     "6. Livestock (PROPOSED)",
     "7. Eras",
     "8. Reference scenarios (from `tools/integrity/agri_model.py`)",
@@ -2878,6 +2879,18 @@
     "specialistToolConsolidations",
     "status",
     "weight_unit"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json",
+   "minBytes": 20374,
+   "topLevelKeys": [
+    "counts",
+    "decision",
+    "foods",
+    "method",
+    "noPriceChange",
+    "status"
    ]
   },
   {

@@ -1703,6 +1703,105 @@
   "desc": "Findings register claims closure"
  },
  {
+  "id": "M192",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "(\"Honey\", FDC + \"169640\", D(304)",
+  "new": "(\"Honey\", FDC + \"169640\", D(340)",
+  "expect": "caught",
+  "desc": "Honey energy value changed"
+ },
+ {
+  "id": "M193",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "KCAL_PER_RATION = D(2000)",
+  "new": "KCAL_PER_RATION = D(2500)",
+  "expect": "caught",
+  "desc": "Ration size changed in the energy basis"
+ },
+ {
+  "id": "M194",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "LB_G = D(\"453.59237\")",
+  "new": "LB_G = D(\"450\")",
+  "expect": "caught",
+  "desc": "Pound mass changed"
+ },
+ {
+  "id": "M195",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "\"jerky\": (\"Snacks, beef jerky, chopped and formed\", FDC + \"167536\", D(410)",
+  "new": "\"jerky\": (\"Snacks, beef jerky, chopped and formed\", FDC + \"167536\", D(250)",
+  "expect": "caught",
+  "desc": "Jerky energy value changed"
+ },
+ {
+  "id": "M196",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "\"variants\": variants, \"notes\": notes, \"status\": \"Proposed\"}",
+  "new": "\"variants\": variants, \"notes\": notes, \"status\": \"Approved\"}",
+  "expect": "caught",
+  "desc": "Researched value marked Approved"
+ },
+ {
+  "id": "M197",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "It does not say that the food, alone or in any mix, is nutritionally adequate.",
+  "new": "It says the food is nutritionally adequate.",
+  "expect": "caught",
+  "desc": "Energy equivalence presented as nutritional adequacy"
+ },
+ {
+  "id": "M198",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "invents no average",
+  "new": "uses a mixed average",
+  "expect": "caught",
+  "desc": "Mixed-fruit average invented"
+ },
+ {
+  "id": "M199",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| **open** until the author reviews",
+  "new": "| **closed** until the author reviews",
+  "expect": "caught",
+  "desc": "RF-12 closed before review"
+ },
+ {
+  "id": "M200",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "approved 2026-12-08, Option B",
+  "new": "rejected 2026-12-08, Option B",
+  "expect": "caught",
+  "desc": "DR-01 decision recorded wrongly"
+ },
+ {
+  "id": "M201",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "D(\"1.7\") * D(\"28.349523125\")",
+  "new": "D(\"17\") * D(\"28.349523125\")",
+  "expect": "caught",
+  "desc": "Hard bread unit weight changed"
+ },
+ {
+  "id": "M202",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "qt_vinegar = D(239) * 4",
+  "new": "qt_vinegar = D(239) * 2",
+  "expect": "caught",
+  "desc": "Vinegar quart mass changed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
