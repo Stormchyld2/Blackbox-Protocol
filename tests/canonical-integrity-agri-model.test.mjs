@@ -7,8 +7,8 @@ const m = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/agri_model.
 const doc = readFileSync('Rules/World-Systems/F20A-Agricultural-Production-Procedure.md', 'utf8');
 const rep = readFileSync('Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md', 'utf8');
 
-test('F20A stays Proposed and unapproved, and distinguishes worker-days from calendar days', () => {
-  assert.match(doc, /Proposed \(P\), not canonical\. The numbers are NOT approved\./);
+test('F20A conversions and livestock stay Proposed, reference parameters approved, and distinguishes worker-days from calendar days', () => {
+  assert.match(doc, /Proposed \(P\) for sections 5a, 5b and 6\. The reference parameters/);
   assert.match(doc, /A worker-day is not a calendar day/);
   assert.match(doc, /Open decisions for the creator/);
   assert.match(doc, /must not be derived from dollars/);
