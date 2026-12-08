@@ -13,8 +13,8 @@ test('shortage link matches the store model and uses no new hunger system', () =
   assert.equal(m.deprivationSteady['0.25'].critical, '84');
   assert.equal(m.deprivationSteady['0.25'].fullDaysToClearCriticalCounter, '84');
   assert.equal(m.shortageLink.ifSpreadEvenly.fullDaysToClearCriticalCounter, '84');
-  assert.match(doc, /adds no counter and no new condition/);
-  assert.match(doc, /not negative stock and not debt/);
+  assert.match(doc, /No new hunger or deprivation subsystem is authorized/);
+  assert.match(doc, /never negative inventory, never debt and never a repayment obligation/);
 });
 
 test('conversions keep sale units apart from complete rations', () => {
