@@ -201,3 +201,9 @@ Country examples use [Hong Kong congressional research](https://www.everycrsrepo
 ### GE04 editorial limitations
 
 The references establish the principal facts behind the public entries. The closing synthesis is editorial interpretation. Corporate details remain subordinate to 05A and the approved corporate dossiers. The manuscript remains on the review branch pending final chronology, disclosure and regression checks before merge or publication.
+
+## GE05.1 — Public global history opening, 2020–January 2026
+
+The opening entry covers the COVID-19 emergency and service continuity. WHO provides the real-world chronology through its [response timeline](https://www.who.int/Emergencies/Diseases/Novel-Coronavirus-2019/Interactive-Timeline) and [May 2023 emergency committee statement](https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic). Public setting consequences follow [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md).
+
+Remaining setting coverage to reconcile includes the 2021 Community Supply Autonomy Review, the 2023 Sovereignty Reviews, the 2024 Greybridge Hearings, the 2024–2025 Continuity Exit Demonstrations and the 2025 Orion Data Dispute. Use [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md), [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) and HW-07 for their public scope. Verify proposed details before inclusion. Close with the state of public knowledge in January 2026 and preserve the unresolved status of Orion.

@@ -1651,3 +1651,22 @@ Digital platforms became increasingly important to commerce, communication and p
 
 The decade did not produce a single global crisis or a universal direction of political change. It left a world of functioning but contested institutions, expanding technological capabilities, uneven economic opportunity and unresolved regional conflicts.
 
+# 2020–January 2026
+
+## 2020–2023 — The COVID-19 Pandemic and the Strain on Essential Services
+
+On January 30, 2020, the World Health Organization declared the novel coronavirus outbreak a public health emergency of international concern. On March 11, it characterized COVID-19 as a pandemic. Public-health responses varied across jurisdictions and changed as conditions and evidence evolved.
+
+### Emergency Response and Service Continuity
+
+Health systems faced pressure to maintain ordinary care while responding to the emergency. Schools, employers and public institutions changed how they operated. Access to reliable communications, local suppliers and qualified staff shaped how well communities could maintain essential services. The ability to work or study remotely varied considerably.
+
+In the Blackbox Protocol setting, public institutions and commercial providers relied on existing logistics and communications networks to keep services running. Experiences differed by locality. The public record includes effective cooperation as well as gaps in access and disagreements over responsibility when services were disrupted.
+
+### Recovery and Remaining Pressures
+
+Vaccination became part of the public-health response, alongside changing guidance and other measures. On May 5, 2023, WHO ended the emergency designation while recognizing that COVID-19 remained an established health issue. The change in international status did not erase the pandemic's effects on staffing, supply relationships or public confidence.
+
+**HISTORICAL SIGNIFICANCE**
+
+The pandemic tested how well public institutions and private suppliers could maintain essential services under pressure. It showed why local capacity and dependable supply relationships mattered even when national and international support remained available.
