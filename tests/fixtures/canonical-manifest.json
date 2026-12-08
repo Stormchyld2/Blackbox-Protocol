@@ -910,6 +910,24 @@
    ]
   },
   {
+   "path": "Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json",
+   "minBytes": 18968,
+   "topLevelKeys": [
+    "calibration",
+    "corePriceSet",
+    "equipment",
+    "existingEquipmentReused",
+    "existingUnitConversions",
+    "families",
+    "familyHouseTakeoff",
+    "forms",
+    "houseFramingBulkBundles",
+    "ids",
+    "status",
+    "universalMassConversion"
+   ]
+  },
+  {
    "path": "Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json",
    "minBytes": 17246,
    "topLevelKeys": [
@@ -1015,6 +1033,20 @@
     "6.3 Era mechanization",
     "6.4 Infrastructure without floor area",
     "6.5 DESIGN-NOTES 7.4 reconciliation"
+   ]
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md",
+   "minBytes": 6768,
+   "headings": [
+    "F22H — Construction materials, trade units and equipment (PROPOSED)",
+    "1. Reuse before adding",
+    "2. Forms, trade units and packages",
+    "3. Dead Zone BVU (approved framework only)",
+    "4. Equipment",
+    "5. Historical eligibility and availability",
+    "6. Check against the property model",
+    "7. Open decisions"
    ]
   },
   {
