@@ -9,8 +9,8 @@ const f22 = readFileSync('Mechanics/Crafting-and-Construction/F22-Construction-a
 const notes = readFileSync('Development/DESIGN-NOTES.md', 'utf8');
 
 test('D7 mapping is proposed, leaves the approved ladder untouched and extends it only upward', () => {
-  assert.match(doc, /Status: \*\*Proposed \(P\), not canonical\.\*\*/);
-  assert.match(doc, /not automatically approved as final mechanics/);
+  assert.match(doc, /Status: \*\*Proposed \(P\) for section 6\./);
+  assert.match(doc, /approved by the author on 2026-12-07 as adjustable defaults/);
   assert.match(notes, /\| 7 \| precision instrument, production line \| 1,200 \| 6 \| V \|/);
   assert.equal(m.approvedCeiling, 1200);
   assert.deepEqual(Object.keys(m.proposedScales), ['8', '9', '10']);
