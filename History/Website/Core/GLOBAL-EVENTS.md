@@ -1565,7 +1565,7 @@ The expansion of digital commerce and large service providers reshaped everyday 
 
 ## 2016 — The Harrowgate Affair and Public Oversight of Blackbox-Related Systems
 
-The Harrowgate Affair concerned a contractor operating a Blackbox-related system. The public record identified the contractor and the individuals prosecuted. It did not implicate Cindrix, Veydran or Vantrell. The affair became a major test of oversight for systems used by public institutions.
+The Harrowgate Affair exposed unlawful monitoring by a contractor operating a Blackbox-related system. The public record identified the contractor and the individuals prosecuted. It did not implicate Cindrix, Veydran or Vantrell. The case led to prosecutions, resignations and changes in oversight requirements for systems used by public institutions.
 
 The case was not evidence that every organization involved in complex technical services had participated in wrongdoing. Its significance lay in the documented actions of the responsible parties and the questions raised about supervision, records and the exercise of public authority.
 

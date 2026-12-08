@@ -174,7 +174,7 @@ The [UNFCCC overview](https://unfccc.int/process-and-meetings/the-paris-agreemen
 
 ### GE04.8 — Corporate continuity and Harrowgate
 
-Reconciled the corporate narrative and Harrowgate entry against the 2011–2019 section of [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md). Public copy identifies the case as a contractor prosecution, preserves the public record's treatment of the three major corporations, and describes the sector-wide oversight consequences. It omits contractor names, classified relationships, internal reviews and unsupported launch dates.
+Reconciled the corporate narrative against the 2011–2019 section of [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) and checked the Harrowgate account against the approved public companion, [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md). Public copy identifies the case as a contractor prosecution, preserves the public record's treatment of the three major corporations, and describes the sector-wide oversight consequences. It omits contractor names, classified relationships, internal reviews and unsupported launch dates.
 
 ### GE04.9 — Rohingya displacement and trade tensions
 
