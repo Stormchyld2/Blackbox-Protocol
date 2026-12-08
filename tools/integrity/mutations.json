@@ -2234,6 +2234,60 @@
   "desc": "RF-30 reclassified as blocking"
  },
  {
+  "id": "M251",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "if sum(shares.values()) != D(\"1\"):",
+  "new": "if sum(shares.values()) > D(\"2\"):",
+  "expect": "caught",
+  "desc": "crew shares total check weakened"
+ },
+ {
+  "id": "M252",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "if any(v < 0 for v in shares.values()):",
+  "new": "if False:",
+  "expect": "caught",
+  "desc": "negative share check removed"
+ },
+ {
+  "id": "M253",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "No economic explanation is assumed and it is not assumed to be intentional.",
+  "new": "The inversion is intentional.",
+  "expect": "caught",
+  "desc": "inversion declared intentional"
+ },
+ {
+  "id": "M254",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "gives 1.8 + 2.8 + 1.5 = 6.10 BVU a day and **1,525 BVU**",
+  "new": "gives 1.8 + 2.8 + 1.5 = 6.10 BVU a day and **1,500 BVU**",
+  "expect": "caught",
+  "desc": "default family house changed"
+ },
+ {
+  "id": "M255",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "and **1,800 BVU**",
+  "new": "and **1,700 BVU**",
+  "expect": "caught",
+  "desc": "alternative example changed"
+ },
+ {
+  "id": "M256",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "F22D 6.2, DR-06 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "new": "F22D 6.2, DR-06 | final comprehensive audit; no change authorized | Dependent on human playtest |",
+  "expect": "caught",
+  "desc": "RF-32 class changed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
