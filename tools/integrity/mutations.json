@@ -1419,9 +1419,9 @@
   "file": "tools/integrity/construction_material_families.py",
   "op": "replace",
   "old": "WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(8), 5: D(12)}",
-  "new": "WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(8), 5: D(10)}",
+  "new": "WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(9), 5: D(12)}",
   "expect": "caught",
-  "desc": "Approved wage scale drifts"
+  "desc": "Approved wage scale drifts (level 4)"
  },
  {
   "id": "M161",

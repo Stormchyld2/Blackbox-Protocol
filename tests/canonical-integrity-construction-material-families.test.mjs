@@ -41,6 +41,8 @@ test('Dead Zone values come from existing catalogue valuations or labor content,
   assert.equal(steel.dzReuse, 'DZ-LOCAL-134');
   assert.equal(m.forms.find((f) => f.id === 'MAT-092').dzBVUPerTradeUnit, '3.75');
   assert.equal(m.forms.find((f) => f.id === 'MAT-086').dzBVUPerTradeUnit, '2.25');
+  assert.equal(m.forms.find((f) => f.id === 'MAT-100').dzBVUPerTradeUnit, '16.00');
+  assert.equal(m.forms.find((f) => f.id === 'MAT-096').dzBVUPerTradeUnit, '7.50');
   assert.equal(m.calibration.plank.impliedHoursAtLevel2, '6.7');
   assert.equal(m.familyHouseTakeoff.withoutWiringBVU, '1800');
   assert.equal(m.familyHouseTakeoff.totalBVU, '3300');
