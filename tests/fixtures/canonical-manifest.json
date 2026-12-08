@@ -2585,7 +2585,7 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 15203,
+   "minBytes": 17667,
    "headings": [
     "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method, shortage handling and livestock structure approved 2026-12-08; biological and food-energy values PROPOSED, revision 5)",
     "1. Units",
@@ -2596,6 +2596,7 @@
     "5a. Production, ration and sale units (PROPOSED)",
     "5b. When production falls short (approved 2026-12-08 as a mode clarification; no new hunger system)",
     "5c. Proposed energy bases for the other 26 catalogue foods (PROPOSED; author review pending)",
+    "5d. Food price policy and comparison (approved 2026-12-08; the comparison table is PROPOSED)",
     "6. Livestock (structure approved 2026-12-08; biological figures PROPOSED)",
     "7. Eras",
     "8. Reference scenarios (from `tools/integrity/agri_model.py`)",
@@ -2882,6 +2883,23 @@
    ]
   },
   {
+   "path": "World/Equipment-and-Commerce/DZ-FOOD-AFFORDABILITY.proposed.json",
+   "minBytes": 69223,
+   "topLevelKeys": [
+    "decision",
+    "individualLevel1",
+    "individualSkilledLevel3",
+    "parameters",
+    "recoveryAfterPoorYear",
+    "seasonalShortageSensitivity",
+    "singleIncomeHousehold4",
+    "status",
+    "subsistenceFarmingHousehold",
+    "tradeSupplementPoorYear",
+    "twoIncomeHousehold4"
+   ]
+  },
+  {
    "path": "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json",
    "minBytes": 22503,
    "topLevelKeys": [
@@ -2892,6 +2910,20 @@
     "foods",
     "method",
     "noPriceChange",
+    "status"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/DZ-FOOD-PRICE-COMPARISON.proposed.json",
+   "minBytes": 41643,
+   "topLevelKeys": [
+    "anchor",
+    "counts",
+    "decision",
+    "excluded",
+    "noChange",
+    "observed",
+    "rows",
     "status"
    ]
   },

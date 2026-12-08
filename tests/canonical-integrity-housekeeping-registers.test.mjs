@@ -46,7 +46,7 @@ test('the playtest register never reports a playtest as done and the decision re
   for (const r of rows) assert.match(r, /\| No \| none \|$/);
   const dr = read('Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md');
   const items = dr.split('\n').filter((l) => /^\| DR-\d\d /.test(l));
-  assert.equal(items.length, 25);
+  assert.equal(items.length, 26);
   for (const r of items) assert.equal(r.split('|').length, 8, r);
   assert.match(dr, /nothing here is approved/);
 });
