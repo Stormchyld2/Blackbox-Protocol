@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 71,
+  "documents": 72,
   "approved_canonical": 9,
   "requires_reconciliation": 6,
-  "requires_author_approval": 49,
+  "requires_author_approval": 50,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -293,6 +293,12 @@
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
    "headerEvidence": "**Bases of holding and era procedures approved by the author (2026-12-07); amendments below are author-directed; the Dead Zone claim ladder details remain PROPO"
+  },
+  "Rules/World-Systems/F22F-Facility-Service-Capacity.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 rejecting a universal one-service-unit-per-facility rule. The approved serv"
   },
   "World/Characters/CHARACTER-COMPANION.md": {
    "class": "reference_only",

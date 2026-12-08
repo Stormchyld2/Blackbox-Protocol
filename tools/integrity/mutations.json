@@ -1235,6 +1235,69 @@
   "desc": "7.4 pointer claims to replace approved rows"
  },
  {
+  "id": "M140",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "    cap = min(cap, staff_supported, input_supported)",
+  "new": "    cap = min(cap, staff_supported)",
+  "expect": "caught",
+  "desc": "Input limit dropped from operational capacity"
+ },
+ {
+  "id": "M141",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "CONDITION = {\"usable\": D(1), \"degraded\": D(\"0.5\")",
+  "new": "CONDITION = {\"usable\": D(1), \"degraded\": D(\"1\")",
+  "expect": "caught",
+  "desc": "Degraded facility no longer loses capacity"
+ },
+ {
+  "id": "M142",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "    if not utility_ok:\n        cap = D(0)",
+  "new": "    if not utility_ok:\n        cap = cap",
+  "expect": "caught",
+  "desc": "Missing utility no longer stops service"
+ },
+ {
+  "id": "M143",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "\"medical\":       (\"patient under care (approved)\", D(150)",
+  "new": "\"medical\":       (\"patient under care (approved)\", D(300)",
+  "expect": "caught",
+  "desc": "Clinic installed capacity drifts from the F22A example"
+ },
+ {
+  "id": "M144",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "if raw > 0 else D(0)",
+  "new": "if raw > 5 else D(0)",
+  "expect": "caught",
+  "desc": "Built function below five units dropped"
+ },
+ {
+  "id": "M145",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "**operational = min(installed \u00d7 condition \u00d7 operating time, staffing-supported, input-supported); 0 if a needed utility is absent.**",
+  "new": "**operational = installed.**",
+  "expect": "caught",
+  "desc": "Rule doc reverts to installed capacity only"
+ },
+ {
+  "id": "M146",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "A new room, bed or machine adds installed capacity only",
+  "new": "A new room, bed or machine adds delivery",
+  "expect": "caught",
+  "desc": "Rule doc lets new rooms raise delivery"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
