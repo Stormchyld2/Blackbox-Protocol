@@ -1298,6 +1298,78 @@
   "desc": "Rule doc lets new rooms raise delivery"
  },
  {
+  "id": "M147",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "OWNER_RETURN = D(\"0.02\")",
+  "new": "OWNER_RETURN = D(\"0.05\")",
+  "expect": "caught",
+  "desc": "Owner return drifts"
+ },
+ {
+  "id": "M148",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "\"timber frame\": 40",
+  "new": "\"timber frame\": 20",
+  "expect": "caught",
+  "desc": "Timber service life halves"
+ },
+ {
+  "id": "M149",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "INCOME_CEILING_SHARE = D(\"0.25\")",
+  "new": "INCOME_CEILING_SHARE = D(\"0.05\")",
+  "expect": "caught",
+  "desc": "Income ceiling share drifts"
+ },
+ {
+  "id": "M150",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "LANDLORD_SHARE = D(\"0.25\")",
+  "new": "LANDLORD_SHARE = D(\"0.50\")",
+  "expect": "caught",
+  "desc": "Landlord share drifts"
+ },
+ {
+  "id": "M151",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "    cost_rent = (capital + upkeep) * MARKET_STATE[market]",
+  "new": "    cost_rent = (capital + upkeep)",
+  "expect": "caught",
+  "desc": "Market state no longer applied to rent"
+ },
+ {
+  "id": "M152",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "3: D(3750)",
+  "new": "3: D(3000)",
+  "expect": "caught",
+  "desc": "Core level 3 income band drifts"
+ },
+ {
+  "id": "M153",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "No formula divides price by a fixed number of months.",
+  "new": "Rent is price divided by 120 months.",
+  "expect": "caught",
+  "desc": "Rule doc restores the fixed-month lease formula"
+ },
+ {
+  "id": "M154",
+  "file": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
+  "op": "replace",
+  "old": "was rejected by the author on 2026-12-07 and is withdrawn",
+  "new": "was approved",
+  "expect": "caught",
+  "desc": "F22B restores the rejected lease formula"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

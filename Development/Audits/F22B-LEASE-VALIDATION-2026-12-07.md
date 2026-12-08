@@ -29,3 +29,5 @@ D. Drop leases in Dead Zone in favor of custody and labor-paid agreements (alrea
 
 ## 4. Status
 F22B lease formula: **not approved, open**. It is reconsidered after material BVU valuation, land valuation and the ration BVU anchor are decided.
+
+Update 2026-12-07 (21:57Z): the author rejected this lease formula. This validation is retained as the record of why; the replacement is F22G.

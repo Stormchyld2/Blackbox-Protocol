@@ -16,7 +16,7 @@ test('property audit evidence: ladder cap, upkeep consequence and missing buildi
     if (['lumber', 'plywood', 'nail', 'concrete', 'shingle', 'insulation'].includes(term)) assert.equal(n, 0, term);
   }
   assert.equal(a.f22FileExists, true);
-  assert.equal(a.f22bUsesUndefinedFacilityHours, true);
+  assert.equal(a.f22bUsesUndefinedFacilityHours, false); // resolved: F22B now points to F22D hours
 });
 
 test('property audit report states findings P1-P11 and introduces no anchor or resolution', () => {
