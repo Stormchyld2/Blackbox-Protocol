@@ -2630,13 +2630,14 @@
   },
   {
    "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
-   "minBytes": 4922,
+   "minBytes": 6152,
    "headings": [
     "F22C — Property maintenance, deterioration, damage and renovation",
     "1. Five kinds of cost, kept apart",
     "2. Routine maintenance (approved)",
     "3. Deterioration thresholds (approved)",
-    "4. Backlog and recovery (PROPOSED)",
+    "4. Backlog and recovery (approved 2026-12-08, DR-05 Option B; gaps in 4a)",
+    "4a. Recorded gaps (nonblocking for the model approval; unresolved for publication readiness)",
     "5. Small residences (simplified; PROPOSED)",
     "6. Consumables and damage",
     "7. Eras"
