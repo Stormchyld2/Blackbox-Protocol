@@ -1,0 +1,3119 @@
+{
+ "decision": "DR-04 Option B with affordability safeguards, 2026-12-08",
+ "status": "Proposed; observations of the existing economy, not target bands; nothing is approved or adjusted",
+ "parameters": {
+  "usableWorkerDays": "266",
+  "wageBVUPerDay": {
+   "1": "2",
+   "2": "3",
+   "3": "5",
+   "4": "8",
+   "5": "12"
+  },
+  "rationsPerPersonYear": "365",
+  "employmentShares": [
+   "1",
+   "0.5"
+  ],
+  "foodPriceFactors": [
+   "0.85",
+   "1",
+   "1.15"
+  ],
+  "marketMultipliersSensitivity": [
+   "1",
+   "1.5",
+   "2"
+  ],
+  "basketBVUPerRationEquivalent": {
+   "B1 grain only": "1.333333",
+   "B2 grain and dried beans (70/30)": "1.417204",
+   "B3 illustrative varied (grain 55, beans 20, potatoes 10, eggs 5, carrots 5, dried meat 5)": "2.314065"
+  },
+  "caveats": [
+   "paid work is never assumed continuous",
+   "non-food living expenses are undefined for the Dead Zone, so every residual is an upper bound",
+   "employment shares, baskets and market multipliers are analysis parameters, not rules",
+   "food price factors read as percent of base points is an ASSUMPTION (catalogue does not document the reading)"
+  ]
+ },
+ "individualLevel1": [
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "413.67",
+   "foodShareOfEarnings": "0.7776",
+   "foodResidual": "118.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "413.67",
+   "foodShareOfEarnings": "1.5551",
+   "foodResidual": "-147.67",
+   "foodAffordable": false,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "486.67",
+   "foodShareOfEarnings": "0.9148",
+   "foodResidual": "45.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "486.67",
+   "foodShareOfEarnings": "1.8296",
+   "foodResidual": "-220.67",
+   "foodAffordable": false,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "559.67",
+   "foodShareOfEarnings": "1.0520",
+   "foodResidual": "-27.67",
+   "foodAffordable": false,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "559.67",
+   "foodShareOfEarnings": "2.1040",
+   "foodResidual": "-293.67",
+   "foodAffordable": false,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "439.69",
+   "foodShareOfEarnings": "0.8265",
+   "foodResidual": "92.31",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "439.69",
+   "foodShareOfEarnings": "1.6530",
+   "foodResidual": "-173.69",
+   "foodAffordable": false,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "517.28",
+   "foodShareOfEarnings": "0.9723",
+   "foodResidual": "14.72",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "517.28",
+   "foodShareOfEarnings": "1.9447",
+   "foodResidual": "-251.28",
+   "foodAffordable": false,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "594.87",
+   "foodShareOfEarnings": "1.1182",
+   "foodResidual": "-62.87",
+   "foodAffordable": false,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "594.87",
+   "foodShareOfEarnings": "2.2364",
+   "foodResidual": "-328.87",
+   "foodAffordable": false,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "717.94",
+   "foodShareOfEarnings": "1.3495",
+   "foodResidual": "-185.94",
+   "foodAffordable": false,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "717.94",
+   "foodShareOfEarnings": "2.6990",
+   "foodResidual": "-451.94",
+   "foodAffordable": false,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "844.63",
+   "foodShareOfEarnings": "1.5877",
+   "foodResidual": "-312.63",
+   "foodAffordable": false,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "844.63",
+   "foodShareOfEarnings": "3.1753",
+   "foodResidual": "-578.63",
+   "foodAffordable": false,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "532.00",
+   "annualFoodCost": "971.33",
+   "foodShareOfEarnings": "1.8258",
+   "foodResidual": "-439.33",
+   "foodAffordable": false,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 1",
+   "persons": 1,
+   "earnerLevels": [
+    1
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "266.00",
+   "annualFoodCost": "971.33",
+   "foodShareOfEarnings": "3.6516",
+   "foodResidual": "-705.33",
+   "foodAffordable": false,
+   "basket": "B3"
+  }
+ ],
+ "individualSkilledLevel3": [
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "413.67",
+   "foodShareOfEarnings": "0.3110",
+   "foodResidual": "916.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "413.67",
+   "foodShareOfEarnings": "0.6221",
+   "foodResidual": "251.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "486.67",
+   "foodShareOfEarnings": "0.3659",
+   "foodResidual": "843.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "486.67",
+   "foodShareOfEarnings": "0.7318",
+   "foodResidual": "178.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "559.67",
+   "foodShareOfEarnings": "0.4208",
+   "foodResidual": "770.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "559.67",
+   "foodShareOfEarnings": "0.8416",
+   "foodResidual": "105.33",
+   "foodAffordable": true,
+   "basket": "B1"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "439.69",
+   "foodShareOfEarnings": "0.3306",
+   "foodResidual": "890.31",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "439.69",
+   "foodShareOfEarnings": "0.6612",
+   "foodResidual": "225.31",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "517.28",
+   "foodShareOfEarnings": "0.3889",
+   "foodResidual": "812.72",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "517.28",
+   "foodShareOfEarnings": "0.7779",
+   "foodResidual": "147.72",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "594.87",
+   "foodShareOfEarnings": "0.4473",
+   "foodResidual": "735.13",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "594.87",
+   "foodShareOfEarnings": "0.8945",
+   "foodResidual": "70.13",
+   "foodAffordable": true,
+   "basket": "B2"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "717.94",
+   "foodShareOfEarnings": "0.5398",
+   "foodResidual": "612.06",
+   "foodAffordable": true,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "0.85",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "717.94",
+   "foodShareOfEarnings": "1.0796",
+   "foodResidual": "-52.94",
+   "foodAffordable": false,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "844.63",
+   "foodShareOfEarnings": "0.6351",
+   "foodResidual": "485.37",
+   "foodAffordable": true,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "844.63",
+   "foodShareOfEarnings": "1.2701",
+   "foodResidual": "-179.63",
+   "foodAffordable": false,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "1",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "1330.00",
+   "annualFoodCost": "971.33",
+   "foodShareOfEarnings": "0.7303",
+   "foodResidual": "358.67",
+   "foodAffordable": true,
+   "basket": "B3"
+  },
+  {
+   "case": "individual level 3",
+   "persons": 1,
+   "earnerLevels": [
+    3
+   ],
+   "employmentShare": "0.5",
+   "foodPriceFactor": "1.15",
+   "annualEarnings": "665.00",
+   "annualFoodCost": "971.33",
+   "foodShareOfEarnings": "1.4606",
+   "foodResidual": "-306.33",
+   "foodAffordable": false,
+   "basket": "B3"
+  }
+ ],
+ "singleIncomeHousehold4": {
+  "level1": [
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "3.1103",
+    "foodResidual": "-1122.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "6.2205",
+    "foodResidual": "-1388.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "3.6591",
+    "foodResidual": "-1414.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "7.3183",
+    "foodResidual": "-1680.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "4.2080",
+    "foodResidual": "-1706.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "8.4160",
+    "foodResidual": "-1972.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "3.3059",
+    "foodResidual": "-1226.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "6.6118",
+    "foodResidual": "-1492.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "3.8893",
+    "foodResidual": "-1537.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "7.7786",
+    "foodResidual": "-1803.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "4.4727",
+    "foodResidual": "-1847.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "8.9454",
+    "foodResidual": "-2113.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "5.3980",
+    "foodResidual": "-2339.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "10.7961",
+    "foodResidual": "-2605.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "6.3506",
+    "foodResidual": "-2846.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "12.7013",
+    "foodResidual": "-3112.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "7.3032",
+    "foodResidual": "-3353.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 1, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "266.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "14.6064",
+    "foodResidual": "-3619.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ],
+  "level3": [
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "1.2441",
+    "foodResidual": "-324.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "2.4882",
+    "foodResidual": "-989.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "1.4637",
+    "foodResidual": "-616.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "2.9273",
+    "foodResidual": "-1281.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "1.6832",
+    "foodResidual": "-908.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "3.3664",
+    "foodResidual": "-1573.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "1.3224",
+    "foodResidual": "-428.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "2.6447",
+    "foodResidual": "-1093.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "1.5557",
+    "foodResidual": "-739.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "3.1115",
+    "foodResidual": "-1404.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "1.7891",
+    "foodResidual": "-1049.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "3.5782",
+    "foodResidual": "-1714.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "2.1592",
+    "foodResidual": "-1541.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "4.3184",
+    "foodResidual": "-2206.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "2.5403",
+    "foodResidual": "-2048.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "5.0805",
+    "foodResidual": "-2713.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "2.9213",
+    "foodResidual": "-2555.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 3, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "665.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "5.8426",
+    "foodResidual": "-3220.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ],
+  "level4": [
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "0.7776",
+    "foodResidual": "473.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "1.5551",
+    "foodResidual": "-590.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "0.9148",
+    "foodResidual": "181.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "1.8296",
+    "foodResidual": "-882.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "1.0520",
+    "foodResidual": "-110.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "2.1040",
+    "foodResidual": "-1174.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "0.8265",
+    "foodResidual": "369.25",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "1.6530",
+    "foodResidual": "-694.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "0.9723",
+    "foodResidual": "58.88",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "1.9447",
+    "foodResidual": "-1005.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "1.1182",
+    "foodResidual": "-251.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "2.2364",
+    "foodResidual": "-1315.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "1.3495",
+    "foodResidual": "-743.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "2.6990",
+    "foodResidual": "-1807.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "1.5877",
+    "foodResidual": "-1250.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "3.1753",
+    "foodResidual": "-2314.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "2128.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "1.8258",
+    "foodResidual": "-1757.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 4, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     4
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "3.6516",
+    "foodResidual": "-2821.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ],
+  "level5": [
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "0.5184",
+    "foodResidual": "1537.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "1.0368",
+    "foodResidual": "-58.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "0.6099",
+    "foodResidual": "1245.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "1.2197",
+    "foodResidual": "-350.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "0.7013",
+    "foodResidual": "953.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "1.4027",
+    "foodResidual": "-642.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "0.5510",
+    "foodResidual": "1433.25",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "1.1020",
+    "foodResidual": "-162.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "0.6482",
+    "foodResidual": "1122.88",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "1.2964",
+    "foodResidual": "-473.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "0.7455",
+    "foodResidual": "812.51",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "1.4909",
+    "foodResidual": "-783.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "0.8997",
+    "foodResidual": "320.25",
+    "foodAffordable": true,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "1.7993",
+    "foodResidual": "-1275.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "1.0584",
+    "foodResidual": "-186.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "2.1169",
+    "foodResidual": "-1782.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "3192.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "1.2172",
+    "foodResidual": "-693.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "single income level 5, household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1596.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "2.4344",
+    "foodResidual": "-2289.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ]
+ },
+ "twoIncomeHousehold4": {
+  "1+1": [
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "1.5551",
+    "foodResidual": "-590.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "3.1103",
+    "foodResidual": "-1122.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "1.8296",
+    "foodResidual": "-882.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "3.6591",
+    "foodResidual": "-1414.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "2.1040",
+    "foodResidual": "-1174.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "4.2080",
+    "foodResidual": "-1706.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "1.6530",
+    "foodResidual": "-694.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "3.3059",
+    "foodResidual": "-1226.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "1.9447",
+    "foodResidual": "-1005.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "3.8893",
+    "foodResidual": "-1537.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "2.2364",
+    "foodResidual": "-1315.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "4.4727",
+    "foodResidual": "-1847.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "2.6990",
+    "foodResidual": "-1807.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "5.3980",
+    "foodResidual": "-2339.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "3.1753",
+    "foodResidual": "-2314.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "6.3506",
+    "foodResidual": "-2846.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1064.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "3.6516",
+    "foodResidual": "-2821.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 1), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     1
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "532.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "7.3032",
+    "foodResidual": "-3353.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ],
+  "1+3": [
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "0.8886",
+    "foodResidual": "207.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "1.7773",
+    "foodResidual": "-723.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "1.0455",
+    "foodResidual": "-84.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "2.0909",
+    "foodResidual": "-1015.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "1.2023",
+    "foodResidual": "-376.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "2.4046",
+    "foodResidual": "-1307.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "0.9445",
+    "foodResidual": "103.25",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "1.8891",
+    "foodResidual": "-827.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "1.1112",
+    "foodResidual": "-207.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "2.2225",
+    "foodResidual": "-1138.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "1.2779",
+    "foodResidual": "-517.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "2.5558",
+    "foodResidual": "-1448.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "1.5423",
+    "foodResidual": "-1009.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "3.0846",
+    "foodResidual": "-1940.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "1.8145",
+    "foodResidual": "-1516.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "3.6289",
+    "foodResidual": "-2447.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "2.0866",
+    "foodResidual": "-2023.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "931.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "4.1733",
+    "foodResidual": "-2954.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ],
+  "3+3": [
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "0.6221",
+    "foodResidual": "1005.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "1.2441",
+    "foodResidual": "-324.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "0.7318",
+    "foodResidual": "713.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "1.4637",
+    "foodResidual": "-616.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "0.8416",
+    "foodResidual": "421.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "1.6832",
+    "foodResidual": "-908.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "0.6612",
+    "foodResidual": "901.25",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "1.3224",
+    "foodResidual": "-428.75",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "0.7779",
+    "foodResidual": "590.88",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "1.5557",
+    "foodResidual": "-739.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "0.8945",
+    "foodResidual": "280.51",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "1.7891",
+    "foodResidual": "-1049.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "1.0796",
+    "foodResidual": "-211.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "2.1592",
+    "foodResidual": "-1541.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "1.2701",
+    "foodResidual": "-718.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "2.5403",
+    "foodResidual": "-2048.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "2660.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "1.4606",
+    "foodResidual": "-1225.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (3, 3), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     3,
+     3
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1330.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "2.9213",
+    "foodResidual": "-2555.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ],
+  "1+5": [
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "0.4443",
+    "foodResidual": "2069.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "1654.67",
+    "foodShareOfEarnings": "0.8886",
+    "foodResidual": "207.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "0.5227",
+    "foodResidual": "1777.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "1946.67",
+    "foodShareOfEarnings": "1.0455",
+    "foodResidual": "-84.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "0.6011",
+    "foodResidual": "1485.33",
+    "foodAffordable": true,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2238.67",
+    "foodShareOfEarnings": "1.2023",
+    "foodResidual": "-376.67",
+    "foodAffordable": false,
+    "basket": "B1"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "0.4723",
+    "foodResidual": "1965.25",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "1758.75",
+    "foodShareOfEarnings": "0.9445",
+    "foodResidual": "103.25",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "0.5556",
+    "foodResidual": "1654.88",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2069.12",
+    "foodShareOfEarnings": "1.1112",
+    "foodResidual": "-207.12",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "0.6390",
+    "foodResidual": "1344.51",
+    "foodAffordable": true,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2379.49",
+    "foodShareOfEarnings": "1.2779",
+    "foodResidual": "-517.49",
+    "foodAffordable": false,
+    "basket": "B2"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "0.7711",
+    "foodResidual": "852.25",
+    "foodAffordable": true,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "0.85",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "2871.75",
+    "foodShareOfEarnings": "1.5423",
+    "foodResidual": "-1009.75",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "0.9072",
+    "foodResidual": "345.47",
+    "foodAffordable": true,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "3378.53",
+    "foodShareOfEarnings": "1.8145",
+    "foodResidual": "-1516.53",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "1",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "3724.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "1.0433",
+    "foodResidual": "-161.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   },
+   {
+    "case": "two incomes levels (1, 5), household of 4",
+    "persons": 4,
+    "earnerLevels": [
+     1,
+     5
+    ],
+    "employmentShare": "0.5",
+    "foodPriceFactor": "1.15",
+    "annualEarnings": "1862.00",
+    "annualFoodCost": "3885.31",
+    "foodShareOfEarnings": "2.0866",
+    "foodResidual": "-2023.31",
+    "foodAffordable": false,
+    "basket": "B3"
+   }
+  ]
+ },
+ "subsistenceFarmingHousehold": {
+  "cultivatedAcres": "3.11",
+  "productionRations": "1752",
+  "needRations": "1460",
+  "surplusRations": "292",
+  "foodPurchasesBVU": "0",
+  "spareWorkerDays": "224",
+  "surplusValueAtGrainPriceBVU": "389.33",
+  "note": "food is self-supplied in a normal year; non-food needs are undefined; the surplus and spare days are not assumed to have a buyer or an employer"
+ },
+ "tradeSupplementPoorYear": [
+  {
+   "foodPriceFactor": "0.85",
+   "wageLevel": 1,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "463.53",
+   "spareDayEarningsBVU": "448.00",
+   "workingDaysNeeded": "231.77",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.9665"
+  },
+  {
+   "foodPriceFactor": "0.85",
+   "wageLevel": 1,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "463.53",
+   "spareDayEarningsBVU": "224.00",
+   "workingDaysNeeded": "231.77",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.4832"
+  },
+  {
+   "foodPriceFactor": "0.85",
+   "wageLevel": 2,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "463.53",
+   "spareDayEarningsBVU": "672.00",
+   "workingDaysNeeded": "154.51",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "1.4497"
+  },
+  {
+   "foodPriceFactor": "0.85",
+   "wageLevel": 2,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "463.53",
+   "spareDayEarningsBVU": "336.00",
+   "workingDaysNeeded": "154.51",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.7249"
+  },
+  {
+   "foodPriceFactor": "0.85",
+   "wageLevel": 3,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "463.53",
+   "spareDayEarningsBVU": "1120.00",
+   "workingDaysNeeded": "92.71",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "2.4162"
+  },
+  {
+   "foodPriceFactor": "0.85",
+   "wageLevel": 3,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "463.53",
+   "spareDayEarningsBVU": "560.00",
+   "workingDaysNeeded": "92.71",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "1.2081"
+  },
+  {
+   "foodPriceFactor": "1",
+   "wageLevel": 1,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "545.33",
+   "spareDayEarningsBVU": "448.00",
+   "workingDaysNeeded": "272.67",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.8215"
+  },
+  {
+   "foodPriceFactor": "1",
+   "wageLevel": 1,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "545.33",
+   "spareDayEarningsBVU": "224.00",
+   "workingDaysNeeded": "272.67",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.4108"
+  },
+  {
+   "foodPriceFactor": "1",
+   "wageLevel": 2,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "545.33",
+   "spareDayEarningsBVU": "672.00",
+   "workingDaysNeeded": "181.78",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "1.2323"
+  },
+  {
+   "foodPriceFactor": "1",
+   "wageLevel": 2,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "545.33",
+   "spareDayEarningsBVU": "336.00",
+   "workingDaysNeeded": "181.78",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.6161"
+  },
+  {
+   "foodPriceFactor": "1",
+   "wageLevel": 3,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "545.33",
+   "spareDayEarningsBVU": "1120.00",
+   "workingDaysNeeded": "109.07",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "2.0538"
+  },
+  {
+   "foodPriceFactor": "1",
+   "wageLevel": 3,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "545.33",
+   "spareDayEarningsBVU": "560.00",
+   "workingDaysNeeded": "109.07",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "1.0269"
+  },
+  {
+   "foodPriceFactor": "1.15",
+   "wageLevel": 1,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "627.13",
+   "spareDayEarningsBVU": "448.00",
+   "workingDaysNeeded": "313.57",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.7144"
+  },
+  {
+   "foodPriceFactor": "1.15",
+   "wageLevel": 1,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "627.13",
+   "spareDayEarningsBVU": "224.00",
+   "workingDaysNeeded": "313.57",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.3572"
+  },
+  {
+   "foodPriceFactor": "1.15",
+   "wageLevel": 2,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "627.13",
+   "spareDayEarningsBVU": "672.00",
+   "workingDaysNeeded": "209.04",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "1.0715"
+  },
+  {
+   "foodPriceFactor": "1.15",
+   "wageLevel": 2,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "627.13",
+   "spareDayEarningsBVU": "336.00",
+   "workingDaysNeeded": "209.04",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.5358"
+  },
+  {
+   "foodPriceFactor": "1.15",
+   "wageLevel": 3,
+   "employmentShare": "1",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "627.13",
+   "spareDayEarningsBVU": "1120.00",
+   "workingDaysNeeded": "125.43",
+   "spareDays": "224",
+   "covered": true,
+   "coverageShare": "1.7859"
+  },
+  {
+   "foodPriceFactor": "1.15",
+   "wageLevel": 3,
+   "employmentShare": "0.5",
+   "poorYearShortfallRations": "409",
+   "purchaseCostBVU": "627.13",
+   "spareDayEarningsBVU": "560.00",
+   "workingDaysNeeded": "125.43",
+   "spareDays": "224",
+   "covered": false,
+   "coverageShare": "0.8930"
+  }
+ ],
+ "seasonalShortageSensitivity": [
+  {
+   "marketMultiplier": "1",
+   "grainBVUPerRation": "1.3333",
+   "level1RationsPerWorkingDay": "1.5000",
+   "level1WorkingDaysPerPersonYearOfGrain": "243.33",
+   "usableDays": "266",
+   "level1FeedsSelfWithPaidDays": true,
+   "level3WorkingDaysPerPersonYearOfGrain": "97.33"
+  },
+  {
+   "marketMultiplier": "1.5",
+   "grainBVUPerRation": "2.0000",
+   "level1RationsPerWorkingDay": "1.0000",
+   "level1WorkingDaysPerPersonYearOfGrain": "365.00",
+   "usableDays": "266",
+   "level1FeedsSelfWithPaidDays": false,
+   "level3WorkingDaysPerPersonYearOfGrain": "146.00"
+  },
+  {
+   "marketMultiplier": "2",
+   "grainBVUPerRation": "2.6667",
+   "level1RationsPerWorkingDay": "0.7500",
+   "level1WorkingDaysPerPersonYearOfGrain": "486.67",
+   "usableDays": "266",
+   "level1FeedsSelfWithPaidDays": false,
+   "level3WorkingDaysPerPersonYearOfGrain": "194.67"
+  }
+ ],
+ "recoveryAfterPoorYear": {
+  "years": [
+   {
+    "year": "P",
+    "production": "1051",
+    "shortfallRations": "409",
+    "storeAfter": "0"
+   },
+   {
+    "year": "N",
+    "production": "1752",
+    "shortfallRations": "0",
+    "storeAfter": "263"
+   },
+   {
+    "year": "N",
+    "production": "1752",
+    "shortfallRations": "0",
+    "storeAfter": "499"
+   }
+  ],
+  "bridgeCostBVUAtGrain": "545.33",
+  "level1WorkingDaysToBridge": "272.67",
+  "spareDays": "224",
+  "note": "the shortfall is bought in the poor year; two normal years rebuild a store (F20A); the purchase is not a debt, but the earnings that paid for it are not available for anything else"
+ }
+}

@@ -2018,6 +2018,168 @@
   "desc": "DR-03 decision recorded wrongly"
  },
  {
+  "id": "M227",
+  "file": "tools/integrity/food_price_comparison.py",
+  "op": "replace",
+  "old": "LEVEL1_WAGE = D(2) ",
+  "new": "LEVEL1_WAGE = D(3) ",
+  "expect": "caught",
+  "desc": "Level 1 wage changed in the comparison"
+ },
+ {
+  "id": "M228",
+  "file": "tools/integrity/food_price_comparison.py",
+  "op": "replace",
+  "old": "POINTS_PER_BVU = D(4) ",
+  "new": "POINTS_PER_BVU = D(5) ",
+  "expect": "caught",
+  "desc": "BVU scale constant changed in the comparison"
+ },
+ {
+  "id": "M229",
+  "file": "tools/integrity/food_price_comparison.py",
+  "op": "replace",
+  "old": "if f[\"valueKind\"] == \"not human food\":",
+  "new": "if f[\"valueKind\"] == \"never\":",
+  "expect": "caught",
+  "desc": "Animal feed and hay enter the human comparison"
+ },
+ {
+  "id": "M230",
+  "file": "tools/integrity/food_price_comparison.py",
+  "op": "replace",
+  "old": "\"observed\": {\"Grain\": \"1.33\"",
+  "new": "\"observed\": {\"Grain\": \"1.00\"",
+  "expect": "caught",
+  "desc": "Observed grain comparison changed"
+ },
+ {
+  "id": "M231",
+  "file": "tools/integrity/food_price_comparison.py",
+  "op": "replace",
+  "old": "Not documented in the catalogue (quoteMode",
+  "new": "Documented in the catalogue (quoteMode",
+  "expect": "caught",
+  "desc": "Price basis claimed as documented"
+ },
+ {
+  "id": "M232",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "EMPLOYMENT = (D(1), D(\"0.5\"))",
+  "new": "EMPLOYMENT = (D(1), D(\"0.75\"))",
+  "expect": "caught",
+  "desc": "Employment stress case changed"
+ },
+ {
+  "id": "M233",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "FOOD_FACTORS = (D(\"0.85\"), D(1), D(\"1.15\"))",
+  "new": "FOOD_FACTORS = (D(\"0.85\"), D(1), D(\"1.25\"))",
+  "expect": "caught",
+  "desc": "Food price factor changed"
+ },
+ {
+  "id": "M234",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "WAGE = {1: D(2),",
+  "new": "WAGE = {1: D(3),",
+  "expect": "caught",
+  "desc": "Level 1 wage changed in the affordability analysis"
+ },
+ {
+  "id": "M235",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "baskets = {\"B1 grain only\": {\"DZ-LOCAL-066\": D(1)},",
+  "new": "baskets = {\"B1 grain only\": {\"DZ-LOCAL-109\": D(1)},",
+  "expect": "caught",
+  "desc": "Reference basket changed from grain"
+ },
+ {
+  "id": "M236",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "\"foodAffordable\": income >= cost}",
+  "new": "\"foodAffordable\": income >= cost * 2}",
+  "expect": "caught",
+  "desc": "Affordability test changed"
+ },
+ {
+  "id": "M237",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "YEAR = D(365)",
+  "new": "YEAR = D(300)",
+  "expect": "caught",
+  "desc": "Days of food need changed"
+ },
+ {
+  "id": "M238",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "leaving 45.33 BVU a year for everything else",
+  "new": "leaving 450 BVU a year for everything else",
+  "expect": "caught",
+  "desc": "Report overstates the level 1 residual"
+ },
+ {
+  "id": "M239",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "The anchor is not redefined around the market price of grain.",
+  "new": "The anchor is redefined around the market price of grain.",
+  "expect": "caught",
+  "desc": "Ration anchor redefined"
+ },
+ {
+  "id": "M240",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "permitted explanations, not documented causes",
+  "new": "documented causes",
+  "expect": "caught",
+  "desc": "Price explanations presented as documented"
+ },
+ {
+  "id": "M241",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "It does **not** establish that the economy is balanced",
+  "new": "It establishes that the economy is balanced",
+  "expect": "caught",
+  "desc": "Economy declared balanced"
+ },
+ {
+  "id": "M242",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "(not approved target price bands)",
+  "new": "(approved target price bands)",
+  "expect": "caught",
+  "desc": "Observed comparisons presented as target bands"
+ },
+ {
+  "id": "M243",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "Decision requested, not yet presented",
+  "new": "Approved",
+  "expect": "caught",
+  "desc": "DR-26 recorded as approved"
+ },
+ {
+  "id": "M244",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Blocking (property chapters) |",
+  "new": "| Done |",
+  "expect": "caught",
+  "desc": "Finding class removed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

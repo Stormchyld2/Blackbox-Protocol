@@ -1,6 +1,6 @@
 {
  "status": "Review record; nothing is approved or promoted",
- "count": 58,
+ "count": 60,
  "documents": [
   {
    "path": "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md",
@@ -339,11 +339,27 @@
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
   },
   {
+   "path": "World/Equipment-and-Commerce/DZ-FOOD-AFFORDABILITY.proposed.json",
+   "owner": "creator",
+   "decides": "data behind the DR-04 affordability analysis",
+   "dependsOn": "wage and price decision DR-26; playtest",
+   "recommendation": "review with DR-26; observation only, no adjustment approved",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
    "path": "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json",
    "owner": "creator",
    "decides": "researched energy bases for 26 catalogue foods (DR-01 Option B)",
    "dependsOn": "author review of each value; jam jar size; dried meat reference; hard bread unit weight",
    "recommendation": "review value by value; RF-12 stays open until accepted",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "World/Equipment-and-Commerce/DZ-FOOD-PRICE-COMPARISON.proposed.json",
+   "owner": "creator",
+   "decides": "observed food price comparison table (DR-04; prices and anchor unchanged)",
+   "dependsOn": "Proposed energy values (RF-12); unresolved dried food and in-shell shellfish",
+   "recommendation": "review with the 26 food records; no price change",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
   },
   {
