@@ -1,5 +1,7 @@
 # Comprehensive audit (block F, 2026-12-07)
 
+> Superseded as the current assessment by [READINESS-ASSESSMENT-2026-12-08.md](READINESS-ASSESSMENT-2026-12-08.md); the figures below are the record as of 2026-12-07.
+
 Verdict: **the paper rules are not complete.** Structural checks pass; many mechanical numbers remain Proposed; no tabletop playtest has been run. This audit declares nothing complete and keeps every unresolved finding open. Evidence: `python3 -I tools/integrity/comprehensive_audit.py` (verified by `tests/canonical-integrity-comprehensive-audit.test.mjs`) plus the full test suite, mutation harness and paper scenarios. Passing CI and mutation tests show that gates catch changes; they do not establish gameplay completeness.
 
 ## 1. Authority and approval boundaries

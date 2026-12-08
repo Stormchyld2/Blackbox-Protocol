@@ -1640,6 +1640,69 @@
   "desc": "Review recommendation for F17C changes"
  },
  {
+  "id": "M185",
+  "file": "tools/integrity/paper_play_eras.py",
+  "op": "replace",
+  "old": "\"PASS\" if D(r[\"shareOfUsableDays\"]) <= D(\"0.45\") else \"FLAG\"",
+  "new": "\"PASS\"",
+  "expect": "caught",
+  "desc": "Tenant burden check removed from E3"
+ },
+ {
+  "id": "M186",
+  "file": "tools/integrity/paper_play_eras.py",
+  "op": "replace",
+  "old": "\"PASS\" if hh[\"hours\"] == \"2000\" and hh[\"scale\"] == 8",
+  "new": "\"PASS\" if hh[\"hours\"] == \"1000\" and hh[\"scale\"] == 8",
+  "expect": "caught",
+  "desc": "E2 expects the wrong hours"
+ },
+ {
+  "id": "M187",
+  "file": "tools/integrity/paper_play_eras.py",
+  "op": "replace",
+  "old": "\"FLAG\",\n        f\"labor-only value",
+  "new": "\"PASS\",\n        f\"labor-only value",
+  "expect": "caught",
+  "desc": "Core rent floor reported as a pass"
+ },
+ {
+  "id": "M188",
+  "file": "tools/integrity/paper_play_eras.py",
+  "op": "replace",
+  "old": "\"humanPlaytest\": \"not conducted; paper arithmetic only\"",
+  "new": "\"humanPlaytest\": \"conducted\"",
+  "expect": "caught",
+  "desc": "Paper play claims a human playtest"
+ },
+ {
+  "id": "M189",
+  "file": "Development/Audits/READINESS-ASSESSMENT-2026-12-08.md",
+  "op": "replace",
+  "old": "the paper rules are not complete, and nothing here claims they are",
+  "new": "the paper rules are complete",
+  "expect": "caught",
+  "desc": "Readiness assessment claims completeness"
+ },
+ {
+  "id": "M190",
+  "file": "Development/Audits/READINESS-ASSESSMENT-2026-12-08.md",
+  "op": "replace",
+  "old": "5. Human playtest validation | **Not started**",
+  "new": "5. Human playtest validation | **Passed**",
+  "expect": "caught",
+  "desc": "Playtest validation claimed"
+ },
+ {
+  "id": "M191",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "every finding stays open until the evidence closes it",
+  "new": "every finding is closed",
+  "expect": "caught",
+  "desc": "Findings register claims closure"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
