@@ -1,0 +1,82 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+
+const fresh = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/food_energy_basis.py'], { encoding: 'utf8' }));
+const committed = JSON.parse(readFileSync('World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json', 'utf8'));
+const reconcile = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/agri_reconcile.py'], { encoding: 'utf8' }));
+const doc = readFileSync('Rules/World-Systems/F20A-Agricultural-Production-Procedure.md', 'utf8');
+const reg = readFileSync('Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md', 'utf8');
+const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8');
+const byName = (n) => fresh.foods.find((f) => f.name === n);
+
+test('committed energy basis equals fresh tool output', () => {
+  assert.deepEqual(committed, fresh);
+});
+
+test('covers exactly the 26 foods that had no approved basis, all Proposed', () => {
+  assert.equal(fresh.foods.length, 26);
+  assert.deepEqual(fresh.foods.map((f) => f.name).sort(), [...reconcile.unconvertedFoodItems].sort());
+  assert.ok(fresh.foods.every((f) => f.status === 'Proposed'));
+  assert.match(fresh.status, /nothing here is approved/);
+  assert.equal(fresh.noPriceChange, true);
+  assert.deepEqual(fresh.counts, { records: 26, withEnergyValue: 22, byIdentifiedContents: 4, notHumanFood: 2, saleUnitUndefined: 1 });
+});
+
+test('method is kcal per unit divided by 2,000, unrounded, from the cited kcal per 100 g', () => {
+  for (const f of fresh.foods) {
+    for (const v of f.variants) {
+      if (v.rationsPerSaleUnit === null) continue;
+      const kcal = (Number(v.kcalPer100g) * Number(f.gramsPerSaleUnit)) / 100;
+      assert.ok(Math.abs(kcal - Number(v.kcalPerSaleUnit)) < 1e-6, f.name);
+      assert.ok(Math.abs(kcal / 2000 - Number(v.rationsPerSaleUnit)) < 1e-9, f.name);
+    }
+  }
+  assert.ok(byName('Honey').variants[0].rationsPerSaleUnit.length > 8, 'no premature rounding');
+});
+
+test('key values and sale-unit definitions', () => {
+  assert.equal(byName('Honey').variants[0].kcalPer100g, '304');
+  assert.equal(byName('Salt').variants[0].kcalPer100g, '0');
+  assert.equal(byName('Dried meat').variants.length, 2);
+  assert.equal(byName('Dried meat').variants[0].kcalPer100g, '410');
+  assert.equal(byName('Dried meat').variants[1].kcalPer100g, '153');
+  assert.equal(byName('Goat milk').gramsPerSaleUnit, '976');
+  assert.equal(byName('Vinegar').gramsPerSaleUnit, '956');
+  assert.equal(byName('Fish oil').variants[0].kcalPer100g, '902');
+  assert.match(byName('Fish oil').saleUnitDefinition, /0\.92 g\/mL/);
+  assert.match(byName('Hard bread').saleUnitDefinition, /1\.7 oz/);
+  assert.match(byName('Shellfish (seasonal)').saleUnitDefinition, /shucked/);
+  assert.equal(byName('Jam').gramsPerSaleUnit, null);
+  assert.equal(byName('Jam').variants[0].rationsPerSaleUnit, null);
+  assert.equal(byName('Animal feed').valueKind, 'not human food');
+  assert.equal(byName('Hay').valueKind, 'not human food');
+  assert.equal(byName('Dried food').valueKind, 'by identified contents');
+  assert.equal(byName('Dried fruit').variants.length, 4);
+  assert.equal(byName('Fresh fish').variants.length, 2);
+  assert.equal(byName('Fresh vegetables').variants.length, 4);
+});
+
+test('every value carries a source, an edible yield and a preparation state', () => {
+  for (const f of fresh.foods.filter((x) => x.variants.length)) {
+    assert.ok(f.preparationState && f.saleUnitDefinition, f.name);
+    for (const v of f.variants) assert.ok(v.source && v.edibleYield && v.record, f.name);
+  }
+});
+
+test('no catalogue price or BVU is changed and the 26 stay unconverted in the approved table', () => {
+  assert.equal(reconcile.unconvertedFoodItems.length, 26);
+  assert.equal(Object.keys(reconcile.conversions).length, 9);
+});
+
+test('doc, registers state the approval, the safeguards and that RF-12 stays open', () => {
+  assert.match(doc, /5c\. Proposed energy bases for the other 26 catalogue foods/);
+  assert.match(doc, /energy equivalent only/);
+  assert.match(doc, /does not say that the food, alone or in any mix, is nutritionally adequate/);
+  assert.match(doc, /invents no average/);
+  assert.match(doc, /jar size/);
+  assert.match(reg, /DR-01[^\n]*approved 2026-12-08/);
+  assert.match(rf, /RF-12[^\n]*\*\*open\*\*/);
+  assert.match(rf, /RF-12[^\n]*Proposed/);
+});

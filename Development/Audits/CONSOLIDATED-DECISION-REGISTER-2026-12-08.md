@@ -4,7 +4,7 @@ Status: **decisions requested; nothing here is approved.** Each row gives the ex
 
 | Id | Decision | Exact proposed rule | Source | Depends on | Recommendation |
 |---|---|---|---|---|---|
-| DR-01 | F20A conversions | A sale unit is not a complete ration; convert by kcal per unit divided by 2,000; 26 foods with no energy basis stay unconverted | F20A 5a, `agri_reconcile.py` | energy basis for 26 foods | approve; supply energy bases later |
+| DR-01 | F20A conversions | A sale unit is not a complete ration; convert by kcal per unit divided by 2,000; 26 foods with no energy basis stay unconverted | F20A 5a, `agri_reconcile.py` | energy basis for 26 foods | **Author decision: approved 2026-12-08, Option B with safeguards.** Method approved. The 26 values are researched (F20A 5c, `DZ-FOOD-ENERGY-BASIS.proposed.json`) and stay Proposed pending the author's review; no price or BVU changed; RF-12 stays open. Open: dried meat reference, jam jar size, hard bread unit weight, in-shell shellfish |
 | DR-02 | F20A shortage handling | unmet rations are shortages, never debt; F20 counters 4/7/21 and 0.25 recovery apply; no new hunger system | F20A 5b | none | approve |
 | DR-03 | F20A livestock defaults | five animals with forage acres, care days, water units, mortality, births, seasons; below half fed means 40% output, no births, mortality doubled | F20A 6 | livestock date eligibility | approve with review of mortality and birth rates |
 | DR-04 | F20A price disparity | catalogue prices potatoes about 4.3 BVU and eggs about 4.8 BVU per ration-equivalent against grain 1.33 | `agri_reconcile.py` | catalogue owner | review prices; no change proposed |

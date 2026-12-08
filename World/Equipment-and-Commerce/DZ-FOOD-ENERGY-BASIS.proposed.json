@@ -1,0 +1,623 @@
+{
+ "decision": "DR-01 Option B with safeguards, 2026-12-08",
+ "status": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values",
+ "method": "rations per sale unit = kcal per sale unit / 2,000; energy equivalence only, not nutritional adequacy; values unrounded",
+ "noPriceChange": true,
+ "foods": [
+  {
+   "id": "DZ-LOCAL-001",
+   "name": "Animal feed",
+   "saleUnit": "lb",
+   "valueKind": "not human food",
+   "variants": [],
+   "status": "Proposed",
+   "notes": "Fodder is not a human ration, so no human energy value applies. Livestock feeding uses the F20A grain row and the hen feed table, not this conversion."
+  },
+  {
+   "id": "DZ-LOCAL-018",
+   "name": "Carrots",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "raw",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "carrots, raw",
+     "record": "Carrots, raw",
+     "source": "USDA FoodData Central SR Legacy, FDC id 170393",
+     "kcalPer100g": "41",
+     "edibleYield": "record lists no refuse figure in the retrieved portions; sale lb taken as edible weight",
+     "kcalPerSaleUnit": "185.9728717",
+     "rationsPerSaleUnit": "0.09298643585"
+    }
+   ],
+   "notes": "Cooked or dried carrots are different records and are not covered.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-036",
+   "name": "Dried apples",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "dried, uncooked",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "apples, dried, sulfured",
+     "record": "Apples, dried, sulfured, uncooked",
+     "source": "USDA FoodData Central SR Legacy, FDC id 171691",
+     "kcalPer100g": "243",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "1102.2294591",
+     "rationsPerSaleUnit": "0.55111472955"
+    }
+   ],
+   "notes": "Rehydrated or stewed apples are not covered.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-038",
+   "name": "Dried berries",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "dried, sweetened",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "blueberries, dried, sweetened",
+     "record": "Blueberries, dried, sweetened",
+     "source": "USDA FoodData Central SR Legacy, FDC id 168158",
+     "kcalPer100g": "317",
+     "edibleYield": "refuse 0; edible yield 100%; the record is sweetened",
+     "kcalPerSaleUnit": "1437.8878129",
+     "rationsPerSaleUnit": "0.71894390645"
+    }
+   ],
+   "notes": "Unsweetened or other berries differ; the value is for the sweetened blueberry record only.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-039",
+   "name": "Dried fish",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "dried and salted, uncooked",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "cod, dried and salted",
+     "record": "Fish, cod, Atlantic, dried and salted",
+     "source": "USDA FoodData Central SR Legacy, FDC id 174190",
+     "kcalPer100g": "290",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "1315.417873",
+     "rationsPerSaleUnit": "0.6577089365"
+    }
+   ],
+   "notes": "Shares the Salted fish record; a lean white fish. Fattier dried fish holds more energy.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-040",
+   "name": "Dried food",
+   "saleUnit": "lot of 1 lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "lot of 1 lb of identified dried edible food (catalogue lotDefinition)",
+   "preparationState": "as identified",
+   "valueKind": "by identified contents",
+   "variants": [],
+   "notes": "No single value: the catalogue lot must record its ingredients, so it converts by the identified ingredient's record. A lot with no identified contents is not a valid lot under its own definition and has no conversion.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-041",
+   "name": "Dried fruit",
+   "saleUnit": "lot of 1 lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "lot of 1 lb of identified dried fruit (catalogue lotDefinition)",
+   "preparationState": "dried, uncooked",
+   "valueKind": "by identified contents",
+   "variants": [
+    {
+     "label": "apples, dried",
+     "record": "Apples, dried, sulfured, uncooked",
+     "source": "USDA FoodData Central SR Legacy, FDC id 171691",
+     "kcalPer100g": "243",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "1102.2294591",
+     "rationsPerSaleUnit": "0.55111472955"
+    },
+    {
+     "label": "apricots, dried",
+     "record": "Apricots, dried, sulfured, uncooked",
+     "source": "USDA FoodData Central SR Legacy, FDC id 173941",
+     "kcalPer100g": "241",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "1093.1576117",
+     "rationsPerSaleUnit": "0.54657880585"
+    },
+    {
+     "label": "prunes, dried",
+     "record": "Plums, dried (prunes), uncooked",
+     "source": "mirror: triagemethod.com page for USDA SR Legacy (FDC id not retrieved)",
+     "kcalPer100g": "240",
+     "edibleYield": "pitted weight as listed",
+     "kcalPerSaleUnit": "1088.621688",
+     "rationsPerSaleUnit": "0.544310844"
+    },
+    {
+     "label": "blueberries, dried, sweetened",
+     "record": "Blueberries, dried, sweetened",
+     "source": "USDA FoodData Central SR Legacy, FDC id 168158",
+     "kcalPer100g": "317",
+     "edibleYield": "refuse 0; edible yield 100%; the record is sweetened",
+     "kcalPerSaleUnit": "1437.8878129",
+     "rationsPerSaleUnit": "0.71894390645"
+    }
+   ],
+   "notes": "Converts by the fruit the lot records. The four references bracket 240 to 317 kcal per 100 g; no mixed-fruit average is invented.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-042",
+   "name": "Dried meat",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "dried",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "beef jerky, chopped and formed",
+     "record": "Snacks, beef jerky, chopped and formed",
+     "source": "USDA FoodData Central SR Legacy, FDC id 167536",
+     "kcalPer100g": "410",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "1859.728717",
+     "rationsPerSaleUnit": "0.9298643585"
+    },
+    {
+     "label": "beef, cured, dried (sensitivity)",
+     "record": "Beef, cured, dried",
+     "source": "USDA FoodData Central SR Legacy, FDC id 170604",
+     "kcalPer100g": "153",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "693.9963261",
+     "rationsPerSaleUnit": "0.34699816305"
+    }
+   ],
+   "notes": "The jerky record is the proposed reference; the cured dried beef record (153 kcal per 100 g) is shown because USDA holds both and they differ almost threefold. The author should pick one.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-050",
+   "name": "Fermented cabbage",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "fermented, solids and liquids",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "sauerkraut, canned, solids and liquids",
+     "record": "Sauerkraut, canned, solids and liquids",
+     "source": "mirror: triagemethod.com page for USDA SR Legacy (FDC id not retrieved)",
+     "kcalPer100g": "19",
+     "edibleYield": "solids and liquids",
+     "kcalPerSaleUnit": "86.1825503",
+     "rationsPerSaleUnit": "0.04309127515"
+    }
+   ],
+   "notes": "Very low energy per pound.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-053",
+   "name": "Fish oil",
+   "saleUnit": "US qt",
+   "gramsPerSaleUnit": "870.64476",
+   "saleUnitDefinition": "1 US qt = 946.353 mL; density 0.92 g/mL (CAMEO states 0.918 to 0.927)",
+   "preparationState": "oil",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "cod liver oil",
+     "record": "Fish oil, cod liver",
+     "source": "mirror: nutritionvalue.org page citing USDA SR Release 28 (FDC id not retrieved)",
+     "kcalPer100g": "902",
+     "edibleYield": "oil, no refuse",
+     "kcalPerSaleUnit": "7853.2157352",
+     "rationsPerSaleUnit": "3.9266078676"
+    }
+   ],
+   "notes": "Density is from CAMEO (Museum of Fine Arts, Boston), not from the nutrient record. A quart is a large quantity: the energy is in oil, which is not a complete food.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-059",
+   "name": "Fresh fish",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g of fillet or flesh",
+   "preparationState": "raw flesh",
+   "valueKind": "by identified contents",
+   "variants": [
+    {
+     "label": "lean fish: Atlantic cod, raw",
+     "record": "Fish, cod, Atlantic, raw",
+     "source": "USDA FoodData Central SR Legacy, FDC id 171955",
+     "kcalPer100g": "82",
+     "edibleYield": "refuse 0 in the record (fillet weight); whole-fish yield not retrieved",
+     "kcalPerSaleUnit": "371.9457434",
+     "rationsPerSaleUnit": "0.1859728717"
+    },
+    {
+     "label": "fatty fish: chinook salmon, raw",
+     "record": "Fish, salmon, chinook, raw",
+     "source": "USDA FoodData Central SR Legacy, FDC id 173688",
+     "kcalPer100g": "179",
+     "edibleYield": "refuse 0 in the record (fillet weight); whole-fish yield not retrieved",
+     "kcalPerSaleUnit": "811.9303423",
+     "rationsPerSaleUnit": "0.40596517115"
+    }
+   ],
+   "notes": "Converts by the species caught; the two references bracket lean and fatty fish. Whole-fish edible yield was not retrieved, so a pound of whole fish is not covered.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-060",
+   "name": "Fresh vegetables",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "raw",
+   "valueKind": "by identified contents",
+   "variants": [
+    {
+     "label": "carrots",
+     "record": "Carrots, raw",
+     "source": "USDA FoodData Central SR Legacy, FDC id 170393",
+     "kcalPer100g": "41",
+     "edibleYield": "record lists no refuse figure in the retrieved portions; sale lb taken as edible weight",
+     "kcalPerSaleUnit": "185.9728717",
+     "rationsPerSaleUnit": "0.09298643585"
+    },
+    {
+     "label": "onions",
+     "record": "Onions, raw",
+     "source": "USDA FoodData Central SR Legacy, FDC id 170000",
+     "kcalPer100g": "40",
+     "edibleYield": "record lists no refuse figure in the retrieved portions; sale lb taken as edible weight",
+     "kcalPerSaleUnit": "181.436948",
+     "rationsPerSaleUnit": "0.090718474"
+    },
+    {
+     "label": "cabbage",
+     "record": "Cabbage, raw",
+     "source": "USDA FoodData Central SR Legacy, FDC id 169975",
+     "kcalPer100g": "25",
+     "edibleYield": "total refuse 0 in the record",
+     "kcalPerSaleUnit": "113.3980925",
+     "rationsPerSaleUnit": "0.05669904625"
+    },
+    {
+     "label": "tomatoes",
+     "record": "Tomatoes, red, ripe, raw, year round average",
+     "source": "USDA FoodData Central SR Legacy, FDC id 170457",
+     "kcalPer100g": "18",
+     "edibleYield": "total refuse 0 in the record",
+     "kcalPerSaleUnit": "81.6466266",
+     "rationsPerSaleUnit": "0.0408233133"
+    }
+   ],
+   "notes": "Converts by the vegetable; the references span 18 to 41 kcal per 100 g. Starchy vegetables (potatoes) are already in the approved table.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-065",
+   "name": "Goat milk",
+   "saleUnit": "US qt",
+   "gramsPerSaleUnit": "976",
+   "saleUnitDefinition": "1 US qt = 976 g (FDC portion weight)",
+   "preparationState": "fluid",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "goat milk, fluid",
+     "record": "Milk, goat, fluid, with added vitamin D",
+     "source": "USDA FoodData Central SR Legacy, FDC id 171278",
+     "kcalPer100g": "69",
+     "edibleYield": "fluid; 1 quart = 976 g in the record",
+     "kcalPerSaleUnit": "673.44",
+     "rationsPerSaleUnit": "0.33672"
+    }
+   ],
+   "notes": "",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-073",
+   "name": "Hard bread",
+   "saleUnit": "each",
+   "gramsPerSaleUnit": "48.1941893125",
+   "saleUnitDefinition": "one hardtack cracker, 1.7 oz = 48.19 g (midpoint of 1.6 to 1.8 oz, Civil War Monitor; ASSUMPTION for a catalogue 'each')",
+   "preparationState": "baked, dry",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "matzo, plain (analog)",
+     "record": "Crackers, matzo, plain",
+     "source": "USDA FoodData Central SR Legacy, FDC id 172740",
+     "kcalPer100g": "395",
+     "edibleYield": "analog for a flour-and-water baked cracker; refuse 0",
+     "kcalPerSaleUnit": "190.367047784375",
+     "rationsPerSaleUnit": "0.0951835238921875"
+    }
+   ],
+   "notes": "USDA holds no hardtack record, so a flour-and-water cracker is used as an analog. Cross-check: the historical Union ration was 9 to 10 crackers a day, which is about 1,800 kcal at this value, close to one ration.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-074",
+   "name": "Hard cheese",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "hard, aged",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "cheddar cheese (analog)",
+     "record": "Cheese, cheddar",
+     "source": "USDA FoodData Central SR Legacy, FDC id 173414",
+     "kcalPer100g": "403",
+     "edibleYield": "analog for hard cheese; refuse 0",
+     "kcalPerSaleUnit": "1827.9772511",
+     "rationsPerSaleUnit": "0.91398862555"
+    }
+   ],
+   "notes": "Cheddar stands in for hard cheese in general.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-075",
+   "name": "Hay",
+   "saleUnit": "lb",
+   "valueKind": "not human food",
+   "variants": [],
+   "status": "Proposed",
+   "notes": "Hay is livestock fodder. F20A counts it as forage acres and winter stored feed, not as human rations."
+  },
+  {
+   "id": "DZ-LOCAL-078",
+   "name": "Honey",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "liquid or crystallized",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "honey",
+     "record": "Honey",
+     "source": "USDA FoodData Central SR Legacy, FDC id 169640",
+     "kcalPer100g": "304",
+     "edibleYield": "no refuse",
+     "kcalPerSaleUnit": "1378.9208048",
+     "rationsPerSaleUnit": "0.6894604024"
+    }
+   ],
+   "notes": "",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-083",
+   "name": "Jam",
+   "saleUnit": "each",
+   "gramsPerSaleUnit": null,
+   "saleUnitDefinition": "NOT DEFINED: the catalogue gives no jar size for 'each'",
+   "preparationState": "preserved",
+   "valueKind": "sale unit weight undefined",
+   "variants": [
+    {
+     "label": "jams and preserves",
+     "record": "Jams and preserves",
+     "source": "USDA FoodData Central SR Legacy, FDC id 169641",
+     "kcalPer100g": "278",
+     "edibleYield": "calculated, not analytical; refuse 0",
+     "kcalPerSaleUnit": null,
+     "rationsPerSaleUnit": null
+    }
+   ],
+   "notes": "Energy per 100 g is 278 kcal, but the weight of one 'each' is not stated anywhere in the catalogue, so rations per unit cannot be computed. Open question for the author: a jar size.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-101",
+   "name": "Onions",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "raw",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "onions, raw",
+     "record": "Onions, raw",
+     "source": "USDA FoodData Central SR Legacy, FDC id 170000",
+     "kcalPer100g": "40",
+     "edibleYield": "record lists no refuse figure in the retrieved portions; sale lb taken as edible weight",
+     "kcalPerSaleUnit": "181.436948",
+     "rationsPerSaleUnit": "0.090718474"
+    }
+   ],
+   "notes": "Cooked or dried onions are not covered.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-105",
+   "name": "Pickled vegetables",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "pickled, drained",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "sour cucumber pickles",
+     "record": "Pickles, cucumber, sour",
+     "source": "USDA FoodData Central SR Legacy, FDC id 169379",
+     "kcalPer100g": "11",
+     "edibleYield": "refuse 0; drained pickles",
+     "kcalPerSaleUnit": "49.8951607",
+     "rationsPerSaleUnit": "0.02494758035"
+    }
+   ],
+   "notes": "Other pickled vegetables vary; this is the cucumber record only.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-110",
+   "name": "Preserved fruit",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "canned in syrup, solids and liquids",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "fruit cocktail, canned, extra heavy syrup",
+     "record": "Fruit cocktail, canned, extra heavy syrup, solids and liquids",
+     "source": "USDA FoodData Central SR Legacy, FDC id 173029",
+     "kcalPer100g": "88",
+     "edibleYield": "solids and liquids; the record is extra heavy syrup",
+     "kcalPerSaleUnit": "399.1612856",
+     "rationsPerSaleUnit": "0.1995806428"
+    }
+   ],
+   "notes": "A canned fruit record stands in for preserved fruit; the syrup strength varies.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-123",
+   "name": "Salt",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "dry",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "table salt",
+     "record": "Salt, table",
+     "source": "USDA FoodData Central SR Legacy, FDC id 173468",
+     "kcalPer100g": "0",
+     "edibleYield": "no energy",
+     "kcalPerSaleUnit": "0.00000",
+     "rationsPerSaleUnit": "0.00000"
+    }
+   ],
+   "notes": "No energy; salt is a preservative and a seasoning, not a ration.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-124",
+   "name": "Salted fish",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "dried and salted, uncooked",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "cod, dried and salted",
+     "record": "Fish, cod, Atlantic, dried and salted",
+     "source": "USDA FoodData Central SR Legacy, FDC id 174190",
+     "kcalPer100g": "290",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "1315.417873",
+     "rationsPerSaleUnit": "0.6577089365"
+    }
+   ],
+   "notes": "Shares the Dried fish record.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-140",
+   "name": "Shellfish (seasonal)",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g of shucked edible meat",
+   "preparationState": "raw shucked meat",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "clams, raw, edible meat",
+     "record": "Mollusks, clam, mixed species, raw",
+     "source": "mirror: triagemethod.com page for USDA SR Legacy (FDC id not retrieved)",
+     "kcalPer100g": "86",
+     "edibleYield": "edible meat; 1 lb in the shell yields 68 g meat (about 15%)",
+     "kcalPerSaleUnit": "390.0894382",
+     "rationsPerSaleUnit": "0.1950447191"
+    }
+   ],
+   "notes": "A pound of clams in the shell yields about 68 g of meat (15%); that case is a different sale state and has about 0.029 of a ration. Clams stand in for shellfish.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-142",
+   "name": "Smoked fish",
+   "saleUnit": "lb",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g",
+   "preparationState": "smoked, regular",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "chinook salmon, smoked (lox)",
+     "record": "Fish, salmon, chinook, smoked (lox), regular",
+     "source": "USDA FoodData Central SR Legacy, FDC id 171985",
+     "kcalPer100g": "117",
+     "edibleYield": "refuse 0; edible yield 100%",
+     "kcalPerSaleUnit": "530.7030729",
+     "rationsPerSaleUnit": "0.26535153645"
+    }
+   ],
+   "notes": "Lox is a mild-cure product; hot-smoked dry fish would hold more energy.",
+   "status": "Proposed"
+  },
+  {
+   "id": "DZ-LOCAL-155",
+   "name": "Vinegar",
+   "saleUnit": "US qt",
+   "gramsPerSaleUnit": "956",
+   "saleUnitDefinition": "1 US qt = 4 cups of 239 g (FDC portion weight)",
+   "preparationState": "liquid",
+   "valueKind": "single",
+   "variants": [
+    {
+     "label": "cider vinegar",
+     "record": "Vinegar, cider",
+     "source": "USDA FoodData Central SR Legacy, FDC id 173469",
+     "kcalPer100g": "21",
+     "edibleYield": "no refuse; 1 cup = 239 g in the record",
+     "kcalPerSaleUnit": "200.76",
+     "rationsPerSaleUnit": "0.10038"
+    }
+   ],
+   "notes": "Low energy; a condiment and preservative.",
+   "status": "Proposed"
+  }
+ ],
+ "counts": {
+  "records": 26,
+  "withEnergyValue": 22,
+  "byIdentifiedContents": 4,
+  "notHumanFood": 2,
+  "saleUnitUndefined": 1
+ }
+}

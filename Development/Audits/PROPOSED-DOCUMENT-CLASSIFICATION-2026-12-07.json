@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 77,
+  "documents": 78,
   "approved_canonical": 9,
   "requires_reconciliation": 4,
-  "requires_author_approval": 57,
+  "requires_author_approval": 58,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -329,6 +329,12 @@
    "decisionOwner": "auditor",
    "rationale": "Software companion concept; software is out of scope.",
    "headerEvidence": "user requested standalone Windows and Android companion; name, UI organization and implementation details proposed under delegation. No software implemented. Ex"
+  },
+  "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values"
   },
   "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json": {
    "class": "requires_author_approval",
