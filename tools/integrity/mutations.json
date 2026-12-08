@@ -1058,10 +1058,10 @@
   "id": "M120",
   "file": "tools/integrity/comprehensive_audit.py",
   "op": "replace",
-  "old": "\"data/dead-zone/DEAD-ZONE-CATALOGUE.json\": r\"production and actual availability remain GM-established\"",
-  "new": "\"data/dead-zone/DEAD-ZONE-CATALOGUE.json\": r\"production and actual availability remain GM-establishedX\"",
+  "old": "\"Rules/World-Systems/F22A-Property-and-Headquarters.md\": r\"The GM approves any starting asset\"",
+  "new": "\"Rules/World-Systems/F22A-Property-and-Headquarters.md\": r\"The GM approves any starting assetX\"",
   "expect": "caught",
-  "desc": "The Dead Zone local-candidate placeholder count is hidden from the audit"
+  "desc": "The Dead Zone local-candidate placeholder count is hidden from the audit (retargeted to the F22A placeholder after the catalogue placeholder was replaced)"
  },
  {
   "id": "M121",
@@ -1512,6 +1512,69 @@
   "new": "\"feedBagRejected\": false",
   "expect": "caught",
   "desc": "Committed proposal accepts a feed bag"
+ },
+ {
+  "id": "M171",
+  "file": "tools/integrity/dz_local_candidates.py",
+  "op": "replace",
+  "old": "\"defaultAvailability\": \"unassessed\"",
+  "new": "\"defaultAvailability\": \"active\"",
+  "expect": "caught",
+  "desc": "Candidates default to active"
+ },
+ {
+  "id": "M172",
+  "file": "tools/integrity/dz_local_candidates.py",
+  "op": "replace",
+  "old": "    if ev[\"historical eligibility\"] == \"settlement not yet founded\":\n        return \"excluded\", ev",
+  "new": "    if ev[\"historical eligibility\"] == \"settlement not yet founded\":\n        return \"active candidate\", ev",
+  "expect": "caught",
+  "desc": "Unfounded settlements are no longer excluded"
+ },
+ {
+  "id": "M173",
+  "file": "tools/integrity/dz_local_candidates.py",
+  "op": "replace",
+  "old": "\"r11DefaultsApplied\": False",
+  "new": "\"r11DefaultsApplied\": True",
+  "expect": "caught",
+  "desc": "R11 defaults claimed applied"
+ },
+ {
+  "id": "M174",
+  "file": "tools/integrity/dz_local_candidates.py",
+  "op": "replace",
+  "old": "\"historicalEligibility\": \"unresolved: production start date not established (F17B gap)\"",
+  "new": "\"historicalEligibility\": \"eligible\"",
+  "expect": "caught",
+  "desc": "Historical eligibility asserted without evidence"
+ },
+ {
+  "id": "M175",
+  "file": "tools/integrity/dz_local_candidates.py",
+  "op": "replace",
+  "old": "(\"textile\", r\"canvas|",
+  "new": "(\"crop\", r\"canvas|",
+  "expect": "caught",
+  "desc": "Textile keyword rule moved to crops"
+ },
+ {
+  "id": "M176",
+  "file": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
+  "op": "replace",
+  "old": "**Activation never creates stock, price or date.**",
+  "new": "Activation creates stock.",
+  "expect": "caught",
+  "desc": "Doc lets activation create stock"
+ },
+ {
+  "id": "M177",
+  "file": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
+  "op": "replace",
+  "old": "The GM cannot mark an item Active with no evidence",
+  "new": "The GM can mark any item Active",
+  "expect": "caught",
+  "desc": "Doc restores unrestricted GM authority"
  },
  {
   "id": "C01",

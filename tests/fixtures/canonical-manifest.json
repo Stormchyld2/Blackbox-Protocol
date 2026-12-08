@@ -2470,6 +2470,20 @@
    ]
   },
   {
+   "path": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
+   "minBytes": 4720,
+   "headings": [
+    "F17C — Dead Zone local candidates: assessment and activation (PROPOSED)",
+    "1. A distinct class, no R11 defaults",
+    "2. Item classification",
+    "3. The assessment (seven factors)",
+    "4. Activation states",
+    "5. The GM's authority",
+    "6. Reference run (settlement-item pairs, from the tool)",
+    "7. Open decisions"
+   ]
+  },
+  {
    "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
    "minBytes": 13890,
    "headings": [
@@ -2866,6 +2880,25 @@
    ]
   },
   {
+   "path": "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json",
+   "minBytes": 69701,
+   "topLevelKeys": [
+    "candidateClasses",
+    "factors",
+    "items",
+    "newReason",
+    "placeholderItems",
+    "r11DefaultsApplied",
+    "resourceBasis",
+    "settlements",
+    "settlementsWithFoundingYear",
+    "states",
+    "statesBySettlementItemPairs",
+    "status",
+    "unresolvedBasisItems"
+   ]
+  },
+  {
    "path": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
    "minBytes": 114942,
    "headings": [
@@ -3200,7 +3233,7 @@
   },
   {
    "path": "data/dead-zone/DEAD-ZONE-CATALOGUE.json",
-   "minBytes": 1917974,
+   "minBytes": 1929150,
    "topLevelKeys": [
     "baselineYear",
     "chains",
@@ -3226,7 +3259,7 @@
   },
   {
    "path": "data/dead-zone/commerce-channels.proposed.json",
-   "minBytes": 231212,
+   "minBytes": 242388,
    "topLevelKeys": [
     "coverage",
     "items",

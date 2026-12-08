@@ -35,6 +35,7 @@ def placeholders():
     for rel, pat in {"Rules/World-Systems/F22A-Property-and-Headquarters.md": r"The GM approves any starting asset",
                      "data/dead-zone/DEAD-ZONE-CATALOGUE.json": r"production and actual availability remain GM-established"}.items():
         hits[rel] = len(re.findall(pat, (ROOT / rel).read_text()))
+    hits["data/dead-zone/DEAD-ZONE-CATALOGUE.json assessment reference"] = len(re.findall(r"documented assessment and activation procedure \(F17C\)", (ROOT / "data/dead-zone/DEAD-ZONE-CATALOGUE.json").read_text()))
     return hits
 
 

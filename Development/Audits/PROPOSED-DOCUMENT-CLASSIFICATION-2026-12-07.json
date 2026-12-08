@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 75,
+  "documents": 77,
   "approved_canonical": 9,
   "requires_reconciliation": 6,
-  "requires_author_approval": 53,
+  "requires_author_approval": 55,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -264,6 +264,12 @@
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
    "headerEvidence": "Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue (`data/dead-zone/DEAD-ZONE-CATALOGUE.json`, reference basel"
   },
+  "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [DZ-LOCAL-CANDIDATE-"
+  },
   "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md": {
    "class": "requires_author_approval",
    "decisionOwner": "creator",
@@ -323,6 +329,12 @@
    "decisionOwner": "auditor",
    "rationale": "Software companion concept; software is out of scope.",
    "headerEvidence": "user requested standalone Windows and Android companion; name, UI organization and implementation details proposed under delegation. No software implemented. Ex"
+  },
+  "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "Proposed; author-authorized development 2026-12-07"
   },
   "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json": {
    "class": "superseded",
