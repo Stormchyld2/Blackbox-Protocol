@@ -1644,9 +1644,9 @@
   "file": "tools/integrity/paper_play_eras.py",
   "op": "replace",
   "old": "\"PASS\" if D(r[\"shareOfUsableDays\"]) <= D(\"0.45\") else \"FLAG\"",
-  "new": "\"PASS\"",
+  "new": "\"PASS\" if D(r[\"shareOfUsableDays\"]) <= D(\"0.10\") else \"FLAG\"",
   "expect": "caught",
-  "desc": "Tenant burden check removed from E3"
+  "desc": "Tenant burden threshold tightened in E3"
  },
  {
   "id": "M186",

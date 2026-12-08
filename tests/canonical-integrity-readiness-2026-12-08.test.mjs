@@ -14,6 +14,9 @@ test('paper play covers every area in every era and never reports a failure as a
   assert.deepEqual(pp.areas, ['agricultural year', 'construction', 'crafting', 'economic transactions', 'property acquisition', 'settlement operations']);
   assert.equal(pp.scenarios.find((s) => s.id === 'E8').status, 'FLAG');
   assert.equal(pp.scenarios.find((s) => s.id === 'E10').status, 'FLAG');
+  const e3 = pp.scenarios.find((s) => s.id === 'E3');
+  assert.equal(e3.status, 'PASS');
+  assert.match(e3.detail, /0\.17 of usable days/);
   assert.match(pp.humanPlaytest, /not conducted/);
 });
 
