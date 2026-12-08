@@ -286,7 +286,7 @@
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "**Proposed (P) for the food values in 5a and 5c and for section 6. Approved 2026-12-08: the conversion method (kcal per sale unit divided by 2,000, section 5a) "
+   "headerEvidence": "**Proposed (P) for the food values in 5a and 5c and for the biological figures in section 6. Approved 2026-12-08: the conversion method (kcal per sale unit divi"
   },
   "Rules/World-Systems/F22A-Property-and-Headquarters.md": {
    "class": "requires_reconciliation",

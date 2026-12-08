@@ -8,7 +8,7 @@ const doc = readFileSync('Rules/World-Systems/F20A-Agricultural-Production-Proce
 const rep = readFileSync('Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md', 'utf8');
 
 test('F20A conversions and livestock stay Proposed, reference parameters approved, and distinguishes worker-days from calendar days', () => {
-  assert.match(doc, /Proposed \(P\) for the food values in 5a and 5c and for section 6\. Approved 2026-12-08/);
+  assert.match(doc, /Proposed \(P\) for the food values in 5a and 5c and for the biological figures in section 6\. Approved 2026-12-08/);
   assert.match(doc, /A worker-day is not a calendar day/);
   assert.match(doc, /Open decisions for the creator/);
   assert.match(doc, /must not be derived from dollars/);

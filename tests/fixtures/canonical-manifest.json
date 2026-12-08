@@ -2585,9 +2585,9 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 13651,
+   "minBytes": 15203,
    "headings": [
-    "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method and shortage handling approved 2026-12-08; livestock and food-energy values PROPOSED, revision 4)",
+    "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method, shortage handling and livestock structure approved 2026-12-08; biological and food-energy values PROPOSED, revision 5)",
     "1. Units",
     "2. Crops (normal year, human-powered, after seed retention and storage loss)",
     "3. Growing conditions",
@@ -2596,7 +2596,7 @@
     "5a. Production, ration and sale units (PROPOSED)",
     "5b. When production falls short (approved 2026-12-08 as a mode clarification; no new hunger system)",
     "5c. Proposed energy bases for the other 26 catalogue foods (PROPOSED; author review pending)",
-    "6. Livestock (PROPOSED)",
+    "6. Livestock (structure approved 2026-12-08; biological figures PROPOSED)",
     "7. Eras",
     "8. Reference scenarios (from `tools/integrity/agri_model.py`)",
     "9. What this shows, and does not show",
