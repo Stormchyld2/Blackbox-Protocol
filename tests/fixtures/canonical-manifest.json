@@ -81,7 +81,7 @@
   },
   {
    "path": "Development/DESIGN-NOTES.md",
-   "minBytes": 257602,
+   "minBytes": 258266,
    "headings": [
     "Blackbox Protocol — Design Notes and Decision Register",
     "Immediate discussion: starting occupations (F08)",
@@ -1001,14 +1001,20 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
-   "minBytes": 5585,
+   "minBytes": 10462,
    "headings": [
     "F22D — Construction scale extension and facility mapping (PROPOSED, D7)",
     "1. Extension of the approved ladder",
     "2. Hours per facility",
     "3. Competencies, materials and equipment (existing records only)",
     "4. Consequences for the author",
-    "5. Open decisions"
+    "5. Open decisions",
+    "6. Crew valuation, era mechanization and infrastructure (PROPOSED, added 2026-12-07)",
+    "6.1 Five things kept apart",
+    "6.2 Mixed-competency crew value (Dead Zone BVU)",
+    "6.3 Era mechanization",
+    "6.4 Infrastructure without floor area",
+    "6.5 DESIGN-NOTES 7.4 reconciliation"
    ]
   },
   {

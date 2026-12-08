@@ -1172,6 +1172,69 @@
   "desc": "Sale unit treated as a complete ration"
  },
  {
+  "id": "M133",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "CREW_SHARES = {\"lead\": D(\"0.15\"), \"skilled\": D(\"0.35\"), \"labor\": D(\"0.50\")}",
+  "new": "CREW_SHARES = {\"lead\": D(\"0.15\"), \"skilled\": D(\"0.35\"), \"labor\": D(\"0.40\")}",
+  "expect": "caught",
+  "desc": "Crew shares no longer sum to one"
+ },
+ {
+  "id": "M134",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"Signal Lost\": D(\"0.70\")",
+  "new": "\"Signal Lost\": D(\"0.90\")",
+  "expect": "caught",
+  "desc": "Signal Lost mechanization factor drifts"
+ },
+ {
+  "id": "M135",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"concrete\": 28",
+  "new": "\"concrete\": 7",
+  "expect": "caught",
+  "desc": "Concrete curing days shortened"
+ },
+ {
+  "id": "M136",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"difficult\": D(\"1.25\")",
+  "new": "\"difficult\": D(\"1.00\")",
+  "expect": "caught",
+  "desc": "Difficult site factor removed"
+ },
+ {
+  "id": "M137",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"hand-dug well, lined\":         (\"foot of depth\", D(10)",
+  "new": "\"hand-dug well, lined\":         (\"foot of depth\", D(2)",
+  "expect": "caught",
+  "desc": "Well labor rate drops"
+ },
+ {
+  "id": "M138",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "The ladder scale is read from the **era-adjusted** hours.",
+  "new": "The ladder scale is read from the base hours.",
+  "expect": "caught",
+  "desc": "Rule doc reads scale from base hours"
+ },
+ {
+  "id": "M139",
+  "file": "Development/DESIGN-NOTES.md",
+  "op": "replace",
+  "old": "No approved row above is changed.",
+  "new": "Rows above are replaced.",
+  "expect": "caught",
+  "desc": "7.4 pointer claims to replace approved rows"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
