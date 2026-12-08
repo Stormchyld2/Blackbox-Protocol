@@ -121,5 +121,51 @@ Infrastructure is measured in its own unit with low-mechanization hours per unit
 
 Pipe, building wire and sanitary fittings are still material gaps (see the construction materials reconciliation); until the materials block adds them, those items are labor-only. Power installations above a few kW and large water systems are not mapped.
 
+### 6.4a Infrastructure rates: author decision DR-08, worked examples and findings
+**Decision (DR-08, 2026-12-08, Option B; provisional).** All eight rates in 6.4 are retained without modification as **unsourced, adjustable gameplay defaults**. They are not verified engineering or construction standards. No rate, modifier, multiplier or mechanic is added. The infrastructure subsystem is **not** declared reconciled, gameplay-complete or publication-ready.
+
+**Worked examples.** Each uses the existing formula: baseline hours = rate × quantity; era hours = baseline × era factor (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), rounded to a whole hour; site factor ordinary 1.00 except the last column, which applies the severe site factor 1.50 to the Dead Zone figure. **The quantities are example inputs only, not canonical requirements.**
+
+| Item | Unit | Example input quantity | Hours per unit | Baseline hours | Core hours | Signal Lost hours | Dead Zone hours | Dead Zone, severe site |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| hand-dug well, lined | foot of depth | 40 | 10 | 400 | 164 | 280 | 400 | 600 |
+| water distribution, trenched | foot of line | 500 | 0.60 | 300 | 123 | 210 | 300 | 450 |
+| latrine pit and shelter | each | 1 | 24 | 24 | 10 | 17 | 24 | 36 |
+| septic or sanitation system | each | 1 | 80 | 80 | 33 | 56 | 80 | 120 |
+| small power installation | kW installed | 3 | 40 | 120 | 49 | 84 | 120 | 180 |
+| power wiring run | foot of run | 300 | 0.10 | 30 | 12 | 21 | 30 | 45 |
+| gravel track or road | foot of length at 10 ft width | 500 | 0.60 | 300 | 123 | 210 | 300 | 450 |
+| post-and-rail fence | foot of length | 1000 | 0.30 | 300 | 123 | 210 | 300 | 450 |
+
+Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchanged.
+
+**Competency mapping review (mapping not changed).** Reviewed against the substantive review register of 2026-11-26. The candidate ids are listed for the author's reference only; none is substituted and none is a decision.
+
+| Item | Mapped lead competency | Assessment | Registry note | Related ids in the registry |
+|---|---|---|---|---|
+| hand-dug well, lined | G-043, DZ-G-051 | mismatch in part | G-043 is Plumbing fundamentals (not excavation); DZ-G-051 Dry stone construction fits the lining only | DZ-G-019 |
+| water distribution, trenched | G-043 | consistent | G-043 Plumbing fundamentals fits pipe laying | none |
+| latrine pit and shelter | G-041 | partial | G-041 Carpentry fits the screen and shelter, not the pit or lining | DZ-G-022 |
+| septic or sanitation system | G-043 | consistent in part | G-043 Plumbing fundamentals fits tank connections and field piping; sanitation competencies also exist | DZ-G-021 |
+| small power installation | G-043 | mismatch | G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped | G-071, DZ-G-047, SL-G-011, G-073, G-074 |
+| power wiring run | G-043 | mismatch | G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped | G-071, DZ-G-047, SL-G-011 |
+| gravel track or road | G-050 | partial | G-050 is Site measurement (measuring, not grading or surfacing) | DZ-G-053 |
+| post-and-rail fence | G-041 | consistent | G-041 Carpentry fits posts, rails and fixing | none |
+
+**Material dependencies (reference only; no quantity, price or record is created or duplicated).**
+
+| Item | Materials already named in existing or Proposed records, and what is undefined |
+|---|---|
+| hand-dug well, lined | lining stone MAT-050 and mortar MAT-049 exist; binder MAT-100 is Proposed (F22H); quantity per foot undefined |
+| water distribution, trenched | pipe MAT-093 and MAT-094 are Proposed (F22H), not approved; quantity per foot of line undefined |
+| latrine pit and shelter | timber MAT-001 and nail MAT-016 exist; no lining or fixture requirement stated; MAT-096 toilet fixture is Proposed |
+| septic or sanitation system | no tank record; MAT-093 and MAT-094 pipe and MAT-096 fixture are Proposed; no quantities |
+| small power installation | building wire MAT-095 is Proposed; power source, battery and control equipment appear only in market catalogues and F22D does not say whether they are part of the installation |
+| power wiring run | building wire MAT-095 is Proposed (1 BVU per foot is a Proposed value); quantity per foot of run undefined |
+| gravel track or road | gravel MAT-048 exists (trade unit cubic yard in F22H); depth of surfacing undefined, so volume cannot be computed |
+| post-and-rail fence | timber MAT-001 (board foot is a Proposed trade unit) and nail MAT-016 exist; posts and rails per foot undefined; no fence wire record |
+
+**Findings (RF-38 to RF-43).** RF-38 the eight labor rates are unsourced. RF-39 the electrical items (small power installation, power wiring run) are mapped to G-043 Plumbing fundamentals and no electrical competency is mapped although electrical competencies exist in the registry; this is blocking for gameplay completeness and publication readiness but does not block the provisional approval of the rate table. RF-40 the well, latrine and gravel track mappings cover only part of the work. RF-41 pipe, building wire and sanitary materials exist only as Proposed F22H records and are not approved. RF-42 no per-unit material quantities are defined for any of the eight items. RF-43 the era and site factors are applied to infrastructure as if it were a facility, though some rates are method-specific (a hand-dug well has no machine-dug alternative in Core).
+
 ### 6.5 DESIGN-NOTES 7.4 reconciliation
 After verification, DESIGN-NOTES 7.4 carries a pointer that the 1,200-hour ceiling is the **approved ladder**, and that scales 8 to 10 and the crew, era and infrastructure procedures here extend it as author-approved defaults. The approved rows and the rule text are unchanged.

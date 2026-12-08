@@ -2378,6 +2378,105 @@
   "desc": "RF-34 unresolved wording removed"
  },
  {
+  "id": "M267",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "(\"foot of depth\", D(10), \"G-043 or DZ-G-051\", 3,",
+  "new": "(\"foot of depth\", D(12), \"G-043 or DZ-G-051\", 3,",
+  "expect": "caught",
+  "desc": "well rate changed"
+ },
+ {
+  "id": "M268",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "(\"foot of length\", D(\"0.30\"), \"G-041\", 1,",
+  "new": "(\"foot of length\", D(\"0.35\"), \"G-041\", 1,",
+  "expect": "caught",
+  "desc": "fence rate changed"
+ },
+ {
+  "id": "M269",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "(\"kW installed\", D(40), \"G-043\", 4,",
+  "new": "(\"kW installed\", D(40), \"G-071\", 4,",
+  "expect": "caught",
+  "desc": "power installation competency remapped"
+ },
+ {
+  "id": "M270",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "(\"foot of length at 10 ft width\", D(\"0.60\")",
+  "new": "(\"foot of length at 10 ft width\", D(\"0.65\")",
+  "expect": "caught",
+  "desc": "gravel rate changed"
+ },
+ {
+  "id": "M271",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"power wiring run\": (\"mismatch\"",
+  "new": "\"power wiring run\": (\"consistent\"",
+  "expect": "caught",
+  "desc": "wiring mismatch finding removed"
+ },
+ {
+  "id": "M272",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "retained without modification as **unsourced, adjustable gameplay defaults**",
+  "new": "retained without modification as **verified engineering standards**",
+  "expect": "caught",
+  "desc": "rates described as verified standards"
+ },
+ {
+  "id": "M273",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "| latrine pit and shelter | each | 1 | 24 | 24 | 10 | 17 | 24 | 36 |",
+  "new": "| latrine pit and shelter | each | 1 | 24 | 24 | 10 | 18 | 24 | 36 |",
+  "expect": "caught",
+  "desc": "latrine example row changed"
+ },
+ {
+  "id": "M274",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "The quantities are example inputs only, not canonical requirements",
+  "new": "The quantities are canonical requirements",
+  "expect": "caught",
+  "desc": "example inputs declared requirements"
+ },
+ {
+  "id": "M275",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Blocking (property chapters); does not block the provisional rate approval |\n| RF-40",
+  "new": "| Nonblocking, deferred |\n| RF-40",
+  "expect": "caught",
+  "desc": "RF-39 reclassified nonblocking"
+ },
+ {
+  "id": "M276",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| modifier fit | F22D 6.4a, DR-08 | final comprehensive audit; no change authorized | Dependent on human playtest |",
+  "new": "| modifier fit | F22D 6.4a, DR-08 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-43 reclassified"
+ },
+ {
+  "id": "M277",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "exist only as Proposed F22H records and are not approved",
+  "new": "exist only as approved F22H records",
+  "expect": "caught",
+  "desc": "F22H materials declared approved"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

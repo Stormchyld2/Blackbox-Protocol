@@ -89,7 +89,7 @@ def era_site_comparison(name, sites=("easy", "ordinary", "severe")):
     r = CL.rows()[name]
     base = D(r["laborHours"])
     curing = CURING_DAYS[FACILITY_CURING[name]]
-    out = {"facility": name, "baselineHours": str(base), "crewMax": r["maxWorkers"], "curing": FACILITY_CURING[name], "curingDays": curing, "eras": {}}
+    out = {"facility": name, "baselineHours": str(base.quantize(D("1"))), "crewMax": r["maxWorkers"], "curing": FACILITY_CURING[name], "curingDays": curing, "eras": {}}
     for era in ERA_FACTOR:
         out["eras"][era] = {"eraFactor": str(ERA_FACTOR[era].quantize(D("0.01"))), "sites": {}}
         for s in sites:
@@ -145,6 +145,46 @@ def infra_rows():
     return out
 
 
+# DR-08 (author decision 2026-12-08, Option B): the eight rates above are unsourced, adjustable gameplay defaults, not engineering standards.
+# Competency review: the mapping in INFRA is NOT changed. "assessment" records what the substantive review register (2026-11-26) names for the mapped id;
+# "registryCandidates" lists related ids that exist in that register, for the author's reference only (nothing is substituted).
+REGISTRY = Path(__file__).resolve().parents[2] / "Development/Audits/COMPETENCY-SUBSTANTIVE-REVIEW-REGISTER-2026-11-26.md"
+COMPETENCY_REVIEW = {
+    "hand-dug well, lined": ("mismatch in part", "G-043 is Plumbing fundamentals (not excavation); DZ-G-051 Dry stone construction fits the lining only", ["DZ-G-019"]),
+    "water distribution, trenched": ("consistent", "G-043 Plumbing fundamentals fits pipe laying", []),
+    "latrine pit and shelter": ("partial", "G-041 Carpentry fits the screen and shelter, not the pit or lining", ["DZ-G-022"]),
+    "septic or sanitation system": ("consistent in part", "G-043 Plumbing fundamentals fits tank connections and field piping; sanitation competencies also exist", ["DZ-G-021"]),
+    "small power installation": ("mismatch", "G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped", ["G-071", "DZ-G-047", "SL-G-011", "G-073", "G-074"]),
+    "power wiring run": ("mismatch", "G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped", ["G-071", "DZ-G-047", "SL-G-011"]),
+    "gravel track or road": ("partial", "G-050 is Site measurement (measuring, not grading or surfacing)", ["DZ-G-053"]),
+    "post-and-rail fence": ("consistent", "G-041 Carpentry fits posts, rails and fixing", []),
+}
+# Materials already named in existing or Proposed records for each item (reference only; no quantities, prices or records are created here).
+INFRA_MATERIALS = {
+    "hand-dug well, lined": "lining stone MAT-050 and mortar MAT-049 exist; binder MAT-100 is Proposed (F22H); quantity per foot undefined",
+    "water distribution, trenched": "pipe MAT-093 and MAT-094 are Proposed (F22H), not approved; quantity per foot of line undefined",
+    "latrine pit and shelter": "timber MAT-001 and nail MAT-016 exist; no lining or fixture requirement stated; MAT-096 toilet fixture is Proposed",
+    "septic or sanitation system": "no tank record; MAT-093 and MAT-094 pipe and MAT-096 fixture are Proposed; no quantities",
+    "small power installation": "building wire MAT-095 is Proposed; power source, battery and control equipment appear only in market catalogues and F22D does not say whether they are part of the installation",
+    "power wiring run": "building wire MAT-095 is Proposed (1 BVU per foot is a Proposed value); quantity per foot of run undefined",
+    "gravel track or road": "gravel MAT-048 exists (trade unit cubic yard in F22H); depth of surfacing undefined, so volume cannot be computed",
+    "post-and-rail fence": "timber MAT-001 (board foot is a Proposed trade unit) and nail MAT-016 exist; posts and rails per foot undefined; no fence wire record",
+}
+
+
+def infra_examples():
+    """DR-08: one worked example per item. Quantities are the existing example inputs (labelled example inputs, not requirements)."""
+    out = {}
+    for name, (unit, rate, comp, lvl, note) in INFRA.items():
+        qty = D(INFRA_EXAMPLES[name])
+        base = (rate * qty)
+        out[name] = {"unit": unit, "exampleQuantityInput": str(qty), "hoursPerUnit": str(rate), "baselineHours": str(base.quantize(D("1"))),
+                     "Core": str(effective_hours(base, "Core")), "Signal Lost": str(effective_hours(base, "Signal Lost")), "Dead Zone": str(effective_hours(base, "Dead Zone")),
+                     "DeadZoneSevere": str(effective_hours(base, "Dead Zone", "severe")),
+                     "mixedCrewBVU": str((base / 8 * blended_wage(lvl)).quantize(D("1"))), "leadCompetency": comp, "requiredLevel": lvl}
+    return out
+
+
 def build():
     f = facility_rows()
     return {"crewShares": {k: str(v) for k, v in CREW_SHARES.items()}, "laborLevel": LABOR_LEVEL, "eraFactor": {k: str(v.quantize(D("0.01"))) for k, v in ERA_FACTOR.items()}, "eraNote": ERA_NOTE,
@@ -152,6 +192,9 @@ def build():
             "blendedWagePerDay": {str(l): str(blended_wage(l)) for l in range(1, 6)},
             "facilities": f, "infrastructure": infra_rows(),
             "wageInversion": wage_inversion(),
+            "infrastructureExamples": infra_examples(),
+            "infrastructureCompetencyReview": {k: {"leadCompetency": INFRA[k][2], "assessment": v[0], "note": v[1], "registryCandidates": v[2]} for k, v in COMPETENCY_REVIEW.items()},
+            "infrastructureMaterials": INFRA_MATERIALS,
             "eraSiteComparison": {n: era_site_comparison(n) for n in ("family house", "workshop")},
             "stackingExtremes": {"min": str(effective_hours(1000, "Core", "easy")), "max": str(effective_hours(1000, "Dead Zone", "severe")), "ratioDeadZoneSevereToCoreEasy": str((SITE["severe"] / SITE["easy"] / ERA_FACTOR["Core"]).quantize(D("0.01")))},
             "workedExamples": {k: {"wagePerDay": str(crew_wage(v["level"], v["shares"])), "bvu": str(crew_value(v["hours"], v["level"], v["shares"]))} for k, v in WORKED_EXAMPLES.items()},
