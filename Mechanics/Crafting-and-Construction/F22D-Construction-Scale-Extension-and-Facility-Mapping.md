@@ -44,7 +44,7 @@ Eleven of the fourteen exceed the approved 1,200-hour ceiling. Infrastructure wi
 ## 4. Consequences for the author
 1. In Dead Zone the labor-only cost of a family house at the required level wage is up to 3,000 BVU (2,000 hours at the competency V wage of 12 BVU per 8-hour day; an upper bound because crews can be mixed), against starting funds of 100 BVU. Ownership by purchase or building from funds is out of reach for starting characters; custody, shared construction and agreements are the realistic routes. This is a consequence, not a price anchor.
 2. Under the proposed annual upkeep (F22C) a family house needs 200 hours a year, about five work-weeks for one person.
-3. Service-unit capacity per facility is **not** defined here. D7 option (a) (one service unit per facility per period) conflicts with the approved 8.4 service units and the clinic example (installed capacity 10), so capacity stays a recorded value on the facility record until the author decides.
+3. Service capacity is function-specific, not one unit per facility: see [F22F](../../Rules/World-Systems/F22F-Facility-Service-Capacity.md) (Proposed).
 
 ## 5. Open decisions
 Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. Still open: the section 6 crew mix, era factors, site factors, curing days and infrastructure rates; the service-unit rule is replaced by the function-specific capacities of block D.

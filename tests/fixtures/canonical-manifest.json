@@ -1001,7 +1001,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
-   "minBytes": 10462,
+   "minBytes": 10339,
    "headings": [
     "F22D — Construction scale extension and facility mapping (PROPOSED, D7)",
     "1. Extension of the approved ladder",
@@ -2605,6 +2605,19 @@
     "3b. Jurisdiction",
     "4. Limits",
     "5. Open"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+   "minBytes": 4334,
+   "headings": [
+    "F22F — Facility service capacity (PROPOSED)",
+    "1. Rule",
+    "2. Simple default, optional detail",
+    "3. Function units",
+    "4. Installed units for the 14 mapped facilities",
+    "5. Worked checks",
+    "6. Open decisions"
    ]
   },
   {
