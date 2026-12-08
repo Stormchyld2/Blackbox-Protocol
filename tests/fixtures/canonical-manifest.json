@@ -81,7 +81,7 @@
   },
   {
    "path": "Development/DESIGN-NOTES.md",
-   "minBytes": 257071,
+   "minBytes": 257602,
    "headings": [
     "Blackbox Protocol — Design Notes and Decision Register",
     "Immediate discussion: starting occupations (F08)",
@@ -319,7 +319,7 @@
   },
   {
    "path": "Development/GAP-REGISTER.md",
-   "minBytes": 28308,
+   "minBytes": 28394,
    "headings": [
     "Manual drafting gap register (remaining design backlog)",
     "A. Equipment and economy",
@@ -986,7 +986,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md",
-   "minBytes": 5042,
+   "minBytes": 5289,
    "headings": [
     "F22 Construction and Settlements",
     "Settlement record",
@@ -995,7 +995,8 @@
     "Approved calibration (2026-11-25)",
     "Reference verification (2026-11-26)",
     "Advanced reference acceptance and F23 handoff (2026-11-26)",
-    "Current calibration pointer (2026-11-30 reconciliation)"
+    "Current calibration pointer (2026-11-30 reconciliation)",
+    "Maintenance interval pointer (2026-12-07)"
    ]
   },
   {
