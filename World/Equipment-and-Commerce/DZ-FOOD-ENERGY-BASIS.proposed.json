@@ -1,5 +1,12 @@
 {
- "decision": "DR-01 Option B with safeguards, 2026-12-08",
+ "decision": "DR-01 Option B with safeguards, 2026-12-08; follow-up interpretations approved 2026-12-08",
+ "approvedInterpretations": {
+  "DZ-LOCAL-042": "beef jerky is the default reference (410 kcal per 100 g, 1 lb); cured dried beef is a documented alternative variant; the two are not interchangeable",
+  "DZ-LOCAL-083": "the standard catalogue jar is 16 oz (1 lb, 453.59237 g) of net edible contents, 278 kcal per 100 g; container weight is excluded from nutrition and counted in inventory weight where applicable; a catalogue sale-unit definition, not a USDA packaging specification",
+  "DZ-LOCAL-073": "1.7 oz (48.1941893125 g) per cracker with the USDA matzo analog; a standardized catalogue reference, not a universal historical weight",
+  "DZ-LOCAL-140": "the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell needs a separately established edible-yield conversion and the shucked value is never applied to gross in-shell weight"
+ },
+ "decisionNote": "The four approved catalogue interpretations do not approve the 26 records: every record stays Proposed pending substantive review.",
  "status": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values",
  "method": "rations per sale unit = kcal per sale unit / 2,000; energy equivalence only, not nutritional adequacy; values unrounded",
  "noPriceChange": true,
@@ -172,7 +179,7 @@
    "valueKind": "single",
    "variants": [
     {
-     "label": "beef jerky, chopped and formed",
+     "label": "beef jerky, chopped and formed (default reference)",
      "record": "Snacks, beef jerky, chopped and formed",
      "source": "USDA FoodData Central SR Legacy, FDC id 167536",
      "kcalPer100g": "410",
@@ -181,7 +188,7 @@
      "rationsPerSaleUnit": "0.9298643585"
     },
     {
-     "label": "beef, cured, dried (sensitivity)",
+     "label": "beef, cured, dried (documented alternative variant)",
      "record": "Beef, cured, dried",
      "source": "USDA FoodData Central SR Legacy, FDC id 170604",
      "kcalPer100g": "153",
@@ -190,8 +197,9 @@
      "rationsPerSaleUnit": "0.34699816305"
     }
    ],
-   "notes": "The jerky record is the proposed reference; the cured dried beef record (153 kcal per 100 g) is shown because USDA holds both and they differ almost threefold. The author should pick one.",
-   "status": "Proposed"
+   "notes": "Beef jerky is the approved default reference. Cured dried beef (153 kcal per 100 g) is kept as a documented alternative variant. The two are different preparation methods and are not interchangeable.",
+   "status": "Proposed",
+   "approvedInterpretation": "beef jerky is the default reference (410 kcal per 100 g, 1 lb); cured dried beef is a documented alternative variant; the two are not interchangeable"
   },
   {
    "id": "DZ-LOCAL-050",
@@ -344,7 +352,7 @@
    "name": "Hard bread",
    "saleUnit": "each",
    "gramsPerSaleUnit": "48.1941893125",
-   "saleUnitDefinition": "one hardtack cracker, 1.7 oz = 48.19 g (midpoint of 1.6 to 1.8 oz, Civil War Monitor; ASSUMPTION for a catalogue 'each')",
+   "saleUnitDefinition": "one hardtack cracker, 1.7 oz = 48.1941893125 g (historical reference weight from the 1.6 to 1.8 oz range, Civil War Monitor); a standardized catalogue reference, not a universal historical cracker weight",
    "preparationState": "baked, dry",
    "valueKind": "single",
    "variants": [
@@ -359,7 +367,8 @@
     }
    ],
    "notes": "USDA holds no hardtack record, so a flour-and-water cracker is used as an analog. Cross-check: the historical Union ration was 9 to 10 crackers a day, which is about 1,800 kcal at this value, close to one ration.",
-   "status": "Proposed"
+   "status": "Proposed",
+   "approvedInterpretation": "1.7 oz (48.1941893125 g) per cracker with the USDA matzo analog; a standardized catalogue reference, not a universal historical weight"
   },
   {
    "id": "DZ-LOCAL-074",
@@ -418,10 +427,10 @@
    "id": "DZ-LOCAL-083",
    "name": "Jam",
    "saleUnit": "each",
-   "gramsPerSaleUnit": null,
-   "saleUnitDefinition": "NOT DEFINED: the catalogue gives no jar size for 'each'",
+   "gramsPerSaleUnit": "453.59237",
+   "saleUnitDefinition": "standard catalogue jar: net edible contents 16 oz (1 lb) = 453.59237 g; container weight is excluded from nutrition and included in physical inventory weight where applicable; an approved catalogue sale-unit definition, not a USDA packaging specification",
    "preparationState": "preserved",
-   "valueKind": "sale unit weight undefined",
+   "valueKind": "single",
    "variants": [
     {
      "label": "jams and preserves",
@@ -429,12 +438,13 @@
      "source": "USDA FoodData Central SR Legacy, FDC id 169641",
      "kcalPer100g": "278",
      "edibleYield": "calculated, not analytical; refuse 0",
-     "kcalPerSaleUnit": null,
-     "rationsPerSaleUnit": null
+     "kcalPerSaleUnit": "1260.9867886",
+     "rationsPerSaleUnit": "0.6304933943"
     }
    ],
-   "notes": "Energy per 100 g is 278 kcal, but the weight of one 'each' is not stated anywhere in the catalogue, so rations per unit cannot be computed. Open question for the author: a jar size.",
-   "status": "Proposed"
+   "notes": "Energy 278 kcal per 100 g (calculated, not analytical).",
+   "status": "Proposed",
+   "approvedInterpretation": "the standard catalogue jar is 16 oz (1 lb, 453.59237 g) of net edible contents, 278 kcal per 100 g; container weight is excluded from nutrition and counted in inventory weight where applicable; a catalogue sale-unit definition, not a USDA packaging specification"
   },
   {
    "id": "DZ-LOCAL-101",
@@ -551,7 +561,7 @@
    "name": "Shellfish (seasonal)",
    "saleUnit": "lb",
    "gramsPerSaleUnit": "453.59237",
-   "saleUnitDefinition": "1 avoirdupois lb = 453.59237 g of shucked edible meat",
+   "saleUnitDefinition": "standard catalogue sale unit: one pound of shucked edible shellfish meat (453.59237 g)",
    "preparationState": "raw shucked meat",
    "valueKind": "single",
    "variants": [
@@ -565,8 +575,9 @@
      "rationsPerSaleUnit": "0.1950447191"
     }
    ],
-   "notes": "A pound of clams in the shell yields about 68 g of meat (15%); that case is a different sale state and has about 0.029 of a ration. Clams stand in for shellfish.",
-   "status": "Proposed"
+   "notes": "Clams stand in for shellfish. Shellfish sold in the shell needs a separately established edible-yield conversion; the shucked-meat value must not be applied to gross in-shell weight.",
+   "status": "Proposed",
+   "approvedInterpretation": "the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell needs a separately established edible-yield conversion and the shucked value is never applied to gross in-shell weight"
   },
   {
    "id": "DZ-LOCAL-142",
@@ -615,9 +626,9 @@
  ],
  "counts": {
   "records": 26,
-  "withEnergyValue": 22,
+  "withEnergyValue": 23,
   "byIdentifiedContents": 4,
   "notHumanFood": 2,
-  "saleUnitUndefined": 1
+  "saleUnitUndefined": 0
  }
 }

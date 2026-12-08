@@ -2585,16 +2585,16 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 11497,
+   "minBytes": 13651,
    "headings": [
-    "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversions and livestock PROPOSED, revision 3)",
+    "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method and shortage handling approved 2026-12-08; livestock and food-energy values PROPOSED, revision 4)",
     "1. Units",
     "2. Crops (normal year, human-powered, after seed retention and storage loss)",
     "3. Growing conditions",
     "4. Methods (field labor multiplier)",
     "5. Household, surplus and other work",
     "5a. Production, ration and sale units (PROPOSED)",
-    "5b. When production falls short (PROPOSED; no new hunger system)",
+    "5b. When production falls short (approved 2026-12-08 as a mode clarification; no new hunger system)",
     "5c. Proposed energy bases for the other 26 catalogue foods (PROPOSED; author review pending)",
     "6. Livestock (PROPOSED)",
     "7. Eras",
@@ -2883,10 +2883,12 @@
   },
   {
    "path": "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json",
-   "minBytes": 20374,
+   "minBytes": 22503,
    "topLevelKeys": [
+    "approvedInterpretations",
     "counts",
     "decision",
+    "decisionNote",
     "foods",
     "method",
     "noPriceChange",

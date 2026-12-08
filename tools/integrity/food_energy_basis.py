@@ -70,21 +70,21 @@ def rows():
      row("DZ-LOCAL-039", "Dried fish", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("cod, dried and salted", "cod_dried_salted")], "dried and salted, uncooked", "Shares the Salted fish record; a lean white fish. Fattier dried fish holds more energy."),
      row("DZ-LOCAL-040", "Dried food", "lot of 1 lb", LB_G, "lot of 1 lb of identified dried edible food (catalogue lotDefinition)", [], "as identified", "No single value: the catalogue lot must record its ingredients, so it converts by the identified ingredient's record. A lot with no identified contents is not a valid lot under its own definition and has no conversion.", kind="by identified contents"),
      row("DZ-LOCAL-041", "Dried fruit", "lot of 1 lb", LB_G, "lot of 1 lb of identified dried fruit (catalogue lotDefinition)", [("apples, dried", "apples_dried"), ("apricots, dried", "apricots_dried"), ("prunes, dried", "prunes_dried"), ("blueberries, dried, sweetened", "blueberries_dried")], "dried, uncooked", "Converts by the fruit the lot records. The four references bracket 240 to 317 kcal per 100 g; no mixed-fruit average is invented.", kind="by identified contents"),
-     row("DZ-LOCAL-042", "Dried meat", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("beef jerky, chopped and formed", "jerky"), ("beef, cured, dried (sensitivity)", "beef_cured_dried")], "dried", "The jerky record is the proposed reference; the cured dried beef record (153 kcal per 100 g) is shown because USDA holds both and they differ almost threefold. The author should pick one."),
+     row("DZ-LOCAL-042", "Dried meat", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("beef jerky, chopped and formed (default reference)", "jerky"), ("beef, cured, dried (documented alternative variant)", "beef_cured_dried")], "dried", "Beef jerky is the approved default reference. Cured dried beef (153 kcal per 100 g) is kept as a documented alternative variant. The two are different preparation methods and are not interchangeable."),
      row("DZ-LOCAL-050", "Fermented cabbage", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("sauerkraut, canned, solids and liquids", "sauerkraut")], "fermented, solids and liquids", "Very low energy per pound."),
      row("DZ-LOCAL-053", "Fish oil", "US qt", qt_oil, "1 US qt = 946.353 mL; density 0.92 g/mL (CAMEO states 0.918 to 0.927)", [("cod liver oil", "cod_liver_oil")], "oil", "Density is from CAMEO (Museum of Fine Arts, Boston), not from the nutrient record. A quart is a large quantity: the energy is in oil, which is not a complete food."),
      row("DZ-LOCAL-059", "Fresh fish", "lb", LB_G, "1 avoirdupois lb = 453.59237 g of fillet or flesh", [("lean fish: Atlantic cod, raw", "cod_raw"), ("fatty fish: chinook salmon, raw", "salmon_raw")], "raw flesh", "Converts by the species caught; the two references bracket lean and fatty fish. Whole-fish edible yield was not retrieved, so a pound of whole fish is not covered.", kind="by identified contents"),
      row("DZ-LOCAL-060", "Fresh vegetables", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("carrots", "carrots"), ("onions", "onions"), ("cabbage", "cabbage"), ("tomatoes", "tomatoes")], "raw", "Converts by the vegetable; the references span 18 to 41 kcal per 100 g. Starchy vegetables (potatoes) are already in the approved table.", kind="by identified contents"),
      row("DZ-LOCAL-065", "Goat milk", "US qt", qt_goat, "1 US qt = 976 g (FDC portion weight)", [("goat milk, fluid", "goat_milk")], "fluid", ""),
-     row("DZ-LOCAL-073", "Hard bread", "each", hardtack_g, "one hardtack cracker, 1.7 oz = 48.19 g (midpoint of 1.6 to 1.8 oz, Civil War Monitor; ASSUMPTION for a catalogue 'each')", [("matzo, plain (analog)", "matzo")], "baked, dry", "USDA holds no hardtack record, so a flour-and-water cracker is used as an analog. Cross-check: the historical Union ration was 9 to 10 crackers a day, which is about 1,800 kcal at this value, close to one ration."),
+     row("DZ-LOCAL-073", "Hard bread", "each", hardtack_g, "one hardtack cracker, 1.7 oz = 48.1941893125 g (historical reference weight from the 1.6 to 1.8 oz range, Civil War Monitor); a standardized catalogue reference, not a universal historical cracker weight", [("matzo, plain (analog)", "matzo")], "baked, dry", "USDA holds no hardtack record, so a flour-and-water cracker is used as an analog. Cross-check: the historical Union ration was 9 to 10 crackers a day, which is about 1,800 kcal at this value, close to one ration."),
      row("DZ-LOCAL-074", "Hard cheese", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("cheddar cheese (analog)", "cheddar")], "hard, aged", "Cheddar stands in for hard cheese in general."),
      row("DZ-LOCAL-078", "Honey", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("honey", "honey")], "liquid or crystallized", ""),
-     row("DZ-LOCAL-083", "Jam", "each", D(0), "NOT DEFINED: the catalogue gives no jar size for 'each'", [("jams and preserves", "jam")], "preserved", "Energy per 100 g is 278 kcal, but the weight of one 'each' is not stated anywhere in the catalogue, so rations per unit cannot be computed. Open question for the author: a jar size.", kind="sale unit weight undefined"),
+     row("DZ-LOCAL-083", "Jam", "each", LB_G, "standard catalogue jar: net edible contents 16 oz (1 lb) = 453.59237 g; container weight is excluded from nutrition and included in physical inventory weight where applicable; an approved catalogue sale-unit definition, not a USDA packaging specification", [("jams and preserves", "jam")], "preserved", "Energy 278 kcal per 100 g (calculated, not analytical)."),
      row("DZ-LOCAL-105", "Pickled vegetables", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("sour cucumber pickles", "pickles")], "pickled, drained", "Other pickled vegetables vary; this is the cucumber record only."),
      row("DZ-LOCAL-110", "Preserved fruit", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("fruit cocktail, canned, extra heavy syrup", "fruit_cocktail")], "canned in syrup, solids and liquids", "A canned fruit record stands in for preserved fruit; the syrup strength varies."),
      row("DZ-LOCAL-123", "Salt", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("table salt", "salt")], "dry", "No energy; salt is a preservative and a seasoning, not a ration."),
      row("DZ-LOCAL-124", "Salted fish", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("cod, dried and salted", "cod_dried_salted")], "dried and salted, uncooked", "Shares the Dried fish record."),
-     row("DZ-LOCAL-140", "Shellfish (seasonal)", "lb", LB_G, "1 avoirdupois lb = 453.59237 g of shucked edible meat", [("clams, raw, edible meat", "clam")], "raw shucked meat", "A pound of clams in the shell yields about 68 g of meat (15%); that case is a different sale state and has about 0.029 of a ration. Clams stand in for shellfish."),
+     row("DZ-LOCAL-140", "Shellfish (seasonal)", "lb", LB_G, "standard catalogue sale unit: one pound of shucked edible shellfish meat (453.59237 g)", [("clams, raw, edible meat", "clam")], "raw shucked meat", "Clams stand in for shellfish. Shellfish sold in the shell needs a separately established edible-yield conversion; the shucked-meat value must not be applied to gross in-shell weight."),
      row("DZ-LOCAL-142", "Smoked fish", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("chinook salmon, smoked (lox)", "lox")], "smoked, regular", "Lox is a mild-cure product; hot-smoked dry fish would hold more energy."),
      row("DZ-LOCAL-155", "Vinegar", "US qt", qt_vinegar, "1 US qt = 4 cups of 239 g (FDC portion weight)", [("cider vinegar", "cider_vinegar")], "liquid", "Low energy; a condiment and preservative."),
     ]
@@ -94,18 +94,24 @@ def rows():
                 "notes": "Hay is livestock fodder. F20A counts it as forage acres and winter stored feed, not as human rations."})
     out.sort(key=lambda r: r["id"])
     for r in out:
-        if r["valueKind"] == "sale unit weight undefined":
-            r["gramsPerSaleUnit"] = None
-            for v in r["variants"]:
-                v["kcalPerSaleUnit"] = None
-                v["rationsPerSaleUnit"] = None
+        if r["id"] in APPROVED:
+            r["approvedInterpretation"] = APPROVED[r["id"]]
     return out
+
+
+APPROVED = {
+    "DZ-LOCAL-042": "beef jerky is the default reference (410 kcal per 100 g, 1 lb); cured dried beef is a documented alternative variant; the two are not interchangeable",
+    "DZ-LOCAL-083": "the standard catalogue jar is 16 oz (1 lb, 453.59237 g) of net edible contents, 278 kcal per 100 g; container weight is excluded from nutrition and counted in inventory weight where applicable; a catalogue sale-unit definition, not a USDA packaging specification",
+    "DZ-LOCAL-073": "1.7 oz (48.1941893125 g) per cracker with the USDA matzo analog; a standardized catalogue reference, not a universal historical weight",
+    "DZ-LOCAL-140": "the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell needs a separately established edible-yield conversion and the shucked value is never applied to gross in-shell weight"}
 
 
 def build():
     rs = rows()
     ok = lambda r: any(v["rationsPerSaleUnit"] for v in r["variants"])
-    return {"decision": "DR-01 Option B with safeguards, 2026-12-08", "status": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values",
+    return {"decision": "DR-01 Option B with safeguards, 2026-12-08; follow-up interpretations approved 2026-12-08",
+            "approvedInterpretations": APPROVED, "decisionNote": "The four approved catalogue interpretations do not approve the 26 records: every record stays Proposed pending substantive review.",
+             "status": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values",
             "method": "rations per sale unit = kcal per sale unit / 2,000; energy equivalence only, not nutritional adequacy; values unrounded",
             "noPriceChange": True, "foods": rs,
             "counts": {"records": len(rs), "withEnergyValue": sum(1 for r in rs if ok(r)), "byIdentifiedContents": sum(1 for r in rs if r["valueKind"] == "by identified contents"),

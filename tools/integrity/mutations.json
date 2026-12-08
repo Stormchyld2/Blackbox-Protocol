@@ -1157,8 +1157,8 @@
   "id": "M131",
   "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
   "op": "replace",
-  "old": "adds no counter and no new condition",
-  "new": "adds a new hunger counter",
+  "old": "No new hunger or deprivation subsystem is authorized",
+  "new": "A new hunger counter is authorized",
   "expect": "caught",
   "desc": "Rule doc introduces a new hunger system"
  },
@@ -1800,6 +1800,114 @@
   "new": "qt_vinegar = D(239) * 2",
   "expect": "caught",
   "desc": "Vinegar quart mass changed"
+ },
+ {
+  "id": "M203",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "STANDARD_SUPPLIED_FROM = D(\"0.5\")",
+  "new": "STANDARD_SUPPLIED_FROM = D(\"0.75\")",
+  "expect": "caught",
+  "desc": "Standard half-ration threshold changed"
+ },
+ {
+  "id": "M204",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "RECOVER_PER_FULL_DAY = D(\"0.25\")",
+  "new": "RECOVER_PER_FULL_DAY = D(\"0.5\")",
+  "expect": "caught",
+  "desc": "Advanced recovery rate changed"
+ },
+ {
+  "id": "M205",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "STANDARD_CLEAR_DAYS = 4 ",
+  "new": "STANDARD_CLEAR_DAYS = 2 ",
+  "expect": "caught",
+  "desc": "Standard clearing streak changed"
+ },
+ {
+  "id": "M206",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "consumed = min(need, available)",
+  "new": "consumed = need",
+  "expect": "caught",
+  "desc": "Household consumes food that does not exist"
+ },
+ {
+  "id": "M207",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "closing = (available - consumed) * (1 - loss)",
+  "new": "closing = (available - consumed + unmet) * (1 - loss)",
+  "expect": "caught",
+  "desc": "Unmet need converted into stored food"
+ },
+ {
+  "id": "M208",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "never negative inventory, never debt and never a repayment obligation",
+  "new": "allowed to go negative as a debt to repay",
+  "expect": "caught",
+  "desc": "Shortage treated as debt"
+ },
+ {
+  "id": "M209",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "are **separate measurements**",
+  "new": "are **one measurement**",
+  "expect": "caught",
+  "desc": "Household shortfall and character deprivation merged"
+ },
+ {
+  "id": "M210",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "may therefore produce no increase in the deprivation counter",
+  "new": "always produces an increase in the deprivation counter",
+  "expect": "caught",
+  "desc": "Standard even-shortage behavior misdescribed"
+ },
+ {
+  "id": "M211",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "(default reference)",
+  "new": "(alternative)",
+  "expect": "caught",
+  "desc": "Jerky no longer the default reference"
+ },
+ {
+  "id": "M212",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "\"jam\": (\"Jams and preserves\", FDC + \"169641\", D(278)",
+  "new": "\"jam\": (\"Jams and preserves\", FDC + \"169641\", D(300)",
+  "expect": "caught",
+  "desc": "Jam energy value changed"
+ },
+ {
+  "id": "M213",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "shellfish sold in the shell needs a separately established edible-yield conversion",
+  "new": "shellfish sold in the shell uses the shucked-meat conversion",
+  "expect": "caught",
+  "desc": "Shucked conversion applied to in-shell shellfish"
+ },
+ {
+  "id": "M214",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "approved 2026-12-08, Option B (mode clarification)",
+  "new": "rejected 2026-12-08, Option B (mode clarification)",
+  "expect": "caught",
+  "desc": "DR-02 decision recorded wrongly"
  },
  {
   "id": "C01",
