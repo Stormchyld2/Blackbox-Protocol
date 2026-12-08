@@ -1442,6 +1442,78 @@
   "desc": "Committed data flips mass conversion"
  },
  {
+  "id": "M163",
+  "file": "tools/integrity/vet_archetype.py",
+  "op": "replace",
+  "old": "(\"halter and lead\", D(24), D(2))",
+  "new": "(\"halter and lead\", D(48), D(2))",
+  "expect": "caught",
+  "desc": "Halter mass drifts"
+ },
+ {
+  "id": "M164",
+  "file": "tools/integrity/vet_archetype.py",
+  "op": "replace",
+  "old": "LABOR_LEVEL = 3",
+  "new": "LABOR_LEVEL = 4",
+  "expect": "caught",
+  "desc": "Archetype labor level drifts"
+ },
+ {
+  "id": "M165",
+  "file": "tools/integrity/vet_archetype.py",
+  "op": "replace",
+  "old": "\"availability\": \"C/C/Ra\"",
+  "new": "\"availability\": \"C/C/C\"",
+  "expect": "caught",
+  "desc": "Dead Zone availability becomes common"
+ },
+ {
+  "id": "M166",
+  "file": "tools/integrity/vet_archetype.py",
+  "op": "replace",
+  "old": "CURRENT = {\"weightOz\": 198,",
+  "new": "CURRENT = {\"weightOz\": 200,",
+  "expect": "caught",
+  "desc": "Current kit weight drifts"
+ },
+ {
+  "id": "M167",
+  "file": "tools/integrity/vet_archetype.py",
+  "op": "replace",
+  "old": "\"recommended\": True, \"why\": \"closes",
+  "new": "\"recommended\": False, \"why\": \"closes",
+  "expect": "caught",
+  "desc": "Recommendation removed from option A"
+ },
+ {
+  "id": "M168",
+  "file": "tools/integrity/vet_archetype.py",
+  "op": "replace",
+  "old": "\"approvedKitUnchanged\": True",
+  "new": "\"approvedKitUnchanged\": False",
+  "expect": "caught",
+  "desc": "Kit claimed as changed"
+ },
+ {
+  "id": "M169",
+  "file": "Development/Audits/O080-VETERINARY-ARCHETYPE-PROPOSAL-2026-12-07.md",
+  "op": "replace",
+  "old": "**The approved O-080 kit is unchanged until the author chooses.**",
+  "new": "**The kit is changed.**",
+  "expect": "caught",
+  "desc": "Doc claims the kit is changed"
+ },
+ {
+  "id": "M170",
+  "file": "World/Equipment-and-Commerce/VETERINARY-ARCHETYPE.proposed.json",
+  "op": "replace",
+  "old": "\"feedBagRejected\": true",
+  "new": "\"feedBagRejected\": false",
+  "expect": "caught",
+  "desc": "Committed proposal accepts a feed bag"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

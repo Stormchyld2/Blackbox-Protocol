@@ -3050,6 +3050,16 @@
    ]
   },
   {
+   "path": "World/Equipment-and-Commerce/VETERINARY-ARCHETYPE.proposed.json",
+   "minBytes": 3572,
+   "topLevelKeys": [
+    "archetype",
+    "feedBagRejected",
+    "kitAdjustment",
+    "noCatalogueChanged"
+   ]
+  },
+  {
    "path": "World/Setting/ANOMALY-CATALOGUE.md",
    "minBytes": 7177,
    "headings": [
