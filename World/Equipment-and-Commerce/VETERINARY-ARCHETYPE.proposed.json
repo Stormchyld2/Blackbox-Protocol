@@ -1,0 +1,102 @@
+{
+ "archetype": {
+  "id": "EQ-146",
+  "name": "Veterinary and animal-handling kit",
+  "status": "proposed",
+  "saleUnit": "one kit",
+  "purpose": "restrains, examines, doses and dresses livestock and working animals; supports Animal Husbandry and Medicine checks for animals only",
+  "contents": [
+   {
+    "item": "halter and lead",
+    "weightOz": "24",
+    "laborHours": "2"
+   },
+   {
+    "item": "hoof pick and trimming nippers",
+    "weightOz": "16",
+    "laborHours": "3"
+   },
+   {
+    "item": "large-animal dosing syringe and drench tube",
+    "weightOz": "10",
+    "laborHours": "3"
+   },
+   {
+    "item": "animal-safe antiseptic and wound dressings (consumable, 10 uses)",
+    "weightOz": "24",
+    "laborHours": "3"
+   },
+   {
+    "item": "restraint cord and twitch",
+    "weightOz": "12",
+    "laborHours": "1"
+   },
+   {
+    "item": "examination gloves (consumable, 10 pairs)",
+    "weightOz": "10",
+    "laborHours": "1"
+   }
+  ],
+  "weightOz": "96",
+  "priceCentsRange": [
+   6000,
+   18000
+  ],
+  "availability": "C/C/Ra",
+  "availabilityBasis": "Core common (farm supply); Signal Lost common; Dead Zone rare, special-order or salvage, never routine retail; proposed",
+  "competencies": [
+   "G-019 Livestock care",
+   "DZ-G-015 Herd health observation"
+  ],
+  "leadSkills": [
+   "Animal Husbandry",
+   "Medicine"
+  ],
+  "access": "no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit",
+  "maintenance": "clean and disinfect after each animal; the two consumable items are used up in 10 uses and restocked from EQ-064 style supplies; the tools do not wear in normal use",
+  "distinctFrom": {
+   "generalMedicalSupplies": "EQ-055, EQ-060, EQ-064 and EQ-065 are human care and assessment items",
+   "ordinaryHandlingGear": "EQ-045 rope and EQ-124 feed are handling and feeding items; the kit adds restraint, hoof and dosing tools they lack"
+  },
+  "reusedComponents": {
+   "EQ-055": "First aid kit (human): keeps its place in the kit; not for animals' wound care beyond supplies shared by use",
+   "EQ-060": "Stethoscope and thermometer: assessment aid used for animals; no animal-specific copy is added",
+   "EQ-064": "Common medications (assorted): nonprescription supplies; the archetype contains no medication",
+   "EQ-065": "Hygiene and sanitation kit",
+   "EQ-045": "Rope 15 m: ordinary handling gear"
+  },
+  "dzBVU": "8.12",
+  "dzBVUMethod": "labor content: 13 hours at level 3 (5 BVU per 8-hour day); no dollar conversion",
+  "erasNote": "Dead Zone date eligibility: hand tools and handling gear exist in every campaign year; the consumables are the rare part (F17B)"
+ },
+ "kitAdjustment": {
+  "approvedKitUnchanged": true,
+  "optionsForApproval": [
+   {
+    "option": "A",
+    "change": "add EQ-146 (1 kit) and keep all eight existing items",
+    "weightOz": 294,
+    "minCents": 22500,
+    "maxCents": 67000,
+    "bvu": "60.12",
+    "recommended": true,
+    "why": "closes the catalogue gap; the existing medical items and rope remain useful"
+   },
+   {
+    "option": "B",
+    "change": "no change to the kit; keep EQ-146 as a catalogue item and shared-access candidate only",
+    "weightOz": 198,
+    "minCents": 16500,
+    "maxCents": 49000,
+    "bvu": "52",
+    "recommended": false,
+    "why": "leaves the occupation without its own animal tools, as the author noted"
+   }
+  ],
+  "notAnOption": "adding EQ-124 Livestock feed (bag): a feed bag does not resolve the deficiency (author decision 2026-12-07)",
+  "kitsAreFree": true,
+  "kitBVUFundsRule": "kits are free; BVU is evaluated as total starting advantage, not against the 100 BVU funds"
+ },
+ "noCatalogueChanged": true,
+ "feedBagRejected": true
+}
