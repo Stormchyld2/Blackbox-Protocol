@@ -168,6 +168,22 @@ Reviewed institutional references: UNHCR, 30 December 2015, https://www.unhcr.or
 
 Editorial disposition: distinguish arrivals from asylum applications and legal status, avoid conflating national responses, and distinguish reduced arrivals from resolution of displacement. No fictional causal attribution. Scope ends in 2019.
 
+### GE04.7 — Paris Agreement and United Kingdom referendum
+
+The [UNFCCC overview](https://unfccc.int/process-and-meetings/the-paris-agreement), [agreement text](https://unfccc.int/files/meetings/paris_nov_2015/application/pdf/paris_agreement_english_.pdf) and UN depositary entry establish the dates, temperature objectives, entry threshold and five-year contribution cycle. The [Electoral Commission declaration](https://www.electoralcommission.org.uk/media-centre/official-result-eu-referendum-declared-electoral-commission-manchester) confirms the referendum result and turnout. The narrative distinguishes the vote from formal withdrawal and stops within the manuscript's period.
+
+### GE04.8 — Corporate continuity and Harrowgate
+
+Reconciled the corporate narrative and Harrowgate entry against the 2011–2019 section of [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md). Public copy identifies the case as a contractor prosecution, preserves the public record's treatment of the three major corporations, and describes the sector-wide oversight consequences. It omits contractor names, classified relationships, internal reviews and unsupported launch dates.
+
+### GE04.9 — Rohingya displacement and trade tensions
+
+The Rohingya entry follows [UNHCR's emergency overview](https://www.unhcr.org/emergencies/rohingya-emergency) for flight from Rakhine State into Bangladesh and the humanitarian response. The trade entry uses the UNCTAD and World Bank references below for tariffs, supply-chain exposure and trade diversion. The manuscript keeps both entries within 2019 and avoids assigning a single outcome across affected countries.
+
+### GE04.10 — 2019 protests and decade synthesis
+
+Country examples use [Hong Kong congressional research](https://www.everycrsreport.com/reports/IF11295.html), the [UN Special Rapporteur's Algeria report](https://documents.un.org/api/symbol/access?l=en&s=A/HRC/56/50/Add.2&t=pdf), the [IACHR statement on Ecuador](https://www.oas.org/en/iachr/media_center/PReleases/2019/252.asp) and [Human Rights Watch's Chile chapter](https://www.hrw.org/world-report/2020/country-chapters/chile). Digital coordination is described in the Hong Kong example. The closing synthesis remains a summary of themes covered in the chapter.
+
 ### GE04 principal factual references — editorial register
 
 - Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
@@ -184,4 +200,4 @@ Editorial disposition: distinguish arrivals from asylum applications and legal s
 
 ### GE04 editorial limitations
 
-These sources establish principal event facts, not every interpretive statement or all country-specific consequences in the narrative. The 2019 protest-movement synthesis requires country-level source supplementation before final publication. The Harrowgate entry must be reconciled against the exact approved public companion and disclosure controls; it must not expose restricted 2017 material or findings. Corporate details remain subordinate to 05A and the approved corporate dossiers. This is a working manuscript, not publication approval.
+The references establish the principal facts behind the public entries. The closing synthesis is editorial interpretation. Corporate details remain subordinate to 05A and the approved corporate dossiers. The manuscript remains on the review branch pending final chronology, disclosure and regression checks before merge or publication.

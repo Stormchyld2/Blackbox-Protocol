@@ -1497,13 +1497,13 @@ The European refugee and migration crisis tested the ability of national governm
 
 ## 2015–2016 — The Paris Agreement and International Climate Commitments
 
-On December 12, 2015, parties to the United Nations Framework Convention on Climate Change adopted the Paris Agreement. It established a common international framework under which countries would submit and strengthen national climate plans, with the stated objective of limiting global temperature increase and adapting to climate impacts.
+On December 12, 2015, parties to the United Nations Framework Convention on Climate Change adopted the Paris Agreement. It established a common international framework under which countries would submit and strengthen national climate plans, with the stated aim of keeping warming well below 2°C above preindustrial levels and pursuing efforts to limit it to 1.5°C. The agreement also addresses adaptation to climate impacts.
 
-The agreement entered into force on November 4, 2016, after the required threshold of ratifications had been reached.
+The agreement entered into force on November 4, 2016, after at least 55 parties representing at least 55 percent of global greenhouse gas emissions had formally joined.
 
 ### National Commitments and Practical Challenges
 
-The agreement relied on national plans, reporting and periodic review rather than a single international authority directing every country's energy policy. Governments retained different economic circumstances, energy systems and political priorities.
+Parties communicate nationally determined contributions every five years. A separate global stocktake assesses collective progress and informs subsequent contributions. Governments retained different economic circumstances, energy systems and political priorities.
 
 Implementation raised questions about financing, technology transfer, industrial transition and the responsibilities of developed and developing countries. The agreement established a framework for cooperation, but did not itself guarantee that national commitments would be sufficient or fully achieved.
 
@@ -1565,7 +1565,7 @@ The expansion of digital commerce and large service providers reshaped everyday 
 
 ## 2016 — The Harrowgate Affair and Public Oversight of Blackbox-Related Systems
 
-The Harrowgate Affair exposed unlawful monitoring by a contractor operating a Blackbox-related system. The public record identified the contractor and the individuals prosecuted. The affair became a major test of the legal and administrative safeguards surrounding systems used by public institutions.
+The Harrowgate Affair concerned a contractor operating a Blackbox-related system. The public record identified the contractor and the individuals prosecuted. It did not implicate Cindrix, Veydran or Vantrell. The affair became a major test of oversight for systems used by public institutions.
 
 The case was not evidence that every organization involved in complex technical services had participated in wrongdoing. Its significance lay in the documented actions of the responsible parties and the questions raised about supervision, records and the exercise of public authority.
 
@@ -1581,7 +1581,7 @@ The affair reinforced the principle that technical access did not itself establi
 
 **HISTORICAL SIGNIFICANCE**
 
-The Harrowgate Affair became a defining public accountability case in the Blackbox-related sector, demonstrating the consequences of unlawful monitoring and the importance of independent oversight.
+The Harrowgate Affair became a defining public accountability case in the Blackbox-related sector and reinforced the need for independent oversight.
 
 ## 2017 — The Rohingya Refugee Emergency
 
@@ -1625,15 +1625,13 @@ The trade tensions of 2018–2019 demonstrated that deep economic interdependenc
 
 ## 2019 — Protest Movements and Public Demands for Accountability
 
-During 2019, large demonstrations took place in several regions, including Hong Kong, parts of the Middle East, North Africa, Latin America and Europe. The causes differed considerably. Participants raised concerns about political representation, corruption, economic hardship, public services, legal authority and the conduct of governments.
+Large demonstrations in 2019 grew out of distinct local disputes. In Hong Kong, proposed extradition legislation prompted demonstrations that broadened to include demands concerning political freedoms and police accountability. In Algeria, Hirak demonstrations began in opposition to a fifth presidential term for Abdelaziz Bouteflika and continued after he resigned.
 
-In Hong Kong, proposed extradition legislation prompted widespread demonstrations and developed into a broader movement concerning political freedoms, policing and the territory's relationship with mainland China. Elsewhere, protest movements reflected local grievances and distinct national histories.
+In Ecuador, demonstrations followed the elimination of fuel subsidies. In Chile, a fare increase on Santiago's metro helped trigger protests that broadened to concerns about inequality and public services.
 
 ### Digital Communication and Public Mobilization
 
-Social media and encrypted communications helped participants share information, organize activities and document events. Governments and political groups also used digital platforms to communicate, contest narratives and influence public understanding.
-
-The same technologies created risks involving surveillance, misinformation, harassment and the rapid circulation of unverified material. Access to digital communication did not guarantee equal participation or reliable information.
+In Hong Kong, online forums and messaging apps helped participants share information and coordinate demonstrations. The role of these tools varied across movements, as did the response of authorities and the consequences for participants.
 
 ### Lasting Influence
 
