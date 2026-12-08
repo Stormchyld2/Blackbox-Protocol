@@ -23,6 +23,8 @@ test('stale recipe header and rule index are corrected', () => {
   assert.match(JSON.parse(read('Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json')).status, /^proposed Core recipe draft; 50 proposed/);
   const idx = read('Rules/GLOSSARY-AND-RULES-INDEX.md');
   assert.match(idx, /the rules apply in every era/);
+  assert.match(idx, /\| F22H \| Construction materials, trade units, equipment \| Proposed \|/);
+  assert.match(idx, /\| F22 \| Construction and settlements \| Approved \|/);
   for (const id of ['F17C', 'F18C', 'F22A', 'F22B', 'F22C', 'F22D', 'F22E', 'F22F', 'F22G', 'F22H']) assert.ok(idx.includes('| ' + id + ' |'), id);
 });
 
