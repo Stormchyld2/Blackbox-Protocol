@@ -1910,6 +1910,114 @@
   "desc": "DR-02 decision recorded wrongly"
  },
  {
+  "id": "M215",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "FULL_FED_FROM = D(\"0.75\")",
+  "new": "FULL_FED_FROM = D(\"0.5\")",
+  "expect": "caught",
+  "desc": "Full-output feed threshold changed"
+ },
+ {
+  "id": "M216",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "PARTIAL_OUTPUT = D(\"0.75\")",
+  "new": "PARTIAL_OUTPUT = D(\"0.5\")",
+  "expect": "caught",
+  "desc": "Partial-feed output changed"
+ },
+ {
+  "id": "M217",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "UNDERFED_OUTPUT = D(\"0.40\")",
+  "new": "UNDERFED_OUTPUT = D(\"0.25\")",
+  "expect": "caught",
+  "desc": "Underfed output changed"
+ },
+ {
+  "id": "M218",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "FED_THRESHOLD = D(\"0.5\") ",
+  "new": "FED_THRESHOLD = D(\"0.4\") ",
+  "expect": "caught",
+  "desc": "Underfeeding threshold changed"
+ },
+ {
+  "id": "M219",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "animals = math.ceil(D(cultivated_acres) / AM.ACRES_PER_DRAFT_ANIMAL)",
+  "new": "animals = math.floor(D(cultivated_acres) / AM.ACRES_PER_DRAFT_ANIMAL)",
+  "expect": "caught",
+  "desc": "Draft animals rounded down"
+ },
+ {
+  "id": "M220",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "\"netRationsYear\": str(usable - feed)",
+  "new": "\"netRationsYear\": str(feed - usable)",
+  "expect": "caught",
+  "desc": "Hen net imbalance sign reversed"
+ },
+ {
+  "id": "M221",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "a net loss of 54 rations",
+  "new": "a net gain of 54 rations",
+  "expect": "caught",
+  "desc": "Hen imbalance misdescribed"
+ },
+ {
+  "id": "M222",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "Keeping hens is not justified by energy",
+  "new": "Keeping hens is justified by energy",
+  "expect": "caught",
+  "desc": "Hen energy justification inverted"
+ },
+ {
+  "id": "M223",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "This is a limit on the model, not a new number: section 4 is unchanged.",
+  "new": "This changes the numbers of section 4.",
+  "expect": "caught",
+  "desc": "Draft limit presented as a number change"
+ },
+ {
+  "id": "M224",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "None may be rebalanced without approval.",
+  "new": "They may be rebalanced freely.",
+  "expect": "caught",
+  "desc": "Livestock rebalancing allowed"
+ },
+ {
+  "id": "M225",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "(three quarters exactly counts)",
+  "new": "(three quarters exactly does not count)",
+  "expect": "caught",
+  "desc": "Step rule boundary changed in text"
+ },
+ {
+  "id": "M226",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "Author decision: approved 2026-12-08, Option B.** Tool corrected",
+  "new": "Author decision: rejected 2026-12-08, Option B.** Tool corrected",
+  "expect": "caught",
+  "desc": "DR-03 decision recorded wrongly"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

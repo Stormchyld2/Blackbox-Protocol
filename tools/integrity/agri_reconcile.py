@@ -44,10 +44,32 @@ def per_animal(name):
             "quarterShare": None if s["quarterShare"] is None else [str(q) for q in s["quarterShare"]]}
 
 
+FULL_FED_FROM = D("0.75")    # written rule (F20A 6): fed at least three quarters, full output
+PARTIAL_OUTPUT = D("0.75")   # written rule: between half and three quarters, output 75%
+UNDERFED_OUTPUT = D("0.40")  # written rule: below half, output 40%
+
+
 def fed_effects(fed_fraction):
-    """Usable output, reproduction and mortality when feed or water meets only part of need."""
+    """Usable output, reproduction and mortality when feed or water meets only part of need. Follows the written step rule exactly:
+    at least three quarters fed: full output; from one half up to three quarters: 75%; below one half: 40%, no births that year, mortality doubled."""
     f = D(fed_fraction)
-    return {"outputFactor": str(f.quantize(D("0.01"))), "reproduction": "none this year" if f < FED_THRESHOLD else "normal", "mortalityFactor": "x2" if f < FED_THRESHOLD else "x1"}
+    out = D(1) if f >= FULL_FED_FROM else (PARTIAL_OUTPUT if f >= FED_THRESHOLD else UNDERFED_OUTPUT)
+    return {"fedFraction": str(f), "outputFactor": str(out.quantize(D("0.01"))), "reproduction": "none this year" if f < FED_THRESHOLD else "normal", "mortalityFactor": "x2" if f < FED_THRESHOLD else "x1"}
+
+
+def hen_imbalance():
+    """Energy the hen eats against the energy she returns (both from the F20A tables; no new number)."""
+    a = per_animal("laying hen")
+    feed, usable = D(a["grainFeedRations"]), D(a["usableRationsYear"])
+    return {"feedRationsYear": str(feed), "usableRationsYear": str(usable), "netRationsYear": str(usable - feed), "feedToOutputRatio": str((feed / usable).quantize(D("0.1"))), "calorieNetPositive": a["calorieNetPositive"]}
+
+
+def draft_forage(cultivated_acres):
+    """Draft animals needed (one per ACRES_PER_DRAFT_ANIMAL cultivated acres) and the forage they require (LIVESTOCK forage acres each)."""
+    animals = math.ceil(D(cultivated_acres) / AM.ACRES_PER_DRAFT_ANIMAL)
+    forage = animals * LIVESTOCK["draft animal"]["forageAcres"]
+    return {"cultivatedAcres": str(D(cultivated_acres).quantize(D("0.01"))), "draftAnimals": animals, "forageAcres": str(forage), "totalAcres": str((D(cultivated_acres) + forage).quantize(D("0.01"))),
+            "cultivatedShareOfTotal": str((D(cultivated_acres) / (D(cultivated_acres) + forage)).quantize(D("0.001")))}
 
 
 def herd(species, females, years):
@@ -183,7 +205,8 @@ def shortage_scenarios():
 
 
 def build():
-    return {"livestock": {k: per_animal(k) for k in LIVESTOCK}, "fedEffects": {"full": fed_effects(1), "threeQuarters": fed_effects("0.75"), "belowHalf": fed_effects("0.4")},
+    return {"livestock": {k: per_animal(k) for k in LIVESTOCK}, "fedEffects": {"full": fed_effects(1), "threeQuarters": fed_effects("0.75"), "justBelowThreeQuarters": fed_effects("0.74"), "half": fed_effects("0.5"), "justBelowHalf": fed_effects("0.49"), "belowHalf": fed_effects("0.4")},
+            "henImbalance": hen_imbalance(), "draftForage": {"cooperativeFarm": draft_forage(AM.scenario(20, 10, D("1.2"), "animal", households=5)[0]["cultivated"]), "eightAcres": draft_forage(8), "nineAcres": draft_forage(9)},
             "herdGoat": herd("goat", 10, 3), "herdCow": herd("dairy cow", 2, 3), "deprivationSteady": {"0.10": deprivation("0.10"), "0.25": deprivation("0.25"), "0.50": deprivation("0.50")},
             "shortageLink": shortage_link(), "shortageScenarios": shortage_scenarios(), "conversions": conversions(), "unconvertedFoodItems": unconverted(), "anchor": "1 BVU = reference value of a standard adult daily food ration (approved); K = 4"}
 
