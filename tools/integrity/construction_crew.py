@@ -51,6 +51,45 @@ def blended_wage(level):
     return (CREW_SHARES["lead"] * WAGES[level] + CREW_SHARES["skilled"] * WAGES[skilled] + CREW_SHARES["labor"] * WAGES[LABOR_LEVEL]).quantize(D("0.01"))
 
 
+def crew_wage(level, shares=None):
+    """BVU per 8-hour worker-day for any crew composition (DR-06): lead at the required level, skilled one level below (floor level 1), general labor at level 2.
+    Uses only the approved wage table. Shares must be exactly the three roles, none negative, summing to 1; anything else is undefined and raises."""
+    shares = CREW_SHARES if shares is None else {k: D(str(v)) for k, v in shares.items()}
+    if level not in WAGES:
+        raise ValueError("required level must be 1 to 5")
+    if set(shares) != {"lead", "skilled", "labor"}:
+        raise ValueError("a composition names exactly lead, skilled and labor")
+    if any(v < 0 for v in shares.values()):
+        raise ValueError("a share cannot be negative")
+    if sum(shares.values()) != D("1"):
+        raise ValueError("shares must total 100%")
+    skilled = max(level - 1, 1)
+    return (shares["lead"] * WAGES[level] + shares["skilled"] * WAGES[skilled] + shares["labor"] * WAGES[LABOR_LEVEL]).quantize(D("0.01"))
+
+
+def crew_value(hours, level, shares=None):
+    """Dead Zone labor value in BVU for the given labor hours (8 hours per worker-day)."""
+    return (D(hours) / 8 * crew_wage(level, shares)).quantize(D("1"))
+
+
+def wage_inversion():
+    """Levels where general labor (level 2 wage) is paid more than the lead or skilled role of the required level. An observed table fact, not a judgement."""
+    out = {}
+    for lvl in (1, 2):
+        lead, skilled, labor = WAGES[lvl], WAGES[max(lvl - 1, 1)], WAGES[LABOR_LEVEL]
+        out[str(lvl)] = {"lead": str(lead), "skilled": str(skilled), "labor": str(labor),
+                         "laborAboveLead": labor > lead, "laborAboveSkilled": labor > skilled}
+    return out
+
+
+WORKED_EXAMPLES = {
+    "defaultFamilyHouse": {"hours": 2000, "level": 5, "shares": None},
+    "alternativeThirtyThirtyForty": {"hours": 2000, "level": 5, "shares": {"lead": "0.30", "skilled": "0.30", "labor": "0.40"}},
+    "boundaryAllLead": {"hours": 2000, "level": 5, "shares": {"lead": "1", "skilled": "0", "labor": "0"}},
+    "boundaryNoLead": {"hours": 2000, "level": 5, "shares": {"lead": "0", "skilled": "0.5", "labor": "0.5"}},
+}
+
+
 def effective_hours(base_hours, era, site="ordinary"):
     return (D(base_hours) * ERA_FACTOR[era] / D("1") * SITE[site]).quantize(D("1"))
 
@@ -94,6 +133,8 @@ def build():
             "site": {k: str(v) for k, v in SITE.items()}, "curingDays": {k: v for k, v in CURING_DAYS.items()},
             "blendedWagePerDay": {str(l): str(blended_wage(l)) for l in range(1, 6)},
             "facilities": f, "infrastructure": infra_rows(),
+            "wageInversion": wage_inversion(),
+            "workedExamples": {k: {"wagePerDay": str(crew_wage(v["level"], v["shares"])), "bvu": str(crew_value(v["hours"], v["level"], v["shares"]))} for k, v in WORKED_EXAMPLES.items()},
             "familyHouseDeadZone": f["family house"]["Dead Zone"], "familyHouseSpecialistUpperBound": f["family house"]["allSpecialistBVUUpperBound"],
             "separatedQuantities": ["labor hours", "elapsed time", "crew availability", "curing", "equipment", "materials", "site conditions", "complexity"]}
 
