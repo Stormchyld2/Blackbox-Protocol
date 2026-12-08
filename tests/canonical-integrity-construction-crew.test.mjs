@@ -32,14 +32,17 @@ test('infrastructure has its own labor basis and elapsed time keeps curing separ
   assert.equal(m.infrastructure['hand-dug well, lined'].exampleHoursDeadZone, '400');
   assert.equal(m.infrastructure['post-and-rail fence'].exampleHoursDeadZone, '300');
   assert.equal(m.curingDays.concrete, 28);
+  assert.deepEqual(m.site, { easy: '0.90', ordinary: '1.00', difficult: '1.25', severe: '1.50' });
   assert.equal(m.facilities['industrial hall']['Dead Zone'].elapsedDaysAtMaxCrew, '140.5');
   assert.ok(m.separatedQuantities.includes('elapsed time'));
   assert.match(doc, /Five things kept apart/);
+  assert.match(doc, /The ladder scale is read from the \*\*era-adjusted\*\* hours\./);
   assert.match(doc, /approved by the author on 2026-12-07 as adjustable defaults/);
 });
 
 test('DESIGN-NOTES 7.4 carries the extension pointer and leaves the approved ladder', () => {
   assert.match(notes, /Extension pointer \(2026-12-07, author decision\)/);
   assert.match(notes, /\| 7 \| precision instrument, production line \| 1,200 \| 6 \| V \|/);
+  assert.match(notes, /No approved row above is changed\./);
   assert.match(notes, /a clinic is scale 9, 4,500 hours at the Dead Zone base/);
 });
