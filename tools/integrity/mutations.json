@@ -2288,6 +2288,96 @@
   "desc": "RF-32 class changed"
  },
  {
+  "id": "M257",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"Signal Lost\": D(\"0.70\"), \"Dead Zone\": D(\"1.00\")}",
+  "new": "\"Signal Lost\": D(\"0.75\"), \"Dead Zone\": D(\"1.00\")}",
+  "expect": "caught",
+  "desc": "Signal Lost era factor changed"
+ },
+ {
+  "id": "M258",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"easy\": D(\"0.90\")",
+  "new": "\"easy\": D(\"0.85\")",
+  "expect": "caught",
+  "desc": "easy site factor changed"
+ },
+ {
+  "id": "M259",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "\"masonry or mortar\": 7",
+  "new": "\"masonry or mortar\": 10",
+  "expect": "caught",
+  "desc": "masonry curing days changed"
+ },
+ {
+  "id": "M260",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "(D(hours) / (D(crew) * 8 * site_availability) + D(curing_days))",
+  "new": "(D(hours) / (D(crew) * 8 * site_availability))",
+  "expect": "caught",
+  "desc": "curing dropped from elapsed time"
+ },
+ {
+  "id": "M261",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "h = effective_hours(base, era, s)",
+  "new": "h = effective_hours(base, era, s) + D(curing)",
+  "expect": "caught",
+  "desc": "curing added to labor hours"
+ },
+ {
+  "id": "M262",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours",
+  "new": "Curing is calendar waiting. It is added to labor hours and is **never** added to nothing",
+  "expect": "caught",
+  "desc": "curing described as labor hours"
+ },
+ {
+  "id": "M263",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "(one 1969 house figure, 0.82 h per sq ft against 2.0, not validated against broader data)",
+  "new": "(a validated figure)",
+  "expect": "caught",
+  "desc": "Core evidence claim changed"
+ },
+ {
+  "id": "M264",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "| Dead Zone (1.00) | severe (1.50) | 3,000 |",
+  "new": "| Dead Zone (1.00) | severe (1.50) | 2,500 |",
+  "expect": "caught",
+  "desc": "worked table hours changed"
+ },
+ {
+  "id": "M265",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| F22D 6.3a, DR-07 | final comprehensive audit; no change authorized | Dependent on human playtest |",
+  "new": "| F22D 6.3a, DR-07 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-37 class changed"
+ },
+ {
+  "id": "M266",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "has no source justification (assumption); nonblocking for the DR-07 model approval, unresolved for final publication review",
+  "new": "has no source justification (assumption); nonblocking for the DR-07 model approval",
+  "expect": "caught",
+  "desc": "RF-34 unresolved wording removed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
