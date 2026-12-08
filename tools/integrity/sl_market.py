@@ -1,4 +1,4 @@
-"""Reference arithmetic for the Signal Lost market procedure (F18B, D5; amended 2026-12-07). Dollars only; no BVU.
+"""Reference arithmetic for the Signal Lost market procedure (F18C, D5; amended 2026-12-07). Dollars only; no BVU.
 
 Five market states with the creator-approved baseline progression (Surplus 0.75, Normal 1.00, Limited 1.25, Shortage 1.50,
 Critical 2.00) plus Unavailable (no ordinary purchase). x3 and x10 are exceptional crisis pricing options, not states.

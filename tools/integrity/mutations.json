@@ -435,7 +435,7 @@
  },
  {
   "id": "M50",
-  "file": "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md",
+  "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
   "op": "replace",
   "old": "Prices, funds, wages and purchases stay in dollars (cents)",
   "new": "Prices, funds, wages and purchases are quoted in BVU",
@@ -851,7 +851,7 @@
   "id": "M97",
   "file": "tools/integrity/proposed_classes.py",
   "op": "replace",
-  "old": "put(RR, \"creator\", \"Scarcity wording disagrees with the authoritative F18B (publication register PR-002); handbook text is frozen.\", \"Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md\")",
+  "old": "put(RR, \"creator\", \"Scarcity wording disagrees with the authoritative F18C (publication register PR-002); handbook text is frozen.\", \"Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md\")",
   "new": "",
   "expect": "caught",
   "desc": "A proposed document is left unclassified"
@@ -1575,6 +1575,69 @@
   "new": "The GM can mark any item Active",
   "expect": "caught",
   "desc": "Doc restores unrestricted GM authority"
+ },
+ {
+  "id": "M178",
+  "file": "Development/Audits/HUMAN-PLAYTEST-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "no human playtest has been conducted",
+  "new": "a human playtest was conducted",
+  "expect": "caught",
+  "desc": "Playtest register claims a session happened"
+ },
+ {
+  "id": "M179",
+  "file": "Development/Audits/HUMAN-PLAYTEST-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "Does the pace suit the campaign clock? | No | none |",
+  "new": "Does the pace suit the campaign clock? | Yes | passed |",
+  "expect": "caught",
+  "desc": "C5b marked as played"
+ },
+ {
+  "id": "M180",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "nothing here is approved",
+  "new": "everything here is approved",
+  "expect": "caught",
+  "desc": "Decision register claims approval"
+ },
+ {
+  "id": "M181",
+  "file": "Rules/GLOSSARY-AND-RULES-INDEX.md",
+  "op": "replace",
+  "old": "| F22H | Construction materials, trade units, equipment | Proposed |",
+  "new": "| F22H | Construction materials, trade units, equipment | Approved |",
+  "expect": "caught",
+  "desc": "Rule index promotes F22H"
+ },
+ {
+  "id": "M182",
+  "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
+  "op": "replace",
+  "old": "# F18C Signal Lost market procedure",
+  "new": "# F18B Signal Lost market procedure",
+  "expect": "caught",
+  "desc": "Signal Lost market procedure reverts to the duplicate id"
+ },
+ {
+  "id": "M183",
+  "file": "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json",
+  "op": "replace",
+  "old": "50 proposed (CR-BP-045",
+  "new": "49 proposed, one blocked (CR-BP-045",
+  "expect": "caught",
+  "desc": "Recipe header goes stale again"
+ },
+ {
+  "id": "M184",
+  "file": "tools/integrity/approval_review.py",
+  "op": "replace",
+  "old": "\"approve in principle; add settlement resource data later\"",
+  "new": "\"approve now\"",
+  "expect": "caught",
+  "desc": "Review recommendation for F17C changes"
  },
  {
   "id": "C01",

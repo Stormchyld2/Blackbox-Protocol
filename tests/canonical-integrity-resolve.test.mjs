@@ -72,6 +72,6 @@ test('F28, F28B and the manifest agree: Resolve is proposed and off everywhere, 
 
 test('F28 states the approved starting funds by era and points Signal Lost scarcity to F18B', () => {
   assert.ok(f28.includes("Signal Lost: $1,500 total accessible funds in the campaign's accepted currency; Dead Zone: 100 BVU"));
-  assert.ok(f28.includes('Signal Lost market states and price factors follow F18B'));
+  assert.ok(f28.includes('Signal Lost market states and price factors follow F18C'));
   assert.ok(!f28.includes('Signal Lost scarcity multipliers are GM guidance'));
 });

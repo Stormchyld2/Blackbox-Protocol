@@ -969,7 +969,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json",
-   "minBytes": 167183,
+   "minBytes": 167270,
    "topLevelKeys": [
     "allocation",
     "authority",
@@ -2269,7 +2269,7 @@
   },
   {
    "path": "Rules/GLOSSARY-AND-RULES-INDEX.md",
-   "minBytes": 11560,
+   "minBytes": 13547,
    "headings": [
     "Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)",
     "Part 1 — Glossary",
@@ -2277,7 +2277,8 @@
     "2026-11-26 rule update",
     "Block 3 glossary supplement (P)",
     "Block 3 ownership expansion (P)",
-    "Cross-application handbook source pointers (2026-12-03)"
+    "Cross-application handbook source pointers (2026-12-03)",
+    "Proposed rule references (2026-12-07; none approved unless stated)"
    ]
   },
   {
@@ -2500,10 +2501,10 @@
    ]
   },
   {
-   "path": "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md",
+   "path": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
    "minBytes": 7083,
    "headings": [
-    "F18B Signal Lost market procedure and GM worksheet",
+    "F18C Signal Lost market procedure and GM worksheet",
     "1. Market state (per market and supply category)",
     "2. Price",
     "3. Purchase and rationing limits by category",

@@ -148,7 +148,7 @@ PR #42 compared with the definitive Core catalogue: see `R11-CATALOGUE-RECONCILI
 
 ## D5 log: Signal Lost market procedure (2026-12-07)
 
-New `Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md` (Proposed, dollars only): market state from route and local supply, price factors x1 / x3 / x10 inside the F18 ranges, per-cycle purchase limits, merchant buy at 75% by condition, one rounding, GM worksheet. F18 and F18A now point to it. Reference arithmetic `tools/integrity/sl_market.py`; mutations M48-M51 (M50 guards BVU out of Signal Lost). Carried-over proportions (75%, condition factors) and all numbers are proposed for creator review.
+New `Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md` (Proposed, dollars only): market state from route and local supply, price factors x1 / x3 / x10 inside the F18 ranges, per-cycle purchase limits, merchant buy at 75% by condition, one rounding, GM worksheet. F18 and F18A now point to it. Reference arithmetic `tools/integrity/sl_market.py`; mutations M48-M51 (M50 guards BVU out of Signal Lost). Carried-over proportions (75%, condition factors) and all numbers are proposed for creator review.
 
 ## R11 availability applied (2026-12-07)
 
@@ -156,7 +156,7 @@ Creator decision 2026-12-07 applied: category defaults written to the 1,244 EXP 
 
 ## D5 amendment (2026-12-07)
 
-F18B amended under the creator decision: five approved market states (x0.75 / x1.00 / x1.25 / x1.50 / x2.00) plus Unavailable, 4x4 route and local-supply matrix, x3 and x10 kept as exceptional crisis options, category-specific limits replacing the universal 4 and 1, 75% merchant rate as adjustable baseline with demand, funds and anti-exploit bounds; F17, F17A, F18, F18A references reconciled. Mutations M48-M50 retargeted, M54-M55 added. Not touched: GM-10 and GM-12 handbook-support files still quote the older x2-5 and x5-20 ranges (handbook scope, frozen).
+F18C amended under the creator decision: five approved market states (x0.75 / x1.00 / x1.25 / x1.50 / x2.00) plus Unavailable, 4x4 route and local-supply matrix, x3 and x10 kept as exceptional crisis options, category-specific limits replacing the universal 4 and 1, 75% merchant rate as adjustable baseline with demand, funds and anti-exploit bounds; F17, F17A, F18, F18A references reconciled. Mutations M48-M50 retargeted, M54-M55 added. Not touched: GM-10 and GM-12 handbook-support files still quote the older x2-5 and x5-20 ranges (handbook scope, frozen).
 
 ## D13 verification block (2026-12-07)
 
@@ -273,3 +273,6 @@ Proposed EQ-146 Veterinary and animal-handling kit (96 oz, animal-specific restr
 
 ## Block H — Dead Zone local candidates: assessment and activation (2026-12-07)
 The 173 candidates stay a distinct class (no R11 defaults); classification (resource basis, capability, making, seasonality, channel; historical eligibility unresolved for all, F17B gap) is separate from availability (assessed per settlement and campaign year on seven factors; states active candidate/latent/not shown/unresolved/excluded; activation creates no stock, price or date). The unrestricted placeholder "production and actual availability remain GM-established" is replaced in the catalogue and commerce-channels.proposed.json (173 each) by a reference to F17C; GM authority kept within canon with recorded evidence. Reference run: 78 settlements x 173 items. Two items keep an unresolved basis (Repair materials, Wash basins). Tool dz_local_candidates.py; test canonical-integrity-dz-local-candidates; mutations M171-M177; comprehensive-audit placeholder check retargeted (M120). Open: seven factors, keyword rule, settlement resource data, production dates.
+
+## Block I — housekeeping and consolidated registers (2026-12-08)
+Duplicate F18B resolved: Signal Lost market procedure renumbered F18C (about 20 files updated; F18B stays financing). Stale CRAFTING-RECIPES-CORE header corrected (50 proposed; D8 pending). Rule index now carries a Proposed rule reference table and states that F22 applies in every era; the F22 family's two-folder storage is documented, files not moved. New finding: F17A is also a duplicate id (carry capacity vs availability codes), recorded as DR-25, not renumbered without approval. Individual review of all 57 documents awaiting author approval (approval_review.py). Human playtest register (nothing conducted). Consolidated decision register (25 rows). Classification now 77 documents: 9 approved canonical, 4 require reconciliation, 57 await author approval. Tests canonical-integrity-housekeeping-registers; mutations.

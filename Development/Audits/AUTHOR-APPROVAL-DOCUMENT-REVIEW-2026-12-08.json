@@ -1,0 +1,462 @@
+{
+ "status": "Review record; nothing is approved or promoted",
+ "count": 57,
+ "documents": [
+  {
+   "path": "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Header: proposed setting canon for editorial approval."
+  },
+  {
+   "path": "History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "GM-facing proposed canon for review; never player-facing."
+  },
+  {
+   "path": "History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides."
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json",
+   "owner": "creator",
+   "decides": "the data behind F22H",
+   "dependsOn": "F22H",
+   "recommendation": "approve with F22H",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json",
+   "owner": "creator",
+   "decides": "marketplace mapping of crafting records",
+   "dependsOn": "none beyond the crafting data",
+   "recommendation": "approve with the crafting data",
+   "rationale": "Recipes, materials and purchase references are proposed; D10/D11 accepted at validation status only, D8 recipe approval pending."
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json",
+   "owner": "creator",
+   "decides": "85 materials with R11 availability",
+   "dependsOn": "material BVU values",
+   "recommendation": "approve for Core and Signal Lost; hold Dead Zone values",
+   "rationale": "Recipes, materials and purchase references are proposed; D10/D11 accepted at validation status only, D8 recipe approval pending."
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json",
+   "owner": "creator",
+   "decides": "85 reference packages and 15 tool candidates",
+   "dependsOn": "package price review",
+   "recommendation": "approve as reference quotes only",
+   "rationale": "Recipes, materials and purchase references are proposed; D10/D11 accepted at validation status only, D8 recipe approval pending."
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json",
+   "owner": "creator",
+   "decides": "50 Core recipes (D8)",
+   "dependsOn": "gameplay validation of recipes",
+   "recommendation": "approve after a human crafting playtest",
+   "rationale": "Header corrected 2026-12-07 (50 proposed; CR-BP-045 mapped to DZ-G-096). Recipe approval (D8) remains the creator's."
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+   "owner": "creator",
+   "decides": "crew mix, era factors, site factors, infrastructure rates (scales already approved)",
+   "dependsOn": "playtest",
+   "recommendation": "approve the structure; adjust rates after play",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md",
+   "owner": "creator",
+   "decides": "17 material forms, trade units, six equipment records, DZ BVU",
+   "dependsOn": "Core dollar prices; date eligibility; wire valuation",
+   "recommendation": "approve forms; hold prices and the wire value",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md",
+   "owner": "creator",
+   "decides": "numerical financing defaults (design direction approved)",
+   "dependsOn": "software owner's confirmation",
+   "recommendation": "ratify defaults or revise",
+   "rationale": "Design direction approved but numerical defaults proposed; the former F18B name collision was resolved by renumbering the Signal Lost market procedure F18C (2026-12-07)."
+  },
+  {
+   "path": "Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md",
+   "owner": "creator",
+   "decides": "proposed content",
+   "dependsOn": "playtest where it is a rule or GM aid",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Publication concept approved; the data authority lies elsewhere and the book text awaits approval."
+  },
+  {
+   "path": "Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md",
+   "owner": "manuscript workstream",
+   "decides": "frozen manuscript or scenario text",
+   "dependsOn": "publication approval and human playtest",
+   "recommendation": "out of scope for this audit; creator publication decision",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest."
+  },
+  {
+   "path": "Publications/Quick-Start-Rules/QUICK-START-RULES.md",
+   "owner": "manuscript workstream",
+   "decides": "frozen manuscript or scenario text",
+   "dependsOn": "publication approval and human playtest",
+   "recommendation": "out of scope for this audit; creator publication decision",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest."
+  },
+  {
+   "path": "Publications/Zero-Day/Manuscript/DEAD-AIR.md",
+   "owner": "manuscript workstream",
+   "decides": "frozen manuscript or scenario text",
+   "dependsOn": "publication approval and human playtest",
+   "recommendation": "out of scope for this audit; creator publication decision",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest."
+  },
+  {
+   "path": "Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md",
+   "owner": "manuscript workstream",
+   "decides": "frozen manuscript or scenario text",
+   "dependsOn": "publication approval and human playtest",
+   "recommendation": "out of scope for this audit; creator publication decision",
+   "rationale": "Frozen manuscript or scenario text awaiting creator publication approval and playtest."
+  },
+  {
+   "path": "Resources/GM-Support/GM-11-RANDOM-TABLES-AND-GENERATORS.md",
+   "owner": "creator",
+   "decides": "GM aid text and tables",
+   "dependsOn": "tabletop playtest",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed GM aid awaiting approval and playtest."
+  },
+  {
+   "path": "Resources/GM-Support/GM-13-HANDOUTS-AND-PROPS.md",
+   "owner": "creator",
+   "decides": "GM aid text and tables",
+   "dependsOn": "tabletop playtest",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed GM aid awaiting approval and playtest."
+  },
+  {
+   "path": "Resources/GM-Support/GM-16-SESSION-ZERO.md",
+   "owner": "creator",
+   "decides": "GM aid text and tables",
+   "dependsOn": "tabletop playtest",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed GM aid awaiting approval and playtest."
+  },
+  {
+   "path": "Resources/GM-Support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md",
+   "owner": "creator",
+   "decides": "GM aid text and tables",
+   "dependsOn": "tabletop playtest",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed GM aid awaiting approval and playtest."
+  },
+  {
+   "path": "Resources/Reference/MISSION-BOARDS.md",
+   "owner": "creator",
+   "decides": "GM aid text and tables",
+   "dependsOn": "tabletop playtest",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Core and Signal Lost boards approved, Dead Zone board still proposed."
+  },
+  {
+   "path": "Resources/Reference/RANDOM-TABLES.json",
+   "owner": "creator",
+   "decides": "GM aid text and tables",
+   "dependsOn": "tabletop playtest",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed GM aid awaiting approval and playtest."
+  },
+  {
+   "path": "Rules/Characters/F07B-Languages.md",
+   "owner": "creator",
+   "decides": "proposed content",
+   "dependsOn": "playtest where it is a rule or GM aid",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed, playtest required."
+  },
+  {
+   "path": "Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md",
+   "owner": "creator",
+   "decides": "proposed content",
+   "dependsOn": "playtest where it is a rule or GM aid",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed, playtest required."
+  },
+  {
+   "path": "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md",
+   "owner": "creator",
+   "decides": "optional Resolve module",
+   "dependsOn": "playtest",
+   "recommendation": "leave Proposed and disabled in every preset until playtested",
+   "rationale": "Resolve is an optional module: Proposed and disabled in every preset; the reference model is not final approval."
+  },
+  {
+   "path": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
+   "owner": "creator",
+   "decides": "campaign-year filtering of the one Dead Zone catalogue",
+   "dependsOn": "176 local-item production dates and 15 chain dates (chronology gaps)",
+   "recommendation": "approve the rule; keep the gaps open",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
+   "owner": "creator",
+   "decides": "seven-factor assessment and five activation states for 173 local candidates",
+   "dependsOn": "settlement resource data; production dates",
+   "recommendation": "approve in principle; add settlement resource data later",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
+   "owner": "creator",
+   "decides": "Signal Lost market states, crisis pricing, category limits, 75% merchant baseline",
+   "dependsOn": "category purchase limits per market",
+   "recommendation": "approve; limits stay category-specific",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md",
+   "owner": "creator",
+   "decides": "proposed content",
+   "dependsOn": "playtest where it is a rule or GM aid",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed, playtest required."
+  },
+  {
+   "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+   "owner": "creator",
+   "decides": "conversion table, shortage handling and livestock defaults (parameters already approved)",
+   "dependsOn": "energy basis for 26 foods; livestock date eligibility",
+   "recommendation": "approve sections 5a and 5b; review livestock defaults",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
+   "owner": "creator",
+   "decides": "acquisition routes after the lease formula was withdrawn",
+   "dependsOn": "F22G and materials values",
+   "recommendation": "approve the routes; decide the purchase basis after material values",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+   "owner": "creator",
+   "decides": "backlog and recovery procedure (annual 10% already approved)",
+   "dependsOn": "DESIGN-NOTES 8.4 now reconciled",
+   "recommendation": "approve",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F22E-Ownership-and-Claims.md",
+   "owner": "creator",
+   "decides": "Dead Zone claim ladder details (bases of holding already approved)",
+   "dependsOn": "settlement authority recognition",
+   "recommendation": "approve",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+   "owner": "creator",
+   "decides": "function-specific capacities, densities, staffing ratios",
+   "dependsOn": "playtest of densities",
+   "recommendation": "approve the structure; adjust densities after play",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+   "owner": "creator",
+   "decides": "reference valuation and rent procedure",
+   "dependsOn": "Core dollar package prices; wire valuation; land procedure for Core and Signal Lost",
+   "recommendation": "hold the numbers; approve the procedure shape",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json",
+   "owner": "creator",
+   "decides": "proposed content",
+   "dependsOn": "playtest where it is a rule or GM aid",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Proposed Core setting expansion for editorial review; also carries reviewed disclosure items."
+  },
+  {
+   "path": "World/Setting/DEAD-ZONE-WORLD-EXPANSION.md",
+   "owner": "Global History owner",
+   "decides": "canon history content",
+   "dependsOn": "Global History handoff and EX-06..EX-15 disclosure reconciliation",
+   "recommendation": "decide in the Global History workstream; no mechanical effect",
+   "rationale": "Approved scope; new individual content remains proposed until reviewed."
+  },
+  {
+   "path": "data/dead-zone/commerce-channels.proposed.json",
+   "owner": "creator",
+   "decides": "Dead Zone economy source file feeding the audited coupling checks",
+   "dependsOn": "dates (D4) and F17C assessment",
+   "recommendation": "approve as internal data with the Dead Zone economy review",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates."
+  },
+  {
+   "path": "data/dead-zone/equipment-catalogue.proposed.json",
+   "owner": "creator",
+   "decides": "Dead Zone economy source file feeding the audited coupling checks",
+   "dependsOn": "dates (D4) and F17C assessment",
+   "recommendation": "approve as internal data with the Dead Zone economy review",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates."
+  },
+  {
+   "path": "data/dead-zone/proprietor-identities.proposed.json",
+   "owner": "creator",
+   "decides": "Dead Zone economy source file feeding the audited coupling checks",
+   "dependsOn": "dates (D4) and F17C assessment",
+   "recommendation": "approve as internal data with the Dead Zone economy review",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates."
+  },
+  {
+   "path": "data/dead-zone/settlement-payments.proposed.json",
+   "owner": "creator",
+   "decides": "Dead Zone economy source file feeding the audited coupling checks",
+   "dependsOn": "dates (D4) and F17C assessment",
+   "recommendation": "approve as internal data with the Dead Zone economy review",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates."
+  },
+  {
+   "path": "data/dead-zone/settlement-pricing.proposed.json",
+   "owner": "creator",
+   "decides": "Dead Zone economy source file feeding the audited coupling checks",
+   "dependsOn": "dates (D4) and F17C assessment",
+   "recommendation": "approve as internal data with the Dead Zone economy review",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates."
+  },
+  {
+   "path": "data/dead-zone/supplier-operations.proposed.json",
+   "owner": "creator",
+   "decides": "Dead Zone economy source file feeding the audited coupling checks",
+   "dependsOn": "dates (D4) and F17C assessment",
+   "recommendation": "approve as internal data with the Dead Zone economy review",
+   "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates."
+  },
+  {
+   "path": "data/visibility/disclosure-exceptions.proposed.json",
+   "owner": "creator",
+   "decides": "internal disclosure governance data",
+   "dependsOn": "under-review exceptions (EX-06 to EX-15)",
+   "recommendation": "approve as internal tooling only; under-review entries stay unapproved",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved."
+  },
+  {
+   "path": "data/visibility/h05-cross-application-contract.proposed.json",
+   "owner": "creator",
+   "decides": "internal disclosure governance data",
+   "dependsOn": "under-review exceptions (EX-06 to EX-15)",
+   "recommendation": "approve as internal tooling only; under-review entries stay unapproved",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved."
+  },
+  {
+   "path": "data/visibility/h05-economic-projection.proposed.json",
+   "owner": "creator",
+   "decides": "internal disclosure governance data",
+   "dependsOn": "under-review exceptions (EX-06 to EX-15)",
+   "recommendation": "approve as internal tooling only; under-review entries stay unapproved",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved."
+  },
+  {
+   "path": "data/visibility/h05-editorial-decisions.proposed.json",
+   "owner": "creator",
+   "decides": "internal disclosure governance data",
+   "dependsOn": "under-review exceptions (EX-06 to EX-15)",
+   "recommendation": "approve as internal tooling only; under-review entries stay unapproved",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved."
+  },
+  {
+   "path": "data/visibility/h05-source-register.proposed.json",
+   "owner": "creator",
+   "decides": "internal disclosure governance data",
+   "dependsOn": "under-review exceptions (EX-06 to EX-15)",
+   "recommendation": "approve as internal tooling only; under-review entries stay unapproved",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved."
+  },
+  {
+   "path": "data/visibility/player-facing-disclosure-baseline.proposed.json",
+   "owner": "creator",
+   "decides": "internal disclosure governance data",
+   "dependsOn": "under-review exceptions (EX-06 to EX-15)",
+   "recommendation": "approve as internal tooling only; under-review entries stay unapproved",
+   "rationale": "Internal disclosure governance data; approve only as internal tooling; under-review entries are not approved."
+  }
+ ]
+}
