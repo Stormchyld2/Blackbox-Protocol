@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 72,
+  "documents": 73,
   "approved_canonical": 9,
   "requires_reconciliation": 6,
-  "requires_author_approval": 50,
+  "requires_author_approval": 51,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -299,6 +299,12 @@
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
    "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 rejecting a universal one-service-unit-per-facility rule. The approved serv"
+  },
+  "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 that rejected the universal lease formula (price / 120 months + upkeep) in "
   },
   "World/Characters/CHARACTER-COMPANION.md": {
    "class": "reference_only",

@@ -2569,7 +2569,7 @@
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
-   "minBytes": 3140,
+   "minBytes": 3370,
    "headings": [
     "F22B — Property acquisition and operating costs (PROPOSED)",
     "1. What already exists and is reused unchanged",
@@ -2618,6 +2618,20 @@
     "4. Installed units for the 14 mapped facilities",
     "5. Worked checks",
     "6. Open decisions"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+   "minBytes": 5252,
+   "headings": [
+    "F22G — Property valuation and rental reference procedures (PROPOSED)",
+    "1. What this covers and what it keeps",
+    "2. Inputs, each from a recorded source",
+    "3. Wages used",
+    "4. Valuation and rental reference",
+    "5. Dead Zone land use value",
+    "6. Findings",
+    "7. Open decisions"
    ]
   },
   {
