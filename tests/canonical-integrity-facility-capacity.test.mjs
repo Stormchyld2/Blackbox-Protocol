@@ -12,6 +12,7 @@ test('universal one-unit rule is rejected and the F22 min rule is kept', () => {
   assert.match(m.formula, /min\(installed x condition x operating-time, staffing-supported, input-supported\)/);
   assert.match(doc, /Status: \*\*Proposed \(P\), not canonical\.\*\*/);
   assert.match(doc, /A new room, bed or machine adds installed capacity only/);
+  assert.match(doc, /\*\*operational = min\(installed × condition × operating time, staffing-supported, input-supported\); 0 if a needed utility is absent\.\*\*/);
   assert.match(notes, /One unit meets one day's need of 10 people for water, sanitation or food distribution/);
 });
 
