@@ -82,6 +82,24 @@ def wage_inversion():
     return out
 
 
+def era_site_comparison(name, sites=("easy", "ordinary", "severe")):
+    """DR-07: one baseline project across the three eras and the stated site factors. Uses only approved factors. Hours and elapsed time stay separate:
+    curing days are added to elapsed time and never to labor hours or to the BVU value. Elapsed time is given only at the facility's ladder maximum crew,
+    the single crew size the existing rules state; no other crew size is assumed."""
+    r = CL.rows()[name]
+    base = D(r["laborHours"])
+    curing = CURING_DAYS[FACILITY_CURING[name]]
+    out = {"facility": name, "baselineHours": str(base), "crewMax": r["maxWorkers"], "curing": FACILITY_CURING[name], "curingDays": curing, "eras": {}}
+    for era in ERA_FACTOR:
+        out["eras"][era] = {"eraFactor": str(ERA_FACTOR[era].quantize(D("0.01"))), "sites": {}}
+        for s in sites:
+            h = effective_hours(base, era, s)
+            lab_days = (h / (D(r["maxWorkers"]) * 8)).quantize(D("0.1"))
+            out["eras"][era]["sites"][s] = {"siteFactor": str(SITE[s]), "laborHours": str(h), "laborDaysAtMaxCrew": str(lab_days),
+                                           "elapsedDaysAtMaxCrew": str(elapsed_days(h, r["maxWorkers"], curing))}
+    return out
+
+
 WORKED_EXAMPLES = {
     "defaultFamilyHouse": {"hours": 2000, "level": 5, "shares": None},
     "alternativeThirtyThirtyForty": {"hours": 2000, "level": 5, "shares": {"lead": "0.30", "skilled": "0.30", "labor": "0.40"}},
@@ -134,6 +152,8 @@ def build():
             "blendedWagePerDay": {str(l): str(blended_wage(l)) for l in range(1, 6)},
             "facilities": f, "infrastructure": infra_rows(),
             "wageInversion": wage_inversion(),
+            "eraSiteComparison": {n: era_site_comparison(n) for n in ("family house", "workshop")},
+            "stackingExtremes": {"min": str(effective_hours(1000, "Core", "easy")), "max": str(effective_hours(1000, "Dead Zone", "severe")), "ratioDeadZoneSevereToCoreEasy": str((SITE["severe"] / SITE["easy"] / ERA_FACTOR["Core"]).quantize(D("0.01")))},
             "workedExamples": {k: {"wagePerDay": str(crew_wage(v["level"], v["shares"])), "bvu": str(crew_value(v["hours"], v["level"], v["shares"]))} for k, v in WORKED_EXAMPLES.items()},
             "familyHouseDeadZone": f["family house"]["Dead Zone"], "familyHouseSpecialistUpperBound": f["family house"]["allSpecialistBVUUpperBound"],
             "separatedQuantities": ["labor hours", "elapsed time", "crew availability", "curing", "equipment", "materials", "site conditions", "complexity"]}

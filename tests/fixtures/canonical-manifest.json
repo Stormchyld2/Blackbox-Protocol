@@ -1019,7 +1019,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
-   "minBytes": 11846,
+   "minBytes": 14377,
    "headings": [
     "F22D — Construction scale extension and facility mapping (PROPOSED, D7)",
     "1. Extension of the approved ladder",
@@ -1031,6 +1031,7 @@
     "6.1 Five things kept apart",
     "6.2 Mixed-competency crew value (Dead Zone BVU)",
     "6.3 Era mechanization",
+    "6.3a Era and site factors: author decision DR-07 and worked comparison",
     "6.4 Infrastructure without floor area",
     "6.5 DESIGN-NOTES 7.4 reconciliation"
    ]

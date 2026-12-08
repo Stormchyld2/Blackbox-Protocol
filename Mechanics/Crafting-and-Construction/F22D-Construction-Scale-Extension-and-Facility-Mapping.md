@@ -82,6 +82,29 @@ Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the e
 | multi-unit residence | 10 | 3936 (s9) | 6720 (s9) | 9600 (s10) | 7320 | 14400 | 67.0 |
 | industrial hall | 10 | 7380 (s9) | 12600 (s10) | 18000 (s10) | 13725 | 27000 | 140.5 |
 
+### 6.3a Era and site factors: author decision DR-07 and worked comparison
+**Decision (DR-07, 2026-12-08, Option B).** The era multipliers (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), the site factors (easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50), the curing durations (0, 7, 14, 28 days) and the stacking calculation (facility complexity already in the base hours, then era, then site, each multiplying, no cap) are **adjustable defaults**. They are not universally validated construction productivity rates. Approved with five unresolved findings (RF-33 to RF-37); not fully validated or publication-ready. No cap, revised multiplier or new mechanic is added.
+
+**Labor hours and elapsed time stay separate.** Final labor hours = baseline hours × era factor × site factor (rounded once to a whole hour). Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours, never paid as labor and never enters the BVU crew value of DR-06. Elapsed time is given below only at the facility's ladder maximum crew (8 workers for both projects), the one crew size the existing rules state; crew availability is a ceiling, not a promise, and no other crew size is assumed.
+
+Same baseline project, 2,000 hours (family house, timber frame, curing 0 days; and workshop, masonry or mortar, curing 7 days):
+
+| Era (factor) | Site (factor) | Final labor hours | Labor days at 8 workers | Elapsed, family house | Elapsed, workshop |
+|---|---|---:|---:|---:|---:|
+| Core (0.41) | easy (0.90) | 738 | 11.5 | 11.5 | 18.5 |
+| Core (0.41) | ordinary (1.00) | 820 | 12.8 | 12.8 | 19.8 |
+| Core (0.41) | severe (1.50) | 1,230 | 19.2 | 19.2 | 26.2 |
+| Signal Lost (0.70) | easy (0.90) | 1,260 | 19.7 | 19.7 | 26.7 |
+| Signal Lost (0.70) | ordinary (1.00) | 1,400 | 21.9 | 21.9 | 28.9 |
+| Signal Lost (0.70) | severe (1.50) | 2,100 | 32.8 | 32.8 | 39.8 |
+| Dead Zone (1.00) | easy (0.90) | 1,800 | 28.1 | 28.1 | 35.1 |
+| Dead Zone (1.00) | ordinary (1.00) | 2,000 | 31.2 | 31.2 | 38.2 |
+| Dead Zone (1.00) | severe (1.50) | 3,000 | 46.9 | 46.9 | 53.9 |
+
+Stacking is shown without any cap: on a 1,000-hour baseline the lowest combination (Core, easy) gives 369 hours and the highest (Dead Zone, severe) gives 1,500, a spread of about 4.07 times. The difficult factor 1.25 is applied the same way. Elapsed-time figures for the Dead Zone ordinary rows equal the section 6.3 table (31.2 and 38.2 days).
+
+**Findings (all unresolved for final publication review; no evidence, explanation or justification is invented):** RF-33 limited evidentiary basis for Core 0.41 (one 1969 house figure, 0.82 h per sq ft against 2.0, not validated against broader data); RF-34 no source for Signal Lost 0.70; RF-35 no source for the site factors; RF-36 no source for the curing durations; RF-37 uncapped stacking of modifiers. The final comprehensive audit must evaluate the evidentiary basis, cross-era consistency, stacking behavior and practical gameplay consequences.
+
 ### 6.4 Infrastructure without floor area
 Infrastructure is measured in its own unit with low-mechanization hours per unit (ASSUMPTION), then adjusted by era and site like any facility. Examples use a stated quantity.
 
