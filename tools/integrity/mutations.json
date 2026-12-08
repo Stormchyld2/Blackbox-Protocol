@@ -2180,6 +2180,60 @@
   "desc": "Finding class removed"
  },
  {
+  "id": "M245",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "Under 50%: one deterioration step",
+  "new": "Under 40%: one deterioration step",
+  "expect": "caught",
+  "desc": "F22C 50% threshold altered"
+ },
+ {
+  "id": "M246",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "The hours required to restore one lost condition step are **undefined**",
+  "new": "The hours required to restore one lost condition step are 40",
+  "expect": "caught",
+  "desc": "F22C restoration hours invented"
+ },
+ {
+  "id": "M247",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "not complete** while they remain",
+  "new": "complete** while they remain",
+  "expect": "caught",
+  "desc": "F22C subsystem declared complete"
+ },
+ {
+  "id": "M248",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "occupancy, functionality beyond capacity 0, whether maintenance obligations continue to accrue",
+  "new": "occupancy",
+  "expect": "caught",
+  "desc": "F22C unusable gap narrowed"
+ },
+ {
+  "id": "M249",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Dependent on human playtest |\n| RF-30",
+  "new": "| Nonblocking, deferred |\n| RF-30",
+  "expect": "caught",
+  "desc": "RF-29 cliff reclassified"
+ },
+ {
+  "id": "M250",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "F22C 4a, DR-05 | author decision later; none invented | Nonblocking, deferred |\n| RF-31",
+  "new": "F22C 4a, DR-05 | author decision later; none invented | Blocking (property chapters) |\n| RF-31",
+  "expect": "caught",
+  "desc": "RF-30 reclassified as blocking"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

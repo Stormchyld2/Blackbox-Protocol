@@ -42,7 +42,7 @@ test('proposed cost formulas use the approved BVU wages and condition factors, a
 
 test('F22C proposes an annual 10% interval, seasonal distribution never multiplies it, and the five cost kinds stay distinct', () => {
   const c = readFileSync('Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md', 'utf8');
-  assert.match(c, /Status: \*\*Annual interval approved by the author \(2026-12-07\); backlog and recovery procedure PROPOSED \(P\)\.\*\*/);
+  assert.match(c, /Status: \*\*PROPOSED \(P\) in part\. Annual interval approved \(2026-12-07\); backlog model \(section 4\) approved 2026-12-08 \(DR-05, Option B\)/);
   assert.match(c, /10% of the facility's construction labor hours per maintenance year/);
   assert.match(c, /labor only, never a share of material value or purchase price/);
   assert.match(c, /never multiplies the requirement/);
