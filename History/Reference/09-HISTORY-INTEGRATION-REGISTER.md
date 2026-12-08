@@ -97,3 +97,107 @@ Additional references retrieved and reviewed on 2026-12-06:
 - Hurricane Katrina: National Weather Service, https://www.weather.gov/lix/katrina_anniversary and https://www.weather.gov/safety/flood-states-ms — August 2005 Gulf Coast destruction, levee failures, flooding and displacement.
 
 All six real-event entries now have principal-event reference coverage. These references substantiate the specified historical facts, not every generalized interpretive statement or fictional development. Earlier unverified citation labels are not evidence. Fictional claims derive from HW-05, HW-06 and current corporate dossiers, not external sources. Prior GE01/02 text verified against main before editorial changes, ignoring trailing whitespace. CI is not a substitute for semantic review.
+
+## GE04.1 — Public global history draft, 2011–2019 — 2026-12-06
+
+GE04 public manuscript appended to `History/Website/Core/GLOBAL-EVENTS.md`. Coverage includes the Arab Spring and differentiated national outcomes; the Great East Japan Earthquake and Fukushima Daiichi; South Sudan's independence; the Syrian conflict; Ukraine and Crimea; the West African Ebola epidemic; European migration; the Paris Agreement; the United Kingdom's EU referendum; the public Harrowgate Affair; the Rohingya refugee emergency; US–China trade tensions; and 2019 protest movements. The section closes with a 2019 world-state synthesis.
+
+Corporate continuity is aligned to the approved 05A 2011–2019 framework: everyday platform and delivery dependence; Cindrix's infrastructure and communications expansion; Veydran medical/materials competition; Vantrell financing; Harrowgate oversight consequences; and the independent retailer position. No unapproved corporate launch years or classified program details have been added.
+
+### GE04.2 — 2011 event research and reconciliation
+
+The following primary or institutional references were used to refine the public narrative for the 2011 block. They support the historical chronology and principal findings; they do not establish fictional setting developments.
+
+- **Arab Spring and country-specific outcomes:** US Department of State, *2011 Country Reports on Human Rights Practices*, introduction and country reports, https://2009-2017.state.gov/j/drl/rls/hrrpt/2011/frontmatter/186157.htm. This supports the differentiated sequence in Tunisia, Egypt, Libya, Yemen and Syria. The narrative deliberately avoids treating the region as a unified movement or assuming a common democratic outcome.
+- **Fukushima Daiichi:** International Atomic Energy Agency, *The Fukushima Daiichi Accident* (2015), https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1710-ReportByTheDG-Web.pdf. The narrative reflects the earthquake/tsunami sequence, loss of power and cooling, reactor damage, radioactive releases, displacement and the human, organizational and technical dimensions of the accident.
+- **Fukushima independent investigation:** National Diet of Japan, *The Official Report of the Fukushima Nuclear Accident Independent Investigation Commission*, https://gnssn.iaea.org/actionplan/Shared%20Documents/Action%2001%20-%20Safety%20Assessments/The%20National%20Diet%20of%20Japan.pdf. Used to avoid reducing the event to a single equipment failure and to preserve the findings concerning preparedness, oversight and institutional responsibility.
+- **South Sudan independence and UN admission:** United Nations, *South Sudan*, https://www.un.org/en/about-us/member-states/south-sudan; UN General Assembly resolution A/RES/65/308, https://documents.un.org/doc/undoc/gen/n11/418/47/pdf/n1141847.pdf. These establish independence on 9 July 2011 and UN admission on 14 July 2011. Outstanding border, resource and migration issues are consistent with contemporaneous UN statements.
+
+### GE04.2 editorial disposition
+
+The three 2011 public entries were revised to distinguish national political outcomes, the natural disaster from the institutional and technical dimensions of the Fukushima accident, and formal independence from the longer process of state-building in South Sudan. No Blackbox-related cause, corporate culpability or fictional intervention was added to these real-world events. Remaining research limitations for later GE04 entries remain open and are not closed by this block.
+
+
+### GE04.3 — Syrian conflict and regional humanitarian crisis
+
+The public Syrian-conflict entry was expanded to distinguish the protest movement, fragmented domestic armed and political actors, the rise and territorial defeat of IS, foreign intervention, UN diplomacy, civilian harm, displacement and the unresolved position at the end of 2019. References below support chronology, institutional findings and humanitarian context; they do not establish fictional setting events.
+
+- **Conflict chronology and external involvement:** Congressional Research Service, *Syria Conflict Overview: 2011–2021*, https://www.congress.gov/crs-product/IF11080. Used for the development of protests, opposition groupings, IS territorial expansion, coalition operations and the involvement of outside states. The manuscript's scope is limited to the 2011–2019 period.
+- **Contemporaneous policy and diplomatic chronology:** Congressional Research Service, *Armed Conflict in Syria: Overview and U.S. Response* (2018), https://www.everycrsreport.com/files/20181211_RL33487_52a0cdc36f0f27aec5d6c43542f635388b9fa156.pdf. Used to check the chronology of international policy and the distinction between counter-IS operations and the broader conflict.
+- **United Nations Commission of Inquiry:** UN Human Rights Council, *Report of the independent international commission of inquiry on the Syrian Arab Republic*, A/HRC/25/65, https://documents.un.org/doc/undoc/gen/g14/115/24/pdf/g1411524.pdf. Used for the transition from protests to armed conflict and the documented political and humanitarian context.
+- **UN diplomatic framework:** UN Special Envoy for Syria, *Background*, https://specialenvoysyria.unmissions.org/en/background-0. Used for the Geneva process, appointment of UN envoys and Security Council Resolution 2254 context.
+- **Displacement and regional consequences:** UNHCR, *History of UNHCR Syria*, https://www.unhcr.org/sy/history-unhcr-syria; Internal Displacement Monitoring Centre, *A Decade of Displacement*, https://www.justice.gov/eoir/page/file/1387131/dl. Used for internal displacement, refugee movements and the long-term humanitarian burden.
+
+### GE04.3 editorial disposition
+
+The entry avoids treating the conflict as a two-sided war or implying that foreign governments shared one objective. It distinguishes the campaign against IS from the wider conflict over Syria's government and political future. It does not attribute the actions of any real-world actor to fictional corporations or Blackbox organizations. Chemical-weapons use is discussed at the level of documented international concern and accountability; operational attack details are intentionally excluded. The 2019 endpoint is retained: the conflict was not resolved, and the end of IS territorial control did not mean the disappearance of the organization or a nationwide peace.
+
+
+### GE04.4 — Ukraine, Crimea and the European Security Order
+
+The Ukraine entry was expanded to cover the 2013 Euromaidan crisis and 2014 change of government; Russian occupation and attempted annexation of Crimea; the UN General Assembly's non-recognition position; the conflict in Donetsk and Luhansk; the OSCE Special Monitoring Mission; the downing of MH17; the Minsk agreements; EU and allied sanctions; Ukraine's EU Association Agreement; NATO's 2014 Readiness Action Plan; and the unresolved position at the end of 2019.
+
+Principal factual references:
+- **UN General Assembly Resolution 68/262:** *Territorial Integrity of Ukraine*, A/RES/68/262, https://digitallibrary.un.org/record/767883/files/A_RES_68_262-EN.pdf. Establishes the General Assembly's affirmation of Ukraine's sovereignty and territorial integrity within internationally recognized borders and its determination that the Crimea referendum had no validity as a basis for changing the peninsula's status.
+- **OSCE monitoring mission:** OSCE, *The OSCE Special Monitoring Mission to Ukraine (closed)*, https://www.osce.org/special-monitoring-mission-to-ukraine. Establishes the mission's 21 March 2014 start, civilian and unarmed mandate, impartial observation and reporting role, and facilitation of dialogue.
+- **EU restrictive measures:** Council of the European Union, *Timeline — EU sanctions against Russia*, https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/. Used to verify the sequence of 2014 measures, including individual restrictions, Crimea-related trade measures and sectoral economic sanctions.
+- **NATO Wales Summit:** NATO, *Wales Summit Declaration*, 5 September 2014, https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2014/09/05/wales-summit-declaration. Used for the Readiness Action Plan, alliance readiness measures, NATO's stated position on Ukraine and the limits of the support relationship.
+- **NATO Readiness Action Plan:** NATO, *Readiness Action Plan*, https://www.nato.int/en/what-we-do/deterrence-and-defence/readiness-action-plan. Used to check the subsequent implementation context and the establishment of the Very High Readiness Joint Task Force.
+- **EU-Ukraine relationship:** European External Action Service, *EU restrictive measures in response to the crisis in Ukraine*, https://www.eeas.europa.eu/node/30963_en. Used for the EU's contemporaneous description of diplomatic, individual, territorial and economic measures.
+
+Editorial disposition: the manuscript distinguishes the international legal position on Crimea from the fact of Russian control on the ground; does not treat the OSCE as an enforcement body; distinguishes NATO partnership support from membership or an Article 5 guarantee; and retains the Minsk process as an incomplete diplomatic framework rather than a successful settlement. The account stops at the end of 2019 and does not fold later events into the decade's chronology. No fictional organization or Blackbox operation is attributed to real-world events.
+
+
+### GE04.5 — West African Ebola epidemic
+
+The public entry was expanded to cover the epidemic's late-2013 emergence in Guinea, spread to Liberia and Sierra Leone, the August 2014 PHEIC declaration, imported cases and containment in additional countries, health-system disruption, community trust and culturally informed response, international coordination, economic effects, the 2016 end of the emergency and the continuing needs of survivors and affected health systems.
+
+Principal factual references:
+- **WHO outbreak overview:** World Health Organization, *Ebola outbreak 2014–2016 — West Africa*, https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-West-Africa. Used for the geographic course, PHEIC chronology, scale of the outbreak, spread to additional countries and June 2016 endpoint.
+- **WHO International Health Regulations process:** World Health Organization, *Ebola Virus Disease in West Africa (2014–2015) IHR Emergency Committee*, https://www.who.int/groups/ebola-virus-disease-in-west-africa-%282014-2015%29-ihr-emergency-committee. Establishes the 8 August 2014 PHEIC declaration and its termination on 29 March 2016.
+- **Response lessons and health systems:** US Centers for Disease Control and Prevention, *Overview, Control Strategies, and Lessons Learned in the CDC Response to the 2014–2016 Ebola Epidemic*, https://www.cdc.gov/mmwr/volumes/65/su/su6503a2.htm. Used for the factors contributing to the scale of the epidemic, surveillance and health-system limitations, national and international response, and lessons for future preparedness.
+- **Successful containment in additional countries:** WHO, *Successful Ebola responses in Nigeria, Senegal and Mali*, https://www.who.int/news-room/spotlight/one-year-into-the-ebola-epidemic/successful-ebola-responses-in-nigeria-senegal-and-mali. Used to distinguish imported cases and contained outbreaks from sustained transmission in the three most affected countries.
+- **Economic impact:** World Bank, *The Economic Impact of the 2014 Ebola Epidemic: Short and Medium Term Estimates for West Africa*, https://www.worldbank.org/en/region/afr/publication/the-economic-impact-of-the-2014-ebola-epidemic-short-and-medium-term-estimates-for-west-africa. Used for disruption to output, public finances, trade, transport, agriculture and household livelihoods.
+- **Separate DRC outbreak distinction:** US Centers for Disease Control and Prevention, *History of Ebola Outbreaks*, https://www.cdc.gov/ebola/outbreaks/index.html. Used to ensure the 2014 DRC outbreak is not conflated with the West African epidemic.
+
+Editorial disposition: the narrative distinguishes the West African epidemic from the separate 2014 DRC outbreak; distinguishes imported cases and contained national outbreaks from sustained transmission; and treats reported final totals as estimates rather than an exact census. It recognizes local healthcare workers, national authorities and community organizations as central responders rather than presenting the response as an exclusively external intervention. It avoids stigmatizing survivors or affected communities and records the need for survivor support and long-term health-system recovery.
+
+### GE04.6 — European refugee and migration crisis
+
+Reviewed institutional references: UNHCR, 30 December 2015, https://www.unhcr.org/node/17361 (sea arrivals, origins, deaths and missing persons); UNHCR, 2 March 2016, https://www.unhcr.org/uk/sites/uk/files/legacy-pdf/56d7fa116.pdf (applications and protection context); European Court of Auditors, Special Report 06/2017, https://op.europa.eu/webpub/eca/special-reports/refugee-crisis-hotspots-06-2017/en/ (reception and registration); Council of Europe, Doc. 14248, https://pace.coe.int/en/files/23374/html (2016 arrangement and changing arrivals); UNHCR Nordic regional submission, https://www.unhcr.org/sites/default/files/legacy-pdf/6336f9fe4.pdf (national policy differences); Oxford academic historical overview, https://academic.oup.com/book/46670/chapter/410146415 (2019 endpoint and mixed migration).
+
+Editorial disposition: distinguish arrivals from asylum applications and legal status, avoid conflating national responses, and distinguish reduced arrivals from resolution of displacement. No fictional causal attribution. Scope ends in 2019.
+
+### GE04.7 — Paris Agreement and United Kingdom referendum
+
+The [UNFCCC overview](https://unfccc.int/process-and-meetings/the-paris-agreement), [agreement text](https://unfccc.int/files/meetings/paris_nov_2015/application/pdf/paris_agreement_english_.pdf) and UN depositary entry establish the dates, temperature objectives, entry threshold and five-year contribution cycle. The [Electoral Commission declaration](https://www.electoralcommission.org.uk/media-centre/official-result-eu-referendum-declared-electoral-commission-manchester) confirms the referendum result and turnout. The narrative distinguishes the vote from formal withdrawal and stops within the manuscript's period.
+
+### GE04.8 — Corporate continuity and Harrowgate
+
+Reconciled the corporate narrative against the 2011–2019 section of [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) and checked the Harrowgate account against the approved public companion, [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md). Public copy identifies the case as a contractor prosecution, preserves the public record's treatment of the three major corporations, and describes the sector-wide oversight consequences. It omits contractor names, classified relationships, internal reviews and unsupported launch dates.
+
+### GE04.9 — Rohingya displacement and trade tensions
+
+The Rohingya entry follows [UNHCR's emergency overview](https://www.unhcr.org/emergencies/rohingya-emergency) for flight from Rakhine State into Bangladesh and the humanitarian response. The trade entry uses the UNCTAD and World Bank references below for tariffs, supply-chain exposure and trade diversion. The manuscript keeps both entries within 2019 and avoids assigning a single outcome across affected countries.
+
+### GE04.10 — 2019 protests and decade synthesis
+
+Country examples use [Hong Kong congressional research](https://www.everycrsreport.com/reports/IF11295.html), the [UN Special Rapporteur's Algeria report](https://documents.un.org/api/symbol/access?l=en&s=A/HRC/56/50/Add.2&t=pdf), the [IACHR statement on Ecuador](https://www.oas.org/en/iachr/media_center/PReleases/2019/252.asp) and [Human Rights Watch's Chile chapter](https://www.hrw.org/world-report/2020/country-chapters/chile). Digital coordination is described in the Hong Kong example. The closing synthesis remains a summary of themes covered in the chapter.
+
+### GE04 principal factual references — editorial register
+
+- Arab Spring and differentiated national outcomes: Human Rights Watch, World Report 2012, https://www.hrw.org/node/259709
+- Great East Japan Earthquake and Fukushima Daiichi: International Atomic Energy Agency, The Fukushima Daiichi Accident, https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1710-ReportByTheDG-Web.pdf
+- South Sudan independence and UN admission: United Nations, South Sudan, https://www.un.org/en/about-us/member-states/south-sudan
+- Syrian demonstrations and conflict chronology: United Nations documents, A/66/354/Add.7, https://documents.un.org/api/symbol/access?l=en&s=A%2F66%2F354%2FAdd.7&t=pdf
+- Ukraine and Crimea: UN General Assembly resolution A/RES/68/262, https://digitallibrary.un.org/record/767883/
+- West African Ebola epidemic: World Health Organization, Ebola outbreak 2014–2016, https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-West-Africa
+- Paris Agreement adoption and entry into force: United Nations Treaty Collection, https://treaties.un.org/pages/ViewDetails.aspx?chapter=27&clang=_en&mtdsg_no=XXVII-7-d&src=treaty
+- United Kingdom EU referendum result: Electoral Commission, https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/report-23-june-2016-referendum-uks-membership-european-union
+- Rohingya refugee emergency: UNHCR, https://www.unhcr.org/emergencies/myanmar-emergency
+- US–China trade measures: UNCTAD, Trade and trade diversion effects of United States tariffs on China, https://unctad.org/system/files/official-document/ser-rp-2019d9_en.pdf; World Bank, Global Trade Watch 2018, https://thedocs.worldbank.org/en/doc/551481559151814109-0090022019/original/globaltradewatch2018.pdf
+- Hong Kong's 2019 protest movement: Congressional Research Service, Hong Kong's Protests of 2019, https://www.everycrsreport.com/reports/IF11295.html
+
+### GE04 editorial limitations
+
+The references establish the principal facts behind the public entries. The closing synthesis is editorial interpretation. Corporate details remain subordinate to 05A and the approved corporate dossiers. The manuscript remains on the review branch pending final chronology, disclosure and regression checks before merge or publication.
