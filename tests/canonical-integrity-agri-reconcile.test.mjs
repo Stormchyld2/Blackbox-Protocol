@@ -11,6 +11,8 @@ test('shortage link matches the store model and uses no new hunger system', () =
   assert.equal(m.shortageLink.needRations, '1460');
   assert.equal(m.shortageLink.ifSpreadEvenly.critical, '75');
   assert.equal(m.deprivationSteady['0.25'].critical, '84');
+  assert.equal(m.deprivationSteady['0.25'].fullDaysToClearCriticalCounter, '84');
+  assert.equal(m.shortageLink.ifSpreadEvenly.fullDaysToClearCriticalCounter, '84');
   assert.match(doc, /adds no counter and no new condition/);
   assert.match(doc, /not negative stock and not debt/);
 });
