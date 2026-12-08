@@ -8,7 +8,7 @@
     "branch": "qs01-publication-reconciliation-mainline",
     "commit": "54f6ab10eb38d3c91eb633a8a207a545577924df",
     "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-    "blobSha": "ee831d159df57c343ce9b8d79df18e97b04c1fb9",
+    "blobSha": "2a762a89d7dc6b21d857d1bf142e0886e3957bf1",
     "authority": "F28 with owner-rule sources; F27 governs layers/packages; F31 governs executable implementation"
   },
   "invariants": [
@@ -388,8 +388,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-          "blobSha": "6a05778d494db826b910d336b3ee123b0a6a84e2",
-          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2"
+          "blobSha": "3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
+          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708"
         }
       ]
     },
@@ -399,8 +399,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
-          "blobSha": "b967436664596a11ffce4b7219009b7e739c78e3",
-          "version": "git:b967436664596a11ffce4b7219009b7e739c78e3"
+          "blobSha": "0b23f260551e8346e3b0154d235de8cde875e085",
+          "version": "git:0b23f260551e8346e3b0154d235de8cde875e085"
         }
       ]
     },
@@ -597,8 +597,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-          "blobSha": "ee831d159df57c343ce9b8d79df18e97b04c1fb9",
-          "version": "git:ee831d159df57c343ce9b8d79df18e97b04c1fb9"
+          "blobSha": "2a762a89d7dc6b21d857d1bf142e0886e3957bf1",
+          "version": "git:2a762a89d7dc6b21d857d1bf142e0886e3957bf1"
         }
       ]
     },
@@ -4007,7 +4007,7 @@
       "dependencies": [
         {
           "ruleId": "F18",
-          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2",
+          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
           "kind": "owner"
         }
       ],
@@ -4323,7 +4323,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2",
+          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4403,7 +4403,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:6a05778d494db826b910d336b3ee123b0a6a84e2",
+          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
           "kind": "canonical-prerequisite"
         },
         {

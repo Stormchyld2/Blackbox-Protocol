@@ -38,8 +38,8 @@ The older path-rule register (`PROPOSED-DOCUMENTS-APPROVAL-REGISTER-2026-12-06.m
 |---|---|---|
 | `History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md` | Global History owner | Creative direction approved, but dates and local names are working continuity pending era chronology; also exception EX-12 under review. |
 | `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` | auditor | Header still says 49 proposed and one blocked; CR-BP-045 is now mapped to DZ-G-096 and the header is stale. Recipe approval (D8) remains the creator's. |
-| `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | creator | Design direction approved but numerical defaults proposed, and its F18B name collides with the Signal Lost F18B market procedure. |
-| `Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md` | creator | Scarcity wording disagrees with the authoritative F18B (publication register PR-002); handbook text is frozen. |
+| `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | creator | Design direction approved but numerical defaults proposed, and its F18B name collides with the Signal Lost F18C market procedure. |
+| `Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md` | creator | Scarcity wording disagrees with the authoritative F18C (publication register PR-002); handbook text is frozen. |
 | `Rules/GLOSSARY-AND-RULES-INDEX.md` | auditor | Definitions approved but its Proposed references must track the new Proposed rules (F17B, F18B, F20A, F22B, Resolve). |
 | `Rules/World-Systems/F22A-Property-and-Headquarters.md` | auditor | Approved scope, but 'The GM approves any starting asset' is a GM-authority placeholder; F22B proposes the replacement. |
 
@@ -75,7 +75,7 @@ The older path-rule register (`PROPOSED-DOCUMENTS-APPROVAL-REGISTER-2026-12-06.m
 | `Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md` | creator | Proposed, playtest required. |
 | `Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md` | creator | Resolve is an optional module: Proposed and disabled in every preset; the reference model is not final approval. |
 | `Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md` | creator | Proposed by this audit under creator decisions; numbers need creator approval. |
-| `Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md` | creator | Proposed by this audit under creator decisions; numbers need creator approval. |
+| `Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md` | creator | Proposed by this audit under creator decisions; numbers need creator approval. |
 | `Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md` | creator | Proposed, playtest required. |
 | `Rules/World-Systems/F20A-Agricultural-Production-Procedure.md` | creator | Proposed by this audit under creator decisions; numbers need creator approval. |
 | `Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md` | creator | Proposed by this audit under creator decisions; numbers need creator approval. |
@@ -116,7 +116,7 @@ None. No creator ruling rejects any proposed document.
 | `World/Equipment-and-Commerce/MARKETPLACE-TOOLS-EXPANSION.md` | inventory owner | Merchandising and authoring plan, not a data authority. |
 
 ## Findings
-1. **Name collision.** Two documents are called F18B: `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` and `Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md`. Renaming needs the creator; nothing was renamed.
-2. **Stale header.** `CRAFTING-RECIPES-CORE.json` still says 49 proposed and one blocked.
-3. **Glossary.** `GLOSSARY-AND-RULES-INDEX.md` must list the new Proposed rules once approved; no entry was added for unapproved text.
-4. The six Proposed documents added by this audit (F17B, F18B market procedure, F20A, F22B and the Resolve module) are all in the author-approval class and none is promoted.
+1. **Name collision. Resolved 2026-12-07:** the Signal Lost market procedure is now F18C (`Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md`); F18B remains purchase financing.
+2. **Stale header. Resolved 2026-12-07:** `CRAFTING-RECIPES-CORE.json` now states 50 proposed recipes and pending recipe approval (D8).
+3. **Glossary. Updated 2026-12-07:** `GLOSSARY-AND-RULES-INDEX.md` carries a Proposed rule reference table (F17B, F17C, F18C, F20A, F22 to F22H) marked by status; no unapproved text is promoted.
+4. The six Proposed documents added by this audit (F17B, F18C market procedure, F20A, F22B and the Resolve module) are all in the author-approval class and none is promoted.

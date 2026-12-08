@@ -17,7 +17,7 @@ import facility_capacity as FC
 import agri_model as AM
 
 CONDITION = [D("1.00"), D("0.85"), D("0.65"), D("0.40"), D("0.20")]
-MARKET_STATE = {"x0.75": D("0.75"), "x1": D("1"), "x1.25": D("1.25"), "x1.5": D("1.5"), "x2": D("2")}   # approved F18B market states, used as the location/demand factor
+MARKET_STATE = {"x0.75": D("0.75"), "x1": D("1"), "x1.25": D("1.25"), "x1.5": D("1.5"), "x2": D("2")}   # approved F18C market states, used as the location/demand factor
 # Core / Signal Lost dollar wage per 8-hour day by competency level: F18A net monthly income band (P mapping) / 21.7 working days. Net take-home, employer cost not modelled.
 WORK_DAYS_MONTH = D("21.7")
 INCOME_BAND = {1: D(2200), 2: D(2600), 3: D(3750), 4: D(5750), 5: D(9000)}   # bottom of Entry, Entry midpoint, Skilled, Experienced, Senior midpoints

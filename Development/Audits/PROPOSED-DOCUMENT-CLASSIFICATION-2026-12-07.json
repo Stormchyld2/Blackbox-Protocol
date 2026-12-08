@@ -3,8 +3,8 @@
  "summary": {
   "documents": 77,
   "approved_canonical": 9,
-  "requires_reconciliation": 6,
-  "requires_author_approval": 55,
+  "requires_reconciliation": 4,
+  "requires_author_approval": 57,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -127,10 +127,10 @@
    "headerEvidence": "proposed quote reference; 85 material profiles, 15 retained specialty tool candidates, one retired duplicate; not active SKU additions"
   },
   "Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json": {
-   "class": "requires_reconciliation",
-   "decisionOwner": "auditor",
-   "rationale": "Header still says 49 proposed and one blocked; CR-BP-045 is now mapped to DZ-G-096 and the header is stale. Recipe approval (D8) remains the creator's.",
-   "headerEvidence": "proposed Core recipe draft; 49 proposed, one blocked; no new mechanics; not production or playtest certified"
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Header corrected 2026-12-07 (50 proposed; CR-BP-045 mapped to DZ-G-096). Recipe approval (D8) remains the creator's.",
+   "headerEvidence": "proposed Core recipe draft; 50 proposed (CR-BP-045 mapped to DZ-G-096 in D10/D11, no recipe blocked on structure); no new mechanics; not production or playtest "
   },
   "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md": {
    "class": "requires_author_approval",
@@ -145,9 +145,9 @@
    "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's authorization of 2026-12-07 to add the missing construction material families (roofing, insulation"
   },
   "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md": {
-   "class": "requires_reconciliation",
+   "class": "requires_author_approval",
    "decisionOwner": "creator",
-   "rationale": "Design direction approved but numerical defaults proposed, and its F18B name collides with the Signal Lost F18B market procedure.",
+   "rationale": "Design direction approved but numerical defaults proposed; the former F18B name collision was resolved by renumbering the Signal Lost market procedure F18C (2026-12-07).",
    "headerEvidence": "Owner-directed Core financial feature, 2026-12-03. Design direction approved; numerical defaults below are proposed working defaults pending explicit numerical "
   },
   "Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md": {
@@ -189,7 +189,7 @@
   "Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md": {
    "class": "requires_reconciliation",
    "decisionOwner": "creator",
-   "rationale": "Scarcity wording disagrees with the authoritative F18B (publication register PR-002); handbook text is frozen.",
+   "rationale": "Scarcity wording disagrees with the authoritative F18C (publication register PR-002); handbook text is frozen.",
    "headerEvidence": "Proposed GM guidance.** Companion to F10 (advancement), F17 (equipment), F18 (economics), F22, F23, F24 and F26, and to GM-10 (finances). Amounts are Proposed a"
   },
   "Resources/GM-Support/GM-13-HANDOUTS-AND-PROPS.md": {
@@ -249,7 +249,7 @@
   "Rules/GLOSSARY-AND-RULES-INDEX.md": {
    "class": "requires_reconciliation",
    "decisionOwner": "auditor",
-   "rationale": "Definitions approved but its Proposed references must track the new Proposed rules (F17B, F18B, F20A, F22B, Resolve).",
+   "rationale": "Definitions approved; the Proposed rule reference table was added 2026-12-07 and must track further changes until the Proposed rules are decided.",
    "headerEvidence": "**Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate DESIGN-NOTES and add no rules. Update this file wh"
   },
   "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md": {
@@ -270,7 +270,7 @@
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
    "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [DZ-LOCAL-CANDIDATE-"
   },
-  "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md": {
+  "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md": {
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",

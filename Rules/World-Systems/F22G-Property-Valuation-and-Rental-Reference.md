@@ -10,7 +10,7 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 - **Wage by era:** Dead Zone uses the approved BVU scale 2, 3, 5, 8, 12 per 8-hour day. Core and Signal Lost use the F18A net monthly income bands read as a dollar wage (monthly income divided by 21.7 working days; the mapping of levels to bands is P: level 1 bottom of Entry, 2 Entry midpoint, 3 Skilled, 4 Experienced, 5 Senior midpoint). It is a net take-home reference; employer cost is not modelled.
 - **Materials:** a separate term, quantity times unit value, from F18 quotes (Core, Signal Lost) or the approved Dead Zone framework (BVU). Unit values for construction materials do not exist yet (construction materials block), so every value below is a **labor-only lower bound**, and a sensitivity column adds materials at 50% of labor (illustration only).
 - **Condition:** 1.00, 0.85, 0.65, 0.40, 0.20 (F18 factors).
-- **Location and demand:** the approved F18B market states 0.75, 1, 1.25, 1.5, 2.
+- **Location and demand:** the approved F18C market states 0.75, 1, 1.25, 1.5, 2.
 - **Upkeep:** F22C, 10% of construction labor hours a year, labor only.
 - **Capacity:** F22F installed units; **productive capacity** limits what a tenant can bear.
 - **Land:** Dead Zone cultivated land has a use value from yield (section 5). Core and Signal Lost land has no procedure here: its value is a recorded quote or comparable sale in the property record.

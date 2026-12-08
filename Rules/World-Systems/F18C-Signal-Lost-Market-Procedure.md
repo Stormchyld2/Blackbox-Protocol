@@ -1,4 +1,4 @@
-# F18B Signal Lost market procedure and GM worksheet
+# F18C Signal Lost market procedure and GM worksheet
 
 **Status:** Proposed (P). First written 2026-12-07 (D5); amended the same day under the creator's decisions, which fixed the five-state price progression and the market-state reconciliation, rejected universal weekly purchase limits, and approved the 75% merchant rate as an adjustable baseline. Limits, thresholds and the anti-exploit rules below are proposed defaults for playtesting (F36). Reference arithmetic: `tools/integrity/sl_market.py`.
 

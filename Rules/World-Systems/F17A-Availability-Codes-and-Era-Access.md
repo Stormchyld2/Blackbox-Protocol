@@ -6,7 +6,7 @@
 - `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` is an **authoritative supporting equipment reference**. It governs the 145 equipment archetypes, the EQ identifiers and the supporting availability-code definitions. It is **not** an inventory catalogue and must not duplicate product pricing, stock or inventory records.
 - The only authoritative inventory catalogues are `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` and `data/dead-zone/DEAD-ZONE-CATALOGUE.json`. Per-item availability codes live in those catalogues and are interpreted by this document.
 - Dead Zone campaign-date applicability (what exists yet in a 2046 to 2051 campaign) is in `F17B-Dead-Zone-Campaign-Date-Applicability.md` (Proposed); it never changes a code.
-- Signal Lost market-state pricing and purchase limits (per market and category, never a blanket multiplier) are in `F18B-Signal-Lost-Market-Procedure.md` (Proposed); codes and access here are unchanged by it.
+- Signal Lost market-state pricing and purchase limits (per market and category, never a blanket multiplier) are in `F18C-Signal-Lost-Market-Procedure.md` (Proposed); codes and access here are unchanged by it.
 - See `World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md` and `Rules/World-Systems/F17-Equipment-and-Inventory.md`; economic effects of scarcity are in `Rules/World-Systems/F18-Economics-and-Trade.md`.
 
 ## Availability codes

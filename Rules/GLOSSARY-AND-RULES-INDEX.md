@@ -71,7 +71,7 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Animal travel | Survival Handbook | F19A |
 | Survival consumption and deprivation | Survival Handbook | F20, 7.3 |
 | Crafting and repair | Survival Handbook | F21, 7.4 |
-| Construction and settlements | Dead Zone | F22, 7.4, 8.4 |
+| Construction and settlements | Dead Zone (primary handbook; the rules apply in every era, see the F22 family below) | F22, 7.4, 8.4 |
 | Factions | GM Handbook | F23, 8.4 |
 | World state, events, simulation | GM Handbook | F24, 8.1 |
 | Collapse scenario framework | GM Handbook | 8.3 |
@@ -176,3 +176,23 @@ F20A Sleepless remains Proposed, requiring owner review; F14 remains authoritati
 
 ## Cross-application handbook source pointers (2026-12-03)
 Inventory, lots, custody, unique SKU and shared stock: F17/F17A. Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: MARKETPLACE-OPERATIONS.md. Missions, employment and optional board generation: F26 and MISSION-BOARDS.md; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules in `Development/Audits/CONDITION-FUNCTIONAL-COVERAGE-2026-12-06.md`. Do not author a new track from a widget requirement.md for provenance and outstanding discrepancies, not an additional rule source.
+
+## Proposed rule references (2026-12-07; none approved unless stated)
+Identifiers are unique. **F18B** is purchase financing (Mechanics/Equipment-and-Economy). The Signal Lost market procedure was renumbered **F18C** on 2026-12-07 to remove a duplicate F18B. The F22 family is stored in two folders (a path is part of the reference; files were not moved so existing links stay valid):
+
+| Id | Subject | Status | Path |
+|---|---|---|---|
+| F17B | Dead Zone campaign-date applicability | Proposed | Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md |
+| F17C | Dead Zone local candidates: assessment and activation | Proposed | Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md |
+| F18C | Signal Lost market procedure (dollars only) | Proposed | Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md |
+| F20A | Agricultural production (reference parameters approved) | Proposed sections 5a, 5b, 6 | Rules/World-Systems/F20A-Agricultural-Production-Procedure.md |
+| F22 | Construction and settlements | Approved | Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md |
+| F22A | Property and headquarters | Approved scope | Rules/World-Systems/F22A-Property-and-Headquarters.md |
+| F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md |
+| F22C | Maintenance and deterioration (annual interval approved) | Proposed backlog procedure | Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md |
+| F22D | Construction scale extension, crew, era, infrastructure (scales approved) | Proposed section 6 | Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md |
+| F22E | Ownership and claims (bases approved) | Proposed ladder details | Rules/World-Systems/F22E-Ownership-and-Claims.md |
+| F22F | Facility service capacity | Proposed | Rules/World-Systems/F22F-Facility-Service-Capacity.md |
+| F22G | Property valuation and rental reference | Proposed | Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md |
+| F22H | Construction materials, trade units, equipment | Proposed | Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md |
+

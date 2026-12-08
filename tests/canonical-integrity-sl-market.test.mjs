@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 
 const g = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/sl_market.py', '--examples'], { encoding: 'utf8' }));
-const doc = readFileSync('Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md', 'utf8');
+const doc = readFileSync('Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md', 'utf8');
 const f18 = readFileSync('Rules/World-Systems/F18-Economics-and-Trade.md', 'utf8');
 const ex = Object.fromEntries(g.examples.map((e) => [e.id, e.result]));
 
@@ -14,7 +14,7 @@ test('five approved state factors, crisis options kept apart, document agrees', 
   for (const row of ['| Surplus | ×0.75 |', '| Normal | ×1.00 |', '| Limited | ×1.25 |', '| Shortage | ×1.50 |', '| Critical | ×2.00 |', '| Unavailable | no ordinary purchase |']) assert.ok(doc.includes(row), row);
   assert.ok(doc.includes('not market states'));
   assert.equal(g.crisisRejected, true);
-  assert.ok(f18.includes('F18B-Signal-Lost-Market-Procedure.md') && f18.includes('Surplus ×0.75') && f18.includes('Critical ×2.00'));
+  assert.ok(f18.includes('F18C-Signal-Lost-Market-Procedure.md') && f18.includes('Surplus ×0.75') && f18.includes('Critical ×2.00'));
   for (const s of Object.values(g.states)) assert.ok(s === 'Unavailable' || g.factors[s], s);
   assert.ok(!Object.values(g.states).includes('Crisis'));
 });
