@@ -14,7 +14,7 @@ from collections import Counter
 
 ROOT = Path(__file__).resolve().parents[2]
 CAT = ROOT / "data/dead-zone/DEAD-ZONE-CATALOGUE.json"
-OUT = ROOT / "data/dead-zone/local-candidate-assessment.proposed.json"
+OUT = ROOT / "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json"
 PLACEHOLDER = "Local catalogue candidate; production and actual availability remain GM-established."
 NEW_REASON = "Local candidate: availability is decided per settlement and campaign year by the documented assessment and activation procedure (F17C); it is not stock."
 # resource basis by keyword on the item name (ordered; first match wins). Unmatched items stay 'unresolved basis'.

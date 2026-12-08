@@ -268,7 +268,7 @@
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [local-candidate-ass"
+   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [DZ-LOCAL-CANDIDATE-"
   },
   "Rules/World-Systems/F18B-Signal-Lost-Market-Procedure.md": {
    "class": "requires_author_approval",
@@ -329,6 +329,12 @@
    "decisionOwner": "auditor",
    "rationale": "Software companion concept; software is out of scope.",
    "headerEvidence": "user requested standalone Windows and Android companion; name, UI organization and implementation details proposed under delegation. No software implemented. Ex"
+  },
+  "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "Proposed; author-authorized development 2026-12-07"
   },
   "World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json": {
    "class": "superseded",
@@ -407,12 +413,6 @@
    "decisionOwner": "creator",
    "rationale": "Dead Zone economy sources feeding audited H05 couplings; the inventory owner has not classified them; D4 still open for dates.",
    "headerEvidence": "proposed"
-  },
-  "data/dead-zone/local-candidate-assessment.proposed.json": {
-   "class": "requires_author_approval",
-   "decisionOwner": "creator",
-   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "Proposed; author-authorized development 2026-12-07"
   },
   "data/dead-zone/proprietor-identities.proposed.json": {
    "class": "requires_author_approval",

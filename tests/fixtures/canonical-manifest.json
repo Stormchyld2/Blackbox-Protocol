@@ -2471,7 +2471,7 @@
   },
   {
    "path": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
-   "minBytes": 4703,
+   "minBytes": 4720,
    "headings": [
     "F17C — Dead Zone local candidates: assessment and activation (PROPOSED)",
     "1. A distinct class, no R11 defaults",
@@ -2880,6 +2880,25 @@
    ]
   },
   {
+   "path": "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json",
+   "minBytes": 69701,
+   "topLevelKeys": [
+    "candidateClasses",
+    "factors",
+    "items",
+    "newReason",
+    "placeholderItems",
+    "r11DefaultsApplied",
+    "resourceBasis",
+    "settlements",
+    "settlementsWithFoundingYear",
+    "states",
+    "statesBySettlementItemPairs",
+    "status",
+    "unresolvedBasisItems"
+   ]
+  },
+  {
    "path": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
    "minBytes": 114942,
    "headings": [
@@ -3262,25 +3281,6 @@
     "schemaVersion",
     "sources",
     "status"
-   ]
-  },
-  {
-   "path": "data/dead-zone/local-candidate-assessment.proposed.json",
-   "minBytes": 69701,
-   "topLevelKeys": [
-    "candidateClasses",
-    "factors",
-    "items",
-    "newReason",
-    "placeholderItems",
-    "r11DefaultsApplied",
-    "resourceBasis",
-    "settlements",
-    "settlementsWithFoundingYear",
-    "states",
-    "statesBySettlementItemPairs",
-    "status",
-    "unresolvedBasisItems"
    ]
   },
   {

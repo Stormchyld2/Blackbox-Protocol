@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 
 const full = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/dz_local_candidates.py', '--full'], { encoding: 'utf8' }));
 const out = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/dz_local_candidates.py'], { encoding: 'utf8' }));
-const committed = JSON.parse(readFileSync('data/dead-zone/local-candidate-assessment.proposed.json', 'utf8'));
+const committed = JSON.parse(readFileSync('World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json', 'utf8'));
 const doc = readFileSync('Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md', 'utf8');
 const cat = readFileSync('data/dead-zone/DEAD-ZONE-CATALOGUE.json', 'utf8');
 const ch = readFileSync('data/dead-zone/commerce-channels.proposed.json', 'utf8');
