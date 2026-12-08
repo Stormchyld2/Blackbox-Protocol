@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 73,
+  "documents": 75,
   "approved_canonical": 9,
   "requires_reconciliation": 6,
-  "requires_author_approval": 51,
+  "requires_author_approval": 53,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -102,6 +102,12 @@
    "rationale": "Header: F07.1 approved 2026-12-01; the subsections implement it and carry the canonical numbers.",
    "headerEvidence": "F07.1 approved by Jason 2026-12-01; these subsections implement it and carry the canonical numbers. Catalogue-level examples and playtest acceptance (F36) are s"
   },
+  "Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "Proposed; author-authorized development 2026-12-07"
+  },
   "Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json": {
    "class": "requires_author_approval",
    "decisionOwner": "creator",
@@ -131,6 +137,12 @@
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
    "headerEvidence": "**Proposed (P) for section 6. Scales 8 to 10, supervising leads, mandatory stages from scale 8, the 14 facility mappings, 2.0 hours per square foot and the comp"
+  },
+  "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
+   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's authorization of 2026-12-07 to add the missing construction material families (roofing, insulation"
   },
   "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md": {
    "class": "requires_reconciliation",

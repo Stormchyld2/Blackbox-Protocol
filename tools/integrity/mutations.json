@@ -1370,6 +1370,78 @@
   "desc": "F22B restores the rejected lease formula"
  },
  {
+  "id": "M155",
+  "file": "tools/integrity/construction_material_families.py",
+  "op": "replace",
+  "old": "D(94), \"SOURCE standard US bag\"",
+  "new": "D(100), \"SOURCE standard US bag\"",
+  "expect": "caught",
+  "desc": "Cement bag mass drifts"
+ },
+ {
+  "id": "M156",
+  "file": "tools/integrity/construction_material_families.py",
+  "op": "replace",
+  "old": "D(\"1.03\"), 40, 1, D(16), 4",
+  "new": "D(\"1.03\"), 40, 1, D(2), 4",
+  "expect": "caught",
+  "desc": "Cement labor content collapses"
+ },
+ {
+  "id": "M157",
+  "file": "tools/integrity/construction_material_families.py",
+  "op": "replace",
+  "old": "D(\"1.30\"), 100, 1, None, 3, \"DZ-LOCAL-064\"",
+  "new": "D(\"1.30\"), 100, 1, D(1), 3, None",
+  "expect": "caught",
+  "desc": "Glass stops reusing the DZ catalogue valuation"
+ },
+ {
+  "id": "M158",
+  "file": "tools/integrity/construction_material_families.py",
+  "op": "replace",
+  "old": "(\"MAT-001\", \"Untreated softwood stock\", \"board foot\", \"144 cubic inches\", D(\"2.2\")",
+  "new": "(\"MAT-001\", \"Untreated softwood stock\", \"board foot\", \"144 cubic inches\", D(\"4.4\")",
+  "expect": "caught",
+  "desc": "Board foot mass drifts"
+ },
+ {
+  "id": "M159",
+  "file": "tools/integrity/construction_material_families.py",
+  "op": "replace",
+  "old": "    \"familyHouseTakeoff\": takeoff(),",
+  "new": "    \"familyHouseTakeoff\": {},",
+  "expect": "caught",
+  "desc": "Takeoff check removed"
+ },
+ {
+  "id": "M160",
+  "file": "tools/integrity/construction_material_families.py",
+  "op": "replace",
+  "old": "WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(8), 5: D(12)}",
+  "new": "WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(9), 5: D(12)}",
+  "expect": "caught",
+  "desc": "Approved wage scale drifts (level 4)"
+ },
+ {
+  "id": "M161",
+  "file": "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md",
+  "op": "replace",
+  "old": "so **no universal mass conversion** is used",
+  "new": "so a universal mass conversion is used",
+  "expect": "caught",
+  "desc": "Doc adopts a universal mass conversion"
+ },
+ {
+  "id": "M162",
+  "file": "Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json",
+  "op": "replace",
+  "old": "\"universalMassConversion\": false",
+  "new": "\"universalMassConversion\": true",
+  "expect": "caught",
+  "desc": "Committed data flips mass conversion"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
