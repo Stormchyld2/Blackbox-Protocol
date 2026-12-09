@@ -3791,6 +3791,96 @@
   "desc": "final audit rename status"
  },
  {
+  "id": "M424",
+  "file": "Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md",
+  "op": "replace",
+  "old": "# F17D Availability codes and era access",
+  "new": "# F17A Availability codes and era access",
+  "expect": "caught",
+  "desc": "availability document title reverted"
+ },
+ {
+  "id": "M425",
+  "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
+  "op": "replace",
+  "old": "Availability codes and access stay in F17D",
+  "new": "Availability codes and access stay in F17A",
+  "expect": "caught",
+  "desc": "F18C cites F17A"
+ },
+ {
+  "id": "M426",
+  "file": "Publications/Players-Handbook/CORE-RULEBOOK.md",
+  "op": "replace",
+  "old": "F08\u2013F10C and F17A: seven attributes",
+  "new": "F08\u2013F10C and F17D: seven attributes",
+  "expect": "caught",
+  "desc": "rulebook carry reference to F17D"
+ },
+ {
+  "id": "M427",
+  "file": "Rules/GLOSSARY-AND-RULES-INDEX.md",
+  "op": "replace",
+  "old": "Availability codes and era access: F17D (numbered",
+  "new": "Availability codes and era access: F17A (numbered",
+  "expect": "caught",
+  "desc": "glossary availability identifier"
+ },
+ {
+  "id": "M428",
+  "file": "Rules/README.md",
+  "op": "replace",
+  "old": "World-Systems/F17D-Availability",
+  "new": "World-Systems/F17A-Availability",
+  "expect": "caught",
+  "desc": "README link to old path"
+ },
+ {
+  "id": "M429",
+  "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+  "op": "replace",
+  "old": "F17A/F18A/F18B in Mechanics/Equipment-and-Economy",
+  "new": "F17D/F18A/F18B in Mechanics/Equipment-and-Economy",
+  "expect": "caught",
+  "desc": "F28 source review identifier"
+ },
+ {
+  "id": "M430",
+  "file": "tools/integrity/f17a_inventory.py",
+  "op": "replace",
+  "old": "\"availability\": 47,",
+  "new": "\"availability\": 46,",
+  "expect": "caught",
+  "desc": "baseline availability count"
+ },
+ {
+  "id": "M431",
+  "file": "tools/integrity/f17a_inventory.py",
+  "op": "replace",
+  "old": "return \"carry\" if token == \"F17A\" else \"availability\"\n    if f == \"tests/fixtures",
+  "new": "return \"availability\" if token == \"F17A\" else \"carry\"\n    if f == \"tests/fixtures",
+  "expect": "caught",
+  "desc": "README token classes swapped"
+ },
+ {
+  "id": "M432",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "Closed (DR-25 decision, 2026-12-09)",
+  "new": "Nonblocking, deferred",
+  "expect": "caught",
+  "desc": "RF-02 class"
+ },
+ {
+  "id": "M433",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "the five references were read in context and assigned",
+  "new": "the five references were not read",
+  "expect": "caught",
+  "desc": "DR-25 register text"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

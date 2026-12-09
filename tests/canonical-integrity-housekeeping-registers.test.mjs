@@ -16,7 +16,8 @@ test('identifiers are unique: F18B is financing and the Signal Lost market proce
     for (const f of readdirSync(d)) { const m = f.match(/^(F\d+[A-Z]?)-/); if (m) ids.push(m[1]); }
   }
   const dup = [...new Set(ids.filter((i, n) => ids.indexOf(i) !== n))];
-  assert.deepEqual(dup, ['F17A'], 'only the open F17A duplicate (DR-25) is permitted');
+  assert.deepEqual(dup, [], 'no duplicate rule identifier remains (F17A carry capacity, F17D availability)');
+  assert.ok(ids.includes('F17A') && ids.includes('F17D'));
 });
 
 test('stale recipe header and rule index are corrected', () => {

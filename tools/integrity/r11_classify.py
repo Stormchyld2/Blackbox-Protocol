@@ -17,10 +17,10 @@ JUST = {
     "cold_chain": "Refrigerated or frozen at retail: obtainable in Core, but in Signal Lost only from a specific source with working refrigeration.",
     "durable_general": "Shelf-stable food, ordinary durable goods and consumer equipment: obtainable through ordinary channels in both eras.",
     "specialist_power": "Specialist, clinical or power equipment: ordinary in Core, in Signal Lost needs a specific source.",
-    "facility_specialist_vehicle": "Installed or commercial facility assets and specialist-body vehicles: authorization, allocation or an approved contact in Core (F17A restricted); a specific source in Signal Lost.",
+    "facility_specialist_vehicle": "Installed or commercial facility assets and specialist-body vehicles: authorization, allocation or an approved contact in Core (F17D restricted); a specific source in Signal Lost.",
     "ordinary_vehicle": "Ordinary road vehicles and trailers: sold commercially in Core; in Signal Lost only from a specific source.",
 }
-SOURCE = "Creator decision 2026-12-07 (R11 category defaults) applied under F17A definitions; rule table in `availability_rules`"
+SOURCE = "Creator decision 2026-12-07 (R11 category defaults) applied under F17D definitions; rule table in `availability_rules`"
 
 def base(n): return n.split(" — ")[0].split(",")[0].strip()
 

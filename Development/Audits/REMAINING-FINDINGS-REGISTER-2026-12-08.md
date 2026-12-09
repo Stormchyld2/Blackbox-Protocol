@@ -5,7 +5,7 @@ Status: every finding stays open until the evidence closes it. Each finding carr
 | Id | Finding | Kind | Where | Next step | Class |
 |---|---|---|---|---|---|
 | RF-01 | F22A placeholder "The GM approves any starting asset" remains | authority placeholder | F22A | approve F22B/F22E replacement text | Blocking (property chapters) |
-| RF-02 | F17A used twice (carry capacity, availability codes) | identifier | DR-25 | author picks which to renumber | Nonblocking, deferred (cite by title until renumbered) |
+| RF-02 | F17A used twice (carry capacity, availability codes); resolved 2026-12-09 (DR-25): the carry document keeps F17A and the availability document is F17D, all 141 references reconciled, historical references preserved | identifier | DR-25 | none | Closed (DR-25 decision, 2026-12-09) |
 | RF-03 | 7.4 generic size classes differ from F22D clinic mapping | consistency | DR-09 | confirm F22D governs named facilities | Nonblocking, deferred |
 | RF-04 | catalogue prices potatoes and eggs far above grain per ration-equivalent (documented by DR-04 as observed comparisons, not target bands; catalogue records no price rationale) | catalogue | DR-04, F20A 5d | no price change approved; see RF-21 to RF-28 for the affordability results | Nonblocking, deferred |
 | RF-05 | catalogue copper wire at 1 BVU per foot dominates house take-off | catalogue | DR-15 | catalogue owner review | Nonblocking, deferred |

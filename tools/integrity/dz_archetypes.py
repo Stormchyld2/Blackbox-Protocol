@@ -33,7 +33,7 @@ def build():
                                    "basePoints": r["points"], "bvuAtK4": f"{r['points'] / K:.2f}", "verification": r["verification"]["verdict"],
                                    "source": "Development/Audits/D13-DZ-KIT-ARCHETYPE-RESOLUTION-2026-12-06.json"},
             "accessCode": {"core": p0["availability"].split("/")[0], "signalLost": p0["availability"].split("/")[1], "deadZone": p0["availability"].split("/")[2],
-                           "note": "item access code preserved from the Core catalogue; F17A governs its meaning"},
+                           "note": "item access code preserved from the Core catalogue; F17D governs its meaning"},
             "historicalEligibility": {
                 "status": "pre-collapse-existence-established; dead-zone-acquisition-unresolved",
                 "preCollapseExistence": {"established": True, "evidence": "five products of this archetype in the 2026 Core inventory catalogue (Core era 2026-2030)"},
@@ -46,7 +46,7 @@ def build():
             "supplierAssignments": [],
             "acquisitionAuthorization": {"ordinaryMarketplaceAcquisition": False,
                                          "reason": "unresolved historical eligibility never permits ordinary marketplace acquisition",
-                                         "ownershipAndScenarioProvenance": "preserved under F17A and F17B; a character keeps owned units, and a scenario may establish provenance"},
+                                         "ownershipAndScenarioProvenance": "preserved under F17D and F17B; a character keeps owned units, and a scenario may establish provenance"},
         })
     return out
 

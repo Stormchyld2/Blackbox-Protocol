@@ -1,11 +1,11 @@
 // Owner ruling 2026-12-06: the availability legend and per-era access procedure are owned by
-// Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md. EQUIPMENT-CATALOGUE.md keeps a
+// Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md. EQUIPMENT-CATALOGUE.md keeps a
 // provenance copy. This test fails if the two copies drift, and checks the catalogue-authority split.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
-const rule = fs.readFileSync('Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md', 'utf8');
+const rule = fs.readFileSync('Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md', 'utf8');
 const cat = fs.readFileSync('World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md', 'utf8');
 const section = (t, start) => {
   const lines = t.split('\n'); const i = lines.findIndex((l) => l.startsWith(start));

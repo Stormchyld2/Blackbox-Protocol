@@ -1,59 +1,92 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
 
 const d = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/f17a_inventory.py'], { encoding: 'utf8' }));
 const stored = JSON.parse(readFileSync('Development/Audits/F17A-REFERENCE-INVENTORY-2026-12-09.json', 'utf8'));
 const matrix = readFileSync('Development/Audits/DR-14-25-DECISION-MATRIX-2026-12-09.md', 'utf8');
+const CARRY = 'Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md';
+const AVAIL = 'Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md';
+const SKIPRE = /F17A-REFERENCE-INVENTORY|f17a_inventory|canonical-integrity-f17a-inventory|canonical-integrity-final-audit|DR-14-25-DECISION-MATRIX|FINAL-COMPREHENSIVE-AUDIT|RF-87-RF-90|tools\/integrity\/mutations.json/;
+const tracked = execFileSync('git', ['ls-files'], { encoding: 'utf8' }).split('\n').filter((f) => f && !f.startsWith('node_modules') && !SKIPRE.test(f));
+const text = (f) => { try { return readFileSync(f, 'utf8'); } catch { return null; } };
+const HIST = (f) => f.startsWith('Development/') || f === 'tools/integrity/readiness_baseline.py' || f.startsWith('tests/canonical-integrity-housekeeping');
 
-test('both F17A documents exist and the inventory changes nothing', () => {
-  assert.ok(existsSync(d.carryDocument));
-  assert.ok(existsSync(d.availabilityDocument));
-  assert.match(readFileSync(d.carryDocument, 'utf8').split('\n')[0], /^# F17A: Carry capacity/);
-  assert.match(readFileSync(d.availabilityDocument, 'utf8').split('\n')[0], /^# F17A Availability codes/);
-  assert.equal(d.f17dUnassigned, true);
-  assert.equal(d.f17dOccurrences.length, 1);
+test('identifier uniqueness: two distinct documents, F17D is the availability document, no old path remains', () => {
+  assert.ok(existsSync(CARRY));
+  assert.ok(existsSync(AVAIL));
+  assert.ok(!existsSync('Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md'));
+  assert.match(readFileSync(CARRY, 'utf8').split('\n')[0], /^# F17A: Carry capacity/);
+  assert.match(readFileSync(AVAIL, 'utf8').split('\n')[0], /^# F17D Availability codes and era access$/);
+  const ids = [];
+  for (const dir of ['Rules/World-Systems', 'Mechanics/Equipment-and-Economy', 'Mechanics/Crafting-and-Construction']) for (const f of readdirSync(dir)) { const m = f.match(/^(F\d+[A-Z]?)-/); if (m) ids.push(m[1]); }
+  assert.equal(new Set(ids).size, ids.length);
+  assert.equal(ids.filter((i) => i === 'F17A').length, 1);
+  assert.equal(ids.filter((i) => i === 'F17D').length, 1);
+  assert.deepEqual(d.errors, []);
+  assert.equal(d.f17dInCarryFiles, 0);
 });
 
-test('the inventory totals are consistent with the stored list', () => {
-  assert.equal(d.referencesTotal, d.byClass.carry + d.byClass.availability + d.byClass.ambiguous);
-  assert.equal(d.referencesTotal, stored.references.reduce((a, r) => a + r.count, 0));
-  assert.equal(stored.referencesTotal, d.referencesTotal);
-  assert.equal(stored.references.length > 0, true);
-  assert.deepEqual(stored.byClass, d.byClass);
-  // independent count of the literal identifier in tracked text files
-  const files = execFileSync('git', ['ls-files'], { encoding: 'utf8' }).split('\n').filter((f) => f && !f.startsWith('node_modules') && !/F17A-REFERENCE-INVENTORY|f17a_inventory|canonical-integrity-f17a-inventory|canonical-integrity-final-audit|DR-14-25-DECISION-MATRIX|FINAL-COMPREHENSIVE-AUDIT|RF-87-RF-90|tools\/integrity\/mutations.json/.test(f));
+test('the full inventory of 141 references reconciles to the resolved assignments', () => {
+  assert.deepEqual(d.baseline, { total: 141, carry: 70, availability: 47, historicalOrRegister: 19, unresolved: 5 });
+  // carry: the 70 carry references, the four unresolved ones assigned to carry capacity, and the glossary line that now names F17A twice
+  assert.equal(d.f17aCarry, 70 + 4 + 2);
+  // availability: the 47 availability references, less the historical baseline generator, plus the glossary's F17D
+  assert.equal(d.f17dAvailability, 47 - 1 + 1);
+  assert.equal(stored.f17aCarry, d.f17aCarry);
+  assert.equal(stored.f17dAvailability, d.f17dAvailability);
+  assert.ok(stored.references.length > 0);
+  // independent count of the literal identifiers outside historical records
+  let a = 0, dd = 0;
+  for (const f of tracked) { const t = text(f); if (t === null || HIST(f)) continue; a += (t.match(/F17A/g) || []).length; dd += (t.match(/F17D/g) || []).length; }
+  assert.equal(a, d.f17aCarry);
+  assert.equal(dd, d.f17dAvailability);
+});
+
+test('availability documents never cite F17A and carry documents never cite F17D', () => {
+  for (const f of tracked) {
+    const t = text(f); if (t === null || HIST(f) || f === 'Rules/GLOSSARY-AND-RULES-INDEX.md') continue;
+    if (/^(Rules\/World-Systems\/F17[BCD]|Rules\/World-Systems\/F18C|data\/dead-zone\/|World\/Equipment-and-Commerce\/)/.test(f)) assert.ok(!t.includes('F17A'), `${f} cites F17A`);
+    if (/^(Mechanics\/Equipment-and-Economy\/F17A|Rules\/Optional-and-Configuration\/F28|Publications\/|Resources\/|tools\/sheets\/)/.test(f)) assert.ok(!t.includes('F17D'), `${f} cites F17D`);
+  }
+});
+
+test('the five formerly unresolved references were read in context and assigned', () => {
+  const f28 = readFileSync('Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md', 'utf8');
+  assert.ok(!f28.includes('F17D'));
+  assert.match(f28, /F17A\/F18A\/F18B in Mechanics\/Equipment-and-Economy/); // F28 defines F17A as the Mechanics document
+  assert.ok(!/Availability-Codes|era access/i.test(f28));                      // and never cites the availability document
+  assert.match(f28, /F17, F17A, F18, F18A and F18B remain their own authorities/);
+  assert.match(f28, /complete F36 playtesting of F17A\/F18A\/economic assumptions/);
+  assert.match(f28, /complete F17A\/F18A economic and workload playtests/);
+  assert.match(readFileSync('Publications/Players-Handbook/CORE-RULEBOOK.md', 'utf8'), /F17A: seven attributes\/350 points[^\n]*pound\/ounce capacity including Athletics adjustment/);
+  assert.equal(d.glossaryNamesBoth, true);
+  assert.match(readFileSync('Rules/GLOSSARY-AND-RULES-INDEX.md', 'utf8'), /Carry capacity and encumbrance: F17A\. Availability codes and era access: F17D \(numbered F17A before 2026-12-09\)\./);
+});
+
+test('every link or path naming an F17A or F17D document resolves', () => {
   let n = 0;
-  for (const f of files) { try { n += (readFileSync(f, 'utf8').match(/F17A/g) || []).length; } catch { /* binary */ } }
-  assert.equal(n, d.referencesTotal);
+  for (const f of tracked) {
+    const t = text(f); if (t === null || HIST(f) || f === 'tools/c5-path-map.json' || /\.json$/.test(f) && f.startsWith('tests/fixtures')) continue;
+    for (const m of t.matchAll(/(?:\.\.\/|\.\/)*(?:[\w.-]+\/)*F17[AD]-[A-Za-z-]+\.md/g)) {
+      const p = m[0];
+      if (t[m.index - 1] === '[') continue; // a link label, not a path
+      const ok = existsSync(p.startsWith('..') || p.startsWith('.') ? resolve(dirname(f), p) : p) || existsSync(resolve(dirname(f), p));
+      assert.ok(ok, `${f}: ${p}`);
+      n++;
+    }
+  }
+  assert.ok(n >= 8);
 });
 
-test('the matrix covers DR-14 to DR-25 and states the approval class of each', () => {
-  for (let i = 14; i <= 25; i++) assert.match(matrix, new RegExp(`^\\| ${i} \\|`, 'm'));
-  assert.equal((matrix.match(/^\| (1[4-9]|2[0-5]) \|/gm) || []).length, 12);
-  assert.match(matrix, /\*\*not\*\* a blanket approval/);
-  assert.match(matrix, /Identifier F17D:\*\* unassigned/);
-  assert.match(matrix, /141 references/);
-  assert.match(matrix, /Not combined with|\*\*Not combined with\*\*/);
-});
-
-test('DR-25: every reference is reconciled individually and the five unresolved ones keep the rename pending', () => {
-  const f = d.finalByClass;
-  assert.equal(f.carry + f.availability + f['historical or register'] + f.unresolved, d.referencesTotal);
-  assert.equal(d.referencesTotal, 141);
-  assert.equal(f.unresolved, 5);
-  assert.equal(d.unresolved.length, 5);
-  assert.deepEqual(d.unresolved.map((u) => `${u.file.split('/').pop()}:${u.line}`).sort(), ['CORE-RULEBOOK.md:44', 'F28-Complexity-and-Optional-Rules.md:466', 'F28-Complexity-and-Optional-Rules.md:511', 'F28-Complexity-and-Optional-Rules.md:841', 'GLOSSARY-AND-RULES-INDEX.md:178']);
-  assert.match(d.unresolved.find((u) => u.file.endsWith('GLOSSARY-AND-RULES-INDEX.md')).why, /neither F17A document defines lots or custody/);
-  assert.equal(d.unresolved.filter((u) => u.why === 'no rule matched').length, 0);
-  for (const u of d.unresolved) assert.ok(readFileSync(u.file, 'utf8').split('\n')[u.line - 1].includes('F17A'), u.file);
-  for (const r of stored.references) assert.ok(['carry', 'availability', 'historical or register', 'unresolved'].includes(r.finalClass));
-  // no rename was applied: both documents keep their identifier and F17D is unused outside the decision records
-  assert.ok(existsSync('Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md'));
-  assert.ok(existsSync('Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md'));
-  assert.ok(!existsSync('Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md'));
-  assert.match(matrix, /\*\*5 unresolved\*\*/);
-  assert.match(matrix, /so the rename is \*\*not applied\*\* and DR-25 stays pending/);
-  assert.match(readFileSync('Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md', 'utf8'), /DR-25 stays pending/);
+test('matrix and registers record the final decision; RF-70 and RF-86 stay blocking', () => {
+  const reg = readFileSync('Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md', 'utf8');
+  const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8').split('\n');
+  assert.match(reg, /\*\*Final decision 2026-12-09:\*\* the five references were read in context/);
+  assert.match(rf.find((l) => l.startsWith('| RF-02 ')), /Closed \(DR-25 decision, 2026-12-09\)/);
+  for (const id of ['RF-70', 'RF-86']) assert.match(rf.find((l) => l.startsWith(`| ${id} `)), /Blocking/);
+  assert.match(rf.find((l) => l.startsWith('| RF-94 ')), /Nonblocking, deferred/);
+  assert.match(matrix, /DR-25/);
 });
