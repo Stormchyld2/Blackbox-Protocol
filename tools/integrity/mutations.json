@@ -4884,10 +4884,16 @@
   "id": "M531",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| Blocking (Core and Signal Lost property chapters); blocks economic-system validation |\n| RF-100",
-  "new": "| Closed (N-4, 2026-12-09) |\n| RF-100",
+  "old": "Salvage yield from a destroyed structure is also undefined | Blocking (property chapters); blocks economic-system validation |",
+  "new": "Salvage yield from a destroyed structure is also undefined | Closed (N-5, 2026-12-09) |",
   "expect": "caught",
-  "desc": "N-4 marked closed while unresolved"
+  "desc": "RF-100 marked closed while its event-to-condition decision is open",
+  "history": {
+   "class": "A",
+   "originalOld": "| Blocking (Core and Signal Lost property chapters); blocks economic-system validation |\n| RF-100",
+   "originalNew": "| Closed (N-4, 2026-12-09) |\n| RF-100",
+   "reason": "RF-99 was closed by the author's Option B (#151); same defect class retargeted: an unresolved blocking finding marked closed"
+  }
  },
  {
   "id": "M532",
@@ -4911,9 +4917,204 @@
   "id": "M534",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": " funds a vacant residence's upkeep | Nonblocking, deferred |",
-  "new": " funds a vacant residence's upkeep | Closed (N-6, 2026-12-09) |",
+  "old": "abandonment and title unchanged; tested | Closed (RF-101, 2026-12-09) |",
+  "new": "abandonment and title unchanged; tested | Nonblocking, deferred |",
   "expect": "caught",
-  "desc": "N-6 marked closed while unresolved"
+  "desc": "RF-101 closure reverted",
+  "history": {
+   "class": "A",
+   "originalOld": " funds a vacant residence's upkeep | Nonblocking, deferred |",
+   "originalNew": " funds a vacant residence's upkeep | Closed (N-6, 2026-12-09) |",
+   "reason": "RF-101 was closed by the author's confirmation (#151); retargeted: a closure reverted without the boundary being stated"
+  }
+ },
+ {
+  "id": "M535",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "missing.append(\"no recorded material list\")",
+  "new": "total += labor * D(\"0.5\")",
+  "expect": "caught",
+  "desc": "RF-57: unsupported 50% materials ratio becomes the default"
+ },
+ {
+  "id": "M536",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "missing.append(f\"line {i + 1}: no approved unit value or quantity\")",
+  "new": "total += D(0)",
+  "expect": "caught",
+  "desc": "RF-57: missing unit value silently becomes zero"
+ },
+ {
+  "id": "M537",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "- D(debt) - D(exceptional_not_included)",
+  "new": "- D(debt) - D(exceptional_not_included) - D(ordinary_residence_rent or 0)",
+  "expect": "caught",
+  "desc": "RF-99: ordinary Core rent charged a second time"
+ },
+ {
+  "id": "M538",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if era != \"Core\":",
+  "new": "if era == \"Dead Zone\":",
+  "expect": "caught",
+  "desc": "RF-99: fixed lifestyle accounting leaks into Signal Lost"
+ },
+ {
+  "id": "M539",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "\"degraded\": D(\"0.25\")",
+  "new": "\"degraded\": D(\"0.5\")",
+  "expect": "caught",
+  "desc": "RF-100: wrong repair fraction for degraded"
+ },
+ {
+  "id": "M540",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "crew = CL.crew_max_for_scale(sc)\n    days = CC.elapsed_days(h, crew,",
+  "new": "crew = CL.crew_max_for_scale(CL.scale_for(hours))\n    days = CC.elapsed_days(h, crew,",
+  "expect": "caught",
+  "desc": "RF-100: repair uses the building scale crew instead of the repair project crew"
+ },
+ {
+  "id": "M541",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "\"requiredLevel\": LEVEL_OF_SCALE[sc], \"elapsedDays\": str(days)",
+  "new": "\"requiredLevel\": LEVEL_OF_SCALE[CL.scale_for(hours)], \"elapsedDays\": str(days)",
+  "expect": "caught",
+  "desc": "RF-100: repair uses the building competency instead of the repair project competency"
+ },
+ {
+  "id": "M542",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if stated_after not in CONDITIONS:",
+  "new": "if False:",
+  "expect": "caught",
+  "desc": "RF-100: a damage event with no stated condition is accepted"
+ },
+ {
+  "id": "M543",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "\"backlogChange\": \"0\"",
+  "new": "\"backlogChange\": \"-10\"",
+  "expect": "caught",
+  "desc": "RF-100: repair labor clears maintenance backlog"
+ },
+ {
+  "id": "M544",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "\"countsTowardRoutineHours\": False",
+  "new": "\"countsTowardRoutineHours\": True",
+  "expect": "caught",
+  "desc": "RF-100: repair hours count toward routine maintenance"
+ },
+ {
+  "id": "M545",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "\"salvageAwarded\": False",
+  "new": "\"salvageAwarded\": True",
+  "expect": "caught",
+  "desc": "RF-100: destruction awards salvage automatically"
+ },
+ {
+  "id": "M546",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "\"householdAllowanceChargedToAbsentHousehold\": False",
+  "new": "\"householdAllowanceChargedToAbsentHousehold\": True",
+  "expect": "caught",
+  "desc": "RF-101: vacant property receives household labor"
+ },
+ {
+  "id": "M547",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "due = (r * D(unoccupied_days) / D(days_in_year))",
+  "new": "due = (r * D(days_in_year) / D(days_in_year))",
+  "expect": "caught",
+  "desc": "RF-101: pro rata owner funding ignores unoccupied days"
+ },
+ {
+  "id": "M548",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Closed (RF-98, linked to RF-57, 2026-12-09) |",
+  "new": "| Blocking (property chapters); blocks economic-system validation |",
+  "expect": "caught",
+  "desc": "RF-98 counted as an independent blocking finding"
+ },
+ {
+  "id": "M549",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Closed (RF-57, 2026-12-09) |",
+  "new": "| Blocking (property chapters); blocks economic-system validation |",
+  "expect": "caught",
+  "desc": "RF-57 reopened without its decision being revoked"
+ },
+ {
+  "id": "M550",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "Missing materials are never treated as zero cost",
+  "new": "Missing materials are treated as zero cost",
+  "expect": "caught",
+  "desc": "RF-57: written rule treats missing materials as zero"
+ },
+ {
+  "id": "M551",
+  "file": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
+  "op": "replace",
+  "old": "ordinary housing, rent and utilities are inside the lifestyle",
+  "new": "ordinary housing and rent are added to the lifestyle",
+  "expect": "caught",
+  "desc": "RF-99: written rule adds rent to lifestyle"
+ },
+ {
+  "id": "M552",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "applies only for the period an eligible single household occupies the residence",
+  "new": "applies for the whole year",
+  "expect": "caught",
+  "desc": "RF-101: written exemption boundary removed"
+ },
+ {
+  "id": "M553",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "Repair hours never count toward R and never reduce backlog",
+  "new": "Repair hours count toward R and reduce backlog",
+  "expect": "caught",
+  "desc": "RF-100: written rule lets repair clear backlog"
+ },
+ {
+  "id": "M554",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "Degraded to usable: **25%**",
+  "new": "Degraded to usable: **50%**",
+  "expect": "caught",
+  "desc": "RF-100: written degraded repair share changed"
+ },
+ {
+  "id": "M555",
+  "file": "Development/DESIGN-NOTES.md",
+  "op": "replace",
+  "old": "is not applied to buildings: a building",
+  "new": "is applied to buildings: a building",
+  "expect": "caught",
+  "desc": "RF-57: 7.4 scope pointer says the aid applies to buildings"
  }
 ]

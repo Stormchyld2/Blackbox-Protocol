@@ -6,7 +6,7 @@ Fictional tabletop reference. Companion to F18 (economics and trade), DESIGN-NOT
 
 ## 1. Monthly lifestyle reference cost
 
-One lifestyle covers rent or mortgage, utilities, phone, ordinary food, local transport, routine clothing and small purchases. Anything bigger is a separate, exceptional purchase (F18).
+One lifestyle covers rent or mortgage, utilities, phone, ordinary food, local transport, routine clothing and small purchases. Anything bigger is a separate, exceptional purchase (F18). **Housing (RF-99, author direction 2026-12-09):** ordinary housing, rent and utilities are inside the lifestyle, so an ordinary residential lease is recorded without a second rent charge and F22G reference rent is not an extra lifestyle expense; only an exceptional housing obligation that explicit existing authority records and the lifestyle does not include is charged, once (F22A, F22G 14). No housing percentage is defined.
 
 | Lifestyle | Monthly reference cost *(P)* | What it looks like | Means tier it matches |
 |---|---:|---|---|
@@ -43,6 +43,8 @@ Net monthly income − lifestyle cost − significant debt payments = **monthly 
 | Detective, Experienced | $5,500 | Comfortable $4,200 | $0 | **+$1,300** |
 | Gig driver, Entry | $2,400 | Poverty $1,400 | $0 | **+$1,000** |
 | Surgeon, Senior | $9,500 | Affluent $7,500 | $1,200 mortgage extra | **+$800** |
+
+*The surgeon's "$1,200 mortgage extra" is an illustrative scheduled debt payment above the lifestyle (counted once as significant debt, below). It is not a rule: F18B has no real-property category and no mortgage origination terms (RF-95), and nothing here adds any.*
 
 **Starting funds.** Every character starts with $2,500 total (F18), which is about one Modest month. A character who spends more than their income for a few months is in trouble by arithmetic, with no hardship track needed (DESIGN-NOTES 7.2).
 

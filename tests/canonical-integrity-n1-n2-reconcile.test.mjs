@@ -96,7 +96,8 @@ test('N-2: the pre-N-2 figures are reproducible only through the audit flag and 
 });
 
 test('N-2: the household maintenance exemption stays in F22B, F22C and DESIGN-NOTES, and F22G agrees with it', () => {
-  assert.match(f22c, /needs no separate F22C ledger\. Its routine upkeep is met by the household maintenance allowance already used in F20A \(60 worker-days/);
+  assert.match(f22c, /needs no separate F22C ledger \*\*while an eligible single household occupies it as its home\*\*/);
+  assert.match(f22c, /Its routine upkeep is met by the household maintenance allowance already used in F20A \(60 worker-days/);
   assert.match(f22b, /small properties and residences: none beyond access and condition/);
   assert.match(notes, /household maintenance/i);
   assert.match(f22g, /zero\*\* for a qualifying single-household residence|upkeep term is now \*\*zero\*\*/);
@@ -118,16 +119,16 @@ test('N-2: the material-cost basis of the rent is unchanged by the upkeep correc
 test('register: N-1 to N-6 are registered individually, N-1 and N-2 closed, the rest keep their classes', () => {
   assert.match(row('RF-96')[6], /^Closed \(N-1, 2026-12-09\)$/);
   assert.match(row('RF-97')[6], /^Closed \(N-2, 2026-12-09\)$/);
-  assert.match(row('RF-98')[6], /^Linked to RF-57 \(same defect, counted once\)/);
-  assert.match(row('RF-99')[6], /^Blocking/);
+  assert.match(row('RF-98')[6], /^Closed \(RF-98, linked to RF-57/); // closed with RF-57 by #151, never counted separately
+  assert.match(row('RF-99')[6], /^Closed \(RF-99/); // Option B, #151
   assert.match(row('RF-100')[6], /^Blocking/);
-  assert.equal(row('RF-101')[6], 'Nonblocking, deferred');
+  assert.match(row('RF-101')[6], /^Closed \(RF-101/); // boundary stated and tested, #151
   for (const [id, re] of [['RF-96', /N-1/], ['RF-97', /N-2/], ['RF-98', /N-3/], ['RF-99', /N-4/], ['RF-100', /N-5/], ['RF-101', /N-6/]]) assert.match(row(id)[2], re);
   // findings that were not in scope keep their status
-  for (const id of ['RF-57', 'RF-58', 'RF-59', 'RF-60']) assert.match(row(id)[6], /^Blocking \(property chapters\)/);
+  for (const id of ['RF-58', 'RF-59', 'RF-60']) assert.match(row(id)[6], /^Blocking \(property chapters\)/);
   assert.equal(row('RF-95')[6], 'Nonblocking, deferred');
   const blocking = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
-  assert.equal(blocking, 15);
+  assert.equal(blocking, 13); // 13 after #151: RF-57 and RF-99 closed, RF-98 closed with RF-57, RF-100 still blocking
 });
 
 test('register: RF-59 and RF-60 carry the recomputed baseline and are not closed', () => {
