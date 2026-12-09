@@ -53,6 +53,9 @@ put(RA, "creator", "Internal disclosure governance data; approve only as interna
 put(RA, "creator", "Resolve is an optional module: Proposed and disabled in every preset; the reference model is not final approval.", "Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md")
 
 
+put(RA, "creator", "Unapproved B1 and B2 supplemental-subsistence mechanisms for a separate decision (DR-26); no rule, rate or entitlement is authorized.", "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md")
+
+
 def header(path):
     p = ROOT / path
     if path.endswith(".md"):

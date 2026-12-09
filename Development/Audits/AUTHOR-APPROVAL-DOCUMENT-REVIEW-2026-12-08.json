@@ -1,6 +1,6 @@
 {
  "status": "Review record; nothing is approved or promoted",
- "count": 60,
+ "count": 61,
  "documents": [
   {
    "path": "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md",
@@ -297,6 +297,14 @@
    "dependsOn": "energy basis for 26 foods; livestock date eligibility",
    "recommendation": "approve sections 5a and 5b; review livestock defaults",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval."
+  },
+  {
+   "path": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
+   "owner": "creator",
+   "decides": "proposed content",
+   "dependsOn": "playtest where it is a rule or GM aid",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Unapproved B1 and B2 supplemental-subsistence mechanisms for a separate decision (DR-26); no rule, rate or entitlement is authorized."
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",

@@ -3026,6 +3026,123 @@
   "desc": "DR-13 decision text changed"
  },
  {
+  "id": "M339",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(8), 5: D(12)}",
+  "new": "WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(8), 5: D(13)}",
+  "expect": "caught",
+  "desc": "level 5 wage changed in affordability"
+ },
+ {
+  "id": "M340",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "YEAR = D(365)",
+  "new": "YEAR = D(360)",
+  "expect": "caught",
+  "desc": "eating days changed"
+ },
+ {
+  "id": "M341",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "HOUSEHOLD_SHARE = D(\"0.40\")",
+  "new": "HOUSEHOLD_SHARE = D(\"0.35\")",
+  "expect": "caught",
+  "desc": "household share changed (scenario spare days)"
+ },
+ {
+  "id": "M342",
+  "file": "tools/integrity/wage_food_review.py",
+  "op": "replace",
+  "old": "ANCHOR = D(1)",
+  "new": "ANCHOR = D(\"1.1\")",
+  "expect": "caught",
+  "desc": "review anchor changed"
+ },
+ {
+  "id": "M343",
+  "file": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
+  "op": "replace",
+  "old": "Wage employment **alone** is not assumed to support an entire household",
+  "new": "Wage employment **alone** is assumed to support an entire household",
+  "expect": "caught",
+  "desc": "design intent reversed"
+ },
+ {
+  "id": "M344",
+  "file": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
+  "op": "replace",
+  "old": "no rule guarantees a landless character access to land",
+  "new": "every landless character has access to land",
+  "expect": "caught",
+  "desc": "landless access guarantee added"
+ },
+ {
+  "id": "M345",
+  "file": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
+  "op": "replace",
+  "old": "**RF-70 stays blocking**",
+  "new": "RF-70 is closed",
+  "expect": "caught",
+  "desc": "RF-70 closed in F20B"
+ },
+ {
+  "id": "M346",
+  "file": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
+  "op": "replace",
+  "old": "not** proof that those values are balanced",
+  "new": "is** proof that those values are balanced",
+  "expect": "caught",
+  "desc": "balance claim added"
+ },
+ {
+  "id": "M347",
+  "file": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
+  "op": "replace",
+  "old": "not authorized for implementation",
+  "new": "authorized for implementation",
+  "expect": "caught",
+  "desc": "F20C authorization claimed"
+ },
+ {
+  "id": "M348",
+  "file": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
+  "op": "replace",
+  "old": "**Mandatory, optional or occupation-dependent.**",
+  "new": "**Mandatory.**",
+  "expect": "caught",
+  "desc": "B1 question removed"
+ },
+ {
+  "id": "M349",
+  "file": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
+  "op": "replace",
+  "old": "a landless household of four needs about **1.84 cultivated acres**",
+  "new": "a landless household of four needs about **1.24 cultivated acres**",
+  "expect": "caught",
+  "desc": "B2 closing acres changed"
+ },
+ {
+  "id": "M350",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| consistency | F20A 8, F22G 5, F20B, DR-26 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "new": "| consistency | F20A 8, F22G 5, F20B, DR-26 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |",
+  "expect": "caught",
+  "desc": "RF-75 reclassified"
+ },
+ {
+  "id": "M351",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| completeness | F20B, F23A hiring, DR-26 | author decision with the B1/B2 proposals; no rule invented | Blocking (property chapters); blocks economic-system validation |",
+  "new": "| completeness | F20B, F23A hiring, DR-26 | author decision with the B1/B2 proposals; no rule invented | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-76 downgraded"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
