@@ -242,3 +242,21 @@ The following public historical events stand on their own. The existing Blackbox
 - Elections: [UNDP, 2024 Super Year for Elections](https://www.undp.org/super-year-elections).
 - Climate observations and negotiations: [WMO 2024 temperature assessment](https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level) and [UN COP30 outcome](https://www.un.org/en/climatechange/cop30).
 - Trade policy and uncertainty: [IMF World Economic Outlook, October 2025](https://www.imf.org/en/Publications/WEO/Issues/2025/10/14/world-economic-outlook-october-2025).
+
+## GE06 — Core public Global Events reconciliation
+
+Reviewed the five periods in the [public manuscript](../Website/Core/GLOBAL-EVENTS.md) against the [public timeline](../Website/Core/HISTORICAL-TIMELINE.md) and the published-account companions. The manuscript contains 65 entries with Historical Significance callouts. Period introductions and closing syntheses are separate.
+
+| Period | Event entries | Reconciliation |
+| --- | ---: | --- |
+| GE01, 1962–1990 | 8 | Public Cold War context leads into German reunification and the early post-Cold War order. |
+| GE02, 1991–2000 | 10 | The Gulf War bridges 1990–1991. The 1998 Cindrix Market launch and Port Meridian dispute align with the timeline. |
+| GE03, 2001–2010 | 15 | The records petition follows the 1998 dispute. The 2004 Meridian Accords, later domestic reservations and the independent Pacific declaration remain separate developments. The real Indian Ocean tsunami is a separate event. |
+| GE04, 2011–2019 | 14 | The UK referendum precedes formal withdrawal in GE05. Crimea and the war beginning in 2014 precede the full-scale invasion in 2022. Harrowgate remains a contractor case within its approved public account. |
+| GE05, 2020–January 2026 | 18 | Real historical milestones and five fictional public events lead into January 2026. The public account leaves Orion unresolved and stops at the Core opening. |
+
+The companion timeline now distinguishes the 2004 Accords from subsequent debates and includes the Community Supply Autonomy Review, Sovereignty Reviews, Continuity Exit Demonstrations and Orion. It remains a chronological overview and retains locally significant entries such as the Heritage Ranch access controversy. The manuscript remains the source for full event prose.
+
+Public boundaries follow [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md), [HW-06](../Core/HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md) and [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md). Participation, reviews and misconduct are attributed only to the public scope recorded there. The existing disclosure regression now checks both website manuscripts and verifies that all five Global Events periods are present. The targeted vocabulary check supplements the editorial comparison.
+
+Website handoff: the production Core page currently includes GE01 and GE02. Prepare GE03 through GE05 from the public manuscript and update the live timeline from the reconciled public timeline when publishing. Verify the period filters and public copy on the deployed site.
