@@ -88,7 +88,8 @@ test('F20C is Proposed, unauthorized and lists the required questions', () => {
 test('DR-26 and RF-75 to RF-78 are recorded; RF-70 stays blocking', () => {
   assert.match(reg, /DR-26[^\n]*Author decision: Option A approved 2026-12-09[^\n]*not proof of balance; RF-70 stays blocking[^\n]*neither mechanism is authorized/);
   const B = /Blocking \(property chapters\); blocks economic-system validation \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 75: N, 76: B, 77: N, 78: N };
+  const C = /Closed \(DR-26C, 2026-12-09\) \|$/;
+  const cls = { 75: C, 76: C, 77: C, 78: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);
@@ -97,5 +98,5 @@ test('DR-26 and RF-75 to RF-78 are recorded; RF-70 stays blocking', () => {
   }
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Blocking \(property chapters\); blocks economic-system validation \|$/);
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-22 |')), /Dependent on human playtest \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(8[6-9]|9\d) /.test(l)).length, 0);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[3-9]) /.test(l)).length, 0);
 });

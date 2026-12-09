@@ -2636,17 +2636,19 @@
   },
   {
    "path": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
-   "minBytes": 7861,
+   "minBytes": 12433,
    "headings": [
-    "F20D Dead Zone Household Food Production Procedure (DR-26B)",
-    "1. What households the procedure must cover",
-    "2. The procedure (one year; use the F20 daily ration for shorter periods)",
-    "3. Verified acreage and the 1.84-acre case",
-    "4. Worked examples (four persons; all rations)",
-    "5. Tenant payment: what the sources say and do not say (RF-79)",
-    "6. Economic integration",
-    "7. Findings and status",
-    "8. Decisions needed to make the procedure executable"
+    "F20D Dead Zone Household Food Production Procedure",
+    "1. Time period and units",
+    "2. Records",
+    "3. Rules approved in DR-26C and where they apply",
+    "4. The household cycle (in order)",
+    "5. Acreage basis and the 1.84-acre verification",
+    "6. Worked results (four persons: two working members, two others; rations a year)",
+    "7. Time-budget finding (RF-86)",
+    "8. Economic integration",
+    "9. Findings and remaining dependencies",
+    "10. Approval questions"
    ]
   },
   {

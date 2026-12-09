@@ -74,20 +74,10 @@ test('the procedure creates no value, rate, share, rent or entitlement', () => {
   assert.match(f20a, /1 BVU is the reference value of a standard adult daily food ration/);
 });
 
-test('F20D is provisional documentation, not executable for tenants, with access not guaranteed', () => {
-  assert.match(doc, /^# F20D[^\n]*\n\nStatus: \*\*Proposed \(P\), not canonical; provisional documentation only \(DR-26B, 2026-12-09\)\.\*\*/);
-  assert.match(doc, /The procedure is not executable for tenants\*\* until the tenant payment rule \(RF-79\) is approved/);
-  assert.match(doc, /Access to a plot is permitted but not automatic or guaranteed/);
-  assert.match(doc, /No settlement is assumed to have plots, and no free land is granted/);
-  assert.match(doc, /1\.84 is a verification case, not a household allocation/);
-  assert.match(doc, /No emergency aid, free food or guaranteed employment is invented, and neither example succeeds/);
-  assert.match(doc, /wages buy 399; \*\*unmet 1061\*\* a year/);
-  assert.match(doc, /\*\*unmet 1460\*\* a year/);
-  assert.match(doc, /Smallest rule proposed for approval \(not adopted\)/);
-  assert.match(doc, /RF-70 stays \*\*blocking\*\*/);
-  assert.match(doc, /RF-76 stays \*\*blocking\*\*/);
-  assert.match(doc, /Passing tests shows structure; it does not show landless, tenant or mixed households are playable/);
-  for (const h of ['Food requirement', 'Stored food and purchases', 'Deficit', 'Tenant obligation', 'Cultivated acreage', 'Labor', 'Year ledger', 'Shortage and insufficient land or labor']) assert.ok(doc.includes(`**${h}`), h);
+test('F20D keeps the verification case and the basis explanation', () => {
+  assert.match(doc, /1\.84-acre verification/);
+  assert.match(doc, /that mixed two definitions of the diet weights/);
+  assert.match(doc, /562\.9 net rations an acre/);
 });
 
 test('B1 stays deferred in F20C and DR-26B is recorded', () => {
@@ -96,16 +86,14 @@ test('B1 stays deferred in F20C and DR-26B is recorded', () => {
   assert.match(reg, /DR-26B \(2026-12-09\): B2 household production approved as the preferred mechanism, B1 deferred[^\n]*RF-70 and RF-76 stay blocking/);
 });
 
-test('RF-79 to RF-85 are recorded with classes; RF-70 and RF-76 stay blocking', () => {
-  const B = /Blocking \(property chapters\); blocks economic-system validation \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 79: B, 80: N, 81: N, 82: B, 83: N, 84: N, 85: N };
+test('RF-79 to RF-85 were reassessed by DR-26C: closed or retained as recorded', () => {
+  const C = /Closed \(DR-26C, 2026-12-09\) \|$/, N = /Nonblocking, deferred \|$/;
+  const cls = { 79: C, 80: C, 81: C, 82: C, 83: N, 84: C, 85: C };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);
     assert.match(row, re);
-    assert.match(row, /unresolved for final publication review/);
   }
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-79 |')), /253\.3 rations an acre under a harvest share and 193\.7 under a fixed 144/);
-  for (const n of [70, 76]) assert.match(rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`)), B);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(8[6-9]|9\d) /.test(l)).length, 0);
+  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Blocking \(property chapters\); blocks economic-system validation \|$/);
 });
