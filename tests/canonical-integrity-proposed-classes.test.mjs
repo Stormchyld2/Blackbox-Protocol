@@ -18,7 +18,7 @@ test('every proposed document is classified exactly once, into one of the six cl
 
 test('nothing is promoted without authority: approved canonical needs an approval recorded in the document itself', () => {
   const ac = Object.entries(full.documents).filter(([, v]) => v.class === 'approved_canonical');
-  assert.equal(ac.length, 9);
+  assert.equal(ac.length, 10);
   for (const [p, v] of ac) assert.match(v.headerEvidence, /approved|decisions below are approved/i, p);
   for (const [p, v] of Object.entries(full.documents)) if (/Proposed \(P\)/.test(v.headerEvidence)) assert.notEqual(v.class, 'approved_canonical', p);
 });
@@ -26,7 +26,7 @@ test('nothing is promoted without authority: approved canonical needs an approva
 test('rejections need a creator ruling (none), superseded needs the authority index, and the pinned counts hold', () => {
   const s = full.summary;
   assert.equal(s.rejected, 0);
-  assert.deepEqual([s.approved_canonical, s.requires_reconciliation, s.requires_author_approval, s.superseded, s.reference_only], [9, 4, 62, 3, 4]);
+  assert.deepEqual([s.approved_canonical, s.requires_reconciliation, s.requires_author_approval, s.superseded, s.reference_only], [10, 4, 62, 3, 4]);
   const idx = readFileSync('World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md', 'utf8');
   for (const [p, v] of Object.entries(full.documents)) if (v.class === 'superseded') assert.ok(idx.includes(p.split('/').pop()), p);
 });

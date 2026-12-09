@@ -4645,5 +4645,32 @@
   "new": "The 266 usable agricultural days (F20A) replace the 21.7-day conversion",
   "expect": "caught",
   "desc": "21.7 and 266 conflated"
- }
+ },
+{
+ "id": "M498",
+ "file": "data/visibility/h05-source-register.proposed.json",
+ "op": "replace",
+ "old": "\"classification\": \"gm_only\",\n      \"earliestYear\": null,\n      \"rawPublicExport\": false,\n      \"reason\": \"Creator-approved (2026-12-09)",
+ "new": "\"classification\": \"player_safe_candidate\",\n      \"earliestYear\": null,\n      \"rawPublicExport\": false,\n      \"reason\": \"Creator-approved (2026-12-09)",
+ "expect": "caught",
+ "desc": "corporate continuity matrix exposed as player-safe"
+},
+{
+ "id": "M499",
+ "file": "data/visibility/h05-source-register.proposed.json",
+ "op": "replace",
+ "old": "\"path\": \"History/Shared/CORPORATE-CONTINUITY-MATRIX.md\"",
+ "new": "\"path\": \"History/Shared/CORPORATE-CONTINUITY-MATRIX-X.md\"",
+ "expect": "caught",
+ "desc": "corporate continuity matrix omitted from the source register"
+},
+{
+ "id": "M500",
+ "file": "tools/integrity/proposed_classes.py",
+ "op": "replace",
+ "old": "put(AC, \"creator\", \"Header: creator-approved cross-era corporate",
+ "new": "put(RA, \"creator\", \"Header: creator-approved cross-era corporate",
+ "expect": "caught",
+ "desc": "corporate continuity matrix downgraded from approved_canonical"
+}
 ]
