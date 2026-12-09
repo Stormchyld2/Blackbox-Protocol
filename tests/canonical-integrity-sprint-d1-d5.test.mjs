@@ -107,9 +107,10 @@ test('Block 5: survival and equipment procedures keep the approved deprivation c
   const f17 = readFileSync('Rules/World-Systems/F17-Equipment-and-Inventory.md', 'utf8');
   const b5 = f20.split('## Block 5: survival at the table')[1];
   assert.ok(b5, 'Block 5 section exists');
-  // the approved deprivation reference (two ticks a shortage day, 3 and 5 stamina, water 4/6/10, food 8/14/42) is untouched
-  assert.match(f20, /full demand adds zero; half to less than full adds one and costs 3 stamina; below half adds two and costs 5/);
-  assert.match(f20, /Water thresholds 4\/6\/10 and food 8\/14\/42/);
+  // Block 6: the Standard summary now points to the approved DESIGN-NOTES 7.3 lookup (RF-102)
+  assert.match(f20, /half a ration or more counts as supplied/);
+  assert.match(f20, /thresholds water 2\/3\/5 days and food 4\/7\/21 days; flat 5 stamina per unmet category per day/);
+  assert.doesNotMatch(f20, /half to less than full adds one and costs 3 stamina/);
   assert.match(b5, /At each day boundary subtract one day of food and one of water/);
   assert.match(b5, /run the deprivation lookup above once for that category and day/);
   assert.match(b5, /Routine\*: the character is qualified[^.]*no roll/);
@@ -118,4 +119,79 @@ test('Block 5: survival and equipment procedures keep the approved deprivation c
   assert.match(b5, /Core:\* ordinary food, water, shelter and services are covered by the lifestyle/);
   assert.match(f17, /One record per item/);
   for (const keep of ['ammunition spent', 'weapon and armor condition', 'medical supplies', 'fuel', 'power sources', 'valuable materials']) assert.ok(f17.includes(keep), keep);
+});
+
+const b6 = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/block6_scenarios.py'], { encoding: 'utf8' }));
+const b6md = execFileSync('python3', ['-I', 'tools/integrity/block6_scenarios.py', '--markdown'], { encoding: 'utf8' }).trim();
+const b6doc = readFileSync('Development/Audits/BLOCK6-INTEGRATION-2026-12-09.md', 'utf8');
+
+test('Block 6: Core scenario spends and updates correctly', () => {
+  assert.equal(b6.core.state.cash, '$463.01');
+  assert.equal(b6.core.state.bank, '$2900');
+  assert.equal(b6.core.state['water counter'], 1);
+  assert.deepEqual([b6.core.rolls, b6.core.calcs, b6.core.lookups, b6.core.records_n, b6.core.gm_decisions], [1, 10, 5, 6, 3]);
+  assert.ok(b6.core.log.some(([, t]) => t.includes('900') && t.includes('2900')));
+  assert.ok(b6.core.log.some(([, t]) => t.includes('capacity 0')));
+});
+
+test('Block 6: Signal Lost prices in dollars, applies the market factor once, pays in cash or barter', () => {
+  assert.equal(b6.signalLost.state.cash, '$353.76');
+  assert.ok(b6.signalLost.log.some(([, t]) => t.includes('3699 cents x 1.25') && t.includes('4624 cents')));
+  assert.ok(b6.signalLost.log.some(([s]) => s.startsWith('Barter')));
+  assert.deepEqual([b6.signalLost.rolls, b6.signalLost.calcs, b6.signalLost.lookups, b6.signalLost.records_n, b6.signalLost.gm_decisions], [2, 6, 6, 6, 5]);
+});
+
+test('Block 6: Dead Zone carries by band, counts deprivation by the Standard lookup, builds in stages', () => {
+  assert.equal(b6.deadZone.state['water counter'], 2);
+  assert.equal(b6.deadZone.state['house days'], '31.2');
+  const t = b6.deadZone.log.map(([, x]) => x).join('\n');
+  assert.match(t, /C = 33\.07 lb/);
+  assert.match(t, /C' = 34\.72 lb/);
+  assert.match(t, /Unencumbered/);
+  assert.match(t, /counter 2 \(Deprived\)/);
+  assert.match(t, /scale 8, crew 8/);
+  assert.match(t, /services D100 94 failure/);
+  assert.deepEqual([b6.deadZone.rolls, b6.deadZone.calcs, b6.deadZone.lookups, b6.deadZone.records_n, b6.deadZone.gm_decisions], [7, 6, 5, 8, 5]);
+  for (const e of [b6.core, b6.signalLost, b6.deadZone]) assert.equal(e.software, false);
+});
+
+test('Block 6: report embeds the executed scenarios and records the closed F20 finding and the open ration-mass gap; canonical text unchanged by it', () => {
+  assert.ok(b6doc.includes(b6md));
+  assert.match(b6doc, /\| Closed \| F20 Standard half-ration/);
+  assert.match(b6doc, /RF-103/);
+  assert.match(b6doc, /Status: \*\*noncanonical verification report/);
+  const f20 = readFileSync('Rules/World-Systems/F20-Survival-and-Resources.md', 'utf8');
+  assert.match(f20, /DESIGN-NOTES 7\.3 governs daily deprivation/);
+});
+
+test('Block 6 correction: Standard deprivation is stated once, identically, in F20, GM-09 and F28, and matches the DESIGN-NOTES 7.3 lookup', () => {
+  const dn = readFileSync('Development/DESIGN-NOTES.md', 'utf8');
+  assert.match(dn, /half a ration or more counts as supplied\); every 4 consecutive fully supplied days remove 1 counted day; thresholds are the table above; flat 5 stamina per unmet category per day/);
+  const gm9 = readFileSync('Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md', 'utf8');
+  const f28 = readFileSync('Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md', 'utf8');
+  const f20 = readFileSync('Rules/World-Systems/F20-Survival-and-Resources.md', 'utf8');
+  for (const [name, t] of [['F20', f20], ['GM-09', gm9], ['F28', f28]]) {
+    assert.doesNotMatch(t, /8\/14\/42|4\/6\/10|half to less than full adds one|half-to-less-than-full demand adds one/, name);
+    assert.match(t, /half a ration or more counts as supplied/, name);
+    assert.match(t, /flat 5 stamina per unmet category per day/, name);
+  }
+  assert.match(f20, /Advanced\/Simulation retain fractional accounting/);
+  const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8');
+  assert.match(rf, /\| RF-102 \|[^\n]*\| Closed \(Block 6, 2026-12-09\) \|/);
+});
+
+test('Block 6: Advanced load counts carried food and water by existing catalogue masses only; the missing ration mass is a recorded gap', () => {
+  const enc = readFileSync('Mechanics/Equipment-and-Economy/F17' + 'A-Carry-Capacity-and-Encumbrance.md', 'utf8');
+  assert.match(enc, /Carried food and water count toward Advanced and Simulation load/);
+  assert.match(enc, /using only existing approved mass values/);
+  assert.match(enc, /No ration-unit mass is defined/);
+  assert.match(enc, /the GM does not invent one/);
+  assert.match(enc, /Standard is unchanged: it counts items, not pounds/);
+  const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8');
+  assert.match(rf, /\| RF-103 \|[^\n]*\| Nonblocking, deferred \|/);
+  const cat = JSON.parse(readFileSync('World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json', 'utf8')).products;
+  const m = Object.fromEntries(cat.map((p) => [p.id, p.weight_oz]));
+  assert.equal(m['SKU-EQ-077'], 32);
+  assert.equal(m['EXP-0650'], 17);
+  assert.ok(!cat.some((p) => /ration unit/i.test(p.name || '')), 'no ration-unit mass record exists');
 });

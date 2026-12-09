@@ -11,7 +11,7 @@ test('GM references preserve current canonical rulings',()=>{
  ['GM-04-STRESS-AND-PSYCHOLOGICAL-PRESSURE-REFERENCE.md',/max\(1, ceil\(P\/2\)\)/],
  ['GM-07-SOCIAL-INTERACTION-REFERENCE.md',/procedure owner-approved; unreviewed granular values proposed/],
  ['GM-08-TRAVEL-AND-EXERTION-REFERENCE.md',/Four 15-minute Steady segments cost 2 total/],
- ['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md',/Water thresholds 4\/6\/10 ticks; food 8\/14\/42 ticks/],
+ ['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md',/flat 5 stamina per unmet category per day/],
  ['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md',/F17A effective capacity/],
  ['GM-10-ECONOMY-SCARCITY-AND-MONTHLY-FINANCES.md',/Optional business demand/],
  ['GM-10-ECONOMY-SCARCITY-AND-MONTHLY-FINANCES.md',/Unified monthly finance reminder/],

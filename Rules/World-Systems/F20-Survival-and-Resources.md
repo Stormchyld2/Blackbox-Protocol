@@ -37,7 +37,7 @@ F17 remains the sole physical stock authority; F20 resource records reference it
 **Open gates remain:** actual simultaneous writers and durable atomicity, lot quality adjudication and expiry, partial-day/party-size scheduling, calibrated yields and demand, production provenance, production integration, and F36 human tabletop testing. F21 reference verification may proceed without declaring those completed.
 
 ## Current deprivation reference (2026-11-30 balance revision)
-DESIGN-NOTES 7.3 governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Standard uses integer shortage ticks (two per shortage day): full demand adds zero; half to less than full adds one and costs 3 stamina; below half adds two and costs 5. Four consecutive full days remove two ticks. Water thresholds 4/6/10 and food 8/14/42. Advanced/Simulation retain fractional accounting. See GM-09. Playtest required.
+DESIGN-NOTES 7.3 governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Standard uses the approved whole-day lookup in DESIGN-NOTES 7.3 (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Advanced/Simulation retain fractional accounting. See GM-09. Playtest required.
 
 ## Block 5: survival at the table (author direction 2026-12-09)
 Standard procedure. It uses the approved one ration of food and one of water per character per eligible day and the current deprivation lookup above; no value, threshold or consequence changes.

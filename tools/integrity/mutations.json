@@ -5383,5 +5383,86 @@
   "new": "*Dead Zone:* days of food and water are never tracked",
   "expect": "caught",
   "desc": "Block 5 Dead Zone survival tracking removed"
+ },
+ {
+  "id": "M579",
+  "file": "tools/integrity/block6_scenarios.py",
+  "op": "replace",
+  "old": "clinic = FC.operational(D(10), D(6), D(4), utility_ok=False)\n    log.append((\"Clinic that needs power",
+  "new": "clinic = FC.operational(D(10), D(6), D(4), utility_ok=True)\n    log.append((\"Clinic that needs power",
+  "expect": "caught",
+  "desc": "Block 6: Core outage clinic keeps capacity"
+ },
+ {
+  "id": "M580",
+  "file": "tools/integrity/block6_scenarios.py",
+  "op": "replace",
+  "old": "band(cw, (2, 3, 5))",
+  "new": "band(cw, (3, 4, 5))",
+  "expect": "caught",
+  "desc": "Block 6: wrong water deprivation threshold"
+ },
+ {
+  "id": "M581",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "market prices, limits and the F18C procedure are quoted in dollars, while payment may be any accepted currency",
+  "new": "dollars only; payment may be any accepted currency",
+  "expect": "caught",
+  "desc": "Block 6: Signal Lost payment rule reverted to dollars only"
+ },
+ {
+  "id": "M582",
+  "file": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
+  "op": "replace",
+  "old": "If the crafter has the competency, the tools and the materials, and",
+  "new": "If the crafter has the tools and the materials, and",
+  "expect": "caught",
+  "desc": "Block 6: routine work competency gate removed"
+ },
+ {
+  "id": "M583",
+  "file": "Rules/World-Systems/F17-Equipment-and-Inventory.md",
+  "op": "replace",
+  "old": "*What stays tracked:* ammunition spent, weapon and armor condition",
+  "new": "*What stays tracked:* weapon and armor condition",
+  "expect": "caught",
+  "desc": "Block 6: ammunition removed from tracked items"
+ },
+ {
+  "id": "M584",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "(half a ration or more counts as supplied); every four",
+  "new": "(half to less than full adds one and costs 3 stamina); every four",
+  "expect": "caught",
+  "desc": "Block 6: F20 Standard half-ration rule reverted"
+ },
+ {
+  "id": "M585",
+  "file": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
+  "op": "replace",
+  "old": "flat 5 stamina per unmet category per day.",
+  "new": "flat 3 stamina per unmet category per day.",
+  "expect": "caught",
+  "desc": "Block 6: GM-09 Standard stamina changed"
+ },
+ {
+  "id": "M586",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "using only existing approved mass values",
+  "new": "using a mass the GM sets",
+  "expect": "caught",
+  "desc": "Block 6: Advanced food and water mass invented"
+ },
+ {
+  "id": "M587",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "the GM does not invent one",
+  "new": "the GM sets one",
+  "expect": "caught",
+  "desc": "Block 6: ration mass gap no longer recorded"
  }
 ]
