@@ -17,8 +17,8 @@ const EXPECT = {
   'water distribution, trenched': [0.6, 500, 'G-043', 3],
   'latrine pit and shelter': [24, 1, 'G-041', 2],
   'septic or sanitation system': [80, 1, 'G-043', 4],
-  'small power installation': [40, 3, 'G-043', 4],
-  'power wiring run': [0.1, 300, 'G-043', 3],
+  'small power installation': [40, 3, 'G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power)', 4],
+  'power wiring run': [0.1, 300, 'G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power)', 3],
   'gravel track or road': [0.6, 500, 'G-050', 2],
   'post-and-rail fence': [0.3, 1000, 'G-041', 1],
 };
@@ -66,8 +66,8 @@ test('every competency named in the review exists in the registry under its reco
   for (const [id, n] of Object.entries(names)) assert.ok(comp.includes(`| ${id} | ${n} |`), id);
   assert.ok(mats.includes('"id": "DZ-G-051"') && mats.includes('"name": "Dry stone construction"'));
   for (const v of Object.values(m.infrastructureCompetencyReview)) for (const id of v.registryCandidates) assert.ok(id in names, id);
-  assert.equal(m.infrastructureCompetencyReview['small power installation'].assessment, 'mismatch');
-  assert.equal(m.infrastructureCompetencyReview['power wiring run'].assessment, 'mismatch');
+  assert.equal(m.infrastructureCompetencyReview['small power installation'].assessment, 'remapped (D1)');
+  assert.equal(m.infrastructureCompetencyReview['power wiring run'].assessment, 'remapped (D1)');
   assert.equal(m.infrastructureCompetencyReview['hand-dug well, lined'].leadCompetency, 'G-043 or DZ-G-051');
   for (const [k, v] of Object.entries(m.infrastructureCompetencyReview)) assert.ok(doc.includes(`| ${k} |`) && doc.includes(v.note), k);
 });
@@ -83,7 +83,7 @@ test('material references are existing or Proposed records and no new material, 
 
 test('DR-08 and findings RF-38 to RF-43 are recorded with the required classes', () => {
   assert.match(reg, /DR-08[^\n]*Author decision: approved provisionally 2026-12-08, Option B[^\n]*not reconciled, gameplay-complete or publication-ready/);
-  const cls = { 38: /Nonblocking, deferred \|$/, 39: /Blocking \(property chapters\); does not block the provisional rate approval \|$/, 40: /Blocking \(property chapters\); does not block the provisional rate approval \|$/, 41: /Nonblocking, deferred \|$/, 42: /Nonblocking, deferred \|$/, 43: /Dependent on human playtest \|$/ };
+  const cls = { 38: /Nonblocking, deferred \|$/, 39: /Closed \(D1, 2026-12-09\) \|$/, 40: /Closed \(D1, 2026-12-09\) \|$/, 41: /Nonblocking, deferred \|$/, 42: /Nonblocking, deferred \|$/, 43: /Dependent on human playtest \|$/ };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);

@@ -1021,7 +1021,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
-   "minBytes": 25396,
+   "minBytes": 29441,
    "headings": [
     "F22D — Construction scale extension and facility mapping (PROPOSED, D7)",
     "1. Extension of the approved ladder",
@@ -1037,8 +1037,10 @@
     "6.3b N-1: crew maximum follows the era-read scale (author direction 2026-12-09)",
     "6.4 Infrastructure without floor area",
     "6.4a Infrastructure rates: author decision DR-08, worked examples and findings",
+    "6.4b Competency mapping: author decision D1 (2026-12-09)",
     "6.5 DESIGN-NOTES 7.4 reconciliation",
-    "6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)"
+    "6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)",
+    "6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)"
    ]
   },
   {
@@ -2693,7 +2695,7 @@
   },
   {
    "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
-   "minBytes": 13320,
+   "minBytes": 14563,
    "headings": [
     "F22C — Property maintenance, deterioration, damage and renovation",
     "1. Five kinds of cost, kept apart",
@@ -2705,6 +2707,7 @@
     "6. Consumables and damage",
     "6a. Building repair by condition step (RF-100, PROPOSED; author direction 2026-12-09)",
     "6b. Damage event record and classification (RF-100, approved by the author 2026-12-09: recorded event outcomes, no event table)",
+    "6c. Depreciation and upkeep are distinct funds (RF-58, approved D5, 2026-12-09)",
     "7. Eras"
    ]
   },
@@ -2724,7 +2727,7 @@
   },
   {
    "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
-   "minBytes": 9076,
+   "minBytes": 12559,
    "headings": [
     "F22F — Facility service capacity (PROPOSED)",
     "1. Rule",
@@ -2733,12 +2736,13 @@
     "4. Installed units for the 14 mapped facilities",
     "5. Worked checks",
     "6. Open decisions",
-    "7. Author decision DR-10 and recorded findings (2026-12-09)"
+    "7. Author decision DR-10 and recorded findings (2026-12-09)",
+    "8. Author decisions D3 and D4 (2026-12-09)"
    ]
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 33403,
+   "minBytes": 34571,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",
@@ -2756,6 +2760,55 @@
     "12. N-2: residential upkeep and the household maintenance allowance (author direction 2026-12-09)",
     "13. Building materials basis (RF-57 and RF-98, author direction 2026-12-09)",
     "14. Core lease accounting (RF-99, Option B, author direction 2026-12-09)",
+    "15. Depreciation and upkeep reconciliation (RF-58, approved D5, 2026-12-09)",
+    "16. Block 2: assigned basic living replaces standardized residential rent and affordability (author direction 2026-12-09)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+   "minBytes": 34571,
+   "headings": [
+    "F22G — Property valuation and rental reference procedures (PROPOSED)",
+    "1. What this covers and what it keeps",
+    "2. Inputs, each from a recorded source",
+    "3. Wages used",
+    "4. Valuation and rental reference",
+    "5. Dead Zone land use value",
+    "6. Findings",
+    "7. Open decisions",
+    "8. Author decision DR-11 and recorded findings (2026-12-09)",
+    "9. Author decision DR-12: Core wage mapping (2026-12-09)",
+    "9a. Author decisions RF-62 and RF-64: reference wage table and Signal Lost inheritance (2026-12-09, Option B)",
+    "10. Author decision DR-13: Dead Zone land value (2026-12-09)",
+    "11. Author decision RF-08: Core and Signal Lost land quote (2026-12-09, Option A)",
+    "12. N-2: residential upkeep and the household maintenance allowance (author direction 2026-12-09)",
+    "13. Building materials basis (RF-57 and RF-98, author direction 2026-12-09)",
+    "14. Core lease accounting (RF-99, Option B, author direction 2026-12-09)",
+    "15. Depreciation and upkeep reconciliation (RF-58, approved D5, 2026-12-09)",
+    "16. Block 2: assigned basic living replaces standardized residential rent and affordability (author direction 2026-12-09)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+   "minBytes": 34571,
+   "headings": [
+    "F22G — Property valuation and rental reference procedures (PROPOSED)",
+    "1. What this covers and what it keeps",
+    "2. Inputs, each from a recorded source",
+    "3. Wages used",
+    "4. Valuation and rental reference",
+    "5. Dead Zone land use value",
+    "6. Findings",
+    "7. Open decisions",
+    "8. Author decision DR-11 and recorded findings (2026-12-09)",
+    "9. Author decision DR-12: Core wage mapping (2026-12-09)",
+    "9a. Author decisions RF-62 and RF-64: reference wage table and Signal Lost inheritance (2026-12-09, Option B)",
+    "10. Author decision DR-13: Dead Zone land value (2026-12-09)",
+    "11. Author decision RF-08: Core and Signal Lost land quote (2026-12-09, Option A)",
+    "12. N-2: residential upkeep and the household maintenance allowance (author direction 2026-12-09)",
+    "13. Building materials basis (RF-57 and RF-98, author direction 2026-12-09)",
+    "14. Core lease accounting (RF-99, Option B, author direction 2026-12-09)",
+    "15. Depreciation and upkeep reconciliation (RF-58, approved D5, 2026-12-09)",
     "16. Block 2: assigned basic living replaces standardized residential rent and affordability (author direction 2026-12-09)"
    ]
   },

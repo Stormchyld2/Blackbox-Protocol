@@ -1,0 +1,70 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+
+const py = (f) => JSON.parse(execFileSync('python3', ['-I', `tools/integrity/${f}`], { encoding: 'utf8' }));
+const f22d = readFileSync('Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md', 'utf8');
+const f22f = readFileSync('Rules/World-Systems/F22F-Facility-Service-Capacity.md', 'utf8');
+const f22c = readFileSync('Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md', 'utf8');
+const f22g = readFileSync('Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md', 'utf8');
+const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8');
+const cls = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} |`)).split('|')[6].trim();
+
+test('D1: electrical items lead by G-071, SL-G-011 or DZ-G-047; excavation is general labor under the lead', () => {
+  const c = py('construction_crew.py');
+  for (const k of ['small power installation', 'power wiring run']) {
+    assert.match(c.infrastructure[k].leadCompetency, /G-071.*DZ-G-047.*SL-G-011/);
+    assert.doesNotMatch(c.infrastructure[k].leadCompetency, /G-043/);
+  }
+  assert.match(f22d, /Excavation and grading are general labor under the designated lead/);
+  assert.match(f22d, /DZ-G-019 Manual well maintenance \(well\), DZ-G-022 Composting sanitation \(latrine pit\) and DZ-G-053 Community road maintenance/);
+});
+
+test('D2: generic classes are the Dead Zone base with era factors and ladder crews; wall hours declared once; conflicts reported', () => {
+  const m = py('size_class_reconcile.py');
+  const exp = { Small: [['16', 3, 2], ['28', 4, 2], ['40', 4, 2]], Medium: [['164', 6, 4], ['280', 6, 4], ['400', 6, 4]], Large: [['820', 7, 6], ['1400', 8, 8], ['2000', 8, 8]], Major: [['3280', 9, 12], ['5600', 9, 12], ['8000', 9, 12]] };
+  for (const [k, rows] of Object.entries(exp)) ['Core', 'Signal Lost', 'Dead Zone'].forEach((era, i) => {
+    const r = m.genericEra[k][era];
+    assert.deepEqual([r.hours, r.scale, r.crew], rows[i], `${k} ${era}`);
+  });
+  assert.match(f22d, /declared once\*\*, before work begins/);
+  assert.match(f22d, /no crew above 20 exists/);
+  assert.match(f22d, /DESIGN-NOTES 7\.4 prints crew 6, 12 and 30/);
+  assert.match(cls('RF-44'), /^Closed \(D2/); assert.match(cls('RF-45'), /^Closed \(D2/); assert.match(cls('RF-47'), /^Blocking/);
+});
+
+test('D3: closed utility list, need table, demand for the six rated services only; zero capacity only for needed utilities', () => {
+  const d = py('facility_capacity.py').d3;
+  assert.deepEqual(d.utilities, ['water', 'sanitation', 'power']);
+  assert.deepEqual(Object.keys(d.ratedServices), ['water', 'sanitation', 'food', 'healthcare', 'education', 'workshops']);
+  assert.deepEqual(d.examples.population50, { water: '5', sanitation: '5', food: '5' });
+  assert.equal(d.examples.educationStudents20, '4');
+  assert.deepEqual(d.examples.noDemand, ['storage', 'power', 'livestock', 'residential', 'transport']);
+  assert.equal(d.examples.clinicNoWaterOperational, '0');
+  assert.equal(d.examples.clinicWithUtilities, '4');
+  assert.deepEqual(d.examples.storageNeeds, []);
+  assert.match(f22f, /Utilities are exactly \*\*water, sanitation and power\*\*/);
+  for (const id of ['RF-49', 'RF-53', 'RF-54']) assert.match(cls(id), /^Closed \(D3/);
+});
+
+test('D4 exception stated; the 38 storage figure is unchanged; RF-50 stays blocking', () => {
+  assert.match(f22f, /Explicit minimum-one-unit exception \(D4, approved 2026-12-09\)/);
+  assert.match(f22f, /\| warehouse \| 3000 \| storage 38; transport 1 \|/);
+  assert.equal(py('facility_capacity.py').facilities.warehouse.functions.storage.installedUnits, '38');
+  assert.match(cls('RF-50'), /^Blocking/);
+});
+
+test('D5: depreciation funds renovation, upkeep funds routine maintenance, life assumes full maintenance; RF-58 closed; no rent changes', () => {
+  assert.match(f22c, /Depreciation funds renovation\.\*\*/);
+  assert.match(f22c, /The service life assumes full required maintenance\./);
+  assert.match(f22g, /depreciation \(value ÷ service life\) funds renovation and replacement; upkeep funds routine maintenance/);
+  assert.match(cls('RF-58'), /^Closed \(D5/);
+  const rent = py('rent_reference_review.py');
+  assert.ok(JSON.stringify(rent).includes('68.6'));
+});
+
+test('register after the sprint closures: 2 blocking (RF-47, RF-50)', () => {
+  const b = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|')[6].trim().startsWith('Blocking')).map((l) => l.split('|')[1].trim());
+  assert.deepEqual(b, ['RF-47', 'RF-50']);
+});

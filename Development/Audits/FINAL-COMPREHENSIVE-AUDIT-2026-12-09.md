@@ -27,7 +27,8 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 - Document classes: 84 Proposed or audit-owned documents, 10 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 5 reference-only, 0 unclassified.
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
 - Regression: full node suite passes; the mutation harness holds 574 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
-- Findings register: 101 rows; 10 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 28 closed by decision.
+- Findings register: 101 rows; 2 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 36 closed by decision.
+- Findings register: 101 rows; 2 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 36 closed by decision.
 
 ## 7. Authority, era applicability and executability
 No wage, yield, food price, land value or construction cost was changed in this block. Signal Lost stays dollars only; Dead Zone BVU is never derived from dollars; classified history stays out of player-facing text. The household cycle, the shared labor budget and the labor-supported-area rule are executable end to end (tool, tests, mutations), which demonstrates structure, not that the household economy is balanced.
@@ -61,3 +62,4 @@ Addendum 2026-12-09 (property economics, #151): RF-57 (with RF-98, counted once)
 Addendum 2026-12-09 (RF-100, #152): closed. Damage events resolve into a recorded condition by objective layer criteria (F22C 6b), with no event table, no automatic salvage, repair and reconstruction executing and the path tested. RF-101 pro rata accounting is confirmed. Blocking findings: 12.
 
 Addendum 2026-12-09 (Block 2 simplification): RF-59 and RF-60 are closed because the standardized Dead Zone residential rent and affordability requirement was removed (F22G 16). 10 blocking findings remain. Earlier statements that they were blocking describe the state before that decision.
+Addendum 2026-12-09 (rules completion sprint): RF-39, RF-40 (D1), RF-44, RF-45 (D2), RF-49, RF-53, RF-54 (D3) and RF-58 (D5) are closed by the author's decisions (F22D 6.4b and 6.5b, F22F 8, F22C 6c, F22G 15). 2 blocking findings remain after Block 2: RF-47 (reported crew and ladder conflicts) and RF-50 (warehouse storage figure awaiting numerical approval). Earlier statements in this report that these eight were blocking describe the state before those decisions.

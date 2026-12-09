@@ -150,7 +150,7 @@
   "file": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
   "op": "replace",
   "old": "## Amendment history (moved)",
-  "new": "## Canonical D100 reconciliation audit \u2014 2026-11-25\n\n## Amendment history (moved)",
+  "new": "## Canonical D100 reconciliation audit — 2026-11-25\n\n## Amendment history (moved)",
   "expect": "caught",
   "desc": "restore a moved heading into active F21"
  },
@@ -158,8 +158,8 @@
   "id": "M19",
   "file": "Rules/README.md",
   "op": "replace",
-  "old": "# Blackbox Protocol \u2014 rules document index",
-  "new": "# Blackbox Protocol \u2014 rules document index\n\n**Status:** proposed draft",
+  "old": "# Blackbox Protocol — rules document index",
+  "new": "# Blackbox Protocol — rules document index\n\n**Status:** proposed draft",
   "expect": "caught",
   "desc": "a document becomes proposed without a register entry"
  },
@@ -230,8 +230,8 @@
   "id": "M27",
   "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
   "op": "replace",
-  "old": "4\u20136 severe, 7+ critical",
-  "new": "4\u20135 severe, 6+ critical",
+  "old": "4–6 severe, 7+ critical",
+  "new": "4–5 severe, 6+ critical",
   "expect": "caught",
   "desc": "change injury severity thresholds"
  },
@@ -1295,7 +1295,7 @@
   "id": "M145",
   "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
   "op": "replace",
-  "old": "**operational = min(installed \u00d7 condition \u00d7 operating time, staffing-supported, input-supported); 0 if a needed utility is absent.**",
+  "old": "**operational = min(installed × condition × operating time, staffing-supported, input-supported); 0 if a needed utility is absent.**",
   "new": "**operational = installed.**",
   "expect": "caught",
   "desc": "Rule doc reverts to installed capacity only"
@@ -2417,10 +2417,16 @@
   "id": "M269",
   "file": "tools/integrity/construction_crew.py",
   "op": "replace",
-  "old": "(\"kW installed\", D(40), \"G-043\", 4,",
-  "new": "(\"kW installed\", D(40), \"G-071\", 4,",
+  "old": "(\"kW installed\", D(40), \"G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power)\", 4,",
+  "new": "(\"kW installed\", D(40), \"G-043\", 4,",
   "expect": "caught",
-  "desc": "power installation competency remapped"
+  "desc": "power installation competency remapped",
+  "history": {
+   "class": "A",
+   "originalOld": "(\"kW installed\", D(40), \"G-043\", 4,",
+   "originalNew": "(\"kW installed\", D(40), \"G-071\", 4,",
+   "reason": "D1 (2026-12-09) remapped the power installation lead competency to G-071, DZ-G-047 or SL-G-011; same defect: the lead competency of the power installation altered (now reverted to G-043)"
+  }
  },
  {
   "id": "M270",
@@ -2435,10 +2441,16 @@
   "id": "M271",
   "file": "tools/integrity/construction_crew.py",
   "op": "replace",
-  "old": "\"power wiring run\": (\"mismatch\"",
+  "old": "\"power wiring run\": (\"remapped (D1)\"",
   "new": "\"power wiring run\": (\"consistent\"",
   "expect": "caught",
-  "desc": "wiring mismatch finding removed"
+  "desc": "wiring mismatch finding removed",
+  "history": {
+   "class": "A",
+   "originalOld": "\"power wiring run\": (\"mismatch\"",
+   "originalNew": "\"power wiring run\": (\"consistent\"",
+   "reason": "Rules completion sprint closures (D1, D2, D3, D5, 2026-12-09) changed the register row or mapping text; retargeted to the same defect class (the finding's recorded status altered), no weakening"
+  }
  },
  {
   "id": "M272",
@@ -2471,10 +2483,16 @@
   "id": "M275",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| Blocking (property chapters); does not block the provisional rate approval |\n| RF-40",
+  "old": "| Closed (D1, 2026-12-09) |\n| RF-40",
   "new": "| Nonblocking, deferred |\n| RF-40",
   "expect": "caught",
-  "desc": "RF-39 reclassified nonblocking"
+  "desc": "RF-39 reclassified nonblocking",
+  "history": {
+   "class": "A",
+   "originalOld": "| Blocking (property chapters); does not block the provisional rate approval |\n| RF-40",
+   "originalNew": "| Nonblocking, deferred |\n| RF-40",
+   "reason": "Rules completion sprint closures (D1, D2, D3, D5, 2026-12-09) changed the register row or mapping text; retargeted to the same defect class (the finding's recorded status altered), no weakening"
+  }
  },
  {
   "id": "M276",
@@ -2561,19 +2579,31 @@
   "id": "M285",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| mapping | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Blocking (property chapters); does not block the DR-09 precedence approval |\n| RF-48",
-  "new": "| mapping | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-48",
+  "old": "awaiting the author | Blocking (property chapters); does not block the DR-09 precedence approval |\n| RF-48",
+  "new": "awaiting the author | Nonblocking, deferred |\n| RF-48",
   "expect": "caught",
-  "desc": "RF-47 reclassified"
+  "desc": "RF-47 reclassified",
+  "history": {
+   "class": "A",
+   "originalOld": "| mapping | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Blocking (property chapters); does not block the DR-09 precedence approval |\n| RF-48",
+   "originalNew": "| mapping | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-48",
+   "reason": "Rules completion sprint closures (D1, D2, D3, D5, 2026-12-09) changed the register row or mapping text; retargeted to the same defect class (the finding's recorded status altered), no weakening"
+  }
  },
  {
   "id": "M286",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| era application | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Blocking (property chapters)",
-  "new": "| era application | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Nonblocking, deferred",
+  "old": "see F22D 6.5b | Closed (D2, 2026-12-09) |\n| RF-46",
+  "new": "see F22D 6.5b | Nonblocking, deferred |\n| RF-46",
   "expect": "caught",
-  "desc": "RF-45 reclassified"
+  "desc": "RF-45 reclassified",
+  "history": {
+   "class": "A",
+   "originalOld": "| era application | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Blocking (property chapters)",
+   "originalNew": "| era application | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Nonblocking, deferred",
+   "reason": "Rules completion sprint closures (D1, D2, D3, D5, 2026-12-09) changed the register row or mapping text; retargeted to the same defect class (the finding's recorded status altered), no weakening"
+  }
  },
  {
   "id": "M287",
@@ -2678,10 +2708,16 @@
   "id": "M298",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| Blocking (property chapters) |\n| RF-54",
+  "old": "| Closed (D3, 2026-12-09) |\n| RF-54",
   "new": "| Nonblocking, deferred |\n| RF-54",
   "expect": "caught",
-  "desc": "RF-53 reclassified"
+  "desc": "RF-53 reclassified",
+  "history": {
+   "class": "A",
+   "originalOld": "| Blocking (property chapters) |\n| RF-54",
+   "originalNew": "| Nonblocking, deferred |\n| RF-54",
+   "reason": "Rules completion sprint closures (D1, D2, D3, D5, 2026-12-09) changed the register row or mapping text; retargeted to the same defect class (the finding's recorded status altered), no weakening"
+  }
  },
  {
   "id": "M299",
@@ -2792,10 +2828,16 @@
   "id": "M310",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| Blocking (property chapters); blocks economic-system validation |\n| RF-59",
+  "old": "| Closed (D5, 2026-12-09) |\n| RF-59",
   "new": "| Nonblocking, deferred |\n| RF-59",
   "expect": "caught",
-  "desc": "RF-58 reclassified"
+  "desc": "RF-58 reclassified",
+  "history": {
+   "class": "A",
+   "originalOld": "| Blocking (property chapters); blocks economic-system validation |\n| RF-59",
+   "originalNew": "| Nonblocking, deferred |\n| RF-59",
+   "reason": "Rules completion sprint closures (D1, D2, D3, D5, 2026-12-09) changed the register row or mapping text; retargeted to the same defect class (the finding's recorded status altered), no weakening"
+  }
  },
  {
   "id": "M311",
@@ -2924,10 +2966,16 @@
   "id": "M322",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| calculation | F22G 8, DR-11 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |",
-  "new": "| calculation | F22G 8, DR-11 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "old": "see F22C 6c, F22G 15 | Closed (D5, 2026-12-09) |",
+  "new": "see F22C 6c, F22G 15 | Blocking (property chapters); blocks economic-system validation |",
   "expect": "caught",
-  "desc": "RF-58 downgraded"
+  "desc": "RF-58 downgraded",
+  "history": {
+   "class": "A",
+   "originalOld": "| calculation | F22G 8, DR-11 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |",
+   "originalNew": "| calculation | F22G 8, DR-11 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+   "reason": "Rules completion sprint closures (D1, D2, D3, D5, 2026-12-09) changed the register row or mapping text; retargeted to the same defect class (the finding's recorded status altered), no weakening"
+  }
  },
  {
   "id": "M323",
@@ -2942,8 +2990,8 @@
   "id": "M324",
   "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
   "op": "replace",
-  "old": "| 2 | Entry $2,200 \u2013 $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.82 |",
-  "new": "| 2 | Entry $2,200 \u2013 $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.80 |",
+  "old": "| 2 | Entry $2,200 – $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.82 |",
+  "new": "| 2 | Entry $2,200 – $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.80 |",
   "expect": "caught",
   "desc": "level 2 table wage changed"
  },
@@ -3914,8 +3962,8 @@
   "id": "M426",
   "file": "Publications/Players-Handbook/CORE-RULEBOOK.md",
   "op": "replace",
-  "old": "F08\u2013F10C and F17A: seven attributes",
-  "new": "F08\u2013F10C and F17D: seven attributes",
+  "old": "F08–F10C and F17A: seven attributes",
+  "new": "F08–F10C and F17D: seven attributes",
   "expect": "caught",
   "desc": "rulebook carry reference to F17D"
  },

@@ -73,5 +73,12 @@ The approved repair rule of DESIGN-NOTES 7.4 (a quarter of the making labor to r
 **Salvage.** No automatic salvage yield exists: a destroyed building does not generate a percentage of recoverable materials, free materials or a dismantling allowance. Recovery is permitted only through the applicable existing salvage rules, with the actual recovered items, quantities and conditions recorded by a salvage action; a percentage is refused.
 Reproduce with `python3 -I tools/integrity/property_economics.py` (sixteen scenarios: cosmetic, degraded, unusable and destroyed outcomes, repeated damage, missing evidence, reconstruction, salvage, parts, crew and competency, backlog, and four occupancy cases).
 
+## 6c. Depreciation and upkeep are distinct funds (RF-58, approved D5, 2026-12-09)
+**Depreciation funds renovation.** The straight-line depreciation term of the F22G rent (value ÷ service life) funds major renovation or replacement (cost kind 5 in section 1) and the replacement of the facility at the end of its service life. **Upkeep funds routine maintenance.** The annual upkeep term (cost kind 1, 10% of construction labor hours, sections 2 to 4) funds routine maintenance only. The two stay separate and neither is removed.
+
+**The service life assumes full required maintenance.** A listed service life is the life of a facility whose required routine maintenance (R, section 2) is done each year. Full maintenance therefore never shortens the life, and no automatic life reduction applies while R is met. When maintenance is not met the consequence is the condition step of section 3 (which lowers value and capacity through the condition factor), not a shorter service life and not a second charge.
+
+**No double charge.** Routine maintenance hours are counted once, against R. A renovation or repair project (sections 1 and 6a) is paid for from the depreciation fund or by its own recorded labor and parts; it is never added to the upkeep term, never counts toward R and never clears backlog. A household-occupied residence has no separate upkeep ledger (section 5), so its rent carries no upkeep term and only depreciation and the owner return remain.
+
 ## 7. Eras
 Core and Signal Lost cost in dollars at F18 quotes; Dead Zone in labor-days at the approved wages or goods. Nothing converts between systems. Review intervals are unchanged (weekly in Signal Lost, monthly in Dead Zone); the annual assessment is tracked across them.

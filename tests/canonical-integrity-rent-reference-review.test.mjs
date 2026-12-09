@@ -117,7 +117,7 @@ test('DR-11 and RF-56 to RF-61 are recorded with their classes', () => {
   assert.match(reg, /DR-11[^\n]*Author decision: approved provisionally 2026-12-09, Option B[^\n]*not economically validated, balanced or publication-ready/);
   const B = /Blocking \(property chapters\); blocks economic-system validation \|$/, N = /Nonblocking, deferred \|$/;
   const C = /Closed \(RF-57, 2026-12-09\) \|$/; // RF-57 closed by #151 (F22G 13); the rest keep their classes
-  const cls = { 56: N, 57: C, 58: B, 59: /Closed \(Block 2, 2026-12-09\) \|$/, 60: /Closed \(Block 2, 2026-12-09\) \|$/, 61: N };
+  const cls = { 56: N, 57: C, 58: /Closed \(D5, 2026-12-09\) \|$/, 59: /Closed \(Block 2, 2026-12-09\) \|$/, 60: /Closed \(Block 2, 2026-12-09\) \|$/, 61: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);

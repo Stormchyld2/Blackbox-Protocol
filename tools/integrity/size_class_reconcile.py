@@ -29,6 +29,20 @@ def pct(a, b):
     return str(((D(b) - D(a)) / D(a) * 100).quantize(D("0.1")))
 
 
+def generic_era_table():
+    """D2 (2026-12-09): the generic hours are the Dead Zone low-mechanization base; era hours = base x approved era factor (whole hours); crew maximum is that of the ladder scale read from the era hours (F22D 6.3b)."""
+    g = generic_classes()
+    out = {}
+    for cls, v in g.items():
+        row = {}
+        for era, f in CC.ERA_FACTOR.items():
+            h = (D(v["hours"]) * f).quantize(D("1"))
+            sc = CL.scale_for(h)
+            row[era] = {"hours": str(h), "scale": sc, "crew": CL.crew_max_for_scale(sc)}
+        out[cls] = row
+    return out
+
+
 def build():
     g = generic_classes()
     rows = CL.rows()
@@ -56,6 +70,7 @@ def build():
                        "water system": "F22D 6.4 has per-unit items only (well, line, septic); comparison needs a quantity that no source states",
                        "defensive wall": "no F22D row or per-length item for a defensive wall (the post-and-rail fence is not one)"}[ex]
                 out["unmapped"].append({"structure": ex, "class": cls, "genericHours": v["hours"], "genericCrew": v["crew"], "openEnded": v["openEnded"], "reason": why})
+    out["genericEra"] = generic_era_table()
     out["ladderMaxWorkers"] = max(r["maxWorkers"] for r in rows.values())
     out["eraFactor"] = {k: str(x.quantize(D("0.01"))) for k, x in CC.ERA_FACTOR.items()}
     return out

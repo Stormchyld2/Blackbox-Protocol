@@ -76,7 +76,8 @@ test('the written precedence, tables and decision equal the tool output', () => 
 test('DR-09 and findings RF-44 to RF-48 are recorded with their classes', () => {
   assert.match(reg, /DR-09[^\n]*Author decision: approved 2026-12-09, Option B[^\n]*not fully reconciled or publication-ready/);
   const B = /Blocking \(property chapters\); does not block the DR-09 precedence approval \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 44: B, 45: B, 46: N, 47: B, 48: N };
+  const C = /Closed \(D2, 2026-12-09\) \|$/;
+  const cls = { 44: C, 45: C, 46: N, 47: B, 48: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);
