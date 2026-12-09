@@ -169,3 +169,39 @@ Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchang
 
 ### 6.5 DESIGN-NOTES 7.4 reconciliation
 After verification, DESIGN-NOTES 7.4 carries a pointer that the 1,200-hour ceiling is the **approved ladder**, and that scales 8 to 10 and the crew, era and infrastructure procedures here extend it as author-approved defaults. The approved rows and the rule text are unchanged.
+
+### 6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)
+**Decision (DR-09, Option B).** F22D is confirmed as the authoritative source for named-facility construction requirements. The generic classes in DESIGN-NOTES 7.4 remain rough defaults for structures without an applicable approved mapping. Approved F22D values and the 7.4 values are both unchanged; no value is replaced, no formula added. Approved with documented unresolved findings (RF-44 to RF-48); not fully reconciled or publication-ready.
+
+**Source check.** The 7.4 pointer (2026-12-07) already says F22D governs a named facility. F21 and F22 state only that F21 governs project requirements, labor and completion and do not mention F22D; the glossary index lists F22D. No source contradicts the precedence below. The generic bullet is copied unchanged in `Development/GAP-REGISTER.md`, where it carries no pointer. Section 6 here is still Proposed; the precedence applies to the approved parts (scales 8 to 10 and the 14 mappings, section 1 and 2).
+
+**Precedence.** 1. The approved F22D named-facility mapping. 2. Applicable approved structure-specific rules (the only one found is the F22D 6.4 infrastructure rates, provisional under DR-08). 3. The generic 7.4 size class when no authoritative mapping exists. A generic value remains appropriate for structures such as the cabin and shed that have no F22D row. F22D rows carry no separate identifier, so the row name is used below.
+
+| Structure | F22D row | Generic class | Generic hours | F22D hours (Dead Zone base) | Difference | Percent of generic | Crew generic / F22D | Authority |
+|---|---|---|---:|---:|---:|---:|---|---|
+| latrine | F22D 6.4 item: latrine pit and shelter | Small | 40 | 24 | −16 | −40.0% | 2 / not stated | F22D 6.4 item (rate provisional under DR-08; example quantity one) |
+| workshop | workshop | Medium | 400 | 2,000 | +1,600 | +400.0% | 6 / 8 | approved F22D named-facility mapping |
+| clinic | clinic | Large | 2,000 | 4,500 | +2,500 | +125.0% | 12 / 12 | approved F22D named-facility mapping |
+| barn | barn | Large | 2,000 | 3,000 | +1,000 | +50.0% | 12 / 8 | approved F22D named-facility mapping |
+
+Percent is (F22D − generic) ÷ generic. The latrine comparison uses the F22D 6.4 rate for one unit (provisional, example quantity of one).
+
+**Not comparable or unmapped.** Section 7.4 names the shed and the defensive wall; F22D has no mapping for either, so the generic default applies by precedence 3.
+
+| Structure | Generic class | Generic hours | Generic crew | Why no comparison |
+|---|---|---:|---:|---|
+| shed | Small | 40 | 2 | no F22D row or item named shed |
+| cabin | Medium | 400 | 6 | no F22D row named cabin (small dwelling and shelter hut are not declared equivalents) |
+| water system | Major | 8,000+ | 30 | F22D 6.4 has per-unit items only (well, line, septic); comparison needs a quantity that no source states |
+| defensive wall | Major | 8,000+ | 30 | no F22D row or per-length item for a defensive wall (the post-and-rail fence is not one) |
+
+**Era factors.** The generic classes state no era or mechanization level. F22D 6.3 says its hours are the low-mechanization (Dead Zone) base and multiplies them by the era factors (Core 0.41, Signal Lost 0.70, Dead Zone 1.00); F22G uses the era-adjusted F22D hours. No source says whether the generic class hours are era-neutral, a Dead Zone base or something else, and no factor is applied to them here. Applying the F22D factors does not reproduce the generic values in any single era:
+
+| Structure | Generic hours | Core (percent of generic) | Signal Lost | Dead Zone |
+|---|---:|---|---|---|
+| latrine | 40 | 10 (−75.0%) | 17 (−57.5%) | 24 (−40.0%) |
+| workshop | 400 | 820 (+105.0%) | 1,400 (+250.0%) | 2,000 (+400.0%) |
+| clinic | 2,000 | 1,845 (−7.8%) | 3,150 (+57.5%) | 4,500 (+125.0%) |
+| barn | 2,000 | 1,230 (−38.5%) | 2,100 (+5.0%) | 3,000 (+50.0%) |
+
+**Findings (all unresolved for final publication review; not downgraded because the calculations pass):** RF-44 the generic classes and the approved F22D values disagree for the named facilities above; RF-45 the application of era factors to the generic classes is undefined; RF-46 no F22D mapping for the shed; RF-47 no F22D mapping for the defensive wall, whose generic class is open-ended (8,000+ hours) with a crew of 30 against a ladder maximum of 20; RF-48 F21 and F22 do not point to F22D and a duplicate of the generic bullet in the gap register carries no pointer.
