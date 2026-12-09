@@ -4073,10 +4073,10 @@
   "id": "M455",
   "file": "tools/integrity/labor_ledger.py",
   "op": "replace",
-  "old": "            cover = min(short, -gap)",
-  "new": "            cover = D(0)",
+  "old": "    late = min(shortfall, done - sum(credited, D(0))) if shortfall > 0 else D(0)",
+  "new": "    late = D(0)",
   "expect": "caught",
-  "desc": "ledger: retroactive late credit not measured"
+  "desc": "ledger: late credit under the annual rule not measured"
  },
  {
   "id": "M456",
@@ -4136,7 +4136,7 @@
   "id": "M462",
   "file": "tools/integrity/labor_ledger.py",
   "op": "replace",
-  "old": "    free = {k: QAVAIL - field_by_q.get(k, D(0)) for k in QUARTERS}",
+  "old": "    free = {k: QAVAIL - tot[k] for k in QUARTERS}",
   "new": "    free = {k: QAVAIL for k in QUARTERS}",
   "expect": "caught",
   "desc": "ledger: field days ignored when placing paid days (overlap)"
@@ -4145,19 +4145,19 @@
   "id": "M463",
   "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
   "op": "replace",
-  "old": "Until D-94A is decided, RF-94 is **retained**",
-  "new": "Until D-94A is decided, RF-94 is closed",
+  "old": "**RF-94 stays open and nonblocking**",
+  "new": "**RF-94 is closed**",
   "expect": "caught",
-  "desc": "F20D 15 retained status"
+  "desc": "F20D 16 RF-94 status"
  },
  {
   "id": "M464",
   "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
   "op": "replace",
-  "old": "**Nothing here is adopted.**",
-  "new": "**Everything here is adopted.**",
+  "old": "Labor completed in a later quarter does not satisfy an earlier requirement.",
+  "new": "Labor completed in a later quarter satisfies an earlier requirement.",
   "expect": "caught",
-  "desc": "F20D 15 unadopted status"
+  "desc": "F20D 16 D-94A text"
  },
  {
   "id": "M465",
@@ -4212,6 +4212,141 @@
   "new": "/ USABLE_DAYS).quantize",
   "expect": "caught",
   "desc": "rent share on usable days"
+ },
+ {
+  "id": "M471",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "for k in w[\"quarters\"]), D(0))\n        credited",
+  "new": "for k in QUARTERS), D(0))\n        credited",
+  "expect": "caught",
+  "desc": "D-94A: late days credit earlier requirements"
+ },
+ {
+  "id": "M472",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "bound = min((v for v in fr if v is not None), default=D(1))",
+  "new": "bound = max((v for v in fr if v is not None), default=D(1))",
+  "expect": "caught",
+  "desc": "D-94A: supported fraction not the least completion"
+ },
+ {
+  "id": "M473",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "credited.append(min(c, w[\"required\"]))",
+  "new": "credited.append(c)",
+  "expect": "caught",
+  "desc": "D-94A: surplus beyond a window credited"
+ },
+ {
+  "id": "M474",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "\"landlordOverWage\": q(net_day * SHARE / W1)",
+  "new": "\"landlordOverWage\": q(net_day * SHARE / W3)",
+  "expect": "caught",
+  "desc": "RF-70: landlord comparison on the wrong wage"
+ },
+ {
+  "id": "M475",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "    tenant = net_day * (1 - SHARE) / W1\n    return",
+  "new": "    tenant = net_day / W1\n    return",
+  "expect": "caught",
+  "desc": "RF-70: tenant return without the landlord share"
+ },
+ {
+  "id": "M476",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "\"seedAndLosses\": a[\"gross\"] - a[\"net\"]}",
+  "new": "\"seedAndLosses\": D(0)}",
+  "expect": "caught",
+  "desc": "RF-70: seed and losses dropped (gross as net)"
+ },
+ {
+  "id": "M477",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "\"3 marketable surplus at need-sized acreage (rations)\": \"0\"",
+  "new": "\"3 marketable surplus at need-sized acreage (rations)\": \"100\"",
+  "expect": "caught",
+  "desc": "RF-70: surplus invented at need-sized acreage"
+ },
+ {
+  "id": "M478",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "PROD_DAYS = LL.PRODUCTIVE",
+  "new": "PROD_DAYS = LL.USABLE",
+  "expect": "caught",
+  "desc": "RF-70: 266 days used as productive days"
+ },
+ {
+  "id": "M479",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "NEED / (acres * a[\"fieldDays\"] + maint) / W1",
+  "new": "NEED / (acres * a[\"fieldDays\"] + maint + LB.CHORES) / W1",
+  "expect": "caught",
+  "desc": "RF-70: household work double counted"
+ },
+ {
+  "id": "M480",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "owner * PRICE, t(owner * PRICE)",
+  "new": "owner / PRICE, t(owner / PRICE)",
+  "expect": "caught",
+  "desc": "RF-70: invalid ration to BVU conversion"
+ },
+ {
+  "id": "M481",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "for i in (\"EQ-120\", \"EQ-121\", \"EQ-122\")}",
+  "new": "for i in (\"EQ-120\", \"EQ-121\")}",
+  "expect": "caught",
+  "desc": "RF-70: tool cost missing"
+ },
+ {
+  "id": "M482",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "\"amortization\": \"gap: no service life",
+  "new": "\"amortization\": \"none needed: no service life",
+  "expect": "caught",
+  "desc": "RF-70: missing amortization rule reported as none needed"
+ },
+ {
+  "id": "M483",
+  "file": "tools/integrity/return_reconcile.py",
+  "op": "replace",
+  "old": "\"anchorBVUPerRation\": \"1\"",
+  "new": "\"anchorBVUPerRation\": \"2\"",
+  "expect": "caught",
+  "desc": "RF-70: ration anchor altered"
+ },
+ {
+  "id": "M484",
+  "file": "Development/Audits/RF70-ECONOMIC-RECONCILIATION-2026-12-09.md",
+  "op": "replace",
+  "old": "RF-70 stays **blocking**",
+  "new": "RF-70 is **closed**",
+  "expect": "caught",
+  "desc": "RF-70 doc status"
+ },
+ {
+  "id": "M485",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "reconciled 2026-12-09 (RF70-ECONOMIC",
+  "new": "reconciled 2026-12-09 (none-ECONOMIC",
+  "expect": "caught",
+  "desc": "RF-70 register pointer"
  },
  {
   "id": "C01",
