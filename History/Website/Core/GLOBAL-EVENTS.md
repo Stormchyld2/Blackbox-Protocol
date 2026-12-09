@@ -1670,3 +1670,69 @@ Vaccination became part of the public-health response, alongside changing guidan
 **HISTORICAL SIGNIFICANCE**
 
 The pandemic tested how well public institutions and private suppliers could maintain essential services under pressure. It showed why local capacity and dependable supply relationships mattered even when national and international support remained available.
+
+## 2021 — The Community Supply Autonomy Review
+
+Selected Canadian and Philippine civilian professional organizations examined how outside assistance affected the ability of communities to maintain essential services. The 2021 review belonged to those participating organizations. Its public findings addressed practical conditions that varied between communities.
+
+### Capacity After an Emergency
+
+The review emphasized retaining qualified local staff, keeping reliable records and maintaining relationships with independent suppliers. Outside expertise could help restore a service, while local staff and records helped communities keep it running after that assistance ended. The availability of other providers mattered when equipment needed repairs, contracts expired or demand changed.
+
+### Lasting Influence
+
+The review added a practical question to the public debate about recovery. Could a community continue to provide essential services when the organizations that helped restore them moved on?
+
+## 2023 — The Sovereignty Reviews
+
+Across several countries, the 2023 Sovereignty Reviews placed greater scrutiny on foreign-linked contractors that operated or supported important services. In some markets, Cindrix Global and projects financed by Vantrell faced tougher terms. Responses varied by jurisdiction and by the services under review.
+
+### Who Can Maintain the System?
+
+Engineers such as Adewale Bako publicly challenged arrangements in which only the original vendor could maintain a proprietary system. The issue was especially consequential when the service needed to remain available during contract disputes or a transfer of responsibility. Public authorities could hold formal responsibility while depending on a provider for technical expertise and documentation.
+
+### Lasting Influence
+
+The reviews brought questions of maintenance, records and the availability of qualified alternatives into wider debates about sovereignty. The practical choices available to an authority depended partly on the technical capacity it retained or could obtain.
+
+## 2024 — The Greybridge Hearings
+
+The Greybridge Hearings examined emergency contracting, revolving-door appointments and improper access to data. Public testimony returned attention to who held records and how authorities could review decisions after an emergency had passed. Daniel Rusk drew on his experience at Port Meridian in his testimony.
+
+### Findings and Consequences
+
+The hearings identified instances of misconduct and examples of effective oversight. Some companies lost contracts and others were cleared. Witnesses differed over when public authorities should reduce their reliance on private continuity providers and when existing arrangements could be reformed while keeping services running.
+
+### Lasting Influence
+
+Greybridge demonstrated how the consequences of emergency contracting could extend beyond the emergency itself. Records that remained available for independent review helped investigators distinguish documented misconduct from broader allegations.
+
+## 2024–2025 — The Continuity Exit Demonstrations
+
+Selected municipalities tested whether essential services could continue when commercial arrangements changed. The demonstrations focused on the practical work of transferring responsibility or maintaining services under different terms.
+
+### Different Outcomes
+
+Some municipalities completed transfers or improved the documentation they held independently. Others retained existing providers after examining the cost and practical obstacles of a change. Local staffing, usable records and the availability of another provider helped shape those outcomes.
+
+### Lasting Influence
+
+The demonstrations gave officials a way to evaluate how much freedom they had to change suppliers while keeping services available. They also gave municipalities that kept existing providers a basis for identifying where better documentation would make future decisions easier.
+
+## 2025–January 2026 — The Orion Data Dispute
+
+The Orion Data Dispute began in 2025 with records attributed to a defunct technology contractor. Some material concerned ordinary procurement. Authentic records circulated alongside uncertain and fabricated material, making it difficult for the public to draw reliable conclusions from the collection as a whole.
+
+### What the Public Could Establish
+
+A document's appearance in the collection did not establish its authenticity or the accuracy of allegations attached to it. The dispute renewed attention to records custody, independent corroboration and the difference between a documented transaction and an interpretation of why it occurred.
+
+### Status in January 2026
+
+Orion remained unresolved at the beginning of 2026. Public accounts could describe the dispute and its effect on public debate while the origin and significance of individual items remained questions for further inquiry.
+
+## The World in January 2026
+
+Governments, businesses and communities continued to provide essential services. Their ability to withstand disruption varied, as did their dependence on commercial providers. Some authorities had built stronger local capacity or improved independent oversight. Others still faced hard choices over cost, expertise and service continuity.
+
+The period left a public record of successful cooperation, uneven reform and unresolved disputes. For citizens and professionals in 2026, the practical questions included who could maintain an essential service, who held its records and what options remained if a provider withdrew.

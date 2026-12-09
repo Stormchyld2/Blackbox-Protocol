@@ -206,4 +206,18 @@ The references establish the principal facts behind the public entries. The clos
 
 The opening entry covers the COVID-19 emergency and service continuity. WHO provides the real-world chronology through its [response timeline](https://www.who.int/Emergencies/Diseases/Novel-Coronavirus-2019/Interactive-Timeline) and [May 2023 emergency committee statement](https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic). Public setting consequences follow [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md).
 
-Remaining setting coverage to reconcile includes the 2021 Community Supply Autonomy Review, the 2023 Sovereignty Reviews, the 2024 Greybridge Hearings, the 2024–2025 Continuity Exit Demonstrations and the 2025 Orion Data Dispute. Use [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md), [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) and HW-07 for their public scope. Verify proposed details before inclusion. Close with the state of public knowledge in January 2026 and preserve the unresolved status of Orion.
+### GE05.2 — Community Supply Autonomy Review
+
+[HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) establishes the 2021 review, the participation of selected Canadian and Philippine civilian professional organizations, and the findings on personnel, records and independent suppliers. The manuscript preserves the review's limited civilian scope and assigns no national policy outcome.
+
+### GE05.3 — Sovereignty Reviews
+
+The 2011–2026 corporate framework in [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md), Part V, establishes the 2023 reviews, the pressure on foreign-linked contractors, and Adewale Bako's public criticism. The manuscript leaves participating jurisdictions and specific contract terms unspecified.
+
+### GE05.4 — Greybridge Hearings and Continuity Exit Demonstrations
+
+[HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md), [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) and Part V of [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) establish the hearing topics, public testimony and mixed findings. HW-07 establishes the separate municipal demonstrations and their varied outcomes. The manuscript assigns no new company findings, municipal outcomes or legal mandates.
+
+### GE05.5 — Orion and the January 2026 synthesis
+
+[05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) supplies the defunct contractor and ordinary procurement context. [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) supplies the mixed record quality and unresolved public status in January 2026. The manuscript leaves the contractor unnamed, assigns no culpability and keeps the closing synthesis within public knowledge at the Core-era opening.
