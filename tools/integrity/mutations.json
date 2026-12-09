@@ -2477,6 +2477,105 @@
   "desc": "F22H materials declared approved"
  },
  {
+  "id": "M278",
+  "file": "Development/DESIGN-NOTES.md",
+  "op": "replace",
+  "old": "Large (clinic, barn) 2,000 h, crew 12",
+  "new": "Large (clinic, barn) 1,800 h, crew 12",
+  "expect": "caught",
+  "desc": "generic Large class changed"
+ },
+ {
+  "id": "M279",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "| Clinic | 1,500 | 1.50 | 4,500 |",
+  "new": "| Clinic | 1,500 | 1.50 | 4,200 |",
+  "expect": "caught",
+  "desc": "F22D clinic hours changed"
+ },
+ {
+  "id": "M280",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "| Workshop | 800 | 1.25 | 2,000 |",
+  "new": "| Workshop | 800 | 1.25 | 1,000 |",
+  "expect": "caught",
+  "desc": "F22D workshop hours changed"
+ },
+ {
+  "id": "M281",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "3. The generic 7.4 size class when no authoritative mapping exists",
+  "new": "0. The generic 7.4 size class when no authoritative mapping exists",
+  "expect": "caught",
+  "desc": "precedence order changed"
+ },
+ {
+  "id": "M282",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "no factor is applied to them here",
+  "new": "the F22D factors are applied to them",
+  "expect": "caught",
+  "desc": "era factors applied to generic classes"
+ },
+ {
+  "id": "M283",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "| 4,500 | +2,500 | +125.0% |",
+  "new": "| 4,500 | +2,500 | +120.0% |",
+  "expect": "caught",
+  "desc": "reconciliation percent changed"
+ },
+ {
+  "id": "M284",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "F22D is confirmed as the authoritative source for named-facility",
+  "new": "The generic classes are confirmed as the authoritative source for named-facility",
+  "expect": "caught",
+  "desc": "authority reversed"
+ },
+ {
+  "id": "M285",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| mapping | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Blocking (property chapters); does not block the DR-09 precedence approval |\n| RF-48",
+  "new": "| mapping | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-48",
+  "expect": "caught",
+  "desc": "RF-47 reclassified"
+ },
+ {
+  "id": "M286",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| era application | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Blocking (property chapters)",
+  "new": "| era application | F22D 6.5a, DR-09 | final comprehensive audit; no change authorized | Nonblocking, deferred",
+  "expect": "caught",
+  "desc": "RF-45 reclassified"
+ },
+ {
+  "id": "M287",
+  "file": "tools/integrity/size_class_reconcile.py",
+  "op": "replace",
+  "old": "(D(b) - D(a)) / D(a) * 100",
+  "new": "(D(b) - D(a)) / D(b) * 100",
+  "expect": "caught",
+  "desc": "percent denominator changed"
+ },
+ {
+  "id": "M288",
+  "file": "tools/integrity/size_class_reconcile.py",
+  "op": "replace",
+  "old": "F22D_ROW = {\"clinic\": \"clinic\"",
+  "new": "F22D_ROW = {\"clinic\": \"school\"",
+  "expect": "caught",
+  "desc": "clinic resolved to wrong row"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
