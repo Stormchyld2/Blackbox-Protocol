@@ -150,7 +150,7 @@
   "file": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
   "op": "replace",
   "old": "## Amendment history (moved)",
-  "new": "## Canonical D100 reconciliation audit — 2026-11-25\n\n## Amendment history (moved)",
+  "new": "## Canonical D100 reconciliation audit \u2014 2026-11-25\n\n## Amendment history (moved)",
   "expect": "caught",
   "desc": "restore a moved heading into active F21"
  },
@@ -158,8 +158,8 @@
   "id": "M19",
   "file": "Rules/README.md",
   "op": "replace",
-  "old": "# Blackbox Protocol — rules document index",
-  "new": "# Blackbox Protocol — rules document index\n\n**Status:** proposed draft",
+  "old": "# Blackbox Protocol \u2014 rules document index",
+  "new": "# Blackbox Protocol \u2014 rules document index\n\n**Status:** proposed draft",
   "expect": "caught",
   "desc": "a document becomes proposed without a register entry"
  },
@@ -230,8 +230,8 @@
   "id": "M27",
   "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
   "op": "replace",
-  "old": "4–6 severe, 7+ critical",
-  "new": "4–5 severe, 6+ critical",
+  "old": "4\u20136 severe, 7+ critical",
+  "new": "4\u20135 severe, 6+ critical",
   "expect": "caught",
   "desc": "change injury severity thresholds"
  },
@@ -1295,7 +1295,7 @@
   "id": "M145",
   "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
   "op": "replace",
-  "old": "**operational = min(installed × condition × operating time, staffing-supported, input-supported); 0 if a needed utility is absent.**",
+  "old": "**operational = min(installed \u00d7 condition \u00d7 operating time, staffing-supported, input-supported); 0 if a needed utility is absent.**",
   "new": "**operational = installed.**",
   "expect": "caught",
   "desc": "Rule doc reverts to installed capacity only"
@@ -2192,10 +2192,16 @@
   "id": "M244",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| Blocking (property chapters) |",
+  "old": "| Closed (D4, 2026-12-09) |",
   "new": "| Done |",
   "expect": "caught",
-  "desc": "Finding class removed"
+  "desc": "Finding class removed",
+  "history": {
+   "class": "A",
+   "originalOld": "| Blocking (property chapters) |",
+   "originalNew": "| Done |",
+   "reason": "RF-47 and RF-50 closed by author decisions of 2026-12-09 (no Blocking rows remain); retargeted to the same defect class (a finding's recorded class altered), no weakening"
+  }
  },
  {
   "id": "M245",
@@ -2579,8 +2585,8 @@
   "id": "M285",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "awaiting the author | Blocking (property chapters); does not block the DR-09 precedence approval |\n| RF-48",
-  "new": "awaiting the author | Nonblocking, deferred |\n| RF-48",
+  "old": "see F22D 6.5c | Closed (D2, 2026-12-09) |\n| RF-48",
+  "new": "see F22D 6.5c | Nonblocking, deferred |\n| RF-48",
   "expect": "caught",
   "desc": "RF-47 reclassified",
   "history": {
@@ -2990,8 +2996,8 @@
   "id": "M324",
   "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
   "op": "replace",
-  "old": "| 2 | Entry $2,200 – $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.82 |",
-  "new": "| 2 | Entry $2,200 – $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.80 |",
+  "old": "| 2 | Entry $2,200 \u2013 $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.82 |",
+  "new": "| 2 | Entry $2,200 \u2013 $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.80 |",
   "expect": "caught",
   "desc": "level 2 table wage changed"
  },
@@ -3962,8 +3968,8 @@
   "id": "M426",
   "file": "Publications/Players-Handbook/CORE-RULEBOOK.md",
   "op": "replace",
-  "old": "F08–F10C and F17A: seven attributes",
-  "new": "F08–F10C and F17D: seven attributes",
+  "old": "F08\u2013F10C and F17A: seven attributes",
+  "new": "F08\u2013F10C and F17D: seven attributes",
   "expect": "caught",
   "desc": "rulebook carry reference to F17D"
  },

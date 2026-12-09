@@ -31,7 +31,7 @@ test('D2: generic classes are the Dead Zone base with era factors and ladder cre
   assert.match(f22d, /declared once\*\*, before work begins/);
   assert.match(f22d, /no crew above 20 exists/);
   assert.match(f22d, /DESIGN-NOTES 7\.4 prints crew 6, 12 and 30/);
-  assert.match(cls('RF-44'), /^Closed \(D2/); assert.match(cls('RF-45'), /^Closed \(D2/); assert.match(cls('RF-47'), /^Blocking/);
+  assert.match(cls('RF-44'), /^Closed \(D2/); assert.match(cls('RF-45'), /^Closed \(D2/); assert.match(cls('RF-47'), /^Closed \(D2/); assert.match(f22d, /superseded; the 7\.4 text is not edited|the 7\.4 figure is superseded/);
 });
 
 test('D3: closed utility list, need table, demand for the six rated services only; zero capacity only for needed utilities', () => {
@@ -48,11 +48,13 @@ test('D3: closed utility list, need table, demand for the six rated services onl
   for (const id of ['RF-49', 'RF-53', 'RF-54']) assert.match(cls(id), /^Closed \(D3/);
 });
 
-test('D4 exception stated; the 38 storage figure is unchanged; RF-50 stays blocking', () => {
+test('D4: exception stated; warehouse storage corrected to 32 by the approved method; RF-50 closed', () => {
   assert.match(f22f, /Explicit minimum-one-unit exception \(D4, approved 2026-12-09\)/);
-  assert.match(f22f, /\| warehouse \| 3000 \| storage 38; transport 1 \|/);
-  assert.equal(py('facility_capacity.py').facilities.warehouse.functions.storage.installedUnits, '38');
-  assert.match(cls('RF-50'), /^Blocking/);
+  assert.match(f22f, /\| warehouse \| 3000 \| storage 32; transport 1 \|/);
+  const w = py('facility_capacity.py');
+  assert.equal(w.facilities.warehouse.functions.storage.installedUnits, '32');
+  assert.equal(w.areaAllocation.warehouse.percentOfArea, '100.0');
+  assert.match(cls('RF-50'), /^Closed \(D4/);
 });
 
 test('D5: depreciation funds renovation, upkeep funds routine maintenance, life assumes full maintenance; RF-58 closed; no rent changes', () => {
@@ -64,9 +66,9 @@ test('D5: depreciation funds renovation, upkeep funds routine maintenance, life 
   assert.ok(JSON.stringify(rent).includes('68.6'));
 });
 
-test('register after the sprint closures: 2 blocking (RF-47, RF-50)', () => {
+test('register after the sprint closures: no blocking findings (RF-47 and RF-50 closed)', () => {
   const b = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|')[6].trim().startsWith('Blocking')).map((l) => l.split('|')[1].trim());
-  assert.deepEqual(b, ['RF-47', 'RF-50']);
+  assert.deepEqual(b, []);
 });
 
 test('Block 3: ordinary construction, property and utilities are short standard procedures with the detail marked optional', () => {

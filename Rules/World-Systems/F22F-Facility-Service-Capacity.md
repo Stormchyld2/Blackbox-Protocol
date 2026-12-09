@@ -45,7 +45,7 @@ Water and power have no floor-area basis: they come from infrastructure (a lined
 | kitchen or restaurant | 1200 | food 12 |
 | clinic | 1500 | medical 10 |
 | school | 1500 | education 10 |
-| warehouse | 3000 | storage 38; transport 1 |
+| warehouse | 3000 | storage 32; transport 1 |
 | community hall or headquarters | 2500 | residential 2; education 5 |
 | multi-unit residence | 4800 | residential 24 |
 | industrial hall | 6000 | workshop 24; transport 1 |
@@ -78,12 +78,12 @@ Approve or change the floor-area densities, staffing ratios, unit definitions ma
 | kitchen or restaurant | 1,200 | 1,200.0 | 100.0% | no |
 | clinic | 1,500 | 1,500.0 | 100.0% | no |
 | school | 1,500 | 1,500.0 | 100.0% | no |
-| warehouse | 3,000 | 3,375.0 | 112.5% | **yes** |
+| warehouse | 3,000 | 3,000.0 | 100.0% | no |
 | community hall or headquarters | 2,500 | 1,150.0 | 46.0% | no |
 | multi-unit residence | 4,800 | 4,800.0 | 100.0% | no |
 | industrial hall | 6,000 | 5,800.0 | 96.7% | no |
 
-The warehouse (storage 38 units at 62.5 sq ft plus 1 transport bay at 1,000 sq ft) and the shelter hut (1 residential unit at 200 sq ft in 150 sq ft) imply more floor area than exists. They result from the rule in section 4 that a built function has at least one unit, which overrides the density. No source describes a shared-use arrangement that lets units overlap floor area, so these are contradictory allocations, not permitted sharing. Six other facilities use exactly 100% of their area and leave none for circulation; they are not contradictory.
+The warehouse (before the D4 correction of section 10: storage 38 units at 62.5 sq ft plus 1 transport bay at 1,000 sq ft, 3,375 sq ft, 112.5%) and the shelter hut (1 residential unit at 200 sq ft in 150 sq ft) imply more floor area than exists. They result from the rule in section 4 that a built function has at least one unit, which overrides the density. No source describes a shared-use arrangement that lets units overlap floor area, so these are contradictory allocations, not permitted sharing. Six other facilities use exactly 100% of their area and leave none for circulation; they are not contradictory.
 
 **Demand.** The settlement service rating in DESIGN-NOTES 8.4 divides delivered by demand, but no rule sets demand for most functions. Only the approved unit definitions can fix it, and only for water and food (population divided by 10 per day):
 
@@ -141,3 +141,6 @@ Findings RF-49, RF-53 and RF-54 are closed by D3.
 **Specialized facilities keep their needs.** A clinic or kitchen needs water and sanitation; a workshop or industrial hall needs power where it declares powered equipment; the function formula of section 1 (staffed, supplied, working) runs only when a service is under pressure (section 2).
 
 **Optional detail, not required for play.** Staffing ratios, floor-area densities, installed-unit counts, service demand and ratings, and the warehouse or storage staffing figures are optional detail for a GM who wants a settlement-operations ledger. A storage building needs no staff and no calculation: it holds what fits. Nothing in sections 3 to 8 is a mandatory spreadsheet.
+
+## 10. D4 numerical correction: warehouse storage 38 to 32 (author decision 2026-12-09, RF-50)
+The floor-area method is unchanged (units = floor(area x share / area per unit), minimum one unit as the explicit exception of section 4). The one-unit transport bay takes 1,000 sq ft first, so the warehouse storage share is the remaining 2,000 sq ft: 2,000 / 62.5 = **32 storage units** (was 38 from an unadjusted 80% share, 3,000 x 0.80 / 62.5 = 38.4). The warehouse now uses 3,000 of 3,000 sq ft (100%) and no longer over-allocates; storage staff for full operation (optional detail) 1.6. Rent, affordability and construction hours do not depend on storage units. The shelter hut keeps its one unit by the section 4 exception. Finding RF-50 is closed by this correction.
