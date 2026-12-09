@@ -2452,7 +2452,7 @@
   },
   {
    "path": "Rules/World-Systems/F17-Equipment-and-Inventory.md",
-   "minBytes": 6972,
+   "minBytes": 7582,
    "headings": [
     "F17 Equipment and Inventory",
     "Item and stock model",
@@ -2587,7 +2587,7 @@
   },
   {
    "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-   "minBytes": 7035,
+   "minBytes": 9163,
    "headings": [
     "F20 Survival and Resources",
     "Resource accounting",
@@ -2598,7 +2598,8 @@
     "Reference verification and integration boundaries (2026-11-26)",
     "Advanced resource-ledger acceptance (2026-11-26)",
     "Cross-foundation closure for F21 handoff (2026-11-26)",
-    "Current deprivation reference (2026-11-30 balance revision)"
+    "Current deprivation reference (2026-11-30 balance revision)",
+    "Block 5: survival at the table (author direction 2026-12-09)"
    ]
   },
   {

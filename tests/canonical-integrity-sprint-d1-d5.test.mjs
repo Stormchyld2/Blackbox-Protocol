@@ -101,3 +101,21 @@ test('Block 4: crafting, buying, scavenging and resupply have short standard pro
   assert.match(f17, /Track the things that drive decisions: weapons and armor with their condition step, ammunition/);
   assert.match(f17, /GM Command and Blackbox OS may automate this but are never required/);
 });
+
+test('Block 5: survival and equipment procedures keep the approved deprivation consequences and distinguish the eras', () => {
+  const f20 = readFileSync('Rules/World-Systems/F20-Survival-and-Resources.md', 'utf8');
+  const f17 = readFileSync('Rules/World-Systems/F17-Equipment-and-Inventory.md', 'utf8');
+  const b5 = f20.split('## Block 5: survival at the table')[1];
+  assert.ok(b5, 'Block 5 section exists');
+  // the approved deprivation reference (two ticks a shortage day, 3 and 5 stamina, water 4/6/10, food 8/14/42) is untouched
+  assert.match(f20, /full demand adds zero; half to less than full adds one and costs 3 stamina; below half adds two and costs 5/);
+  assert.match(f20, /Water thresholds 4\/6\/10 and food 8\/14\/42/);
+  assert.match(b5, /At each day boundary subtract one day of food and one of water/);
+  assert.match(b5, /run the deprivation lookup above once for that category and day/);
+  assert.match(b5, /Routine\*: the character is qualified[^.]*no roll/);
+  for (const era of ['Core', 'Signal Lost', 'Dead Zone']) assert.match(b5, new RegExp(`\\*${era}:\\*`));
+  assert.match(b5, /Dead Zone:\* days of food and water are always tracked/);
+  assert.match(b5, /Core:\* ordinary food, water, shelter and services are covered by the lifestyle/);
+  assert.match(f17, /One record per item/);
+  for (const keep of ['ammunition spent', 'weapon and armor condition', 'medical supplies', 'fuel', 'power sources', 'valuable materials']) assert.ok(f17.includes(keep), keep);
+});

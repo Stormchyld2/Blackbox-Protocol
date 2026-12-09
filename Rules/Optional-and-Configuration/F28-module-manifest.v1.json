@@ -476,8 +476,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-          "blobSha": "e7ccd93fc2325d7e8aa2ffba991636048e96e4a3",
-          "version": "git:e7ccd93fc2325d7e8aa2ffba991636048e96e4a3"
+          "blobSha": "43a7184efbebf166fa00363768d8a9ca1b1635a3",
+          "version": "git:43a7184efbebf166fa00363768d8a9ca1b1635a3"
         }
       ]
     },
@@ -4328,7 +4328,7 @@
         },
         {
           "ruleId": "F20",
-          "version": "git:e7ccd93fc2325d7e8aa2ffba991636048e96e4a3",
+          "version": "git:43a7184efbebf166fa00363768d8a9ca1b1635a3",
           "kind": "canonical-prerequisite"
         }
       ],
