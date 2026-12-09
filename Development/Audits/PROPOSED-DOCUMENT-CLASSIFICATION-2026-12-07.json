@@ -1,8 +1,8 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 82,
-  "approved_canonical": 9,
+  "documents": 83,
+  "approved_canonical": 10,
   "requires_reconciliation": 4,
   "requires_author_approval": 62,
   "superseded": 3,
@@ -83,6 +83,12 @@
    "decisionOwner": "Global History owner",
    "rationale": "Expanded history draft; the Global History workstream owns it and the creator decides.",
    "headerEvidence": "Expanded draft. Supplements `04-HISTORICAL-LOCATIONS.md`, the places section of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `World/Setting/CORE-WORLD"
+  },
+  "History/Shared/CORPORATE-CONTINUITY-MATRIX.md": {
+   "class": "approved_canonical",
+   "decisionOwner": "creator",
+   "rationale": "Header: creator-approved cross-era corporate continuity and historical planning baseline (2026-12-09); restricted internal-GM planning material, not player-facing. Biographies, successor identities, dates, regional histories and disclosure review stay unresolved; not a mechanical rule or availability authority.",
+   "headerEvidence": "Creator-approved historical planning baseline, 2026-12-09. Detailed biographies, successor identities, dates and disclosure review remain pending."
   },
   "History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md": {
    "class": "requires_reconciliation",
