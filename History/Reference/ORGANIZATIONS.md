@@ -1,5 +1,7 @@
 <!-- Reference copy; original source remains authoritative: World/Setting/ORGANIZATIONS.md; source blob 70d8f3f1d6aec2afb4319dbc055ca2e9d4d5850e. Original approval and disclosure status retained. Not an independent rules or publication authority. -->
 
+**Status:** Reference-only copy; source document retains approval authority.
+
 # Organizations and faction templates
 
 Status: **Approved by Jason 2026-11-25 (nine records for the three established organizations across three eras, plus four generic templates); content drafted as the working basis and provisional.** Owning book: GM Handbook, with era entries repeated by Signal Lost and Dead Zone. Records follow the F23 faction record and the C4 rules (DESIGN-NOTES 8.4): a faction's strength is read from its ledgers (members, labor hours, stock, facilities), not from a separate score. Clock targets are 4 minor, 6 significant, 8 major, 12 regional. All names are original working names. The organizations are fictional and not tied to real companies. CindrixOps is an optional name for ORG-01; no lore beyond this file is approved. ORG-04 corporate identity is approved separately below; its full faction record remains pending.
