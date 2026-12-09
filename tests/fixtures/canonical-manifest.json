@@ -986,7 +986,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-   "minBytes": 9717,
+   "minBytes": 11247,
    "headings": [
     "F21 Crafting and Manufacturing",
     "Project contract",
@@ -1001,7 +1001,8 @@
     "Reference regression verification (2026-11-26)",
     "Canonical-resolution regression correction (2026-11-26)",
     "Advanced reference acceptance (2026-11-26)",
-    "Proposed crafting data recovered from Stage 1 (2026-12-03)"
+    "Proposed crafting data recovered from Stage 1 (2026-12-03)",
+    "Block 4: ordinary crafting at the table (author direction 2026-12-09)"
    ]
   },
   {
@@ -2451,7 +2452,7 @@
   },
   {
    "path": "Rules/World-Systems/F17-Equipment-and-Inventory.md",
-   "minBytes": 6258,
+   "minBytes": 6972,
    "headings": [
     "F17 Equipment and Inventory",
     "Item and stock model",
@@ -2460,7 +2461,8 @@
     "Approved calibration (2026-11-25)",
     "Combat statistics (approved 2026-11-30, playtest required)",
     "Cross-application inventory authority (owner-approved D1/D10, 2026-12-03)",
-    "Campaign retailer stock and weekly supply reports (owner-approved 2026-12-05)"
+    "Campaign retailer stock and weekly supply reports (owner-approved 2026-12-05)",
+    "Block 4: what to track on paper (author direction 2026-12-09)"
    ]
   },
   {
@@ -2500,7 +2502,7 @@
   },
   {
    "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-   "minBytes": 14075,
+   "minBytes": 15679,
    "headings": [
     "F18 Economics and Trade",
     "Markets and value",
@@ -2511,7 +2513,8 @@
     "Purchase financing (F18B)",
     "Basic banking — Cindrix Financial (owner-approved 2026-12-03)",
     "Unified financial procedure — reconciliation (2026-12-03)",
-    "Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)"
+    "Resale, barter and compensation (owner-approved D3/D9/D10, 2026-12-03)",
+    "Block 4: buying, selling, scavenging and resupply at the table (author direction 2026-12-09)"
    ]
   },
   {

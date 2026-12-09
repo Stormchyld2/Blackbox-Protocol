@@ -388,8 +388,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-          "blobSha": "fd88453cc8fd01503c31d776bc4111c878aa8a0e",
-          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e"
+          "blobSha": "cf3b413628faf2e06cea452974063b12848a12f5",
+          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5"
         }
       ]
     },
@@ -498,8 +498,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-          "blobSha": "b46d80a7016a85264ced738fa3396ff71ba23af0",
-          "version": "git:b46d80a7016a85264ced738fa3396ff71ba23af0"
+          "blobSha": "7293f6cf51e95ad7864169d83d3490edadfdd940",
+          "version": "git:7293f6cf51e95ad7864169d83d3490edadfdd940"
         }
       ]
     },
@@ -4007,7 +4007,7 @@
       "dependencies": [
         {
           "ruleId": "F18",
-          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e",
+          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5",
           "kind": "owner"
         }
       ],
@@ -4283,7 +4283,7 @@
       "dependencies": [
         {
           "ruleId": "F21",
-          "version": "git:b46d80a7016a85264ced738fa3396ff71ba23af0",
+          "version": "git:7293f6cf51e95ad7864169d83d3490edadfdd940",
           "kind": "owner"
         }
       ],
@@ -4323,7 +4323,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e",
+          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4403,7 +4403,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e",
+          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5",
           "kind": "canonical-prerequisite"
         },
         {

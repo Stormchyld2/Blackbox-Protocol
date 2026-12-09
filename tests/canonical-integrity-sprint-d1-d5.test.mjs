@@ -80,3 +80,18 @@ test('Block 3: ordinary construction, property and utilities are short standard 
   assert.match(f22g, /## 17\. Block 3: valuation and rent are optional detail/);
   assert.ok(f22c.trim().split('\n').some((l) => l.startsWith('## 7. Eras')) && f22c.indexOf('## 6d.') < f22c.indexOf('## 7. Eras'));
 });
+
+test('Block 4: crafting, buying, scavenging and resupply have short standard procedures that keep eras distinct', () => {
+  const f21 = readFileSync('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md', 'utf8');
+  const f18 = readFileSync('Rules/World-Systems/F18-Economics-and-Trade.md', 'utf8');
+  const f17 = readFileSync('Rules/World-Systems/F17-Equipment-and-Inventory.md', 'utf8');
+  assert.match(f21, /Routine work \(no roll\)/);
+  assert.match(f21, /Important work \(one D100\)/);
+  assert.match(f21, /competency, the tools and the materials/);
+  assert.match(f18, /Common \(C\) items are simply available/);
+  assert.match(f18, /Signal Lost: dollars only; write one market state word per market and category/);
+  assert.match(f18, /Dead Zone: local barter or labor/);
+  assert.match(f18, /one Scavenging check \(PER\) per site/);
+  assert.match(f17, /Track the things that drive decisions: weapons and armor with their condition step, ammunition/);
+  assert.match(f17, /GM Command and Blackbox OS may automate this but are never required/);
+});
