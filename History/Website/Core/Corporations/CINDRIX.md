@@ -10,7 +10,7 @@ Reach: International
 
 ## Corporate overview
 
-Founded in 1984, Cindrix Corporation is one of the defining commercial institutions of the modern world. What began as a wholesale supplier of communications equipment and electrical components has developed into an international enterprise encompassing twenty-six established brands and divisions. Its interests extend from everyday retail and consumer finance to industrial manufacturing, telecommunications, public infrastructure, scientific research and specialist contracting.
+Founded in Minneapolis, Minnesota, in 1984, Cindrix Corporation is one of the defining commercial institutions of the modern world. What began as a wholesale supplier of communications equipment and electrical components has developed into an international enterprise encompassing twenty-six established brands and divisions. Its interests extend from everyday retail and consumer finance to industrial manufacturing, telecommunications, public infrastructure, scientific research and specialist contracting.
 
 The corporation's public identity is expressed through its slogan, *Everything. Within reach.* For millions of customers, Cindrix is associated primarily with the convenience of ordering merchandise, groceries and household necessities. Yet Cindrix Market, founded in 1998, represents only one part of the larger enterprise. Much of the corporation's activity takes place outside the consumer's view, through warehouses, commercial procurement, data services, infrastructure contracts and the technical personnel who maintain essential systems.
 
@@ -54,7 +54,7 @@ His interests extended beyond the performance of individual machines. A function
 
 ### The establishment of the Halden Institute, 1960
 
-In 1960, Halden founded the Halden Institute to pursue research into the resilience of essential systems. Its establishment occurred during a period of growing international interest in civil preparedness, communications reliability and continuity of public services.
+In 1960, in Minneapolis, Halden founded the Halden Institute to pursue research into the resilience of essential systems. Its establishment occurred during a period of growing international interest in civil preparedness, communications reliability and continuity of public services.
 
 The Institute brought technical and administrative specialists together to examine the dependencies between communications, transportation, utilities and public institutions. A community might possess emergency equipment and qualified personnel yet remain vulnerable because a separate service on which it relied had failed. Understanding these relationships became an important part of the Institute's public research identity.
 
@@ -250,3 +250,6 @@ The following entries describe established public commercial functions. They are
 - 2024 — Greybridge Hearings renew industry oversight debates.
 - 2026 — Integrated international corporation with 26 established brands and divisions.
 
+
+
+As of January 2026, Cindrix Corporation and the Halden Institute maintain separate headquarters and facilities in Minneapolis, Minnesota.
