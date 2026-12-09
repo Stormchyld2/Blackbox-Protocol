@@ -108,7 +108,7 @@ def build():
             "marketStates": {k: str(v) for k, v in MARKET_STATE.items()}, "serviceLifeYears": SERVICE_LIFE_YEARS, "ownerReturn": str(OWNER_RETURN),
             "landDeadZone": {"netRationsPerAcreMix": str(net), "landlordShare": str(LANDLORD_SHARE), "annualUseValueBVUPerAcre": str(land)},
             "examples": example_rows(), "materialsIncluded": False, "universalLeaseFormula": "none",
-            "formula": "reference rent per year = min(cost rent, income ceiling where the facility is productive); cost rent = ((replacement value x condition) x (1/service life + owner return) + annual upkeep) x market state; plus land use value where land is leased"}
+            "formula": "reference rent per year = min(cost rent, income ceiling where the facility is productive); cost rent = ((replacement value x condition) x (1/service life + owner return) + annual upkeep) x market state; improvements only; land is a separate term (Core and Signal Lost: recorded land quote, F22G 11; Dead Zone cultivated land: use value, F22G 5 and 10)"}
 
 
 if __name__ == "__main__":

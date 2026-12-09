@@ -365,7 +365,7 @@
   },
   {
    "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
-   "minBytes": 15328,
+   "minBytes": 15754,
    "headings": [
     "F07 — Character Creation: Remaining Requirements",
     "F07.2 — Attribute Allocation",
@@ -1099,7 +1099,7 @@
   },
   {
    "path": "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md",
-   "minBytes": 8493,
+   "minBytes": 9074,
    "headings": [
     "F18B — Cindrix Financial and purchase financing",
     "1. Setting and scope",
@@ -1107,6 +1107,7 @@
     "3. Calculation",
     "4. Monthly processing",
     "5. Purchases and era",
+    "5a. Financing at character creation (author decision RF-01, 2026-12-09)",
     "6. Software and verification",
     "7. Repossession and campaign-scoped financial history (owner direction, 2026-12-03)",
     "Unified banking interface",
@@ -1996,7 +1997,7 @@
   },
   {
    "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
-   "minBytes": 10332,
+   "minBytes": 11985,
    "headings": [
     "F07 — Character Creation",
     "F07.1 — Character Creation Sequence",
@@ -2493,7 +2494,7 @@
   },
   {
    "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-   "minBytes": 13890,
+   "minBytes": 14075,
    "headings": [
     "F18 Economics and Trade",
     "Markets and value",
@@ -2665,7 +2666,7 @@
   },
   {
    "path": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
-   "minBytes": 4699,
+   "minBytes": 4871,
    "headings": [
     "F22A — Property, businesses and headquarters",
     "1. Establish the premises",
@@ -2677,14 +2678,15 @@
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
-   "minBytes": 3501,
+   "minBytes": 4613,
    "headings": [
     "F22B — Property acquisition and operating costs (PROPOSED)",
     "1. What already exists and is reused unchanged",
     "2. Acquisition routes (a character acquires a property by exactly one of these)",
     "3. Operating costs (per review interval)",
     "4. Eras",
-    "5. Open decisions for the creator"
+    "5. Open decisions for the creator",
+    "6. Real-property financing status (author decision RF-01, 2026-12-09)"
    ]
   },
   {
@@ -2732,7 +2734,7 @@
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 23678,
+   "minBytes": 26202,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",
@@ -2745,7 +2747,8 @@
     "8. Author decision DR-11 and recorded findings (2026-12-09)",
     "9. Author decision DR-12: Core wage mapping (2026-12-09)",
     "9a. Author decisions RF-62 and RF-64: reference wage table and Signal Lost inheritance (2026-12-09, Option B)",
-    "10. Author decision DR-13: Dead Zone land value (2026-12-09)"
+    "10. Author decision DR-13: Dead Zone land value (2026-12-09)",
+    "11. Author decision RF-08: Core and Signal Lost land quote (2026-12-09, Option A)"
    ]
   },
   {
@@ -3213,7 +3216,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
-   "minBytes": 52137,
+   "minBytes": 52204,
    "headings": [
     "Starting inventory packages",
     "Six pregen-specific corrections (2026-11-25)",

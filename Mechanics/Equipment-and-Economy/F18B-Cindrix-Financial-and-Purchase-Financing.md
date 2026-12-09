@@ -17,6 +17,9 @@ Add scheduled installments to existing flat monthly expenses, once per in-game f
 ## 5. Purchases and era
 At confirmation atomically validate and record down payment, lender-funded portion, agreement and stock/order reservation using the existing F18 checkout transaction. Transfer ownership/custody only on delivery or collection per F17; cancellation before dispatch unwinds agreement and applicable payments once; later returns/refunds require GM adjudication against agreement and actual amounts. No free wallet cash or duplicate inventory. Core: services normally available subject to local access; Signal Lost: existing obligations persist, GM controls surviving banking, payment and collection service; Dead Zone: conventional financing and automatic collection disabled by default, surviving obligations remain historical records, local credit/barter at GM discretion. No new era grant, no automatic USD/barter conversion.
 
+## 5a. Financing at character creation (author decision RF-01, 2026-12-09)
+A starting asset may be financed under this document only when its category is eligible here and the character has **documented active employment**; occupation selection alone does not establish established income. Down payment comes from the starting funds (never loan-funded). Every limit in sections 2 and 3 applies unchanged. Signal Lost: disabled by default, enabled only by a starting-resource configuration entry (F07.1 7.1.13), and no lender is guaranteed. Dead Zone: disabled by default (section 5). **Real property has no category in this document and cannot be financed** (F22B section 6, RF-95).
+
 ## 6. Software and verification
 See Development/Software/CINDRIX-FINANCIAL-SOFTWARE-HANDOFF.md for implementation, state, synchronization, tests and acceptance gates. Rules recorded; software, native CI and human playtest not certified by this document.
 

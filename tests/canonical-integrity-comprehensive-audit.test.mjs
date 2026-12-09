@@ -26,7 +26,7 @@ test('the audit report states the machine facts and does not declare completenes
 });
 
 test('remaining GM-authority wording and mutation counts match the report', () => {
-  assert.equal(a.authorityPlaceholders['Rules/World-Systems/F22A-Property-and-Headquarters.md'], 1);
+  assert.equal(a.authorityPlaceholders['Rules/World-Systems/F22A-Property-and-Headquarters.md'], 0); // 1 at report time; replaced by the RF-01 starting-asset procedure (author decision 2026-12-09)
   assert.equal(a.authorityPlaceholders['data/dead-zone/DEAD-ZONE-CATALOGUE.json'], 0); // resolved after the report: replaced by the F17C assessment reference
   assert.equal(a.authorityPlaceholders['data/dead-zone/DEAD-ZONE-CATALOGUE.json assessment reference'], 173);
   assert.match(doc, /173 Dead Zone local catalogue candidates/);

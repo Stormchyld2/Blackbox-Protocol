@@ -4672,5 +4672,149 @@
  "new": "put(RA, \"creator\", \"Header: creator-approved cross-era corporate",
  "expect": "caught",
  "desc": "corporate continuity matrix downgraded from approved_canonical"
-}
+},
+ {
+  "id": "M508",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "return {\"status\": \"blocked\", \"reason\": \"land quote absent: the land cannot be sold or leased\", \"price\": None}",
+  "new": "return {\"status\": \"ok\", \"case\": \"land only\", \"price\": D(0)}",
+  "expect": "caught",
+  "desc": "missing land quote becomes zero"
+ },
+ {
+  "id": "M509",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "    if quote is ABSENT:\n        return {\"status\": \"blocked\"",
+  "new": "    if not quote:\n        return {\"status\": \"blocked\"",
+  "expect": "caught",
+  "desc": "recorded zero quote treated as missing"
+ },
+ {
+  "id": "M510",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "\"case\": \"combined\", \"price\": q + imp}",
+  "new": "\"case\": \"combined\", \"price\": imp}",
+  "expect": "caught",
+  "desc": "land omitted from combined property value"
+ },
+ {
+  "id": "M511",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "\"case\": \"combined\", \"price\": q + imp}",
+  "new": "\"case\": \"combined\", \"price\": q + imp + imp}",
+  "expect": "caught",
+  "desc": "improvements counted twice"
+ },
+ {
+  "id": "M512",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "return {\"status\": \"ok\", \"case\": \"land only\", \"price\": q}",
+  "new": "return {\"status\": \"ok\", \"case\": \"land only\", \"price\": q + PV.land_use_value_dz()[0]}",
+  "expect": "caught",
+  "desc": "Dead Zone land use value leaks into Core land price"
+ },
+ {
+  "id": "M513",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "return {\"status\": \"ok\", \"paid\": price} if price <= funds else {\"status\": \"prohibited\", \"reason\": \"price %s exceeds starting funds %s\"",
+  "new": "return {\"status\": \"ok\", \"paid\": price} if True else {\"status\": \"prohibited\", \"reason\": \"price %s exceeds starting funds %s\"",
+  "expect": "caught",
+  "desc": "starting asset granted without payment"
+ },
+ {
+  "id": "M514",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "    if not active_employment:",
+  "new": "    if False:",
+  "expect": "caught",
+  "desc": "occupation selection alone establishes financing eligibility"
+ },
+ {
+  "id": "M515",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "term, sl_enabled=False, funds=None",
+  "new": "term, sl_enabled=True, funds=None",
+  "expect": "caught",
+  "desc": "Signal Lost creation-time financing enabled by default"
+ },
+ {
+  "id": "M516",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "if kind == \"title property\" and route != \"configuration\":",
+  "new": "if False:",
+  "expect": "caught",
+  "desc": "title-owned property bypasses campaign configuration"
+ },
+ {
+  "id": "M517",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "\"agricultural\": (24, 36, 48, 60)}",
+  "new": "\"agricultural\": (24, 36, 48, 60), \"real property\": (24, 36, 48, 60)}",
+  "expect": "caught",
+  "desc": "undefined real-property financing treated as executable"
+ },
+ {
+  "id": "M518",
+  "file": "tools/integrity/starting_assets.py",
+  "op": "replace",
+  "old": "DEBT_CAP = D(\"0.25\")",
+  "new": "DEBT_CAP = D(\"0.95\")",
+  "expect": "caught",
+  "desc": "F18B 25% debt cap removed"
+ },
+ {
+  "id": "M519",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+  "op": "replace",
+  "old": "Signal Lost starting funds are $1,500 and Dead Zone starting funds are 100 BVU (F18, decision D1)",
+  "new": "Signal Lost and Dead Zone starting funds are not yet defined",
+  "expect": "caught",
+  "desc": "starting inventory documentation contradicts approved funds"
+ },
+ {
+  "id": "M520",
+  "file": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
+  "op": "replace",
+  "old": "there is no per-asset GM approval",
+  "new": "the GM approves any starting asset",
+  "expect": "caught",
+  "desc": "circular GM approval of every starting asset restored"
+ },
+ {
+  "id": "M521",
+  "file": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+  "op": "replace",
+  "old": "Creation-time financing is **disabled by default**.",
+  "new": "Creation-time financing is **enabled by default**.",
+  "expect": "caught",
+  "desc": "Signal Lost financing documented as enabled by default"
+ },
+ {
+  "id": "M522",
+  "file": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
+  "op": "replace",
+  "old": "Real-property financing is therefore **not executable**",
+  "new": "Real-property financing is therefore **executable**",
+  "expect": "caught",
+  "desc": "real-property financing documented as executable"
+ },
+ {
+  "id": "M523",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "A recorded amount of **$0 is valid**",
+  "new": "A recorded amount of **$0 is not valid**",
+  "expect": "caught",
+  "desc": "recorded zero land quote documented as invalid"
+ }
 ]

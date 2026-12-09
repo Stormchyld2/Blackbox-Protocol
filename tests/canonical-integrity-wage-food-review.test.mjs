@@ -106,5 +106,5 @@ test('DR-26 and RF-75 to RF-78 are recorded; RF-70 is closed (Option A)', () => 
   }
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Closed \(RF-70, 2026-12-09\) \|$/);
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-22 |')), /Dependent on human playtest \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[5-9]) /.test(l)).length, 0);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[6-9]) /.test(l)).length, 0);
 });
