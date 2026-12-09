@@ -3881,6 +3881,141 @@
   "desc": "DR-25 register text"
  },
  {
+  "id": "M434",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"laborHours\": \"9\"",
+  "new": "\"laborHours\": \"10\"",
+  "expect": "caught",
+  "desc": "EQ-146 labor hours wrong"
+ },
+ {
+  "id": "M435",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"dzBVU\": \"5.62\"",
+  "new": "\"dzBVU\": \"5.00\"",
+  "expect": "caught",
+  "desc": "EQ-146 wrong BVU"
+ },
+ {
+  "id": "M436",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"dollarPrice\": null",
+  "new": "\"dollarPrice\": 5000",
+  "expect": "caught",
+  "desc": "EQ-146 dollar price set"
+ },
+ {
+  "id": "M437",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"componentsPurchasableSeparately\": false",
+  "new": "\"componentsPurchasableSeparately\": true",
+  "expect": "caught",
+  "desc": "EQ-146 components sold separately"
+ },
+ {
+  "id": "M438",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"weightStatus\": \"provisional assumption",
+  "new": "\"weightStatus\": \"measured",
+  "expect": "caught",
+  "desc": "EQ-146 mass status"
+ },
+ {
+  "id": "M439",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"laborHoursStatus\": \"provisional assumption",
+  "new": "\"laborHoursStatus\": \"measured",
+  "expect": "caught",
+  "desc": "EQ-146 labor status"
+ },
+ {
+  "id": "M440",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"item\": \"hoof pick and trimming nippers\"",
+  "new": "\"item\": \"hoof pick\"",
+  "expect": "caught",
+  "desc": "EQ-146 component missing or renamed"
+ },
+ {
+  "id": "M441",
+  "file": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+  "op": "replace",
+  "old": "\"occupation\": \"O-080\"",
+  "new": "\"occupation\": \"O-999\"",
+  "expect": "caught",
+  "desc": "EQ-146 broken occupation reference"
+ },
+ {
+  "id": "M442",
+  "file": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
+  "op": "replace",
+  "old": "| EQ-146 | Veterinary field kit |",
+  "new": "| EQ-145 | Veterinary field kit |",
+  "expect": "caught",
+  "desc": "EQ-146 catalogue id changed"
+ },
+ {
+  "id": "M443",
+  "file": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
+  "op": "replace",
+  "old": "| C/C/C | 3 lb 12 oz | unset |",
+  "new": "| C/C/C | 3 lb 12 oz | $10 to $40 |",
+  "expect": "caught",
+  "desc": "EQ-146 catalogue price set"
+ },
+ {
+  "id": "M444",
+  "file": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
+  "op": "replace",
+  "old": "| C/C/C | 3 lb 12 oz |",
+  "new": "| C/C/C | 4 lb |",
+  "expect": "caught",
+  "desc": "EQ-146 catalogue mass"
+ },
+ {
+  "id": "M445",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
+  "op": "replace",
+  "old": "\"EQ-064\",\n    \"EQ-045\",\n    \"EQ-146\"",
+  "new": "\"EQ-064\",\n    \"EQ-045\",\n    \"EQ-146\",\n    \"EQ-146\"",
+  "expect": "caught",
+  "desc": "O-080 duplicate EQ-146"
+ },
+ {
+  "id": "M446",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
+  "op": "replace",
+  "old": "\"EQ-064\",\n    \"EQ-045\",\n    \"EQ-146\"",
+  "new": "\"EQ-064\",\n    \"EQ-045\"",
+  "expect": "caught",
+  "desc": "O-080 missing EQ-146"
+ },
+ {
+  "id": "M447",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
+  "op": "replace",
+  "old": "\"EQ-064\",\n    \"EQ-045\",\n    \"EQ-146\"",
+  "new": "\"EQ-064\",\n    \"EQ-045\",\n    \"EQ-147\"",
+  "expect": "caught",
+  "desc": "O-080 broken item reference"
+ },
+ {
+  "id": "M448",
+  "file": "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
+  "op": "replace",
+  "old": ", EQ-146",
+  "new": ", EQ-146, EQ-146",
+  "expect": "caught",
+  "desc": "O-080 md duplicate"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

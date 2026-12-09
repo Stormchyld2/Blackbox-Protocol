@@ -2,9 +2,9 @@
  "status": "proposed validation record; no kit changed",
  "summary": {
   "kitsValidated": 53,
-  "validated": 51,
+  "validated": 52,
   "deficiencyFound": 0,
-  "acceptedNoChange": 2,
+  "acceptedNoChange": 1,
   "crossSkillItems": 160,
   "justification": {
    "family-purpose": 1,
@@ -17,7 +17,6 @@
   "kitsEditedByReview": 0,
   "deficientKits": [],
   "acceptedNoChangeKits": [
-   "O-080",
    "O-342"
   ]
  },
@@ -262,7 +261,7 @@
   "O-080": {
    "name": "Livestock Healthcare Practitioner",
    "family": "Medical",
-   "bvu": "52.00",
+   "bvu": "57.62",
    "crossSkillItems": [
     {
      "id": "EQ-045",
@@ -288,19 +287,17 @@
     "powerSourceInKit": false,
     "purchasablePowerPath": null
    },
-   "leadSkillEquipmentMissing": [
-    "Animal Husbandry"
-   ],
+   "leadSkillEquipmentMissing": [],
    "proposedCorrection": {
-    "add": [],
-    "why": "no catalogued archetype is a veterinary or animal-handling tool; the medical items and rope in the kit already serve the practice, so the Animal Husbandry lead skill is a catalogue gap, not a kit error"
+    "add": [
+     "EQ-146"
+    ],
+    "why": "applied 2026-12-09 (DR-17): the bundled veterinary field kit EQ-146 closes the catalogue gap for the Animal Husbandry lead skill; the medical items and rope stay"
    },
-   "creatorDecision": "approved: no change until a canonical catalogue item exists (sixth kit; decision stays open per creator)",
+   "creatorDecision": "approved 2026-12-09 (DR-17): add the bundled EQ-146 veterinary field kit (57.62 BVU); previously approved no change until a canonical catalogue item existed",
    "ownershipConfersCompetency": false,
-   "deficiencies": [
-    "lead-skill-equipment-missing"
-   ],
-   "verdict": "accepted-no-change"
+   "deficiencies": [],
+   "verdict": "validated"
   },
   "O-101": {
    "name": "Water Scientist",

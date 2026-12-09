@@ -3581,7 +3581,7 @@
    "id": "O-080",
    "name": "Livestock Healthcare Practitioner",
    "family": "Medical",
-   "bvu": "52.00",
+   "bvu": "57.62",
    "provisionalBvu": true,
    "atOrAboveFunds": false,
    "leadSkills": [
@@ -3720,10 +3720,25 @@
      "consumable": false,
      "maintenance": false,
      "powerSource": false
+    },
+    {
+     "id": "EQ-146",
+     "name": "Veterinary field kit",
+     "section": "Medical",
+     "dzAccess": "",
+     "alignment": "aligned",
+     "needsSkill": [
+      "Medicine"
+     ],
+     "electric": false,
+     "fuel": false,
+     "consumable": false,
+     "maintenance": false,
+     "powerSource": false
     }
    ],
    "counts": {
-    "items": 8,
+    "items": 9,
     "rare": 4,
     "restricted": 3,
     "electric": 0,

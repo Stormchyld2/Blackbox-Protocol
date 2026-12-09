@@ -26,16 +26,17 @@ POWER_SOURCES_PURCHASABLE = ["EQ-019", "EQ-014", "EQ-017", "EQ-018"]
 ELECTRIC_PACKAGED = {"EQ-001", "EQ-023", "EQ-133"}  # catalogue package already includes batteries
 STARTING_FUNDS = 100
 # lead skills whose practice needs equipment in the kit, and the catalogue items that serve each; skills not listed need no kit equipment
-LEAD_EQUIPMENT = {"Animal Husbandry": {"EQ-119", "EQ-123", "EQ-124", "EQ-125", "EQ-122"}, "Search": {"EQ-137", "EQ-082", "EQ-135", "EQ-136", "EQ-079", "EQ-081"}}
+LEAD_EQUIPMENT = {"Animal Husbandry": {"EQ-119", "EQ-123", "EQ-124", "EQ-125", "EQ-122", "EQ-146"},  # EQ-146 (veterinary field kit, DR-17 2026-12-09) supports Animal Husbandry checks for animals
+                   "Search": {"EQ-137", "EQ-082", "EQ-135", "EQ-136", "EQ-079", "EQ-081"}}
 # Vehicle Operation is exempt: a vehicle is not a kit item (STARTING-INVENTORIES.md, rules this implements)
 DECISIONS = {"O-225": "approved: Option A, hive EQ-125 as shared access", "O-222": "approved: Option A, feed bag EQ-124 as shared access", "O-335": "approved: Option A, feed bag EQ-124 as shared access",
-             "O-247": "approved: add binoculars EQ-082 (70 to 82.5 BVU)", "O-342": "approved: no change", "O-080": "approved: no change until a canonical catalogue item exists (sixth kit; decision stays open per creator)"}
+             "O-247": "approved: add binoculars EQ-082 (70 to 82.5 BVU)", "O-342": "approved: no change", "O-080": "approved 2026-12-09 (DR-17): add the bundled EQ-146 veterinary field kit (57.62 BVU); previously approved no change until a canonical catalogue item existed"}
 # proposed corrections for author approval: the kit record itself is an author-approved canonical file and is NOT edited by this review
 PROPOSED_CORRECTIONS = {
     "O-225": {"add": ["EQ-125"], "why": "a Beekeeper kit has no beehive kit (EQ-125, common in all eras, 560 oz class modest); the seed packet set is a family-template carry-over"},
     "O-222": {"add": ["EQ-124"], "why": "a Dairy Farmer kit has no animal-care supply; one feed bag (EQ-124, consumable) serves the Animal Husbandry lead skill"},
     "O-335": {"add": ["EQ-124"], "why": "a Teamster kit has no animal-care supply; the animal itself is an asset reached by funds or GM-free access rules, not a kit item"},
-    "O-080": {"add": [], "why": "no catalogued archetype is a veterinary or animal-handling tool; the medical items and rope in the kit already serve the practice, so the Animal Husbandry lead skill is a catalogue gap, not a kit error"},
+    "O-080": {"add": ["EQ-146"], "why": "applied 2026-12-09 (DR-17): the bundled veterinary field kit EQ-146 closes the catalogue gap for the Animal Husbandry lead skill; the medical items and rope stay"},
     "O-342": {"add": ["EQ-137"], "why": "a General Laborer kit has no observation aid for the Search lead skill; the magnifier and UV light serves, or the author may accept the lead skill as unequipped"},
     "O-247": {"add": ["EQ-137"], "why": "a Community Safety Inspector kit has no inspection aid for the Search lead skill; the magnifier and UV light serves"},
 }

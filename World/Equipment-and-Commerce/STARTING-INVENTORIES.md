@@ -145,7 +145,7 @@ Columns: occupation, family, lead skills, kit as item IDs (see the catalogue for
 | O-077 | Apothecary | Dead Zone | Medical | Resource Management, Science | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-060‡, EQ-065‡, EQ-064‡, EQ-138, EQ-093 |
 | O-078 | Community Mental Health Practitioner | Dead Zone | Medical | Persuasion, Medicine | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-060‡, EQ-065‡, EQ-064‡ |
 | O-079 | Community Dentist | Dead Zone | Medical | Medicine, Crafting | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-060‡, EQ-065‡, EQ-064‡, EQ-030, EQ-050 |
-| O-080 | Livestock Healthcare Practitioner | Dead Zone | Medical | Animal Husbandry, Medicine | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-060‡, EQ-065‡, EQ-064‡, EQ-045 |
+| O-080 | Livestock Healthcare Practitioner | Dead Zone | Medical | Animal Husbandry, Medicine | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-060‡, EQ-065‡, EQ-064‡, EQ-045, EQ-146 |
 | O-081 | Sanitation Specialist | Dead Zone | Medical | Science, Resource Management | EQ-072, EQ-026, EQ-087, EQ-055‡, EQ-060‡, EQ-065‡, EQ-064‡, EQ-093, EQ-138 |
 | O-082 | Biologist | Blackbox Protocol | Scientist | Science, Research | EQ-005, EQ-023, EQ-072, EQ-138, EQ-133, EQ-130, EQ-093 |
 | O-083 | Chemist | Blackbox Protocol | Scientist | Science, Research | EQ-005, EQ-023, EQ-072, EQ-138, EQ-133, EQ-130, EQ-093 |

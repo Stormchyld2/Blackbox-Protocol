@@ -13,12 +13,14 @@ for(const line of catalogue.split(/\r?\n/)){
   const lb=Number(mass.match(/(\d+(?:\.\d+)?)\s*lb/)?.[1]||0);
   const oz=Number(mass.match(/(\d+(?:\.\d+)?)\s*oz/)?.[1]||0);
   const prices=[...m[6].matchAll(/\$([\d,]+(?:\.\d{1,2})?)/g)].map(v=>Math.round(Number(v[1].replaceAll(',',''))*100));
-  assert.equal(prices.length,2,'two price bounds for '+m[1]);
-  const row={massOz:lb*16+oz,minCents:prices[0],maxCents:prices[1]};
+  const unset=/^\s*unset\s*$/.test(m[6]);
+  if(unset)assert.equal(m[1],'EQ-146','only the bundled EQ-146 kit may have an unset price');
+  else assert.equal(prices.length,2,'two price bounds for '+m[1]);
+  const row={massOz:lb*16+oz,minCents:unset?0:prices[0],maxCents:unset?0:prices[1]};
   if(items.has(m[1]))assert.deepEqual(items.get(m[1]),row,'repeated EQ row must agree');
   items.set(m[1],row);
 }
-test('F17 catalogue has 145 unique EQ definitions',()=>assert.equal(items.size,145));
+test('F17 catalogue has 146 unique EQ definitions',()=>assert.equal(items.size,146));
 test('F17 all 352 ordinary kits have valid nonduplicate EQ IDs',()=>{
   assert.equal(Object.keys(inventory.byOccupation).length,352);
   for(const [id,o] of Object.entries(inventory.byOccupation)){

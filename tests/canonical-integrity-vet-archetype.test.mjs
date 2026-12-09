@@ -12,11 +12,11 @@ const kits = JSON.parse(readFileSync('Development/Audits/DZ-KIT-CORRECTION-DECIS
 test('committed proposal equals fresh output and changes nothing approved', () => {
   assert.deepEqual(committed, m);
   assert.equal(m.noCatalogueChanged, true);
-  assert.ok(!/EQ-146/.test(catalogue));
+  assert.match(catalogue, /\| EQ-146 \| Veterinary field kit/); // implemented later by DR-17 (A2)
   assert.equal(kits.approvedOption, 'A');
-  assert.equal(kits.currentKit.bvu, '52');
+  assert.equal(Number(kits.currentKit.bvu), 52); // decision aid keeps the pre-DR-17 state
   assert.equal(m.kitAdjustment.approvedKitUnchanged, true);
-  assert.match(doc, /The approved O-080 kit is unchanged until the author chooses/);
+  assert.match(doc, /The approved O-080 kit is unchanged until the author chooses/); // historical proposal text
 });
 
 test('the archetype is distinct, reuses existing components and is not a feed bag', () => {

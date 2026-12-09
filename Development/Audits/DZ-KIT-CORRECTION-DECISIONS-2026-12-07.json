@@ -705,7 +705,7 @@
     "weightOz": 198,
     "minCents": 16500,
     "maxCents": 49000,
-    "bvu": "52"
+    "bvu": "52.00"
    },
    "options": [
     {
@@ -720,7 +720,7 @@
       "maxCents": 0,
       "bvu": "0"
      },
-     "newKitBvu": "52",
+     "newKitBvu": "52.00",
      "newKitWeightOz": 198
     },
     {
@@ -744,7 +744,7 @@
       "maxCents": 3500,
       "bvu": "5"
      },
-     "newKitBvu": "57",
+     "newKitBvu": "57.00",
      "newKitWeightOz": 998,
      "eraCodes": {
       "blackboxProtocol": "C",
