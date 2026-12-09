@@ -1,6 +1,6 @@
 {
  "status": "Review record; nothing is approved or promoted",
- "count": 61,
+ "count": 62,
  "documents": [
   {
    "path": "History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md",
@@ -305,6 +305,14 @@
    "dependsOn": "playtest where it is a rule or GM aid",
    "recommendation": "approve after playtest or hold",
    "rationale": "Unapproved B1 and B2 supplemental-subsistence mechanisms for a separate decision (DR-26); no rule, rate or entitlement is authorized."
+  },
+  {
+   "path": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+   "owner": "creator",
+   "decides": "proposed content",
+   "dependsOn": "playtest where it is a rule or GM aid",
+   "recommendation": "approve after playtest or hold",
+   "rationale": "Provisional household food production procedure (DR-26B); not executable for tenants until the tenant payment rule is decided; no rate or entitlement is authorized."
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",

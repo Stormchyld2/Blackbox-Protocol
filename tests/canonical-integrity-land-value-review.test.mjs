@@ -91,5 +91,5 @@ test('DR-13 and RF-69 to RF-74 are recorded with their classes', () => {
   }
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /18\.1 rations per field-day/);
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-58 |')), /Blocking \(property chapters\); blocks economic-system validation \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(79|[89]\d) /.test(l)).length, 0);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-(8[6-9]|9\d) /.test(l)).length, 0);
 });
