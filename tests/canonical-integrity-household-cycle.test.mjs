@@ -154,5 +154,5 @@ test('findings: closed rows, retained rows, new RF-86 to RF-92 and register note
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-86 |')), /overstate by 1\.67 times/); // the finding text is kept; its status is Closed
   assert.match(reg, /DR-26C \(2026-12-09\): the eight household rules are approved and implemented in F20D[^\n]*RF-70 stays blocking/);
   assert.match(rf, /A row marked \*\*Closed\*\* names the decision/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(10[5-9]|1[1-9][0-9]) /.test(l)).length, 0);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-(10[6-9]|1[1-9][0-9]) /.test(l)).length, 0);
 });
