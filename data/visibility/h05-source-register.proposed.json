@@ -1154,6 +1154,13 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
+    },
+    {
+      "path": "History/Shared/CORPORATE-CONTINUITY-MATRIX.md",
+      "classification": "gm_only",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Creator-approved (2026-12-09) cross-era corporate continuity planning baseline; restricted internal-GM planning material, not player-facing and never published wholesale; Core public histories must not reveal later outcomes. Applies to Core, Signal Lost and Dead Zone with era disclosure restrictions; not a mechanical rule or availability authority."
     }
   ]
 }

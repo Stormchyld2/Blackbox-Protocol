@@ -59,6 +59,9 @@ put(RA, "creator", "Unapproved B1 and B2 supplemental-subsistence mechanisms for
 put(RA, "creator", "Provisional household food production procedure (DR-26B); not executable for tenants until the tenant payment rule is decided; no rate or entitlement is authorized.", "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md")
 
 
+put(AC, "creator", "Header: creator-approved cross-era corporate continuity and historical planning baseline (2026-12-09); restricted internal-GM planning material, not player-facing. Biographies, successor identities, dates, regional histories and disclosure review stay unresolved; not a mechanical rule or availability authority.", "History/Shared/CORPORATE-CONTINUITY-MATRIX.md")
+
+
 def header(path):
     p = ROOT / path
     if path.endswith(".md"):
