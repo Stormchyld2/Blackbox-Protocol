@@ -2801,8 +2801,8 @@
   "id": "M311",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "(14.4% at level 2); the finding is not resolved | Blocking (property chapters); blocks economic-system validation |",
-  "new": "(14.4% at level 2); the finding is not resolved | Nonblocking, deferred |",
+  "old": "see F22G 16 | Closed (Block 2, 2026-12-09) |\n| RF-60",
+  "new": "see F22G 16 | Nonblocking, deferred |\n| RF-60",
   "expect": "caught",
   "desc": "RF-59 reclassified",
   "history": {
@@ -4646,33 +4646,33 @@
   "expect": "caught",
   "desc": "21.7 and 266 conflated"
  },
-{
- "id": "M498",
- "file": "data/visibility/h05-source-register.proposed.json",
- "op": "replace",
- "old": "\"classification\": \"gm_only\",\n      \"earliestYear\": null,\n      \"rawPublicExport\": false,\n      \"reason\": \"Creator-approved (2026-12-09)",
- "new": "\"classification\": \"player_safe_candidate\",\n      \"earliestYear\": null,\n      \"rawPublicExport\": false,\n      \"reason\": \"Creator-approved (2026-12-09)",
- "expect": "caught",
- "desc": "corporate continuity matrix exposed as player-safe"
-},
-{
- "id": "M499",
- "file": "data/visibility/h05-source-register.proposed.json",
- "op": "replace",
- "old": "\"path\": \"History/Shared/CORPORATE-CONTINUITY-MATRIX.md\"",
- "new": "\"path\": \"History/Shared/CORPORATE-CONTINUITY-MATRIX-X.md\"",
- "expect": "caught",
- "desc": "corporate continuity matrix omitted from the source register"
-},
-{
- "id": "M500",
- "file": "tools/integrity/proposed_classes.py",
- "op": "replace",
- "old": "put(AC, \"creator\", \"Header: creator-approved cross-era corporate",
- "new": "put(RA, \"creator\", \"Header: creator-approved cross-era corporate",
- "expect": "caught",
- "desc": "corporate continuity matrix downgraded from approved_canonical"
-},
+ {
+  "id": "M498",
+  "file": "data/visibility/h05-source-register.proposed.json",
+  "op": "replace",
+  "old": "\"classification\": \"gm_only\",\n      \"earliestYear\": null,\n      \"rawPublicExport\": false,\n      \"reason\": \"Creator-approved (2026-12-09)",
+  "new": "\"classification\": \"player_safe_candidate\",\n      \"earliestYear\": null,\n      \"rawPublicExport\": false,\n      \"reason\": \"Creator-approved (2026-12-09)",
+  "expect": "caught",
+  "desc": "corporate continuity matrix exposed as player-safe"
+ },
+ {
+  "id": "M499",
+  "file": "data/visibility/h05-source-register.proposed.json",
+  "op": "replace",
+  "old": "\"path\": \"History/Shared/CORPORATE-CONTINUITY-MATRIX.md\"",
+  "new": "\"path\": \"History/Shared/CORPORATE-CONTINUITY-MATRIX-X.md\"",
+  "expect": "caught",
+  "desc": "corporate continuity matrix omitted from the source register"
+ },
+ {
+  "id": "M500",
+  "file": "tools/integrity/proposed_classes.py",
+  "op": "replace",
+  "old": "put(AC, \"creator\", \"Header: creator-approved cross-era corporate",
+  "new": "put(RA, \"creator\", \"Header: creator-approved cross-era corporate",
+  "expect": "caught",
+  "desc": "corporate continuity matrix downgraded from approved_canonical"
+ },
  {
   "id": "M508",
   "file": "tools/integrity/starting_assets.py",

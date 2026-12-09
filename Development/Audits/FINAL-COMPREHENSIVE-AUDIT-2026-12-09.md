@@ -27,7 +27,7 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 - Document classes: 84 Proposed or audit-owned documents, 10 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 5 reference-only, 0 unclassified.
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
 - Regression: full node suite passes; the mutation harness holds 574 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
-- Findings register: 101 rows; 12 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 26 closed by decision.
+- Findings register: 101 rows; 10 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 28 closed by decision.
 
 ## 7. Authority, era applicability and executability
 No wage, yield, food price, land value or construction cost was changed in this block. Signal Lost stays dollars only; Dead Zone BVU is never derived from dollars; classified history stays out of player-facing text. The household cycle, the shared labor budget and the labor-supported-area rule are executable end to end (tool, tests, mutations), which demonstrates structure, not that the household economy is balanced.
@@ -59,3 +59,5 @@ Addendum 2026-12-09 (N-1 to N-6): six findings were registered as RF-96 to RF-10
 Addendum 2026-12-09 (property economics, #151): RF-57 (with RF-98, counted once), RF-99 (Option B) and RF-101 are closed by the author's decisions (F22G 13 and 14, F22C 5, F18A). RF-100 stays blocking: the repair procedure is implemented (F22C 6a) but no rule says how a damage event reaches the condition it states. Blocking findings: 13.
 
 Addendum 2026-12-09 (RF-100, #152): closed. Damage events resolve into a recorded condition by objective layer criteria (F22C 6b), with no event table, no automatic salvage, repair and reconstruction executing and the path tested. RF-101 pro rata accounting is confirmed. Blocking findings: 12.
+
+Addendum 2026-12-09 (Block 2 simplification): RF-59 and RF-60 are closed because the standardized Dead Zone residential rent and affordability requirement was removed (F22G 16). 10 blocking findings remain. Earlier statements that they were blocking describe the state before that decision.

@@ -62,7 +62,7 @@ Net monthly income − lifestyle cost − significant debt payments = **monthly 
 
 ## 4. Other eras and Means
 
-- **Signal Lost and Dead Zone.** There is no automatic grant and no fixed lifestyle cost. For Signal Lost the daily reference wage table of F22G 9a applies in nominal dollars (the GM's recorded wage overrides it), and prices use the market states and price factors in [F18C](../../Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md) on a local reference (dollars only); run Dead Zone on barter and local accounting with the days-of-food comparison in DESIGN-NOTES 7.2.
+- **Signal Lost and Dead Zone.** There is no automatic grant and no fixed lifestyle cost. For Signal Lost the daily reference wage table of F22G 9a applies in nominal dollars (the GM's recorded wage overrides it), and prices use the market states and price factors in [F18C](../../Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md) on a local reference (dollars only); run Dead Zone on barter and local accounting with the days-of-food comparison in DESIGN-NOTES 7.2. Characters begin with assigned housing or shelter and no routine household expense tracking (Block 2, F22G 16).
 - **Means.** A table using Means (0 to 6) does not use the dollar ladder. If it must convert, use the matching column in section 1.
 - **Other places and years.** Multiply the lifestyle costs and the income ladder by one local factor the GM sets once for the campaign. Do not apply it item by item.
 
