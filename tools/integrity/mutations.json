@@ -5469,10 +5469,10 @@
   "id": "M588",
   "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
   "op": "replace",
-  "old": "**A degraded stage does not count as a successfully completed stage.**",
-  "new": "**A degraded stage counts as a successfully completed stage.**",
+  "old": "**A Failed / Pending Rework stage does not count as a successfully completed stage.**",
+  "new": "**A Failed / Pending Rework stage counts as a successfully completed stage.**",
   "expect": "caught",
-  "desc": "Post-simplification: degraded stage counted as complete"
+  "desc": "Post-simplification: failed stage counted as complete"
  },
  {
   "id": "M589",
@@ -5509,5 +5509,14 @@
   "new": "It is a second ledger:",
   "expect": "caught",
   "desc": "Post-simplification: days of supply becomes a second ledger"
+ },
+ {
+  "id": "M593",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "**Degraded** is reserved for the F22C building-condition classification",
+  "new": "**Degraded** is also the status of a failed construction stage, beyond the F22C building-condition classification",
+  "expect": "caught",
+  "desc": "Post-simplification: stage status confused with building condition"
  }
 ]

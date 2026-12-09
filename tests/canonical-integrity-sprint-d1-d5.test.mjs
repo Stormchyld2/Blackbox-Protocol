@@ -235,22 +235,27 @@ test('Post-simplification P4: days of supply is a derived view of F17 stock, nev
 });
 
 test('Post-simplification P5: a failed construction stage keeps spent resources, is degraded and not completed, and cannot bypass completion', () => {
-  const s = F22DT.split('**Default for a failed stage**')[1].split('*Reported conflict with F22C')[0];
+  const s = F22DT.split('**Default for a failed stage**')[1].split('*Stage status and building condition are different records.*')[0];
   assert.match(s, /an announced consequence always wins/);
   assert.match(s, /\(1\) time and materials already spent remain spent/);
-  assert.match(s, /\(2\) the stage is recorded \*\*degraded\*\*/);
+  assert.match(s, /\(2\) the stage is recorded \*\*Failed \/ Pending Rework\*\*/);
+  assert.doesNotMatch(s, /degraded/i, 'stage status never uses the building-condition word');
   assert.match(s, /\(3\) work may continue[^;]*without automatically repeating the failed check, subject to existing completion requirements/);
   assert.match(s, /\(4\) the group may \*\*redo that stage\*\* as a new attempt, paying its applicable time and material costs again/);
   assert.match(s, /\(5\) the stage is \*\*unusable\*\* or \*\*destroyed\*\* only when an existing authoritative rule requires it, when that result was announced beforehand, or on a natural 100/);
-  assert.match(s, /A degraded stage does not count as a successfully completed stage/);
+  assert.match(s, /A Failed \/ Pending Rework stage does not count as a successfully completed stage/);
   assert.match(s, /function of F22F only when every required stage has succeeded/);
   assert.match(s, /adds no number and bypasses no competency gate/);
   // the F22C building-condition criteria are untouched and the conflict is reported, not resolved by editing F22C
   const f22c = rd('Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md');
   assert.match(f22c, /\| Degraded \| enclosure or services damaged or lost; foundation and structure sound \| half capacity/);
   assert.match(f22c, /\| Unusable \| the foundation or the structure is damaged but still stands \| capacity 0/);
-  assert.match(F22DT, /Reported conflict with F22C, not changed here/);
-  assert.match(rd('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md'), /follows the F22D 7 default \(spent time and materials stay spent, stage recorded degraded and not completed, redo allowed\)/);
+  const sep = F22DT.split('*Stage status and building condition are different records.*')[1].split('\n')[0];
+  assert.match(sep, /\*\*Degraded\*\* is reserved for the F22C building-condition classification/);
+  assert.match(sep, /F22C's Unusable and Destroyed classifications are unchanged/);
+  assert.match(sep, /A stage status never sets a building condition by itself/);
+  assert.doesNotMatch(F22DT, /Reported conflict with F22C/);
+  assert.match(rd('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md'), /follows the F22D 7 default \(spent time and materials stay spent, stage recorded Failed \/ Pending Rework and not completed, redo allowed\)/);
   // repairs keep the existing rework rule
   assert.match(rd('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md'), /failure means rework \(declared extra time and materials, usable work kept\)/);
 });

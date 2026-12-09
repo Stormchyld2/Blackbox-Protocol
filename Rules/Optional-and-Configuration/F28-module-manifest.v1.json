@@ -498,8 +498,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-          "blobSha": "d09b66ea8188e5c74cb27a2dc7e0148095546898",
-          "version": "git:d09b66ea8188e5c74cb27a2dc7e0148095546898"
+          "blobSha": "f3f4a479cab18d9ef11a465dd750a55870e6a784",
+          "version": "git:f3f4a479cab18d9ef11a465dd750a55870e6a784"
         }
       ]
     },
@@ -4283,7 +4283,7 @@
       "dependencies": [
         {
           "ruleId": "F21",
-          "version": "git:d09b66ea8188e5c74cb27a2dc7e0148095546898",
+          "version": "git:f3f4a479cab18d9ef11a465dd750a55870e6a784",
           "kind": "owner"
         }
       ],
