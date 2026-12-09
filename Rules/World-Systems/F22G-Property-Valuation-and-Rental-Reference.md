@@ -130,3 +130,45 @@ Levels 1 and 2 share the Entry band: level 1 takes its bottom ($2,200) and level
 **Working days.** The divisor of 21.7 days a month is 260.4 days a year (about a five-day week, 260 ÷ 12 = 21.67). The 266 usable days of F20A are 365 × 6/7 × 85% = 265.93, rounded to 266 (six working days in seven, 15% lost to weather, illness and travel), which is 22.1667 days a month. The difference is 5.6 days a year (2.15%). They are different assumptions made for different purposes (paid days implied by monthly pay, and usable agricultural days), not a reconciled pair. Effects: construction labor cost is hours ÷ 8 × the daily wage and does not use a day count, so replacement values and rents are unaffected. The F22G productive value multiplies the Core level III wage by 266 days, giving $45,967 a year against $45,000 implied by the monthly income (+2.15%); that ceiling never binds (RF-56). Neither divisor is replaced.
 
 **Findings (RF-62 to RF-68, all unresolved for final publication review):** RF-62 occupational income used as a competency-level wage with no conversion authority (blocking for wage-system validation); RF-63 levels 1 and 2 share one band and differ only by the bottom or midpoint rule; RF-64 Signal Lost wages have no independent source or adoption rule (blocking); RF-65 21.7 versus 266 working days; RF-66 the 21.7 divisor has no canonical source and F18A bands include part-time work; RF-67 no rounding convention is stated; RF-68 F18A bands are 2026 US single-adult levels adjusted by a GM local factor that F22G does not apply.
+
+## 10. Author decision DR-13: Dead Zone land value (2026-12-09)
+**Decision (Option B).** The Dead Zone land use value stays **landlord share (25%) x net rations per cultivated acre x 1 BVU per ration**, giving **144 BVU per cultivated acre per year** and **96 BVU per held acre** (1.5 held acres per cultivated acre). It is **provisionally approved, not validated or reconciled**. The 25% share is an **unsourced, adjustable gameplay assumption**, not a historically or economically validated standard. No share, yield, fallow, wage or food-price value is changed; every figure below is produced by `tools/integrity/land_value_review.py` from the canonical agriculture model (`agri_model.py`).
+
+**Worked table, reference mix (60% grain, 20% potatoes, 20% beans; rations at 1 BVU each).** Gross is the harvest before deductions; production costs here are only the ones the model contains (seed kept back, then processing and storage loss, all in rations); net is what is left to share. No cash costs, tools, draft animals or labor payments are in the model, and none are added.
+
+| Land category | Cultivated acres | Held acres | Fallow acres (share of held) | Gross rations | Production costs (rations) | Net rations | Landlord share | Annual value BVU | Per cultivated acre | Per held acre |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Reference mix, 1 acre | 1 | 1.5 | 0.5 (33.3%) | 725 | 149 | 576 | 25% | 144 | 144 | 96.0 |
+| Reference mix, 10 acres | 10 | 15 | 5 (33.3%) | 7247 | 1489 | 5757 | 25% | 1439 | 144 | 96.0 |
+| Reference mix, 40 acres | 40 | 60 | 20 (33.3%) | 28986 | 5957 | 23029 | 25% | 5757 | 144 | 96.0 |
+
+By crop (one cultivated acre, hand labor): grain 675.0 gross, 546.8 net, 136.7 BVU landlord share, 7.0 field-days; potatoes 1046.5 gross, 756.1 net, 189.0 BVU, 23.8 field-days; beans 551.8 gross, 482.3 net, 120.6 BVU, 14.8 field-days. The mix is 724.7 gross and 575.7 net rations per cultivated acre (net is 79% of gross), so 25% of 575.7 is 143.9, shown as **144**. **The 96 figure follows from the canonical relationship:** 143.9 / 1.5 = 95.9, shown as **96**, using the fallow factor of 1.5 held acres per cultivated acre (a third of held land is fallow). Both figures are reproduced.
+
+**Wage against farm return.** The canonical level 1 wage is 2 BVU for an 8-hour day (F22G section 3); level 2 is 3 BVU (the "3 BVU" of section 5 is the level 2 wage, and "field laborer" is not mapped to a level). An acre of the mix takes 11.9 field-days by hand, so:
+
+| Measure (per field-day unless stated) | Value | Meaning |
+|---|---:|---|
+| Gross rations | 60.9 | harvest before seed and losses |
+| Net rations | 48.4 | after seed, processing and storage; 24.2 times the level 1 wage |
+| Landlord share (25%) | 12.1 | return to land ownership, 6.0 times the wage |
+| Tenant keeps (75%) | 36.3 | return to the working household, 18.1 times the level 1 wage (12.1 times level 2) |
+| Per worker-year | 7721 net rations on 13.4 acres | 14.5 times the 532 BVU annual level 1 wage (10.9 times after the landlord share) |
+| Labor cost of an acre at level 1 | 23.8 BVU | the 25% land value is 6.0 times it; net output is 24.2 times it |
+
+The worker-year row uses the F20A day basis: 266 usable days, 60% of them field work (159.6 field-days; the 40% household share is excluded), the same 266 days for the wage. The comparison is a ratio of an in-kind farm return (net rations, valued at 1 BVU) to a cash wage for an 8-hour day, both in BVU and both per day or per year, so the units and periods match. It is **not** a like-for-like comparison of compensation: net farm output pays for labor, land, tools, draft animals and risk together, while the wage pays only labor. The model has no tool, animal or capital cost, so how much of the return belongs to capital rather than labor cannot be separated from the model. **The disparity does not depend on the landlord share:** total net output is 24.2 times the wage per field-day at any share, and the working household keeps 18.1 times the wage even at 25%; the tenant's retained return would fall to the level 1 wage only at a landlord share of 95.9% (a retained 4.1%). Changing the share therefore moves income between the landlord and the tenant and does not remove the gap between farming and wage labor. Under comparable assumptions the gap persists (RF-70).
+
+**Landlord share sensitivity (analytical scenarios only; none is an approved gameplay value; 25% is the canonical share).**
+
+| Share | Landlord BVU per cultivated acre | Per held acre | Tenant keeps per field-day | Tenant over level 1 wage | Total net over wage |
+|---:|---:|---:|---:|---:|---:|
+| 10% | 58 | 38.4 | 43.5 | 21.8 | 24.2 |
+| 15% | 86 | 57.6 | 41.1 | 20.6 | 24.2 |
+| 20% | 115 | 76.8 | 38.7 | 19.4 | 24.2 |
+| 25% (canonical) | 144 | 96.0 | 36.3 | 18.1 | 24.2 |
+| 30% | 173 | 115.1 | 33.9 | 16.9 | 24.2 |
+| 40% | 230 | 153.5 | 29.0 | 14.5 | 24.2 |
+| 50% | 288 | 191.9 | 24.2 | 12.1 | 24.2 |
+
+**Valuation basis.** Land is valued here at the ration anchor (1 BVU per ration). At the Dead Zone catalogue's own prices per ration equivalent (grain 1.3333, beans 1.6129, potatoes 4.2857 BVU) the same net acre is worth 1241 BVU and a 25% share 310 BVU, 2.2 times the anchor value; the two valuations are not reconciled and are part of DR-26. **Cultivated against held:** the 144 BVU is per cultivated acre and the 96 BVU per held acre; this section does not say which acreage a lease charges for, and the 1.5 fallow factor is an ASSUMPTION (agri_model.py); forage land for draft animals is outside both.
+
+**Findings (RF-69 to RF-74, all unresolved for final publication review):** RF-69 the 25% landlord share is unsourced; RF-70 farming returns are 18.1 to 24.2 times the level 1 wage per field-day (10.9 to 14.5 times per worker-year) at any share (blocking for economic-system validation); RF-71 gross, net, landlord and labor figures are different economic quantities and the model has no capital or cash cost; RF-72 cultivated against held acreage and the leased unit are undefined; RF-73 ration-anchor and catalogue-price valuations differ by 2.2 times; RF-74 "field laborer" at "3 BVU" in section 5 is not mapped to a competency level and is the level 2 wage, not level 1. RF-06, RF-21 to RF-24 (affordability) and RF-08 (no Core or Signal Lost land procedure) stay as recorded. DR-11 rents and DR-12 wages are unchanged. DR-26 is the root-cause review.
