@@ -1,5 +1,7 @@
 <!-- Reference copy; original source remains authoritative: World/Setting/REGIONS-AND-SETTLEMENTS.md; source blob 0abe6135e1336cc2037ea6d70cff4ffb36b50236. Original approval and disclosure status retained. Not an independent rules or publication authority. -->
 
+**Status:** Reference-only copy; source document retains approval authority.
+
 # Fictional regions and sample settlements
 
 Status: **Approved by Jason 2026-11-25 (three fictional regions, five sample settlements); content drafted as the working basis and provisional.** Owning book: GM Handbook, with settlement entries reused in Signal Lost, Dead Zone and Zero Day. All names, places and populations are original and fictional. The default setting is a US-style baseline (F02.03); GMs may relocate or rename. Each settlement is written as an F22 settlement record in the Blackbox Protocol era plus **example states** for Signal Lost and Dead Zone. The later states are illustrations for one possible path under the scenarios in DESIGN-NOTES 8.3. Population and service changes are never automatic (F22): the GM records the events that cause them. Service ratings use the F02.07 0–6 scale (6 operational) and indicators from DESIGN-NOTES 8.1. Organization IDs refer to ORGANIZATIONS.md. The Zero Day case (ZERO-DAY-BRIEF.md) takes place in Region 1.
