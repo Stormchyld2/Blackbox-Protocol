@@ -8,7 +8,7 @@
     "branch": "qs01-publication-reconciliation-mainline",
     "commit": "54f6ab10eb38d3c91eb633a8a207a545577924df",
     "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-    "blobSha": "2a762a89d7dc6b21d857d1bf142e0886e3957bf1",
+    "blobSha": "72dca97792e35e67d5cdf8a690a6dc41ad369e6e",
     "authority": "F28 with owner-rule sources; F27 governs layers/packages; F31 governs executable implementation"
   },
   "invariants": [
@@ -377,8 +377,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
-          "blobSha": "be768daabd9faa7132f53a4d7fa561cff0a1931f",
-          "version": "git:be768daabd9faa7132f53a4d7fa561cff0a1931f"
+          "blobSha": "5b036d82f81cfd6ffec1b73f63152528858ef405",
+          "version": "git:5b036d82f81cfd6ffec1b73f63152528858ef405"
         }
       ]
     },
@@ -476,8 +476,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-          "blobSha": "43a7184efbebf166fa00363768d8a9ca1b1635a3",
-          "version": "git:43a7184efbebf166fa00363768d8a9ca1b1635a3"
+          "blobSha": "ea48a78240b027626a5709b9784887c6de9693e6",
+          "version": "git:ea48a78240b027626a5709b9784887c6de9693e6"
         }
       ]
     },
@@ -597,8 +597,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-          "blobSha": "2a762a89d7dc6b21d857d1bf142e0886e3957bf1",
-          "version": "git:2a762a89d7dc6b21d857d1bf142e0886e3957bf1"
+          "blobSha": "72dca97792e35e67d5cdf8a690a6dc41ad369e6e",
+          "version": "git:72dca97792e35e67d5cdf8a690a6dc41ad369e6e"
         }
       ]
     },
@@ -3953,7 +3953,7 @@
       "dependencies": [
         {
           "ruleId": "F17A",
-          "version": "git:be768daabd9faa7132f53a4d7fa561cff0a1931f",
+          "version": "git:5b036d82f81cfd6ffec1b73f63152528858ef405",
           "kind": "owner"
         },
         {
@@ -4123,7 +4123,7 @@
         },
         {
           "ruleId": "F17A",
-          "version": "git:be768daabd9faa7132f53a4d7fa561cff0a1931f",
+          "version": "git:5b036d82f81cfd6ffec1b73f63152528858ef405",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4328,7 +4328,7 @@
         },
         {
           "ruleId": "F20",
-          "version": "git:43a7184efbebf166fa00363768d8a9ca1b1635a3",
+          "version": "git:ea48a78240b027626a5709b9784887c6de9693e6",
           "kind": "canonical-prerequisite"
         }
       ],

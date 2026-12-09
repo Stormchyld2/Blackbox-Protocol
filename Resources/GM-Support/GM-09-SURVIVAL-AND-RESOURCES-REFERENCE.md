@@ -31,7 +31,7 @@ Use the following thresholds in all modes; Standard uses integer half-day ticks 
 
 **Other supply use (approved §7.3):** Standard ammunition uses per encounter when fired; medical use per stabilization/daily care; repair use per project.
 
-**Standard shortage lookup (balance revision):** Full demand adds zero ticks; at least half but less than full adds one tick and costs 3 stamina; below half adds two ticks and costs 5 stamina. Every four consecutive fully supplied days remove two ticks, minimum zero. Water thresholds 4/6/10 ticks; food 8/14/42 ticks (two ticks per shortage day). Keep food and water separate; apply the table above and existing shortage recovery limits. Once both counters clear, ordinary recovery can restore protected shortage stamina loss; it is not automatically refunded. Record each review once.
+**Standard shortage lookup:** Standard uses the approved whole-day lookup in DESIGN-NOTES 7.3 (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Keep food and water separate; apply the table above and existing shortage recovery limits. Once both counters clear, ordinary recovery can restore protected shortage stamina loss; it is not automatically refunded. Record each review once.
 
 Character ____ | Date ____ | Food shortage ____ | Water shortage ____ | Fully supplied streaks ____ | Unrecovered shortage stamina ____ | Condition ____ | Next review ____.
 

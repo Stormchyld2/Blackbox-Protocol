@@ -31,7 +31,7 @@ test('the readiness assessment keeps six levels separate and declares nothing co
 
 test('the remaining findings register lists every finding as open with a next step', () => {
   const rows = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l));
-  assert.equal(rows.length, 101);
+  assert.equal(rows.length, 103);
   for (const r of rows) assert.equal(r.split('|').length, 8, r);
   assert.match(rf, /every finding stays open until the evidence closes it/);
 });

@@ -5428,5 +5428,41 @@
   "new": "*What stays tracked:* weapon and armor condition",
   "expect": "caught",
   "desc": "Block 6: ammunition removed from tracked items"
+ },
+ {
+  "id": "M584",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "(half a ration or more counts as supplied); every four",
+  "new": "(half to less than full adds one and costs 3 stamina); every four",
+  "expect": "caught",
+  "desc": "Block 6: F20 Standard half-ration rule reverted"
+ },
+ {
+  "id": "M585",
+  "file": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
+  "op": "replace",
+  "old": "flat 5 stamina per unmet category per day.",
+  "new": "flat 3 stamina per unmet category per day.",
+  "expect": "caught",
+  "desc": "Block 6: GM-09 Standard stamina changed"
+ },
+ {
+  "id": "M586",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "using only existing approved mass values",
+  "new": "using a mass the GM sets",
+  "expect": "caught",
+  "desc": "Block 6: Advanced food and water mass invented"
+ },
+ {
+  "id": "M587",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "the GM does not invent one",
+  "new": "the GM sets one",
+  "expect": "caught",
+  "desc": "Block 6: ration mass gap no longer recorded"
  }
 ]

@@ -9,7 +9,7 @@ Status: **noncanonical verification report.** It changes no rule, value, price, 
 | Construction, property condition, utilities | F22D 7; F22C 6d; F22F 8-10 | Five-step construction with stage checks; annual maintenance; utilities Available, Limited (half), Unavailable | Stage-failure consequence needs a GM rework declared beforehand (F21); nonblocking |
 | Crafting, repair, materials, inventory | F21 Block 4; F17 Block 4/5 | Routine work no roll; important work one D100; one record per item | None found |
 | Buying, selling, barter, resupply | F18 Block 4; F18C | Core posted price; Signal Lost dollar prices with market state factor, payment in any accepted currency, goods or services; Dead Zone barter or labor, no dollar conversion | Signal Lost code R access step (one recorded contact) is a GM decision; nonblocking |
-| Survival, deprivation, equipment, encumbrance | F20 Block 5; DESIGN-NOTES 7.3; F17A | Days of supply, one daily step, lookup only on shortage; load recomputed only when it could change band | **F20 line 40 (half ration adds one tick and costs 3 stamina) contradicts DESIGN-NOTES 7.3 Standard lookup and F20A section 5b (half ration counts as supplied, 5 stamina per unmet day). Blocking.** Ration and water mass undefined for Advanced encumbrance; nonblocking |
+| Survival, deprivation, equipment, encumbrance | F20 Block 5; DESIGN-NOTES 7.3; F17A | Days of supply, one daily step, lookup only on shortage; load recomputed only when it could change band | F20 line 40 (half ration adds one tick and costs 3 stamina) contradicted DESIGN-NOTES 7.3 Standard lookup and F20A section 5b. **Corrected in this PR (RF-102, author-approved 2026-12-09):** F20, GM-09 and F28 now state the 7.3 lookup. Advanced load now counts carried food and water by existing catalogue masses; no ration-unit mass exists (RF-103, nonblocking) |
 | Competencies, difficulty, D100, consequences | F21 roll-under workmanship thresholds; F22D 7 stage checks | Competency gates the attempt; level sets quality ceiling | None found |
 | Era rules, complexity presets | F28 (not edited); F18 eras bullet | Core dollars; Signal Lost dollars plus any accepted payment; Dead Zone BVU/barter/labor | None found; the six presets and custom configuration are untouched |
 
@@ -57,7 +57,7 @@ Final state: water counter 2, house days 31.2.
 |---|---:|---:|---:|---:|---:|---|---|
 | Core | 1 | 10 | 5 | 6 | 3 | No | No |
 | Signal Lost | 2 | 6 | 6 | 6 | 5 | No | No (the code R contact is a GM decision under F18C) |
-| Dead Zone | 7 | 6 | 5 | 8 | 5 | No | No for the steps run; ration and water mass for Advanced encumbrance has no rule |
+| Dead Zone | 7 | 6 | 5 | 8 | 5 | No | No for the steps run; Advanced ration and water mass is a recorded gap (RF-103) |
 
 ## 4. Comparative assessment (no external research)
 - **D&D:** abstract supply and days of rations, with rolls reserved for risk. Block 5 days-of-supply matches that economy of bookkeeping.
@@ -65,14 +65,16 @@ Final state: water counter 2, house days 31.2.
 - **Cyberpunk RED:** useful only for tiered equipment, repair and scarcity. Its housing, rent and lifestyle systems were deliberately not imported.
 - **Result:** the scenarios stay at one to seven rolls and at most eight record updates per scenario, which is lighter than a per-day ledger. Pacing is a human playtest question.
 
-## 5. Corrections applied
-None. No canonical file is edited by Block 6.
+## 5. Corrections applied (author-approved 2026-12-09)
+- **RF-102:** the Standard deprivation summary in F20 (section 4), GM-09 and F28 (two places) replaced by the approved DESIGN-NOTES 7.3 whole-day lookup; thresholds water 2/3/5 days and food 4/7/21 days (the same values as before, in days), half ration counts as supplied, flat 5 stamina per unmet category per day; Advanced/Simulation fractional procedures untouched. No value added.
+- **Advanced load:** F17A section 7 item 3 requires carried food and water to count at the mass of the catalogue record holding them. No weight or table is invented; the missing ration-unit mass is RF-103.
+- Tests: sprint test (cross-file consistency, DESIGN-NOTES match, Advanced load, register rows); mutations M584-M587.
 
 ## 6. Remaining findings
 | Class | Finding | Smallest proposed correction |
 |---|---|---|
-| Blocking | F20 line 40 Standard half-ration rule conflicts with DESIGN-NOTES 7.3 and F20A 5b (see matrix) | Conform F20 line 40 to the DESIGN-NOTES 7.3 Standard lookup, which F20 states governs. Needs author approval; not applied |
-| Nonblocking | Ration and water mass undefined for Advanced/Simulation encumbrance | Leave undefined in Standard; author decides whether Advanced needs a mass |
+| Closed | F20 Standard half-ration rule conflicted with DESIGN-NOTES 7.3 (RF-102) | Corrected in this PR |
+| Nonblocking | No approved mass for one food or water ration unit; the emergency pack record has no ration count; Dead Zone catalogue has no masses (RF-103) | Author supplies approved ration-unit masses or states supplies carry no load |
 | Nonblocking | Daily per-resource subtraction repeats | Allow one days-remaining line; no rule change needed |
 | Nonblocking | Stage-failure consequence depends on a predeclared GM rework | Already F21 text; none |
 | Nonblocking | Signal Lost code R access step is a GM decision | None; recorded as intended GM authority |
