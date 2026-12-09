@@ -140,6 +140,19 @@ test('RF-100: an event without evidence is unclassified and changes nothing', ()
   assert.equal(u.repairProject, null);
 });
 
+test('RF-100: a documented GM ruling is sufficient evidence; an unclassified event waits for it', () => {
+  const g = m.damage['7b GM-adjudicated classification'];
+  assert.equal(g.status, 'recorded');
+  assert.equal(g.condition, 'unusable');
+  assert.deepEqual(g.evidence, ['documented GM adjudication']);
+  assert.deepEqual(m.damage['7c unclassified until the GM establishes the outcome'], { before: 'unclassified', after: 'degraded' });
+  assert.match(f22c, /A documented GM adjudication is sufficient; an inspection or a witnessed outcome may also support the classification/);
+  assert.match(f22c, /No engineering expertise and no inspection roll is required for any event/);
+  assert.match(f22c, /unclassified\*\*: it changes nothing and no repair project can be opened until the GM establishes the outcome/);
+  assert.match(f22c, /## 6b\. Damage event record and classification \(RF-100, approved by the author 2026-12-09/);
+  assert.match(f22c, /neither erases deterioration nor touches maintenance backlog/);
+});
+
 test('RF-100: repair and reconstruction execute from the recorded condition; backlog and deterioration are untouched', () => {
   const r8 = m.damage['8 destroyed requires reconstruction'];
   assert.equal(r8.repair, 'impossible');
@@ -174,7 +187,7 @@ test('RF-100 text: the procedure is written and the finding is closed with the p
   assert.match(f22c, /## 6b\. Damage event record and classification/);
   assert.match(f22c, /No damage source .* carries a fixed condition-step loss, and no event destroys a building automatically/);
   assert.match(f22c, /no structural hit points, damage dice or engineering simulation/i);
-  assert.match(f22c, /A record with no supporting evidence is \*\*unclassified\*\*/);
+  assert.match(f22c, /A record with insufficient information to classify it is \*\*unclassified\*\*/);
   assert.match(f22c, /No automatic salvage yield exists/);
   assert.match(f22c, /Degraded to usable: \*\*25%\*\*/);
   assert.match(f22c, /Unusable to usable: \*\*50%\*\*/);

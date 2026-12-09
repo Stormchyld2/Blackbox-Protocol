@@ -5265,10 +5265,16 @@
   "id": "M572",
   "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
   "op": "replace",
-  "old": "A record with no supporting evidence is **unclassified**",
-  "new": "A record with no supporting evidence is classified by the GM",
+  "old": "A record with insufficient information to classify it is **unclassified**",
+  "new": "A record with insufficient information to classify it is classified by the GM",
   "expect": "caught",
-  "desc": "RF-100: written rule lets an unevidenced event be classified"
+  "desc": "RF-100: written rule lets an unevidenced event be classified",
+  "history": {
+   "class": "A",
+   "originalOld": "A record with no supporting evidence is **unclassified**",
+   "originalNew": "A record with no supporting evidence is classified by the GM",
+   "reason": "F22C 6b wording updated to the approved text (insufficient information stays unclassified until the GM establishes the outcome); same defect: an unclassifiable event is classified anyway"
+  }
  },
  {
   "id": "M573",

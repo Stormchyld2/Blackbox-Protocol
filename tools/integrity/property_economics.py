@@ -217,6 +217,9 @@ def damage_scenarios():
     out["6b unusable, structure lost"] = apply_event(unusable, ev({"structure": "lost"}, "destroyed", "fire"))
     out["7 no evidence"] = apply_event({}, {"damageSource": "fire", "layers": {"structure": "lost"}, "statedCondition": "destroyed", "evidence": []})
     destroyed_state = apply_event({}, ev({"structure": "lost"}, "destroyed"))["state"]
+    out["7b GM-adjudicated classification"] = apply_event({}, {"damageSource": "fire", "layers": {"structure": "damaged"}, "statedCondition": "unusable", "evidence": ["documented GM adjudication"]})
+    pending = apply_event({}, {"damageSource": "flood", "layers": {"enclosure": "lost"}, "statedCondition": "degraded", "evidence": []})
+    out["7c unclassified until the GM establishes the outcome"] = {"before": pending["status"], "after": apply_event(pending["state"], {"damageSource": "flood", "layers": {"enclosure": "lost"}, "statedCondition": "degraded", "evidence": ["GM ruling"]})["condition"]}
     out["8 destroyed requires reconstruction"] = repair_state(destroyed_state, "Dead Zone", "family house")[0]
     out["9 no automatic salvage"] = salvage_recovery([])
     out["9b salvage only by recorded items"] = salvage_recovery([{"item": "scrap steel", "quantity": 40, "condition": "usable"}])
