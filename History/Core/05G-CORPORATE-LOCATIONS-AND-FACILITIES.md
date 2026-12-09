@@ -2,7 +2,7 @@
 ## The places where institutions become tangible, 2026
 
 **Setting:** Core (2026), with conditional Signal Lost and Dead Zone continuities.  
-**Status:** Location-development dossier. The seven headquarters cities recorded in 05E are **established working canon**. Other sites, addresses, site names and local operating arrangements described below are **proposed setting locations**, available for future adoption or individual campaigns; they are not retroactive historical facts.  
+**Status:** Location-development dossier. The seven headquarters cities recorded in 05E and the two Minneapolis headquarters approved on 2026-12-09 are **established working canon**. Other sites, addresses, site names and local operating arrangements described below are **proposed setting locations**, available for future adoption or individual campaigns; they are not retroactive historical facts.  
 **Audience:** GM reference with player-facing descriptions that may be used openly. No new Looking Glass or Blackbox classified facilities are established.  
 **Companions:** `05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`, `05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`, `05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`, `05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md`, `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md`, `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` and `World/Setting/ORGANIZATIONS.md`.
 
@@ -20,8 +20,8 @@ The places in this dossier are designed to be encountered. Characters may apply 
 
 | Organization | Established 2026 headquarters city | Proposed facilities for setting development |
 |---|---|---|
-| **Cindrix Corporation** | **Not yet fixed in the reviewed corporate dossiers** | Corporate headquarters city to be selected after continuity review; regional fulfillment, communications, infrastructure and field-service sites |
-| **Halden Institute** | **Not yet fixed as a formal headquarters address or city** | A research and administrative campus consistent with Malcolm Halden's Minneapolis origins, without treating his birthplace as proof of the institute's present location |
+| **Cindrix Corporation** | **Minneapolis, Minnesota** | regional fulfillment, communications, infrastructure and field-service sites |
+| **Halden Institute** | **Minneapolis, Minnesota** | Separate research and administrative campus; exact site remains open |
 | **Veydran Group** | **Cambridge, Massachusetts** | Research headquarters, clinical manufacturing support, specialist distribution and regional laboratory offices |
 | **Vantrell Group** | **New York, New York** | Executive headquarters, regional underwriting and investment offices, property-management and records sites |
 | **Ridgeline Outfitters** | **Boise, Idaho** | Flagship outfitter, regional gear warehouse, repair and instruction center |
@@ -30,7 +30,7 @@ The places in this dossier are designed to be encountered. Characters may apply 
 | **Harvest & Homestead** | **Des Moines, Iowa** | Headquarters, seed and agricultural distribution, grower-support offices |
 | **CircuitPoint** | **Austin, Texas** | Headquarters, electronics distribution, component counter and technical-service center |
 
-**Location rule:** A company's founding city and its present headquarters are not interchangeable unless the biography establishes both. The seven headquarters cities above come from 05E. Cindrix's and the institute's present headquarters are deliberately left open here. No street address, building name or map coordinate in the following proposals should be treated as approved canon until separately confirmed.
+**Location rule:** A company's founding city and its present headquarters are not interchangeable unless the biography establishes both. The seven headquarters cities above come from 05E. Creator decision, 2026-12-09: Minneapolis, Minnesota is the founding city and 2026 headquarters of both the Halden Institute (1960) and Cindrix Corporation (1984). They retain separate facilities and governance. This decision supersedes earlier unresolved headquarters entries, including CCA-04 in 05J; exact facilities remain open. No street address, building name or map coordinate in the following proposals should be treated as approved canon until separately confirmed.
 
 ---
 
@@ -54,7 +54,7 @@ A Cindrix Infrastructure or Communications district office might share a yard wi
 
 ### Corporate offices and restricted projects
 
-Corporate headquarters, board offices and research divisions should be located only after their organizational and geographic continuity is reconciled with 05C–05D. A Cindrix Research building does not automatically house Cindrix Advanced Systems, and neither is automatically part of a government-led Blackbox program. A proposed classified site requires its own GM-only authorization, chronology and chain of custody rather than an unexplained basement beneath an ordinary office.
+Exact corporate headquarters sites, board offices and research divisions should be located only after their organizational and geographic continuity is reconciled with 05C–05D. A Cindrix Research building does not automatically house Cindrix Advanced Systems, and neither is automatically part of a government-led Blackbox program. A proposed classified site requires its own GM-only authorization, chronology and chain of custody rather than an unexplained basement beneath an ordinary office.
 
 The Halden Institute is a distinct nonprofit institution. Its facilities should include the ordinary functions of a research organization—offices, meeting rooms, archives, project workspaces and appropriate oversight—without conflating institute property with Cindrix corporate assets.
 
