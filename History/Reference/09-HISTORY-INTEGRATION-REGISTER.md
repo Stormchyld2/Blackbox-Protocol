@@ -201,3 +201,44 @@ Country examples use [Hong Kong congressional research](https://www.everycrsrepo
 ### GE04 editorial limitations
 
 The references establish the principal facts behind the public entries. The closing synthesis is editorial interpretation. Corporate details remain subordinate to 05A and the approved corporate dossiers. The manuscript remains on the review branch pending final chronology, disclosure and regression checks before merge or publication.
+
+## GE05.1 — Public global history opening, 2020–January 2026
+
+The opening entry covers the COVID-19 emergency and service continuity. WHO provides the real-world chronology through its [response timeline](https://www.who.int/Emergencies/Diseases/Novel-Coronavirus-2019/Interactive-Timeline) and [May 2023 emergency committee statement](https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic). Public setting consequences follow [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md).
+
+### GE05.2 — Community Supply Autonomy Review
+
+[HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) establishes the 2021 review, the participation of selected Canadian and Philippine civilian professional organizations, and the findings on personnel, records and independent suppliers. The manuscript preserves the review's limited civilian scope and assigns no national policy outcome.
+
+### GE05.3 — Sovereignty Reviews
+
+The 2011–2026 corporate framework in [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md), Part V, establishes the 2023 reviews, the pressure on foreign-linked contractors, and Adewale Bako's public criticism. The manuscript leaves participating jurisdictions and specific contract terms unspecified.
+
+### GE05.4 — Greybridge Hearings and Continuity Exit Demonstrations
+
+[HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md), [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) and Part V of [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) establish the hearing topics, public testimony and mixed findings. HW-07 establishes the separate municipal demonstrations and their varied outcomes. The manuscript assigns no new company findings, municipal outcomes or legal mandates.
+
+### GE05.5 — Orion and the January 2026 synthesis
+
+[05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) supplies the defunct contractor and ordinary procurement context. [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) supplies the mixed record quality and unresolved public status in January 2026. The manuscript leaves the contractor unnamed, assigns no culpability and keeps the closing synthesis within public knowledge at the Core-era opening.
+
+### GE05.6 — Editorial depth and public-scope review
+
+Expanded the pandemic, civilian review, sovereignty, Greybridge, municipal demonstrations and Orion entries with event context, consequences and a historical significance section for each. The pandemic's public corporate context follows Part V of 05A. The institutional examples explain implications of the cited public findings rather than assigning new outcomes to named institutions or jurisdictions. The January 2026 synthesis remains within the public record and leaves Orion unresolved.
+
+### GE05.7 — Real-world chronology and principal references
+
+The following public historical events stand on their own. The existing Blackbox events remain in the same chronology. No fictional cause or attribution was added to the real events.
+
+- UK withdrawal and the transition: [EUR-Lex EU–UK relationship](https://eur-lex.europa.eu/content/news/Brexit-UK-withdrawal-from-the-eu.html?locale=en) and [Council transition conclusions](https://www.consilium.europa.eu/en/press/press-releases/2020/06/25/eu-uk-relations-council-adopts-conclusions/).
+- Racial justice protests and global responses: [OHCHR, A/HRC/47/CRP.1](https://www.ohchr.org/Documents/Issues/Racism/A_HRC_47_CRP_1.pdf).
+- Afghanistan: [UNAMA 2022 human-rights report](https://afghanistan.un.org/sites/default/files/2022-07/UNAMA%20Human%20rights%20in%20Afghanistan%20report%20%E2%80%93%20June%202022%20%28ENGLISH%29.pdf) and [UNHCR August 2021 position on returns](https://reporting.unhcr.org/sites/default/files/UNHCR%20position%20on%20returns%20to%20Afghanistan%20August%202021.pdf).
+- Ukraine and grain exports: [UN General Assembly ES-11/1](https://digitallibrary.un.org/record/3965290/) and [UN Black Sea Grain Initiative FAQ](https://www.un.org/en/black-sea-grain-initiative/faq).
+- Inflation: [IMF World Economic Outlook, October 2022](https://www.imf.org/en/Publications/WEO/Issues/2022/10/11/world-economic-outlook-october-2022).
+- Türkiye and Syria earthquakes: [WHO emergency overview](https://www.who.int/europe/emergencies/situations/turkiye-and-syria-earthquakes).
+- Sudan: [UNHCR Sudan emergency update](https://www.unhcr.org/news/briefing-notes/two-years-war-sudan-devastating-combination-record-displacement-and-dwindling), used for the date the conflict began and displacement through the manuscript's period.
+- October 7 and Gaza: [ICJ advisory opinion and UN documentation, October 2025](https://www.un.org/unispal/document/icj-advisory-opinion-22oct2025/).
+- Generative AI: [Stanford AI Index 2024](https://hai.stanford.edu/ai-index/2024-ai-index-report) and [European Commission, AI Act entry into force](https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en).
+- Elections: [UNDP, 2024 Super Year for Elections](https://www.undp.org/super-year-elections).
+- Climate observations and negotiations: [WMO 2024 temperature assessment](https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level) and [UN COP30 outcome](https://www.un.org/en/climatechange/cop30).
+- Trade policy and uncertainty: [IMF World Economic Outlook, October 2025](https://www.imf.org/en/Publications/WEO/Issues/2025/10/14/world-economic-outlook-october-2025).

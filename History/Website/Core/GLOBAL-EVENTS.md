@@ -1651,3 +1651,306 @@ Digital platforms became increasingly important to commerce, communication and p
 
 The decade did not produce a single global crisis or a universal direction of political change. It left a world of functioning but contested institutions, expanding technological capabilities, uneven economic opportunity and unresolved regional conflicts.
 
+# 2020–January 2026
+
+## 2020–2023 — The COVID-19 Pandemic and the Strain on Essential Services
+
+On January 30, 2020, the World Health Organization declared the novel coronavirus outbreak a public health emergency of international concern. On March 11, it characterized COVID-19 as a pandemic. Governments and communities confronted overlapping problems: providing care, protecting people at greatest risk and maintaining enough ordinary activity for households to meet their needs. Measures changed as evidence, local conditions and access to medical resources changed.
+
+### Health Services and Everyday Life
+
+Health services had to respond to COVID-19 while continuing care for other illnesses and injuries. Schools, employers and public institutions changed how they operated. Some people moved their work or studies online. Others kept working in person because their jobs required them to handle goods, care for patients or maintain facilities. The ability to adapt depended on where people lived, the nature of their work and their access to reliable communications.
+
+The pressures reached beyond health services. A school or employer could move some work online, but households still needed food, medicine and functioning utilities. An online ordering system was useful only where suppliers could fill orders and deliveries could reach customers. Differences in local staff, transportation and communications affected who could rely on those arrangements.
+
+### Commercial Networks and Public Capacity
+
+In the Blackbox Protocol setting, existing logistics and communications networks helped institutions and households maintain access to goods and services. Cindrix Market and Cindrix Logistics were visible examples of that dependence. In areas with established delivery networks, households had another way to obtain supplies. Communities with fewer providers depended more heavily on local relationships and whatever capacity their own institutions could maintain.
+
+The same arrangements drew questions about working conditions, marketplace pricing and the handling of customer data. The significance of those concerns varied by service and locality. A delivery network could keep supplies moving while still leaving important questions about who set marketplace terms, who could review them and what alternatives customers or public institutions had.
+
+### Vaccination and the End of the Emergency Designation
+
+Vaccination became part of the public-health response as vaccines became available, alongside changing public guidance and other measures. Differences in access, staffing and public confidence affected how vaccination programs operated. The effects of the emergency also outlasted particular measures. Services resumed under different conditions in different places, and disrupted supplier relationships or staffing gaps could take longer to address.
+
+On May 5, 2023, WHO ended the emergency designation while recognizing COVID-19 as an ongoing health issue. The change marked a transition in international coordination. For public institutions, the preceding years had raised a longer-term question about how to retain the staffing, records and supplier choices needed to respond effectively to the next disruption.
+
+**HISTORICAL SIGNIFICANCE**
+
+The pandemic made the operation of essential services part of everyday public debate. Logistics networks and communications systems helped communities adapt. Local staffing, reliable records and supplier alternatives shaped how much control those communities retained during recovery.
+
+## 2020 — The United Kingdom Leaves the European Union
+
+The United Kingdom left the European Union on January 31, 2020, putting the result of the 2016 referendum into effect. The withdrawal agreement provided a transition through December 31. That interval allowed many existing rules to continue while the two sides negotiated their future relationship. The trade and cooperation agreement was published at the end of the year.
+
+### From a Political Decision to New Procedures
+
+Withdrawal affected businesses and institutions that had organized their work around common rules. Firms trading across the Channel had to account for customs procedures, documentation and different rules for different goods. The relationship contained distinct arrangements for Northern Ireland, where the questions of trade and border administration intersected with the need to preserve the conditions supporting the peace settlement.
+
+The effects differed by sector and location. A service provider with little cross-border work faced different changes from a business that shipped perishable goods or relied on suppliers on both sides of the Channel. Public agencies also had to administer changes while contending with the pandemic.
+
+**HISTORICAL SIGNIFICANCE**
+
+Brexit converted a political decision into practical changes in how people, goods and institutions operated across a border. The transition showed how deeply shared rules had become embedded in ordinary commerce and public administration.
+
+## 2020 — Protests Against Racism and Police Violence
+
+The murder of George Floyd in Minneapolis on May 25, 2020, led to widespread demonstrations in the United States and protests abroad. Participants called for accountability for the killing and raised broader questions about police conduct, racial discrimination and the treatment of people of African descent.
+
+### Global Solidarity and Local Grievances
+
+Outside the United States, demonstrations often combined solidarity with grievances particular to the places where they occurred. Participants drew attention to local experiences of discrimination and debates about public institutions and historical memory. The movement could spread internationally without producing a single set of demands or a common policy outcome.
+
+Public debate extended beyond the demonstrations themselves. Civil rights organizations, officials and communities differed over policing, remedies for misconduct and which institutions should carry out reforms. International human rights bodies examined how discrimination and barriers to accountability affected people of African descent.
+
+**HISTORICAL SIGNIFICANCE**
+
+The protests linked local demands for accountability to an international debate about racial discrimination and policing. They demonstrated how a widely documented event could prompt public action across borders while each movement remained shaped by its own history.
+
+## 2021 — The Community Supply Autonomy Review
+
+As communities dealt with disruptions to ordinary supply and services, selected Canadian and Philippine civilian professional organizations examined the relationship between outside assistance and local capacity. The 2021 Community Supply Autonomy Review was a civilian professional effort. Its findings addressed conditions communities could assess for themselves, including the availability of skilled personnel, reliable records and independent suppliers.
+
+### Comparing Recovery and Continuity
+
+Outside assistance can restore a service when local capacity is overwhelmed. The needs change once a service is operating again. The organizations responsible for it need qualified people who can do routine work, records they can understand and suppliers who can support repairs and replacement. If those conditions are missing when temporary assistance ends, a community can remain dependent on arrangements originally made for an emergency.
+
+The review drew attention to the difference between access to a service and the ability to maintain it. A local authority may know whom to call when a supplier is available but have little information about what to do if that supplier changes terms or withdraws. Reliable records and working relationships with independent suppliers give the authority more options. Qualified staff make those options usable.
+
+### What the Findings Meant Locally
+
+These findings mattered differently across participating communities. A locality that already had qualified staff might benefit most from better records or access to additional suppliers. A community with adequate documentation could still struggle to find someone able to use it. The review's value lay in identifying practical questions that authorities and professionals could apply to their own circumstances.
+
+The organizations involved spoke through their civilian professional work. Their findings did not establish a single policy adopted by either country. The review belonged to the wider public debate about how outside help and local authority can coexist over the life of an essential service.
+
+**HISTORICAL SIGNIFICANCE**
+
+The review helped distinguish the immediate work of recovery from the longer work of maintaining independence. It gave public officials and service providers practical criteria for assessing whether local capacity would endure after temporary assistance ended.
+
+## 2021 — International Withdrawal from Afghanistan and the Taliban's Return
+
+International military forces completed their withdrawal from Afghanistan in August 2021. As the withdrawal progressed, the Taliban captured territory and entered Kabul on August 15. The government that international forces had supported lost control. The return of Taliban rule came after two decades of international military involvement and assistance.
+
+### Evacuation, Protection and Humanitarian Needs
+
+The change in government created urgent protection concerns. Foreign governments and international organizations faced decisions about evacuating their personnel and assisting Afghans at risk. Many people had fewer options than those eligible for evacuation. Afghanistan's neighbors and humanitarian organizations had to consider displacement and the protection needs of people seeking refuge.
+
+The change also altered conditions for public institutions and aid agencies. Later restrictions on women and girls affected education, work and public participation. Humanitarian action had to respond to civilian needs under a new political order.
+
+**HISTORICAL SIGNIFICANCE**
+
+The withdrawal changed the international role in Afghanistan and brought a new period of displacement, humanitarian need and restrictions on rights. It also raised enduring questions about obligations to civilians and local partners when a long-running intervention ends.
+
+## 2022 — Russia's Full-Scale Invasion of Ukraine
+
+Russia began its full-scale invasion of Ukraine on February 24, 2022, widening a war that had begun in 2014. On March 2, the United Nations General Assembly deplored Russia's aggression and called for its forces to withdraw. The invasion displaced civilians and damaged homes, infrastructure and public services. Ukraine's neighbors and other countries received people seeking safety.
+
+### Consequences Beyond Ukraine
+
+The invasion reshaped European security and affected economies that traded with both countries. Governments made different decisions about sanctions, assistance and diplomatic relations. Households and businesses elsewhere encountered disruption to food and energy markets. These effects interacted with pressures that were already present during the recovery from COVID-19.
+
+The July 2022 Black Sea Grain Initiative created an arrangement for exports from designated Ukrainian ports. Its operation temporarily eased one obstacle to shipping while the war continued. The agreement expired in July 2023. Its limited duration illustrated both the value and the fragility of arrangements made to maintain trade during war.
+
+**HISTORICAL SIGNIFICANCE**
+
+The invasion made the defense of territorial sovereignty a central issue in European and international affairs. The displacement of civilians and disruptions to food and energy demonstrated why the consequences of the war extended far beyond the area of fighting.
+
+## 2022–2023 — Inflation and the Cost of Living
+
+Many countries experienced sharp price increases as demand recovered from the initial pandemic disruption while supply bottlenecks persisted. Russia's invasion of Ukraine intensified pressure on energy and food prices. In October 2022, the International Monetary Fund described a broad cost-of-living crisis and expected inflation to rise substantially from the previous year.
+
+### Households, Businesses and Public Policy
+
+Price increases affected households differently. Families spending a large share of their income on food, energy or rent had less room to absorb higher costs. Businesses faced varying pressures according to their exposure to imported goods, energy costs and financing. Countries that depended heavily on imported food or fuel faced additional problems when global prices rose.
+
+Central banks in many economies raised interest rates as they sought to bring inflation under control. That response affected borrowing costs for households, businesses and governments. Slower inflation later meant prices were rising less quickly. For households, affordability still depended on how accumulated price increases compared with income and savings.
+
+**HISTORICAL SIGNIFICANCE**
+
+The cost-of-living crisis connected disruptions in world markets to household budgets and public policy. It showed how the effects of a supply shock could persist long after some of the original bottlenecks eased.
+
+## 2022–2024 — Generative AI Enters Public Life
+
+By late 2022, conversational generative AI tools had begun reaching a broad public audience. During 2023 and 2024, systems that could produce text, images and code became familiar to many users outside specialist research and engineering. Businesses, schools and public institutions weighed potential uses against the risk of inaccurate outputs, the handling of sensitive material and the uncertain origin of some generated content.
+
+### Adoption and Public Rules
+
+The usefulness and reliability of these systems varied by task. They could help produce an initial draft or explore alternatives, while errors could be difficult to detect if an output sounded authoritative. Workplaces and schools faced decisions about review, attribution and what information people could give to external services.
+
+In August 2024, the European Union's AI Act entered into force, with its provisions applying in stages. The law took a risk-based approach. Its adoption showed that institutions were beginning to decide how oversight should apply to different uses as capabilities and markets changed.
+
+**HISTORICAL SIGNIFICANCE**
+
+Generative AI brought new questions about provenance, verification and responsibility into ordinary work. Its development made technological capability and institutional oversight parallel issues in public policy.
+
+## 2023 — Earthquakes in Türkiye and Syria
+
+On February 6, 2023, major earthquakes struck southern Türkiye and northern Syria. Aftershocks added to the danger and complicated an emergency affecting communities on both sides of the border. The disaster destroyed housing and disrupted public services across an extensive area.
+
+### Emergency Response and Recovery
+
+Survivors needed shelter, medical care and reliable access to supplies. People managing the response had to deal with damaged facilities and the loss of housing while continuing ordinary health services. In northern Syria, the earthquake struck communities already affected by years of conflict and displacement. Access to assistance depended partly on the institutions and routes available in a divided region.
+
+The needs changed after the initial rescue phase. Displaced families still needed accommodation, and rebuilding involved questions about the safety of buildings, the availability of basic services and how the costs of recovery would be shared.
+
+**HISTORICAL SIGNIFICANCE**
+
+The earthquakes showed how the effects of a natural disaster could differ across an international border. Prior conflict, displacement and differences in institutional capacity shaped access to assistance and the prospects for recovery.
+
+## 2023–2025 — War and Displacement in Sudan
+
+Fighting broke out in April 2023 between the Sudanese Armed Forces and the Rapid Support Forces. The conflict spread beyond the capital and forced people to leave their homes. Some sought safety elsewhere in Sudan. Others crossed into neighboring countries, increasing demands on communities and institutions already providing support to refugees.
+
+### Humanitarian Consequences
+
+Displacement disrupted access to healthcare, schooling, employment and ordinary routes for obtaining food. Movement could offer temporary safety while separating families from livelihoods and community networks. Humanitarian organizations faced the challenge of reaching people whose needs changed as the conflict spread.
+
+Neighboring countries and host communities faced their own constraints. Reception, protection and basic services depended on available resources and sustained external assistance. Diplomatic efforts continued, and the displacement crisis remained unresolved through the period covered here.
+
+**HISTORICAL SIGNIFICANCE**
+
+Sudan's war produced a regional displacement and protection crisis. It illustrates how the humanitarian consequences of conflict can outlast an initial flight to safety and place long-term demands on neighboring countries and local communities.
+
+## 2023 — The Sovereignty Reviews
+
+Across several countries, the 2023 Sovereignty Reviews placed greater scrutiny on foreign-linked contractors that operated or supported important services. In some markets, Cindrix Global and projects financed by Vantrell faced tougher terms. The scope and consequences varied by jurisdiction. A communications network, logistics contract and public records system posed different questions about the nature of outside involvement.
+
+### Responsibility and Technical Control
+
+A public institution might retain legal authority over a service while relying on a provider for maintenance, documentation or specialized knowledge. Under stable conditions, that division of responsibility could keep services operating. It became more consequential when a contract was renegotiated or a provider had to be replaced.
+
+Engineers such as Adewale Bako publicly challenged arrangements in which only the original vendor could maintain a proprietary system. Their criticism concerned the practical choices available to the institution responsible for keeping the system in service. An authority considering a change had to account for whether other providers could do the work, whether records were usable outside the vendor's organization and whether a transition could occur without service interruptions.
+
+### Different Responses to Dependence
+
+Jurisdictions faced different markets and practical constraints. Where alternatives existed, authorities had more room to demand clearer terms or consider a transfer. Where specialist providers were scarce, a change could impose costs that the responsible institution had limited means to absorb. The public debate therefore concerned the conditions under which continued cooperation remained acceptable as much as the question of whether a contractor had foreign links.
+
+For commercial firms, scrutiny could affect the terms on which they operated. For public institutions, it raised the question of how much technical knowledge they needed to retain regardless of who supplied the service. The reviews made that question part of public discussions of sovereignty.
+
+**HISTORICAL SIGNIFICANCE**
+
+The reviews gave sovereignty a practical meaning in public services. The ability to exercise authority depended in part on access to records, qualified people and credible alternatives when a contract or supplier relationship changed.
+
+## 2023–2025 — The October 7 Attacks and the War in Gaza
+
+On October 7, 2023, Hamas and other Palestinian armed groups attacked Israel, killing civilians and members of the security forces and taking hostages. Israel launched a military campaign in Gaza. The subsequent war caused extensive Palestinian civilian deaths, displacement and destruction. The attacks and the war took place within the longer Israeli–Palestinian conflict and brought renewed international attention to its unresolved political and humanitarian questions.
+
+### Hostages, Displacement and Access to Aid
+
+The fate of hostages remained central to public debate and negotiations. In Gaza, people faced repeated displacement and severe shortages as damage and restrictions affected access to shelter, healthcare and other essentials. Humanitarian organizations sought greater access and protection for civilians and aid personnel.
+
+Diplomatic efforts focused on pauses or ceasefires, hostage releases and humanitarian access. Governments and international institutions disagreed about how to respond, including how to interpret and enforce obligations concerning civilian protection and relief. Those disagreements shaped diplomacy and public debate well beyond the immediate region.
+
+**HISTORICAL SIGNIFICANCE**
+
+The October 7 attacks and the subsequent war created distinct and urgent civilian protection needs. They renewed international disputes over hostages, humanitarian access, the conduct of war and the prospects for a political resolution.
+
+## 2024 — A Global Election Year
+
+A large share of the world's population lived in countries holding elections in 2024. National and supranational contests occurred across different systems, including in India, Mexico, South Africa, the United States and the European Union. The breadth of the calendar was unusual. The issues and outcomes remained particular to each electorate.
+
+### Political Competition and Public Trust
+
+Economic conditions, public services, rights and national security mattered differently from one contest to another. Some elections produced changes of government or new coalition arrangements. Others renewed existing mandates. A widespread election year concentrated political attention without pointing to one direction of change across the world.
+
+Election administrators and civil society also confronted questions about participation, campaign information and the public's ability to verify claims. These questions had practical consequences even where institutions and rules differed substantially.
+
+**HISTORICAL SIGNIFICANCE**
+
+The election year demonstrated the continuing role of political participation in shaping national and regional decisions. It also exposed how different institutions managed public trust, competition and transitions of power.
+
+## 2024 — The Greybridge Hearings
+
+The Greybridge Hearings examined emergency contracting, revolving-door appointments and improper access to data. They returned public attention to a familiar problem: the institution responsible for a decision might have to obtain the records needed to examine it from the organization whose conduct was at issue.
+
+### Testimony and the Custody of Records
+
+Daniel Rusk drew on his experience at Port Meridian in his testimony. The earlier dispute had demonstrated that workers, competing firms and public officials could have different reasons for seeking the same records. At Greybridge, witnesses approached emergency contracting from different professional and institutional positions. A service manager might emphasize continuity, while an auditor might emphasize the ability to establish who approved a change and on what terms.
+
+Access to records mattered for both purposes. An institution needed operational records to keep a service running and evidence capable of supporting independent review when misconduct was alleged. A document useful for one purpose did not always answer the questions raised by the other. For example, a service record might show that work was performed without establishing why an official approved access to information.
+
+### Findings and Consequences
+
+The hearings identified instances of misconduct and examples of effective oversight. Some companies lost contracts and others were cleared. The public findings therefore required attention to individual decisions and contracts. Wider questions about emergency procurement remained open even where a particular company's conduct was cleared.
+
+Witnesses differed over how public authorities should respond. Reducing reliance on an outside provider could increase institutional control, but a transfer could require staff and technical capacity the authority did not yet have. Reforming an existing contract could maintain continuity while leaving questions about whether oversight had become sufficiently independent. Either course required reliable records and a clear understanding of who retained responsibility for providing the service.
+
+**HISTORICAL SIGNIFICANCE**
+
+Greybridge showed how independent access to records could support both accountability and service continuity. The hearings helped distinguish established misconduct from broad allegations and made the costs of changing or retaining contractors part of the public discussion.
+
+## 2024–2025 — The Continuity Exit Demonstrations
+
+Selected municipalities evaluated whether essential services could continue when commercial arrangements changed. Where the Community Supply Autonomy Review had emphasized local capacity after outside assistance, these demonstrations addressed a related question under ordinary contracting conditions. Municipal authorities had to consider whether they could change their arrangements while continuing to serve residents.
+
+### Testing a Transfer
+
+A transfer depends on work that is easy to overlook while a service operates normally. The incoming provider or public staff need current documentation, enough time to understand existing systems and qualified people to take responsibility. Residents still need the service during that transition. The same institution must therefore plan for the transfer and for the consequences if part of it takes longer than expected.
+
+The demonstrations made it possible to examine those conditions before a change became unavoidable. An authority could identify documentation it did not control, work for which it lacked trained staff or services for which few alternative providers were available. These findings mattered even when the municipality ultimately continued with its existing provider.
+
+### Different Outcomes
+
+Some participating municipalities completed transfers or improved the documentation they held independently. Others kept existing providers after examining costs and practical obstacles. Improved access to records could give a municipality more room to negotiate or plan for a future change without requiring it to transfer the service immediately.
+
+Conditions varied across municipalities. The availability of technically qualified providers in one locality said little about the options available in another. The demonstrations provided a way to compare approaches while leaving local decisions to the authorities responsible for maintaining each service.
+
+**HISTORICAL SIGNIFICANCE**
+
+The demonstrations treated the ability to change suppliers as something a public institution could assess and improve. Their mixed outcomes showed how local capacity shaped the choices available under otherwise similar contracting arrangements.
+
+## 2025 — Record Warmth and Climate Negotiations
+
+In January 2025, the World Meteorological Organization confirmed 2024 as the warmest year in the observational record, with a global mean temperature about 1.55°C above the 1850–1900 average. A single calendar year above 1.5°C differed from the sustained warming threshold that informs the Paris Agreement's long-term goals. Both measurements were relevant to public debate, but they described different time spans.
+
+### Adaptation and International Cooperation
+
+For public institutions, climate exposure affected decisions about buildings, water systems, emergency planning and public health. The resources available to prepare for heat or other hazards differed widely. The costs of responding to individual events could compete with investment in measures intended to reduce future harm.
+
+In November 2025, the UN climate conference in Belém, Brazil, brought governments together to negotiate questions of implementation and support. The conference reached agreement on steps to increase support for developing countries. Debate continued about the pace of emissions reductions and how to finance adaptation.
+
+**HISTORICAL SIGNIFICANCE**
+
+Record warmth and the Belém negotiations connected physical climate observations to the decisions facing governments and communities. They brought the timing, cost and distribution of adaptation efforts into focus as 2026 approached.
+
+## 2025 — Tariffs and Uncertainty in Global Trade
+
+Changes in tariff policy during 2025 renewed uncertainty about the cost and terms of trade. The IMF's October outlook treated shifting trade policies as an important influence on economic prospects. Firms had to consider whether announced measures would remain in effect, change through negotiation or prompt responses from trading partners.
+
+### Effects Along Supply Chains
+
+A tariff could affect businesses in several countries when production depended on components crossing borders. Importers and exporters had to reassess prices, delivery terms and the availability of alternative suppliers. Larger firms and smaller businesses often had different capacities to absorb costs, carry additional inventory or change longstanding contracts.
+
+Governments and businesses faced different questions. Governments weighed the objectives of trade policy against its effect on prices and international relationships. Businesses had to make practical decisions before those outcomes were clear. The effects differed by country, sector and product.
+
+**HISTORICAL SIGNIFICANCE**
+
+The trade shifts highlighted how policy uncertainty could affect production and investment even before new arrangements stabilized. They continued questions raised in the previous decade about the costs and benefits of global interdependence.
+
+## 2025–January 2026 — The Orion Data Dispute
+
+The Orion Data Dispute began in 2025 with records attributed to a defunct technology contractor. Some material concerned ordinary procurement. Authentic records circulated alongside uncertain and fabricated material, and the collection became a subject of public dispute. The disagreement concerned what particular documents could establish and what conclusions people were drawing from them.
+
+### Authenticity and Interpretation
+
+The first question about any item was whether it was what it appeared to be. A confirmed document still needed context. A procurement record could establish that a transaction occurred without explaining why officials approved it, whether someone objected or whether the work was carried out as described. A claim that accompanied a document required its own corroboration.
+
+This distinction mattered because ordinary records and disputed material circulated together. An authentic item could lend credibility to an unrelated allegation when both were presented as part of the same collection. Fabricated material could also undermine confidence in records that were genuine. Independent verification had to proceed item by item.
+
+### Public Consequences
+
+The dispute renewed debate about custody and disclosure. Organizations that kept reliable records could compare documents and answer specific questions about their own work. Public officials and journalists faced a different obligation: describing what could be corroborated without treating unresolved questions as settled. For people trying to understand earlier contracting arrangements, the collection raised questions that exceeded what the publicly available evidence could establish.
+
+By January 2026, the dispute remained unresolved. It had become possible to describe the controversy and its impact on public debate while leaving the provenance and significance of disputed items open.
+
+**HISTORICAL SIGNIFICANCE**
+
+Orion exposed the difficulty of drawing reliable conclusions from a mixed collection of records. It made provenance, independent verification and precision about what an individual document showed central issues in the public debate.
+
+## The World in January 2026
+
+Public institutions, businesses and communities continued to deliver essential services. Capabilities differed. Some authorities retained trained staff, substantial documentation and alternatives when a supplier could no longer perform. Others depended more heavily on a small number of technical organizations and faced substantial costs if they wanted to change those arrangements.
+
+The years since 2020 had tested several kinds of resilience. Wars in Ukraine, Sudan and Gaza imposed severe and continuing costs on civilians and affected governments and communities beyond their borders. Economic pressures, climate exposure and new digital tools changed what public institutions had to manage. The pandemic tested whether households and institutions could obtain supplies and maintain services during widespread disruption. The professional and municipal reviews asked whether local capacity would survive changes to outside assistance or a commercial contract. Greybridge showed how the reliability and custody of records affected public accountability. Orion tested the public's ability to distinguish verifiable records from disputed claims.
+
+These developments left room for people to act. A public institution could improve how it kept records. Professionals could develop local expertise or evaluate alternatives. Journalists, workers and citizens could use public findings to ask more specific questions about who provided a service and who remained responsible for it. The answers varied across institutions and communities, and several disputes remained open as Core began.
