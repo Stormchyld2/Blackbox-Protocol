@@ -1,65 +1,82 @@
-# F20D Dead Zone Household Food Production Procedure (DR-26B)
+# F20D Dead Zone Household Food Production Procedure
 
-Status: **Proposed (P), not canonical; provisional documentation only (DR-26B, 2026-12-09).** The design direction is approved: household food production (B2) is the preferred supplemental subsistence mechanism; B1 in-kind compensation is deferred. The steps below only compose existing approved mechanics (F20 ration, F20A crop rates, sizing, labor and shortage ledger, F18 catalogue price, the approved wage scale). **The procedure is not executable for tenants** until the tenant payment rule (RF-79) is approved, and it is not complete for any household until the open questions in section 8 are answered. No yield, consumption rate, acreage multiplier, wage, price, share, rent or kit value is changed, and no land, plot, work or food entitlement is created. Dead Zone only. Figures come from `tools/integrity/household_production.py`.
+Status: **Proposed (P), not canonical; rules approved by the author (DR-26C, 2026-12-09), verification and open dependencies below.** The eight household-production rules are approved and implemented here as an ordered yearly cycle. The document stays Proposed because the dependencies in section 9 are unresolved and no human playtest has been run. The cycle composes existing mechanics (F20 ration, F20A crop rates, ration-share sizing, field labor by quarter, household share, maintenance days, the 5b shortage ledger and 10% carry loss, F20 food counters, the F18 catalogue price, the approved wage scale and the 25% landlord share). No yield, ration requirement, acreage multiplier, wage, price, share, rent or kit value is changed. B1 in-kind compensation is deferred. Dead Zone only. Figures come from `tools/integrity/household_cycle.py`.
 
-## 1. What households the procedure must cover
-Households farming their own land; households cultivating a rented plot; households combining farming with paid work; landless households; and households facing seasonal shortage or interruption. **Access to a plot is permitted but not automatic or guaranteed:** it comes through the setting's existing landholding, rental, barter or settlement arrangements (F22E, F22B, F22G). No settlement is assumed to have plots, and no free land is granted.
+## 1. Time period and units
+The cycle is **one year** (365 eating days; F20A's 266 usable days a working member). Quantities are rations (F20: 1 ration a person a day) and BVU. Calculations keep exact fractions; nothing is rounded for play. Opening resources come only from the previous cycle's carry-forward, so nothing is counted twice (section 4, step 10).
 
-## 2. The procedure (one year; use the F20 daily ration for shorter periods)
-1. **Food requirement.** persons x 1 ration x days (F20; F20A 5). A household of four needs 1,460 rations a year.
-2. **Stored food and purchases.** Subtract the household store (the F20A 5b store, which carries with a 10% loss), then the rations bought: wage income divided by the catalogue price per ration (grain 1.3333 BVU is the F20A 5d reference, not a standard), and any other confirmed source that is recorded. A level 1 earner paid for all 266 usable days earns 532 BVU, which buys 399 rations.
-3. **Deficit.** need minus store minus purchases, never below zero.
-4. **Planned rations.** The deficit. Where the F20A 20% planning margin is used it is stated (RF-85).
-5. **Tenant obligation (not authorized, RF-79).** An owner or custodian owes none. For a tenant the harvest needed is larger by the obligation; section 5 shows the two readings that exist.
-6. **Cultivated acreage.** F20A sizing (`acres_for`): the planned rations, split by the F20A diet shares, divided by each crop's net usable rations per acre (seed retention, processing and storage loss already deducted). Held acres are cultivated x 1.5 where fallow is part of the holding.
-7. **Labor.** F20A field-days by quarter against the workers who farm; the household owes about 60 worker-days a year to repairs and trips; spare days remain. A paid earner's paid days are not available for field work.
-8. **Year ledger.** F20A 5b: food is eaten from what exists; unmet rations are a **shortage, never a debt**; a poor year is every crop at 0.60.
-9. **Shortage and insufficient land or labor.** Whatever the plan cannot cover stays unmet. Character consequences are the F20 food counters (deprived at 4, severely deprived at 7, critical at 21 counted days in Standard; Advanced adds the missing fraction), unchanged. How scarce food is shared among members has no rule (RF-82).
+## 2. Records
+- **Household record.** Members, which of them are **working members**, each member's ration requirement (default 1 a day), the store, money in BVU, owned acres (a basis of holding under F22E), and any tenancy. A working member is one the household or its controlling player declares able to work under the existing character and condition rules; no age rule, competency modifier or productivity bonus exists here.
+- **Settlement plot record (RF-81).** The GM records for each plot: settlement, cultivated acres, access or eligibility conditions, occupancy (which household holds how many acres) and the tenant obligation. **Default available plots: zero** unless the GM or established campaign data records them. One acre has one occupant: a request larger than the free acres is refused, so the same acreage is never allocated twice. Which household obtains a plot is decided by the landlord or the settlement authority under F22E and F18 negotiation; the record only enforces one occupant per acre (RF-92). No settlement-wide land supply is invented, and a tenant never owns or is given the plot.
+- **Employment record (RF-76).** The GM records for each work source: employer, positions, wage a worker-day in BVU, days of work, the dates it is available and when it expires, and the workers assigned. **Default paid work: zero.** F26 already says the GM establishes eligibility, duration and compensation for ordinary employment and F23A records a hire as an F18 obligation; the software job-board default does not create Dead Zone jobs. No guaranteed job, automatic daily earnings or employment probability exists.
+- **Time budget.** Each working member has 266 usable days. F20A charges 40% of them (106.4 days) to household tasks, leaving **159.6 productive days**, from which the household's 60 maintenance days, field work and paid work are all assigned. A member cannot be assigned more days than the budget: overlapping paid and agricultural time is refused (RF-83).
 
-## 3. Verified acreage and the 1.84-acre case
-Level 1 wage food: 532 BVU buys 399 rations; deficit 1061. The reported **1.84 acres** is reproduced when the 60/20/20 mix is read as shares of **acres** (575.7 net rations an acre, the basis of F22G section 5 and DR-13). F20A's own sizing reads the same weights as shares of **rations**, which gives **1.88 acres** (562.9 net rations an acre, 2.3% lower; the 25% share would be 140.7 rations, not 143.9). This procedure uses the F20A sizing and does not change the F22G figure (RF-80). 1.84 is a verification case, not a household allocation.
+## 3. Rules approved in DR-26C and where they apply
+1. **Tenant payment (RF-79).** A tenant delivers **25% of the net rations actually harvested** on the tenant acres, **in kind**, at harvest. The share is applied only after the net harvest is known; no harvest means no payment; fallow is not charged separately; seed retention and processing and storage loss are already deducted in the net rations and are not deducted again from the payment. The transfer is of the same food from the tenant's lot to the landlord's lot, and the tenant keeps the rest. The 25% is adjustable and provisional; the plot record may carry a different recorded share.
+2. **Acreage basis (RF-80).** F20A's ration-share sizing is the single method (section 5).
+3. **Plot availability (RF-81)** and **paid-work availability (RF-76):** the records above.
+4. **Scarce food (RF-82).** The household or its controlling players declare how food is distributed. With no declaration, **available food is shared equally among members, each capped at their ration requirement**, and what a capped member leaves over is shared among the others. A declaration that exceeds the food available is refused and the equal share applies. The GM adjudicates the shortages that result under the existing F20 counters and condition rules; no new starvation, injury or recovery system exists.
+5. **Household labor (RF-83).** Labor comes from the working members' time budgets. Required field-days are the F20A figures by quarter; completed work is the field-days actually assigned. Production is the yield of the area the completed work supports (section 4, step 4).
+6. **Purchased food (RF-84).** A household buys at the settlement or retailer catalogue price; the 1 BVU ration anchor stays a production and reference value and is **not** a retail price. A purchase needs a seller's recorded stock (F17 lot) and the currency or barter the seller accepts. If no catalogue price applies, the purchase is **not made** and the missing value is flagged.
+7. **Planning margin (RF-85).** The default additional margin is **zero**. The cycle reports the actual surplus or deficit. A household may declare a reserve or planning target; it is a target, not food, and is compared with the physically carried store only.
 
-## 4. Worked examples (four persons; all rations)
-| Example | Cultivated acres (held if fallow included) | Need met by | Spare days | Peak quarter fits |
-|---|---:|---|---:|---|
-| A. Owner, F20A 20% margin | 3.11 (4.67) | production 1752 | 224 | True |
-| A. Owner, no margin | 2.59 (3.89) | production 1460 | 230 | True |
-| B. Tenant, 25% of the harvest taken, margin (reading 1, not authorized) | 4.15 (6.23) | production 2336, tenant gives 584, keeps 1752 | 212 | True |
-| B. Tenant, fixed 144 a cultivated acre, margin (reading 2, not authorized) | 4.18 (6.27) | production 2354, tenant gives 602 | 212 | True |
-| C. Mixed, one level 1 earner paid 266 days, one farmer | 1.88 (2.83) | wages buy 399, farm 1061 | 78 | True |
-| C. Mixed, half employment | 2.24 (3.36) | wages buy 200, farm 1260 | 74 | True |
-| C. Mixed, no paid work | 2.59 (3.89) | farm 1460 | 70 | True |
-| C. Mixed as a tenant, full employment, reading 1 | 2.51 (3.77) | wages 399, farm 1415, tenant gives 354 | 71 | True |
-| D. Landless, one level 1 wage, no land | 0 | wages buy 399; **unmet 1061** a year | n/a | n/a |
-| E. No wage and no land | 0 | nothing; **unmet 1460** a year | n/a | n/a |
+## 4. The household cycle (in order)
+1. **Members and needs.** need = sum of members' ration requirements for the year (a household of four needs 1,460).
+2. **Land, stocks and employment.** Land: owned acres plus tenant acres allocated in the plot record. Stocks: the opening store. Employment: positions recorded and open. Anything not recorded is zero.
+3. **Assign non-overlapping labor.** Per working member: household tasks, maintenance, field days and paid days within the budget. An assignment that exceeds the budget is rejected for that member.
+4. **Production from completed work.** The cultivated area is split by the F20A diet shares; required field-days by quarter are the F20A figures; production is the net yield of the area the completed work supports: the fraction min(completed field-days / required, one worker-quarter capacity of 39.8 days a field worker / peak quarter requirement). Inadequate labor therefore reduces the worked area; it never yields unlimited production (the yield from incomplete labor is an interpretation awaiting approval, RF-87).
+5. **Tenant obligations.** Step 1 of section 3 on the tenant acres' harvest only.
+6. **Wages and other confirmed resources.** Days worked in a recorded position, inside its days and expiry, at its recorded wage. Days outside earn nothing.
+7. **Purchases.** Money (opening money plus wages) buys rations at the applicable price, no more than the seller has.
+8. **Allocate food** (rule 4).
+9. **Existing consequences.** Each member's allocation spread evenly through the year gives a daily ration; the F20 food counters (Standard: deprived 4, severely deprived 7, critical 21 counted days; Advanced adds the missing fraction) apply unchanged.
+10. **Carry forward.** The unallocated food keeps for next year after the 10% carry loss; money left over carries; **unmet food is a shortage, never a debt, and is not added to next year's need**. Production, wages and purchases belong to their own cycle only.
 
-**Three-year ledgers (N normal, P poor).** A (owner, margin): N: 1752 made, 0 unmet, store 263, P: 1051 made, 146 unmet, store 0, N: 1752 made, 0 unmet, store 263. B reading 1: same as A; B reading 2: N: 1752 made, 0 unmet, store 263, P: 810 made, 387 unmet, store 0, N: 1752 made, 0 unmet, store 263. C (full employment, owner): N: 1061 made, 0 unmet, store 0, P: 637 made, 424 unmet, store 0, N: 1061 made, 0 unmet, store 0.
+## 5. Acreage basis and the 1.84-acre verification
+F20A sizes land by dividing each crop's **share of rations** by that crop's net usable rations per acre: 562.9 net rations an acre for the 60/20/20 diet shares. The 1.84-acre figure used the same weights as **shares of acres** (575.7 net rations, the basis of F22G section 5 and DR-13); that mixed two definitions of the diet weights, and the F20A procedure is the approved sizing, so it governs. Under the verification case's stated assumptions (a household of four, a level 1 earner paid **266 days** at 2 BVU, grain at 1.3333 BVU a ration, no margin, deficit 1061 rations) F20A sizing gives **1.88 acres**; the acre-share reading gives 1.84. The F22G land value of 144 BVU is unchanged (RF-80 is recorded as closed for the procedure; the F22G figure keeps its basis). **That verification case is not feasible under the shared time budget** (RF-86): 266 paid days leave no time for household tasks. It stays as the stated-assumption reproduction.
 
-**D and E consequences (existing rules only).** D buys 0.273 of a ration a person a day. Spread evenly, Standard mode counts every day, so the household reaches deprived on day 4, severely deprived on day 7 and critical on day 21; Advanced reaches them on days 6, 10 and 29. E, with nothing eaten, reaches the same thresholds on days 4, 7 and 21 in both modes. No emergency aid, free food or guaranteed employment is invented, and neither example succeeds.
+## 6. Worked results (four persons: two working members, two others; rations a year)
+| Case | Description | Production | Tenant gives | Wages BVU / bought | Eaten | Unmet | Store carried |
+|---|---|---:|---:|---|---:|---:|---:|
+| 1 | Owner, 3.0 acres, 40 field days | 1688.6 | 0.0 | 0.0 / 0.0 | 1460.0 | 0.0 | 205.7 |
+| 2 | Tenant, 4.0 acres of a 5-acre plot, 50 field days | 2251.5 | 562.9 | 0.0 / 0.0 | 1460.0 | 0.0 | 205.7 |
+| 3 | Mixed: 2.2 owned acres, earner 150 paid days at level 1, grain 1.3333 | 1238.3 | 0.0 | 300.0 / 225.0 | 1460.0 | 0.0 | 3.0 |
+| 4 | Landless, earner 150 paid days at level 1 | 0.0 | 0.0 | 300.0 / 225.0 | 225.0 | 1235.0 | 0.0 |
+| 5 | Landless, no work, no plot | 0.0 | 0.0 | 0.0 / 0.0 | 0.0 | 1460.0 | 0.0 |
+| 6 | Owner, poor year (every crop 0.60) | 1013.2 | 0.0 | 0.0 / 0.0 | 1013.2 | 446.8 | 0.0 |
+| 7 | No available plots (allocation refused) | 0.0 | 0.0 | 0.0 / 0.0 | 0.0 | 1460.0 | 0.0 |
+| 8 | Job expires on day 100 (150 days assigned) | 0.0 | 0.0 | 145.8 / 109.3 | 109.3 | 1350.7 | 0.0 |
+| 9 | Owner 3.0 acres, 10 field days (inadequate labor) | 498.0 | 0.0 | 0.0 / 0.0 | 498.0 | 962.0 | 0.0 |
+| 10 | Tenant 4.0 acres, crop failure (every crop 0.20) | 450.3 | 112.6 | 0.0 / 0.0 | 337.7 | 1122.3 | 0.0 |
+| 10b | Tenant, no field work (no harvest) | 0.0 | 0.0 | 0.0 / 0.0 | 0.0 | 1460.0 | 0.0 |
+| 12 | Overlapping assignment (406 days) rejected for one member | 996.0 | 0.0 | 0.0 / 0.0 | 996.0 | 464.0 | 0.0 |
 
-## 5. Tenant payment: what the sources say and do not say (RF-79)
-F22G section 5 defines the Dead Zone land **use value** as 25% of the net rations a cultivated acre yields in a normal year, valued at 1 BVU a ration (144 BVU). That is a **land valuation in BVU**. No source says a tenant pays it as a share of the harvest actually taken, as a fixed amount of rations or BVU a year, or in cash; when it falls due; or who bears a poor year. The two readings differ in a bad year (rations an acre, ration-share basis):
+- **Case 2 against 1:** the tenant works 4.0 acres to keep 1688.6 rations, the owner 3.0 acres for the same; the landlord receives 562.9. Case 10b: no harvest, **no payment**. Case 10: 25% of 450.3 is 112.6; the tenant keeps 337.7 and is 1122.3 short.
+- **Case 4 and 5:** the landless household cannot feed itself (225.0 of 1,460 with work, 0 without). At 0.154 of a ration a person a day the counters reach deprived on day 4, severely deprived on day 7 and critical on day 21 in Standard (days 5, 9, 25 in Advanced). With no work and no land the thresholds are days 4, 7 and 21. No aid, free food or guaranteed employment exists, so these households do not succeed.
+- **Case 7:** a plot request with no record is refused: `no such plot is recorded (default available plots: zero)`.
+- **Case 8:** the position ends on day 100, so only 72.9 of 150 assigned days are paid (145.8 BVU).
+- **Case 11, competing households:** a 5-acre plot: the first household takes 4 acres; a second request for 4 acres is refused (1.00 acres free); the second household may take the remaining 1 acre; a third request is refused (0.00 free). The plot is never allocated twice.
+- **Case 13, owned and tenant land together (1.0 owned acre, 2.0 tenant acres):** production 1688.6; the share is taken from the tenant acres' harvest only: 25% of 1125.7 is 281.4 rations, not 25% of the whole harvest.
+- **Case 14, seller's stock limits a purchase:** the earner's 300 BVU would buy 225 rations, but the seller holds 100, so 100 are bought, 166.7 BVU is carried and 1,360 rations stay unmet.
+- **Overlap (case 12):** one member assigned field and paid days beyond the 266-day budget is rejected; that member's work is not counted.
+- **Explicit distribution:** with 844.3 rations available, a declared split (365, 365, 100, 0) is honored; the equal default gives 211.1 each.
+- **Two cycles:** cycle 2 opens with cycle 1's closing store (205.7) and gets only its own production (1688.6); available 1894.4, store carried 390.9. Nothing is counted twice.
+- **Reserve target:** case 1 declares a target of 300; the store carried is 205.7, so the target is not met; a target is never food.
 
-| Year | Net an acre | Reading 1: 25% of the harvest | Tenant keeps | Reading 2: fixed 144 | Tenant keeps |
-|---|---:|---:|---:|---:|---:|
-| Normal | 562.9 | 140.7 | 422.2 | 144.0 | 418.9 |
-| Poor (0.60) | 337.7 | 84.4 | 253.3 | 144.0 (42.6% of the harvest) | 193.7 |
-| Failure (0.20) | 112.6 | 28.1 | 84.4 | 112.6 (the fixed 144 would be 127.9% of the harvest) | 0.0 |
+Conservation holds in every case (opening store + production - tenant share + purchases = eaten + unallocated), and no store, unmet or money figure is negative.
 
-**Smallest rule proposed for approval (not adopted):** a tenant delivers 25% of the net rations actually harvested on the cultivated acres, in kind, at harvest. It uses the existing 25% and no new number, needs no cash, and shares the bad-year risk. Whether fallow acres are charged, and whether the obligation falls on cultivated or held acres, is not decided (RF-72); this proposal charges cultivated acres only.
+## 7. Time-budget finding (RF-86)
+The affordability analyses (DR-04, DR-26, DR-13) let a level 1 earner be paid for 266 days. F20A leaves a working member 159.6 productive days after the 40% household share. At that limit a level 1 earner is paid 319.2 BVU, buying 239.4 rations, and the 266-day figures overstate by 1.67 times. The DR-13 comparison of a farm worker's year with a wage worker's 266 paid days is the same inconsistency: with the same 159.6 days the farm return is **24.2 times** the wage, not 14.5. This is recorded as a blocking finding; nothing was changed.
 
-## 6. Economic integration
-Unchanged and verified by the tests: the 1 BVU ration anchor; wages of 2, 3, 5, 8 and 12 BVU; crop yields and the F22G land value (144); the 25% share; construction labor costs; DR-11 rents; equipment and kit values. **New calculations or data fields the procedure needs:** a household record (persons, who farms, store, cultivated acres, tenancy terms); a settlement record of plots available for tenancy (none by default, RF-81); the price paid for bought food (RF-84); paid-work availability (RF-76).
+## 8. Economic integration
+Verified unchanged by the tests: the 1 BVU ration anchor, wages of 2, 3, 5, 8 and 12 BVU, crop yields, the F22G land value (144), the 25% share, construction labor costs, DR-11 rents, equipment and kit values. New data fields the cycle needs: the household record, the settlement plot record, the employment record, and a seller stock record for purchased food (RF-89).
 
-## 7. Findings and status
-RF-70 stays **blocking** (farm return against wage unreconciled); RF-76 stays **blocking** (paid-work availability undefined; every wage example assumes up to 266 paid days). RF-75 (tenant sizing) is now computed but depends on RF-79; RF-77 (access) is refined by RF-81; RF-72 (cultivated against held) applies to tenancy; RF-22 and RF-28 stand. New: RF-79 tenant payment procedure (blocking), RF-80 acreage basis, RF-81 plot availability record, RF-82 sharing scarce food among members (blocking), RF-83 household labor availability, RF-84 price of bought food, RF-85 planning margin on a deficit. No finding is closed because a design direction was approved. Passing tests shows structure; it does not show landless, tenant or mixed households are playable.
+## 9. Findings and remaining dependencies
+**Closed by this implementation (procedure implemented, tested and executable for divisible rations):** RF-75, RF-76 (availability record), RF-77, RF-79, RF-80, RF-81, RF-82, RF-84, RF-85. **Retained:** RF-70 (blocking; the farm-return discrepancy is not resolved and RF-86 changes its basis), RF-83 (narrowed to RF-87 and RF-90), RF-78, RF-22 and the other affordability findings. **New:** RF-86 shared time budget against 266 paid days (blocking); RF-87 yield from incomplete labor; RF-88 indivisible units and rounding; RF-89 no settlement food stock record; RF-90 competencies not used by any rule for field work; RF-91 only the annual cycle is defined; RF-92 no priority between households competing for a plot. The household-production mechanics are **not** complete: passing tests shows structure, not that landless, tenant or mixed households are playable.
 
-## 8. Decisions needed to make the procedure executable
-1. **Tenant payment** (RF-79): approve the smallest rule in section 5, or another.
-2. **Acreage basis** (RF-80): confirm F20A ration-share sizing as the procedure basis.
-3. **Plot availability** (RF-81): approve that a settlement records the plots it makes available, with none the default.
-4. **Sharing scarce food** (RF-82): approve a default and who decides.
-5. **Household labor** (RF-83): who counts as a worker and how paid and field days overlap.
-6. **Price of bought food** (RF-84).
-7. **Planning margin** (RF-85).
-8. **Paid-work availability** (RF-76), on which every wage example depends.
+## 10. Approval questions
+1. Confirm the labor-supported-area reading in step 4 (RF-87).
+2. A rounding rule for indivisible units when splitting food or the tenant share (RF-88).
+3. Whether a household's 40% household share is per working member (F20A) or per household, since it fixes the paid days a worker can have (RF-86).
+4. A recorded stock of food for sale in settlements (RF-89).
+5. Whether competencies G-011 to G-018 should affect field labor (RF-90); none is assumed.

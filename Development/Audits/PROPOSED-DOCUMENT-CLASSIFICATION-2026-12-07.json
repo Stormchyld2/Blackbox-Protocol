@@ -298,7 +298,7 @@
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Provisional household food production procedure (DR-26B); not executable for tenants until the tenant payment rule is decided; no rate or entitlement is authorized.",
-   "headerEvidence": "**Proposed (P), not canonical; provisional documentation only (DR-26B, 2026-12-09).** The design direction is approved: household food production (B2) is the pr"
+   "headerEvidence": "**Proposed (P), not canonical; rules approved by the author (DR-26C, 2026-12-09), verification and open dependencies below.** The eight household-production rul"
   },
   "Rules/World-Systems/F22A-Property-and-Headquarters.md": {
    "class": "requires_reconciliation",
