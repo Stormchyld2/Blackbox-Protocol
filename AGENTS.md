@@ -44,3 +44,7 @@ Owner directive: the GM is not a stock clerk. Automate routine inventory adminis
 
 ## Standing historical guardrail — 2026-12-09
 Follow the [Global Stress Doctrine](History/Reference/GLOBAL-STRESS-DOCTRINE.md) and [Encyclopedic History Standard](History/Reference/ENCYCLOPEDIC-HISTORY-STANDARD.md) for historical development. Retain the existing History directory structure, canonical paths and permanent identifiers; do not move, rename or delete canonical files without explicit creator approval. Verify affected references and preserve campaign independence and disclosure boundaries.
+
+
+### Historical source authority and downstream reconciliation — 2026-12-09
+Current approved canonical repository records govern historical facts. Prior chats, remembered drafts and summaries are provenance or investigative leads only; they cannot override approved records. Resolve conflicts using explicit approval and source authority, not recency alone. Record approved corrections in the owning historical source and reconcile affected reference copies and public website projections, preserving disclosure and era boundaries. City-level institutional locations suffice unless a specific setting or adventure requires finer detail. Do not invent addresses or facility layouts to fill a register.
