@@ -388,8 +388,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-          "blobSha": "cf3b413628faf2e06cea452974063b12848a12f5",
-          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5"
+          "blobSha": "bed06279d04f130991b449c6deb2fe69d8ef6226",
+          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226"
         }
       ]
     },
@@ -4007,7 +4007,7 @@
       "dependencies": [
         {
           "ruleId": "F18",
-          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5",
+          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226",
           "kind": "owner"
         }
       ],
@@ -4323,7 +4323,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5",
+          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4403,7 +4403,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:cf3b413628faf2e06cea452974063b12848a12f5",
+          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226",
           "kind": "canonical-prerequisite"
         },
         {

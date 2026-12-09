@@ -89,7 +89,13 @@ test('Block 4: crafting, buying, scavenging and resupply have short standard pro
   assert.match(f21, /Important work \(one D100\)/);
   assert.match(f21, /competency, the tools and the materials/);
   assert.match(f18, /Common \(C\) items are simply available/);
-  assert.match(f18, /Signal Lost: dollars only; write one market state word per market and category/);
+  const sl = f18.split('\n').find((l) => l.includes('**Eras stay distinct.**'));
+  // governing sources: F18 Markets and value (mixed currency and exchange where accepted), F18 compensation (currency, goods, services or combinations), F18A starting funds in the accepted currency, F18C scope (prices in dollars)
+  assert.match(f18, /Signal Lost permits mixed currency and exchange where accepted/);
+  assert.match(f18, /Signal Lost currency, goods, services or combinations/);
+  assert.match(sl, /Signal Lost: market prices, limits and the F18C procedure are quoted in dollars, while payment may be any accepted currency, goods, services or an agreed combination/);
+  assert.doesNotMatch(sl, /Signal Lost: dollars only/); // the bare statement contradicted the approved mixed-currency and barter rules
+  assert.match(sl, /write one market state word per market and category/);
   assert.match(f18, /Dead Zone: local barter or labor/);
   assert.match(f18, /one Scavenging check \(PER\) per site/);
   assert.match(f17, /Track the things that drive decisions: weapons and armor with their condition step, ammunition/);
