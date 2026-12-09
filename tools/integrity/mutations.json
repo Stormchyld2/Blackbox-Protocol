@@ -2675,6 +2675,114 @@
   "desc": "RF-51 reclassified as blocking"
  },
  {
+  "id": "M300",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "INCOME_CEILING_SHARE = D(\"0.25\")",
+  "new": "INCOME_CEILING_SHARE = D(\"0.30\")",
+  "expect": "caught",
+  "desc": "productive-value cap share changed"
+ },
+ {
+  "id": "M301",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "OWNER_RETURN = D(\"0.02\")",
+  "new": "OWNER_RETURN = D(\"0.03\")",
+  "expect": "caught",
+  "desc": "owner return changed"
+ },
+ {
+  "id": "M302",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "\"timber frame\": 40",
+  "new": "\"timber frame\": 45",
+  "expect": "caught",
+  "desc": "timber service life changed"
+ },
+ {
+  "id": "M303",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "MATERIALS_SENSITIVITY = D(\"0.5\")",
+  "new": "MATERIALS_SENSITIVITY = D(\"0.6\")",
+  "expect": "caught",
+  "desc": "materials sensitivity changed"
+ },
+ {
+  "id": "M304",
+  "file": "tools/integrity/rent_reference_review.py",
+  "op": "replace",
+  "old": "return {\"rentBVUPerYear\": str(rent), \"rentFacility\": \"family house\"",
+  "new": "return {\"rentBVUPerYear\": str(rent + 1), \"rentFacility\": \"family house\"",
+  "expect": "caught",
+  "desc": "affordability rent changed"
+ },
+ {
+  "id": "M305",
+  "file": "tools/integrity/rent_reference_review.py",
+  "op": "replace",
+  "old": "\"sameWorker\": True, \"householdBasisMatches\": False,",
+  "new": "\"sameWorker\": True, \"householdBasisMatches\": True,",
+  "expect": "caught",
+  "desc": "household mismatch hidden"
+ },
+ {
+  "id": "M306",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "The household is **not** the same: the rent is for the family house, which houses",
+  "new": "The household is the same: the rent is for the family house, which houses",
+  "expect": "caught",
+  "desc": "household basis claimed equal"
+ },
+ {
+  "id": "M307",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "no subsidy, extra income, wage change, alternative food price or other mechanism is assumed",
+  "new": "a subsidy is assumed",
+  "expect": "caught",
+  "desc": "affordability mechanism assumed"
+ },
+ {
+  "id": "M308",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "it is not established whether depreciation and upkeep fund the same deterioration",
+  "new": "depreciation and upkeep are separate costs",
+  "expect": "caught",
+  "desc": "overlap declared resolved"
+ },
+ {
+  "id": "M309",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "| 1 | 532 | 41.5% | 91.5% | 133.0% | -175.67 |",
+  "new": "| 1 | 532 | 41.5% | 91.5% | 123.0% | -175.67 |",
+  "expect": "caught",
+  "desc": "combined share changed"
+ },
+ {
+  "id": "M310",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Blocking (property chapters); blocks economic-system validation |\n| RF-59",
+  "new": "| Nonblocking, deferred |\n| RF-59",
+  "expect": "caught",
+  "desc": "RF-58 reclassified"
+ },
+ {
+  "id": "M311",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |\n| RF-60",
+  "new": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-60",
+  "expect": "caught",
+  "desc": "RF-59 reclassified"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

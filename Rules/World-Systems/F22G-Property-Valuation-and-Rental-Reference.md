@@ -1,6 +1,6 @@
 # F22G — Property valuation and rental reference procedures (PROPOSED)
 
-Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 that rejected the universal lease formula (price / 120 months + upkeep) in F22B. It supplies standardized valuation and rental **reference procedures** for review, so that rent and value do not depend on arbitrary GM pricing. Reproduce with `python3 -I tools/integrity/property_valuation.py`. Parameters marked P are assumptions for approval. No dollar is converted to BVU and no BVU to dollars.
+Status: **Proposed (P), not canonical.** The rent procedure was approved provisionally by the author on 2026-12-09 (DR-11, Option B): all values and formulas are preserved, it is not economically validated or balanced, and the findings in section 8 are unresolved. Developed under the author's decision of 2026-12-07 that rejected the universal lease formula (price / 120 months + upkeep) in F22B. It supplies standardized valuation and rental **reference procedures** for review, so that rent and value do not depend on arbitrary GM pricing. Reproduce with `python3 -I tools/integrity/property_valuation.py`. Parameters marked P are assumptions for approval. No dollar is converted to BVU and no BVU to dollars.
 
 ## 1. What this covers and what it keeps
 Purchase, rental, lease, custody, cooperative ownership, labor agreements and recognized claims all remain (F22B section 2, F22E). **Core** transactions are in dollars. **Signal Lost** uses dollars where a market works, and agreements, custody and emergency allocation where it does not. **Dead Zone** uses claims, custody, barter, labor, cooperative ownership and negotiated leases (leases are allowed). The procedures below give a **reference** the parties can start from or the GM can check a price against; any agreed price, a recorded sale or a settlement ruling takes precedence.
@@ -48,3 +48,62 @@ A cultivated acre yields about 576 net rations in the F20A mix (60% grain, 20% p
 
 ## 7. Open decisions
 Approve or change the service lives, the owner return, the 25% ceiling, the 25% landlord share, the Core wage mapping, and whether land in Core and Signal Lost needs its own procedure. Validation is on residential, commercial, agricultural and industrial examples above; the author's review is requested before anything is approved.
+
+## 8. Author decision DR-11 and recorded findings (2026-12-09)
+**Decision (Option B, provisional).** The rent procedure of section 4 is kept with every value and formula unchanged: reference rent = min(cost rent, 25% of productive value); cost rent = (value × (1 / service life + 2%) + upkeep) × market state; lives 40, 60, 30 and 80 years; upkeep, depreciation, materials assumptions and example inputs as written. No revised rent, affordability threshold, alternative cap or economic mechanic is added. It is **provisionally approved, not economically validated, balanced or publication-ready**. Reproduce the figures below with `python3 -I tools/integrity/rent_reference_review.py`.
+
+**Rent examples and the productive-value cap** (Core in dollars a year, Dead Zone in BVU a year):
+
+| Facility | Era | Cost rent | Productive value | 25% cap | Reference rent | Cap binds | Margin (cap minus cost rent) |
+|---|---|---:|---:|---:|---:|---|---|
+| family house | Core | 3,193 | not defined | not defined | 3,193 | not evaluated | not applicable |
+| family house | Dead Zone | 221 | not defined | not defined | 221 | not evaluated | not applicable |
+| kitchen or restaurant | Core | 5,418 | not defined | not defined | 5,418 | not evaluated | not applicable |
+| kitchen or restaurant | Dead Zone | 375 | not defined | not defined | 375 | not evaluated | not applicable |
+| barn | Core | 4,791 | not defined | not defined | 4,791 | not evaluated | not applicable |
+| barn | Dead Zone | 332 | not defined | not defined | 332 | not evaluated | not applicable |
+| industrial hall | Core | 26,264 | 1,103,219 | 275,805 | 26,264 | no | 249,541 (10.5 times) |
+| industrial hall | Dead Zone | 1,818 | 31,920 | 7,980 | 1,818 | no | 6,162 (4.4 times) |
+| workshop | Core | 3,010 | 137,902 | 34,476 | 3,010 | no | 31,466 (11.5 times) |
+| workshop | Dead Zone | 208 | 3,990 | 998 | 208 | no | 790 (4.8 times) |
+
+**Why the cap never binds.** Productive value is defined only for facilities with a workshop function (stations × 266 days × the level III wage). That is 3 of the 14 mapped facilities (workshop, office, industrial hall) and 2 of the 5 examples; for the family house, kitchen and barn it is not defined, so no cap is evaluated and the reference rent equals the cost rent. For the three facilities where it is defined the cap is 3.8 to 11.5 times the cost rent (cap to cost rent: workshop / Core 11.5; workshop / Dead Zone 4.8; office / Core 9.0; office / Dead Zone 3.8; industrial hall / Core 10.5; industrial hall / Dead Zone 4.4), and still at least 1.9 times at the highest F18C market state (x2). The cap would bind only if the installed worker-stations were fewer than the reciprocal of that ratio of the current count. The result therefore comes from the definition (a narrow productive value) and from the structure (rent per station is a small fraction of 25% of a full year's level III wage), not from one example input. The cap and its definition are not changed.
+
+**Materials.** F22G adds materials at 50% of labor as a sensitivity only. F22H (Proposed, not approved) takes off the Dead Zone family house at 3300 BVU of materials, or 1800 without building wire, which is 2.16 and 1.18 times the labor value of 1525 BVU. Effect on the Dead Zone family house cost rent (labor-only 221 BVU a year):
+
+| Materials assumption | Materials BVU | Share of labor | Cost rent BVU a year | Change from labor-only |
+|---|---:|---:|---:|---:|
+| F22G sensitivity (50% of labor) | 762 | 0.50 | 255 | +15.4% |
+| F22H materials without wiring | 1800 | 1.18 | 302 | +36.7% |
+| F22H materials with wiring | 3300 | 2.16 | 369 | +67.0% |
+
+No F22H ratio is substituted: F22H is Proposed, its take-off exists only for the family house and only in Dead Zone BVU, and Core has no dollar material prices (RF-07), so no Core comparison is possible. Labor-only rents are floors.
+
+**Upkeep and depreciation.** Cost rent adds three terms to the value: straight-line depreciation (value ÷ service life), the 2% owner return, and annual upkeep (F22C, 10% of construction labor hours). The service lives carry no stated assumption about maintenance, and F22C has no end-of-life event for a facility maintained in full, so it is not established whether depreciation and upkeep fund the same deterioration and replacement or separate costs. Terms and sensitivity (the last column shows the rent if the depreciation term overlapped upkeep; it is not a change to the rule):
+
+| Facility | Era | Life (years) | Depreciation | Owner return | Upkeep | Depreciation share | Upkeep share | Rent without depreciation |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| family house | Core | 40 | 550.6 | 440.5 | 2202 | 17.2% | 69.0% | 2642.5 |
+| family house | Dead Zone | 40 | 38.1 | 30.5 | 152 | 17.3% | 68.9% | 182.5 |
+| kitchen or restaurant | Core | 60 | 660.7 | 792.9 | 3964 | 12.2% | 73.2% | 4756.9 |
+| kitchen or restaurant | Dead Zone | 60 | 45.8 | 54.9 | 274 | 12.2% | 73.1% | 328.9 |
+| barn | Core | 40 | 825.9 | 660.7 | 3304 | 17.2% | 69.0% | 3964.7 |
+| barn | Dead Zone | 40 | 57.2 | 45.8 | 229 | 17.2% | 69.0% | 274.8 |
+| industrial hall | Core | 80 | 2477.7 | 3964.4 | 19822 | 9.4% | 75.5% | 23786.4 |
+| industrial hall | Dead Zone | 80 | 171.6 | 274.5 | 1372 | 9.4% | 75.5% | 1646.5 |
+| workshop | Core | 60 | 367.1 | 440.5 | 2202 | 12.2% | 73.2% | 2642.5 |
+| workshop | Dead Zone | 60 | 25.4 | 30.5 | 152 | 12.2% | 73.1% | 182.5 |
+
+**Affordability (Dead Zone, one level 1 worker, full employment).** Sources: wages 2, 3, 5, 8 and 12 BVU a day (approved), 266 usable paid days a year (F20A), rent of the family house 221 BVU a year (section 4), grain 1.33 BVU per ration at 365 rations per person per year (486.67 BVU). Earnings, rent and grain are all annual figures, so the periods are compatible, and the worker is the same. The household is **not** the same: the rent is for the family house, which houses 5 persons, while the grain is for one person. For one level 1 worker the reported figures reproduce:
+
+| Level | Annual earnings | Rent | Grain for one person | Combined | Residual BVU |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 532 | 41.5% | 91.5% | 133.0% | -175.67 |
+| 2 | 798 | 27.7% | 61.0% | 88.7% | 90.33 |
+| 3 | 1,330 | 16.6% | 36.6% | 53.2% | 622.33 |
+| 4 | 2,128 | 10.4% | 22.9% | 33.3% | 1420.33 |
+| 5 | 3,192 | 6.9% | 15.2% | 22.2% | 2484.33 |
+
+At level 1 the combined burden is 133.0% of earnings, a shortfall of 33.0% before any other expense. For one earner feeding a household of four the grain alone is 365.9% of earnings and with the house rent 407.5%. The failure is documented as it stands; no subsidy, extra income, wage change, alternative food price or other mechanism is assumed. Levels 2 to 5 pass for one person; the table does not claim any household is typical.
+
+**Findings (RF-56 to RF-61, all unresolved for final publication review):** RF-56 the productive-value cap never binds and is defined for 3 of 14 facilities; RF-57 materials are understated and the F22H reconciliation is unresolved; RF-58 possible upkeep and depreciation overlap (up to 17.3% of the rent); RF-59 Dead Zone housing rent is 41.5% of a level 1 worker's full earnings; RF-60 rent plus grain for one person is 133.0% of full level 1 earnings (a different household basis for rent and grain); RF-61 the Core wage mapping repeats the level 1 and 2 inversion (RF-32) in dollars.
