@@ -2900,6 +2900,132 @@
   "desc": "level 2 table wage changed"
  },
  {
+  "id": "M325",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "LANDLORD_SHARE = D(\"0.25\")",
+  "new": "LANDLORD_SHARE = D(\"0.30\")",
+  "expect": "caught",
+  "desc": "landlord share changed"
+ },
+ {
+  "id": "M326",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "FALLOW = D(\"1.5\")",
+  "new": "FALLOW = D(\"1.25\")",
+  "expect": "caught",
+  "desc": "fallow factor changed"
+ },
+ {
+  "id": "M327",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "\"yieldLb\": 900,",
+  "new": "\"yieldLb\": 1000,",
+  "expect": "caught",
+  "desc": "grain yield changed"
+ },
+ {
+  "id": "M328",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "HOUSEHOLD_SHARE = D(\"0.40\")",
+  "new": "HOUSEHOLD_SHARE = D(\"0.30\")",
+  "expect": "caught",
+  "desc": "household share changed"
+ },
+ {
+  "id": "M329",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "MIX = {\"grain\": D(\"0.60\"), \"potatoes\": D(\"0.20\"), \"beans\": D(\"0.20\")}",
+  "new": "MIX = {\"grain\": D(\"0.70\"), \"potatoes\": D(\"0.10\"), \"beans\": D(\"0.20\")}",
+  "expect": "caught",
+  "desc": "crop mix changed"
+ },
+ {
+  "id": "M330",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "USABLE_DAYS = D(266)",
+  "new": "USABLE_DAYS = D(260)",
+  "expect": "caught",
+  "desc": "usable days changed"
+ },
+ {
+  "id": "M331",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "| 25% | 144 | 144 | 96.0 |",
+  "new": "| 25% | 145 | 145 | 96.0 |",
+  "expect": "caught",
+  "desc": "land value table 144 changed"
+ },
+ {
+  "id": "M332",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "143.9 / 1.5 = 95.9",
+  "new": "143.9 / 1.5 = 96.9",
+  "expect": "caught",
+  "desc": "held-acre derivation changed"
+ },
+ {
+  "id": "M333",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "| 25% (canonical) | 144 | 96.0 | 36.3 | 18.1 | 24.2 |",
+  "new": "| 25% (canonical) | 144 | 96.0 | 36.3 | 17.1 | 24.2 |",
+  "expect": "caught",
+  "desc": "sensitivity canonical row changed"
+ },
+ {
+  "id": "M334",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "The disparity does not depend on the landlord share",
+  "new": "The disparity depends on the landlord share",
+  "expect": "caught",
+  "desc": "share independence statement reversed"
+ },
+ {
+  "id": "M335",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "none is an approved gameplay value",
+  "new": "some are approved gameplay values",
+  "expect": "caught",
+  "desc": "scenario label changed"
+ },
+ {
+  "id": "M336",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| economic balance | F22G 10, DR-13, DR-26 | DR-26 review; no change authorized | Blocking (property chapters); blocks economic-system validation |",
+  "new": "| economic balance | F22G 10, DR-13, DR-26 | DR-26 review; no change authorized | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-70 downgraded"
+ },
+ {
+  "id": "M337",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "a farming household keeps 18.1 rations per field-day",
+  "new": "a farming household keeps 8.1 rations per field-day",
+  "expect": "caught",
+  "desc": "RF-70 figure changed"
+ },
+ {
+  "id": "M338",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "the 25% share is an unsourced adjustable assumption; not validated",
+  "new": "the 25% share is a sourced standard; not validated",
+  "expect": "caught",
+  "desc": "DR-13 decision text changed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
