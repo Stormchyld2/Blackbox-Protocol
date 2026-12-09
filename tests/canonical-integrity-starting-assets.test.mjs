@@ -109,11 +109,11 @@ test('STARTING-INVENTORIES line 11 agrees with F18 D1 and the approved starting-
   assert.match(rd('Rules/World-Systems/F18-Economics-and-Trade.md'), /Signal Lost: \*\*\$1,500\*\*/);
 });
 
-test('register: RF-01 and RF-08 closed individually, RF-95 open and nonblocking, blocking count 13', () => {
+test('register: RF-01 and RF-08 closed individually, RF-95 open and nonblocking, blocking count 13 before N-1 to N-6 (15 after)', () => {
   assert.ok(row('RF-01')[6].startsWith('Closed (RF-01'));
   assert.ok(row('RF-08')[6].startsWith('Closed (RF-08'));
   assert.equal(row('RF-95')[6], 'Nonblocking, deferred');
   assert.match(row('RF-95')[5], /author decision/);
-  const blocking = rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
-  assert.equal(blocking, 13);
+  const blocking = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
+  assert.equal(blocking, 15); // 13 + RF-99 + RF-100; RF-98 is linked to RF-57 and counted once
 });

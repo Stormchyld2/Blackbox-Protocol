@@ -1021,7 +1021,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
-   "minBytes": 22880,
+   "minBytes": 25396,
    "headings": [
     "F22D — Construction scale extension and facility mapping (PROPOSED, D7)",
     "1. Extension of the approved ladder",
@@ -1034,6 +1034,7 @@
     "6.2 Mixed-competency crew value (Dead Zone BVU)",
     "6.3 Era mechanization",
     "6.3a Era and site factors: author decision DR-07 and worked comparison",
+    "6.3b N-1: crew maximum follows the era-read scale (author direction 2026-12-09)",
     "6.4 Infrastructure without floor area",
     "6.4a Infrastructure rates: author decision DR-08, worked examples and findings",
     "6.5 DESIGN-NOTES 7.4 reconciliation",
@@ -2616,7 +2617,7 @@
   },
   {
    "path": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
-   "minBytes": 6661,
+   "minBytes": 6781,
    "headings": [
     "F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation",
     "1. Economic design intent (approved setting)",
@@ -2678,7 +2679,7 @@
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
-   "minBytes": 4613,
+   "minBytes": 4732,
    "headings": [
     "F22B — Property acquisition and operating costs (PROPOSED)",
     "1. What already exists and is reused unchanged",
@@ -2691,7 +2692,7 @@
   },
   {
    "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
-   "minBytes": 6152,
+   "minBytes": 6621,
    "headings": [
     "F22C — Property maintenance, deterioration, damage and renovation",
     "1. Five kinds of cost, kept apart",
@@ -2734,7 +2735,7 @@
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 26202,
+   "minBytes": 29495,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",
@@ -2748,7 +2749,8 @@
     "9. Author decision DR-12: Core wage mapping (2026-12-09)",
     "9a. Author decisions RF-62 and RF-64: reference wage table and Signal Lost inheritance (2026-12-09, Option B)",
     "10. Author decision DR-13: Dead Zone land value (2026-12-09)",
-    "11. Author decision RF-08: Core and Signal Lost land quote (2026-12-09, Option A)"
+    "11. Author decision RF-08: Core and Signal Lost land quote (2026-12-09, Option A)",
+    "12. N-2: residential upkeep and the household maintenance allowance (author direction 2026-12-09)"
    ]
   },
   {

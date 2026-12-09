@@ -65,7 +65,7 @@ test('the working-day comparison is verified independently and no construction v
   assert.equal(m.dayBasis.level3AnnualAtUsableDays, '45967');
   // construction labor cost uses hours / 8 x daily wage, with no day count: the Core family house stays 22,024 and the rent 3,193
   assert.equal(Math.round(820 / 8 * 214.87), 22024);
-  assert.equal(m.familyHouseCoreCostRent, '3193');
+  assert.equal(m.familyHouseCoreCostRent, '991');
   assert.deepEqual(m.blendedCore, { 1: '110.60', 2: '113.37', 3: '127.77', 4: '160.14', 5: '214.87' });
   assert.match(sec, /260 ÷ 12 = 21\.67/);
   assert.match(sec, /Neither divisor is replaced/);

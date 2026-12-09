@@ -21,6 +21,7 @@ MARKET_STATE = {"x0.75": D("0.75"), "x1": D("1"), "x1.25": D("1.25"), "x1.5": D(
 # Core / Signal Lost dollar wage per 8-hour day by competency level: F18A net monthly income band (P mapping) / 21.7 working days. Net take-home, employer cost not modelled.
 WORK_DAYS_MONTH = D("21.7")
 INCOME_BAND = {1: D(2200), 2: D(2600), 3: D(3750), 4: D(5750), 5: D(9000)}   # bottom of Entry, Entry midpoint, Skilled, Experienced, Senior midpoints
+SMALL_RESIDENCES = ("shelter hut", "small dwelling", "family house")   # F22C 5: single-household residence, no larger than the family-house mapping
 SERVICE_LIFE_YEARS = {"timber frame": 40, "masonry or mortar": 60, "earthen": 30, "concrete": 80}   # P
 OWNER_RETURN = D("0.02")      # P, annual return on capital in value terms
 MATERIALS_SENSITIVITY = D("0.5")   # materials as a share of labor, SENSITIVITY ONLY, not a valuation
@@ -58,16 +59,18 @@ def land_use_value_dz(acres=1):
     return (net * LANDLORD_SHARE * acres).quantize(D("1")), net.quantize(D("1"))
 
 
-def rent(era, name, condition_index=0, market="x1", materials=D(0)):
+def rent(era, name, condition_index=0, market="x1", materials=D(0), charge_residence_upkeep=False):
     hours, level, labor_value = replacement_labor(era, name)
     cure = CC.FACILITY_CURING[name]
     life = SERVICE_LIFE_YEARS[cure]
     value = (labor_value + materials) * CONDITION[condition_index]
     upkeep = (D(hours) * D("0.10") / 8 * blended(era, level)).quantize(D("1"))  # F22C: 10% of construction labor hours a year, labor only
+    if name in SMALL_RESIDENCES and not charge_residence_upkeep:   # charge_residence_upkeep=True reproduces the pre-N-2 figures for audit comparison only
+        upkeep = D(0)   # F22C 5, F22B 3, DESIGN-NOTES 8.4: routine upkeep of a single-household residence is met by the household maintenance allowance, never charged in rent (N-2, 2026-12-09)
     capital = value * (D(1) / life + OWNER_RETURN)
     cost_rent = (capital + upkeep) * MARKET_STATE[market]
     return {"hours": str(hours), "replacementLaborOnly": str(labor_value), "valueAfterCondition": str(value.quantize(D("1"))), "serviceLifeYears": life,
-            "annualUpkeepF22C": str(upkeep), "costRentPerYear": str(cost_rent.quantize(D("1"))), "costRentPerMonth": str((cost_rent / 12).quantize(D("1")))}
+            "annualUpkeepF22C": str(upkeep), "costRentPerYear": str(cost_rent.quantize(D("1"))), "costRentPerYearExact": str(cost_rent.quantize(D("0.01"))), "costRentPerMonth": str((cost_rent / 12).quantize(D("1")))}
 
 
 def productive_value(era, name):

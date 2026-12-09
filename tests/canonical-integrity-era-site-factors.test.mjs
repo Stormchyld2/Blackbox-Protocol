@@ -47,7 +47,7 @@ test('the written comparison table equals the tool output', () => {
   const c = m.eraSiteComparison['family house'], w = m.eraSiteComparison.workshop;
   for (const era of ['Core', 'Signal Lost', 'Dead Zone']) for (const site of ['easy', 'ordinary', 'severe']) {
     const a = c.eras[era].sites[site], b = w.eras[era].sites[site];
-    const row = `| ${era} (${c.eras[era].eraFactor}) | ${site} (${a.siteFactor}) | ${fmt(a.laborHours)} | ${a.laborDaysAtMaxCrew} | ${a.elapsedDaysAtMaxCrew} | ${b.elapsedDaysAtMaxCrew} |`;
+    const row = `| ${era} (${c.eras[era].eraFactor}) | ${site} (${a.siteFactor}) | ${fmt(a.laborHours)} | ${a.crewMaxAtScale} (scale ${a.scale}) | ${a.laborDaysAtMaxCrew} | ${a.elapsedDaysAtMaxCrew} | ${b.elapsedDaysAtMaxCrew} |`;
     assert.ok(doc.includes(row), row);
   }
   assert.match(doc, /never\*\* added to labor hours, never paid as labor and never enters the BVU crew value of DR-06/);

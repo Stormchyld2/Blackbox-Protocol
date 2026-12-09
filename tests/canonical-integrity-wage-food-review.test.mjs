@@ -41,8 +41,9 @@ test('the DR-11 housing example is a five-person house against one person grain'
   assert.equal(h.personsHoused, '5');
   assert.equal(h.grainPersons, 1);
   assert.equal(h.householdBasisMatches, false);
-  assert.equal(h.combinedShareLevel1, ((221 + 365 * grain) / earn * 100).toFixed(1));
-  assert.equal(h.combinedShareLevel1, '221.7');
+  assert.equal(h.combinedShareLevel1, ((69 + 365 * grain) / earn * 100).toFixed(1));
+  assert.equal(h.combinedShareLevel1, '174.1');
+  assert.equal(h.likeForLikeFiveShareLevel1, '783.9');
   assert.equal(h.likeForLikeFivePersonGrain, '2433.33');
   assert.match(intent, /five-person\*\* family house/);
 });
@@ -106,5 +107,5 @@ test('DR-26 and RF-75 to RF-78 are recorded; RF-70 is closed (Option A)', () => 
   }
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Closed \(RF-70, 2026-12-09\) \|$/);
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-22 |')), /Dependent on human playtest \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[6-9]) /.test(l)).length, 0);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-(10[2-9]|1[1-9][0-9]) /.test(l)).length, 0);
 });

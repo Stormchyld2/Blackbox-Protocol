@@ -46,6 +46,12 @@ def scale_for(hours):
     return None
 
 
+def crew_max_for_scale(scale):
+    """Authorized crew maximum of a ladder scale (approved scales 1 to 7, scales 8 to 10 as adjusted defaults). Scales above 10 do not exist; use the scale 10 maximum."""
+    all_ = {**LADDER_APPROVED, **LADDER_PROPOSED}
+    return all_[min(scale, 10)][1] if scale else all_[10][1]
+
+
 def rows():
     out = {}
     all_ = {**LADDER_APPROVED, **LADDER_PROPOSED}

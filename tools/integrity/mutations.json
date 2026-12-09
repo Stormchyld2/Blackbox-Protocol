@@ -2777,15 +2777,15 @@
   "id": "M309",
   "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
   "op": "replace",
-  "old": "| 1 | 319.2 | 69.2% | 152.5% | 221.7% | -388.47 |",
-  "new": "| 1 | 319.2 | 69.2% | 152.5% | 211.7% | -388.47 |",
+  "old": "| 1 | 319.2 | 21.6% | 152.5% | 174.1% | -236.47 |",
+  "new": "| 1 | 319.2 | 21.6% | 152.5% | 164.1% | -236.47 |",
   "expect": "caught",
   "desc": "combined share changed",
   "history": {
    "class": "A",
    "originalOld": "| 1 | 532 | 41.5% | 91.5% | 133.0% | -175.67 |",
    "originalNew": "| 1 | 532 | 41.5% | 91.5% | 123.0% | -175.67 |",
-   "reason": "F22G affordability table moved to the 159.6-day basis (RF-86); same defect: combined share altered"
+   "reason": "F22G affordability table moved to the 159.6-day basis (RF-86); same defect: combined share altered; retargeted again for N-2 (residence upkeep removed, 221.7% became 174.1%), same defect"
   }
  },
  {
@@ -2801,15 +2801,15 @@
   "id": "M311",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "(46.2% at level 2 earnings of 478.8), the finding stands | Blocking (property chapters); blocks economic-system validation |",
-  "new": "(46.2% at level 2 earnings of 478.8), the finding stands | Nonblocking, deferred |",
+  "old": "(14.4% at level 2); the finding is not resolved | Blocking (property chapters); blocks economic-system validation |",
+  "new": "(14.4% at level 2); the finding is not resolved | Nonblocking, deferred |",
   "expect": "caught",
   "desc": "RF-59 reclassified",
   "history": {
    "class": "A",
    "originalOld": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |\n| RF-60",
    "originalNew": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-60",
-   "reason": "RF-59 row text extended with the RF-86 recomputation; same defect: blocking finding reclassified"
+   "reason": "RF-59 row text extended with the RF-86 recomputation; same defect: blocking finding reclassified; retargeted again after the N-2 recompute text (same defect)"
   }
  },
  {
@@ -4816,5 +4816,104 @@
   "new": "A recorded amount of **$0 is not valid**",
   "expect": "caught",
   "desc": "recorded zero land quote documented as invalid"
+ },
+ {
+  "id": "M524",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "crew = CL.crew_max_for_scale(sc)\n            row[era]",
+  "new": "crew = CL.crew_max_for_scale(8)\n            row[era]",
+  "expect": "caught",
+  "desc": "N-1: elapsed time uses the crew of the wrong scale (facility rows)"
+ },
+ {
+  "id": "M525",
+  "file": "tools/integrity/construction_ladder.py",
+  "op": "replace",
+  "old": "return all_[min(scale, 10)][1] if scale else all_[10][1]",
+  "new": "return all_[8][1]",
+  "expect": "caught",
+  "desc": "N-1: era adjustment changes the scale but crew selection ignores it"
+ },
+ {
+  "id": "M526",
+  "file": "tools/integrity/construction_crew.py",
+  "op": "replace",
+  "old": "+ D(curing_days)).quantize",
+  "new": "+ D(0)).quantize",
+  "expect": "caught",
+  "desc": "N-1: duration excludes curing"
+ },
+ {
+  "id": "M527",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "(\"shelter hut\", \"small dwelling\", \"family house\")",
+  "new": "(\"shelter hut\", \"small dwelling\")",
+  "expect": "caught",
+  "desc": "N-2: qualifying residence upkeep charged again"
+ },
+ {
+  "id": "M528",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "needs no separate F22C ledger",
+  "new": "needs a separate F22C ledger",
+  "expect": "caught",
+  "desc": "N-2: household maintenance exemption removed"
+ },
+ {
+  "id": "M529",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "carries no separate upkeep term (section 12)",
+  "new": "carries the F22C upkeep term",
+  "expect": "caught",
+  "desc": "N-2: F22G contradicts the residential maintenance rule"
+ },
+ {
+  "id": "M530",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "MATERIALS_SENSITIVITY = D(\"0.5\")",
+  "new": "MATERIALS_SENSITIVITY = D(\"0.6\")",
+  "expect": "caught",
+  "desc": "N-2: rent silently changes its material-cost basis"
+ },
+ {
+  "id": "M531",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Blocking (Core and Signal Lost property chapters); blocks economic-system validation |\n| RF-100",
+  "new": "| Closed (N-4, 2026-12-09) |\n| RF-100",
+  "expect": "caught",
+  "desc": "N-4 marked closed while unresolved"
+ },
+ {
+  "id": "M532",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Closed (N-2, 2026-12-09) |",
+  "new": "| Blocking (property chapters); blocks economic-system validation |",
+  "expect": "caught",
+  "desc": "N-2 reopened or register class changed"
+ },
+ {
+  "id": "M533",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| RF-100 | N-5:",
+  "new": "| RF-1000 | N-5:",
+  "expect": "caught",
+  "desc": "register omits a newly registered contradiction (N-5)"
+ },
+ {
+  "id": "M534",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": " funds a vacant residence's upkeep | Nonblocking, deferred |",
+  "new": " funds a vacant residence's upkeep | Closed (N-6, 2026-12-09) |",
+  "expect": "caught",
+  "desc": "N-6 marked closed while unresolved"
  }
 ]
