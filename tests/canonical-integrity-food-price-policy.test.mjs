@@ -134,7 +134,7 @@ test('registers record DR-04, prepare DR-26, and classify every finding', () => 
   assert.match(reg, /DR-04[^\n]*Author decision: approved 2026-12-08, Option B with affordability safeguards/);
   assert.match(reg, /\| DR-26 \|[^\n]*Author decision: Option A approved 2026-12-09/);
   const rows = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l));
-  assert.equal(rows.length, 103);
+  assert.equal(rows.length, 104);
   const classes = ['Blocking (property chapters)', 'Blocking (Core and Signal Lost property chapters)', 'Nonblocking, deferred', 'Dependent on human playtest', 'Closed (DR-26C', 'Closed (RF-93', 'Closed (RF-87', 'Closed (RF-90', 'Closed (DR-25', 'Closed (RF-86', 'Closed (RF-70', 'Closed (RF-62', 'Closed (RF-64', 'Closed (RF-01', 'Closed (RF-08', 'Closed (N-1', 'Closed (N-2', 'Closed (RF-57', 'Closed (RF-98', 'Closed (RF-99', 'Closed (RF-100', 'Closed (RF-101', 'Closed (Block 6', 'Closed (Block 2', 'Closed (D1', 'Closed (D2', 'Closed (D3', 'Closed (D5', 'Closed (D4', 'Linked to RF-57'];
   for (const r of rows) {
     const cells = r.split('|').map((c) => c.trim());

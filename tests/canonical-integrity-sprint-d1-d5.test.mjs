@@ -300,3 +300,10 @@ test('RF-103 editorial: packages count once at gross catalogue mass, days of sup
   for (const w2 of ['C1', 'C2', 'C4', 'C5', 'deferred', 'unapproved until verified individually', 'DZ-LOCAL-158']) assert.ok(rf.includes(w2), w2);
   assert.ok(rf.endsWith('| Nonblocking, deferred |'));
 });
+
+test('RF-104: the animal-water realism review is a nonblocking finding and the F19A values stay unchanged', () => {
+  const rf = rd('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md').split('\n').find((l) => l.startsWith('| RF-104 |'));
+  assert.ok(rf && rf.endsWith('| Nonblocking, deferred |'));
+  assert.match(rf, /no new value assigned/);
+  assert.match(rd('Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md'), /needs \*\*4 food ration units and 4 water ration units per day\*\* \(a person needs 1 of each, F20\)/);
+});
