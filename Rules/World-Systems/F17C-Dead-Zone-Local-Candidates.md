@@ -72,3 +72,7 @@ Items with an unresolved resource basis: Repair materials, Wash basins.
 
 ## 7. Open decisions
 Approve or change the seven factors and five states; the keyword rule for resource basis (the list of unresolved items is the evidence of its limits); whether local resource data should be added to settlement records; and the production start dates (F17B gaps). The procedure does not assess any real settlement's stock.
+
+## 8. Decision of 2026-12-09 (DR-18)
+The author approved the approach **in principle**: the 173 candidates remain a distinct class, classification and availability stay separate, and activation follows sections 3 to 5. Approval is not promotion: nothing here becomes canonical. Settlement authority and era restrictions are preserved, and any new numerical mechanic or substantive candidate rule still needs explicit authorization. No stock, price or date is created by activation.
+

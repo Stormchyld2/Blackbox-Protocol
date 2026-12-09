@@ -60,3 +60,7 @@ A one-thousand-square-foot Dead Zone house takes off at about 3300 BVU of materi
 
 ## 7. Open decisions
 Approve or change the forms, masses, package sizes and labor hours; the wire valuation (1 BVU per foot); the pane and wire size declarations; Core dollar package prices; Dead Zone date eligibility; and whether these records merge into the approved materials file or stay a separate proposed file.
+
+## 8. Decision of 2026-12-09 (DR-14)
+The author approved the 17 material forms (MAT-086 to MAT-102), their trade-unit and measurement definitions, and their bulk and small-package definitions (section 2). **Held, not approved:** every price and valuation, including the Dead Zone BVU per unit, the wire valuation and Core dollar package prices; net and shipping masses and labor hours remain ASSUMPTION; availability remains Proposed under the R11 defaults; the equipment records and Dead Zone date eligibility stay Proposed. The records stay in the separate proposed file (DR-22). No price was invented, and no existing material, price or construction cost changed. Verification: the 17 identifiers are contiguous and unused in the approved materials file; every form states a trade unit, a unit definition and both package sizes; no universal mass conversion is used.
+

@@ -37,3 +37,23 @@ test('the matrix covers DR-14 to DR-25 and states the approval class of each', (
   assert.match(matrix, /141 references/);
   assert.match(matrix, /Not combined with|\*\*Not combined with\*\*/);
 });
+
+test('DR-25: every reference is reconciled individually and the five unresolved ones keep the rename pending', () => {
+  const f = d.finalByClass;
+  assert.equal(f.carry + f.availability + f['historical or register'] + f.unresolved, d.referencesTotal);
+  assert.equal(d.referencesTotal, 141);
+  assert.equal(f.unresolved, 5);
+  assert.equal(d.unresolved.length, 5);
+  assert.deepEqual(d.unresolved.map((u) => `${u.file.split('/').pop()}:${u.line}`).sort(), ['CORE-RULEBOOK.md:44', 'F28-Complexity-and-Optional-Rules.md:466', 'F28-Complexity-and-Optional-Rules.md:511', 'F28-Complexity-and-Optional-Rules.md:841', 'GLOSSARY-AND-RULES-INDEX.md:178']);
+  assert.match(d.unresolved.find((u) => u.file.endsWith('GLOSSARY-AND-RULES-INDEX.md')).why, /neither F17A document defines lots or custody/);
+  assert.equal(d.unresolved.filter((u) => u.why === 'no rule matched').length, 0);
+  for (const u of d.unresolved) assert.ok(readFileSync(u.file, 'utf8').split('\n')[u.line - 1].includes('F17A'), u.file);
+  for (const r of stored.references) assert.ok(['carry', 'availability', 'historical or register', 'unresolved'].includes(r.finalClass));
+  // no rename was applied: both documents keep their identifier and F17D is unused outside the decision records
+  assert.ok(existsSync('Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md'));
+  assert.ok(existsSync('Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md'));
+  assert.ok(!existsSync('Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md'));
+  assert.match(matrix, /\*\*5 unresolved\*\*/);
+  assert.match(matrix, /so the rename is \*\*not applied\*\* and DR-25 stays pending/);
+  assert.match(readFileSync('Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md', 'utf8'), /DR-25 stays pending/);
+});

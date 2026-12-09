@@ -3665,6 +3665,105 @@
   "desc": "RF-87 class"
  },
  {
+  "id": "M410",
+  "file": "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md",
+  "op": "replace",
+  "old": "**Held, not approved:** every price and valuation",
+  "new": "**Approved:** every price and valuation",
+  "expect": "caught",
+  "desc": "F22H prices approved"
+ },
+ {
+  "id": "M411",
+  "file": "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md",
+  "op": "replace",
+  "old": "No price was invented",
+  "new": "Prices were set",
+  "expect": "caught",
+  "desc": "F22H price invented"
+ },
+ {
+  "id": "M412",
+  "file": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
+  "op": "replace",
+  "old": "Approval is not promotion",
+  "new": "Approval is promotion to canon",
+  "expect": "caught",
+  "desc": "F17C promotion"
+ },
+ {
+  "id": "M413",
+  "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
+  "op": "replace",
+  "old": "**Provisional, not mandatory:**",
+  "new": "**Mandatory:**",
+  "expect": "caught",
+  "desc": "F18C limits mandatory"
+ },
+ {
+  "id": "M414",
+  "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
+  "op": "replace",
+  "old": "No threshold or percentage was converted into a mandatory rule",
+  "new": "Thresholds are now mandatory rules",
+  "expect": "caught",
+  "desc": "F18C thresholds"
+ },
+ {
+  "id": "M415",
+  "file": "Development/Audits/O080-KIT-VERIFICATION-2026-12-09.md",
+  "op": "replace",
+  "old": "**Nothing is applied.**",
+  "new": "**The kit is applied.**",
+  "expect": "caught",
+  "desc": "kit applied"
+ },
+ {
+  "id": "M416",
+  "file": "Development/Audits/O080-KIT-VERIFICATION-2026-12-09.md",
+  "op": "replace",
+  "old": "cannot be applied as approved",
+  "new": "can be applied as approved",
+  "expect": "caught",
+  "desc": "kit overlap verdict"
+ },
+ {
+  "id": "M417",
+  "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "so it is **pending** (O080-KIT-VERIFICATION-2026-12-09.md); nothing applied",
+  "new": "so it is applied",
+  "expect": "caught",
+  "desc": "DR-17 register status"
+ },
+ {
+  "id": "M418",
+  "file": "tools/integrity/f17a_inventory.py",
+  "op": "replace",
+  "old": "neither F17A document defines lots or custody",
+  "new": "both documents define lots",
+  "expect": "caught",
+  "desc": "unresolved glossary reason changed"
+ },
+ {
+  "id": "M419",
+  "file": "tools/integrity/f17a_inventory.py",
+  "op": "replace",
+  "old": "f.startswith((\"Development/\", \"tests/canonical-integrity-housekeeping\"))",
+  "new": "f.startswith((\"Developmentx/\", \"tests/canonical-integrity-housekeeping\"))",
+  "expect": "caught",
+  "desc": "audit records no longer treated as historical"
+ },
+ {
+  "id": "M420",
+  "file": "Development/Audits/DR-14-25-DECISION-MATRIX-2026-12-09.md",
+  "op": "replace",
+  "old": "so the rename is **not applied** and DR-25 stays pending",
+  "new": "so the rename is applied",
+  "expect": "caught",
+  "desc": "DR-25 status in matrix"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
