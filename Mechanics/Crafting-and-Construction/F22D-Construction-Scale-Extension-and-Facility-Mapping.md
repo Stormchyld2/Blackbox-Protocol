@@ -260,3 +260,16 @@ Percent is (F22D − generic) ÷ generic. The latrine comparison uses the F22D 6
 3. The ladder has no scale above 10. A wall whose era hours exceed 20,000 is outside the ladder, and no source says how it is staged or timed. Reported to the author; no rule is added.
 
 Findings RF-44 and RF-45 are closed by this decision. RF-47 remains open for the reported conflicts above.
+
+## 7. Block 3: ordinary construction at the table (author direction 2026-12-09)
+This section is the standard procedure. It changes no value; sections 1 to 6 are the lookups and the optional detail behind it.
+
+1. **What.** Name the structure: one of the 14 facilities of section 2, an infrastructure item of 6.4, or an unmapped structure (a generic class, 6.5b).
+2. **Materials.** Gather the structure's recorded materials (F22H and the catalogue records of section 3). Where no quantity is recorded, the GM records the list once before work starts; it is never recomputed.
+3. **Competency.** The lead competency at the listed level (section 2, 6.4, 6.4b). One level short is allowed under supervision at -10; ownership of tools confers no competency.
+4. **Time.** Read the **hours for the era** from the table in 6.3 and the **days at full crew** from section 2 (Dead Zone) or 6.3b (Core and Signal Lost). With half the crew the days double, with a quarter they quadruple; add curing days (timber 0, masonry 7, earthen 14, concrete 28). No wage, crew-mix, productivity or site-factor arithmetic is done at the table.
+5. **Checks and result.** One D100 per stage; stages are required only for major projects (scale 8 and above: site and foundation, structure, enclosure, services, finish), because each stage is a real decision about what to build first and what to leave unfinished. Success gives a usable structure with its function (F22F); a failed stage costs time or materials as the GM rules; quality or condition is recorded as usable, degraded, unusable or destroyed (F22C).
+
+**Three sizes.** A *small repair* (scale 1 to 3) is one check with no stages. *Ordinary construction* (scale 4 to 7) is one check. A *major project* (scale 8 and above, including a fortified compound, a workshop complex or infrastructure) is staged and keeps the full lookup depth above.
+
+**Optional detail, not required for play.** The mixed-crew BVU valuation (6.2), era and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.

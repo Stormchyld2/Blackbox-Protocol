@@ -80,5 +80,9 @@ Reproduce with `python3 -I tools/integrity/property_economics.py` (sixteen scena
 
 **No double charge.** Routine maintenance hours are counted once, against R. A renovation or repair project (sections 1 and 6a) is paid for from the depreciation fund or by its own recorded labor and parts; it is never added to the upkeep term, never counts toward R and never clears backlog. A household-occupied residence has no separate upkeep ledger (section 5), so its rent carries no upkeep term and only depreciation and the owner return remain.
 
+## 6d. Block 3: no routine property accounting (author direction 2026-12-09)
+**Standard play.** A character who lives in, owns or uses a property does no routine property bookkeeping: no maintenance ledger, no annual hours, no household maintenance budget, no depreciation or reserve. A property stays in its recorded condition (usable, degraded, unusable, destroyed) while someone uses and tends it. Condition changes only when something happens: a damage event (6b), a long stretch of abandonment or neglect that the GM announces (a full year with no one using or tending it steps condition down once), or a character's own project. Repairs and renovations stay meaningful projects (6a, section 1): a repair restores event damage by condition step; a renovation or improvement is a voluntary project.
+
+**Optional detail.** The annual requirement R, the backlog and recovery rules (sections 2 to 4), vacancy pro rata (section 5) and the depreciation reading in section 6c are kept for a GM who wants a detailed operating ledger for a business, settlement or compound; they are never required for a character's home or ordinary use.
 ## 7. Eras
 Core and Signal Lost cost in dollars at F18 quotes; Dead Zone in labor-days at the approved wages or goods. Nothing converts between systems. Review intervals are unchanged (weekly in Signal Lost, monthly in Dead Zone); the annual assessment is tracked across them.

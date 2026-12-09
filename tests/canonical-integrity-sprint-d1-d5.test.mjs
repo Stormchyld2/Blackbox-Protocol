@@ -68,3 +68,13 @@ test('register after the sprint closures: 2 blocking (RF-47, RF-50)', () => {
   const b = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|')[6].trim().startsWith('Blocking')).map((l) => l.split('|')[1].trim());
   assert.deepEqual(b, ['RF-47', 'RF-50']);
 });
+
+test('Block 3: ordinary construction, property and utilities are short standard procedures with the detail marked optional', () => {
+  assert.match(f22d, /## 7\. Block 3: ordinary construction at the table/);
+  assert.match(f22d, /No wage, crew-mix, productivity or site-factor arithmetic is done at the table/);
+  assert.match(f22c, /does no routine property bookkeeping: no maintenance ledger, no annual hours, no household maintenance budget, no depreciation or reserve/);
+  assert.match(f22f, /\*\*Available\*\* \(normal operation\), \*\*Limited\*\*.*\*\*Unavailable\*\*/);
+  assert.match(f22f, /A storage building needs no staff and no calculation/);
+  assert.match(f22g, /## 17\. Block 3: valuation and rent are optional detail/);
+  assert.ok(f22c.trim().split('\n').some((l) => l.startsWith('## 7. Eras')) && f22c.indexOf('## 6d.') < f22c.indexOf('## 7. Eras'));
+});
