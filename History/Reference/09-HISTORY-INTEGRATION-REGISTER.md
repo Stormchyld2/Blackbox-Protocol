@@ -225,3 +225,20 @@ The 2011–2026 corporate framework in [05A](../Core/05A-CORPORATE-HISTORY-IN-DE
 ### GE05.6 — Editorial depth and public-scope review
 
 Expanded the pandemic, civilian review, sovereignty, Greybridge, municipal demonstrations and Orion entries with event context, consequences and a historical significance section for each. The pandemic's public corporate context follows Part V of 05A. The institutional examples explain implications of the cited public findings rather than assigning new outcomes to named institutions or jurisdictions. The January 2026 synthesis remains within the public record and leaves Orion unresolved.
+
+### GE05.7 — Real-world chronology and principal references
+
+The following public historical events stand on their own. The existing Blackbox events remain in the same chronology. No fictional cause or attribution was added to the real events.
+
+- UK withdrawal and the transition: [EUR-Lex EU–UK relationship](https://eur-lex.europa.eu/content/news/Brexit-UK-withdrawal-from-the-eu.html?locale=en) and [Council transition conclusions](https://www.consilium.europa.eu/en/press/press-releases/2020/06/25/eu-uk-relations-council-adopts-conclusions/).
+- Racial justice protests and global responses: [OHCHR, A/HRC/47/CRP.1](https://www.ohchr.org/Documents/Issues/Racism/A_HRC_47_CRP_1.pdf).
+- Afghanistan: [UNAMA 2022 human-rights report](https://afghanistan.un.org/sites/default/files/2022-07/UNAMA%20Human%20rights%20in%20Afghanistan%20report%20%E2%80%93%20June%202022%20%28ENGLISH%29.pdf) and [UNHCR August 2021 position on returns](https://reporting.unhcr.org/sites/default/files/UNHCR%20position%20on%20returns%20to%20Afghanistan%20August%202021.pdf).
+- Ukraine and grain exports: [UN General Assembly ES-11/1](https://digitallibrary.un.org/record/3965290/) and [UN Black Sea Grain Initiative FAQ](https://www.un.org/en/black-sea-grain-initiative/faq).
+- Inflation: [IMF World Economic Outlook, October 2022](https://www.imf.org/en/Publications/WEO/Issues/2022/10/11/world-economic-outlook-october-2022).
+- Türkiye and Syria earthquakes: [WHO emergency overview](https://www.who.int/europe/emergencies/situations/turkiye-and-syria-earthquakes).
+- Sudan: [UNHCR Sudan emergency update](https://www.unhcr.org/news/briefing-notes/two-years-war-sudan-devastating-combination-record-displacement-and-dwindling), used for the date the conflict began and displacement through the manuscript's period.
+- October 7 and Gaza: [ICJ advisory opinion and UN documentation, October 2025](https://www.un.org/unispal/document/icj-advisory-opinion-22oct2025/).
+- Generative AI: [Stanford AI Index 2024](https://hai.stanford.edu/ai-index/2024-ai-index-report) and [European Commission, AI Act entry into force](https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en).
+- Elections: [UNDP, 2024 Super Year for Elections](https://www.undp.org/super-year-elections).
+- Climate observations and negotiations: [WMO 2024 temperature assessment](https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level) and [UN COP30 outcome](https://www.un.org/en/climatechange/cop30).
+- Trade policy and uncertainty: [IMF World Economic Outlook, October 2025](https://www.imf.org/en/Publications/WEO/Issues/2025/10/14/world-economic-outlook-october-2025).
