@@ -98,5 +98,5 @@ test('DR-26 and RF-75 to RF-78 are recorded; RF-70 stays blocking', () => {
   }
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Blocking \(property chapters\); blocks economic-system validation \|$/);
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-22 |')), /Dependent on human playtest \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[3-9]) /.test(l)).length, 0);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[4-9]) /.test(l)).length, 0);
 });

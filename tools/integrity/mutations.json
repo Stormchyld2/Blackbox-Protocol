@@ -3386,6 +3386,132 @@
   "desc": "RF-86 factor changed"
  },
  {
+  "id": "M379",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "USABLE = D(266)",
+  "new": "USABLE = D(365)",
+  "expect": "caught",
+  "desc": "usable days changed"
+ },
+ {
+  "id": "M380",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "CHORES = AM.HOUSEHOLD_SHARE * USABLE",
+  "new": "CHORES = AM.HOUSEHOLD_SHARE * USABLE * D(\"0.5\")",
+  "expect": "caught",
+  "desc": "household work halved (double-counting budget)"
+ },
+ {
+  "id": "M381",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "paid3 = USABLE - CHORES\n",
+  "new": "paid3 = USABLE\n",
+  "expect": "caught",
+  "desc": "scenario 3 pays the whole budget (overlap)"
+ },
+ {
+  "id": "M382",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "paid4 = USABLE - CHORES\n",
+  "new": "paid4 = USABLE\n",
+  "expect": "caught",
+  "desc": "scenario 4 pays the whole budget (overlap)"
+ },
+ {
+  "id": "M383",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "worker(\"B\", maintenance=MAINT, paid=USABLE - CHORES - MAINT)",
+  "new": "worker(\"B\", maintenance=MAINT, paid=USABLE - CHORES)",
+  "expect": "caught",
+  "desc": "scenario 1 ignores maintenance days"
+ },
+ {
+  "id": "M384",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "field=D(6) * a[\"fieldDays\"])], D(6), tenant=True, note=\"one farmer",
+  "new": "field=QCAP * SEASONS)], D(6), tenant=True, note=\"one farmer",
+  "expect": "caught",
+  "desc": "scenario 5 allocates the seasonal cap instead of required days"
+ },
+ {
+  "id": "M385",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "SEASONS = 3 ",
+  "new": "SEASONS = 4 ",
+  "expect": "caught",
+  "desc": "winter field work allowed"
+ },
+ {
+  "id": "M386",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "\"paidWorkDaysDefinedInF20A\": False",
+  "new": "\"paidWorkDaysDefinedInF20A\": True",
+  "expect": "caught",
+  "desc": "paid days claimed defined"
+ },
+ {
+  "id": "M387",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "\"dividedBySameDaysWage\"",
+  "new": "\"dividedBySameDaysWageX\"",
+  "expect": "caught",
+  "desc": "RF-70 equal-day key removed"
+ },
+ {
+  "id": "M388",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "(28.1 short)",
+  "new": "(0 short)",
+  "expect": "caught",
+  "desc": "F20D shortfall text"
+ },
+ {
+  "id": "M389",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "24.2 to 24.9 times",
+  "new": "14.5 times",
+  "expect": "caught",
+  "desc": "F20D RF-70 ratio text"
+ },
+ {
+  "id": "M390",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "is **not supported**",
+  "new": "is supported",
+  "expect": "caught",
+  "desc": "F20D conditional table text"
+ },
+ {
+  "id": "M391",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "closes only on author confirmation",
+  "new": "closes automatically",
+  "expect": "caught",
+  "desc": "RF-86 close condition"
+ },
+ {
+  "id": "M392",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "disparity remains; cause",
+  "new": "disparity removed; cause",
+  "expect": "caught",
+  "desc": "RF-70 disparity text"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
