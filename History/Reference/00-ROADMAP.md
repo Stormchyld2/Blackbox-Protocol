@@ -150,3 +150,6 @@ French Guiana approved and committed. Initial public coverage complete. Restrict
 
 ## G03 comprehensive audit — block 1: inventory and approval reconciliation
 Creator approved the restricted companion and its four development concepts on 28 November 2026; operational particulars remain reserved for HW-10/G04. Reviewed 13 geographic dossiers plus regional overview, 175 unique public IDs (88 real anchors, 87 fictional developments). Central register supplemented with 111 missing entries and 19 existing rows reconciled to owning dossiers. No narrative changes or new operations. Historical source verification is next; name, map, chronology, repetition, affiliations and publication clearance remain open.
+
+## Global Stress Doctrine — creator direction 2026-12-09
+Apply the [Global Stress Doctrine](GLOBAL-STRESS-DOCTRINE.md) across historical development, especially HW-16–18. Retain existing phase identifiers and permanent History structure. Review regional and settlement chronology and corporate continuity within existing work packages; no mandatory collapse or new mechanics are authorized.
