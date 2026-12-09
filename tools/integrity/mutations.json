@@ -5518,5 +5518,23 @@
   "new": "**Degraded** is also the status of a failed construction stage, beyond the F22C building-condition classification",
   "expect": "caught",
   "desc": "Post-simplification: stage status confused with building condition"
+ },
+ {
+  "id": "M594",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "(c) A **partly consumed package keeps its catalogue mass for encumbrance until it is empty**",
+  "new": "(c) A **partly consumed package loses mass in proportion to the days of supply eaten**",
+  "expect": "caught",
+  "desc": "RF-103: partial package mass derived from days of supply"
+ },
+ {
+  "id": "M595",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "and it derives no mass: the mass of water is not defined by this rule.",
+  "new": "and one quart weighs 2 lb.",
+  "expect": "caught",
+  "desc": "RF-103: water planning unit invents a mass"
  }
 ]

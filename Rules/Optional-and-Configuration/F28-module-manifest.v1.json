@@ -377,8 +377,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
-          "blobSha": "5b036d82f81cfd6ffec1b73f63152528858ef405",
-          "version": "git:5b036d82f81cfd6ffec1b73f63152528858ef405"
+          "blobSha": "3e505724cdf7d79b2f57f17f50b27dcb4b564934",
+          "version": "git:3e505724cdf7d79b2f57f17f50b27dcb4b564934"
         }
       ]
     },
@@ -476,8 +476,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-          "blobSha": "9e0db1dcce02d43971dbc1676bd7098dc4cbb151",
-          "version": "git:9e0db1dcce02d43971dbc1676bd7098dc4cbb151"
+          "blobSha": "cba02cddde0591d4ffc1f868159a25c41101455c",
+          "version": "git:cba02cddde0591d4ffc1f868159a25c41101455c"
         }
       ]
     },
@@ -3953,7 +3953,7 @@
       "dependencies": [
         {
           "ruleId": "F17A",
-          "version": "git:5b036d82f81cfd6ffec1b73f63152528858ef405",
+          "version": "git:3e505724cdf7d79b2f57f17f50b27dcb4b564934",
           "kind": "owner"
         },
         {
@@ -4123,7 +4123,7 @@
         },
         {
           "ruleId": "F17A",
-          "version": "git:5b036d82f81cfd6ffec1b73f63152528858ef405",
+          "version": "git:3e505724cdf7d79b2f57f17f50b27dcb4b564934",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4328,7 +4328,7 @@
         },
         {
           "ruleId": "F20",
-          "version": "git:9e0db1dcce02d43971dbc1676bd7098dc4cbb151",
+          "version": "git:cba02cddde0591d4ffc1f868159a25c41101455c",
           "kind": "canonical-prerequisite"
         }
       ],

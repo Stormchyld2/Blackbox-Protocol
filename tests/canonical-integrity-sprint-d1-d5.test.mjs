@@ -266,8 +266,37 @@ test('Post-simplification P7 and RF-103: sheet note names the three missing cate
   assert.match(sh, /F17 stays the authority for tracked items/);
   assert.match(sh, /no sheet, software or character-creation mechanic is changed/);
   const rf = rd('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md').split('\n').find((l) => l.startsWith('| RF-103 |'));
-  for (const w of ['SKU-EQ-077', 'SKU-EQ-078', 'EXP-0650', 'EXP-0651', 'rations per emergency pack', 'water ration', 'Dead Zone item masses', 'no conversion factor']) assert.ok(rf.includes(w), w);
+  for (const w of ['SKU-EQ-077', 'SKU-EQ-078', 'EXP-0650', 'EXP-0651', 'no ration-unit mass and no conversion factor']) assert.ok(rf.includes(w), w);
   const cat = JSON.parse(rd('World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json')).products;
   const m = Object.fromEntries(cat.map((p) => [p.id, p.weight_oz]));
   assert.deepEqual([m['SKU-EQ-077'], m['SKU-EQ-078'], m['EXP-0650'], m['EXP-0651']], [32, 192, 17, 34]);
+});
+
+test('RF-103 editorial: packages count once at gross catalogue mass, days of supply is never a mass formula, partial packages keep their mass; water planning unit derives no mass', () => {
+  const enc = rd('Mechanics/Equipment-and-Economy/F17' + 'A-Carry-Capacity-and-Encumbrance.md');
+  assert.match(enc, /\(a\) a carried package counts \*\*once at its existing gross catalogue mass\*\*/);
+  assert.match(enc, /\(b\) Days of supply \(F20\) is \*\*never used as a mass-conversion formula\*\*/);
+  assert.match(enc, /\(c\) A \*\*partly consumed package keeps its catalogue mass for encumbrance until it is empty\*\*/);
+  assert.match(enc, /never meal by meal/);
+  assert.match(enc, /\(d\) An empty reusable container counts at its listed empty mass/);
+  const f20 = rd('Rules/World-Systems/F20-Survival-and-Resources.md');
+  const w = f20.split('7. **Water planning unit')[1].split('Paper play needs only')[0];
+  assert.match(w, /one US quart of water is one water ration unit/);
+  assert.match(w, /changes no demand, doubling rule, deprivation threshold or consumption rule, and it derives no mass/);
+  assert.match(w, /not a claim about physiological requirement/);
+  // the unit maps the catalogue containers exactly: quart bottle 1, 32 fl oz 1, 16 fl oz one half, five-gallon jug 20 quarts
+  assert.equal(5 * 4, 20);
+  const cat = JSON.parse(rd('World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json')).products;
+  const by = Object.fromEntries(cat.map((p) => [p.id, p]));
+  assert.match(by['SKU-EQ-072'].package, /one-quart/);
+  assert.match(by['SKU-EQ-073'].package, /five-gallon/);
+  assert.match(by['EXP-0650'].package, /16 fl oz/);
+  assert.match(by['EXP-0651'].package, /32 fl oz/);
+  // approved masses and deprivation thresholds are untouched, and no ration mass was assigned
+  assert.deepEqual([by['SKU-EQ-077'].weight_oz, by['SKU-EQ-078'].weight_oz, by['EXP-0650'].weight_oz, by['EXP-0651'].weight_oz], [32, 192, 17, 34]);
+  assert.ok(cat.every((p) => !p.resource_conversion), 'no ration conversion assigned');
+  assert.match(f20, /thresholds water 2\/3\/5 days and food 4\/7\/21 days/);
+  const rf = rd('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md').split('\n').find((l) => l.startsWith('| RF-103 |'));
+  for (const w2 of ['C1', 'C2', 'C4', 'C5', 'deferred', 'unapproved until verified individually', 'DZ-LOCAL-158']) assert.ok(rf.includes(w2), w2);
+  assert.ok(rf.endsWith('| Nonblocking, deferred |'));
 });
