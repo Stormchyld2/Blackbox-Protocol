@@ -119,3 +119,45 @@ test('Block 5: survival and equipment procedures keep the approved deprivation c
   assert.match(f17, /One record per item/);
   for (const keep of ['ammunition spent', 'weapon and armor condition', 'medical supplies', 'fuel', 'power sources', 'valuable materials']) assert.ok(f17.includes(keep), keep);
 });
+
+const b6 = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/block6_scenarios.py'], { encoding: 'utf8' }));
+const b6md = execFileSync('python3', ['-I', 'tools/integrity/block6_scenarios.py', '--markdown'], { encoding: 'utf8' }).trim();
+const b6doc = readFileSync('Development/Audits/BLOCK6-INTEGRATION-2026-12-09.md', 'utf8');
+
+test('Block 6: Core scenario spends and updates correctly', () => {
+  assert.equal(b6.core.state.cash, '$463.01');
+  assert.equal(b6.core.state.bank, '$2900');
+  assert.equal(b6.core.state['water counter'], 1);
+  assert.deepEqual([b6.core.rolls, b6.core.calcs, b6.core.lookups, b6.core.records_n, b6.core.gm_decisions], [1, 10, 5, 6, 3]);
+  assert.ok(b6.core.log.some(([, t]) => t.includes('900') && t.includes('2900')));
+  assert.ok(b6.core.log.some(([, t]) => t.includes('capacity 0')));
+});
+
+test('Block 6: Signal Lost prices in dollars, applies the market factor once, pays in cash or barter', () => {
+  assert.equal(b6.signalLost.state.cash, '$353.76');
+  assert.ok(b6.signalLost.log.some(([, t]) => t.includes('3699 cents x 1.25') && t.includes('4624 cents')));
+  assert.ok(b6.signalLost.log.some(([s]) => s.startsWith('Barter')));
+  assert.deepEqual([b6.signalLost.rolls, b6.signalLost.calcs, b6.signalLost.lookups, b6.signalLost.records_n, b6.signalLost.gm_decisions], [2, 6, 6, 6, 5]);
+});
+
+test('Block 6: Dead Zone carries by band, counts deprivation by the Standard lookup, builds in stages', () => {
+  assert.equal(b6.deadZone.state['water counter'], 2);
+  assert.equal(b6.deadZone.state['house days'], '31.2');
+  const t = b6.deadZone.log.map(([, x]) => x).join('\n');
+  assert.match(t, /C = 33\.07 lb/);
+  assert.match(t, /C' = 34\.72 lb/);
+  assert.match(t, /Unencumbered/);
+  assert.match(t, /counter 2 \(Deprived\)/);
+  assert.match(t, /scale 8, crew 8/);
+  assert.match(t, /services D100 94 failure/);
+  assert.deepEqual([b6.deadZone.rolls, b6.deadZone.calcs, b6.deadZone.lookups, b6.deadZone.records_n, b6.deadZone.gm_decisions], [7, 6, 5, 8, 5]);
+  for (const e of [b6.core, b6.signalLost, b6.deadZone]) assert.equal(e.software, false);
+});
+
+test('Block 6: report embeds the executed scenarios and names the blocking finding; canonical text unchanged by it', () => {
+  assert.ok(b6doc.includes(b6md));
+  assert.match(b6doc, /Blocking\*\*|\| Blocking \|/);
+  assert.match(b6doc, /Status: \*\*noncanonical verification report/);
+  const f20 = readFileSync('Rules/World-Systems/F20-Survival-and-Resources.md', 'utf8');
+  assert.match(f20, /DESIGN-NOTES 7\.3 governs daily deprivation/);
+});
