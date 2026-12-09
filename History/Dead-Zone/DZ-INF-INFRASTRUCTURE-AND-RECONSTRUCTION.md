@@ -37,3 +37,12 @@ Initial source inspection on 2026-12-09:
 - [Global Stress Doctrine](../Reference/GLOBAL-STRESS-DOCTRINE.md), blob 400aade6bcf259d2fc4fe4649797f841133b1f71: preserve campaign independence and multifactorial deterioration; broader BLACKBOX historical reconciliation remains separate.
 
 These are targeted source extracts, not exhaustive settlement verification. All 21 regions and 78 settlement records retain authority. No new facility, route, stock, price, occupation, rule, numerical capacity or availability is established by this document. Detailed local capabilities, Common Post chronology, occupational catalogue mapping and sector-specific historical dates remain open. Existing mechanical audit and publication freeze remain in force. Publication excerpts require era and audience review. See [quotation register](../Reference/PUBLICATION-QUOTATION-REGISTER.md).
+
+## Approved electrical infrastructure refinement (2026-12-09)
+Localized hydroelectric generation is viable where maintained, without restoration of national grids or universal household service. Solar and wind may also survive locally. Classify infrastructure separately from production and reliability:
+- Distribution: none; independent property/business; community shared facilities; local grid.
+- Production: E0 none; E1 minimal individual equipment/lighting; E2 selected essential services; E3 major services, workshops and some residences; E4 most ordinary settlement requirements; E5 surplus beyond ordinary local demand, subject to actual distribution capability.
+- Reliability: unavailable; intermittent; scheduled; seasonal; continuous (ordinary maintenance interruptions allowed). Seasonal variation may coexist with other reliability descriptions.
+- Unspecified is not E0. No numerical generation figures, service entitlement or mechanical modifiers are implied. Prosperity does not require electricity.
+Settlement prosperity, governance, regional security and resilience interact narratively; hostile faction activity is not an automatic consequence of prosperity. Future faction development must reconcile these relationships separately.
+See [formation-history infrastructure register](DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md) and [pending mechanical requirements](../Reference/DZ-INF-MECHANICAL-REQUIREMENTS.md).
