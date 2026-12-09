@@ -10,7 +10,7 @@ Verified by tests that compare committed records with fresh tool output and by m
 ## 2. Provisional procedures (approved provisionally or in principle, values unchanged)
 F20A parameters, F22C annual maintenance, F22D scales and crew defaults, F22F capacities, F22G valuation and rental references, F22E claims, F20B intent, F20D household cycle, F22H forms, units and packages (prices held), F17C local candidates (approved in principle, no promotion), F18C (approved states and 75% rate; limits and thresholds provisional), DR-15, 16, 19, 21 to 24 (confirmed provisional).
 
-## 3. Remaining publication blockers (15 blocking findings in the current register; 13 when this audit was written)
+## 3. Remaining publication blockers (13 blocking findings in the current register; 13 when this audit was written)
 RF-01 (F22A placeholder "The GM approves any starting asset"), RF-08 (no Core or Signal Lost land valuation), RF-39, RF-40 (F22D competency mappings), RF-44, RF-45, RF-47 (F22D 6.5a size-class conflicts), RF-49, RF-50, RF-53, RF-54 (F22F sanitation function, capacity inconsistencies, undefined utility and demand), RF-57, RF-58 (F22G materials and upkeep overlap), RF-59, RF-60 (Dead Zone rent affordability), RF-62, RF-64 (wage conversion authority and Signal Lost wages), **RF-70** (agricultural return against wage: equal-day net return 24.2 to 24.9 times the level 1 wage, tenant 18.7 times; since accepted as a design decision, see the addendum) and **RF-86** (shared labor model: the procedure runs and tests pass, but the affordability analyses still assume 266 paid days and have not been recomputed on it). RF-70 was blocking when this report was written and was closed on 2026-12-09 as an accepted economic design decision (Option A). RF-86 was blocking when this report was written and was closed on 2026-12-09 after the labor correction (F20D 14); the counts in this report follow the register.
 
 ## 4. Unresolved numerical decisions
@@ -26,8 +26,8 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 ## 6. Machine verification (re-run on main plus this block)
 - Document classes: 83 Proposed or audit-owned documents, 10 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 4 reference-only, 0 unclassified.
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
-- Regression: full node suite passes; the mutation harness holds 532 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
-- Findings register: 101 rows; 15 blocking, 52 nonblocking deferred, 12 dependent on human playtest, 21 closed by decision (plus 1 linked to RF-57 and counted once).
+- Regression: full node suite passes; the mutation harness holds 553 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
+- Findings register: 101 rows; 13 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 25 closed by decision.
 
 ## 7. Authority, era applicability and executability
 No wage, yield, food price, land value or construction cost was changed in this block. Signal Lost stays dollars only; Dead Zone BVU is never derived from dollars; classified history stays out of player-facing text. The household cycle, the shared labor budget and the labor-supported-area rule are executable end to end (tool, tests, mutations), which demonstrates structure, not that the household economy is balanced.
@@ -55,3 +55,5 @@ Addendum 2026-12-09 (RF-62 and RF-64): both are closed by the author's Option B 
 Addendum 2026-12-09 (RF-01 and RF-08): both are closed by the author's Option A decisions (F22G 11, F07.1 7.1.13, F18B 5a, F22B 6). RF-01 and RF-08 were blocking when this report was written. The separate gap in real-property financing is recorded as RF-95, nonblocking and deferred, pending an author decision. Blocking findings: 13.
 
 Addendum 2026-12-09 (N-1 to N-6): six findings were registered as RF-96 to RF-101. RF-96 (N-1 era-read crew) and RF-97 (N-2 residence upkeep against F22B 3 and F22C 5) are closed because their contradictions are eliminated (F22D 6.3b, F22G 12). RF-98 (N-3 materials basis) is linked to RF-57 and counted once. RF-99 (N-4 lifestyle housing double counting) and RF-100 (N-5 building damage repair) are blocking; RF-101 (N-6 vacant residence upkeep) is nonblocking pending impact verification. Blocking findings: 15.
+
+Addendum 2026-12-09 (property economics, #151): RF-57 (with RF-98, counted once), RF-99 (Option B) and RF-101 are closed by the author's decisions (F22G 13 and 14, F22C 5, F18A). RF-100 stays blocking: the repair procedure is implemented (F22C 6a) but no rule says how a damage event reaches the condition it states. Blocking findings: 13.
