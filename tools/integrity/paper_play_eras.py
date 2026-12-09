@@ -31,7 +31,7 @@ def run():
     # 2 Dead Zone construction and labor value of a family house with a mixed crew
     hh = CC.facility_rows()["family house"]["Dead Zone"]
     add("E2", "Dead Zone", "construction", "Family house with a mixed crew", "PASS" if hh["hours"] == "2000" and hh["scale"] == 8 and D(hh["mixedCrewBVU"]) < D(CL.rows()["family house"]["laborOnlyBuildBVUUpperBound"]) else "FAIL",
-        f"{hh['hours']} hours, scale {hh['scale']}, {hh['elapsedDaysAtMaxCrew']} elapsed days at 8 workers, labor value {hh['mixedCrewBVU']} BVU against 100 BVU starting funds: purchase is out of reach, custody and shared construction are the route")
+        f"{hh['hours']} hours, scale {hh['scale']}, {hh['elapsedDaysAtMaxCrew']} elapsed days at the scale crew (N-1), labor value {hh['mixedCrewBVU']} BVU against 100 BVU starting funds: purchase is out of reach, custody and shared construction are the route")
     # 3 Dead Zone property acquisition: reference rent as a share of one worker's productive days (RF-86)
     r = PV.example_rows()["residential"]["Dead Zone"]
     add("E3", "Dead Zone", "property acquisition", "Negotiated lease of a family house", "PASS" if D(r["shareOfProductiveDays"]) <= D("0.45") else "FLAG",
@@ -52,7 +52,7 @@ def run():
     # 7 Signal Lost construction and rent in dollars
     sl = CC.facility_rows()["family house"]["Signal Lost"]
     add("E7", "Signal Lost", "construction", "Family house with partial mechanization", "PASS" if sl["hours"] == "1400" and sl["scale"] == 8 else "FAIL",
-        f"{sl['hours']} hours (factor 0.70), scale {sl['scale']}, {sl['elapsedDaysAtMaxCrew']} elapsed days at 8 workers; dollar labor value follows the F18A income ladder, materials need F18 quotes")
+        f"{sl['hours']} hours (factor 0.70), scale {sl['scale']}, {sl['elapsedDaysAtMaxCrew']} elapsed days at the scale crew (N-1); dollar labor value follows the F18A income ladder, materials need F18 quotes")
     # 8 Core transaction and rent: labor-only lower bound is a floor
     core = PV.example_rows()["residential"]["Core"]
     add("E8", "Core", "property acquisition", "Core family house labor value and rent reference", "FLAG",

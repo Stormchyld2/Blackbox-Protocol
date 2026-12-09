@@ -84,8 +84,8 @@ def wage_inversion():
 
 def era_site_comparison(name, sites=("easy", "ordinary", "severe")):
     """DR-07: one baseline project across the three eras and the stated site factors. Uses only approved factors. Hours and elapsed time stay separate:
-    curing days are added to elapsed time and never to labor hours or to the BVU value. Elapsed time is given only at the facility's ladder maximum crew,
-    the single crew size the existing rules state; no other crew size is assumed."""
+    curing days are added to elapsed time and never to labor hours or to the BVU value. Elapsed time is given only at the maximum crew of the ladder scale read from the era-adjusted
+    hours (F22D 6.3), the single crew size the existing rules state for that scale; no other crew size is assumed."""
     r = CL.rows()[name]
     base = D(r["laborHours"])
     curing = CURING_DAYS[FACILITY_CURING[name]]
@@ -94,9 +94,11 @@ def era_site_comparison(name, sites=("easy", "ordinary", "severe")):
         out["eras"][era] = {"eraFactor": str(ERA_FACTOR[era].quantize(D("0.01"))), "sites": {}}
         for s in sites:
             h = effective_hours(base, era, s)
-            lab_days = (h / (D(r["maxWorkers"]) * 8)).quantize(D("0.1"))
-            out["eras"][era]["sites"][s] = {"siteFactor": str(SITE[s]), "laborHours": str(h), "laborDaysAtMaxCrew": str(lab_days),
-                                           "elapsedDaysAtMaxCrew": str(elapsed_days(h, r["maxWorkers"], curing))}
+            sc = CL.scale_for(h)
+            crew = CL.crew_max_for_scale(sc)
+            lab_days = (h / (D(crew) * 8)).quantize(D("0.1"))
+            out["eras"][era]["sites"][s] = {"siteFactor": str(SITE[s]), "laborHours": str(h), "scale": sc, "crewMaxAtScale": crew, "laborDaysAtMaxCrew": str(lab_days),
+                                           "elapsedDaysAtMaxCrew": str(elapsed_days(h, crew, curing))}
     return out
 
 
@@ -127,10 +129,27 @@ def facility_rows():
                "allSpecialistBVUUpperBound": r["laborOnlyBuildBVUUpperBound"], "blendedWagePerDay": str(blended_wage(lvl)), "curing": FACILITY_CURING[name]}
         for era in ERA_FACTOR:
             h = (h_low * ERA_FACTOR[era]).quantize(D("1"))
-            row[era] = {"hours": str(h), "scale": CL.scale_for(h), "elapsedDaysAtMaxCrew": str(elapsed_days(h, r["maxWorkers"], CURING_DAYS[FACILITY_CURING[name]]))}
+            sc = CL.scale_for(h)   # F22D 6.3: the ladder scale is read from the era-adjusted hours, so the crew maximum is that scale's own (N-1, 2026-12-09)
+            crew = CL.crew_max_for_scale(sc)
+            row[era] = {"hours": str(h), "scale": sc, "crewMaxAtScale": crew, "elapsedDaysAtMaxCrew": str(elapsed_days(h, crew, CURING_DAYS[FACILITY_CURING[name]]))}
         h_dz = h_low
         row["Dead Zone"]["mixedCrewBVU"] = str((h_dz / 8 * blended_wage(lvl)).quantize(D("1")))
         out[name] = row
+    return out
+
+
+def n1_corrections():
+    """N-1 (2026-12-09): elapsed days that changed when the crew maximum became that of the era-read scale (the earlier tables used the base scale's crew)."""
+    fm = facility_rows()
+    base = CL.rows()
+    out = []
+    for name, row in fm.items():
+        for era in ERA_FACTOR:
+            e = row[era]
+            old = elapsed_days(D(e["hours"]), base[name]["maxWorkers"], CURING_DAYS[FACILITY_CURING[name]])
+            if str(old) != e["elapsedDaysAtMaxCrew"]:
+                out.append({"facility": name, "era": era, "hours": e["hours"], "scale": e["scale"], "crewMaxAtScale": e["crewMaxAtScale"],
+                            "baseScaleCrew": base[name]["maxWorkers"], "previousElapsedDays": str(old), "elapsedDays": e["elapsedDaysAtMaxCrew"]})
     return out
 
 
@@ -190,7 +209,7 @@ def build():
     return {"crewShares": {k: str(v) for k, v in CREW_SHARES.items()}, "laborLevel": LABOR_LEVEL, "eraFactor": {k: str(v.quantize(D("0.01"))) for k, v in ERA_FACTOR.items()}, "eraNote": ERA_NOTE,
             "site": {k: str(v) for k, v in SITE.items()}, "curingDays": {k: v for k, v in CURING_DAYS.items()},
             "blendedWagePerDay": {str(l): str(blended_wage(l)) for l in range(1, 6)},
-            "facilities": f, "infrastructure": infra_rows(),
+            "facilities": f, "n1Corrections": n1_corrections(), "infrastructure": infra_rows(),
             "wageInversion": wage_inversion(),
             "infrastructureExamples": infra_examples(),
             "infrastructureCompetencyReview": {k: {"leadCompetency": INFRA[k][2], "assessment": v[0], "note": v[1], "registryCandidates": v[2]} for k, v in COMPETENCY_REVIEW.items()},

@@ -51,7 +51,7 @@ test('the investigation report stays labelled as such; RF-62 and RF-64 were clos
   assert.match(row('RF-62'), /Closed \(RF-62, 2026-12-09\) \|$/);
   assert.match(row('RF-64'), /Closed \(RF-64, 2026-12-09\) \|$/);
   for (const id of ['RF-63', 'RF-65', 'RF-66', 'RF-67', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length, 13);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length, 15);
   assert.match(doc, /investigation and decision proposals, not canon, not approved/);
   assert.match(doc, /## 9\. Proposed wording, \*\*not approved\*\*/);
   assert.match(doc, /\*\*Stop\.\*\* Nothing was implemented\./);
@@ -82,7 +82,7 @@ test('RF-62 and RF-64 decisions are implemented in F22G 9a, F18C, F18A and F22B;
   assert.deepEqual(pv.wagesPerDay.Core, { 1: '101.38', 2: '119.82', 3: '172.81', 4: '264.98', 5: '414.75' });
   assert.deepEqual(pv.wagesPerDay['Dead Zone'], { 1: '2', 2: '3', 3: '5', 4: '8', 5: '12' });
   assert.equal(pv.examples.residential.Core.replacementLaborOnly, '22024');
-  assert.equal(pv.examples.residential.Core.costRentPerYear, '3193');
+  assert.equal(pv.examples.residential.Core.costRentPerYear, '991');
   assert.deepEqual(pv.blendedWagePerDay.Core, { 1: '110.60', 2: '113.37', 3: '127.77', 4: '160.14', 5: '214.87' });
   // Signal Lost uses the same per-day wage as Core (hours differ by the DR-07 era factor, the wage does not)
   assert.equal(d.familyHouse.SignalLost.blendedDailyWage, d.familyHouse.Core.blendedDailyWage);

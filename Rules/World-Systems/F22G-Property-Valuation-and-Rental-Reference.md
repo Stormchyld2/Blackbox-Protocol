@@ -11,7 +11,7 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 - **Materials:** a separate term, quantity times unit value, from F18 quotes (Core, Signal Lost) or the approved Dead Zone framework (BVU). Unit values for construction materials do not exist yet (construction materials block), so every value below is a **labor-only lower bound**, and a sensitivity column adds materials at 50% of labor (illustration only).
 - **Condition:** 1.00, 0.85, 0.65, 0.40, 0.20 (F18 factors).
 - **Location and demand:** the approved F18C market states 0.75, 1, 1.25, 1.5, 2.
-- **Upkeep:** F22C, 10% of construction labor hours a year, labor only.
+- **Upkeep:** F22C, 10% of construction labor hours a year, labor only, for every facility **except a qualifying single-household residence** (shelter hut, small dwelling, family house), whose routine maintenance is the household maintenance allowance of F20A (60 worker-days) and carries no separate upkeep term (section 12).
 - **Capacity:** F22F installed units; **productive capacity** limits what a tenant can bear.
 - **Land:** Dead Zone cultivated land has a use value from yield (sections 5 and 10), used in Dead Zone only. Core and Signal Lost land is valued by the **recorded land quote** of section 11, a dollar amount in the property record; there is no reference price table.
 
@@ -25,11 +25,11 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 | 5 | 414.75 | 12 | 214.87 | 6.10 |
 
 ## 4. Valuation and rental reference
-**Replacement value** = (mixed-crew labor value + materials) × condition. **Cost rent per year** = (replacement value × (1 / service life + owner return) + annual upkeep) × market state. Service life: timber frame 40 years, masonry or mortar 60, earthen 30, concrete 80 (P). Owner return 2% a year (P). **Reference rent** = the cost rent, limited for a productive facility to **25% of the annual productive value** of its installed capacity (stations × 266 usable days × the level III wage; P). Where that ceiling is below the cost rent, the facility cannot be leased on a commercial basis and the realistic arrangement is custody, cooperative ownership or a labor agreement. A purchase price is the replacement value of the improvements; a lease or rent is the reference rent of the improvements. Land is a separate term (section 11 for Core and Signal Lost, sections 5 and 10 for Dead Zone). No formula divides price by a fixed number of months.
+**Replacement value** = (mixed-crew labor value + materials) × condition. **Cost rent per year** = (replacement value × (1 / service life + owner return) + annual upkeep) × market state, where annual upkeep is **zero for a qualifying single-household residence** (section 12) and the F22C amount for every other facility. Service life: timber frame 40 years, masonry or mortar 60, earthen 30, concrete 80 (P). Owner return 2% a year (P). **Reference rent** = the cost rent, limited for a productive facility to **25% of the annual productive value** of its installed capacity (stations × 266 usable days × the level III wage; P). Where that ceiling is below the cost rent, the facility cannot be leased on a commercial basis and the realistic arrangement is custody, cooperative ownership or a labor agreement. A purchase price is the replacement value of the improvements; a lease or rent is the reference rent of the improvements. Land is a separate term (section 11 for Core and Signal Lost, sections 5 and 10 for Dead Zone). No formula divides price by a fixed number of months.
 
 | Facility | Core labor value $ | Core rent $/yr | Core rent with materials sensitivity | DZ labor value BVU | DZ rent BVU/yr | DZ with materials sensitivity | DZ rent in level III worker-days (share of usable days) |
 |---|---:|---:|---:|---:|---:|---:|---|
-| family house | 22024 | 3193 | 3689 | 1525 | 221 | 255 | 44.2 (0.17) |
+| family house | 22024 | 991 | 1487 | 1525 | 69 | 103 | 13.8 (0.05) |
 | kitchen or restaurant | 39644 | 5418 | 6144 | 2745 | 375 | 425 | 75.0 (0.28) |
 | barn | 33036 | 4791 | 5534 | 2288 | 332 | 383 | 66.4 (0.25) |
 | industrial hall | 198218 | 26264 | 29485 | 13725 | 1818 | 2041 | 363.6 (1.37) |
@@ -42,7 +42,7 @@ A cultivated acre yields about 576 net rations in the F20A mix (60% grain, 20% p
 
 ## 6. Findings
 1. Core labor-only rents are far below real-world market rents because land and materials are omitted. For Core and Signal Lost the reference is a **floor**; a quoted or comparable rent governs where one exists.
-2. Dead Zone rent for a house is 44.2 level III worker-days a year (0.17 of the 266 usable days; 0.28 of the 159.6 productive days left after household work, RF-86) before land and materials. The F22B validation's tenant burden of 45% of usable days for a house is 75% of productive days (superseded basis).
+2. Dead Zone rent for a house is 13.8 level III worker-days a year (0.05 of the 266 usable days; 0.09 of the 159.6 productive days left after household work, RF-86) before land and materials (N-2; it was 44.2 worker-days with the separate upkeep charge). The F22B validation's tenant burden of 45% of usable days for a house was computed on the earlier basis and is superseded.
 3. Materials unit values are the main missing input; the materials block supplies them.
 4. The 25% ceiling and the service lives are assumptions; the examples show the ceiling does not bind for a three-station workshop and the hall.
 
@@ -56,8 +56,8 @@ Approve or change the service lives, the owner return, the 25% ceiling, the 25% 
 
 | Facility | Era | Cost rent | Productive value | 25% cap | Reference rent | Cap binds | Margin (cap minus cost rent) |
 |---|---|---:|---:|---:|---:|---|---|
-| family house | Core | 3,193 | not defined | not defined | 3,193 | not evaluated | not applicable |
-| family house | Dead Zone | 221 | not defined | not defined | 221 | not evaluated | not applicable |
+| family house | Core | 991 | not defined | not defined | 991 | not evaluated | not applicable |
+| family house | Dead Zone | 69 | not defined | not defined | 69 | not evaluated | not applicable |
 | kitchen or restaurant | Core | 5,418 | not defined | not defined | 5,418 | not evaluated | not applicable |
 | kitchen or restaurant | Dead Zone | 375 | not defined | not defined | 375 | not evaluated | not applicable |
 | barn | Core | 4,791 | not defined | not defined | 4,791 | not evaluated | not applicable |
@@ -69,13 +69,13 @@ Approve or change the service lives, the owner return, the 25% ceiling, the 25% 
 
 **Why the cap never binds.** Productive value is defined only for facilities with a workshop function (stations × 266 days × the level III wage). That is 3 of the 14 mapped facilities (workshop, office, industrial hall) and 2 of the 5 examples; for the family house, kitchen and barn it is not defined, so no cap is evaluated and the reference rent equals the cost rent. For the three facilities where it is defined the cap is 3.8 to 11.5 times the cost rent (cap to cost rent: workshop / Core 11.5; workshop / Dead Zone 4.8; office / Core 9.0; office / Dead Zone 3.8; industrial hall / Core 10.5; industrial hall / Dead Zone 4.4), and still at least 1.9 times at the highest F18C market state (x2). The cap would bind only if the installed worker-stations were fewer than the reciprocal of that ratio of the current count. The result therefore comes from the definition (a narrow productive value) and from the structure (rent per station is a small fraction of 25% of a full year's level III wage), not from one example input. The cap and its definition are not changed.
 
-**Materials.** F22G adds materials at 50% of labor as a sensitivity only. F22H (Proposed, not approved) takes off the Dead Zone family house at 3300 BVU of materials, or 1800 without building wire, which is 2.16 and 1.18 times the labor value of 1525 BVU. Effect on the Dead Zone family house cost rent (labor-only 221 BVU a year):
+**Materials.** F22G adds materials at 50% of labor as a sensitivity only. F22H (Proposed, not approved) takes off the Dead Zone family house at 3300 BVU of materials, or 1800 without building wire, which is 2.16 and 1.18 times the labor value of 1525 BVU. Effect on the Dead Zone family house cost rent (labor-only 69 BVU a year after N-2; 221 before it):
 
 | Materials assumption | Materials BVU | Share of labor | Cost rent BVU a year | Change from labor-only |
 |---|---:|---:|---:|---:|
-| F22G sensitivity (50% of labor) | 762 | 0.50 | 255 | +15.4% |
-| F22H materials without wiring | 1800 | 1.18 | 302 | +36.7% |
-| F22H materials with wiring | 3300 | 2.16 | 369 | +67.0% |
+| F22G sensitivity (50% of labor) | 762 | 0.50 | 103 | +49.3% |
+| F22H materials without wiring | 1800 | 1.18 | 150 | +117.4% |
+| F22H materials with wiring | 3300 | 2.16 | 217 | +214.5% |
 
 No F22H ratio is substituted: F22H is Proposed, its take-off exists only for the family house and only in Dead Zone BVU, and Core has no dollar material prices (RF-07), so no Core comparison is possible. Labor-only rents are floors.
 
@@ -83,8 +83,8 @@ No F22H ratio is substituted: F22H is Proposed, its take-off exists only for the
 
 | Facility | Era | Life (years) | Depreciation | Owner return | Upkeep | Depreciation share | Upkeep share | Rent without depreciation |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| family house | Core | 40 | 550.6 | 440.5 | 2202 | 17.2% | 69.0% | 2642.5 |
-| family house | Dead Zone | 40 | 38.1 | 30.5 | 152 | 17.3% | 68.9% | 182.5 |
+| family house | Core | 40 | 550.6 | 440.5 | 0 | 55.6% | 0.0% | 440.5 |
+| family house | Dead Zone | 40 | 38.1 | 30.5 | 0 | 55.6% | 0.0% | 30.5 |
 | kitchen or restaurant | Core | 60 | 660.7 | 792.9 | 3964 | 12.2% | 73.2% | 4756.9 |
 | kitchen or restaurant | Dead Zone | 60 | 45.8 | 54.9 | 274 | 12.2% | 73.1% | 328.9 |
 | barn | Core | 40 | 825.9 | 660.7 | 3304 | 17.2% | 69.0% | 3964.7 |
@@ -94,19 +94,19 @@ No F22H ratio is substituted: F22H is Proposed, its take-off exists only for the
 | workshop | Core | 60 | 367.1 | 440.5 | 2202 | 12.2% | 73.2% | 2642.5 |
 | workshop | Dead Zone | 60 | 25.4 | 30.5 | 152 | 12.2% | 73.1% | 182.5 |
 
-**Affordability (Dead Zone, one level 1 worker, full employment).** Sources: wages 2, 3, 5, 8 and 12 BVU a day (approved), at most 159.6 paid days a year (F20A: 266 usable days less the 40% household share; corrected from 266 on 2026-12-09, RF-86), rent of the family house 221 BVU a year (section 4), grain 1.33 BVU per ration at 365 rations per person per year (486.67 BVU). Earnings, rent and grain are all annual figures, so the periods are compatible, and the worker is the same. The household is **not** the same: the rent is for the family house, which houses 5 persons, while the grain is for one person. For one level 1 worker the reported figures reproduce:
+**Affordability (Dead Zone, one level 1 worker, full employment).** Sources: wages 2, 3, 5, 8 and 12 BVU a day (approved), at most 159.6 paid days a year (F20A: 266 usable days less the 40% household share; corrected from 266 on 2026-12-09, RF-86), rent of the family house 69 BVU a year (section 4), grain 1.33 BVU per ration at 365 rations per person per year (486.67 BVU). Earnings, rent and grain are all annual figures, so the periods are compatible, and the worker is the same. The household is **not** the same: the rent is for the family house, which houses 5 persons, while the grain is for one person. For one level 1 worker the reported figures reproduce:
 
 | Level | Annual earnings | Rent | Grain for one person | Combined | Residual BVU |
 |---:|---:|---:|---:|---:|---:|
-| 1 | 319.2 | 69.2% | 152.5% | 221.7% | -388.47 |
-| 2 | 478.8 | 46.2% | 101.6% | 147.8% | -228.87 |
-| 3 | 798 | 27.7% | 61.0% | 88.7% | 90.33 |
-| 4 | 1,276.8 | 17.3% | 38.1% | 55.4% | 569.13 |
-| 5 | 1,915.2 | 11.5% | 25.4% | 37.0% | 1207.53 |
+| 1 | 319.2 | 21.6% | 152.5% | 174.1% | -236.47 |
+| 2 | 478.8 | 14.4% | 101.6% | 116.1% | -76.87 |
+| 3 | 798 | 8.6% | 61.0% | 69.6% | 242.33 |
+| 4 | 1,276.8 | 5.4% | 38.1% | 43.5% | 721.13 |
+| 5 | 1,915.2 | 3.6% | 25.4% | 29.0% | 1359.53 |
 
-At level 1 the combined burden is 221.7% of earnings, a shortfall of 121.7% before any other expense (it was 133.0% when earnings assumed 266 paid days, which the shared labor budget does not allow). For one earner feeding a household of four the grain alone is 609.9% of earnings and with the house rent 679.1%. The failure is documented as it stands; no subsidy, extra income, wage change, alternative food price or other mechanism is assumed. Level 3 and above pass for one person (level 2 no longer does); the table does not claim any household is typical.
+At level 1 the combined burden is 174.1% of earnings, a shortfall of 74.1% before any other expense (N-2, 2026-12-09: it was 221.7% while the family house rent still carried a separate upkeep charge, and 133.0% when earnings assumed 266 paid days, which the shared labor budget does not allow). For one earner feeding a household of four the grain alone is 609.9% of earnings and with the house rent 631.5% (it was 679.1%). The failure is documented as it stands; no subsidy, extra income, wage change, alternative food price or other mechanism is assumed. Level 3 and above pass for one person (level 2 no longer does); the table does not claim any household is typical.
 
-**Findings (RF-56 to RF-61, all unresolved for final publication review):** RF-56 the productive-value cap never binds and is defined for 3 of 14 facilities; RF-57 materials are understated and the F22H reconciliation is unresolved; RF-58 possible upkeep and depreciation overlap (up to 17.3% of the rent); RF-59 Dead Zone housing rent is 69.2% of a level 1 worker's earnings at the 159.6-day paid ceiling (41.5% at 266 days, superseded by RF-86); RF-60 rent plus grain for one person is 221.7% of those earnings (133.0% at 266 days; a different household basis for rent and grain); RF-61 the Core wage mapping repeats the level 1 and 2 inversion (RF-32) in dollars.
+**Findings (RF-56 to RF-61, all unresolved for final publication review):** RF-56 the productive-value cap never binds and is defined for 3 of 14 facilities; RF-57 materials are understated and the F22H reconciliation is unresolved; RF-58 possible upkeep and depreciation overlap (up to 17.2% of the rent for the facilities that carry an upkeep term; 55.6% for the qualifying residence, which carries none); RF-59 Dead Zone housing rent is 21.6% of a level 1 worker's earnings at the 159.6-day paid ceiling (69.2% before N-2, 41.5% at 266 days, superseded by RF-86); RF-60 rent plus grain for one person is 174.1% of those earnings (221.7% before N-2, 133.0% at 266 days; a different household basis for rent and grain); RF-61 the Core wage mapping repeats the level 1 and 2 inversion (RF-32) in dollars.
 
 ## 9. Author decision DR-12: Core wage mapping (2026-12-09)
 **Decision (Option B).** The Core and Signal Lost daily reference wage stays **daily wage = F18A net monthly take-home income ÷ 21.7 working days**, with the F18A bands, the divisor, the level assignments, every wage value, the construction labor costs and the DR-11 rents unchanged. It is a **provisional wage reference**, not a validated occupational or competency-based compensation system. Reproduce with `python3 -I tools/integrity/wage_mapping_review.py`.
@@ -121,7 +121,7 @@ At level 1 the combined burden is 221.7% of earnings, a shortfall of 121.7% befo
 | 4 | Experienced $4,500 – $7,000 | $5,750 (Experienced midpoint) | 21.7 | 264.9770 | 264.98 | +0.0030 | F18A section 2 (band); F22G section 2 (mapping, P) |
 | 5 | Senior $7,000 – $11,000 | $9,000 (Senior midpoint) | 21.7 | 414.7465 | 414.75 | +0.0035 | F18A section 2 (band); F22G section 2 (mapping, P) |
 
-Levels 1 and 2 share the Entry band: level 1 takes its bottom ($2,200) and level 2 its midpoint ($2,600), a premium of $18.44 a day (18.2%). Every monthly figure matches the stated rule against the F18A band (Skilled 3,000 to 4,500 gives 3,750; Experienced 4,500 to 7,000 gives 5,750; Senior 7,000 to 11,000 gives 9,000). **Rounding:** no source stated a convention when DR-12 was recorded; section 9a (2026-12-09) adopts cents, halves up. No value lies on a half-cent boundary, so no value changed. The blended Core wages (110.60, 113.37, 127.77, 160.14, 214.87) and the family house Core rent (3193) are unchanged.
+Levels 1 and 2 share the Entry band: level 1 takes its bottom ($2,200) and level 2 its midpoint ($2,600), a premium of $18.44 a day (18.2%). Every monthly figure matches the stated rule against the F18A band (Skilled 3,000 to 4,500 gives 3,750; Experienced 4,500 to 7,000 gives 5,750; Senior 7,000 to 11,000 gives 9,000). **Rounding:** no source stated a convention when DR-12 was recorded; section 9a (2026-12-09) adopts cents, halves up. No value lies on a half-cent boundary, so no value changed. The blended Core wages (110.60, 113.37, 127.77, 160.14, 214.87) and the family house Core rent as of that decision (3193, superseded by section 12: 991) were unchanged by DR-12 itself.
 
 **Occupational income versus competency levels.** F18A section 2 says to use the band row that matches the occupation, experience and place, not the occupation title alone; its bands are net take-home pay for occupations, and Entry includes part-time and gig work. No canonical rule authorizes converting an occupational band into the wage of a competency level I to V, or says that the five levels correspond to five bands. The conversion is F22G's own assumption.
 
@@ -214,3 +214,15 @@ A lease that includes land records the agreed land rent in the same way; an abse
 
 **Worked example (labor-only improvements from section 4, quote supplied by the table's parties).** Core family house improvements $22,024 (condition 1.00). With a recorded land quote of Q the combined price is $22,024 + Q; at condition 0.65 it is $14,315.60 + Q (the quote is not discounted). Land only: price Q. A recorded Q of $0 gives $22,024. An absent Q gives no price at all. Q is never supplied by this document.
 
+## 12. N-2: residential upkeep and the household maintenance allowance (author direction 2026-12-09)
+**Contradiction removed.** F22B 3, F22C 5 and DESIGN-NOTES 8.4 state that a single-household residence up to the family-house mapping (shelter hut, small dwelling, family house) has no separate F22C upkeep ledger and no upkeep charge, because the household maintenance allowance of F20A (60 worker-days a year) covers it. Sections 2, 4 and 8 of this document nevertheless charged such a residence an F22C upkeep of 10% of construction hours inside the rent. The upkeep term is now **zero** for those three residences (`property_valuation.SMALL_RESIDENCES`). Every other facility keeps its upkeep unchanged.
+
+**Rules.**
+1. **Owner-occupied residence.** Routine maintenance is the household allowance, counted once. The household's 60 worker-days are not charged again as upkeep, rent or a maintenance fee.
+2. **Exceptional leased residence.** A lease does not create a market or a maintenance fee. The **owner (lessor)** is responsible for routine maintenance by default. A tenant supplies maintenance labor only where the parties record that arrangement in the lease; that labor is counted once, against the same household allowance, and is never added to the rent.
+3. **Depreciation stays separate.** Straight-line depreciation (value ÷ service life) and the 2% owner return remain in the cost rent; they are not upkeep and are not removed. Whether depreciation and upkeep fund the same deterioration remains RF-58.
+4. **Not changed:** the material basis (labor 1525 BVU, the 50% sensitivity, F22H 1800 and 3300), service lives, owner return, market states, condition factors, wages and every non-residential rent.
+
+**Recalculation, Dead Zone family house** (value 1525 BVU after condition 1.00, life 40, owner return 2%, market x1): before, (1525 × (1/40 + 0.02) + 152) = 68.63 + 152 = 220.6, reported 221; now 1525 × 0.045 = 68.625, reported 69 (the tool's unrounded value is 68.62; the 0.01 difference is the tool's rounding of the labor value and does not change the reported figure). Monthly equivalent 5.72 BVU (reported 6). Core family house: before 22024 × 0.045 + 2202 = 3193, now 991 (991.08).
+
+**Corrected baseline (Proposed, no finding resolved).** Dead Zone, level 1 worker, 159.6 paid days: rent share 21.6% (was 69.2%); with one person's grain 174.1% (221.7%); shortfall 74.1% (121.7%); residual -236.47 BVU (-388.47). Level 2 116.1% (147.8%), level 3 69.6% (88.7%), level 4 43.5%, level 5 29.0%. Household of four, one earner: food plus rent 631.5% (679.1%). Materials sensitivity on the family house rent: +49.3% (103), +117.4% (150), +214.5% (217); the percentages are larger because the base no longer contains the upkeep term, and the material assumptions themselves are unchanged (RF-57). The previous figures remain reproducible with `charge_residence_upkeep=True` in `property_valuation.rent` for audit comparison only. RF-59 and RF-60 stay unresolved: the household basis (a five-person house against one person's grain) and the economic findings are unchanged.

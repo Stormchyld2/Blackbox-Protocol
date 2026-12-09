@@ -6,7 +6,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 const a = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/comprehensive_audit.py'], { encoding: 'utf8' }));
 const doc = readFileSync('Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md', 'utf8');
 const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8');
-const rows = rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l)).map((l) => l.split('|').map((x) => x.trim()));
+const rows = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l)).map((l) => l.split('|').map((x) => x.trim()));
 const cls = (c) => rows.filter((r) => r[6].startsWith(c)).length;
 
 test('the final audit report matches the machine facts and declares nothing complete', () => {

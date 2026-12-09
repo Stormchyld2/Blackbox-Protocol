@@ -29,9 +29,13 @@ test('examples cover residential, commercial, agricultural and industrial and re
   assert.deepEqual(Object.keys(m.examples), ['residential', 'commercial', 'agricultural', 'industrial', 'small workshop']);
   const h = m.examples.residential['Dead Zone'];
   assert.equal(h.replacementLaborOnly, '1525');
-  assert.equal(h.annualUpkeepF22C, '152');
-  assert.equal(h.referenceRentPerYear, '221');
-  assert.equal(m.examples.residential['Core'].referenceRentPerYear, '3193');
+  assert.equal(h.annualUpkeepF22C, '0');                       // N-2: a qualifying single-household residence carries no upkeep charge (F22C 5)
+  assert.equal(h.referenceRentPerYear, '69');                  // 1,525 x (1/40 + 0.02) = 68.625 BVU, rounded once; was 221 with the contradictory 152 BVU upkeep term
+  assert.equal(m.examples.residential['Core'].annualUpkeepF22C, '0');
+  assert.equal(m.examples.residential['Core'].referenceRentPerYear, '991');   // 22,024 x 0.045 = 991.08
+  assert.equal(m.examples['small workshop']['Dead Zone'].annualUpkeepF22C, '152');   // non-residential facilities keep the upkeep term
+  assert.equal(m.examples['small workshop']['Dead Zone'].referenceRentPerYear, '208');
+  assert.equal(m.examples.commercial['Core'].referenceRentPerYear, '5418');
   assert.equal(m.examples.industrial['Dead Zone'].referenceRentPerYear, '1818');
   assert.ok(Number(m.examples.residential['Dead Zone'].highDemand) > Number(h.referenceRentPerYear) * 1.4);
   assert.ok(Number(h.worn) < Number(h.referenceRentPerYear));

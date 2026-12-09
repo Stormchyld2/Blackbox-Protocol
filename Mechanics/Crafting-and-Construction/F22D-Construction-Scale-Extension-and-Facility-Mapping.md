@@ -63,7 +63,7 @@ Worked example, family house (2,000 hours, 250 worker-days, required level 5; wa
 **Recorded finding RF-32 (unresolved; not a decision that the table is wrong).** In the approved wage table general labor (level 2, 3 BVU a day) is paid more than the lead and skilled roles at required level 1 (lead 2, skilled 2), and more than the skilled role at required level 2 (lead 3, skilled 2). Blended wages for levels 1 and 2 (2.50 and 2.65) include this effect. No economic explanation is assumed and it is not assumed to be intentional. No wage floor, new wage or balancing change is made. The final comprehensive audit must determine whether the inversion is intentional, economically justified, or caused by inconsistent source tables.
 
 ### 6.3 Era mechanization
-Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the era factor: **Core 0.41** (powered tools, delivered materials, machine excavation (BLS 1969 mechanized house 0.82 h/sq ft)), **Signal Lost 0.70** (some powered tools and salvaged machinery, fuel and parts uncertain (ASSUMPTION)), **Dead Zone 1.00** (hand tools and draft animals; the 2.0 h/sq ft low-mechanization base). The ladder scale is read from the **era-adjusted** hours. A Dead Zone community that regains machinery earns the Signal Lost factor for projects that use it, which is a campaign fact the table does not decide.
+Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the era factor: **Core 0.41** (powered tools, delivered materials, machine excavation (BLS 1969 mechanized house 0.82 h/sq ft)), **Signal Lost 0.70** (some powered tools and salvaged machinery, fuel and parts uncertain (ASSUMPTION)), **Dead Zone 1.00** (hand tools and draft animals; the 2.0 h/sq ft low-mechanization base). The ladder scale is read from the **era-adjusted** hours. **The crew maximum is that scale's own** (N-1, author direction 2026-12-09): an era factor that moves a project to a lower scale gives it that scale's smaller crew maximum, one that moves it to a higher scale the larger, and the same crew maximum is used for every scheduling and elapsed-time figure. Hours, the ladder and curing are unchanged. A Dead Zone community that regains machinery earns the Signal Lost factor for projects that use it, which is a campaign fact the table does not decide.
 
 | Facility | Scale (base) | Core hours | Signal Lost hours | Dead Zone hours | DZ mixed-crew BVU | DZ all-specialist BVU | DZ elapsed days at max crew |
 |---|---:|---|---|---|---:|---:|---:|
@@ -85,25 +85,52 @@ Hours in section 2 are the low-mechanization (Dead Zone) base. Multiply by the e
 ### 6.3a Era and site factors: author decision DR-07 and worked comparison
 **Decision (DR-07, 2026-12-08, Option B).** The era multipliers (Core 0.41, Signal Lost 0.70, Dead Zone 1.00), the site factors (easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50), the curing durations (0, 7, 14, 28 days) and the stacking calculation (facility complexity already in the base hours, then era, then site, each multiplying, no cap) are **adjustable defaults**. They are not universally validated construction productivity rates. Approved with five unresolved findings (RF-33 to RF-37); not fully validated or publication-ready. No cap, revised multiplier or new mechanic is added.
 
-**Labor hours and elapsed time stay separate.** Final labor hours = baseline hours × era factor × site factor (rounded once to a whole hour). Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours, never paid as labor and never enters the BVU crew value of DR-06. Elapsed time is given below only at the facility's ladder maximum crew (8 workers for both projects), the one crew size the existing rules state; crew availability is a ceiling, not a promise, and no other crew size is assumed.
+**Labor hours and elapsed time stay separate.** Final labor hours = baseline hours × era factor × site factor (rounded once to a whole hour). Curing is calendar waiting. It is added to elapsed time only and is **never** added to labor hours, never paid as labor and never enters the BVU crew value of DR-06. Elapsed time is given below only at the maximum crew of the ladder scale read from the final era-adjusted hours (F22D 6.3, N-1), the one crew size the existing rules state for that scale; crew availability is a ceiling, not a promise, and no other crew size is assumed. Earlier versions of this table used the base scale's crew (8 workers) for every era; the Core rows that changed are listed in 6.3b.
 
 Same baseline project, 2,000 hours (family house, timber frame, curing 0 days; and workshop, masonry or mortar, curing 7 days):
 
-| Era (factor) | Site (factor) | Final labor hours | Labor days at 8 workers | Elapsed, family house | Elapsed, workshop |
-|---|---|---:|---:|---:|---:|
-| Core (0.41) | easy (0.90) | 738 | 11.5 | 11.5 | 18.5 |
-| Core (0.41) | ordinary (1.00) | 820 | 12.8 | 12.8 | 19.8 |
-| Core (0.41) | severe (1.50) | 1,230 | 19.2 | 19.2 | 26.2 |
-| Signal Lost (0.70) | easy (0.90) | 1,260 | 19.7 | 19.7 | 26.7 |
-| Signal Lost (0.70) | ordinary (1.00) | 1,400 | 21.9 | 21.9 | 28.9 |
-| Signal Lost (0.70) | severe (1.50) | 2,100 | 32.8 | 32.8 | 39.8 |
-| Dead Zone (1.00) | easy (0.90) | 1,800 | 28.1 | 28.1 | 35.1 |
-| Dead Zone (1.00) | ordinary (1.00) | 2,000 | 31.2 | 31.2 | 38.2 |
-| Dead Zone (1.00) | severe (1.50) | 3,000 | 46.9 | 46.9 | 53.9 |
+| Era (factor) | Site (factor) | Final labor hours | Crew at scale | Labor days at that crew | Elapsed, family house | Elapsed, workshop |
+|---|---|---:|---|---:|---:|---:|
+| Core (0.41) | easy (0.90) | 738 | 6 (scale 7) | 15.4 | 15.4 | 22.4 |
+| Core (0.41) | ordinary (1.00) | 820 | 6 (scale 7) | 17.1 | 17.1 | 24.1 |
+| Core (0.41) | severe (1.50) | 1,230 | 8 (scale 8) | 19.2 | 19.2 | 26.2 |
+| Signal Lost (0.70) | easy (0.90) | 1,260 | 8 (scale 8) | 19.7 | 19.7 | 26.7 |
+| Signal Lost (0.70) | ordinary (1.00) | 1,400 | 8 (scale 8) | 21.9 | 21.9 | 28.9 |
+| Signal Lost (0.70) | severe (1.50) | 2,100 | 8 (scale 8) | 32.8 | 32.8 | 39.8 |
+| Dead Zone (1.00) | easy (0.90) | 1,800 | 8 (scale 8) | 28.1 | 28.1 | 35.1 |
+| Dead Zone (1.00) | ordinary (1.00) | 2,000 | 8 (scale 8) | 31.2 | 31.2 | 38.2 |
+| Dead Zone (1.00) | severe (1.50) | 3,000 | 8 (scale 8) | 46.9 | 46.9 | 53.9 |
 
 Stacking is shown without any cap: on a 1,000-hour baseline the lowest combination (Core, easy) gives 369 hours and the highest (Dead Zone, severe) gives 1,500, a spread of about 4.07 times. The difficult factor 1.25 is applied the same way. Elapsed-time figures for the Dead Zone ordinary rows equal the section 6.3 table (31.2 and 38.2 days).
 
 **Findings (all unresolved for final publication review; no evidence, explanation or justification is invented):** RF-33 limited evidentiary basis for Core 0.41 (one 1969 house figure, 0.82 h per sq ft against 2.0, not validated against broader data); RF-34 no source for Signal Lost 0.70; RF-35 no source for the site factors; RF-36 no source for the curing durations; RF-37 uncapped stacking of modifiers. The final comprehensive audit must evaluate the evidentiary basis, cross-era consistency, stacking behavior and practical gameplay consequences.
+
+### 6.3b N-1: crew maximum follows the era-read scale (author direction 2026-12-09)
+**Direction.** F22D 6.3 reads the ladder scale from the era-adjusted hours; the elapsed-time tables had used the crew maximum of the base (Dead Zone) scale instead. They now use the crew maximum of the scale actually read. Hours, the ladder (scales 1 to 10), the worker-day rule (labor hours / (crew x 8)), curing and the era and site factors are unchanged; no crew size or multiplier is added. Reproduce with `python3 -I tools/integrity/construction_crew.py`.
+
+**Core family house.** 2,000 x 0.41 = 820 hours is scale 7 (1,200 hours, 6 workers): 820 / (6 x 8) = **17.1 days**, curing 0. The earlier 12.8 days was 820 / (8 x 8), the crew of scale 8. Signal Lost (1,400 hours, scale 8) and Dead Zone (2,000 hours, scale 8) are unchanged, 21.9 and 31.2 days. All 14 Dead Zone figures are unchanged (the era-read scale is the base scale); 17 of the 28 Core and Signal Lost figures change, listed here (only these):
+
+| Facility | Era | Era hours | Scale | Crew at scale | Previous elapsed days (base-scale crew) | Corrected elapsed days |
+|---|---|---:|---:|---:|---:|---:|
+| shelter hut | Core | 92 | 5 | 3 | 2.9 | 3.8 |
+| small dwelling | Core | 328 | 6 | 4 | 6.8 | 10.2 |
+| family house | Core | 820 | 7 | 6 | 12.8 | 17.1 |
+| granary or storage | Core | 369 | 6 | 4 | 7.7 | 11.5 |
+| workshop | Core | 820 | 7 | 6 | 19.8 | 24.1 |
+| office | Core | 656 | 7 | 6 | 10.2 | 13.7 |
+| office | Signal Lost | 1120 | 7 | 6 | 17.5 | 23.3 |
+| kitchen or restaurant | Core | 1476 | 8 | 8 | 22.4 | 30.1 |
+| kitchen or restaurant | Signal Lost | 2520 | 8 | 8 | 33.2 | 46.4 |
+| clinic | Core | 1845 | 8 | 8 | 26.2 | 35.8 |
+| school | Core | 1538 | 8 | 8 | 23.0 | 31.0 |
+| school | Signal Lost | 2625 | 8 | 8 | 34.3 | 48.0 |
+| warehouse | Core | 1845 | 8 | 8 | 19.2 | 28.8 |
+| community hall or headquarters | Core | 2050 | 8 | 8 | 28.4 | 39.0 |
+| multi-unit residence | Core | 3936 | 9 | 12 | 31.6 | 48.0 |
+| multi-unit residence | Signal Lost | 6720 | 9 | 12 | 49.0 | 77.0 |
+| industrial hall | Core | 7380 | 9 | 12 | 74.1 | 104.9 |
+
+The required competency level of a scale that changes with the era (for example the hut, scale 5 level III in Core and scale 6 level IV in Dead Zone) is not addressed here and is not changed.
 
 ### 6.4 Infrastructure without floor area
 Infrastructure is measured in its own unit with low-mechanization hours per unit (ASSUMPTION), then adjusted by era and site like any facility. Examples use a stated quantity.
