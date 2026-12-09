@@ -118,8 +118,8 @@ Use the F23 record. Each template gives defaults the GM edits.
 
 ## Criminal organization classification
 
-Apply the approved [criminal organization classification standard](CRIMINAL-ORGANIZATION-CLASSIFICATION.md) to criminal faction dossiers across all eras. This narrative taxonomy supplements, and does not replace, F23 records or existing canonical histories.
+Apply the approved [criminal organization classification standard](../../World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md) to criminal faction dossiers across all eras. This narrative taxonomy supplements, and does not replace, F23 records or existing canonical histories.
 
 ## Cross-era historical survival guardrail
 
-Apply the Signal Lost survival filter and delegated historical survival decisions in [CRIMINAL-ORGANIZATION-CLASSIFICATION.md](CRIMINAL-ORGANIZATION-CLASSIFICATION.md) to all organization types, not only criminal factions. Preserve established canon and distinguish independent successors from continuing organizations.
+Apply the Signal Lost survival filter and delegated historical survival decisions in [CRIMINAL-ORGANIZATION-CLASSIFICATION.md](../../World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md) to all organization types, not only criminal factions. Preserve established canon and distinguish independent successors from continuing organizations.
