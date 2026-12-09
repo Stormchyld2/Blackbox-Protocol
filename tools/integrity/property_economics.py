@@ -102,9 +102,143 @@ def vacant_upkeep(era, name, unoccupied_days, days_in_year=365):
         base = CL.rows()[name]
         hours = (D(base["laborHours"]) * CC.ERA_FACTOR[era]).quantize(D("1"))
     r = (D(hours) * D("0.10")).quantize(D("1"))
-    due = (r * D(unoccupied_days) / D(days_in_year)).quantize(D("1"), rounding=ROUND_HALF_UP)
+    due = (r * D(unoccupied_days) / D(days_in_year)).quantize(D("0.01"), rounding=ROUND_HALF_UP)   # exact pro rata: no whole-hour rounding, so one empty day still owes R / 365 (no minimum threshold)
     return {"era": era, "facility": name, "constructionHours": str(hours), "R": str(r), "unoccupiedDays": unoccupied_days, "ownerFundedHours": str(due), "fundedBy": "owner or controlling organization",
             "householdAllowanceChargedToAbsentHousehold": False, "newDeteriorationSchedule": False, "appliesSections": "F22C 2 to 4"}
+
+
+def unoccupied_days(occupied_periods, days_in_year=365):
+    """RF-101: actual unoccupied days of a maintenance year = days in the year minus the days covered by qualifying occupancy.
+    Periods are (first day, last day) inclusive, days numbered 1..days_in_year; overlapping periods are counted once; any number of changes in a year is allowed."""
+    covered = set()
+    for first, last in occupied_periods:
+        if first < 1 or last > days_in_year or last < first:
+            raise ValueError("an occupancy period must lie inside the maintenance year")
+        covered.update(range(first, last + 1))
+    return days_in_year - len(covered)
+
+
+def vacant_assessment(era, name, occupied_periods, owner_hours_done, backlog_in=0, days_in_year=365):
+    """RF-101: the year's requirement is R pro rata to the unoccupied days; hours credit it first and any surplus pays backlog, then F22C 3 and 4 decide
+    deterioration exactly as for every other facility (property_model.assess_year). Nothing is charged to a household."""
+    import property_model as PM
+    days = unoccupied_days(occupied_periods, days_in_year)
+    base = vacant_upkeep(era, name, days, days_in_year)
+    required = (D(base["R"]) * D(days) / D(days_in_year))
+    res = PM.assess_year(required, owner_hours_done, backlog_in)
+    base.update({"unoccupiedDays": days, "requiredHours": q(required), "ownerHoursDone": str(owner_hours_done), "completion": q(res["completion"] * 100, "0.1") + "%", "deteriorationStep": res["step"], "backlogAfter": q(res["backlogAfter"])})
+    return base
+
+
+# ---- RF-100: damage events resolved into a recorded building condition (PROPOSED, author decision 2026-12-09: recorded event outcomes, no event table) ----
+LAYERS = ("site and foundation", "structure", "enclosure", "services", "finish")   # F22D stages (approved: allowed from scale 5, mandatory from scale 8)
+LAYER_STATES = ("sound", "damaged", "lost")
+
+
+def classify(open_damage):
+    """Objective classification from the layers whose damage is recorded and not yet repaired. `open_damage` maps a layer to "damaged" or "lost".
+    Destroyed: the foundation or the structure is lost, so reconstruction rather than repair is required.
+    Unusable: the foundation or structure is damaged but still stands (restorable by the 50% repair), capacity 0.
+    Degraded: only enclosure or services are damaged or lost, foundation and structure sound (half capacity).
+    Usable: nothing, or only finish, is affected."""
+    for k, v in open_damage.items():
+        if k not in LAYERS or v not in ("damaged", "lost"):
+            raise ValueError(f"unknown layer or state: {k} {v}")
+    if open_damage.get("site and foundation") == "lost" or open_damage.get("structure") == "lost":
+        return "destroyed"
+    if "site and foundation" in open_damage or "structure" in open_damage:
+        return "unusable"
+    if "enclosure" in open_damage or "services" in open_damage:
+        return "degraded"
+    return "usable"
+
+
+def worse(a, b):
+    return a if CONDITIONS.index(a) >= CONDITIONS.index(b) else b
+
+
+def apply_event(state, record):
+    """An event record must identify the damage source, the resulting condition and supporting evidence or adjudication. The resulting condition is derived from the
+    layers by classify() over all unrepaired damage; the record's stated condition must equal it. Without evidence the event is unclassified and nothing changes.
+    No event type removes a predetermined number of steps, and an event never improves condition."""
+    state = {"deterioration": state.get("deterioration", "usable"), "open": dict(state.get("open", {}))}
+    if not record.get("damageSource"):
+        raise ValueError("an event record must identify the damage source")
+    if not record.get("evidence"):
+        return {"status": "unclassified", "reason": "no supporting evidence or adjudication recorded", "state": state, "condition": worse(state["deterioration"], classify(state["open"])), "repairProject": None}
+    merged = dict(state["open"])
+    for layer, st in record["layers"].items():
+        if layer not in LAYERS or st not in ("damaged", "lost"):
+            raise ValueError(f"unknown layer or state: {layer} {st}")
+        if merged.get(layer) != "lost":
+            merged[layer] = st
+    derived = classify(merged)
+    if record.get("statedCondition") != derived:
+        raise ValueError(f"stated condition {record.get('statedCondition')} does not match the layers (derived {derived})")
+    cond = worse(state["deterioration"], derived)
+    state["open"] = merged
+    return {"status": "recorded", "damageSource": record["damageSource"], "evidence": record["evidence"], "eventCondition": derived, "condition": cond, "state": state}
+
+
+def repair_state(state, era, name, parts=None):
+    """Repair the open event damage: degraded 25%, unusable 50%, destroyed needs reconstruction. A repair restores only the event condition, so the building
+    returns to its deterioration condition (never above it) and the open damage is cleared; backlog is not touched."""
+    event_cond = classify(state["open"])
+    proj = repair(era, name, event_cond, parts)
+    if event_cond in ("degraded", "unusable"):
+        state = {"deterioration": state["deterioration"], "open": {}}
+    return proj, state, worse(state["deterioration"], classify(state["open"]))
+
+
+def salvage_recovery(items):
+    """No automatic salvage: only actual recovered items with a recorded quantity and condition, established by a salvage action, are returned. A percentage is refused."""
+    out = []
+    for it in items or []:
+        if "percent" in it or "share" in it:
+            raise ValueError("salvage is never a percentage of the building")
+        if not it.get("quantity") or not it.get("condition") or not it.get("item"):
+            raise ValueError("a recovered item needs an item, a quantity and a condition")
+        out.append({"item": it["item"], "quantity": it["quantity"], "condition": it["condition"]})
+    return {"recovered": out, "automatic": False}
+
+
+def damage_scenarios():
+    ev = lambda layers, cond, src="fire", evid=("inspection record",): {"damageSource": src, "layers": layers, "statedCondition": cond, "evidence": list(evid)}
+    out = {}
+    out["1 cosmetic damage"] = apply_event({}, ev({"finish": "damaged"}, "usable", "storm"))
+    out["2 usable to degraded"] = apply_event({}, ev({"enclosure": "damaged"}, "degraded", "storm"))
+    out["3 usable to unusable"] = apply_event({}, ev({"structure": "damaged"}, "unusable", "flood"))
+    out["4 usable to destroyed"] = apply_event({}, ev({"structure": "lost"}, "destroyed", "explosion"))
+    degraded = apply_event({}, ev({"enclosure": "damaged"}, "degraded"))["state"]
+    out["5a degraded, more enclosure damage"] = apply_event(degraded, ev({"services": "damaged"}, "degraded", "break-in"))
+    out["5b degraded, structure damaged"] = apply_event(degraded, ev({"structure": "damaged"}, "unusable", "flood"))
+    unusable = apply_event({}, ev({"structure": "damaged"}, "unusable"))["state"]
+    out["6a unusable, further enclosure damage"] = apply_event(unusable, ev({"enclosure": "lost"}, "unusable", "storm"))
+    out["6b unusable, structure lost"] = apply_event(unusable, ev({"structure": "lost"}, "destroyed", "fire"))
+    out["7 no evidence"] = apply_event({}, {"damageSource": "fire", "layers": {"structure": "lost"}, "statedCondition": "destroyed", "evidence": []})
+    destroyed_state = apply_event({}, ev({"structure": "lost"}, "destroyed"))["state"]
+    out["7b GM-adjudicated classification"] = apply_event({}, {"damageSource": "fire", "layers": {"structure": "damaged"}, "statedCondition": "unusable", "evidence": ["documented GM adjudication"]})
+    pending = apply_event({}, {"damageSource": "flood", "layers": {"enclosure": "lost"}, "statedCondition": "degraded", "evidence": []})
+    out["7c unclassified until the GM establishes the outcome"] = {"before": pending["status"], "after": apply_event(pending["state"], {"damageSource": "flood", "layers": {"enclosure": "lost"}, "statedCondition": "degraded", "evidence": ["GM ruling"]})["condition"]}
+    out["8 destroyed requires reconstruction"] = repair_state(destroyed_state, "Dead Zone", "family house")[0]
+    out["9 no automatic salvage"] = salvage_recovery([])
+    out["9b salvage only by recorded items"] = salvage_recovery([{"item": "scrap steel", "quantity": 40, "condition": "usable"}])
+    out["10 repair parts need recorded quantities"] = repair("Core", "family house", "degraded")
+    out["11 competency and crew"] = {e: repair(e, "family house", "unusable") for e in ("Core", "Signal Lost", "Dead Zone")}
+    import property_model as PM
+    before = PM.assess_year(100, 60, 20)
+    proj, st, cond = repair_state(apply_event({"deterioration": "degraded"}, ev({"enclosure": "damaged"}, "degraded"))["state"], "Core", "family house")
+    out["12 repair leaves backlog and deterioration"] = {"backlogBefore": str(20), "repairBacklogChange": proj["backlogChange"], "countsTowardRoutineHours": proj["countsTowardRoutineHours"], "conditionAfterRepair": cond, "deteriorationCondition": "degraded"}
+    return out
+
+
+def occupancy_scenarios():
+    return {
+        "13 Core vacant from day 183": vacant_upkeep("Core", "family house", unoccupied_days([(1, 182)])),
+        "14 Signal Lost vacant one day": vacant_upkeep("Signal Lost", "family house", unoccupied_days([(1, 100), (102, 365)])),
+        "15 Dead Zone reoccupied day 121": vacant_assessment("Dead Zone", "family house", [(121, 365)], 40),
+        "16 several changes": vacant_assessment("Dead Zone", "family house", [(1, 100), (131, 200), (221, 345)], 38.36),
+    }
 
 
 def build():
@@ -121,6 +255,8 @@ def build():
         "repair": {e: {c: repair(e, "family house", c) for c in ("degraded", "unusable", "destroyed")} for e in ("Core", "Signal Lost", "Dead Zone")},
         "vacantUpkeep": {e: vacant_upkeep(e, "family house", 365) for e in ("Core", "Signal Lost", "Dead Zone")},
         "vacantPartYear": vacant_upkeep("Dead Zone", "family house", 146),
+        "damage": damage_scenarios(),
+        "occupancy": occupancy_scenarios(),
     }
 
 

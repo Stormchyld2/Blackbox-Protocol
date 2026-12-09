@@ -51,7 +51,7 @@ test('the investigation report stays labelled as such; RF-62 and RF-64 were clos
   assert.match(row('RF-62'), /Closed \(RF-62, 2026-12-09\) \|$/);
   assert.match(row('RF-64'), /Closed \(RF-64, 2026-12-09\) \|$/);
   for (const id of ['RF-63', 'RF-65', 'RF-66', 'RF-67', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length, 13);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length, 12);
   assert.match(doc, /investigation and decision proposals, not canon, not approved/);
   assert.match(doc, /## 9\. Proposed wording, \*\*not approved\*\*/);
   assert.match(doc, /\*\*Stop\.\*\* Nothing was implemented\./);

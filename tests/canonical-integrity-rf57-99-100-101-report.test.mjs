@@ -40,11 +40,11 @@ test('repair and vacant-upkeep figures reproduce', () => {
 
 test('the report changes no finding status: 15 blocking, RF-98 linked, RF-96 and RF-97 closed', () => {
   const blocking = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
-  assert.equal(blocking, 13); // 15 when the report merged; #151 then closed RF-57 and RF-99 on the author's decisions
+  assert.equal(blocking, 12); // 12 after #152; before that 13: 15 when the report merged; #151 then closed RF-57 and RF-99 on the author's decisions
   assert.match(row('RF-98')[6], /^Closed \(RF-98, linked to RF-57/);
   assert.match(row('RF-96')[6], /^Closed \(N-1/);
   assert.match(row('RF-97')[6], /^Closed \(N-2/);
-  assert.match(row('RF-100')[6], /^Blocking/);
+  assert.match(row('RF-100')[6], /^Closed \(RF-100/); // closed by #152
   assert.match(doc, /noncanonical report and proposals only/);
   assert.match(doc, /full mutation harness was \*\*not\*\* run/);
 });

@@ -4884,15 +4884,15 @@
   "id": "M531",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "Salvage yield from a destroyed structure is also undefined | Blocking (property chapters); blocks economic-system validation |",
-  "new": "Salvage yield from a destroyed structure is also undefined | Closed (N-5, 2026-12-09) |",
+  "old": "| Closed (RF-100, 2026-12-09) |",
+  "new": "| Blocking (property chapters); blocks economic-system validation |",
   "expect": "caught",
-  "desc": "RF-100 marked closed while its event-to-condition decision is open",
+  "desc": "RF-100 closure reverted to Blocking",
   "history": {
    "class": "A",
    "originalOld": "| Blocking (Core and Signal Lost property chapters); blocks economic-system validation |\n| RF-100",
    "originalNew": "| Closed (N-4, 2026-12-09) |\n| RF-100",
-   "reason": "RF-99 was closed by the author's Option B (#151); same defect class retargeted: an unresolved blocking finding marked closed"
+   "reason": "RF-99 was closed by the author's Option B (#151); same defect class retargeted: an unresolved blocking finding marked closed; retargeted again when #152 closed RF-100 (a closure reverted without its path being broken)"
   }
  },
  {
@@ -4917,15 +4917,15 @@
   "id": "M534",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "abandonment and title unchanged; tested | Closed (RF-101, 2026-12-09) |",
-  "new": "abandonment and title unchanged; tested | Nonblocking, deferred |",
+  "old": "no contradiction found | Closed (RF-101, 2026-12-09) |",
+  "new": "no contradiction found | Nonblocking, deferred |",
   "expect": "caught",
   "desc": "RF-101 closure reverted",
   "history": {
    "class": "A",
    "originalOld": " funds a vacant residence's upkeep | Nonblocking, deferred |",
    "originalNew": " funds a vacant residence's upkeep | Closed (N-6, 2026-12-09) |",
-   "reason": "RF-101 was closed by the author's confirmation (#151); retargeted: a closure reverted without the boundary being stated"
+   "reason": "RF-101 was closed by the author's confirmation (#151); retargeted: a closure reverted without the boundary being stated; retargeted again after #152 appended the verification note to the row"
   }
  },
  {
@@ -5116,5 +5116,200 @@
   "new": "is applied to buildings: a building",
   "expect": "caught",
   "desc": "RF-57: 7.4 scope pointer says the aid applies to buildings"
+ },
+ {
+  "id": "M556",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if record.get(\"statedCondition\") != derived:",
+  "new": "if False:",
+  "expect": "caught",
+  "desc": "RF-100: an event record whose stated condition does not match its layers is accepted"
+ },
+ {
+  "id": "M557",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "    if not record.get(\"evidence\"):",
+  "new": "    if False:",
+  "expect": "caught",
+  "desc": "RF-100: an event without evidence is classified and applied"
+ },
+ {
+  "id": "M558",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if open_damage.get(\"site and foundation\") == \"lost\" or open_damage.get(\"structure\") == \"lost\":\n        return \"destroyed\"",
+  "new": "if open_damage:\n        return \"destroyed\"",
+  "expect": "caught",
+  "desc": "RF-100: any damage destroys the building automatically"
+ },
+ {
+  "id": "M559",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if \"enclosure\" in open_damage or \"services\" in open_damage:",
+  "new": "if \"enclosure\" in open_damage:",
+  "expect": "caught",
+  "desc": "RF-100: services damage no longer degrades a building"
+ },
+ {
+  "id": "M560",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if \"site and foundation\" in open_damage or \"structure\" in open_damage:\n        return \"unusable\"",
+  "new": "if \"site and foundation\" in open_damage:\n        return \"unusable\"",
+  "expect": "caught",
+  "desc": "RF-100: structure damage no longer makes a building unusable"
+ },
+ {
+  "id": "M561",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "merged = dict(state[\"open\"])",
+  "new": "merged = {}",
+  "expect": "caught",
+  "desc": "RF-100: repeated damage replaces earlier open damage instead of accumulating"
+ },
+ {
+  "id": "M562",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if merged.get(layer) != \"lost\":",
+  "new": "if True:",
+  "expect": "caught",
+  "desc": "RF-100: a lost layer can be downgraded by a later event"
+ },
+ {
+  "id": "M563",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "\"unusable\": D(\"0.50\")",
+  "new": "\"unusable\": D(\"0.25\")",
+  "expect": "caught",
+  "desc": "RF-100: wrong repair fraction for unusable"
+ },
+ {
+  "id": "M564",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "state = {\"deterioration\": state[\"deterioration\"], \"open\": {}}",
+  "new": "state = {\"deterioration\": \"usable\", \"open\": {}}",
+  "expect": "caught",
+  "desc": "RF-100: repair restores condition above the deterioration condition"
+ },
+ {
+  "id": "M565",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if \"percent\" in it or \"share\" in it:",
+  "new": "if False:",
+  "expect": "caught",
+  "desc": "RF-100: salvage as a percentage of the building is accepted"
+ },
+ {
+  "id": "M566",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "return {\"recovered\": out, \"automatic\": False}",
+  "new": "return {\"recovered\": out, \"automatic\": True}",
+  "expect": "caught",
+  "desc": "RF-100: salvage marked automatic"
+ },
+ {
+  "id": "M567",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if not it.get(\"quantity\") or not it.get(\"condition\") or not it.get(\"item\"):",
+  "new": "if not it.get(\"item\"):",
+  "expect": "caught",
+  "desc": "RF-100: recovered items without quantity or condition accepted"
+ },
+ {
+  "id": "M568",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "due = (r * D(unoccupied_days) / D(days_in_year)).quantize(D(\"0.01\"), rounding=ROUND_HALF_UP)",
+  "new": "due = (r * D(unoccupied_days) / D(days_in_year)).quantize(D(\"1\"), rounding=ROUND_HALF_UP)",
+  "expect": "caught",
+  "desc": "RF-101: vacancy hours rounded to whole hours, creating a minimum threshold"
+ },
+ {
+  "id": "M569",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "return days_in_year - len(covered)",
+  "new": "return days_in_year - sum(l - f + 1 for f, l in occupied_periods)",
+  "expect": "caught",
+  "desc": "RF-101: overlapping occupancy periods counted twice"
+ },
+ {
+  "id": "M570",
+  "file": "tools/integrity/property_economics.py",
+  "op": "replace",
+  "old": "if first < 1 or last > days_in_year or last < first:",
+  "new": "if False:",
+  "expect": "caught",
+  "desc": "RF-101: occupancy period outside the maintenance year accepted"
+ },
+ {
+  "id": "M571",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "no event destroys a building automatically",
+  "new": "an event may destroy a building automatically",
+  "expect": "caught",
+  "desc": "RF-100: written rule lets an event destroy a building automatically"
+ },
+ {
+  "id": "M572",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "A record with insufficient information to classify it is **unclassified**",
+  "new": "A record with insufficient information to classify it is classified by the GM",
+  "expect": "caught",
+  "desc": "RF-100: written rule lets an unevidenced event be classified",
+  "history": {
+   "class": "A",
+   "originalOld": "A record with no supporting evidence is **unclassified**",
+   "originalNew": "A record with no supporting evidence is classified by the GM",
+   "reason": "F22C 6b wording updated to the approved text (insufficient information stays unclassified until the GM establishes the outcome); same defect: an unclassifiable event is classified anyway"
+  }
+ },
+ {
+  "id": "M573",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "No automatic salvage yield exists",
+  "new": "A salvage yield of half exists",
+  "expect": "caught",
+  "desc": "RF-100: written rule awards a salvage yield"
+ },
+ {
+  "id": "M574",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "no minimum threshold, grace period or rounding to whole hours",
+  "new": "a thirty-day grace period",
+  "expect": "caught",
+  "desc": "RF-101: written rule adds a grace period"
+ },
+ {
+  "id": "M575",
+  "file": "tools/integrity/f22h_valuation_verification.py",
+  "op": "replace",
+  "old": "\"approved\": False",
+  "new": "\"approved\": True",
+  "expect": "caught",
+  "desc": "F22H: held valuation reported as approved"
+ },
+ {
+  "id": "M576",
+  "file": "tools/integrity/f22h_valuation_verification.py",
+  "op": "replace",
+  "old": "EARNINGS_LEVEL1 = D(\"319.2\")",
+  "new": "EARNINGS_LEVEL1 = D(\"532\")",
+  "expect": "caught",
+  "desc": "F22H: report uses the superseded 266-day earnings basis"
  }
 ]
