@@ -1175,6 +1175,20 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Internal historical or editorial record; approved excerpt, era and audience review required. No raw publication."
+    },
+    {
+      "path": "History/Dead-Zone/DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reconciliation or deferred requirements; explicit excerpt and era review required; no raw publication."
+    },
+    {
+      "path": "History/Reference/DZ-INF-MECHANICAL-REQUIREMENTS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reconciliation or deferred requirements; explicit excerpt and era review required; no raw publication."
     }
   ]
 }
