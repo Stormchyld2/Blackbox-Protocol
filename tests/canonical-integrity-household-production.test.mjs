@@ -97,5 +97,5 @@ test('RF-79 to RF-85 were reassessed by DR-26C: closed or retained as recorded',
     assert.match(row, re);
   }
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-79 |')), /253\.3 rations an acre under a harvest share and 193\.7 under a fixed 144/);
-  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Blocking \(property chapters\); blocks economic-system validation \|$/);
+  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Closed \(RF-70, 2026-12-09\) \|$/);
 });

@@ -144,7 +144,7 @@ test('F20D states the approved rules, defaults and limits', () => {
 
 test('findings: closed rows, retained rows, new RF-86 to RF-92 and register note', () => {
   const C = /Closed \(DR-26C, 2026-12-09\) \|$/, B = /Blocking \(property chapters\); blocks economic-system validation \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 75: C, 76: C, 77: C, 79: C, 80: C, 81: C, 82: C, 84: C, 85: C, 83: N, 78: N, 86: /Closed \(RF-86, 2026-12-09\) \|$/, 87: /Closed \(RF-87 decision, 2026-12-09\) \|$/, 88: N, 89: N, 90: /Closed \(RF-90 decision, 2026-12-09\) \|$/, 91: N, 92: N, 70: B };
+  const cls = { 75: C, 76: C, 77: C, 79: C, 80: C, 81: C, 82: C, 84: C, 85: C, 83: N, 78: N, 86: /Closed \(RF-86, 2026-12-09\) \|$/, 87: /Closed \(RF-87 decision, 2026-12-09\) \|$/, 88: N, 89: N, 90: /Closed \(RF-90 decision, 2026-12-09\) \|$/, 91: N, 92: N, 70: /Closed \(RF-70, 2026-12-09\) \|$/ };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);

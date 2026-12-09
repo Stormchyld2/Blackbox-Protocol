@@ -78,7 +78,7 @@ test('F20B records the intent as setting, not proof of balance, and keeps values
   assert.match(intent, /not\*\* proof that those values are balanced/);
   assert.match(intent, /no rule guarantees a landless character access to land/);
   assert.match(intent, /Wage employment \*\*alone\*\* is not assumed to support an entire household/);
-  assert.match(intent, /\*\*RF-70 stays blocking\*\*/);
+  assert.match(intent, /\*\*RF-70 is closed as an accepted design decision \(2026-12-09, Option A\)\*\*/);
   assert.match(intent, /\*\*Wage-only household subsistence remains unresolved\.\*\*/);
   assert.match(f22g, /\| 1 \| 101\.38 \| 2 \| 110\.60 \| 2\.50 \|/);
 });
@@ -93,7 +93,7 @@ test('F20C is Proposed, unauthorized and lists the required questions', () => {
   assert.match(prop, /about 4\.15 acres \(RF-75\)/);
 });
 
-test('DR-26 and RF-75 to RF-78 are recorded; RF-70 stays blocking', () => {
+test('DR-26 and RF-75 to RF-78 are recorded; RF-70 is closed (Option A)', () => {
   assert.match(reg, /DR-26[^\n]*Author decision: Option A approved 2026-12-09[^\n]*not proof of balance; RF-70 stays blocking[^\n]*neither mechanism is authorized/);
   const B = /Blocking \(property chapters\); blocks economic-system validation \|$/, N = /Nonblocking, deferred \|$/;
   const C = /Closed \(DR-26C, 2026-12-09\) \|$/;
@@ -104,7 +104,7 @@ test('DR-26 and RF-75 to RF-78 are recorded; RF-70 stays blocking', () => {
     assert.match(row, re);
     assert.match(row, /unresolved for final publication review/);
   }
-  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Blocking \(property chapters\); blocks economic-system validation \|$/);
+  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-70 |')), /Closed \(RF-70, 2026-12-09\) \|$/);
   assert.match(rf.split('\n').find((l) => l.startsWith('| RF-22 |')), /Dependent on human playtest \|$/);
   assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[5-9]) /.test(l)).length, 0);
 });

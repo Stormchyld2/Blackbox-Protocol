@@ -1,6 +1,6 @@
 # RF-70 economic reconciliation (2026-12-09)
 
-Status: investigation and decision matrix, not canon. Authorized by the author on 2026-12-09. **No wage, yield, food price, tenant share, land value, labor figure or construction cost was changed.** RF-70 stays **blocking**; resolving it needs an author decision (section 5). Tool: `tools/integrity/return_reconcile.py`. Sources: F20A, F20B, F20D 11 to 16, F22G 5, the approved wage scale, the DZ catalogue values of hand tools, the F20A condition multipliers.
+Status: investigation and decision matrix, not canon. Authorized by the author on 2026-12-09. **No wage, yield, food price, tenant share, land value, labor figure or construction cost was changed.** RF-70 was **blocking** when this analysis was written; the author approved Option A on 2026-12-09 (see the addendum) and RF-70 is closed as an accepted design decision. Tool: `tools/integrity/return_reconcile.py`. Sources: F20A, F20B, F20D 11 to 16, F22G 5, the approved wage scale, the DZ catalogue values of hand tools, the F20A condition multipliers.
 
 ## 1. The comparison, reconstructed
 One cultivated acre of the 60/20/20 ration mix (normal year, human-powered): gross 701.6 rations, less seed kept back and processing and storage loss 138.7 (already netted), net 562.9 rations, for 11.30 field-days. That is **49.8 net rations a field-day**, **24.9 times** the level 1 wage of 2 BVU for an owner and **18.7 times** for a tenant who keeps 75% (the landlord's 25% is 6.2 times). Both sides are one day, so the periods match; the earlier 14.5 times compared 159.6 field-days of output with 266 paid days and is superseded and not used. The unit is physical food per day against a money-like wage at the 1 BVU ration anchor; it is not an income comparison.
@@ -62,3 +62,6 @@ Wage level (option C):
 
 ## 6. Unchanged and not reopened
 Wages, yields, food prices, tenant share, land values, construction costs, RF-86 (closed) and every other finding keep their status.
+
+## Addendum 2026-12-09: Option A approved
+The creator approved Option A: all numerical values and mechanics are preserved and the output-to-wage disparity is accepted as consistent with the approved Dead Zone subsistence economy. Owner 24.9 times and tenant 18.7 times the level 1 daily wage compare the anchor value of physical output per field-day with the daily wage; they are not equivalent personal income, cash earnings or realized profit. The clarification is in F20A 9a, F20B 1 and F20D 12. RF-70 is closed as an accepted economic design decision; related findings on wages, rents, employment availability and household affordability keep their statuses, and capital depreciation, operating costs, risk frequency and surplus-sale procedures remain unresolved dependencies.

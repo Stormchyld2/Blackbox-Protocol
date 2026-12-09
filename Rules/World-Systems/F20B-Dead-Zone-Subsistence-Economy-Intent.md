@@ -1,6 +1,6 @@
 # F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation
 
-Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21 to RF-24, RF-70 and RF-75 to RF-78 stay open. Era: Dead Zone only; Core and Signal Lost wages are in dollars and are not covered.
+Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21 to RF-24 and RF-75 to RF-78 stay open (RF-70 is closed as an accepted design decision, below). Era: Dead Zone only; Core and Signal Lost wages are in dollars and are not covered.
 
 ## 1. Economic design intent (approved setting)
 The Dead Zone economy is primarily a **subsistence and mixed-production economy**.
@@ -10,6 +10,8 @@ The Dead Zone economy is primarily a **subsistence and mixed-production economy*
 - Wage employment **alone** is not assumed to support an entire household under the existing reference values.
 
 This records the setting. It does not claim the calculations are balanced, and it adds no mechanic.
+
+**Output-to-wage ratios (RF-70, Option A approved 2026-12-09).** Agricultural production primarily supports household subsistence. Access to productive land is controlled by established settlement and GM procedures. Paid employment provides compensation under the existing wage rules. Agricultural output is not automatically converted into cash income, and farm labor hired by another household is compensated under the applicable existing wage and employment procedures. The ratios in F20A 9a (owner about 24.9 times, tenant about 18.7 times the level 1 daily wage) are a **production comparison, not an income comparison**; they do not show equivalent personal income, cash earnings or realized profit. Land ownership does not guarantee profit and production cannot always be sold. The disparity is accepted as consistent with this subsistence economy, where land, seed, tools and other resources constrain production. Findings on wages, rents, employment availability and household affordability stay open, as do capital depreciation, operating costs, risk frequency and surplus-sale procedures.
 
 ## 2. Values kept unchanged
 The 1 BVU per ration anchor; Dead Zone wages of 2, 3, 5, 8 and 12 BVU a day; agricultural yields and land values; the 25% landlord share; construction labor costs; facility costs; rents; equipment and kit values; household food requirements.
@@ -41,7 +43,7 @@ Units: 1 BVU = one ration (anchor); grain 1.3333 BVU a ration at catalogue price
 Agriculture, wages, food prices, property, construction and survival were checked for consistency (see `consistency` in the tool output): the units and the 266 and 365 day bases agree. The new inconsistencies are the tenant sizing (F20A assumes the household keeps the harvest, F22G takes 25%), and F23A's hirer provisions against F22D crew costs that count wages only.
 
 ## 6. Findings
-Existing and unchanged: **RF-70 stays blocking**; RF-21 to RF-24 (affordability), RF-25 and RF-28 stand; DR-11 (RF-56 to RF-61), DR-12 (RF-62 to RF-68) and DR-13 (RF-69 to RF-74) findings stand. **Wage-only household subsistence remains unresolved.** New in DR-26: RF-75 tenant sizing (F20A against F22G); RF-76 no rule for the availability and continuity of paid work (blocking for economic-system validation); RF-77 no rule for land or plot access for landless households; RF-78 F23A hirer provisions not reflected in F22D crew costs. Nothing is closed or downgraded because the design intent is now confirmed.
+Existing and unchanged: **RF-70 is closed as an accepted design decision (2026-12-09, Option A)**; RF-21 to RF-24 (affordability), RF-25 and RF-28 stand; DR-11 (RF-56 to RF-61), DR-12 (RF-62 to RF-68) and DR-13 (RF-69 to RF-74) findings stand. **Wage-only household subsistence remains unresolved.** New in DR-26: RF-75 tenant sizing (F20A against F22G); RF-76 no rule for the availability and continuity of paid work (blocking for economic-system validation); RF-77 no rule for land or plot access for landless households; RF-78 F23A hirer provisions not reflected in F22D crew costs. Nothing is closed or downgraded because the design intent is now confirmed.
 
 ## 7. Supplemental mechanisms
 Two unapproved mechanisms are compared in F20C. Neither is authorized.

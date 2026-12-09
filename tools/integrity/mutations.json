@@ -3083,10 +3083,10 @@
   "id": "M345",
   "file": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
   "op": "replace",
-  "old": "**RF-70 stays blocking**",
-  "new": "RF-70 is closed",
+  "old": "**RF-70 is closed as an accepted design decision (2026-12-09, Option A)**",
+  "new": "**RF-70 stays blocking**",
   "expect": "caught",
-  "desc": "RF-70 closed in F20B"
+  "desc": "RF-70 reverted to blocking in F20B"
  },
  {
   "id": "M346",
@@ -4037,8 +4037,8 @@
   "id": "M451",
   "file": "tools/integrity/labor_ledger.py",
   "op": "replace",
-  "old": "            if tot > QAVAIL + D(\"0.0001\"):",
-  "new": "            if tot > 10 * QAVAIL:",
+  "old": "if tot > lim + D(\"0.0001\"):",
+  "new": "if False and tot > lim + D(\"0.0001\"):",
   "expect": "caught",
   "desc": "ledger: overlapping assignments and quarter excess not detected"
  },
@@ -4046,10 +4046,10 @@
   "id": "M452",
   "file": "tools/integrity/labor_ledger.py",
   "op": "replace",
-  "old": "QAVAIL = PRODUCTIVE / 4 ",
+  "old": "QAVAIL = FIELD_CAP ",
   "new": "QAVAIL = PRODUCTIVE ",
   "expect": "caught",
-  "desc": "ledger: quarter availability equals the year"
+  "desc": "ledger: quarter ceiling equals the year (no per-quarter limit)"
  },
  {
   "id": "M453",
@@ -4334,10 +4334,10 @@
   "id": "M484",
   "file": "Development/Audits/RF70-ECONOMIC-RECONCILIATION-2026-12-09.md",
   "op": "replace",
-  "old": "RF-70 stays **blocking**",
-  "new": "RF-70 is **closed**",
+  "old": "RF-70 was **blocking** when this analysis was written",
+  "new": "RF-70 stays **blocking**",
   "expect": "caught",
-  "desc": "RF-70 doc status"
+  "desc": "RF-70 doc status reverted to blocking"
  },
  {
   "id": "M485",
@@ -4365,5 +4365,95 @@
   "new": "x",
   "expect": "not_applied",
   "desc": "CONTROL: replace with absent text must report NOT APPLIED"
+ },
+ {
+  "id": "M486",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "RESIDUAL = PRODUCTIVE - 4 * FIELD_CAP ",
+  "new": "RESIDUAL = D(0) ",
+  "expect": "caught",
+  "desc": "residual 0.48 day discarded"
+ },
+ {
+  "id": "M487",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "t2 = min(tend, max(D(0), FIELD_CAP - plant))",
+  "new": "t2 = tend / 2",
+  "expect": "caught",
+  "desc": "equal spring/summer tending split reintroduced"
+ },
+ {
+  "id": "M488",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "\"D-94B\": \"NOT approved 2026-12-09",
+  "new": "\"D-94B\": \"approved 2026-12-09",
+  "expect": "caught",
+  "desc": "D-94B recorded as approved"
+ },
+ {
+  "id": "M489",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "{\"id\": \"S7\", \"item\"",
+  "new": "{\"id\": \"S8\", \"item\"",
+  "expect": "caught",
+  "desc": "tending-allocation dependency S7 removed"
+ },
+ {
+  "id": "M490",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "lim = RESIDUAL if k == RES else QAVAIL",
+  "new": "lim = QAVAIL",
+  "expect": "caught",
+  "desc": "residual line limit removed"
+ },
+ {
+  "id": "M491",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "if r[\"quarter\"] == RES and r[\"field\"] > 0:",
+  "new": "if False and r[\"quarter\"] == RES and r[\"field\"] > 0:",
+  "expect": "caught",
+  "desc": "field days allowed on residual line"
+ },
+ {
+  "id": "M492",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "not automatically converted into cash income",
+  "new": "automatically converted into cash income",
+  "expect": "caught",
+  "desc": "F20A 9a: output presented as cash income"
+ },
+ {
+  "id": "M493",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "production comparison, not an income comparison",
+  "new": "income comparison",
+  "expect": "caught",
+  "desc": "F20A 9a: ratio presented as income"
+ },
+ {
+  "id": "M494",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "seven seasonal dependencies remain undefined (S1 to S7, S7 = tending allocation)",
+  "new": "six seasonal dependencies remain undefined (S1 to S6)",
+  "expect": "caught",
+  "desc": "RF-94 tending-allocation dependency S7 dropped from the register"
+ },
+ {
+  "id": "M495",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Closed (RF-70, 2026-12-09) |",
+  "new": "| Blocking (property chapters); blocks economic-system validation |",
+  "expect": "caught",
+  "desc": "RF-70 reopened as blocking (closure reverted)"
  }
 ]
