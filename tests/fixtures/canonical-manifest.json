@@ -1085,7 +1085,7 @@
   },
   {
    "path": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
-   "minBytes": 8369,
+   "minBytes": 8465,
    "headings": [
     "F18A — Lifestyle and Income Calibration",
     "0. Simple monthly model (Block 1 simplification, author direction 2026-12-09)",
@@ -2680,7 +2680,7 @@
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
-   "minBytes": 4814,
+   "minBytes": 5004,
    "headings": [
     "F22B — Property acquisition and operating costs (PROPOSED)",
     "1. What already exists and is reused unchanged",
@@ -2738,7 +2738,7 @@
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 31759,
+   "minBytes": 33403,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",
@@ -2755,7 +2755,8 @@
     "11. Author decision RF-08: Core and Signal Lost land quote (2026-12-09, Option A)",
     "12. N-2: residential upkeep and the household maintenance allowance (author direction 2026-12-09)",
     "13. Building materials basis (RF-57 and RF-98, author direction 2026-12-09)",
-    "14. Core lease accounting (RF-99, Option B, author direction 2026-12-09)"
+    "14. Core lease accounting (RF-99, Option B, author direction 2026-12-09)",
+    "16. Block 2: assigned basic living replaces standardized residential rent and affordability (author direction 2026-12-09)"
    ]
   },
   {

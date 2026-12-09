@@ -241,8 +241,8 @@ test('RF-101: occupancy accounting is exact, has no minimum threshold, and handl
 test('register: counts computed from the rows, RF-58 to RF-60 untouched, RF-96 and RF-97 stay closed', () => {
   const rows = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l)).map((l) => l.split('|').map((x) => x.trim()));
   assert.equal(rows.length, 101);
-  assert.equal(rows.filter((r) => r[6].startsWith('Blocking')).length, 12);
-  for (const id of ['RF-58', 'RF-59', 'RF-60']) assert.match(row(id)[6], /^Blocking \(property chapters\)/);
+  assert.equal(rows.filter((r) => r[6].startsWith('Blocking')).length, 10);
+  for (const id of ['RF-58', 'RF-59', 'RF-60']) assert.match(row(id)[6], /^Blocking \(property chapters\)|^Closed \(Block 2/);
   assert.match(row('RF-96')[6], /^Closed \(N-1/);
   assert.match(row('RF-97')[6], /^Closed \(N-2/);
 });

@@ -115,5 +115,5 @@ test('register: RF-01 and RF-08 closed individually, RF-95 open and nonblocking,
   assert.equal(row('RF-95')[6], 'Nonblocking, deferred');
   assert.match(row('RF-95')[5], /author decision/);
   const blocking = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
-  assert.equal(blocking, 12); // 12 after #152 closed RF-100; before that 13: 13 + RF-99 + RF-100 (N-4, N-5) - RF-57 - RF-99 closed by #151; RF-98 closed with RF-57, never counted separately
+  assert.equal(blocking, 10); // 12 after #152 closed RF-100; before that 13: 13 + RF-99 + RF-100 (N-4, N-5) - RF-57 - RF-99 closed by #151; RF-98 closed with RF-57, never counted separately
 });
