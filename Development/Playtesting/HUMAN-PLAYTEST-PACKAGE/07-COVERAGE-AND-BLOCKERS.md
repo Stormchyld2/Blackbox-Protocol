@@ -27,7 +27,7 @@
 |---|---|---|
 | RF-103 | No approved mass per ration unit, per quart of contents, or for local items without a catalogue mass | Drill uses only catalogue and sale-unit masses; contents written as "RF-103 limit"; never estimated |
 | RF-104 | F19A animal water (horse 4 units) not reconciled with the one-quart planning unit | Observation point C2.6 only |
-| RF-105 | GM-09 line 22 and F28 lines 240 and 533 still say Standard uses ticks; the governing rule is the whole-day lookup | The package uses the whole-day lookup; GM notes the conflict if a participant reads the older text |
+| RF-105 | Corrected 2026-12-09 (wording only): GM-09 and F28 now describe the Standard whole-day lookup. The Quick Start and Casual labels and some historical notes may still say ticks | The package uses the whole-day lookup; the GM notes any older tick wording a participant reads |
 | RF-12 | Dead Zone food conversions are Proposed | Not used as rules; observation only |
 | Proposed | F19A, F19C, F19D, F20A, F23A, F28A are Proposed and off | Not exercised |
 | No human evidence | C5b recovery pacing, C9a low-HP lethality, S3c Dead Zone starting advantage are open | Items A2.4, A2.2 and C1.2 collect evidence for them; the result is not a verdict |

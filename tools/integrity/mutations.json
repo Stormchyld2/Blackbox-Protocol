@@ -5536,5 +5536,32 @@
   "new": "and one quart weighs 2 lb.",
   "expect": "caught",
   "desc": "RF-103: water planning unit invents a mass"
+ },
+ {
+  "id": "M596",
+  "file": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
+  "op": "replace",
+  "old": "Standard uses the whole-day lookup (a category's counted days; half a ration or more counts as supplied; DESIGN-NOTES 7.3);",
+  "new": "Standard uses integer half-day ticks (two ticks per shortage day);",
+  "expect": "caught",
+  "desc": "RF-105: GM-09 restores the obsolete Standard tick wording"
+ },
+ {
+  "id": "M597",
+  "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+  "op": "replace",
+  "old": "| Whole-day shortage lookup |",
+  "new": "| Integer shortage ticks |",
+  "expect": "caught",
+  "desc": "RF-105: F28 matrix restores Standard integer shortage ticks"
+ },
+ {
+  "id": "M598",
+  "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+  "op": "replace",
+  "old": "the whole-day lookup (DESIGN-NOTES 7.3) and protected stamina rules govern",
+  "new": "current shortage ticks and protected stamina rules govern",
+  "expect": "caught",
+  "desc": "RF-105: F28 inventory restores current shortage ticks"
  }
 ]

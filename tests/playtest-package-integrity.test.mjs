@@ -74,7 +74,7 @@ test('RF-103 and RF-104 limits are recorded and no mass is invented', () => {
   assert.match(c, /RF-104/);
   assert.match(c, /does not estimate/);
   const reg = read('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md');
-  assert.match(reg, /^\| RF-105 \|.*Nonblocking, deferred \|$/m);
+  assert.match(reg, /^\| RF-105 \|.*(Nonblocking, deferred|Closed \(RF-105, 2026-12-09\)) \|$/m);
 });
 
 test('no classified history terms appear in the package', () => {

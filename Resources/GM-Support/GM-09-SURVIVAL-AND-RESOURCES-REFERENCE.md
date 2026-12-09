@@ -19,7 +19,7 @@ GM declares altered demand before the interval when fictional conditions justify
 Count inventory **once**: ownership in F17, consumption in F20, production/repair in F21–F22. Identify finite, renewable, recoverable, manufacturable and environmental sources. No automatic replenishment.
 
 ## Deprivation quick reference — approved, playtest required
-Use the following thresholds in all modes; Standard uses integer half-day ticks (two ticks per shortage day); Advanced/Simulation use fractional counters.
+Use the following thresholds in all modes; Standard uses the whole-day lookup (a category's counted days; half a ration or more counts as supplied; DESIGN-NOTES 7.3); Advanced/Simulation use fractional counters.
 
 | Condition | Water shortage counter | Food shortage counter | Effect |
 |---|---:|---:|---|
