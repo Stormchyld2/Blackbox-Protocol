@@ -221,3 +221,7 @@ The 2011–2026 corporate framework in [05A](../Core/05A-CORPORATE-HISTORY-IN-DE
 ### GE05.5 — Orion and the January 2026 synthesis
 
 [05A](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) supplies the defunct contractor and ordinary procurement context. [HW-07](../Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) supplies the mixed record quality and unresolved public status in January 2026. The manuscript leaves the contractor unnamed, assigns no culpability and keeps the closing synthesis within public knowledge at the Core-era opening.
+
+### GE05.6 — Editorial depth and public-scope review
+
+Expanded the pandemic, civilian review, sovereignty, Greybridge, municipal demonstrations and Orion entries with event context, consequences and a historical significance section for each. The pandemic's public corporate context follows Part V of 05A. The institutional examples explain implications of the cited public findings rather than assigning new outcomes to named institutions or jurisdictions. The January 2026 synthesis remains within the public record and leaves Orion unresolved.
