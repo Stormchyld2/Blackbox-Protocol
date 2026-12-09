@@ -1105,6 +1105,55 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Added by CICA Block 3 (2026-12-06): documented disclosure exceptions and under-review register; internal."
+    },
+    {
+      "path": "History/Shared/REGIONS-AND-SETTLEMENTS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
+    },
+    {
+      "path": "History/Reference/CORPORATE-AND-RETAIL-GUIDE.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
+    },
+    {
+      "path": "History/Reference/ORGANIZATIONS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
+    },
+    {
+      "path": "History/Reference/H05-GEOGRAPHIC-ASSIGNMENT-REGISTER.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
+    },
+    {
+      "path": "History/Reference/H05-G04-FACTION-FOUNDING-DATES.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
+    },
+    {
+      "path": "History/Reference/H05-G05-FACTION-LEADERSHIP-PROPOSAL.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
+    },
+    {
+      "path": "History/Reference/GLOBAL-STRESS-DOCTRINE.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reference; section-level disclosure and era review required. No raw publication."
     }
   ]
 }
