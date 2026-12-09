@@ -1,5 +1,7 @@
 <!-- Reference copy; original source remains authoritative: World/Setting/CORPORATE-AND-RETAIL-GUIDE.md; source blob f23e1cf6b8031c70f83895a13d9e069927a42f26. Original approval and disclosure status retained. Not an independent rules or publication authority. -->
 
+**Status:** Reference-only copy; source document retains approval authority.
+
 # Corporate powers, retailers and marketplace development guide
 
 Date: 2026-11-25. Status: approved creative direction and retailer histories; detailed mechanics and implementation remain pending. Companion to ORGANIZATIONS.md, EQUIPMENT-CATALOGUE.md, F17 Equipment and Inventory, F18 Economics and Trade, F23 factions and F24 Persistent World Simulation. This guide does not override existing mechanical rules.
