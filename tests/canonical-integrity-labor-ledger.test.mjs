@@ -18,7 +18,10 @@ test('the 40% household work is charged exactly once and the budget is 159.6 a m
   assert.equal(PROD.toFixed(1), '159.6');
   assert.equal(d.authority.productiveDays, '159.6');
   assert.equal(d.authority.householdWorkPerWorker, '106.4');
-  assert.equal(d.authority.quarterAvailability, '39.90');
+  assert.equal(d.authority.quarterCeiling, '39.78');
+  assert.equal(d.authority.residualDays, '0.48'); // 159.6 - 4 x 39.78, displayed, not discarded and not a capacity increase
+  assert.equal(d.authority.quarterAvailability, undefined); // no 39.9 convention
+  for (const x of S) for (const w of Object.values(x.workers)) for (const v of Object.values(w.quarters)) assert.notEqual(v, '39.90');
   assert.equal(d.authority.growingQuarterFieldLimit, '39.78');
   assert.notEqual(d.authority.productiveDays, (USABLE * 0.6 * 0.6).toFixed(1)); // not applied twice
   for (const s of S) assert.equal(s.productiveDaysPerWorker, '159.6');
@@ -41,8 +44,10 @@ test('quarterly conservation and reconciliation with the annual totals', () => {
   for (const s of S) {
     for (const [name, w] of Object.entries(s.workers)) {
       const qs = Object.values(w.quarters).map(n);
-      assert.equal(qs.length, 4, `${s.label} ${name} quarters`);
-      for (const x of qs) assert.ok(x <= PROD / 4 + 0.005, `${s.label} ${name} quarter ${x}`);
+      assert.deepEqual(Object.keys(w.quarters).sort(), ['1', '2', '3', '4', 'R'], `${s.label} ${name} quarters and residual line`);
+      for (const k of ['1', '2', '3', '4']) assert.ok(n(w.quarters[k]) <= 39.78 + 0.005, `${s.label} ${name} quarter ${k}`);
+      assert.ok(n(w.quarters.R) <= 0.48 + 0.005, `${s.label} ${name} residual line`);
+      assert.ok(n(w.annual) <= PROD + 0.005, `${s.label} ${name} annual budget`);
       near(qs.reduce((a, b) => a + b, 0), n(w.annual), `${s.label} ${name} quarters sum to annual`);
     }
     for (const r of s.ledgerRows) {
@@ -89,9 +94,11 @@ test('insufficient acreage, insufficient employment and partial labor', () => {
 
 test('defective ledgers are all detected (266 paid days, double household work, overlap, quarter excess, annual mismatch, unsupported production, retroactive work, employment availability)', () => {
   const det = d.defects.detected;
-  assert.equal(Object.keys(det).length, 10);
+  assert.equal(Object.keys(det).length, 12);
   for (const [k, v] of Object.entries(det)) assert.equal(v, true, k);
   assert.match(d.defects.messages['266 paid days despite the 159.6-day limit'].join(' '), /266\.00 days assigned against 159\.6 productive days/);
+  assert.match(d.defects.messages['residual line above 0.48 day'][0], /residual line: 2\.00 days assigned against 0\.48 available/);
+  assert.match(d.defects.messages['field days on the residual line'].join(' '), /field days on the residual line/);
   assert.match(d.defects.messages['household work charged twice'][0], /charged 212\.8 days, it is charged once at 106\.4/);
   assert.match(d.defects.messages['annual declared different from the quarters'][0], /declared annual total 100 differs/);
 });
@@ -112,25 +119,67 @@ test('D-94A: labor counts in the quarter performed; late days credit nothing ear
   assert.equal(w.reduce((t, x) => t + n(x.required), 0).toFixed(1), '29.3');
   assert.equal(w[0].required, '8.80'); assert.equal(w[1].required, '7.67'); assert.equal(w[2].required, '5.61'); assert.equal(w[3].required, '7.24');
   for (const x of w) assert.equal(x.credited, x.required);
-  assert.equal(d.seasonal.missing.length, 6);
+  assert.equal(d.seasonal.missing.length, 7);
+  assert.equal(d.seasonal.missing[6].id, 'S7'); // tending allocation stays an unresolved RF-94 dependency
   assert.match(d.seasonal.decisions['D-94A'], /approved 2026-12-09 with qualifications and implemented/);
-  assert.match(d.seasonal.decisions['D-94B'], /^not recorded/);
-  assert.match(d.seasonal.decisions['D-94C'], /^recorded only as far as it confirms F20A/);
+  assert.match(d.seasonal.decisions['D-94B'], /^NOT approved/);
+  assert.match(d.seasonal.decisions['D-94C'], /^NOT approved as a convention/);
   assert.match(f20d, /## 16\. Seasonal labor decisions \(D-94A, D-94B, D-94C; 2026-12-09\)/);
-  assert.match(f20d, /\*\*D-94B \(not recorded; authorization requested\)\.\*\*/);
-  assert.match(f20d, /\*\*RF-94 stays open and nonblocking\*\* until S1 to S6 are resolved/);
+  assert.match(f20d, /\*\*D-94B \(not approved, 2026-12-09\)\.\*\*/);
+  assert.match(f20d, /\*\*RF-94 stays open and nonblocking\*\* until S1 to S7 are resolved/);
   for (const c of d.lateCredit) assert.ok(f20d.includes(`| ${c.case} | ${c.supportedFraction} | ${c.annualRuleFraction} | ${c.lateCreditDaysUnderAnnualRule} |`), c.case);
 });
 
 test('RF-70 effect is reported, RF-70 and RF-86 findings, and the written scenario table equals the tool', () => {
   assert.equal(d.rf70.equalDayRatioNet, '24.9');
   assert.equal(d.rf70.equalDayRatioTenant, '18.7');
-  assert.match(d.rf70.effect, /disparity is unchanged and RF-70 stays blocking/);
+  assert.match(d.rf70.effect, /disparity is unchanged; RF-70 was accepted 2026-12-09 as an economic design decision/);
   for (const s of S) assert.ok(f20d.includes(`| ${s.paidDays} | ${s.agriculturalDays} | ${s.otherProductiveDays} | ${s.totalAllocatedLabor} | ${s.availableAcres} / ${s.cultivatedAcres} | ${s.supportedProductionNet} | ${s.wageIncomeBVU} | ${s.foodRequired} | ${s.foodProduced} | ${s.foodPurchased} | ${s.surplusOrDeficit} |`), s.label);
   assert.match(f20d, /## 14\. Affordability on the shared labor budget \(RF-86 correction, 2026-12-09\)/);
   assert.match(f20d, /## 15\. Quarterly labor ledger \(RF-94, 2026-12-09\)/);
   assert.equal(d.inventory.filter((x) => x.corrected).length, 6);
   assert.equal(d.inventory.length, 9);
   const row = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} |`));
-  assert.match(row('RF-70'), /Blocking/);
+  assert.match(row('RF-70'), /Closed \(RF-70, 2026-12-09\)/);
+});
+
+test('RF-70 Option A and the RF-94 clarifications (2026-12-09): wording, no income claim, no unsupported split, statuses', () => {
+  const f20a = readFileSync('Rules/World-Systems/F20A-Agricultural-Production-Procedure.md', 'utf8');
+  const f20b = readFileSync('Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md', 'utf8');
+  for (const t of [f20a.slice(f20a.indexOf('## 9a.'), f20a.indexOf('## 10.')), f20b]) {
+    assert.match(t, /primarily supports (\*\*)?household subsistence(\*\*)?/);
+    assert.match(t, /established settlement and GM procedures/);
+    assert.match(t, /not automatically converted into cash income/);
+    assert.match(t, /applicable existing wage and employment procedures/);
+    assert.match(t, /production comparison, not an income comparison/);
+    assert.match(t, /(does not guarantee profit|guarantee profit)/);
+    assert.match(t, /cannot always be sold/);
+    assert.match(t, /24\.9/); assert.match(t, /18\.7/);
+  }
+  // ratios keep their definition and the values are unchanged
+  assert.equal(d.rf70.equalDayRatioNet, '24.9'); assert.equal(d.rf70.equalDayRatioTenant, '18.7');
+  assert.equal(W, 2); assert.equal(d.authority.level1Wage, '2'); assert.equal(d.authority.tenantShare, '0.25'); assert.equal(d.authority.productiveDays, '159.6');
+  assert.match(d.unchanged, /no wage, yield, price/);
+  // no seasonal split was introduced; D-94B and D-94C are not approved; RF-94 stays open
+  const dec = JSON.stringify(d.seasonal.decisions);
+  assert.ok(!/equal halves|half in each|0\.5 each|equal split is/.test(dec));
+  assert.match(f20d, /there is no 39\.9 convention/); assert.ok(!/ceiling for all productive days in a quarter/.test(f20d));
+  assert.match(f20d, /none, 50\/50 or any other percentage, is introduced/);
+  assert.match(f20d, /residual line/);
+  for (const s of S) for (const r of s.ledgerRows.filter((x) => x.quarter === 'R')) assert.equal(n(r.field), 0);
+  const row = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} |`));
+  assert.match(row('RF-94'), /Nonblocking, deferred \|$/);
+  assert.match(row('RF-94'), /S1 to S7/);
+  for (const id of ['RF-58', 'RF-62', 'RF-64']) assert.match(row(id), /Blocking/);
+  assert.match(row('RF-70'), /not income, cash earnings or realized profit/);
+  assert.match(row('RF-70'), /capital depreciation, operating costs, risk frequency and surplus-sale procedures remain unresolved/);
+});
+
+test('tending is placed without a declared split: all of it that the quarter ceiling allows in spring, the rest in summer', () => {
+  const s3 = d.scenarios['3 farming-only household'];
+  const t = { 2: 0, 3: 0 };
+  for (const r of s3.ledgerRows) if (r.quarter === 2 || r.quarter === 3) t[r.quarter] += n(r.activities.tend || 0);
+  near(t[2], 7.67, 'tending in spring (all of the window; 7.67 + 8.80 planting is under 39.78)');
+  assert.ok(t[3] < 0.005, 'no tending is moved to summer by a split');
+  assert.ok(d.seasonal.implementedButNotInF20AText.some((x) => /not approved \(D-94B, S7\)/.test(x)));
 });

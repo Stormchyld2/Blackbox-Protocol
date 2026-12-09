@@ -82,7 +82,7 @@ test('F22G section 10 records the decision, the figures and the limits', () => {
 test('DR-13 and RF-69 to RF-74 are recorded with their classes', () => {
   assert.match(reg, /DR-13[^\n]*Author decision: approved provisionally 2026-12-09, Option B; the 25% share is an unsourced adjustable assumption; not validated, reconciled or publication-ready/);
   const B = /Blocking \(property chapters\); blocks economic-system validation \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 69: N, 70: B, 71: N, 72: N, 73: N, 74: N };
+  const cls = { 69: N, 70: /Closed \(RF-70, 2026-12-09\) \|$/, 71: N, 72: N, 73: N, 74: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);

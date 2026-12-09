@@ -2591,7 +2591,7 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 17667,
+   "minBytes": 18631,
    "headings": [
     "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method, shortage handling and livestock structure approved 2026-12-08; biological and food-energy values PROPOSED, revision 5)",
     "1. Units",
@@ -2607,12 +2607,13 @@
     "7. Eras",
     "8. Reference scenarios (from `tools/integrity/agri_model.py`)",
     "9. What this shows, and does not show",
+    "9a. Output-to-wage comparison and what production means (approved 2026-12-09, RF-70 Option A)",
     "10. Open decisions for the creator"
    ]
   },
   {
    "path": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
-   "minBytes": 5642,
+   "minBytes": 6661,
    "headings": [
     "F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation",
     "1. Economic design intent (approved setting)",
@@ -2639,7 +2640,7 @@
   },
   {
    "path": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
-   "minBytes": 28498,
+   "minBytes": 29130,
    "headings": [
     "F20D Dead Zone Household Food Production Procedure",
     "1. Time period and units",

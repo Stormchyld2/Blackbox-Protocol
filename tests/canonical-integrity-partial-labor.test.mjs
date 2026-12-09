@@ -59,7 +59,7 @@ test('one worker day serves one use and over-assignment is rejected', () => {
   assert.match(s.rejection[0], /356\.4 days against 266 usable days/);
 });
 
-test('documentation and registers record the approved rule and keep RF-70 blocking (RF-86 closed later the same day)', () => {
+test('documentation and registers record the approved rule and record RF-70 as closed (RF-86 closed later the same day)', () => {
   assert.match(doc, /## 13\. Partial labor and competencies \(RF-87 and RF-90, approved 2026-12-09\)/);
   assert.match(doc, /Yield per acre is \*\*not\*\* reduced a second time/);
   assert.match(doc, /apply to GM-adjudicated agricultural tasks only/);
@@ -68,7 +68,7 @@ test('documentation and registers record the approved rule and keep RF-70 blocki
   assert.match(row('RF-87'), /Closed \(RF-87 decision, 2026-12-09\)/);
   assert.match(row('RF-90'), /Closed \(RF-90 decision, 2026-12-09\)/);
   assert.match(row('RF-94'), /Nonblocking, deferred/);
-  assert.match(row('RF-70'), /Blocking/);
+  assert.match(row('RF-70'), /Closed \(RF-70, 2026-12-09\)/);
   assert.match(row('RF-86'), /Closed \(RF-86, 2026-12-09\)/);
   for (const id of ['RF-87', 'RF-90', 'RF-94']) assert.equal(row(id).split('|').length, 8);
   assert.match(doc, /\*\*Approved 2026-12-09; see section 13\.\*\*/);

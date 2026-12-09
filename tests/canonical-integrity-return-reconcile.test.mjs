@@ -88,7 +88,7 @@ test('rations and BVU conversions: the anchor is 1 BVU a ration, retail price en
   assert.match(x8.note, /x0\.040/);
 });
 
-test('risk, wage and labor sensitivities and the decision matrix; RF-70 stays blocking and nothing is changed', () => {
+test('risk, wage and labor sensitivities and the decision matrix; RF-70 is closed (Option A) and nothing is changed', () => {
   const byId = (i) => d.explanations.find((e) => e.id === i);
   near(byId('X6').ownerRatio, n(d.ratios.ownerNetOverWage) * 0.6, 'unfavorable', 0.1);
   near(byId('X7').ownerRatio, n(d.ratios.ownerNetOverWage) * 0.2, 'failure', 0.1);
@@ -99,10 +99,10 @@ test('risk, wage and labor sensitivities and the decision matrix; RF-70 stays bl
   assert.match(doc, /\*\*No wage, yield, food price, tenant share, land value, labor figure or construction cost was changed\.\*\*/);
   for (const o of ['A. Preserve all values', 'B. Add indirect farm labor', 'C. Raise the level 1 wage', 'D. Re-anchor the ration', 'E. Charge capital and risk']) assert.ok(doc.includes(`**${o}`), o);
   assert.match(doc, /\*\*Recommendation\.\*\* Option A/);
-  assert.match(doc, /RF-70 stays \*\*blocking\*\*/);
+  assert.match(doc, /RF-70 was \*\*blocking\*\* when this analysis was written; the author approved Option A on 2026-12-09/);
   for (const e of d.explanations.filter((x) => x.ownerRatio)) assert.ok(doc.includes(`| ${e.id} ${e.explanation} | ${e.ownerRatio} |`), e.id);
   const row = rf.find((l) => l.startsWith('| RF-70 |'));
   assert.match(row, /reconciled 2026-12-09 \(RF70-ECONOMIC-RECONCILIATION-2026-12-09\.md, return_reconcile\.py\)/);
-  assert.match(row, /Blocking \(property chapters\); blocks economic-system validation \|$/);
+  assert.match(row, /Closed \(RF-70, 2026-12-09\) \|$/);
   assert.match(rf.find((l) => l.startsWith('| RF-86 |')), /Closed \(RF-86, 2026-12-09\)/);
 });

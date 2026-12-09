@@ -19,13 +19,13 @@ test('the final audit report matches the machine facts and declares nothing comp
   assert.deepEqual(a.disclosure.pathLeaks, []);
 });
 
-test('finding counts in the report equal the register and RF-70 stays blocking and RF-86 is closed', () => {
+test('finding counts in the report equal the register and RF-70 and RF-86 are closed', () => {
   assert.match(doc, new RegExp(`${rows.length} rows; ${cls('Blocking')} blocking, ${cls('Nonblocking')} nonblocking deferred, ${cls('Dependent')} dependent on human playtest, ${cls('Closed')} closed by decision`));
   assert.match(doc, new RegExp(`${cls('Blocking')} blocking findings`));
   for (const r of rows.filter((x) => x[6].startsWith('Blocking'))) assert.ok(doc.includes(r[1]), `${r[1]} missing from the report`);
-  assert.ok(rows.find((r) => r[1] === 'RF-70')[6].startsWith('Blocking'));
+  assert.ok(rows.find((r) => r[1] === 'RF-70')[6].startsWith('Closed (RF-70'));
   assert.ok(rows.find((r) => r[1] === 'RF-86')[6].startsWith('Closed (RF-86'));
-  assert.match(doc, /RF-70 stays blocking by the author's instruction\. RF-86 was blocking when this report was written and was closed on 2026-12-09/);
+  assert.match(doc, /RF-70 was blocking when this report was written and was closed on 2026-12-09 as an accepted economic design decision \(Option A\)\. RF-86 was blocking when this report was written and was closed on 2026-12-09/);
 });
 
 test('the report records the DR-25 and DR-17 outcomes (DR-25 later applied by addendum)', () => {

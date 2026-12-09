@@ -20,9 +20,11 @@ USABLE = LB.USABLE                      # 266
 HOUSEHOLD_WORK = LB.CHORES              # 106.4 a working member (RF-93)
 PRODUCTIVE = USABLE - HOUSEHOLD_WORK    # 159.6
 MAINT = LB.MAINT                        # 60 a household
-QAVAIL = PRODUCTIVE / 4                 # quarter availability: the annual productive days divided by four quarters
 FIELD_CAP = LB.QCAP                     # F20A: about 40 (39.78) field-days a worker in each growing quarter
+QAVAIL = FIELD_CAP                      # D-94C: no 39.9 convention; a quarter's ceiling is F20A's 39.78 (about 39.8)
+RESIDUAL = PRODUCTIVE - 4 * FIELD_CAP   # D-94C: 0.48 day of the annual 159.6 that F20A's quarter figure does not reach; shown as its own line, never discarded
 QUARTERS = (1, 2, 3, 4)
+RES = "R"                               # ledger line for the displayed residual (annual capacity not assigned to a quarter)
 W1 = LB.W1
 PRICE = LB.PRICE
 NEED_PERSON_YEAR = D(365)
@@ -58,11 +60,14 @@ def windows(acres):
 
 
 def on_time_plan(acres, completion=D(1)):
-    """How a household that performs its work on time happens to spread it: planting and grain harvest in their quarters; the tending requirement is performed
-    half in each of its two quarters purely as a performance choice (the requirement itself is the whole two-quarter window)."""
+    """How a household that performs its work on time happens to spread it. F20A states no seasonal allocation of tending (D-94B not approved), so no split is
+    declared: planting and grain harvest fall in their quarters, and tending is placed only as far as the quarter ceiling allows (spring first, the remainder in
+    summer). That placement is arithmetic of the ceiling, not a rule; the requirement itself is the whole two-quarter window."""
     w = {x["id"]: x["required"] * D(completion) for x in windows(acres)}
     ids = list(w)
-    return {1: {}, 2: {"plant": w[ids[0]], "tend": w[ids[1]] / 2}, 3: {"tend": w[ids[1]] / 2, "harvest": w[ids[2]]}, 4: {"harvest": w[ids[3]]}}
+    plant, tend, grain, late = w[ids[0]], w[ids[1]], w[ids[2]], w[ids[3]]
+    t2 = min(tend, max(D(0), FIELD_CAP - plant))
+    return {1: {}, 2: {"plant": plant, "tend": t2}, 3: {"tend": tend - t2, "harvest": grain}, 4: {"harvest": late}}
 
 
 def place(worker, field_by_q, other, paid):
@@ -72,16 +77,18 @@ def place(worker, field_by_q, other, paid):
     tot = {k: sum(acts[k].values(), D(0)) for k in QUARTERS}
     free = {k: QAVAIL - tot[k] for k in QUARTERS}
     rows = {k: {"worker": worker, "quarter": k, "field": tot[k], "act": dict(acts[k]), "other": D(0), "paid": D(0)} for k in QUARTERS}
+    rows[RES] = {"worker": worker, "quarter": RES, "field": D(0), "act": {}, "other": D(0), "paid": D(0)}
+    free[RES] = RESIDUAL
     unplaced = {"other": D(0), "paid": D(0)}
     for kind, days in (("other", D(other)), ("paid", D(paid))):
         left = days
-        for k in QUARTERS:
+        for k in QUARTERS + (RES,):
             take = max(D(0), min(left, free[k]))
             rows[k][kind] += take
             free[k] -= take
             left -= take
         unplaced[kind] = left
-    return [rows[k] for k in QUARTERS], unplaced
+    return [rows[k] for k in QUARTERS + (RES,)], unplaced
 
 
 def reconcile(rows, declared_annual=None, household_work=None):
@@ -97,6 +104,8 @@ def reconcile(rows, declared_annual=None, household_work=None):
             w[k] += r[k]
         if min(r["field"], r["other"], r["paid"]) < 0:
             errors.append(f"{r['worker']} Q{r['quarter']}: negative days")
+        if r["quarter"] == RES and r["field"] > 0:
+            errors.append(f"{r['worker']}: field days on the residual line")
         if r["quarter"] == 1 and r["field"] > 0:
             errors.append(f"{r['worker']} Q1: field work in winter")
         if r["field"] > FIELD_CAP + D("0.0001"):
@@ -104,8 +113,9 @@ def reconcile(rows, declared_annual=None, household_work=None):
     for name, w in workers.items():
         w["annual"] = w["field"] + w["other"] + w["paid"]
         for k, tot in w["quarters"].items():
-            if tot > QAVAIL + D("0.0001"):
-                errors.append(f"{name} Q{k}: {q(tot, '0.01')} days assigned against {q(QAVAIL, '0.01')} available")
+            lim = RESIDUAL if k == RES else QAVAIL
+            if tot > lim + D("0.0001"):
+                errors.append(f"{name} {'residual line' if k == RES else 'Q' + str(k)}: {q(tot, '0.01')} days assigned against {q(lim, '0.01')} available")
         if w["annual"] > PRODUCTIVE + D("0.0001"):
             errors.append(f"{name}: {q(w['annual'], '0.01')} days assigned against {q(PRODUCTIVE)} productive days")
         if abs(sum(w["quarters"].values()) - w["annual"]) > D("0.0000001"):
@@ -207,7 +217,7 @@ def household(label, persons, workers, acres_cult, acres_avail, employment_days,
            "supportedFraction": sup["supportedFraction"], "supportedAcres": sup["supportedAcres"], "supportedProductionNet": q(prod), "tenantObligation": q(obligation), "wageIncomeBVU": q(wages),
            "foodRequired": q(need), "foodProduced": q(prod - obligation), "foodPurchased": q(bought), "foodAvailable": q(food), "surplusOrDeficit": q(food - need),
            "workers": {n: {"annual": q(w["annual"], "0.01"), "field": q(w["field"], "0.01"), "other": q(w["other"], "0.01"), "paid": q(w["paid"], "0.01"),
-                           "quarters": {str(k): q(v, "0.01") for k, v in sorted(w["quarters"].items())}} for n, w in ws.items()},
+                           "quarters": {str(k): q(v, "0.01") for k, v in sorted(w["quarters"].items(), key=lambda kv: str(kv[0]))}} for n, w in ws.items()},
            "quarterDetail": {k: v for k, v in sup.items() if k != "_f"}, "ledgerRows": [{"worker": r["worker"], "quarter": r["quarter"], "field": q(r["field"], "0.01"), "activities": {a: q(v, "0.01") for a, v in r.get("act", {}).items()}, "other": q(r["other"], "0.01"), "paid": q(r["paid"], "0.01")} for r in rows],
            "errors": errors, "withinBudget": not errors}
     out["_rows"] = rows
@@ -267,20 +277,21 @@ def seasonal_inventory():
         "RF-87 (approved): production is limited to the acreage the completed field labor supports; yield per supported acre is never reduced a second time",
         "F20D 2 and 11: each member's household work is charged once, paid, field and other days draw on the remaining 159.6, no day counts twice"],
         "implementedButNotInF20AText": [
-        "the tool splits tending between spring and summer in equal halves (agri_model.labor_by_quarter); F20A states only 'tend 20 to 30%' and 'spring plants and tends; summer tends'",
+        "agri_model.labor_by_quarter (peak-quarter capacity, RF-87) divides tending equally between spring and summer; this is a tool convention for the peak-quarter check only and is not approved (D-94B, S7); F20A states only 'tend 20 to 30%' and 'spring plants and tends; summer tends'",
         "harvest labor falls in the quarter of the crop's harvest (grain summer, potatoes and beans autumn)"],
         "missing": [
         {"id": "S1", "item": "deadline semantics: whether field days completed after the quarter in which an activity is required still count toward that activity (or toward earlier production)", "effect": "the approved annual rule credits late days; no rule fixes a deadline"},
         {"id": "S2", "item": "how a missed quarter affects the crop (lost area, lost yield or nothing); the only approved effect of missed labor is the supported-area rule on annual totals", "effect": "no seasonal yield penalty exists and none was invented"},
         {"id": "S3", "item": "crop-specific planting and harvest windows within a quarter", "effect": "none defined; the quarter is the finest unit"},
         {"id": "S4", "item": "how non-field productive days (paid, maintenance, crafting) are distributed over quarters", "effect": "not defined; the ledger takes the GM's assignment and checks only capacity"},
-        {"id": "S5", "item": "quarterly availability of a member: F20A gives 39.8 for a 91-day quarter (four quarters sum to 159.1 days) while the annual figure is 159.6 for 365 days", "effect": "0.5 day a year; the ledger uses 159.6 / 4 = 39.9 for total availability and keeps 39.8 as the field limit"},
-        {"id": "S6", "item": "whether unused days in one quarter carry to another", "effect": "no carry exists; the ledger does not allow it"}],
-        "decisions": {"D-94A": "approved 2026-12-09 with qualifications and implemented: labor counts in the quarter performed; supported fraction is the least completion across established requirement windows; quarters or periods with no requirement never reduce it; no equal quarterly requirement, calendar, multiplier or yield penalty is created", "D-94B": "not recorded: the equal split of tending between spring and summer is an implementation convention that F20A does not state, so stating it would add a numerical split; authorization requested (D-94A does not use it: tending is one two-quarter window)", "D-94C": "recorded only as far as it confirms F20A: 159.6 annual productive days, about 40 (39.8) field-days in a growing quarter, no carry of unused days; the derived 39.9 total days a quarter is a convention introduced 2026-12-09 and is awaiting confirmation"},
+        {"id": "S5", "item": "quarterly availability of a member: F20A gives 39.8 for a 91-day quarter (four quarters sum to 159.1 days) while the annual figure is 159.6 for 365 days", "effect": "0.48 day a year (159.6 less four quarters of 39.78); D-94C: no 39.9 convention and no rounding rule; a quarter holds at most 39.78 days and the 0.48 is a separate displayed residual line that is neither discarded nor added to capacity"},
+        {"id": "S6", "item": "whether unused days in one quarter carry to another", "effect": "no carry exists; the ledger does not allow it"},
+        {"id": "S7", "item": "seasonal allocation of tending between spring and summer (D-94B not approved): F20A states 'tend 20 to 30%' and that spring plants and tends and summer tends, with no division", "effect": "no split, 50/50 or otherwise, is canonical; tending is one two-quarter window and the ledger fills spring up to the quarter ceiling and the rest in summer only as arithmetic"}],
+        "decisions": {"D-94A": "approved 2026-12-09 with qualifications and implemented: labor counts in the quarter performed; supported fraction is the least completion across established requirement windows; quarters or periods with no requirement never reduce it; no equal quarterly requirement, calendar, multiplier or yield penalty is created", "D-94B": "NOT approved 2026-12-09: F20A does not establish an equal spring/summer tending split; no 50/50 or other percentage is introduced; the missing seasonal allocation rule stays an unresolved RF-94 dependency (S7)", "D-94C": "NOT approved as a convention 2026-12-09: 39.9 days a quarter is not canonical; annual productive budget 159.6, the 39.8 (39.78) field ceiling and no carry are kept; no new rounding convention; the 0.48 residual is displayed as its own line and reconciled, creating or discarding no capacity; quarterly allocations never exceed the annual budget"},
         "decisionProposals": [
         {"id": "D-94A", "question": "May field days completed after the quarter in which the work is required support earlier production?", "smallestProposal": "No: days count toward the quarter in which they are performed; supported fraction is the least quarter completion; no new number is needed because the per-quarter requirements already exist; deadlines and penalties stay undefined", "status": "unadopted, needs author decision"},
-        {"id": "D-94B", "question": "Confirm the equal split of tending between spring and summer", "smallestProposal": "State it in F20A as an assumption (it is already implemented)", "status": "unadopted"},
-        {"id": "D-94C", "question": "Confirm the quarterly availability convention", "smallestProposal": "annual 159.6 divided by four (39.9) for total days, 39.8 for field days", "status": "unadopted"}]}
+        {"id": "D-94B", "question": "Confirm the equal split of tending between spring and summer", "smallestProposal": "none", "status": "not approved; dependency S7 retained"},
+        {"id": "D-94C", "question": "Confirm the quarterly availability convention", "smallestProposal": "none", "status": "not approved; 159.6 annual, 39.78 quarter ceiling, 0.48 residual displayed"}]}
 
 
 def defects():
@@ -294,6 +305,8 @@ def defects():
     out["annual declared different from the quarters"] = reconcile([row("A", 1, paid=20), row("A", 2, paid=20)], declared_annual={"A": "100"})[1]
     out["winter field work"] = reconcile([row("A", 1, field=5)])[1]
     out["field days above the growing-quarter limit"] = reconcile([row("A", 2, field=40)])[1]
+    out["residual line above 0.48 day"] = reconcile([row("A", RES, paid=2)])[1]
+    out["field days on the residual line"] = reconcile([row("A", RES, field="0.2")])[1]
     out["paid days above the recorded employment"] = household("x", 4, [{"name": "A", "paid": D(60)}], D(0), D(0), D(10))["errors"]
     acres = D("2.59")
     out["unsupported agricultural production"] = check_production(acres, {1: {}, 2: {"plant": D(2)}, 3: {}, 4: {}}, 1, D("1460"))
@@ -339,7 +352,7 @@ def affordability_inventory():
 def rf70_effect():
     net_day = LB.per_acre()["net"] / LB.per_acre()["fieldDays"]
     return {"equalDayRatioNet": q(net_day / W1), "equalDayRatioTenant": q(net_day * (1 - TENANT_SHARE) / W1), "wageBudgetYear": q(PRODUCTIVE * W1), "paidDayCeilingChange": "266 to 159.6 lowers every wage-year figure to 60% (the 14.5 times figure compared 159.6 field-days with 266 paid days)",
-            "effect": "the corrected paid-day ceiling does not change the per-day comparison (24.9 and 18.7 times); it removes the period mismatch that produced 14.5 and 10.9 times; the disparity is unchanged and RF-70 stays blocking; no wage, yield, share, land value or price was changed"}
+            "effect": "the corrected paid-day ceiling does not change the per-day comparison (24.9 and 18.7 times); it removes the period mismatch that produced 14.5 and 10.9 times; the disparity is unchanged; RF-70 was accepted 2026-12-09 as an economic design decision (Option A: ratios compare the anchor value of physical output per field-day with the daily wage; they are not income, cash earnings or profit); no wage, yield, share, land value or price was changed"}
 
 
 def conservation_checks():
@@ -352,9 +365,9 @@ def conservation_checks():
 
 
 def build():
-    return {"authority": {"usableDays": str(USABLE), "householdWorkPerWorker": q(HOUSEHOLD_WORK), "productiveDays": q(PRODUCTIVE), "maintenanceDaysPerHousehold": str(MAINT), "quarterAvailability": q(QAVAIL, "0.01"),
+    return {"authority": {"usableDays": str(USABLE), "householdWorkPerWorker": q(HOUSEHOLD_WORK), "productiveDays": q(PRODUCTIVE), "maintenanceDaysPerHousehold": str(MAINT), "quarterCeiling": q(QAVAIL, "0.01"), "residualDays": q(RESIDUAL, "0.01"),
                           "growingQuarterFieldLimit": q(FIELD_CAP, "0.01"), "level1Wage": str(W1), "grainBVUPerRation": q(PRICE, "0.0001"), "tenantShare": str(TENANT_SHARE),
-                          "rule": "paid days + field days + other productive days <= 159.6 for each working member, and <= 39.9 in each quarter; 39.8 field-days in a growing quarter, none in winter; the household work 106.4 is charged once per member; no day is counted twice; paid days exist only as the GM's employment record allows"},
+                          "rule": "paid days + field days + other productive days <= 159.6 for each working member, and <= 39.78 in each quarter plus a displayed 0.48 residual line (no 39.9 convention); 39.8 field-days in a growing quarter, none in winter; the household work 106.4 is charged once per member; no day is counted twice; paid days exist only as the GM's employment record allows"},
             "inventory": affordability_inventory(), "scenarios": scenarios(), "lateCredit": late_credit_demo(), "seasonal": seasonal_inventory(), "defects": defects(), "rf70": rf70_effect(), "conservation": conservation_checks(),
             "unchanged": "no wage, yield, price, acreage productivity, annual labor budget, household-work percentage, land value, landlord share or construction cost is altered"}
 
