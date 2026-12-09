@@ -261,6 +261,13 @@ Percent is (F22D − generic) ÷ generic. The latrine comparison uses the F22D 6
 
 Findings RF-44 and RF-45 are closed by this decision. RF-47 remains open for the reported conflicts above.
 
+### 6.5c Ladder governs crews; projects above scale 10 are divided (author decision 2026-12-09, RF-47)
+**Decision.** The F22D ladder (section 1 and 6.3b) governs crew size for every structure. Where DESIGN-NOTES 7.4 prints a different crew (6, 12 and 30 for Medium, Large and Major), **the ladder crew applies and the 7.4 figure is superseded**; the 7.4 text is not edited. The standard maximum crew is **20** (scale 10).
+
+**Projects above scale 10.** A project whose era hours exceed 20,000 is **divided into independently executable subprojects**, each at most 20,000 era hours, each with its own declared hours (declared once, 6.5b), its own stage plan, its own crew of at most 20 and its own checks, using the existing procedure of section 7 unchanged. The whole is finished when every subproject is finished; subprojects may run one after another or at the same time with separate crews. No scale above 10, no crew above 20 and no productivity formula is added. Example: a defensive wall of 30,000 Dead Zone base hours is two subprojects of 15,000 hours (scale 10, crew 20, 93.8 days each at full crew).
+
+Findings RF-47 is closed by this decision (the printed crews are superseded and the open-ended case is divided).
+
 ## 7. Block 3: ordinary construction at the table (author direction 2026-12-09)
 This section is the standard procedure. It changes no value; sections 1 to 6 are the lookups and the optional detail behind it.
 

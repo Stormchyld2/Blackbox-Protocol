@@ -1021,7 +1021,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
-   "minBytes": 31306,
+   "minBytes": 32346,
    "headings": [
     "F22D — Construction scale extension and facility mapping (PROPOSED, D7)",
     "1. Extension of the approved ladder",
@@ -1041,6 +1041,7 @@
     "6.5 DESIGN-NOTES 7.4 reconciliation",
     "6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)",
     "6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)",
+    "6.5c Ladder governs crews; projects above scale 10 are divided (author decision 2026-12-09, RF-47)",
     "7. Block 3: ordinary construction at the table (author direction 2026-12-09)"
    ]
   },
@@ -2729,7 +2730,7 @@
   },
   {
    "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
-   "minBytes": 14103,
+   "minBytes": 14805,
    "headings": [
     "F22F — Facility service capacity (PROPOSED)",
     "1. Rule",
@@ -2740,7 +2741,8 @@
     "6. Open decisions",
     "7. Author decision DR-10 and recorded findings (2026-12-09)",
     "8. Author decisions D3 and D4 (2026-12-09)",
-    "9. Block 3: utilities as three states and simple facility operation (author direction 2026-12-09)"
+    "9. Block 3: utilities as three states and simple facility operation (author direction 2026-12-09)",
+    "10. D4 numerical correction: warehouse storage 38 to 32 (author decision 2026-12-09, RF-50)"
    ]
   },
   {

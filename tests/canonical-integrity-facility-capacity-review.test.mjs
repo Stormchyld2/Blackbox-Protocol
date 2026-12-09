@@ -13,7 +13,7 @@ const sec7 = doc.split('## 7.')[1];
 // all values recorded before DR-10, written independently of the tool: function -> [area per unit, staff per 10 units]
 const FUNC = { medical: [150, 3.3], workshop: [200, 10], storage: [62.5, 0.5], food: [100, 2.5], water: [0, 1], power: [0, 2], livestock: [50, 0.5], residential: [200, 0], transport: [1000, 2], education: [150, 3.3] };
 const INSTALLED = { 'shelter hut': { residential: 1 }, 'small dwelling': { residential: 2 }, 'family house': { residential: 5 }, 'granary or storage': { storage: 7 }, barn: { livestock: 28, storage: 6 },
-  workshop: { workshop: 3 }, office: { workshop: 2 }, 'kitchen or restaurant': { food: 12 }, clinic: { medical: 10 }, school: { education: 10 }, warehouse: { storage: 38, transport: 1 },
+  workshop: { workshop: 3 }, office: { workshop: 2 }, 'kitchen or restaurant': { food: 12 }, clinic: { medical: 10 }, school: { education: 10 }, warehouse: { storage: 32, transport: 1 },
   'community hall or headquarters': { residential: 2, education: 5 }, 'multi-unit residence': { residential: 24 }, 'industrial hall': { workshop: 24, transport: 1 } };
 const AREA = { 'shelter hut': 150, 'small dwelling': 400, 'family house': 1000, 'granary or storage': 600, barn: 2000, workshop: 800, office: 800, 'kitchen or restaurant': 1200, clinic: 1500, school: 1500, warehouse: 3000,
   'community hall or headquarters': 2500, 'multi-unit residence': 4800, 'industrial hall': 6000 };
@@ -58,8 +58,8 @@ test('area percentages are recalculated independently and the over-allocations a
     assert.equal(a.overAllocated, used > AREA[f], f);
     assert.ok(doc.includes(`| ${f} | ${AREA[f].toLocaleString('en-US')} | ${used.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} | ${a.percentOfArea}% |`), f);
   }
-  assert.deepEqual(over.sort(), ['shelter hut', 'warehouse']);
-  assert.equal(m.areaAllocation.warehouse.percentOfArea, '112.5');
+  assert.deepEqual(over.sort(), ['shelter hut']); // the warehouse was corrected by D4 (2026-12-09): storage 32, 100.0%
+  assert.equal(m.areaAllocation.warehouse.percentOfArea, '100.0');
   assert.equal(m.areaAllocation['shelter hut'].percentOfArea, '133.3');
   assert.match(sec7, /these are contradictory allocations, not permitted sharing/);
 });
@@ -80,7 +80,7 @@ test('DR-10 and RF-49 to RF-55 are recorded with the required classes', () => {
   assert.match(reg, /DR-10[^\n]*Author decision: approved 2026-12-09, Option B[^\n]*not certified as a complete operational facility system/);
   const B = /Blocking \(property chapters\)[^|]*\|$/, N = /Nonblocking, deferred \|$/;
   const C = /Closed \(D3, 2026-12-09\) \|$/;
-  const cls = { 49: C, 50: B, 51: N, 52: N, 53: C, 54: C, 55: N };
+  const cls = { 49: C, 50: /Closed \(D4, 2026-12-09\) \|$/, 51: N, 52: N, 53: C, 54: C, 55: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);

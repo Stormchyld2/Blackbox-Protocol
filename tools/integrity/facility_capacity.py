@@ -32,7 +32,7 @@ FACILITY_FUNCTIONS = {
     "shelter hut": {"residential": D(1)}, "small dwelling": {"residential": D(1)}, "family house": {"residential": D(1)},
     "granary or storage": {"storage": D("0.8")}, "barn": {"livestock": D("0.7"), "storage": D("0.2")},
     "workshop": {"workshop": D("0.8")}, "office": {"workshop": D("0.5")}, "kitchen or restaurant": {"food": D(1)},
-    "clinic": {"medical": D(1)}, "school": {"education": D(1)}, "warehouse": {"storage": D("0.8"), "transport": D("0.2")},
+    "clinic": {"medical": D(1)}, "school": {"education": D(1)}, "warehouse": {"storage": D(2000) / D(3000), "transport": D(1000) / D(3000)},
     "community hall or headquarters": {"residential": D("0.2"), "education": D("0.3")}, "multi-unit residence": {"residential": D(1)},
     "industrial hall": {"workshop": D("0.8"), "transport": D("0.1")},
 }
