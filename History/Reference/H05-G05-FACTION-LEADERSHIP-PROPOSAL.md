@@ -1,5 +1,7 @@
 <!-- Reference copy; original source remains authoritative: Development/Audits/H05-G05-FACTION-LEADERSHIP-PROPOSAL.md; source blob c87c3df08688c5a61f3339ccafc4fb70210d21c6. Original approval and disclosure status retained. Not an independent rules or publication authority. -->
 
+**Status:** Reference-only copy; source document retains approval authority.
+
 # G05 — Regional faction leadership proposal
 
 Status: Approved by owner 2026-12-02; canonical 2051 leadership, identity collision audit completed for extractable repository text. Applies to the 2051 atlas baseline only. Existing Mercer leadership is preserved, not proposed anew. All other names, officeholders and succession procedures are owner-approved fictional content. Do not imply that current officeholders founded the organizations. G04 founding dates and G03 administrative arrangements remain distinct.
