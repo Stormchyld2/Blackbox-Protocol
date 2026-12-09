@@ -42,3 +42,7 @@ Wage employment alone does not support a household at the reference values (F20B
 
 ## 5. Gaps both proposals leave
 Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), crew provisions (RF-78), and the wage-only household problem itself (RF-22) are not resolved by either. Neither proposal is approved; the author decides.
+
+## 6. Decision DR-26B (2026-12-09)
+**B2 household production is approved as the preferred supplemental subsistence direction; B1 in-kind compensation is deferred** and kept as a possible future employment-contract mechanic. Do not add daily rations to wages, change crew costs or change rental calculations. The B2 procedure is written as provisional documentation in F20D. Neither proposal's numbers are authorized.
+

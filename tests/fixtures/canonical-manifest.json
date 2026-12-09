@@ -2623,14 +2623,30 @@
   },
   {
    "path": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
-   "minBytes": 4437,
+   "minBytes": 4794,
    "headings": [
     "F20C Dead Zone Supplemental Subsistence Mechanisms: Proposals B1 and B2",
     "1. The problem both address",
     "2. Proposal B1: in-kind compensation",
     "3. Proposal B2: household production",
     "4. Comparison",
-    "5. Gaps both proposals leave"
+    "5. Gaps both proposals leave",
+    "6. Decision DR-26B (2026-12-09)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+   "minBytes": 7861,
+   "headings": [
+    "F20D Dead Zone Household Food Production Procedure (DR-26B)",
+    "1. What households the procedure must cover",
+    "2. The procedure (one year; use the F20 daily ration for shorter periods)",
+    "3. Verified acreage and the 1.84-acre case",
+    "4. Worked examples (four persons; all rations)",
+    "5. Tenant payment: what the sources say and do not say (RF-79)",
+    "6. Economic integration",
+    "7. Findings and status",
+    "8. Decisions needed to make the procedure executable"
    ]
   },
   {

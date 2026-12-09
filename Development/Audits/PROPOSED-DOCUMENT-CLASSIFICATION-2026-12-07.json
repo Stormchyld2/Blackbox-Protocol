@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 81,
+  "documents": 82,
   "approved_canonical": 9,
   "requires_reconciliation": 4,
-  "requires_author_approval": 61,
+  "requires_author_approval": 62,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 4,
@@ -293,6 +293,12 @@
    "decisionOwner": "creator",
    "rationale": "Unapproved B1 and B2 supplemental-subsistence mechanisms for a separate decision (DR-26); no rule, rate or entitlement is authorized.",
    "headerEvidence": "**Proposed (P), not canonical; not authorized for implementation (DR-26 follow-up, 2026-12-09).** Both proposals are for the author's decision. They introduce n"
+  },
+  "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md": {
+   "class": "requires_author_approval",
+   "decisionOwner": "creator",
+   "rationale": "Provisional household food production procedure (DR-26B); not executable for tenants until the tenant payment rule is decided; no rate or entitlement is authorized.",
+   "headerEvidence": "**Proposed (P), not canonical; provisional documentation only (DR-26B, 2026-12-09).** The design direction is approved: household food production (B2) is the pr"
   },
   "Rules/World-Systems/F22A-Property-and-Headquarters.md": {
    "class": "requires_reconciliation",

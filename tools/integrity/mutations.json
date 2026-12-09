@@ -3143,6 +3143,123 @@
   "desc": "RF-76 downgraded"
  },
  {
+  "id": "M352",
+  "file": "tools/integrity/household_production.py",
+  "op": "replace",
+  "old": "MARGIN = D(\"1.2\")",
+  "new": "MARGIN = D(\"1.1\")",
+  "expect": "caught",
+  "desc": "planning margin changed"
+ },
+ {
+  "id": "M353",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "\"seed\": D(\"0.10\"), \"process\": D(\"0.05\"), \"storage\": D(\"0.05\")",
+  "new": "\"seed\": D(\"0.12\"), \"process\": D(\"0.05\"), \"storage\": D(\"0.05\")",
+  "expect": "caught",
+  "desc": "grain seed fraction changed"
+ },
+ {
+  "id": "M354",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "WAGE = {1: D(2),",
+  "new": "WAGE = {1: D(3),",
+  "expect": "caught",
+  "desc": "level 1 wage changed in affordability"
+ },
+ {
+  "id": "M355",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "STANDARD_SUPPLIED_FROM = D(\"0.5\")",
+  "new": "STANDARD_SUPPLIED_FROM = D(\"0.2\")",
+  "expect": "caught",
+  "desc": "standard counter threshold changed"
+ },
+ {
+  "id": "M356",
+  "file": "tools/integrity/agri_model.py",
+  "op": "replace",
+  "old": "CARRY_LOSS = D(\"0.10\")",
+  "new": "CARRY_LOSS = D(\"0.20\")",
+  "expect": "caught",
+  "desc": "carry loss changed"
+ },
+ {
+  "id": "M357",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "is permitted but not automatic or guaranteed",
+  "new": "is automatic",
+  "expect": "caught",
+  "desc": "plot access made automatic"
+ },
+ {
+  "id": "M358",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "The procedure is not executable for tenants** until",
+  "new": "The procedure is executable for tenants** until",
+  "expect": "caught",
+  "desc": "tenant executability claim"
+ },
+ {
+  "id": "M359",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "1.84 is a verification case, not a household allocation",
+  "new": "1.84 acres is the household allocation",
+  "expect": "caught",
+  "desc": "1.84 made universal"
+ },
+ {
+  "id": "M360",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "and neither example succeeds",
+  "new": "and both examples succeed",
+  "expect": "caught",
+  "desc": "example D and E outcome changed"
+ },
+ {
+  "id": "M361",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "**unmet 1061** a year",
+  "new": "**unmet 1000** a year",
+  "expect": "caught",
+  "desc": "example D unmet changed"
+ },
+ {
+  "id": "M362",
+  "file": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
+  "op": "replace",
+  "old": "B1 in-kind compensation is deferred**",
+  "new": "B1 in-kind compensation is approved**",
+  "expect": "caught",
+  "desc": "B1 status changed"
+ },
+ {
+  "id": "M363",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| completeness | F22G 5, F20D 5, DR-26B, RF-75 | author decision on the tenant payment rule | Blocking (property chapters); blocks economic-system validation |",
+  "new": "| completeness | F22G 5, F20D 5, DR-26B, RF-75 | author decision on the tenant payment rule | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-79 downgraded"
+ },
+ {
+  "id": "M364",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| completeness | F20, F20A 5b, F20D 2 and 4, DR-26B | author decision on a default and who decides | Blocking (property chapters); blocks economic-system validation |",
+  "new": "| completeness | F20, F20A 5b, F20D 2 and 4, DR-26B | author decision on a default and who decides | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-82 downgraded"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
