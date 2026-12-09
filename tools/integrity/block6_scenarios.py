@@ -1,6 +1,6 @@
 """Block 6 paper-play scenarios (2026-12-09): one executed record per era, using only printed-rule procedures, sheet fields and a seeded D100.
 Rules used: F18A section 0, F18/F18C (market states), F20 Block 5 with the DESIGN-NOTES 7.3 Standard lookup, F21 Block 4 and the approved roll-under workmanship thresholds,
-F22D 7, F22F 9, F17A bands. Nothing here sets a rule or value; every input that is not a rule is labelled ASSUMED. Usage: python3 -I tools/integrity/block6_scenarios.py [--markdown]"""
+F22D 7, F22F 9, the encumbrance rule bands. Nothing here sets a rule or value; every input that is not a rule is labelled ASSUMED. Usage: python3 -I tools/integrity/block6_scenarios.py [--markdown]"""
 import json, math, random, sys
 from decimal import Decimal as D
 from pathlib import Path
@@ -76,7 +76,7 @@ def signal_lost():
     log.append(("Start (F18, D1)", "$1,500 in the accepted currency, ASSUMED split cash $400, bank $1,100"))
     sku = CAT["SKU-0155"]
     st = "Limited"; exact = SM.buy_exact(sku["price_cents"], st, 1); paid = SM.cents(exact)
-    log.append(("Restricted market (F17D code R, F18C)", "ASSUMED one recorded seller contact satisfies code R; market state Limited x1.25; durable equipment limit = number the group can document using (1)"))
+    log.append(("Restricted market (the availability rule code R, F18C)", "ASSUMED one recorded seller contact satisfies code R; market state Limited x1.25; durable equipment limit = number the group can document using (1)"))
     log.append(("Buy 1 soldering iron (F18C 2)", "%d cents x 1.25 = %s, rounded once = %d cents ($%.2f); cash $400.00 -> $%.2f" % (sku["price_cents"], exact, paid, paid / 100, 400 - paid / 100)))
     log.append(("Barter (F18)", "trade 2 spare batteries for 1 day of water from a neighbor, both legs agreed, no valuation; inventory -2 batteries, supply +1 water day"))
     clinic = FC.operational(D(10), D(6), D(4), utility_ok=False)
@@ -98,7 +98,7 @@ def dead_zone():
     gear_oz = CAT["SKU-0155"]["weight_oz"] + CAT["SKU-0001"]["weight_oz"]
     ratio = D(gear_oz) / D(16) / Cp
     log.append(("Expedition plan (F20 Block 5)", "4 characters, 6 days: food 24 rations, water 24 rations = 6 days each; the line to carry is days of supply"))
-    log.append(("Carrying capacity (F17A)", "STR %d: C = %s lb; Athletics %d (+5%%): C' = %s lb; carried gear %d oz (iron + radio pair) = %.0f%% of C' = %s; ration and water mass is not defined by any rule" % (str_, C.quantize(D("0.01")), ath, Cp.quantize(D("0.01")), gear_oz, ratio * 100, "Unencumbered")))
+    log.append(("Carrying capacity (the encumbrance rule)", "STR %d: C = %s lb; Athletics %d (+5%%): C' = %s lb; carried gear %d oz (iron + radio pair) = %.0f%% of C' = %s; ration and water mass is not defined by any rule" % (str_, C.quantize(D("0.01")), ath, Cp.quantize(D("0.01")), gear_oz, ratio * 100, "Unencumbered")))
     r, res = roll(rng, 45, 1)
     log.append(("Scavenging (F18 Block 4)", "uncertain: one check, ASSUMED target 45: D100 = %d: %s; the GM set the site's contents once (6 rations of food)" % (r, "success" if "success" in res else res)))
     log.append(("Supply shortage (F20 Block 5)", "a water container is lost on day 3: water 8 rations for 4 characters covers 2 days; days 3 and 4 unmet"))

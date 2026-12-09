@@ -30,7 +30,7 @@ Final state: cash $463.01, bank $2900, water counter 1.
 | Step | Execution |
 |---|---|
 | Start (F18, D1) | $1,500 in the accepted currency, ASSUMED split cash $400, bank $1,100 |
-| Restricted market (F17D code R, F18C) | ASSUMED one recorded seller contact satisfies code R; market state Limited x1.25; durable equipment limit = number the group can document using (1) |
+| Restricted market (the availability rule code R, F18C) | ASSUMED one recorded seller contact satisfies code R; market state Limited x1.25; durable equipment limit = number the group can document using (1) |
 | Buy 1 soldering iron (F18C 2) | 3699 cents x 1.25 = 4623.75, rounded once = 4624 cents ($46.24); cash $400.00 -> $353.76 |
 | Barter (F18) | trade 2 spare batteries for 1 day of water from a neighbor, both legs agreed, no valuation; inventory -2 batteries, supply +1 water day |
 | Utility outage (F22F 9, F22B 4) | recorded event: water Unavailable at the clinic; operational capacity 0 (4 when water is Available) |
@@ -43,7 +43,7 @@ Final state: cash $353.76, food counter 1.
 | Step | Execution |
 |---|---|
 | Expedition plan (F20 Block 5) | 4 characters, 6 days: food 24 rations, water 24 rations = 6 days each; the line to carry is days of supply |
-| Carrying capacity (F17A) | STR 30: C = 33.07 lb; Athletics 45 (+5%): C' = 34.72 lb; carried gear 20 oz (iron + radio pair) = 4% of C' = Unencumbered; ration and water mass is not defined by any rule |
+| Carrying capacity (the encumbrance rule) | STR 30: C = 33.07 lb; Athletics 45 (+5%): C' = 34.72 lb; carried gear 20 oz (iron + radio pair) = 4% of C' = Unencumbered; ration and water mass is not defined by any rule |
 | Scavenging (F18 Block 4) | uncertain: one check, ASSUMED target 45: D100 = 62: failure; the GM set the site's contents once (6 rations of food) |
 | Supply shortage (F20 Block 5) | a water container is lost on day 3: water 8 rations for 4 characters covers 2 days; days 3 and 4 unmet |
 | Deprivation lookup (DESIGN-NOTES 7.3 Standard) | two unmet water days: counter 2 (Deprived); stamina -5 per unmet day per character (-10 total each) |
