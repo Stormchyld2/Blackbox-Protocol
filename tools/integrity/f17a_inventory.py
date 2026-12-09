@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CARRY_DOC = "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md"
 AVAIL_DOC = "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md"
 OUT = ROOT / "Development/Audits/F17A-REFERENCE-INVENTORY-2026-12-09.json"
-SKIP = ("tools/integrity/mutations.json", "Development/Audits/F17A-REFERENCE-INVENTORY", "Development/Audits/DR-14-25-DECISION-MATRIX", "Development/Audits/RF-87-RF-90", "tools/integrity/f17a_inventory.py", "tests/canonical-integrity-f17a-inventory.test.mjs")
+SKIP = ("tools/integrity/mutations.json", "Development/Audits/F17A-REFERENCE-INVENTORY", "Development/Audits/DR-14-25-DECISION-MATRIX", "Development/Audits/FINAL-COMPREHENSIVE-AUDIT", "Development/Audits/RF-87-RF-90", "tools/integrity/f17a_inventory.py", "tests/canonical-integrity-f17a-inventory.test.mjs", "tests/canonical-integrity-final-audit-2026-12-09.test.mjs")
 AV = re.compile(r"availability|access|restricted|era|catalogue|legend|category default|code|shortage|market", re.I)
 CA = re.compile(r"carry|encumbr|load|capacity|athletics|mass|pound|lb\b|ounce|band|sheet|burden|STR", re.I)
 

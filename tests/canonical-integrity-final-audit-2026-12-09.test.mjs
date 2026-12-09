@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { readFileSync, readdirSync } from 'node:fs';
+
+const a = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/comprehensive_audit.py'], { encoding: 'utf8' }));
+const doc = readFileSync('Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md', 'utf8');
+const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8');
+const rows = rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l)).map((l) => l.split('|').map((x) => x.trim()));
+const cls = (c) => rows.filter((r) => r[6].startsWith(c)).length;
+
+test('the final audit report matches the machine facts and declares nothing complete', () => {
+  assert.match(doc, /\*\*declares nothing complete\*\*/);
+  assert.match(doc, new RegExp(`${a.classes.documents} Proposed or audit-owned documents, ${a.classes.approved_canonical} approved canonical, ${a.classes.requires_reconciliation} require reconciliation, ${a.classes.requires_author_approval} await author approval, ${a.classes.superseded} superseded, ${a.classes.reference_only} reference-only, ${a.classes.unclassified.length} unclassified`));
+  assert.match(doc, new RegExp(`${a.scenarios.PASS} PASS, ${a.scenarios.FLAG} FLAG, ${a.scenarios.BLOCKED} BLOCKED, ${a.scenarios.FAIL} FAIL`));
+  assert.match(doc, new RegExp(`${a.counts.realMutations} real mutations`));
+  assert.match(doc, new RegExp(`${a.disclosure.filesScanned} files scanned, ${a.disclosure.pathLeaks.length} path leaks`));
+  assert.equal(a.scenarios.FAIL, 0);
+  assert.deepEqual(a.disclosure.pathLeaks, []);
+});
+
+test('finding counts in the report equal the register and both economic blockers stay blocking', () => {
+  assert.match(doc, new RegExp(`${rows.length} rows; ${cls('Blocking')} blocking, ${cls('Nonblocking')} nonblocking deferred, ${cls('Dependent')} dependent on human playtest, ${cls('Closed')} closed by decision`));
+  assert.match(doc, new RegExp(`${cls('Blocking')} blocking findings`));
+  for (const r of rows.filter((x) => x[6].startsWith('Blocking'))) assert.ok(doc.includes(r[1]), `${r[1]} missing from the report`);
+  for (const id of ['RF-70', 'RF-86']) assert.ok(rows.find((r) => r[1] === id)[6].startsWith('Blocking'));
+  assert.match(doc, /RF-70 and RF-86 stay blocking by the author's instruction/);
+});
+
+test('the report records the DR-25 and DR-17 outcomes without applying them', () => {
+  assert.match(doc, /141 references reconciled individually \(70 carry, 47 availability, 19 historical or register, 5 unresolved\)/);
+  assert.match(doc, /the F17D rename is not applied/);
+  assert.match(doc, /cannot be reproduced without duplicating EQ-057, EQ-058 and EQ-045/);
+  assert.ok(readdirSync('Rules/World-Systems').includes('F17A-Availability-Codes-and-Era-Access.md'));
+  assert.ok(!readdirSync('Rules/World-Systems').some((f) => f.startsWith('F17D')));
+});

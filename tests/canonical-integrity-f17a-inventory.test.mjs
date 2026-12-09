@@ -23,7 +23,7 @@ test('the inventory totals are consistent with the stored list', () => {
   assert.equal(stored.references.length > 0, true);
   assert.deepEqual(stored.byClass, d.byClass);
   // independent count of the literal identifier in tracked text files
-  const files = execFileSync('git', ['ls-files'], { encoding: 'utf8' }).split('\n').filter((f) => f && !f.startsWith('node_modules') && !/F17A-REFERENCE-INVENTORY|f17a_inventory|canonical-integrity-f17a-inventory|DR-14-25-DECISION-MATRIX|RF-87-RF-90|tools\/integrity\/mutations.json/.test(f));
+  const files = execFileSync('git', ['ls-files'], { encoding: 'utf8' }).split('\n').filter((f) => f && !f.startsWith('node_modules') && !/F17A-REFERENCE-INVENTORY|f17a_inventory|canonical-integrity-f17a-inventory|canonical-integrity-final-audit|DR-14-25-DECISION-MATRIX|FINAL-COMPREHENSIVE-AUDIT|RF-87-RF-90|tools\/integrity\/mutations.json/.test(f));
   let n = 0;
   for (const f of files) { try { n += (readFileSync(f, 'utf8').match(/F17A/g) || []).length; } catch { /* binary */ } }
   assert.equal(n, d.referencesTotal);
