@@ -59,7 +59,7 @@ def build():
     t = table()
     return {"table": t, "level1And2ShareBand": BAND[1] == BAND[2], "level2MinusLevel1": str(PV.wage("Core", 2) - PV.wage("Core", 1)),
             "level2OverLevel1Percent": str(((PV.wage("Core", 2) / PV.wage("Core", 1) - 1) * 100).quantize(D("0.1"))),
-            "roundingModeInTool": "ROUND_HALF_EVEN (Python Decimal default)", "roundingConventionStatedInSource": False, "anyHalfCentBoundary": any(r["onHalfCentBoundary"] for r in t),
+            "roundingModeInTool": "ROUND_HALF_UP (F22G 9a, approved 2026-12-09; the F18C convention)", "roundingConventionStatedInSource": True, "anyHalfCentBoundary": any(r["onHalfCentBoundary"] for r in t),
             "bothRoundingModesAgree": all(r["roundHalfUp"] == r["roundHalfEven"] for r in t),
             "divisorFromRatio": str((D(260) / 12).quantize(D("0.01"))), "dayBasis": day_basis(), **blended_and_rent(),
             "formulaUnchanged": "daily wage = F18A monthly take-home income / 21.7 working days"}

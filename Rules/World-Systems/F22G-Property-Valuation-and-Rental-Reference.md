@@ -7,7 +7,7 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 
 ## 2. Inputs, each from a recorded source
 - **Labor:** hours from F22D (era-adjusted for mechanization), valued at the mixed crew wage (15% lead, 35% skilled, 50% general labor).
-- **Wage by era:** Dead Zone uses the approved BVU scale 2, 3, 5, 8, 12 per 8-hour day. Core and Signal Lost use the F18A net monthly income bands read as a dollar wage (monthly income divided by 21.7 working days; the mapping of levels to bands is P: level 1 bottom of Entry, 2 Entry midpoint, 3 Skilled, 4 Experienced, 5 Senior midpoint). It is a net take-home reference; employer cost is not modelled.
+- **Wage by era:** Dead Zone uses the approved BVU scale 2, 3, 5, 8, 12 per 8-hour day. Core and Signal Lost use the reference wage table of section 9a (approved 2026-12-09), calibrated to the F18A net monthly income bands as a dollar wage (monthly income divided by 21.7 working days; the mapping of levels to bands is P: level 1 bottom of Entry, 2 Entry midpoint, 3 Skilled, 4 Experienced, 5 Senior midpoint). It is a net take-home reference; employer cost is not modelled.
 - **Materials:** a separate term, quantity times unit value, from F18 quotes (Core, Signal Lost) or the approved Dead Zone framework (BVU). Unit values for construction materials do not exist yet (construction materials block), so every value below is a **labor-only lower bound**, and a sensitivity column adds materials at 50% of labor (illustration only).
 - **Condition:** 1.00, 0.85, 0.65, 0.40, 0.20 (F18 factors).
 - **Location and demand:** the approved F18C market states 0.75, 1, 1.25, 1.5, 2.
@@ -121,7 +121,7 @@ At level 1 the combined burden is 221.7% of earnings, a shortfall of 121.7% befo
 | 4 | Experienced $4,500 – $7,000 | $5,750 (Experienced midpoint) | 21.7 | 264.9770 | 264.98 | +0.0030 | F18A section 2 (band); F22G section 2 (mapping, P) |
 | 5 | Senior $7,000 – $11,000 | $9,000 (Senior midpoint) | 21.7 | 414.7465 | 414.75 | +0.0035 | F18A section 2 (band); F22G section 2 (mapping, P) |
 
-Levels 1 and 2 share the Entry band: level 1 takes its bottom ($2,200) and level 2 its midpoint ($2,600), a premium of $18.44 a day (18.2%). Every monthly figure matches the stated rule against the F18A band (Skilled 3,000 to 4,500 gives 3,750; Experienced 4,500 to 7,000 gives 5,750; Senior 7,000 to 11,000 gives 9,000). **Rounding:** no source states a convention. The tool rounds to cents with the language default (half to even). No value lies on a half-cent boundary and half-up rounding gives identical results, so the ambiguity changes nothing today. The blended Core wages (110.60, 113.37, 127.77, 160.14, 214.87) and the family house Core rent (3193) are unchanged.
+Levels 1 and 2 share the Entry band: level 1 takes its bottom ($2,200) and level 2 its midpoint ($2,600), a premium of $18.44 a day (18.2%). Every monthly figure matches the stated rule against the F18A band (Skilled 3,000 to 4,500 gives 3,750; Experienced 4,500 to 7,000 gives 5,750; Senior 7,000 to 11,000 gives 9,000). **Rounding:** no source stated a convention when DR-12 was recorded; section 9a (2026-12-09) adopts cents, halves up. No value lies on a half-cent boundary, so no value changed. The blended Core wages (110.60, 113.37, 127.77, 160.14, 214.87) and the family house Core rent (3193) are unchanged.
 
 **Occupational income versus competency levels.** F18A section 2 says to use the band row that matches the occupation, experience and place, not the occupation title alone; its bands are net take-home pay for occupations, and Entry includes part-time and gig work. No canonical rule authorizes converting an occupational band into the wage of a competency level I to V, or says that the five levels correspond to five bands. The conversion is F22G's own assumption.
 
@@ -130,6 +130,28 @@ Levels 1 and 2 share the Entry band: level 1 takes its bottom ($2,200) and level
 **Working days.** The divisor of 21.7 days a month is 260.4 days a year (about a five-day week, 260 ÷ 12 = 21.67). The 266 usable days of F20A are 365 × 6/7 × 85% = 265.93, rounded to 266 (six working days in seven, 15% lost to weather, illness and travel), which is 22.1667 days a month. The difference is 5.6 days a year (2.15%). They are different assumptions made for different purposes (paid days implied by monthly pay, and usable agricultural days), not a reconciled pair. Effects: construction labor cost is hours ÷ 8 × the daily wage and does not use a day count, so replacement values and rents are unaffected. The F22G productive value multiplies the Core level III wage by 266 days, giving $45,967 a year against $45,000 implied by the monthly income (+2.15%); that ceiling never binds (RF-56). Neither divisor is replaced.
 
 **Findings (RF-62 to RF-68, all unresolved for final publication review):** RF-62 occupational income used as a competency-level wage with no conversion authority (blocking for wage-system validation); RF-63 levels 1 and 2 share one band and differ only by the bottom or midpoint rule; RF-64 Signal Lost wages have no independent source or adoption rule (blocking); RF-65 21.7 versus 266 working days; RF-66 the 21.7 divisor has no canonical source and F18A bands include part-time work; RF-67 no rounding convention is stated; RF-68 F18A bands are 2026 US single-adult levels adjusted by a GM local factor that F22G does not apply.
+
+## 9a. Author decisions RF-62 and RF-64: reference wage table and Signal Lost inheritance (2026-12-09, Option B)
+**Core daily reference wage table (approved reference figures; playtest pending).** The daily reference wage for work requiring competency level I to V is:
+
+| Level | Daily reference (dollars, eight-hour day) |
+|---:|---:|
+| I | 101.38 |
+| II | 119.82 |
+| III | 172.81 |
+| IV | 264.98 |
+| V | 414.75 |
+
+- **Basis.** Net take-home pay is the simplified game basis for labor cost. Employer taxes, benefits and overhead are outside the current model.
+- **Calibration.** The figures follow the F18A net monthly income ladder divided by 21.7 paid days a month (section 9 above); the F18A calibration and the 21.7 conversion are preserved. The F18A local factor, where a campaign sets one, applies once to the table and not again to any item.
+- **Rounding.** Cents, halves up (as F18C). No value changes.
+- **Not universal compensation.** The table is a reference for pricing labor in these procedures. It is not a universal occupational salary, not a pay scale for any employer, and does not say what a given worker earns. Actual compensation follows the applicable employment record and existing rules (F18, F18A).
+- **Separate from the 266 days.** The 21.7 paid days a month convert monthly pay to a daily figure. The 266 usable agricultural days (F20A) are a separate allowance used for agricultural and Dead Zone time budgets. Neither replaces the other.
+- **Dead Zone.** Unchanged: 2, 3, 5, 8 and 12 BVU per labor day (F18). No dollar is converted to BVU or the reverse.
+
+**Signal Lost wages.** Signal Lost inherits the Core daily reference wage table in nominal dollars. Where the GM's employment record establishes a different wage for a position, the recorded wage takes precedence. There is no universal numerical cap on that discretion; the wage must be explicitly recorded. No wage is scaled automatically by scarcity, inflation, emergency conditions or F18C market-state factors. Falling purchasing power when prices rise is an accepted feature of Signal Lost. Employment availability, the wage agreed and whether it is actually paid are three separate matters: this section sets only a default wage; availability and payment reliability stay with the GM's employment record.
+
+**What this resolves.** RF-62 (no conversion authority for the level wages) and RF-64 (no independent source or adoption rule for Signal Lost wages). RF-63, RF-65, RF-66, RF-67 and RF-68 remain separately tracked and are not closed by this decision.
 
 ## 10. Author decision DR-13: Dead Zone land value (2026-12-09)
 **Decision (Option B).** The Dead Zone land use value stays **landlord share (25%) x net rations per cultivated acre x 1 BVU per ration**, giving **144 BVU per cultivated acre per year** and **96 BVU per held acre** (1.5 held acres per cultivated acre). It is **provisionally approved, not validated or reconciled**. The 25% share is an **unsourced, adjustable gameplay assumption**, not a historically or economically validated standard. No share, yield, fallow, wage or food-price value is changed; every figure below is produced by `tools/integrity/land_value_review.py` from the canonical agriculture model (`agri_model.py`).

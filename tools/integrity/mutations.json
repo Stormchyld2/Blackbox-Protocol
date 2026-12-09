@@ -2879,28 +2879,46 @@
   "id": "M319",
   "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
   "op": "replace",
-  "old": "no source states a convention",
-  "new": "the source states a convention",
+  "old": "section 9a (2026-12-09) adopts cents, halves up",
+  "new": "section 9a (2026-12-09) adopts cents, halves even",
   "expect": "caught",
-  "desc": "rounding convention claimed"
+  "desc": "rounding convention changed from halves up",
+  "history": {
+   "class": "A",
+   "originalOld": "no source states a convention",
+   "originalNew": "the source states a convention",
+   "reason": "F22G 9 rounding sentence rewritten when halves-up rounding was adopted (F22G 9a, 2026-12-09); same defect: a rounding convention misreported"
+  }
  },
  {
   "id": "M320",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| source authority | F22G 9, DR-12 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks wage-system validation |",
-  "new": "| source authority | F22G 9, DR-12 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "old": "| Closed (RF-62, 2026-12-09) |",
+  "new": "| Nonblocking, deferred |",
   "expect": "caught",
-  "desc": "RF-62 reclassified"
+  "desc": "RF-62 closure downgraded to nonblocking",
+  "history": {
+   "class": "A",
+   "originalOld": "| source authority | F22G 9, DR-12 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks wage-system validation |",
+   "originalNew": "| source authority | F22G 9, DR-12 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+   "reason": "RF-62 was closed by the author decision of 2026-12-09 (F22G 9a); the same invariant is now that the closed status is not silently reverted or downgraded"
+  }
  },
  {
   "id": "M321",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| era applicability | F22G 9, DR-12 | final comprehensive audit; no change authorized | Blocking (Core and Signal Lost property chapters); blocks wage-system validation |",
-  "new": "| era applicability | F22G 9, DR-12 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "old": "| Closed (RF-64, 2026-12-09) |",
+  "new": "| Nonblocking, deferred |",
   "expect": "caught",
-  "desc": "RF-64 reclassified"
+  "desc": "RF-64 closure downgraded to nonblocking",
+  "history": {
+   "class": "A",
+   "originalOld": "| era applicability | F22G 9, DR-12 | final comprehensive audit; no change authorized | Blocking (Core and Signal Lost property chapters); blocks wage-system validation |",
+   "originalNew": "| era applicability | F22G 9, DR-12 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+   "reason": "RF-64 was closed by the author decision of 2026-12-09 (F22G 9a); the same invariant is now that the closed status is not silently reverted or downgraded"
+  }
  },
  {
   "id": "M322",
@@ -4564,6 +4582,69 @@
   "new": "(454 files scanned, 2 path leaks",
   "expect": "caught",
   "desc": "final audit records path leaks"
+ },
+ {
+  "id": "M501",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "Signal Lost inherits the Core daily reference wage table in nominal dollars.",
+  "new": "Signal Lost wages are scaled by the F18C market-state factor.",
+  "expect": "caught",
+  "desc": "Signal Lost wage scaled by market state"
+ },
+ {
+  "id": "M502",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "| III | 172.81 |",
+  "new": "| III | 182.81 |",
+  "expect": "caught",
+  "desc": "reference wage table value altered"
+ },
+ {
+  "id": "M503",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "There is no universal numerical cap on that discretion",
+  "new": "The GM's discretion is capped at 25%",
+  "expect": "caught",
+  "desc": "GM wage discretion capped"
+ },
+ {
+  "id": "M504",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "It is not a universal occupational salary,",
+  "new": "It is a universal occupational salary,",
+  "expect": "caught",
+  "desc": "reference table presented as universal compensation"
+ },
+ {
+  "id": "M505",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "No wage is scaled automatically by scarcity",
+  "new": "Every wage is scaled automatically by scarcity",
+  "expect": "caught",
+  "desc": "automatic Signal Lost wage scaling introduced"
+ },
+ {
+  "id": "M506",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "INCOME_BAND = {1: D(2200)",
+  "new": "INCOME_BAND = {1: D(2300)",
+  "expect": "caught",
+  "desc": "level 1 reference wage altered"
+ },
+ {
+  "id": "M507",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "The 266 usable agricultural days (F20A) are a separate allowance",
+  "new": "The 266 usable agricultural days (F20A) replace the 21.7-day conversion",
+  "expect": "caught",
+  "desc": "21.7 and 266 conflated"
  },
 {
  "id": "M498",

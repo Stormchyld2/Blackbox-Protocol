@@ -45,11 +45,12 @@ test('every mapped wage is reproduced exactly from monthly income and the 21.7 d
   assert.equal(m.level2OverLevel1Percent, '18.2');
 });
 
-test('rounding is documented as unspecified and does not affect any value', () => {
-  assert.equal(m.roundingConventionStatedInSource, false);
+test('rounding is cents, halves up (F22G 9a, 2026-12-09) and does not affect any value', () => {
+  assert.equal(m.roundingConventionStatedInSource, true);
+  assert.match(m.roundingModeInTool, /ROUND_HALF_UP/);
   assert.equal(m.anyHalfCentBoundary, false);
   assert.equal(m.bothRoundingModesAgree, true);
-  assert.match(sec, /no source states a convention/);
+  assert.match(sec, /section 9a \(2026-12-09\) adopts cents, halves up/);
   assert.ok(!/round/i.test(f18a.split('## 2.')[1].split('## 3.')[0]));
 });
 
@@ -74,7 +75,7 @@ test('source facts for the competency-level and Signal Lost questions hold in th
   assert.match(f18a, /Use the row that matches the occupation, experience and place, not the occupation title alone/);
   assert.match(f18a, /\*\*Entry\*\* \| \$2,200 – \$3,000 \| Apprentice, trainee, junior staff, part-time or gig work/);
   assert.match(f18c, /Prices, funds, wages and purchases stay in dollars \(cents\) as in F18/);
-  assert.match(f18a, /\*\*Signal Lost and Dead Zone\.\*\* There is no automatic grant and no fixed lifestyle cost\. For Signal Lost use the market states and price factors in/);
+  assert.match(f18a, /\*\*Signal Lost and Dead Zone\.\*\* There is no automatic grant and no fixed lifestyle cost\. For Signal Lost the daily reference wage table of F22G 9a applies in nominal dollars \(the GM's recorded wage overrides it\), and prices use the market states and price factors in/);
   assert.match(f18a, /Multiply the lifestyle costs and the income ladder by one local factor the GM sets once for the campaign/);
   assert.ok(!/\b21\.7\b/.test(f18a));
   assert.match(sec, /No canonical rule authorizes converting an occupational band into the wage of a competency level/);
@@ -84,7 +85,7 @@ test('source facts for the competency-level and Signal Lost questions hold in th
 
 test('DR-12 and RF-62 to RF-68 are recorded with their classes; RF-58 stays blocking', () => {
   assert.match(reg, /DR-12[^\n]*Author decision: approved provisionally 2026-12-09, Option B[^\n]*not validated, fully reconciled or publication-ready/);
-  const B = /Blocking \(property chapters\); blocks wage-system validation \|$/, SB = /Blocking \(Core and Signal Lost property chapters\); blocks wage-system validation \|$/, N = /Nonblocking, deferred \|$/;
+  const B = /Closed \(RF-62, 2026-12-09\) \|$/, SB = /Closed \(RF-64, 2026-12-09\) \|$/, N = /Nonblocking, deferred \|$/;
   const cls = { 62: B, 63: N, 64: SB, 65: N, 66: N, 67: N, 68: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));

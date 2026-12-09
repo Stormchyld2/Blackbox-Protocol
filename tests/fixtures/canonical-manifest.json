@@ -14,7 +14,7 @@
  "files": [
   {
    "path": "AGENTS.md",
-   "minBytes": 8053,
+   "minBytes": 8652,
    "headings": [
     "Development instructions",
     "Standing publication and artwork rule",
@@ -23,7 +23,8 @@
     "Standing rule — canonical gameplay authority across repositories (2026-12-03)",
     "Standing guardrail — definitive inventory catalogues (2026-12-05)",
     "Standing guardrail — inventory automation and GM workload (2026-12-05)",
-    "Standing historical guardrail — 2026-12-09"
+    "Standing historical guardrail — 2026-12-09",
+    "Historical source authority and downstream reconciliation — 2026-12-09"
    ]
   },
   {
@@ -1083,7 +1084,7 @@
   },
   {
    "path": "Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md",
-   "minBytes": 5208,
+   "minBytes": 5309,
    "headings": [
     "F18A — Lifestyle and Income Calibration",
     "1. Monthly lifestyle reference cost",
@@ -2508,7 +2509,7 @@
   },
   {
    "path": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
-   "minBytes": 7587,
+   "minBytes": 7781,
    "headings": [
     "F18C Signal Lost market procedure and GM worksheet",
     "1. Market state (per market and supply category)",
@@ -2676,7 +2677,7 @@
   },
   {
    "path": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
-   "minBytes": 3370,
+   "minBytes": 3501,
    "headings": [
     "F22B — Property acquisition and operating costs (PROPOSED)",
     "1. What already exists and is reused unchanged",
@@ -2731,7 +2732,7 @@
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 21501,
+   "minBytes": 23678,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",
@@ -2743,6 +2744,7 @@
     "7. Open decisions",
     "8. Author decision DR-11 and recorded findings (2026-12-09)",
     "9. Author decision DR-12: Core wage mapping (2026-12-09)",
+    "9a. Author decisions RF-62 and RF-64: reference wage table and Signal Lost inheritance (2026-12-09, Option B)",
     "10. Author decision DR-13: Dead Zone land value (2026-12-09)"
    ]
   },
