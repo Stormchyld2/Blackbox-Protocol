@@ -2662,7 +2662,7 @@
   },
   {
    "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
-   "minBytes": 4334,
+   "minBytes": 9076,
    "headings": [
     "F22F — Facility service capacity (PROPOSED)",
     "1. Rule",
@@ -2670,7 +2670,8 @@
     "3. Function units",
     "4. Installed units for the 14 mapped facilities",
     "5. Worked checks",
-    "6. Open decisions"
+    "6. Open decisions",
+    "7. Author decision DR-10 and recorded findings (2026-12-09)"
    ]
   },
   {

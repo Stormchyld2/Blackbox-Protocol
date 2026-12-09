@@ -16,7 +16,7 @@ import construction_ladder as CL
 
 # function: (unit [approved where noted], floor area per installed unit in sq ft [ASSUMPTION], staff per 10 units, lead competency, consumable)
 FUNCTIONS = {
-    "medical":       ("patient under care (approved)", D(150), D(3.3), "medical competency", "medical supplies"),
+    "medical":       ("patient under care (approved)", D(150), D("3.3"), "medical competency", "medical supplies"),
     "workshop":      ("worker-station (approved)", D(200), D(10), "trade competency of the shop", "materials and fuel or power"),
     "storage":       ("storage unit = 50 sq ft usable floor, about 250 cubic ft stacked (P)", D(62.5), D(0.5), "none", "none"),
     "food":          ("food unit = one day's food for 10 people (approved)", D(100), D(2.5), "food preparation", "food stock, fuel, water"),
@@ -25,7 +25,7 @@ FUNCTIONS = {
     "livestock":     ("animal housed (P)", D(50), D(0.5), "stock handling", "feed and water (F20A)"),
     "residential":   ("person housed (P)", D(200), D(0), "none", "none"),
     "transport":     ("vehicle bay or loading position (P)", D(1000), D(2), "driving or handling", "fuel or draft feed"),
-    "education":     ("5 students (approved)", D(150), D(3.3), "teaching", "materials"),
+    "education":     ("5 students (approved)", D(150), D("3.3"), "teaching", "materials"),
 }
 # facility -> {function: share of floor area devoted to it}; shares ASSUMPTION, sum <= 1 per facility
 FACILITY_FUNCTIONS = {
@@ -91,11 +91,46 @@ def scenarios():
     return s
 
 
+def area_allocation():
+    """DR-10: floor area implied by the installed units (units x area per unit) against each facility's area. Nothing is normalized."""
+    out = {}
+    for name, f in facility_table().items():
+        used = sum(D(x["installedUnits"]) * FUNCTIONS[fn][1] for fn, x in f["functions"].items())
+        out[name] = {"areaSqFt": f["areaSqFt"], "impliedUsedSqFt": str(used), "percentOfArea": str((used / D(f["areaSqFt"]) * 100).quantize(D("0.1"))),
+                     "overAllocated": used > D(f["areaSqFt"])}
+    return out
+
+
+# DR-10 review. Demand basis per function from the approved 8.4 unit definitions only; nothing is invented. "derivable" means the unit definition itself fixes demand per person.
+DEMAND_BASIS = {
+    "water": ("derivable in principle", "8.4: one unit meets one day's need of 10 people, so demand is population / 10 units a day"),
+    "food": ("derivable in principle", "8.4: one unit meets one day's need of 10 people for food distribution, so demand is population / 10 units a day"),
+    "medical": ("undefined", "8.4 defines the unit (one patient under care) but no rule says how many patients need care"),
+    "education": ("undefined", "8.4 defines the unit (5 students) but no rule says how many students there are to teach"),
+    "workshop": ("undefined", "8.4 defines the unit (one worker-station) but no rule says how many stations are demanded"),
+    "storage": ("undefined", "no demand definition; F17 stock volume conversion is not set (F22F section 6)"),
+    "power": ("undefined", "no demand definition for kW or power units"),
+    "livestock": ("undefined", "no demand definition; animal count is a campaign fact (F20A)"),
+    "residential": ("undefined", "persons housed has no demand definition against population"),
+    "transport": ("undefined", "no demand definition"),
+    "sanitation": ("derivable in principle, but no function exists", "8.4 names sanitation in the same one-unit-per-10-people definition; F22F has no sanitation function"),
+}
+
+
+def sanitation_review():
+    """Which approved sources name sanitation, and what F22F provides. No requirement is invented."""
+    return {"approved8_4ServiceUnit": True, "f22fFunctions": sorted(FUNCTIONS), "f22fHasSanitationFunction": "sanitation" in FUNCTIONS,
+            "facilitiesWithSanitationUnits": [n for n, f in facility_table().items() if "sanitation" in f["functions"]],
+            "f22dItemsWithoutCapacityUnits": ["latrine pit and shelter", "septic or sanitation system"],
+            "ruleStatesWhichFacilitiesRequireSanitation": False}
+
+
 def build():
     t = facility_table()
     return {"functions": {k: {"unit": v[0], "areaPerUnitSqFt": str(v[1]), "staffPer10Units": str(v[2]), "competency": v[3], "consumable": v[4]} for k, v in FUNCTIONS.items()},
             "facilities": t, "infrastructure": {k: {"function": v[0], "installedUnits": str(v[1])} for k, v in INFRASTRUCTURE_UNITS.items()},
             "conditionFactors": {k: str(v) for k, v in CONDITION.items()}, "scenarios": scenarios(),
+            "areaAllocation": area_allocation(), "demandBasis": {k: {"status": v[0], "basis": v[1]} for k, v in DEMAND_BASIS.items()}, "sanitationReview": sanitation_review(),
             "universalOneUnitRuleRejected": True, "formula": "operational = min(installed x condition x operating-time, staffing-supported, input-supported); 0 if a needed utility is absent"}
 
 

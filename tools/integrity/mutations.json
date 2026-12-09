@@ -2576,6 +2576,105 @@
   "desc": "clinic resolved to wrong row"
  },
  {
+  "id": "M289",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "D(150), D(\"3.3\"), \"medical competency\"",
+  "new": "D(150), D(\"3.0\"), \"medical competency\"",
+  "expect": "caught",
+  "desc": "medical staffing ratio changed"
+ },
+ {
+  "id": "M290",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "about 250 cubic ft stacked (P)\", D(62.5)",
+  "new": "about 250 cubic ft stacked (P)\", D(60)",
+  "expect": "caught",
+  "desc": "storage density changed"
+ },
+ {
+  "id": "M291",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "return max(D(1), raw.to_integral_value",
+  "new": "return max(D(0), raw.to_integral_value",
+  "expect": "caught",
+  "desc": "minimum-one-unit rule removed"
+ },
+ {
+  "id": "M292",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "\"hand-dug well, lined\": (\"water\", D(5))",
+  "new": "\"hand-dug well, lined\": (\"water\", D(6))",
+  "expect": "caught",
+  "desc": "well output changed"
+ },
+ {
+  "id": "M293",
+  "file": "tools/integrity/facility_capacity.py",
+  "op": "replace",
+  "old": "cap = min(cap, staff_supported, input_supported)",
+  "new": "cap = min(cap, staff_supported)",
+  "expect": "caught",
+  "desc": "input capacity dropped from the formula"
+ },
+ {
+  "id": "M294",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "a small power installation 3 power units for the 3 kW example",
+  "new": "a small power installation 3 power units per kW; the 3 kW example",
+  "expect": "caught",
+  "desc": "per-kW wording restored"
+ },
+ {
+  "id": "M295",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "these are contradictory allocations, not permitted sharing",
+  "new": "these are permitted sharing",
+  "expect": "caught",
+  "desc": "over-allocation declared permitted"
+ },
+ {
+  "id": "M296",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "no sanitation function, no facility has sanitation units",
+  "new": "a sanitation function, no facility has sanitation units",
+  "expect": "caught",
+  "desc": "sanitation gap reversed"
+ },
+ {
+  "id": "M297",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "The calculation therefore cannot be run without a decision",
+  "new": "The calculation therefore can be run without a decision",
+  "expect": "caught",
+  "desc": "utility gap reversed"
+ },
+ {
+  "id": "M298",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Blocking (property chapters) |\n| RF-54",
+  "new": "| Nonblocking, deferred |\n| RF-54",
+  "expect": "caught",
+  "desc": "RF-53 reclassified"
+ },
+ {
+  "id": "M299",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| evidence | F22F 7, DR-10 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-52",
+  "new": "| evidence | F22F 7, DR-10 | final comprehensive audit; no change authorized | Blocking (property chapters) |\n| RF-52",
+  "expect": "caught",
+  "desc": "RF-51 reclassified as blocking"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
