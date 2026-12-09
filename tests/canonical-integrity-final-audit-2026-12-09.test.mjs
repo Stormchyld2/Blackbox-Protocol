@@ -14,7 +14,13 @@ test('the final audit report matches the machine facts and declares nothing comp
   assert.match(doc, new RegExp(`${a.classes.documents} Proposed or audit-owned documents, ${a.classes.approved_canonical} approved canonical, ${a.classes.requires_reconciliation} require reconciliation, ${a.classes.requires_author_approval} await author approval, ${a.classes.superseded} superseded, ${a.classes.reference_only} reference-only, ${a.classes.unclassified.length} unclassified`));
   assert.match(doc, new RegExp(`${a.scenarios.PASS} PASS, ${a.scenarios.FLAG} FLAG, ${a.scenarios.BLOCKED} BLOCKED, ${a.scenarios.FAIL} FAIL`));
   assert.match(doc, new RegExp(`${a.counts.realMutations} real mutations`));
-  assert.match(doc, new RegExp(`${a.disclosure.filesScanned} files scanned, ${a.disclosure.pathLeaks.length} path leaks`));
+  // The report records the scan taken at audit time. The live scan may cover more files as historical records are added (History/), so the count is a
+  // floor, not an equality: coverage may grow but never shrink below the audited baseline, and leak detection stays exact (zero path leaks now and recorded).
+  const rec = doc.match(/\((\d+) files scanned, (\d+) path leaks/);
+  assert.ok(rec, 'the report records the scan');
+  assert.ok(a.disclosure.filesScanned >= Number(rec[1]), `live scan covers ${a.disclosure.filesScanned} files, fewer than the ${rec[1]} audited`);
+  assert.equal(Number(rec[2]), 0);
+  assert.equal(a.disclosure.pathLeaks.length, 0);
   assert.equal(a.scenarios.FAIL, 0);
   assert.deepEqual(a.disclosure.pathLeaks, []);
 });
