@@ -32,6 +32,12 @@ test('facility hours follow area x 2.0 x factor, large facilities are not forced
     const row = `| ${name[0].toUpperCase()}${name.slice(1)}`;
     assert.ok(doc.includes(row) || doc.toLowerCase().includes(`| ${name}`.toLowerCase().split(' (')[0]), name);
     assert.ok(doc.includes(Number(v.laborHours).toLocaleString('en-US')), name + ' hours');
+    // the facility's own table row must carry the tool's figures, column by column (a figure found elsewhere in the document does not count)
+    const line = doc.split('\n').find((l) => l.toLowerCase().startsWith(`| ${name}`));
+    assert.ok(line, `${name} row`);
+    const c = line.split('|').slice(2, -1).map((x) => x.trim());
+    const L = (x) => Number(x).toLocaleString('en-US');
+    assert.deepEqual(c, [L(v.typicalAreaSqFt), Number(v.complexityFactor).toFixed(2), L(v.laborHours), L(v.mechanizedComparisonHours), String(v.scale), String(v.maxWorkers), v.elapsedMinimumDaysAtMaxCrew, L(v.annualUpkeepHoursF22C)], `${name} row figures`);
   }
   assert.match(f22, /facility-specific unit conversions/);
 });

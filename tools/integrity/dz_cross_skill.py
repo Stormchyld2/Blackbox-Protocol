@@ -29,6 +29,13 @@ STARTING_FUNDS = 100
 LEAD_EQUIPMENT = {"Animal Husbandry": {"EQ-119", "EQ-123", "EQ-124", "EQ-125", "EQ-122", "EQ-146"},  # EQ-146 (veterinary field kit, DR-17 2026-12-09) supports Animal Husbandry checks for animals
                    "Search": {"EQ-137", "EQ-082", "EQ-135", "EQ-136", "EQ-079", "EQ-081"}}
 # Vehicle Operation is exempt: a vehicle is not a kit item (STARTING-INVENTORIES.md, rules this implements)
+
+
+def lead_equipment_missing(lead_skills, reach):
+    """Lead skills whose designated equipment is neither carried nor ordinarily shared."""
+    return [sk for sk in lead_skills if sk in LEAD_EQUIPMENT and not (LEAD_EQUIPMENT[sk] & set(reach))]
+
+
 DECISIONS = {"O-225": "approved: Option A, hive EQ-125 as shared access", "O-222": "approved: Option A, feed bag EQ-124 as shared access", "O-335": "approved: Option A, feed bag EQ-124 as shared access",
              "O-247": "approved: add binoculars EQ-082 (70 to 82.5 BVU)", "O-342": "approved: no change", "O-080": "approved 2026-12-09 (DR-17): add the bundled EQ-146 veterinary field kit (57.62 BVU); previously approved no change until a canonical catalogue item existed"}
 # proposed corrections for author approval: the kit record itself is an author-approved canonical file and is NOT edited by this review
@@ -83,7 +90,7 @@ def validate():
         if any(x["dzAccess"] == "U" for x in kit["items"]) or raw["unavailableInEra"]:
             deficiencies.append("unavailable-in-era")
         reach = set(ids) | {a["id"] for a in raw["accessCandidates"] if a["source"] == "ordinary"}  # carried or ordinary shared access
-        lead_missing = [sk for sk in kit["leadSkills"] if sk in LEAD_EQUIPMENT and not (LEAD_EQUIPMENT[sk] & reach)]
+        lead_missing = lead_equipment_missing(kit["leadSkills"], reach)
         if lead_missing:
             deficiencies.append("lead-skill-equipment-missing")
         if float(kit["bvu"]) >= STARTING_FUNDS:

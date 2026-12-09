@@ -124,6 +124,8 @@ test('documentation and registers state the verified facts and keep blocking fin
   const row = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} `));
   assert.match(row('RF-86'), /Closed \(RF-86, 2026-12-09\)/);
   assert.match(row('RF-86'), /closed 2026-12-09 \(F20D 14, labor_ledger\.py\)/);
+  assert.match(row('RF-86'), /every affected affordability table now uses the 159\.6-day paid ceiling/);
+  assert.doesNotMatch(row('RF-86'), /keeps the 266-day paid ceiling/);
   assert.match(row('RF-70'), /Closed \(RF-70, 2026-12-09\)/);
   assert.match(row('RF-70'), /disparity remains/);
   assert.match(row('RF-93'), /Closed \(RF-93 decision, 2026-12-09\)/);

@@ -33,6 +33,8 @@ test('trade units use their own mass and keep net apart from shipping', () => {
   assert.equal(m.existingUnitConversions.find((f) => f.materialId === 'MAT-047').netOzPerTradeUnit, '43200');
   assert.equal(m.corePriceSet, false);
   assert.match(doc, /no universal mass conversion/);
+  // the rule is stated where the trade units are introduced (line 9), not only in the later approval note
+  assert.match(doc.split('\n')[8], /so \*\*no universal mass conversion\*\* is used/);
 });
 
 test('Dead Zone values come from existing catalogue valuations or labor content, never dollars', () => {

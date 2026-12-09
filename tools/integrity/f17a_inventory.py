@@ -51,6 +51,18 @@ def classify(f, line, token):
     return "unassigned"
 
 
+def token_errors(kind, token, f):
+    """A token must match its class: carry uses F17A, availability uses F17D (the glossary alias and historical records are exempt)."""
+    out = []
+    if kind == "carry" and token == "F17D" and f != "Rules/GLOSSARY-AND-RULES-INDEX.md":
+        out.append("F17D in a carry-capacity file")
+    if kind == "availability" and token == "F17A":
+        out.append("F17A in an availability file")
+    if kind == "unassigned":
+        out.append(f"{token} not assigned")
+    return out
+
+
 def build():
     refs, errors = [], []
     for f in files():
@@ -62,13 +74,8 @@ def build():
             for m in TOKEN.finditer(line):
                 token = m.group(0)
                 kind = classify(f, line, token)
-                # a token must match its class: carry uses F17A, availability uses F17D (the glossary alias and historical records are exempt)
-                if kind == "carry" and token == "F17D" and f != "Rules/GLOSSARY-AND-RULES-INDEX.md":
-                    errors.append(f"{f}:{i} F17D in a carry-capacity file")
-                if kind == "availability" and token == "F17A":
-                    errors.append(f"{f}:{i} F17A in an availability file")
-                if kind == "unassigned":
-                    errors.append(f"{f}:{i} {token} not assigned")
+                for why in token_errors(kind, token, f):
+                    errors.append(f"{f}:{i} {why}")
                 refs.append({"file": f, "line": i, "token": token, "class": kind})
     for p in (OLD_AVAIL_DOC,):
         if (ROOT / p).exists():

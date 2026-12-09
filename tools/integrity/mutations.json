@@ -680,10 +680,16 @@
   "id": "M78",
   "file": "tools/integrity/dz_cross_skill.py",
   "op": "replace",
-  "old": "\"Animal Husbandry\": {\"EQ-119\", \"EQ-123\", \"EQ-124\", \"EQ-125\", \"EQ-122\"}",
-  "new": "\"Animal Husbandry\": {\"EQ-119\", \"EQ-123\", \"EQ-124\", \"EQ-125\", \"EQ-122\", \"EQ-120\", \"EQ-045\"}",
+  "old": "\"EQ-122\", \"EQ-146\"}",
+  "new": "\"EQ-122\", \"EQ-146\", \"EQ-120\", \"EQ-045\"}",
   "expect": "caught",
-  "desc": "Garden tools and rope are accepted as animal-husbandry equipment, hiding a deficient kit"
+  "desc": "Garden tools and rope are accepted as animal-husbandry equipment, hiding a deficient kit",
+  "history": {
+   "class": "A",
+   "originalOld": "\"Animal Husbandry\": {\"EQ-119\", \"EQ-123\", \"EQ-124\", \"EQ-125\", \"EQ-122\"}",
+   "originalNew": "\"Animal Husbandry\": {\"EQ-119\", \"EQ-123\", \"EQ-124\", \"EQ-125\", \"EQ-122\", \"EQ-120\", \"EQ-045\"}",
+   "reason": "LEAD_EQUIPMENT Animal Husbandry set gained EQ-146 (DR-17); same defect (garden tools and rope accepted) on the current set"
+  }
  },
  {
   "id": "M79",
@@ -878,10 +884,16 @@
   "id": "M100",
   "file": "tools/integrity/kit_corrections_apply.py",
   "op": "replace",
-  "old": "NO_CHANGE = [\"O-342\", \"O-080\"]",
-  "new": "NO_CHANGE = [\"O-342\"]",
+  "old": "NO_CHANGE = [\"O-342\"]",
+  "new": "NO_CHANGE = []",
   "expect": "caught",
-  "desc": "The Livestock Healthcare Practitioner no-change decision is dropped from the record"
+  "desc": "The Livestock Healthcare Practitioner no-change decision is dropped from the record",
+  "history": {
+   "class": "A",
+   "originalOld": "NO_CHANGE = [\"O-342\", \"O-080\"]",
+   "originalNew": "NO_CHANGE = [\"O-342\"]",
+   "reason": "O-080 left the no-change list when DR-17 added EQ-146; the O-342 no-change decision is the remaining instance of the same invariant"
+  }
  },
  {
   "id": "M101",
@@ -1643,10 +1655,16 @@
   "id": "M185",
   "file": "tools/integrity/paper_play_eras.py",
   "op": "replace",
-  "old": "\"PASS\" if D(r[\"shareOfUsableDays\"]) <= D(\"0.45\") else \"FLAG\"",
-  "new": "\"PASS\" if D(r[\"shareOfUsableDays\"]) <= D(\"0.10\") else \"FLAG\"",
+  "old": "D(r[\"shareOfProductiveDays\"]) <= D(\"0.45\")",
+  "new": "D(r[\"shareOfProductiveDays\"]) <= D(\"0.10\")",
   "expect": "caught",
-  "desc": "Tenant burden threshold tightened in E3"
+  "desc": "Tenant burden threshold tightened in E3",
+  "history": {
+   "class": "A",
+   "originalOld": "\"PASS\" if D(r[\"shareOfUsableDays\"]) <= D(\"0.45\") else \"FLAG\"",
+   "originalNew": "\"PASS\" if D(r[\"shareOfUsableDays\"]) <= D(\"0.10\") else \"FLAG\"",
+   "reason": "E3 threshold now tests the 159.6-day productive share (RF-86); same defect: tightened threshold"
+  }
  },
  {
   "id": "M186",
@@ -2759,10 +2777,16 @@
   "id": "M309",
   "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
   "op": "replace",
-  "old": "| 1 | 532 | 41.5% | 91.5% | 133.0% | -175.67 |",
-  "new": "| 1 | 532 | 41.5% | 91.5% | 123.0% | -175.67 |",
+  "old": "| 1 | 319.2 | 69.2% | 152.5% | 221.7% | -388.47 |",
+  "new": "| 1 | 319.2 | 69.2% | 152.5% | 211.7% | -388.47 |",
   "expect": "caught",
-  "desc": "combined share changed"
+  "desc": "combined share changed",
+  "history": {
+   "class": "A",
+   "originalOld": "| 1 | 532 | 41.5% | 91.5% | 133.0% | -175.67 |",
+   "originalNew": "| 1 | 532 | 41.5% | 91.5% | 123.0% | -175.67 |",
+   "reason": "F22G affordability table moved to the 159.6-day basis (RF-86); same defect: combined share altered"
+  }
  },
  {
   "id": "M310",
@@ -2777,10 +2801,16 @@
   "id": "M311",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |\n| RF-60",
-  "new": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-60",
+  "old": "(46.2% at level 2 earnings of 478.8), the finding stands | Blocking (property chapters); blocks economic-system validation |",
+  "new": "(46.2% at level 2 earnings of 478.8), the finding stands | Nonblocking, deferred |",
   "expect": "caught",
-  "desc": "RF-59 reclassified"
+  "desc": "RF-59 reclassified",
+  "history": {
+   "class": "A",
+   "originalOld": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |\n| RF-60",
+   "originalNew": "F22G 8, DR-11 | final comprehensive audit; no change authorized | Nonblocking, deferred |\n| RF-60",
+   "reason": "RF-59 row text extended with the RF-86 recomputation; same defect: blocking finding reclassified"
+  }
  },
  {
   "id": "M312",
@@ -3002,10 +3032,16 @@
   "id": "M336",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| economic balance | F22G 10, DR-13, DR-26 | DR-26 review; no change authorized | Blocking (property chapters); blocks economic-system validation |",
-  "new": "| economic balance | F22G 10, DR-13, DR-26 | DR-26 review; no change authorized | Nonblocking, deferred |",
+  "old": "| Closed (RF-70, 2026-12-09) |",
+  "new": "| Nonblocking, deferred |",
   "expect": "caught",
-  "desc": "RF-70 downgraded"
+  "desc": "RF-70 downgraded",
+  "history": {
+   "class": "A",
+   "originalOld": "| economic balance | F22G 10, DR-13, DR-26 | DR-26 review; no change authorized | Blocking (property chapters); blocks economic-system validation |",
+   "originalNew": "| economic balance | F22G 10, DR-13, DR-26 | DR-26 review; no change authorized | Nonblocking, deferred |",
+   "reason": "RF-70 was closed by the Option A decision (PR #141); same defect class: RF-70 status altered (this variant downgrades the closed row; M495 reopens it)"
+  }
  },
  {
   "id": "M337",
@@ -3119,10 +3155,16 @@
   "id": "M349",
   "file": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
   "op": "replace",
-  "old": "a landless household of four needs about **1.84 cultivated acres**",
-  "new": "a landless household of four needs about **1.24 cultivated acres**",
+  "old": "about **2.12 cultivated acres**",
+  "new": "about **1.12 cultivated acres**",
   "expect": "caught",
-  "desc": "B2 closing acres changed"
+  "desc": "B2 closing acres changed",
+  "history": {
+   "class": "A",
+   "originalOld": "a landless household of four needs about **1.84 cultivated acres**",
+   "originalNew": "a landless household of four needs about **1.24 cultivated acres**",
+   "reason": "F20C landless-household acreage is 2.12 after the 159.6-day correction (was 1.84); same defect: acres altered"
+  }
  },
  {
   "id": "M350",
@@ -3497,10 +3539,16 @@
   "id": "M391",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "stays blocking until a mechanically executable shared labor model",
-  "new": "closes once documented, without a model",
+  "old": "every affected affordability table now uses the 159.6-day paid ceiling",
+  "new": "every affected affordability table keeps the 266-day paid ceiling",
   "expect": "caught",
-  "desc": "RF-86 close condition"
+  "desc": "RF-86 close condition",
+  "history": {
+   "class": "A",
+   "originalOld": "stays blocking until a mechanically executable shared labor model",
+   "originalNew": "closes once documented, without a model",
+   "reason": "RF-86 is closed; the close condition is now the recomputation on the 159.6-day ceiling; same defect: closure condition misstated"
+  }
  },
  {
   "id": "M392",
@@ -3569,19 +3617,31 @@
   "id": "M399",
   "file": "tools/integrity/f17a_inventory.py",
   "op": "replace",
-  "old": "if \"F17D\" in line:",
-  "new": "if \"F17E\" in line:",
+  "old": "if kind == \"carry\" and token == \"F17D\" and f != \"Rules/GLOSSARY-AND-RULES-INDEX.md\":",
+  "new": "if False and kind == \"carry\" and token == \"F17D\" and f != \"Rules/GLOSSARY-AND-RULES-INDEX.md\":",
   "expect": "caught",
-  "desc": "F17D check disabled"
+  "desc": "F17D check disabled",
+  "history": {
+   "class": "A",
+   "originalOld": "if \"F17D\" in line:",
+   "originalNew": "if \"F17E\" in line:",
+   "reason": "after the DR-25 rename the inventory checks that F17D is not used in carry files; this is the current form of the disabled F17D check"
+  }
  },
  {
   "id": "M400",
   "file": "tools/integrity/f17a_inventory.py",
   "op": "replace",
-  "old": "n = line.count(\"F17A\")",
-  "new": "n = 1 if \"F17A\" in line else 0",
+  "old": "for m in TOKEN.finditer(line):",
+  "new": "for m in list(TOKEN.finditer(line))[:1]:",
   "expect": "caught",
-  "desc": "count per line instead of per occurrence"
+  "desc": "count per line instead of per occurrence",
+  "history": {
+   "class": "A",
+   "originalOld": "n = line.count(\"F17A\")",
+   "originalNew": "n = 1 if \"F17A\" in line else 0",
+   "reason": "references are now enumerated with TOKEN.finditer; counting one per line is the same defect"
+  }
  },
  {
   "id": "M401",
@@ -3731,28 +3791,46 @@
   "id": "M417",
   "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "so it is **pending** (O080-KIT-VERIFICATION-2026-12-09.md); nothing applied",
-  "new": "so it is applied",
+  "old": "**implemented 2026-12-09** as one bundled record EQ-146",
+  "new": "**pending** as one bundled record EQ-146",
   "expect": "caught",
-  "desc": "DR-17 register status"
+  "desc": "DR-17 register status",
+  "history": {
+   "class": "A",
+   "originalOld": "so it is **pending** (O080-KIT-VERIFICATION-2026-12-09.md); nothing applied",
+   "originalNew": "so it is applied",
+   "reason": "DR-17 is implemented (PR #138); same defect: register status misreported"
+  }
  },
  {
   "id": "M418",
   "file": "tools/integrity/f17a_inventory.py",
   "op": "replace",
-  "old": "neither F17A document defines lots or custody",
-  "new": "both documents define lots",
+  "old": "Availability codes and era access: F17D (numbered F17A before 2026-12-09).",
+  "new": "Availability codes and era access: F17D (numbered F17B before 2026-12-09).",
   "expect": "caught",
-  "desc": "unresolved glossary reason changed"
+  "desc": "unresolved glossary reason changed",
+  "history": {
+   "class": "A",
+   "originalOld": "neither F17A document defines lots or custody",
+   "originalNew": "both documents define lots",
+   "reason": "the glossary line was reworded by DR-25 and is checked by gloss_ok; altering the stated former number is the same defect as changing the recorded glossary reasoning"
+  }
  },
  {
   "id": "M419",
   "file": "tools/integrity/f17a_inventory.py",
   "op": "replace",
-  "old": "f.startswith((\"Development/\", \"tests/canonical-integrity-housekeeping\"))",
-  "new": "f.startswith((\"Developmentx/\", \"tests/canonical-integrity-housekeeping\"))",
+  "old": "HISTORICAL = (\"Development/\",",
+  "new": "HISTORICAL = (\"Developmentx/\",",
   "expect": "caught",
-  "desc": "audit records no longer treated as historical"
+  "desc": "audit records no longer treated as historical",
+  "history": {
+   "class": "A",
+   "originalOld": "f.startswith((\"Development/\", \"tests/canonical-integrity-housekeeping\"))",
+   "originalNew": "f.startswith((\"Developmentx/\", \"tests/canonical-integrity-housekeeping\"))",
+   "reason": "the historical-record prefixes are now the HISTORICAL tuple"
+  }
  },
  {
   "id": "M420",
@@ -3776,10 +3854,16 @@
   "id": "M422",
   "file": "Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md",
   "op": "replace",
-  "old": "RF-70 and RF-86 stay blocking by the author's instruction",
-  "new": "RF-70 and RF-86 are closed",
+  "old": "RF-70 was blocking when this report was written and was closed on 2026-12-09 as an accepted economic design decision (Option A)",
+  "new": "RF-70 stays blocking by the author's instruction",
   "expect": "caught",
-  "desc": "final audit RF-70 and RF-86"
+  "desc": "final audit RF-70 and RF-86",
+  "history": {
+   "class": "A",
+   "originalOld": "RF-70 and RF-86 stay blocking by the author's instruction",
+   "originalNew": "RF-70 and RF-86 are closed",
+   "reason": "RF-70 closed by Option A (PR #141); same defect: closed finding reported as blocking"
+  }
  },
  {
   "id": "M423",
@@ -4103,7 +4187,14 @@
   "old": "        if r[\"field\"] > FIELD_CAP + D(\"0.0001\"):",
   "new": "        if False:",
   "expect": "caught",
-  "desc": "ledger: growing-quarter field limit removed"
+  "desc": "ledger: growing-quarter field limit removed",
+  "status": "retired",
+  "history": {
+   "class": "B",
+   "reason": "D-94C (PR #141) set the quarter ceiling equal to the field limit (39.78), so every field-day check is subsumed by the quarter-total check (M451 and the quarter-excess defect); removing the field check alone changes no behaviour (equivalent mutant). Invariant still covered by M451, M452 and the \"field days above the growing-quarter limit\" defect case.",
+   "originalOld": "        if r[\"field\"] > FIELD_CAP + D(\"0.0001\"):",
+   "originalNew": "        if False:"
+  }
  },
  {
   "id": "M459",

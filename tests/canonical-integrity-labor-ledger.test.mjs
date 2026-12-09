@@ -183,3 +183,16 @@ test('tending is placed without a declared split: all of it that the quarter cei
   assert.ok(t[3] < 0.005, 'no tending is moved to summer by a split');
   assert.ok(d.seasonal.implementedButNotInF20AText.some((x) => /not approved \(D-94B, S7\)/.test(x)));
 });
+
+test('D-94A text in F20D 16 and placement of other and paid days around field days (no overlap in a quarter)', () => {
+  const sec16 = f20d.slice(f20d.indexOf('## 16. Seasonal labor decisions'));
+  assert.match(sec16, /Labor completed in a later quarter does not satisfy an earlier requirement\./);
+  const run = (code) => JSON.parse(execFileSync('python3', ['-c', `import sys, json; sys.path.insert(0, 'tools/integrity'); from decimal import Decimal as D; import labor_ledger as L; ${code}`], { encoding: 'utf8' }));
+  // 30 field-days in the second quarter leave 9.78 there; 100 other days fill winter (39.78), then the rest of the second quarter, then the third
+  const r = run("rows, un = L.place('A', {1: {}, 2: {'plant': D(30)}, 3: {}, 4: {}}, 100, 0); print(json.dumps({'tot': {str(x['quarter']): str(x['field'] + x['other'] + x['paid']) for x in rows}, 'other': {str(x['quarter']): str(x['other']) for x in rows}, 'un': {k: str(v) for k, v in un.items()}}))");
+  near(r.other['1'], 39.78, 'winter filled');
+  assert.ok(Math.abs(n(r.other['2']) - 9.78) < 0.005, `second quarter other days ${r.other['2']} must leave room for 30 field days`);
+  for (const k of ['1', '2', '3', '4']) assert.ok(n(r.tot[k]) <= 39.78 + 0.005, `quarter ${k} total ${r.tot[k]}`);
+  assert.ok(n(r.tot.R) <= 0.48 + 0.005);
+  assert.ok(Math.abs(n(r.other['1']) + n(r.other['2']) + n(r.other['3']) + n(r.other['4']) + n(r.other.R) - 100) < 0.005);
+});
