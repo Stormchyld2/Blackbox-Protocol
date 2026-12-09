@@ -14,7 +14,7 @@
  "files": [
   {
    "path": "AGENTS.md",
-   "minBytes": 7621,
+   "minBytes": 8053,
    "headings": [
     "Development instructions",
     "Standing publication and artwork rule",
@@ -22,7 +22,8 @@
     "Standing guardrail — Simplicity and scope control",
     "Standing rule — canonical gameplay authority across repositories (2026-12-03)",
     "Standing guardrail — definitive inventory catalogues (2026-12-05)",
-    "Standing guardrail — inventory automation and GM workload (2026-12-05)"
+    "Standing guardrail — inventory automation and GM workload (2026-12-05)",
+    "Standing historical guardrail — 2026-12-09"
    ]
   },
   {
