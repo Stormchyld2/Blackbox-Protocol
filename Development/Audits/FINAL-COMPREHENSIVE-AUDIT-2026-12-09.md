@@ -28,7 +28,6 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
 - Regression: full node suite passes; the mutation harness holds 574 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
 - Findings register: 101 rows; 2 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 36 closed by decision.
-- Findings register: 101 rows; 2 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 36 closed by decision.
 
 ## 7. Authority, era applicability and executability
 No wage, yield, food price, land value or construction cost was changed in this block. Signal Lost stays dollars only; Dead Zone BVU is never derived from dollars; classified history stays out of player-facing text. The household cycle, the shared labor budget and the labor-supported-area rule are executable end to end (tool, tests, mutations), which demonstrates structure, not that the household economy is balanced.
