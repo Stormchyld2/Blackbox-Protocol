@@ -3497,8 +3497,8 @@
   "id": "M391",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "closes only on author confirmation",
-  "new": "closes automatically",
+  "old": "stays blocking until a mechanically executable shared labor model",
+  "new": "closes once documented, without a model",
   "expect": "caught",
   "desc": "RF-86 close condition"
  },
@@ -3510,6 +3510,78 @@
   "new": "disparity removed; cause",
   "expect": "caught",
   "desc": "RF-70 disparity text"
+ },
+ {
+  "id": "M393",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "appliedOncePerMember\": hh == AM.HOUSEHOLD_SHARE * avail",
+  "new": "appliedOncePerMember\": hh == AM.HOUSEHOLD_SHARE * avail * D(\"0.84\")",
+  "expect": "caught",
+  "desc": "household share applied twice (check changed)"
+ },
+ {
+  "id": "M394",
+  "file": "tools/integrity/labor_budget.py",
+  "op": "replace",
+  "old": "productive\": q(avail - hh)",
+  "new": "productive\": q((avail - hh) * D(\"0.6\"))",
+  "expect": "caught",
+  "desc": "household work deducted a second time"
+ },
+ {
+  "id": "M395",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "never applied a second time to a household total",
+  "new": "applied again to the household total",
+  "expect": "caught",
+  "desc": "F20D RF-93 text"
+ },
+ {
+  "id": "M396",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "**Decided 2026-12-09 (RF-93): per working member",
+  "new": "**Decided 2026-12-09 (RF-93): per household",
+  "expect": "caught",
+  "desc": "F20D question 3 decision"
+ },
+ {
+  "id": "M397",
+  "file": "Development/Audits/DR-14-25-DECISION-MATRIX-2026-12-09.md",
+  "op": "replace",
+  "old": "Identifier F17D:** unassigned",
+  "new": "Identifier F17D:** assigned",
+  "expect": "caught",
+  "desc": "matrix F17D status"
+ },
+ {
+  "id": "M398",
+  "file": "Development/Audits/DR-14-25-DECISION-MATRIX-2026-12-09.md",
+  "op": "replace",
+  "old": "| 25 | Duplicate identifier F17A",
+  "new": "| 25x | Duplicate identifier F17A",
+  "expect": "caught",
+  "desc": "matrix DR-25 row"
+ },
+ {
+  "id": "M399",
+  "file": "tools/integrity/f17a_inventory.py",
+  "op": "replace",
+  "old": "if \"F17D\" in line:",
+  "new": "if \"F17E\" in line:",
+  "expect": "caught",
+  "desc": "F17D check disabled"
+ },
+ {
+  "id": "M400",
+  "file": "tools/integrity/f17a_inventory.py",
+  "op": "replace",
+  "old": "n = line.count(\"F17A\")",
+  "new": "n = 1 if \"F17A\" in line else 0",
+  "expect": "caught",
+  "desc": "count per line instead of per occurrence"
  },
  {
   "id": "C01",

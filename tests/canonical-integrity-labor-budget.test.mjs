@@ -123,9 +123,29 @@ test('documentation and registers state the verified facts and keep blocking fin
   assert.match(doc, /159\.6 excess\) is \*\*not supported\*\*/);
   const row = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} `));
   assert.match(row('RF-86'), /Blocking/);
-  assert.match(row('RF-86'), /closes only on author confirmation/);
+  assert.match(row('RF-86'), /stays blocking until a mechanically executable shared labor model/);
   assert.match(row('RF-70'), /Blocking/);
   assert.match(row('RF-70'), /disparity remains/);
-  assert.match(row('RF-93'), /Nonblocking, deferred/);
+  assert.match(row('RF-93'), /Closed \(RF-93 decision, 2026-12-09\)/);
   assert.equal(row('RF-93').split('|').length, 8);
+});
+
+test('RF-93: household work is per working member, applied once, never to household totals', () => {
+  const rows = d.householdBasis;
+  assert.equal(rows.length, 4);
+  rows.forEach((r, i) => {
+    const n = i + 1;
+    near(r.available, n * 266, 0.06);
+    near(r.householdWork, n * CH, 0.06);
+    near(r.productive, n * PROD, 0.06);
+    assert.equal(r.appliedOncePerMember, true);
+    near(r.householdShareOfAvailable, 40, 0.06);
+  });
+  // a second 40% on the household total would leave less than the sum of member budgets
+  near(rows[1].productive, 2 * PROD, 0.06);
+  assert.ok(Math.abs(rows[1].productive - 532 * 0.6 * 0.6) > 1);
+  assert.match(doc, /Household work basis \(RF-93, approved 2026-12-09\)/);
+  assert.match(doc, /never applied a second time to a household total/);
+  assert.match(doc, /\*\*Decided 2026-12-09 \(RF-93\): per working member/);
+  assert.equal(rf.split('\n').find((l) => l.startsWith('| RF-93 ')).split('|').length, 8);
 });
