@@ -7,6 +7,39 @@
   "availability": 37,
   "ambiguous": 43
  },
+ "finalByClass": {
+  "carry": 70,
+  "availability": 47,
+  "historical or register": 19,
+  "unresolved": 5
+ },
+ "unresolved": [
+  {
+   "file": "Publications/Players-Handbook/CORE-RULEBOOK.md",
+   "line": 44,
+   "why": "chapters 3, 4, 11 and 12 cite F17A: carry capacity or availability not stated"
+  },
+  {
+   "file": "Rules/GLOSSARY-AND-RULES-INDEX.md",
+   "line": 178,
+   "why": "inventory, lots, custody and shared stock: neither F17A document defines lots or custody"
+  },
+  {
+   "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+   "line": 466,
+   "why": "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability"
+  },
+  {
+   "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+   "line": 511,
+   "why": "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability"
+  },
+  {
+   "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+   "line": 841,
+   "why": "F17A/F18A economic and workload playtests: carry numbers or availability"
+  }
+ ],
  "filesByClass": {
   "carry": 22,
   "availability": 20,
@@ -23,7 +56,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "| Carry weight in kg | `Publications/Players-Handbook/Chapters/12-creating-a-character.md`, pregen sheets | F17A uses pounds and ounces | Recorded for authors |"
+   "text": "| Carry weight in kg | `Publications/Players-Handbook/Chapters/12-creating-a-character.md`, pregen sheets | F17A uses pounds and ounces | Recorded for authors |",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CICA-REMEDIATION-REGISTER-2026-12-06.md",
@@ -31,7 +66,9 @@
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "- Block 2 (PR #52, merged): documentation and link corrections; catalogue authority index; creator ruling classifying `EQUIPMENT-CATALOGUE.md` as an authoritati"
+   "text": "- Block 2 (PR #52, merged): documentation and link corrections; catalogue authority index; creator ruling classifying `EQUIPMENT-CATALOGUE.md` as an authoritati",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CICA-REMEDIATION-REGISTER-2026-12-06.md",
@@ -39,7 +76,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "F18C amended under the creator decision: five approved market states (x0.75 / x1.00 / x1.25 / x1.50 / x2.00) plus Unavailable, 4x4 route and local-supply matrix"
+   "text": "F18C amended under the creator decision: five approved market states (x0.75 / x1.00 / x1.25 / x1.50 / x2.00) plus Unavailable, 4x4 route and local-supply matrix",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CICA-REMEDIATION-REGISTER-2026-12-06.md",
@@ -47,7 +86,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "Duplicate F18B resolved: Signal Lost market procedure renumbered F18C (about 20 files updated; F18B stays financing). Stale CRAFTING-RECIPES-CORE header correct"
+   "text": "Duplicate F18B resolved: Signal Lost market procedure renumbered F18C (about 20 files updated; F18B stays financing). Stale CRAFTING-RECIPES-CORE header correct",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md",
@@ -55,7 +96,9 @@
    "count": 2,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "| DR-25 | Second duplicate identifier: F17A | two documents use F17A: carry capacity and encumbrance (Mechanics/Equipment-and-Economy, approved 2026-12-01) and "
+   "text": "| DR-25 | Second duplicate identifier: F17A | two documents use F17A: carry capacity and encumbrance (Mechanics/Equipment-and-Economy, approved 2026-12-01) and ",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
@@ -63,7 +106,9 @@
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "- **Equipment catalogue classification \u2014 DECIDED 2026-12-06.** `EQUIPMENT-CATALOGUE.md` is a supporting equipment reference; legend owned by `Rules/World-System"
+   "text": "- **Equipment catalogue classification \u2014 DECIDED 2026-12-06.** `EQUIPMENT-CATALOGUE.md` is a supporting equipment reference; legend owned by `Rules/World-System",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
@@ -71,7 +116,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "- **Recommendation:** (c) with a one-page shortage procedure, because F17A already defines the codes and the access workflow."
+   "text": "- **Recommendation:** (c) with a one-page shortage procedure, because F17A already defines the codes and the access workflow.",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
@@ -79,7 +126,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "- **Options:** (a) merge as proposed after review; (b) revise; (c) reject and use per-category defaults from F17A."
+   "text": "- **Options:** (a) merge as proposed after review; (b) revise; (c) reject and use per-category defaults from F17A.",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
@@ -87,7 +136,9 @@
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "| D5 | `F18A \u00a74`, `Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md`, `CORE-INVENTORY-CATALOGUE.json` | G and P (Signal Lost purchasing) | Depends "
+   "text": "| D5 | `F18A \u00a74`, `Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md`, `CORE-INVENTORY-CATALOGUE.json` | G and P (Signal Lost purchasing) | Depends ",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/CREATOR-DECISION-BRIEFS-2026-12-06.md",
@@ -95,7 +146,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "| D12 | branch `chatgpt/r11-market-defaults` (PR #42) | P (Core catalogue completeness); play can use F17A category defaults | Related to D5; inventory-engine w"
+   "text": "| D12 | branch `chatgpt/r11-market-defaults` (PR #42) | P (Core catalogue completeness); play can use F17A category defaults | Related to D5; inventory-engine w",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/R11-CATALOGUE-RECONCILIATION-2026-12-07.md",
@@ -103,7 +156,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "The creator approved the category methodology with amended Core and Signal Lost defaults: cold-chain C/Ra, durable food and general equipment C/C, specialist eq"
+   "text": "The creator approved the category methodology with amended Core and Signal Lost defaults: cold-chain C/Ra, durable food and general equipment C/C, specialist eq",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/READINESS-ASSESSMENT-2026-12-08.md",
@@ -111,7 +166,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "| 2. Cross-system consistency | **Consistent, with open findings** | duplicate F18B resolved (F18C); stale recipe header fixed; DESIGN-NOTES 7.4 and 8.4 carry p"
+   "text": "| 2. Cross-system consistency | **Consistent, with open findings** | duplicate F18B resolved (F18C); stale recipe header fixed; DESIGN-NOTES 7.4 and 8.4 carry p",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/READINESS-BASELINE-2026-12-06.md",
@@ -119,7 +176,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "- Evidence: Two authoritative catalogues plus supporting reference; F17A availability codes owner document; data-dependency tests."
+   "text": "- Evidence: Two authoritative catalogues plus supporting reference; F17A availability codes owner document; data-dependency tests.",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
@@ -127,7 +186,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "| RF-02 | F17A used twice (carry capacity, availability codes) | identifier | DR-25 | author picks which to renumber | Nonblocking, deferred (cite by title unti"
+   "text": "| RF-02 | F17A used twice (carry capacity, availability codes) | identifier | DR-25 | author picks which to renumber | Nonblocking, deferred (cite by title unti",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/GAP-REGISTER.md",
@@ -135,7 +196,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "Use current F17 and F17A for pounds/ounces and capacity; the original kg notation below is historical."
+   "text": "Use current F17 and F17A for pounds/ounces and capacity; the original kg notation below is historical.",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Development/GOVERNANCE-DIRECTIVES-2026-12-06.md",
@@ -143,7 +206,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "| 2026-12-06 | Carry capacity published in pounds and ounces on pregens and sheets (STR \u00d7 1.10231 lb, to the ounce, rounded down; F17A Athletics adjustment) | C"
+   "text": "| 2026-12-06 | Carry capacity published in pounds and ounces on pregens and sheets (STR \u00d7 1.10231 lb, to the ounce, rounded down; F17A Athletics adjustment) | C",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
@@ -151,7 +216,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "- Derived statistics use effective attributes: health max=max(1,floor((STR+CON)/10)) for living characters; stamina=floor((CON+WIL)/2); resilience=floor((WIL+CO"
+   "text": "- Derived statistics use effective attributes: health max=max(1,floor((STR+CON)/10)) for living characters; stamina=floor((CON+WIL)/2); resilience=floor((WIL+CO",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
@@ -159,7 +226,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "A. Attribute vector STR20 CON25 DEX50 INT80 PER70 WIL60 PRE45 totals350; all seven in range. Derived values without modifiers: health4, stamina42, resilience42,"
+   "text": "A. Attribute vector STR20 CON25 DEX50 INT80 PER70 WIL60 PRE45 totals350; all seven in range. Derived values without modifiers: health4, stamina42, resilience42,",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
@@ -167,7 +236,9 @@
    "count": 1,
    "class": "carry",
    "basis": "own title",
-   "text": "# F17A: Carry capacity, weight classes and encumbrance"
+   "text": "# F17A: Carry capacity, weight classes and encumbrance",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
@@ -175,7 +246,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "- F17 derived travel load classes (retained in the approved F17A rules): R <= 1 normal, > 1 burdened, > 1.5 heavily burdened. F19B (approved 2026-11-30) applies"
+   "text": "- F17 derived travel load classes (retained in the approved F17A rules): R <= 1 normal, > 1 burdened, > 1.5 heavily burdened. F19B (approved 2026-11-30) applies",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Publications/Players-Handbook/00-OUTLINE.md",
@@ -183,7 +256,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "The 23-chapter structure is the retained editorial plan. The earlier 13-chapter manuscript map is superseded for numbering only; existing chapter 12 creation te"
+   "text": "The 23-chapter structure is the retained editorial plan. The earlier 13-chapter manuscript map is superseded for numbering only; existing chapter 12 creation te",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Publications/Players-Handbook/00-OUTLINE.md",
@@ -191,7 +266,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "| 17.6 | Terrain, weather, load and fatigue adjustments | F17A; F19B; F19C | Approved terrain, pace, encumbrance and cumulative exertion; granular hazards follo"
+   "text": "| 17.6 | Terrain, weather, load and fatigue adjustments | F17A; F19B; F19C | Approved terrain, pace, encumbrance and cumulative exertion; granular hazards follo",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Publications/Players-Handbook/CORE-RULEBOOK.md",
@@ -199,7 +276,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "Use the live canonical rule owners and dated decisions, not historical manuscript wording, fixture labels or software assumptions. The existing manuscript outli"
+   "text": "Use the live canonical rule owners and dated decisions, not historical manuscript wording, fixture labels or software assumptions. The existing manuscript outli",
+   "finalClass": "unresolved",
+   "finalBasis": "chapters 3, 4, 11 and 12 cite F17A: carry capacity or availability not stated"
   },
   {
    "file": "Resources/Character-Sheets/README.md",
@@ -207,7 +286,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "| Load bands and Athletics capacity | F17/F17A; approved pounds/ounces, Advanced/Simulation load bands |"
+   "text": "| Load bands and Athletics capacity | F17/F17A; approved pounds/ounces, Advanced/Simulation load bands |",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Resources/Character-Sheets/character-sheet.html",
@@ -215,7 +296,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "<p class=\"note\">Use effective attributes; round down, including carry to the ounce. Stable rest restores 1 HP per 24 h if R &lt; 60, 2 if R \u2265 60. F17A: round ba"
+   "text": "<p class=\"note\">Use effective attributes; round down, including carry to the ounce. Stable rest restores 1 HP per 24 h if R &lt; 60, 2 if R \u2265 60. F17A: round ba",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Resources/Character-Sheets/character-sheet.html",
@@ -223,7 +306,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "<div class=\"field \"><label>Total carried mass (lb/oz)</label></div><div class=\"field \"><label>Athletics-adjusted capacity (lb/oz)</label></div><div class=\"field"
+   "text": "<div class=\"field \"><label>Total carried mass (lb/oz)</label></div><div class=\"field \"><label>Athletics-adjusted capacity (lb/oz)</label></div><div class=\"field",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Resources/GM-Support/GM-05-NPC-QUICK-BUILD-AND-ARCHETYPE-REFERENCE.md",
@@ -231,7 +316,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "| Base reference carry | STR \u00d7 1.10231 lb, rounded down to the ounce; apply F17A Athletics adjustment for total capacity |"
+   "text": "| Base reference carry | STR \u00d7 1.10231 lb, rounded down to the ounce; apply F17A Athletics adjustment for total capacity |",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Resources/GM-Support/GM-05-NPC-QUICK-BUILD-AND-ARCHETYPE-REFERENCE.md",
@@ -239,7 +326,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; Health11, Stamina52, Resilience52, Initiative52, Movement index53 (walk10m/round)"
+   "text": "Use the **existing** NPC-03 record: STR55 CON55 DEX50 INT40 PER55 WIL50 PRE45; Health11, Stamina52, Resilience52, Initiative52, Movement index53 (walk10m/round)",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
@@ -247,7 +336,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "| Travel load class (F17/F17A approved, playtest required) | Carried mass / carrying reference |"
+   "text": "| Travel load class (F17/F17A approved, playtest required) | Carried mass / carrying reference |",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
@@ -255,7 +346,9 @@
    "count": 2,
    "class": "carry",
    "basis": "named subject",
-   "text": "Carrying reference uses F17A effective capacity C\u2032, including its Athletics adjustment and ounce rounding. Base capacity is effective STR \u00d7 1.10231 lb. Example "
+   "text": "Carrying reference uses F17A effective capacity C\u2032, including its Athletics adjustment and ounce rounding. Base capacity is effective STR \u00d7 1.10231 lb. Example ",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/GLOSSARY-AND-RULES-INDEX.md",
@@ -263,7 +356,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "Inventory, lots, custody, unique SKU and shared stock: F17/F17A. Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing "
+   "text": "Inventory, lots, custody, unique SKU and shared stock: F17/F17A. Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing ",
+   "finalClass": "unresolved",
+   "finalBasis": "inventory, lots, custody and shared stock: neither F17A document defines lots or custody"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -271,7 +366,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "| Equipment, ammunition, inventory, encumbrance | F17/F17A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Cor"
+   "text": "| Equipment, ammunition, inventory, encumbrance | F17/F17A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Cor",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -279,7 +376,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "Source review: F17/F18 in Rules/World-Systems and F17A/F18A/F18B in Mechanics/Equipment-and-Economy on the publication branch. This mapping supersedes the corre"
+   "text": "Source review: F17/F18 in Rules/World-Systems and F17A/F18A/F18B in Mechanics/Equipment-and-Economy on the publication branch. This mapping supersedes the corre",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -287,7 +386,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F17A mass-based encumbrance | Off; feasibility | Off; feasibility | Off; feasibility | Approved bands | Approved bands | Explicit Advanced/Simulation detail |"
+   "text": "| F17A mass-based encumbrance | Off; feasibility | Off; feasibility | Off; feasibility | Approved bands | Approved bands | Explicit Advanced/Simulation detail |",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -295,7 +396,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F17A Athletics capacity adjustment | No band effects | Same | Same | Approved adjustment | Approved adjustment | With mass-based encumbrance |"
+   "text": "| F17A Athletics capacity adjustment | No band effects | Same | Same | Approved adjustment | Approved adjustment | With mass-based encumbrance |",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -303,7 +406,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "- F17A: effective STR x 0.5 kg converted once to pounds (STR x 1.10231 lb); use approved ounce rounding and Athletics tiers at 40/55/70/85 (+5/10/15/20%, cap 20"
+   "text": "- F17A: effective STR x 0.5 kg converted once to pounds (STR x 1.10231 lb); use approved ounce rounding and Athletics tiers at 40/55/70/85 (+5/10/15/20%, cap 20",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -311,7 +416,9 @@
    "count": 3,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F19B burden effects | Feasibility | Feasibility | Declared burden where applicable | F17A derived bands | F17A derived bands | Compatible F17/F17A mode |"
+   "text": "| F19B burden effects | Feasibility | Feasibility | Declared burden where applicable | F17A derived bands | F17A derived bands | Compatible F17/F17A mode |",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -319,7 +426,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "- F19B approved foot baseline 4 km/h, eight-hour travel day, terrain factors 1/0.75/0.5/0.25 or blocked, pace factors 0.75/1/1.25/1.5 and stamina rates 1/2/5/10"
+   "text": "- F19B approved foot baseline 4 km/h, eight-hour travel day, terrain factors 1/0.75/0.5/0.25 or blocked, pace factors 0.75/1/1.25/1.5 and stamina rates 1/2/5/10",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -327,7 +436,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "**Status: source inventory completed for this block; catalogue release, software implementation, numeric playtest and unresolved resale decisions remain separat"
+   "text": "**Status: source inventory completed for this block; catalogue release, software implementation, numeric playtest and unresolved resale decisions remain separat",
+   "finalClass": "unresolved",
+   "finalBasis": "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -335,7 +446,9 @@
    "count": 2,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F17A four encumbrance bands, penalties and derived load class | Approved by Jason 2026-12-01; numbers still need F36 playtest | Approved optional Advanced/Sim"
+   "text": "| F17A four encumbrance bands, penalties and derived load class | Approved by Jason 2026-12-01; numbers still need F36 playtest | Approved optional Advanced/Sim",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -343,7 +456,9 @@
    "count": 2,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F17A Athletics capacity bonus | Approved by Jason 2026-12-01; numbers still need F36 playtest | Approved extension of the optional encumbrance module | Same a"
+   "text": "| F17A Athletics capacity bonus | Approved by Jason 2026-12-01; numbers still need F36 playtest | Approved extension of the optional encumbrance module | Same a",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -351,7 +466,9 @@
    "count": 3,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F17/F17A travel-load effects | F17A references F19B approved foot-travel factors | Cross-owner dependency, not a separate inventory module | Applies only when"
+   "text": "| F17/F17A travel-load effects | F17A references F19B approved foot-travel factors | Cross-owner dependency, not a separate inventory module | Applies only when",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -359,7 +476,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "3. **Encumbrance is an approved Advanced/Simulation module.** F17A is not a universal penalty layer. Its approved numbers still require human playtest; F19B rem"
+   "text": "3. **Encumbrance is an approved Advanced/Simulation module.** F17A is not a universal penalty layer. Its approved numbers still require human playtest; F19B rem",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -367,7 +486,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "**Acceptance still open:** verify the current released catalogue and R8\u2013R10 content authority on the correct branch; resolve the four outstanding Core resale/li"
+   "text": "**Acceptance still open:** verify the current released catalogue and R8\u2013R10 content authority on the correct branch; resolve the four outstanding Core resale/li",
+   "finalClass": "unresolved",
+   "finalBasis": "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -375,7 +496,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F19B foot speed, terrain, pace, travel day and exertion calibration | Approved by Jason 2026-11-30; numerical playtest required | Approved optional travel-det"
+   "text": "| F19B foot speed, terrain, pace, travel day and exertion calibration | Approved by Jason 2026-11-30; numerical playtest required | Approved optional travel-det",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -383,7 +506,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "2. **Load and exertion cannot stack twice.** F17/F17A determine load; F19B applies its approved foot-travel speed and exertion consequences once. F19A's detaile"
+   "text": "2. **Load and exertion cannot stack twice.** F17/F17A determine load; F19B applies its approved foot-travel speed and exertion consequences once. F19A's detaile",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -391,7 +516,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "| F17A encumbrance | Approved optional Advanced/Simulation detail; off in Quick Start/Casual/Standard; Custom may select compatible detail. |"
+   "text": "| F17A encumbrance | Approved optional Advanced/Simulation detail; off in Quick Start/Casual/Standard; Custom may select compatible detail. |",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
@@ -399,7 +526,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "- **Equipment and economics (F17\u2013F18B):** verify released MARKET-PRODUCTS.json and R8\u2013R10 as the active catalogue authority; resolve Core resale counteroffers, "
+   "text": "- **Equipment and economics (F17\u2013F18B):** verify released MARKET-PRODUCTS.json and R8\u2013R10 as the active catalogue authority; resolve Core resale counteroffers, ",
+   "finalClass": "unresolved",
+   "finalBasis": "F17A/F18A economic and workload playtests: carry numbers or availability"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -407,7 +536,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"ruleId\": \"F17A\","
+   "text": "\"ruleId\": \"F17A\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -415,7 +546,9 @@
    "count": 1,
    "class": "carry",
    "basis": "path to carry document",
-   "text": "\"path\": \"Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md\","
+   "text": "\"path\": \"Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -423,7 +556,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "\"ownerLabel\": \"F17A mass-based encumbrance\","
+   "text": "\"ownerLabel\": \"F17A mass-based encumbrance\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -431,7 +566,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"F17A\""
+   "text": "\"F17A\"",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -439,7 +576,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "\"ownerLabel\": \"F17A Athletics capacity adjustment\","
+   "text": "\"ownerLabel\": \"F17A Athletics capacity adjustment\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -447,7 +586,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"F17A\""
+   "text": "\"F17A\"",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -455,7 +596,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "\"advanced\": \"F17A derived bands\","
+   "text": "\"advanced\": \"F17A derived bands\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -463,7 +606,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "\"simulation\": \"F17A derived bands\","
+   "text": "\"simulation\": \"F17A derived bands\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -471,7 +616,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"custom\": \"Compatible F17/F17A mode\""
+   "text": "\"custom\": \"Compatible F17/F17A mode\"",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -479,7 +626,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "\"label\": \"F17A encumbrance\","
+   "text": "\"label\": \"F17A encumbrance\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -487,7 +636,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"F17A\""
+   "text": "\"F17A\"",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -495,7 +646,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"ruleId\": \"F17A\","
+   "text": "\"ruleId\": \"F17A\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/Optional-and-Configuration/F28-module-manifest.v1.json",
@@ -503,7 +656,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"ruleId\": \"F17A\","
+   "text": "\"ruleId\": \"F17A\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/README.md",
@@ -511,7 +666,9 @@
    "count": 2,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "- [F17A-Availability-Codes-and-Era-Access.md](World-Systems/F17A-Availability-Codes-and-Era-Access.md) \u2014 availability codes (C/R/Ra/U) and per-era access proced"
+   "text": "- [F17A-Availability-Codes-and-Era-Access.md](World-Systems/F17A-Availability-Codes-and-Era-Access.md) \u2014 availability codes (C/R/Ra/U) and per-era access proced",
+   "finalClass": "availability",
+   "finalBasis": "link names its own document"
   },
   {
    "file": "Rules/README.md",
@@ -519,7 +676,9 @@
    "count": 2,
    "class": "carry",
    "basis": "path to carry document",
-   "text": "- [F17A Carry capacity and encumbrance](../Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md) \u2014 approved load bands and Athletics bonus."
+   "text": "- [F17A Carry capacity and encumbrance](../Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md) \u2014 approved load bands and Athletics bonus.",
+   "finalClass": "carry",
+   "finalBasis": "link names its own document"
   },
   {
    "file": "Rules/World-Systems/F17-Equipment-and-Inventory.md",
@@ -527,7 +686,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "Reference carrying load STR\u00d70.5 kg using effective STR; not hard maximum. **Unit reconciliation (approved Design Notes \u00a77.1):** equipment item masses and invent"
+   "text": "Reference carrying load STR\u00d70.5 kg using effective STR; not hard maximum. **Unit reconciliation (approved Design Notes \u00a77.1):** equipment item masses and invent",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/World-Systems/F17-Equipment-and-Inventory.md",
@@ -535,7 +696,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "F17 is the single authoritative inventory system for GM Command, Blackbox OS, character creation and commerce. Migrate existing holdings and character equipment"
+   "text": "F17 is the single authoritative inventory system for GM Command, Blackbox OS, character creation and commerce. Migrate existing holdings and character equipment",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md",
@@ -543,7 +706,9 @@
    "count": 1,
    "class": "availability",
    "basis": "own title",
-   "text": "# F17A Availability codes and era access"
+   "text": "# F17A Availability codes and era access",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
@@ -551,7 +716,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "**Rule.** The Dead Zone begins in 2046. A campaign set in 2046 to 2050 uses the same catalogue as a campaign in 2051, **filtered by the campaign year**. The 205"
+   "text": "**Rule.** The Dead Zone begins in 2046. A campaign set in 2046 to 2050 uses the same catalogue as a campaign in 2051, **filtered by the campaign year**. The 205",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
@@ -559,7 +726,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "| Surviving pre-collapse equipment | goods that existed before the collapse and still work | not date-filtered; present in the catalogue's product set from 2046"
+   "text": "| Surviving pre-collapse equipment | goods that existed before the collapse and still work | not date-filtered; present in the catalogue's product set from 2046",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
@@ -567,7 +736,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "| Actual local inventory and access | what is on a shelf and who may buy | never derived from this rule: F17 stock, F17A access, local authority |"
+   "text": "| Actual local inventory and access | what is on a shelf and who may buy | never derived from this rule: F17 stock, F17A access, local authority |",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
@@ -575,7 +746,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "The catalogue section `referenceArchetypes` holds the nine archetypes the product set omitted. Each record keeps five things apart: catalogue identity, referenc"
+   "text": "The catalogue section `referenceArchetypes` holds the nine archetypes the product set omitted. Each record keeps five things apart: catalogue identity, referenc",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
@@ -583,7 +756,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [DZ-LOCAL-CA"
+   "text": "Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [DZ-LOCAL-CA",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md",
@@ -591,7 +766,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "7. **F17A access:** local items carry no restricted code, so access is ordinary unless a rule says otherwise."
+   "text": "7. **F17A access:** local items carry no restricted code, so access is ordinary unless a rule says otherwise.",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
@@ -599,7 +776,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "**Scope.** Signal Lost only. Prices, funds, wages and purchases stay in dollars (cents) as in F18. Dead Zone's separate economy (D4/D13), its units and its merc"
+   "text": "**Scope.** Signal Lost only. Prices, funds, wages and purchases stay in dollars (cents) as in F18. Dead Zone's separate economy (D4/D13), its units and its merc",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
@@ -607,7 +786,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "**What changes a state.** A state changes only when an answer changes because of something that happened: a delivery failure, an infrastructure disruption, a ch"
+   "text": "**What changes a state.** A state changes only when an answer changes because of something that happened: a delivery failure, an infrastructure disruption, a ch",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md",
@@ -615,7 +796,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "**Exceptional crisis pricing.** The GM may, for a named crisis event, replace a Critical market's factor with \u00d73 or \u00d710 for the affected category. These are exc"
+   "text": "**Exceptional crisis pricing.** The GM may, for a named crisis event, replace a Critical market's factor with \u00d73 or \u00d710 for the affected category. These are exc",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "Rules/World-Systems/F19-Travel-and-Environment.md",
@@ -623,7 +806,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "GM declares segment speed and exertion budget before departure using fictional conditions and available equipment. Duration=distance/speed for feasible positive"
+   "text": "GM declares segment speed and exertion budget before departure using fictional conditions and available equipment. Duration=distance/speed for feasible positive",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "Rules/World-Systems/F19-Travel-and-Environment.md",
@@ -631,7 +816,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "**Authority boundaries:** F11 advances elapsed campaign time, including stops and detours. F17/F17A determine carried mass, effective carrying capacity and appl"
+   "text": "**Authority boundaries:** F11 advances elapsed campaign time, including stops and detours. F17/F17A determine carried mass, effective carrying capacity and appl",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md",
@@ -639,7 +826,9 @@
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`: governs the 145 equipment archetypes, the `EQ-` identifiers and the supporting availability-code defini"
+   "text": "- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`: governs the 145 equipment archetypes, the `EQ-` identifiers and the supporting availability-code defini",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json",
@@ -647,7 +836,9 @@
    "count": 2,
    "class": "availability",
    "basis": "named subject",
-   "text": "{\"schema_version\":1,\"status\":\"Consolidated Core and Signal Lost authoring catalogue; not released. No live stock or automatic checkout approval.\",\"currency\":\"20"
+   "text": "{\"schema_version\":1,\"status\":\"Consolidated Core and Signal Lost authoring catalogue; not released. No live stock or automatic checkout approval.\",\"currency\":\"20",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json",
@@ -655,7 +846,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "\"F17A access\""
+   "text": "\"F17A access\"",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
@@ -663,7 +856,9 @@
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "> **Classification (owner ruling 2026-12-06):** authoritative supporting equipment reference for the 145 archetypes, EQ identifiers and availability-code defini"
+   "text": "> **Classification (owner ruling 2026-12-06):** authoritative supporting equipment reference for the 145 archetypes, EQ identifiers and availability-code defini",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "data/dead-zone/DEAD-ZONE-CATALOGUE.json",
@@ -671,7 +866,9 @@
    "count": 18,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "{\"schemaVersion\":1,\"era\":\"dead-zone\",\"status\":\"Consolidated reference; source approval states preserved. No automatic stock, prices or checkout.\",\"baselineYear\""
+   "text": "{\"schemaVersion\":1,\"era\":\"dead-zone\",\"status\":\"Consolidated reference; source approval states preserved. No automatic stock, prices or checkout.\",\"baselineYear\"",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tests/canonical-gm-reference-concordance.test.mjs",
@@ -679,7 +876,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md',/F17A effective capacity/],"
+   "text": "['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md',/F17A effective capacity/],",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/canonical-integrity-availability.test.mjs",
@@ -687,7 +886,9 @@
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "// Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md. EQUIPMENT-CATALOGUE.md keeps a"
+   "text": "// Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md. EQUIPMENT-CATALOGUE.md keeps a",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tests/canonical-integrity-availability.test.mjs",
@@ -695,7 +896,9 @@
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "const rule = fs.readFileSync('Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md', 'utf8');"
+   "text": "const rule = fs.readFileSync('Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md', 'utf8');",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tests/canonical-integrity-housekeeping-registers.test.mjs",
@@ -703,7 +906,9 @@
    "count": 2,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "assert.deepEqual(dup, ['F17A'], 'only the open F17A duplicate (DR-25) is permitted');"
+   "text": "assert.deepEqual(dup, ['F17A'], 'only the open F17A duplicate (DR-25) is permitted');",
+   "finalClass": "historical or register",
+   "finalBasis": "audit record, governance record or the duplicate test itself; wording preserved"
   },
   {
    "file": "tests/f28-manifest-migration-reference.test.mjs",
@@ -711,7 +916,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "const encumbrance = manifest.configurationOptions.find(x => x.label.startsWith('F17A encumbrance'));"
+   "text": "const encumbrance = manifest.configurationOptions.find(x => x.label.startsWith('F17A encumbrance'));",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/f28-manifest-migration-reference.test.mjs",
@@ -719,7 +926,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "assert.ok(ruleMap.has('F07') && ruleMap.has('F17A') && ruleMap.has('F25'));"
+   "text": "assert.ok(ruleMap.has('F07') && ruleMap.has('F17A') && ruleMap.has('F25'));",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/f28-manifest-migration-reference.test.mjs",
@@ -727,7 +936,9 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "const valid = manifest.configurationOptions.find(x => x.label.startsWith('F17A encumbrance'));"
+   "text": "const valid = manifest.configurationOptions.find(x => x.label.startsWith('F17A encumbrance'));",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/f28-manifest-migration-reference.test.mjs",
@@ -735,39 +946,49 @@
    "count": 1,
    "class": "carry",
    "basis": "named subject",
-   "text": "const chosen = manifest.configurationOptions.find(x => x.label.startsWith('F17A encumbrance'));"
+   "text": "const chosen = manifest.configurationOptions.find(x => x.label.startsWith('F17A encumbrance'));",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/fixtures/canonical-manifest.json",
-   "line": 1069,
+   "line": 1070,
    "count": 1,
    "class": "carry",
    "basis": "path to carry document",
-   "text": "\"path\": \"Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md\","
+   "text": "\"path\": \"Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md\",",
+   "finalClass": "carry",
+   "finalBasis": "manifest fixture entry names its own document"
   },
   {
    "file": "tests/fixtures/canonical-manifest.json",
-   "line": 1072,
+   "line": 1073,
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "\"F17A: Carry capacity, weight classes and encumbrance\","
+   "text": "\"F17A: Carry capacity, weight classes and encumbrance\",",
+   "finalClass": "carry",
+   "finalBasis": "manifest fixture entry names its own document"
   },
   {
    "file": "tests/fixtures/canonical-manifest.json",
-   "line": 2457,
+   "line": 2458,
    "count": 1,
    "class": "availability",
    "basis": "path to availability document",
-   "text": "\"path\": \"Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md\","
+   "text": "\"path\": \"Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md\",",
+   "finalClass": "availability",
+   "finalBasis": "manifest fixture entry names its own document"
   },
   {
    "file": "tests/fixtures/canonical-manifest.json",
-   "line": 2460,
+   "line": 2461,
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "\"F17A Availability codes and era access\","
+   "text": "\"F17A Availability codes and era access\",",
+   "finalClass": "availability",
+   "finalBasis": "manifest fixture entry names its own document"
   },
   {
    "file": "tests/handbook-gm-status-concordance.test.mjs",
@@ -775,7 +996,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE',[/Travel load class \\(F17\\/F17A approved, playtest required\\)/]],"
+   "text": "['GM-09-SURVIVAL-AND-RESOURCES-REFERENCE',[/Travel load class \\(F17\\/F17A approved, playtest required\\)/]],",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/handbook-mechanical-concordance.test.mjs",
@@ -783,7 +1006,9 @@
    "count": 1,
    "class": "carry",
    "basis": "path to carry document",
-   "text": "const load=read('Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md');"
+   "text": "const load=read('Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md');",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/handbook-world-systems-concordance.test.mjs",
@@ -791,7 +1016,9 @@
    "count": 1,
    "class": "carry",
    "basis": "path to carry document",
-   "text": "const read=p=>readFileSync(new URL('../'+(p==='F17A-Carry-Capacity-and-Encumbrance'?'Mechanics/Equipment-and-Economy/':'Rules/World-Systems/')+p+'.md',import.me"
+   "text": "const read=p=>readFileSync(new URL('../'+(p==='F17A-Carry-Capacity-and-Encumbrance'?'Mechanics/Equipment-and-Economy/':'Rules/World-Systems/')+p+'.md',import.me",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/handbook-world-systems-concordance.test.mjs",
@@ -799,7 +1026,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "['F17-Equipment-and-Inventory',[/F17A owns the approved carrying capacity, Athletics adjustment and four encumbrance bands/,/Standard uses item counts and GM fe"
+   "text": "['F17-Equipment-and-Inventory',[/F17A owns the approved carrying capacity, Athletics adjustment and four encumbrance bands/,/Standard uses item counts and GM fe",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tests/handbook-world-systems-concordance.test.mjs",
@@ -807,7 +1036,9 @@
    "count": 2,
    "class": "carry",
    "basis": "path to carry document",
-   "text": "['F17A-Carry-Capacity-and-Encumbrance',[/F17 derived travel load classes \\(retained in the approved F17A rules\\)/,/Athletics capacity bonus approved: \\+5\\/10\\/1"
+   "text": "['F17A-Carry-Capacity-and-Encumbrance',[/F17 derived travel load classes \\(retained in the approved F17A rules\\)/,/Athletics capacity bonus approved: \\+5\\/10\\/1",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tools/c5-path-map.json",
@@ -815,7 +1046,9 @@
    "count": 2,
    "class": "carry",
    "basis": "path to carry document",
-   "text": "\"docs/rules/world-systems/F17A-Carry-Capacity-and-Encumbrance.md\": \"Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md\","
+   "text": "\"docs/rules/world-systems/F17A-Carry-Capacity-and-Encumbrance.md\": \"Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md\",",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tools/integrity/dz_archetypes.py",
@@ -823,7 +1056,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "\"note\": \"item access code preserved from the Core catalogue; F17A governs its meaning\"},"
+   "text": "\"note\": \"item access code preserved from the Core catalogue; F17A governs its meaning\"},",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/integrity/dz_archetypes.py",
@@ -831,7 +1066,9 @@
    "count": 1,
    "class": "ambiguous",
    "basis": "mixed or no context",
-   "text": "\"ownershipAndScenarioProvenance\": \"preserved under F17A and F17B; a character keeps owned units, and a scenario may establish provenance\"},"
+   "text": "\"ownershipAndScenarioProvenance\": \"preserved under F17A and F17B; a character keeps owned units, and a scenario may establish provenance\"},",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/integrity/dz_history.py",
@@ -839,7 +1076,9 @@
    "count": 1,
    "class": "availability",
    "basis": "keyword",
-   "text": "settlement operations, not proof of product availability). 'owned': an owned unit is always kept (F17A/F17B). 'scenario_provenance':"
+   "text": "settlement operations, not proof of product availability). 'owned': an owned unit is always kept (F17A/F17B). 'scenario_provenance':",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/integrity/dz_local_candidates.py",
@@ -847,7 +1086,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "FACTORS = [\"settlement production\", \"historical eligibility\", \"local resources\", \"manufacturing and repair\", \"trade networks\", \"distribution and demand\", \"F17A "
+   "text": "FACTORS = [\"settlement production\", \"historical eligibility\", \"local resources\", \"manufacturing and repair\", \"trade networks\", \"distribution and demand\", \"F17A ",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/integrity/dz_local_candidates.py",
@@ -855,7 +1096,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "ev[\"F17A access\"] = \"no code on local items; ordinary access\""
+   "text": "ev[\"F17A access\"] = \"no code on local items; ordinary access\"",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/integrity/r11_classify.py",
@@ -863,7 +1106,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "\"facility_specialist_vehicle\": \"Installed or commercial facility assets and specialist-body vehicles: authorization, allocation or an approved contact in Core ("
+   "text": "\"facility_specialist_vehicle\": \"Installed or commercial facility assets and specialist-body vehicles: authorization, allocation or an approved contact in Core (",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/integrity/r11_classify.py",
@@ -871,7 +1116,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "SOURCE = \"Creator decision 2026-12-07 (R11 category defaults) applied under F17A definitions; rule table in `availability_rules`\""
+   "text": "SOURCE = \"Creator decision 2026-12-07 (R11 category defaults) applied under F17A definitions; rule table in `availability_rules`\"",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/integrity/readiness_baseline.py",
@@ -879,7 +1126,9 @@
    "count": 1,
    "class": "availability",
    "basis": "named subject",
-   "text": "\"Two authoritative catalogues plus supporting reference; F17A availability codes owner document; data-dependency tests.\","
+   "text": "\"Two authoritative catalogues plus supporting reference; F17A availability codes owner document; data-dependency tests.\",",
+   "finalClass": "availability",
+   "finalBasis": "availability codes, access or provenance context"
   },
   {
    "file": "tools/sheets/generate.py",
@@ -887,7 +1136,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "<p class=\"note\">Use effective attributes; round down, including carry to the ounce. Stable rest restores 1 HP per 24 h if R &lt; 60, 2 if R \u2265 60. F17A: round ba"
+   "text": "<p class=\"note\">Use effective attributes; round down, including carry to the ounce. Stable rest restores 1 HP per 24 h if R &lt; 60, 2 if R \u2265 60. F17A: round ba",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   },
   {
    "file": "tools/sheets/generate.py",
@@ -895,7 +1146,9 @@
    "count": 1,
    "class": "carry",
    "basis": "keyword",
-   "text": "{field(\"Total carried mass (lb/oz)\")}{field(\"Athletics-adjusted capacity (lb/oz)\")}{field(\"Load ratio (mass \u00f7 total capacity)\")}{field(\"Load band (F17A)\")}{fiel"
+   "text": "{field(\"Total carried mass (lb/oz)\")}{field(\"Athletics-adjusted capacity (lb/oz)\")}{field(\"Load ratio (mass \u00f7 total capacity)\")}{field(\"Load band (F17A)\")}{fiel",
+   "finalClass": "carry",
+   "finalBasis": "owner document, manifest, sheet or carry-load context"
   }
  ]
 }

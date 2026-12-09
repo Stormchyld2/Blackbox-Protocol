@@ -37,6 +37,39 @@ def classify(path, line):
     return "ambiguous", "mixed or no context"
 
 
+# Individual reconciliation (2026-12-09): every reference was read in context. "historical" records keep their wording. "unresolved" references cannot be assigned to
+# one document confidently, so DR-25 stays pending until the author or rule owner says which document each means.
+UNRESOLVED = {
+    ("Rules/GLOSSARY-AND-RULES-INDEX.md", 178): "inventory, lots, custody and shared stock: neither F17A document defines lots or custody",
+    ("Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md", 466): "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability",
+    ("Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md", 511): "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability",
+    ("Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md", 841): "F17A/F18A economic and workload playtests: carry numbers or availability",
+    ("Publications/Players-Handbook/CORE-RULEBOOK.md", 44): "chapters 3, 4, 11 and 12 cite F17A: carry capacity or availability not stated",
+}
+CARRY_FILES = ("Rules/Optional-and-Configuration/F28-module-manifest", "Rules/Optional-and-Configuration/F28-Complexity", "Mechanics/Equipment-and-Economy/F17A", "Publications/Players-Handbook/00-OUTLINE",
+               "Resources/", "tools/sheets/", "Rules/World-Systems/F17-Equipment", "Rules/World-Systems/F19-Travel", "Mechanics/Characters/F07", "tests/handbook-", "tests/canonical-gm-reference",
+               "tests/f28-manifest", "tools/c5-path-map", "tests/fixtures/canonical-manifest.json")
+AVAIL_FILES = ("Rules/World-Systems/F17A-Availability", "Rules/World-Systems/F17B", "Rules/World-Systems/F17C", "Rules/World-Systems/F18C", "World/Equipment-and-Commerce/", "data/dead-zone/",
+               "tests/canonical-integrity-availability", "tools/integrity/dz_", "tools/integrity/r11_classify", "tools/integrity/readiness_baseline")
+
+
+def final(r):
+    f = r["file"]
+    if (f, r["line"]) in UNRESOLVED:
+        return "unresolved", UNRESOLVED[(f, r["line"])]
+    if f.startswith(("Development/", "tests/canonical-integrity-housekeeping")):
+        return "historical or register", "audit record, governance record or the duplicate test itself; wording preserved"
+    if f.startswith("Rules/README.md"):
+        return ("carry" if "Carry" in r["text"] else "availability"), "link names its own document"
+    if f.startswith("tests/fixtures/canonical-manifest.json"):
+        return ("availability" if "Availability" in r["text"] or "availability" in r["text"] else "carry"), "manifest fixture entry names its own document"
+    if f.startswith(CARRY_FILES):
+        return "carry", "owner document, manifest, sheet or carry-load context"
+    if f.startswith(AVAIL_FILES):
+        return "availability", "availability codes, access or provenance context"
+    return "unresolved", "no rule matched"
+
+
 def build():
     refs = []
     f17d = []
@@ -59,9 +92,12 @@ def build():
             else:
                 kind, why = classify(f, line)
             refs.append({"file": f, "line": i, "count": n, "class": kind, "basis": why, "text": line.strip()[:160]})
+    for r in refs:
+        r["finalClass"], r["finalBasis"] = final(r)
+    finals = {k: sum(r["count"] for r in refs if r["finalClass"] == k) for k in ("carry", "availability", "historical or register", "unresolved")}
     by = {k: sum(r["count"] for r in refs if r["class"] == k) for k in ("carry", "availability", "ambiguous")}
     files_by = {k: sorted({r["file"] for r in refs if r["class"] == k}) for k in by}
-    return {"carryDocument": CARRY_DOC, "availabilityDocument": AVAIL_DOC, "referencesTotal": sum(r["count"] for r in refs), "byClass": by,
+    return {"carryDocument": CARRY_DOC, "availabilityDocument": AVAIL_DOC, "referencesTotal": sum(r["count"] for r in refs), "byClass": by, "finalByClass": finals, "unresolved": [{"file": r["file"], "line": r["line"], "why": r["finalBasis"]} for r in refs if r["finalClass"] == "unresolved"],
             "filesByClass": {k: len(v) for k, v in files_by.items()}, "f17dOccurrences": f17d, "f17dUnassigned": all(x.startswith("Development/Audits/CONSOLIDATED-DECISION-REGISTER") or x.startswith("Development/Audits/F17A") for x in f17d),
             "references": refs}
 

@@ -83,3 +83,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 5. A group of 4 in a Shortage market that uses 2 units of an essential per person per day may buy up to 56 units in seven days, if the seller actually has them.
 6. A crisis event can raise a Critical market's factor to ×3: the same radio pair is 14,997 cents. No table cell produces ×3 or ×10.
 7. A merchant that holds no funds pays nothing in cash.
+
+## Decision of 2026-12-09 (DR-20)
+**Approved:** the five market states with factors x0.75, x1.00, x1.25, x1.50 and x2.00 plus Unavailable, and the 75% merchant buy rate (adjustable baseline). **Provisional, not mandatory:** the category purchase and rationing limits (section 3), the x3 and x10 crisis factors, state-change thresholds, percentages, restrictions and anti-exploit rules; each stays a proposed default for playtesting and the GM may set another within the approved states. Prices, funds and wages stay in dollars. No threshold or percentage was converted into a mandatory rule.
+

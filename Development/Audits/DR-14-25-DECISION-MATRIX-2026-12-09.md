@@ -44,3 +44,6 @@ Produced by `tools/integrity/f17a_inventory.py`; data in `F17A-REFERENCE-INVENTO
 
 ## Remaining choices for the author
 See the approval table in the thread: one line per row marked Explicit.
+
+## Status after the author's decisions of 2026-12-09
+DR-14 forms, units and packages approved, prices held. DR-15, 16, 19, 21, 22, 23, 24 confirmed provisional. DR-17 Option A approved subject to verification; verification found overlaps with EQ-057, EQ-058 and EQ-045, so it is pending (O080-KIT-VERIFICATION-2026-12-09.md). DR-18 approved in principle. DR-20 approved states and 75% rate only. DR-25 approved conditionally: every one of the 141 references was reconciled individually (70 carry, 47 availability, 19 historical records or the duplicate test itself, **5 unresolved**), so the rename is **not applied** and DR-25 stays pending. Unresolved: GLOSSARY-AND-RULES-INDEX line 178; F28-Complexity-and-Optional-Rules lines 466, 511 and 841; CORE-RULEBOOK line 44. F17D is unused. The author or rule owner must say which document each of those five means.
