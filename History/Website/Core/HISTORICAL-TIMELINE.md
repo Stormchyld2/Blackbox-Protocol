@@ -186,9 +186,9 @@ Daniel Reeves and Teresa Cole establish a professional equipment supply business
 
 A major international humanitarian response follows widespread destruction across coastal communities.
 
-### 2004–2006 — Meridian Accords
+### 2004 — Meridian Accords
 
-Participating governments negotiate frameworks addressing international emergency assistance, contractor responsibilities and the management of critical infrastructure records.
+The published Accords establish limited cooperation on disaster resilience, infrastructure protection and emergency information sharing. National reservations and implementation debates continue after the agreement.
 
 ### 2005 — Hurricane Katrina
 
@@ -238,17 +238,33 @@ The pandemic disrupts healthcare, employment, education, international travel an
 
 Remote employment, digital services and advances in artificial intelligence increasingly influence businesses and public institutions.
 
+### 2021 — Community Supply Autonomy Review
+
+Selected Canadian and Philippine civilian professional organizations review how qualified local staff, reliable records and independent suppliers affect communities' ability to maintain essential services after outside assistance ends.
+
 ### 2022 — Russian Invasion of Ukraine
 
 The full-scale invasion affects international diplomacy, European security, energy markets and humanitarian conditions.
+
+### 2023 — Sovereignty Reviews
+
+Several countries increase scrutiny of foreign-linked contractors. Public discussion includes the ability of domestic authorities to maintain essential systems when relying on proprietary technology or an outside provider.
 
 ### 2024 — Greybridge Hearings
 
 Legislators, corporate representatives, workers and public-interest advocates examine emergency contracting, transparency and information governance.
 
+### 2024–2025 — Continuity Exit Demonstrations
+
+Selected municipalities test whether essential services can continue when contracting arrangements change. Some complete transfers or improve their independent records. Others retain existing providers after reviewing costs and practical constraints.
+
 ### 2025 — Heritage Ranch Access Controversy
 
 Former residents, neighboring landowners and community representatives raise concerns regarding internal discipline and access policies at Heritage Ranch. Conflicting accounts generate local debate.
+
+### 2025–January 2026 — Orion Data Dispute
+
+Records attributed to a defunct contractor circulate alongside uncertain and fabricated material. The dispute remains unresolved at the start of 2026.
 
 ### 2026 — The Modern World
 
