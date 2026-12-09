@@ -5464,5 +5464,59 @@
   "new": "the GM sets one",
   "expect": "caught",
   "desc": "Block 6: ration mass gap no longer recorded"
+ },
+ {
+  "id": "M588",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "**A Failed / Pending Rework stage does not count as a successfully completed stage.**",
+  "new": "**A Failed / Pending Rework stage counts as a successfully completed stage.**",
+  "expect": "caught",
+  "desc": "Post-simplification: failed stage counted as complete"
+ },
+ {
+  "id": "M589",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "(1) time and materials already spent remain spent;",
+  "new": "(1) time and materials already spent are refunded;",
+  "expect": "caught",
+  "desc": "Post-simplification: failed stage refunds resources"
+ },
+ {
+  "id": "M590",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "or on a natural 100 under the critical-failure rule.",
+  "new": "or on any failed check.",
+  "expect": "caught",
+  "desc": "Post-simplification: failure destroys without announcement"
+ },
+ {
+  "id": "M591",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "holds for that **seller and that item category**; it is not access to every seller or every category.",
+  "new": "holds for every seller and every item category.",
+  "expect": "caught",
+  "desc": "Post-simplification: Code R becomes universal access"
+ },
+ {
+  "id": "M592",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "It is a derived view, never a second ledger:",
+  "new": "It is a second ledger:",
+  "expect": "caught",
+  "desc": "Post-simplification: days of supply becomes a second ledger"
+ },
+ {
+  "id": "M593",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "**Degraded** is reserved for the F22C building-condition classification",
+  "new": "**Degraded** is also the status of a failed construction stage, beyond the F22C building-condition classification",
+  "expect": "caught",
+  "desc": "Post-simplification: stage status confused with building condition"
  }
 ]
