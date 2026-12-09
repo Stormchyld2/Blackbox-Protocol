@@ -13,7 +13,7 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 - **Location and demand:** the approved F18C market states 0.75, 1, 1.25, 1.5, 2.
 - **Upkeep:** F22C, 10% of construction labor hours a year, labor only.
 - **Capacity:** F22F installed units; **productive capacity** limits what a tenant can bear.
-- **Land:** Dead Zone cultivated land has a use value from yield (section 5). Core and Signal Lost land has no procedure here: its value is a recorded quote or comparable sale in the property record.
+- **Land:** Dead Zone cultivated land has a use value from yield (sections 5 and 10), used in Dead Zone only. Core and Signal Lost land is valued by the **recorded land quote** of section 11, a dollar amount in the property record; there is no reference price table.
 
 ## 3. Wages used
 | Level | Core $ per day | Dead Zone BVU per day | Core blended $ | Dead Zone blended BVU |
@@ -25,7 +25,7 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 | 5 | 414.75 | 12 | 214.87 | 6.10 |
 
 ## 4. Valuation and rental reference
-**Replacement value** = (mixed-crew labor value + materials) × condition. **Cost rent per year** = (replacement value × (1 / service life + owner return) + annual upkeep) × market state. Service life: timber frame 40 years, masonry or mortar 60, earthen 30, concrete 80 (P). Owner return 2% a year (P). **Reference rent** = the cost rent, limited for a productive facility to **25% of the annual productive value** of its installed capacity (stations × 266 usable days × the level III wage; P). Where that ceiling is below the cost rent, the facility cannot be leased on a commercial basis and the realistic arrangement is custody, cooperative ownership or a labor agreement. A purchase price is the replacement value; a lease or rent is the reference rent. No formula divides price by a fixed number of months.
+**Replacement value** = (mixed-crew labor value + materials) × condition. **Cost rent per year** = (replacement value × (1 / service life + owner return) + annual upkeep) × market state. Service life: timber frame 40 years, masonry or mortar 60, earthen 30, concrete 80 (P). Owner return 2% a year (P). **Reference rent** = the cost rent, limited for a productive facility to **25% of the annual productive value** of its installed capacity (stations × 266 usable days × the level III wage; P). Where that ceiling is below the cost rent, the facility cannot be leased on a commercial basis and the realistic arrangement is custody, cooperative ownership or a labor agreement. A purchase price is the replacement value of the improvements; a lease or rent is the reference rent of the improvements. Land is a separate term (section 11 for Core and Signal Lost, sections 5 and 10 for Dead Zone). No formula divides price by a fixed number of months.
 
 | Facility | Core labor value $ | Core rent $/yr | Core rent with materials sensitivity | DZ labor value BVU | DZ rent BVU/yr | DZ with materials sensitivity | DZ rent in level III worker-days (share of usable days) |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -47,7 +47,7 @@ A cultivated acre yields about 576 net rations in the F20A mix (60% grain, 20% p
 4. The 25% ceiling and the service lives are assumptions; the examples show the ceiling does not bind for a three-station workshop and the hall.
 
 ## 7. Open decisions
-Approve or change the service lives, the owner return, the 25% ceiling, the 25% landlord share, the Core wage mapping, and whether land in Core and Signal Lost needs its own procedure. Validation is on residential, commercial, agricultural and industrial examples above; the author's review is requested before anything is approved.
+Approve or change the service lives, the owner return, the 25% ceiling, the 25% landlord share and the Core wage mapping. (Core and Signal Lost land: decided, section 11.) Validation is on residential, commercial, agricultural and industrial examples above; the author's review is requested before anything is approved.
 
 ## 8. Author decision DR-11 and recorded findings (2026-12-09)
 **Decision (Option B, provisional).** The rent procedure of section 4 is kept with every value and formula unchanged: reference rent = min(cost rent, 25% of productive value); cost rent = (value × (1 / service life + 2%) + upkeep) × market state; lives 40, 60, 30 and 80 years; upkeep, depreciation, materials assumptions and example inputs as written. No revised rent, affordability threshold, alternative cap or economic mechanic is added. It is **provisionally approved, not economically validated, balanced or publication-ready**. Reproduce the figures below with `python3 -I tools/integrity/rent_reference_review.py`.
@@ -194,3 +194,23 @@ The worker-year row uses the F20A day basis: 266 usable days, 60% of them field 
 **Valuation basis.** Land is valued here at the ration anchor (1 BVU per ration). At the Dead Zone catalogue's own prices per ration equivalent (grain 1.3333, beans 1.6129, potatoes 4.2857 BVU) the same net acre is worth 1241 BVU and a 25% share 310 BVU, 2.2 times the anchor value; the two valuations are not reconciled and are part of DR-26. **Cultivated against held:** the 144 BVU is per cultivated acre and the 96 BVU per held acre; this section does not say which acreage a lease charges for, and the 1.5 fallow factor is an ASSUMPTION (agri_model.py); forage land for draft animals is outside both.
 
 **Findings (RF-69 to RF-74, all unresolved for final publication review):** RF-69 the 25% landlord share is unsourced; RF-70 farming returns are 18.1 to 24.2 times the level 1 wage per field-day (10.9 to 14.5 times per worker-year) at any share (blocking for economic-system validation); RF-71 gross, net, landlord and labor figures are different economic quantities and the model has no capital or cash cost; RF-72 cultivated against held acreage and the leased unit are undefined; RF-73 ration-anchor and catalogue-price valuations differ by 2.2 times; RF-74 "field laborer" at "3 BVU" in section 5 is not mapped to a competency level and is the level 2 wage, not level 1. RF-06, RF-21 to RF-24 (affordability) and RF-08 (no Core or Signal Lost land procedure) stay as recorded. DR-11 rents and DR-12 wages are unchanged. DR-26 is the root-cause review.
+
+## 11. Author decision RF-08: Core and Signal Lost land quote (2026-12-09, Option A)
+**Status: author-approved decision, Proposed procedure (no land values exist or are invented).** Core and Signal Lost land has no reference price. Its value is an explicit **land quote** recorded on the property record before any sale or lease that includes land. Dead Zone land (sections 5 and 10, BVU, yield-based) is not used in Core or Signal Lost, and no quote is converted to BVU.
+
+**The land quote field.** The property record (F22A) carries the land quote as two things together: a state, **recorded** or **absent**, and, when recorded, an amount in the era currency (dollars in Core and Signal Lost), its source, its date and the area. The accepted sources, in order of precedence, are an agreed price between the parties, a recorded comparable sale in the same campaign, and a ruling by the authority that issued the title. A recorded amount of **$0 is valid** when it is written with its source (for example a nominal conveyance); it is a recorded value, not an absent one. A blank or unwritten quote is absent and is never read as $0.
+
+**Four cases.**
+| Case | Price or rent | Notes |
+|---|---|---|
+| Land only | land quote | no improvements term |
+| Improvements only (the sale or lease does not include land) | replacement value x condition (section 4) | no land quote needed |
+| Combined land and improvements | land quote + improvements' replacement value x condition | the improvements are counted once; condition applies to the improvements only, never to the quote |
+| Land in the sale, quote absent | **the sale or lease of the land cannot be completed** | not $0 and not a floor; the parties use custody, possession or a recognized claim (F22E), or record a quote |
+
+A lease that includes land records the agreed land rent in the same way; an absent land rent means the land cannot be leased, while an improvements-only lease follows section 4. The F22G improvement values stay labor-only floors for structures, never a price for land.
+
+**No second adjustment.** A recorded quote is already local: the F18A local factor is not applied to it again. In Signal Lost the F18C market state is applied once, when the quote is made. No appreciation, capitalization or land-tax formula exists. Reproduce with `python3 -I tools/integrity/starting_assets.py`.
+
+**Worked example (labor-only improvements from section 4, quote supplied by the table's parties).** Core family house improvements $22,024 (condition 1.00). With a recorded land quote of Q the combined price is $22,024 + Q; at condition 0.65 it is $14,315.60 + Q (the quote is not discounted). Land only: price Q. A recorded Q of $0 gives $22,024. An absent Q gives no price at all. Q is never supplied by this document.
+

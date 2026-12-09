@@ -75,13 +75,13 @@
       "sourceFiles": [
         {
           "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
-          "blobSha": "31e7288cb7fe9c7c68d3e6211e8d06fcd895e0e6",
-          "version": "git:31e7288cb7fe9c7c68d3e6211e8d06fcd895e0e6"
+          "blobSha": "de6030d89d878aa6d6217b956b78336c95ea5453",
+          "version": "git:de6030d89d878aa6d6217b956b78336c95ea5453"
         },
         {
           "path": "Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md",
-          "blobSha": "6072f8a14ec58e0ced67d2bd8696810b113b8f3d",
-          "version": "git:6072f8a14ec58e0ced67d2bd8696810b113b8f3d"
+          "blobSha": "468897e7ffd2a70290182a239b0a86c11eff5619",
+          "version": "git:468897e7ffd2a70290182a239b0a86c11eff5619"
         }
       ]
     },
@@ -388,8 +388,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-          "blobSha": "3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
-          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708"
+          "blobSha": "fd88453cc8fd01503c31d776bc4111c878aa8a0e",
+          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e"
         }
       ]
     },
@@ -410,8 +410,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md",
-          "blobSha": "a3e783228949726e939e42b93bcccee0e430deb9",
-          "version": "git:a3e783228949726e939e42b93bcccee0e430deb9"
+          "blobSha": "83207254cd4953bbd9d712f486cc74549c5d23be",
+          "version": "git:83207254cd4953bbd9d712f486cc74549c5d23be"
         }
       ]
     },
@@ -520,8 +520,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
-          "blobSha": "b3def53e81b9bb5adbb3ab43ecab7b964414ff13",
-          "version": "git:b3def53e81b9bb5adbb3ab43ecab7b964414ff13"
+          "blobSha": "509db86bcefa879fc494b30a18a94b34f769ed50",
+          "version": "git:509db86bcefa879fc494b30a18a94b34f769ed50"
         }
       ]
     },
@@ -4007,7 +4007,7 @@
       "dependencies": [
         {
           "ruleId": "F18",
-          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
+          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e",
           "kind": "owner"
         }
       ],
@@ -4043,7 +4043,7 @@
       "dependencies": [
         {
           "ruleId": "F18B",
-          "version": "git:a3e783228949726e939e42b93bcccee0e430deb9",
+          "version": "git:83207254cd4953bbd9d712f486cc74549c5d23be",
           "kind": "owner"
         }
       ],
@@ -4313,7 +4313,7 @@
       "dependencies": [
         {
           "ruleId": "F22A",
-          "version": "git:b3def53e81b9bb5adbb3ab43ecab7b964414ff13",
+          "version": "git:509db86bcefa879fc494b30a18a94b34f769ed50",
           "kind": "owner"
         },
         {
@@ -4323,7 +4323,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
+          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4403,7 +4403,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:3a9a20d78c150a1e4aeb2da3d091d3193e68c708",
+          "version": "git:fd88453cc8fd01503c31d776bc4111c878aa8a0e",
           "kind": "canonical-prerequisite"
         },
         {
