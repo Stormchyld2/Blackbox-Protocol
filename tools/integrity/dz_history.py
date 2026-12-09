@@ -58,7 +58,7 @@ ARCH = {a["archetype"]: a for a in CAT.get("referenceArchetypes", [])}
 def archetype_acquisition(eq, year, route):
     """Whether a unit of an omitted archetype can be obtained in a campaign year by a route.
     'ordinary_marketplace': never while its Dead Zone eligibility is unresolved (settlement founding years are only a lower bound for
-    settlement operations, not proof of product availability). 'owned': an owned unit is always kept (F17A/F17B). 'scenario_provenance':
+    settlement operations, not proof of product availability). 'owned': an owned unit is always kept (F17D/F17B). 'scenario_provenance':
     a scenario may establish provenance; the GM's established source applies, not a catalogue rule."""
     a = ARCH[eq]
     if route == "owned" or route == "scenario_provenance":

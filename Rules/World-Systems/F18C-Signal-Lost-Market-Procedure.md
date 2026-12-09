@@ -2,7 +2,7 @@
 
 **Status:** Proposed (P). First written 2026-12-07 (D5); amended the same day under the creator's decisions, which fixed the five-state price progression and the market-state reconciliation, rejected universal weekly purchase limits, and approved the 75% merchant rate as an adjustable baseline. Limits, thresholds and the anti-exploit rules below are proposed defaults for playtesting (F36). Reference arithmetic: `tools/integrity/sl_market.py`.
 
-**Scope.** Signal Lost only. Prices, funds, wages and purchases stay in dollars (cents) as in F18. Dead Zone's separate economy (D4/D13), its units and its merchant capacities never apply here. Availability codes and access stay in F17A; seller stock and weekly restock timing stay in F17. This procedure supplies what those documents left open: what a market's supply condition costs, how much a buying group may take, and what a market pays when it buys.
+**Scope.** Signal Lost only. Prices, funds, wages and purchases stay in dollars (cents) as in F18. Dead Zone's separate economy (D4/D13), its units and its merchant capacities never apply here. Availability codes and access stay in F17D; seller stock and weekly restock timing stay in F17. This procedure supplies what those documents left open: what a market's supply condition costs, how much a buying group may take, and what a market pays when it buys.
 
 **Separate things.** The access code (C, R, Ra, U), the market state (this document) and actual seller stock (F17) are three different facts. A state never changes a code, and a limit never says an item is on the shelf: a buyer can be within every limit and still find nothing to buy.
 
@@ -22,7 +22,7 @@ A market is one location's seller. A supply category is one of the groupings in 
 
 The six outcomes are surplus (Surplus), normal supply (Normal), emerging shortage (Limited), shortage (Shortage), severe shortage (Critical) and complete unavailability (Unavailable). The table never improves as the route worsens or as local supply falls.
 
-**What changes a state.** A state changes only when an answer changes because of something that happened: a delivery failure, an infrastructure disruption, a change in local supply or recovery after one. Weekly review (F17) does not change a state, create stock or change a price; it only restocks within F17's own rules. A state belongs to one market and one category and is never an era-wide multiplier, so F17A's rule that Signal Lost has no blanket scarcity multiplier still holds.
+**What changes a state.** A state changes only when an answer changes because of something that happened: a delivery failure, an infrastructure disruption, a change in local supply or recovery after one. Weekly review (F17) does not change a state, create stock or change a price; it only restocks within F17's own rules. A state belongs to one market and one category and is never an era-wide multiplier, so F17D's rule that Signal Lost has no blanket scarcity multiplier still holds.
 
 ## 2. Price
 
@@ -37,7 +37,7 @@ The six outcomes are surplus (Surplus), normal supply (Normal), emerging shortag
 
 Unit price is the catalogue price in cents times the state's factor, or an explicitly quoted price agreed with the seller (F18), which replaces it. Add up the whole transaction at full precision (a bundle is one transaction), then round once at the end to whole cents, halves up. There is no minimum price.
 
-**Exceptional crisis pricing.** The GM may, for a named crisis event, replace a Critical market's factor with ×3 or ×10 for the affected category. These are exceptional options inside the earlier F18 Signal Lost ranges, not market states: no cell of the table produces them. Record the event and the factor in the worksheet and tell the players when the change is visible to them. It ends when the event ends or when the state improves. Unavailable remains no ordinary purchase; scenario provenance can still introduce an item (F17A).
+**Exceptional crisis pricing.** The GM may, for a named crisis event, replace a Critical market's factor with ×3 or ×10 for the affected category. These are exceptional options inside the earlier F18 Signal Lost ranges, not market states: no cell of the table produces them. Record the event and the factor in the worksheet and tell the players when the change is visible to them. It ends when the event ends or when the state improves. Unavailable remains no ordinary purchase; scenario provenance can still introduce an item (F17D).
 
 ## 3. Purchase and rationing limits by category
 

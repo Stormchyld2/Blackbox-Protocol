@@ -26,8 +26,8 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 ## 6. Machine verification (re-run on main plus this block)
 - Document classes: 82 Proposed or audit-owned documents, 9 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 4 reference-only, 0 unclassified.
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
-- Regression: full node suite passes; the mutation harness holds 422 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
-- Findings register: 94 rows; 19 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 12 closed by decision.
+- Regression: full node suite passes; the mutation harness holds 432 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
+- Findings register: 94 rows; 19 blocking, 50 nonblocking deferred, 12 dependent on human playtest, 13 closed by decision.
 
 ## 7. Authority, era applicability and executability
 No wage, yield, food price, land value or construction cost was changed in this block. Signal Lost stays dollars only; Dead Zone BVU is never derived from dollars; classified history stays out of player-facing text. The household cycle, the shared labor budget and the labor-supported-area rule are executable end to end (tool, tests, mutations), which demonstrates structure, not that the household economy is balanced.
@@ -36,3 +36,7 @@ No wage, yield, food price, land value or construction cost was changed in this 
 Canonical foundation: partial. Consistency: consistent with open findings. Structural and regression: passing. Playtest readiness: not ready (blocking findings). Playtest validation: not started and not requested. Publication readiness: not ready.
 
 Pull requests and commits for this block are listed in the thread report.
+
+## Addendum, after the author's DR-25 decision (2026-12-09)
+The five unresolved F17A references were read in context and assigned (four to carry capacity, one reworded), and the availability document was renamed F17D; the carry document keeps F17A. RF-02 is closed. Section 5 above records the state before that decision, in which the F17D rename is not applied. DR-17 (O-080 kit) is still pending a discrepancy report: no existing equipment records exist for the halter and lead, hoof pick and nippers or dosing syringe.
+

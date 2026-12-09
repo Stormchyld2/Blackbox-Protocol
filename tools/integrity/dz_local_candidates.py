@@ -29,7 +29,7 @@ ANCHOR = {"fish": r"fish|harbor|boat|vessel|ferry|dock|coastal", "crop": r"grain
 CAPABILITY = {"fish": "fishing and boatwork", "crop": "farming (F20A)", "livestock": "animal husbandry", "forest": "woodcraft", "earth": "masonry, clay or glass work", "metal": "metalwork or repair",
               "textile": "textile and leather work", "water": "water service", "preserve": "food preservation", "medical": "medical practice and supplies", "unresolved basis": "not established"}
 NEEDS_MAKING = {"metal", "earth", "textile", "forest"}
-FACTORS = ["settlement production", "historical eligibility", "local resources", "manufacturing and repair", "trade networks", "distribution and demand", "F17A access"]
+FACTORS = ["settlement production", "historical eligibility", "local resources", "manufacturing and repair", "trade networks", "distribution and demand", "F17D access"]
 
 
 def load():
@@ -76,7 +76,7 @@ def assess(item, settlement, year):
     ev["manufacturing and repair"] = ("evidenced" if "metal" in fam else "not shown") if item["needsMaking"] else "not needed"
     ev["trade networks"] = "branches recorded" if settlement.get("branches") else "none recorded"
     ev["distribution and demand"] = "channel " + (item["channel"] or "unrecorded")
-    ev["F17A access"] = "no code on local items; ordinary access"
+    ev["F17D access"] = "no code on local items; ordinary access"
     if ev["historical eligibility"] == "settlement not yet founded":
         return "excluded", ev
     if item["resourceBasis"] == "unresolved basis":

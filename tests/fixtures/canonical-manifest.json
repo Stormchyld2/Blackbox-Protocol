@@ -2273,7 +2273,7 @@
   },
   {
    "path": "Rules/GLOSSARY-AND-RULES-INDEX.md",
-   "minBytes": 13547,
+   "minBytes": 13639,
    "headings": [
     "Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)",
     "Part 1 — Glossary",
@@ -2455,15 +2455,6 @@
    ]
   },
   {
-   "path": "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md",
-   "minBytes": 7547,
-   "headings": [
-    "F17A Availability codes and era access",
-    "Availability codes",
-    "Restricted-equipment access across all three eras — marketplace rules (2026-11-25)"
-   ]
-  },
-  {
    "path": "Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md",
    "minBytes": 3581,
    "headings": [
@@ -2487,6 +2478,15 @@
     "6. Reference run (settlement-item pairs, from the tool)",
     "7. Open decisions",
     "8. Decision of 2026-12-09 (DR-18)"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md",
+   "minBytes": 7547,
+   "headings": [
+    "F17D Availability codes and era access",
+    "Availability codes",
+    "Restricted-equipment access across all three eras — marketplace rules (2026-11-25)"
    ]
   },
   {

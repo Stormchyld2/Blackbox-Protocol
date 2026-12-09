@@ -1,18 +1,31 @@
 #!/usr/bin/env python3
-"""DR-25: read-only inventory of every reference to the duplicated identifier F17A. Classifies each reference as carry capacity and encumbrance
-(Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md), availability codes and era access
-(Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md), or ambiguous (needs a human reading), and checks that F17D is unassigned.
-Changes nothing. Usage: python3 -I tools/integrity/f17a_inventory.py [--write]"""
+"""DR-25 (decided 2026-12-09): identifier reconciliation for the former duplicate F17A. The carry capacity and encumbrance document keeps F17A
+(Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md); the availability codes and era access document is F17D
+(Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md). The pre-rename inventory held 141 references: 70 carry, 47 availability, 19 historical records
+or the duplicate test, 5 unresolved. The five were read in context and assigned: F28-Complexity lines 466, 511 and 841 and CORE-RULEBOOK line 44 are carry
+capacity (F28 defines F17A only as the Mechanics/Equipment-and-Economy document and never cites the availability document; the rulebook line names pound/ounce
+capacity with the Athletics adjustment); GLOSSARY line 178 was reworded to name both. This tool scans tracked files and reports what each identifier now means,
+and every disagreement as an error. Read-only. Usage: python3 -I tools/integrity/f17a_inventory.py [--write]"""
 import json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CARRY_DOC = "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md"
-AVAIL_DOC = "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md"
+AVAIL_DOC = "Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md"
+OLD_AVAIL_DOC = "Rules/World-Systems/F17A-Availability-Codes-and-Era-Access.md"
 OUT = ROOT / "Development/Audits/F17A-REFERENCE-INVENTORY-2026-12-09.json"
-SKIP = ("tools/integrity/mutations.json", "Development/Audits/F17A-REFERENCE-INVENTORY", "Development/Audits/DR-14-25-DECISION-MATRIX", "Development/Audits/FINAL-COMPREHENSIVE-AUDIT", "Development/Audits/RF-87-RF-90", "tools/integrity/f17a_inventory.py", "tests/canonical-integrity-f17a-inventory.test.mjs", "tests/canonical-integrity-final-audit-2026-12-09.test.mjs")
-AV = re.compile(r"availability|access|restricted|era|catalogue|legend|category default|code|shortage|market", re.I)
-CA = re.compile(r"carry|encumbr|load|capacity|athletics|mass|pound|lb\b|ounce|band|sheet|burden|STR", re.I)
+SKIP = ("tools/integrity/mutations.json", "Development/Audits/F17A-REFERENCE-INVENTORY", "Development/Audits/DR-14-25-DECISION-MATRIX", "Development/Audits/FINAL-COMPREHENSIVE-AUDIT",
+        "Development/Audits/RF-87-RF-90", "tools/integrity/f17a_inventory.py", "tests/canonical-integrity-f17a-inventory.test.mjs", "tests/canonical-integrity-final-audit-2026-12-09.test.mjs")
+BASELINE = {"total": 141, "carry": 70, "availability": 47, "historicalOrRegister": 19, "unresolved": 5}
+RESOLVED = {"Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md": [466, 511, 841], "Publications/Players-Handbook/CORE-RULEBOOK.md": [44],
+            "Rules/GLOSSARY-AND-RULES-INDEX.md": [178]}
+CARRY_FILES = ("Rules/Optional-and-Configuration/F28-module-manifest", "Rules/Optional-and-Configuration/F28-Complexity", "Mechanics/Equipment-and-Economy/F17A", "Publications/Players-Handbook/",
+               "Resources/", "tools/sheets/", "Rules/World-Systems/F17-Equipment", "Rules/World-Systems/F19-Travel", "Mechanics/Characters/F07", "tests/handbook-", "tests/canonical-gm-reference",
+               "tests/f28-manifest", "tools/c5-path-map")
+AVAIL_FILES = ("Rules/World-Systems/F17D", "Rules/World-Systems/F17B", "Rules/World-Systems/F17C", "Rules/World-Systems/F18C", "World/Equipment-and-Commerce/", "data/dead-zone/",
+               "tests/canonical-integrity-availability", "tools/integrity/dz_", "tools/integrity/r11_classify")
+HISTORICAL = ("Development/", "tools/integrity/readiness_baseline.py", "tests/canonical-integrity-housekeeping")
+TOKEN = re.compile(r"F17[AD]")
 
 
 def files():
@@ -20,86 +33,59 @@ def files():
     return [f for f in out if f and not f.startswith(SKIP) and not f.startswith("node_modules")]
 
 
-def classify(path, line):
-    if "F17A-Carry" in line or "Equipment-and-Economy/F17A" in line:
-        return "carry", "path to carry document"
-    if "F17A-Availability" in line or "World-Systems/F17A" in line:
-        return "availability", "path to availability document"
-    a, c = bool(AV.search(line)), bool(CA.search(line))
-    if re.search(r"F17A (carry|mass|encumbrance|Athletics|derived|four)|F17/F17A (determine|travel|load|derived)|F17A (Athletics|effective|encumbrance)", line):
-        return "carry", "named subject"
-    if re.search(r"F17A (access|availability|codes?|definitions|category|owner|restricted)|F17A availability", line):
-        return "availability", "named subject"
-    if a and not c:
-        return "availability", "keyword"
-    if c and not a:
-        return "carry", "keyword"
-    return "ambiguous", "mixed or no context"
-
-
-# Individual reconciliation (2026-12-09): every reference was read in context. "historical" records keep their wording. "unresolved" references cannot be assigned to
-# one document confidently, so DR-25 stays pending until the author or rule owner says which document each means.
-UNRESOLVED = {
-    ("Rules/GLOSSARY-AND-RULES-INDEX.md", 178): "inventory, lots, custody and shared stock: neither F17A document defines lots or custody",
-    ("Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md", 466): "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability",
-    ("Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md", 511): "F36 playtesting of F17A/F18A/economic assumptions: carry numbers or availability",
-    ("Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md", 841): "F17A/F18A economic and workload playtests: carry numbers or availability",
-    ("Publications/Players-Handbook/CORE-RULEBOOK.md", 44): "chapters 3, 4, 11 and 12 cite F17A: carry capacity or availability not stated",
-}
-CARRY_FILES = ("Rules/Optional-and-Configuration/F28-module-manifest", "Rules/Optional-and-Configuration/F28-Complexity", "Mechanics/Equipment-and-Economy/F17A", "Publications/Players-Handbook/00-OUTLINE",
-               "Resources/", "tools/sheets/", "Rules/World-Systems/F17-Equipment", "Rules/World-Systems/F19-Travel", "Mechanics/Characters/F07", "tests/handbook-", "tests/canonical-gm-reference",
-               "tests/f28-manifest", "tools/c5-path-map", "tests/fixtures/canonical-manifest.json")
-AVAIL_FILES = ("Rules/World-Systems/F17A-Availability", "Rules/World-Systems/F17B", "Rules/World-Systems/F17C", "Rules/World-Systems/F18C", "World/Equipment-and-Commerce/", "data/dead-zone/",
-               "tests/canonical-integrity-availability", "tools/integrity/dz_", "tools/integrity/r11_classify", "tools/integrity/readiness_baseline")
-
-
-def final(r):
-    f = r["file"]
-    if (f, r["line"]) in UNRESOLVED:
-        return "unresolved", UNRESOLVED[(f, r["line"])]
-    if f.startswith(("Development/", "tests/canonical-integrity-housekeeping")):
-        return "historical or register", "audit record, governance record or the duplicate test itself; wording preserved"
-    if f.startswith("Rules/README.md"):
-        return ("carry" if "Carry" in r["text"] else "availability"), "link names its own document"
-    if f.startswith("tests/fixtures/canonical-manifest.json"):
-        return ("availability" if "Availability" in r["text"] or "availability" in r["text"] else "carry"), "manifest fixture entry names its own document"
+def classify(f, line, token):
+    if f.startswith(HISTORICAL):
+        return "historical or register"
+    if f == "Rules/GLOSSARY-AND-RULES-INDEX.md":
+        if "numbered F17A before" in line and token == "F17A" and line.count("F17A") == 2:
+            return "carry"      # the line names F17A once for carry capacity and once as the former number of F17D (counted below)
+        return "carry" if token == "F17A" else "availability"
+    if f == "Rules/README.md":
+        return "carry" if token == "F17A" else "availability"
+    if f == "tests/fixtures/canonical-manifest.json":
+        return "availability" if token == "F17D" else "carry"
     if f.startswith(CARRY_FILES):
-        return "carry", "owner document, manifest, sheet or carry-load context"
+        return "carry"
     if f.startswith(AVAIL_FILES):
-        return "availability", "availability codes, access or provenance context"
-    return "unresolved", "no rule matched"
+        return "availability"
+    return "unassigned"
 
 
 def build():
-    refs = []
-    f17d = []
+    refs, errors = [], []
     for f in files():
-        p = ROOT / f
         try:
-            text = p.read_text(encoding="utf-8")
+            lines = (ROOT / f).read_text(encoding="utf-8").split("\n")
         except Exception:
             continue
-        for i, line in enumerate(text.split("\n"), 1):
-            if "F17D" in line:
-                f17d.append(f"{f}:{i}")
-            n = line.count("F17A")
-            if not n:
-                continue
-            if f == CARRY_DOC and i == 1:
-                kind, why = "carry", "own title"
-            elif f == AVAIL_DOC and i == 1:
-                kind, why = "availability", "own title"
-            else:
-                kind, why = classify(f, line)
-            refs.append({"file": f, "line": i, "count": n, "class": kind, "basis": why, "text": line.strip()[:160]})
-    for r in refs:
-        r["finalClass"], r["finalBasis"] = final(r)
-    finals = {k: sum(r["count"] for r in refs if r["finalClass"] == k) for k in ("carry", "availability", "historical or register", "unresolved")}
-    by = {k: sum(r["count"] for r in refs if r["class"] == k) for k in ("carry", "availability", "ambiguous")}
-    files_by = {k: sorted({r["file"] for r in refs if r["class"] == k}) for k in by}
-    return {"carryDocument": CARRY_DOC, "availabilityDocument": AVAIL_DOC, "referencesTotal": sum(r["count"] for r in refs), "byClass": by, "finalByClass": finals, "unresolved": [{"file": r["file"], "line": r["line"], "why": r["finalBasis"]} for r in refs if r["finalClass"] == "unresolved"],
-            "filesByClass": {k: len(v) for k, v in files_by.items()}, "f17dOccurrences": f17d, "f17dUnassigned": all(x.startswith("Development/Audits/CONSOLIDATED-DECISION-REGISTER") or x.startswith("Development/Audits/F17A") for x in f17d),
-            "references": refs}
+        for i, line in enumerate(lines, 1):
+            for m in TOKEN.finditer(line):
+                token = m.group(0)
+                kind = classify(f, line, token)
+                # a token must match its class: carry uses F17A, availability uses F17D (the glossary alias and historical records are exempt)
+                if kind == "carry" and token == "F17D" and f != "Rules/GLOSSARY-AND-RULES-INDEX.md":
+                    errors.append(f"{f}:{i} F17D in a carry-capacity file")
+                if kind == "availability" and token == "F17A":
+                    errors.append(f"{f}:{i} F17A in an availability file")
+                if kind == "unassigned":
+                    errors.append(f"{f}:{i} {token} not assigned")
+                refs.append({"file": f, "line": i, "token": token, "class": kind})
+    for p in (OLD_AVAIL_DOC,):
+        if (ROOT / p).exists():
+            errors.append(f"{p} still exists")
+    for p in (CARRY_DOC, AVAIL_DOC):
+        if not (ROOT / p).exists():
+            errors.append(f"{p} missing")
+    tc = lambda t, k: sum(1 for r in refs if r["token"] == t and r["class"] == k)
+    # F17D must not be used for anything but the availability document, and the glossary line must name both documents
+    gl = (ROOT / "Rules/GLOSSARY-AND-RULES-INDEX.md").read_text(encoding="utf-8")
+    gloss_ok = "Carry capacity and encumbrance: F17A. Availability codes and era access: F17D (numbered F17A before 2026-12-09)." in gl
+    # the five formerly unresolved references now read as carry capacity (F28, rulebook) or name both documents (glossary)
+    five = {f: [(n, "F17A" in (ROOT / f).read_text(encoding="utf-8").split("\n")[n - 1]) for n in ls] for f, ls in RESOLVED.items() if f != "Rules/GLOSSARY-AND-RULES-INDEX.md"}
+    first_line = lambda p: (ROOT / p).read_text(encoding="utf-8").split("\n")[0]
+    return {"carryDocument": CARRY_DOC, "availabilityDocument": AVAIL_DOC, "baseline": BASELINE, "f17aCarry": tc("F17A", "carry"), "f17aHistorical": tc("F17A", "historical or register"),
+            "f17dAvailability": tc("F17D", "availability"), "f17dHistorical": tc("F17D", "historical or register"), "f17dInCarryFiles": sum(1 for r in refs if r["token"] == "F17D" and r["class"] == "carry"),
+            "carryTitle": first_line(CARRY_DOC), "availabilityTitle": first_line(AVAIL_DOC), "glossaryNamesBoth": gloss_ok, "resolvedFiveStillCarry": five, "errors": errors, "references": refs}
 
 
 if __name__ == "__main__":

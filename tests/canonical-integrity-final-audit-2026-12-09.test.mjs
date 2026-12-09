@@ -27,10 +27,12 @@ test('finding counts in the report equal the register and both economic blockers
   assert.match(doc, /RF-70 and RF-86 stay blocking by the author's instruction/);
 });
 
-test('the report records the DR-25 and DR-17 outcomes without applying them', () => {
+test('the report records the DR-25 and DR-17 outcomes (DR-25 later applied by addendum)', () => {
   assert.match(doc, /141 references reconciled individually \(70 carry, 47 availability, 19 historical or register, 5 unresolved\)/);
   assert.match(doc, /the F17D rename is not applied/);
   assert.match(doc, /cannot be reproduced without duplicating EQ-057, EQ-058 and EQ-045/);
-  assert.ok(readdirSync('Rules/World-Systems').includes('F17A-Availability-Codes-and-Era-Access.md'));
-  assert.ok(!readdirSync('Rules/World-Systems').some((f) => f.startsWith('F17D')));
+  assert.ok(!readdirSync('Rules/World-Systems').includes('F17A-Availability-Codes-and-Era-Access.md'));
+  assert.match(doc, /## Addendum, after the author's DR-25 decision/);
+  assert.match(doc, /availability document was renamed F17D/);
+  assert.ok(readdirSync('Rules/World-Systems').some((f) => f.startsWith('F17D')));
 });
