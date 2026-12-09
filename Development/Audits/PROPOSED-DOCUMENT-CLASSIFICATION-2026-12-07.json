@@ -1,13 +1,13 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 83,
+  "documents": 84,
   "approved_canonical": 10,
   "requires_reconciliation": 4,
   "requires_author_approval": 62,
   "superseded": 3,
   "rejected": 0,
-  "reference_only": 4,
+  "reference_only": 5,
   "unclassified": [],
   "classifiedButNotProposed": []
  },
@@ -59,6 +59,12 @@
    "decisionOwner": "creator",
    "rationale": "Header: the decisions are approved; newly proposed incidents in other drafts stay provisional.",
    "headerEvidence": "The **decisions** below are approved; any newly proposed named incidents/NPCs in other drafts remain provisional until reconciled."
+  },
+  "History/Reference/DZ-INF-MECHANICAL-REQUIREMENTS.md": {
+   "class": "reference_only",
+   "decisionOwner": "Global History owner",
+   "rationale": "Historical handoff only; deferred mechanical review, not a rule or implementation authorization.",
+   "headerEvidence": "historical handoff only; pending review after current mechanical audit. Not canonical mechanics, not a new audit scope or implementation authorization. Existing"
   },
   "History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md": {
    "class": "requires_author_approval",

@@ -24,7 +24,7 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 - 10 disclosure exceptions EX-06 to EX-15 remain with the Global History owner; no classified-history leak was found (454 files scanned, 0 path leaks, GM references match the pinned list).
 
 ## 6. Machine verification (re-run on main plus this block)
-- Document classes: 83 Proposed or audit-owned documents, 10 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 4 reference-only, 0 unclassified.
+- Document classes: 84 Proposed or audit-owned documents, 10 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 5 reference-only, 0 unclassified.
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
 - Regression: full node suite passes; the mutation harness holds 574 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
 - Findings register: 101 rows; 12 blocking, 51 nonblocking deferred, 12 dependent on human playtest, 26 closed by decision.

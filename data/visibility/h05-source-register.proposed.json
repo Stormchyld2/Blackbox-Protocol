@@ -1161,6 +1161,34 @@
       "earliestYear": null,
       "rawPublicExport": false,
       "reason": "Creator-approved (2026-12-09) cross-era corporate continuity planning baseline; restricted internal-GM planning material, not player-facing and never published wholesale; Core public histories must not reveal later outcomes. Applies to Core, Signal Lost and Dead Zone with era disclosure restrictions; not a mechanical rule or availability authority."
+    },
+    {
+      "path": "History/Dead-Zone/DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical or editorial record; approved excerpt, era and audience review required. No raw publication."
+    },
+    {
+      "path": "History/Reference/PUBLICATION-QUOTATION-REGISTER.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical or editorial record; approved excerpt, era and audience review required. No raw publication."
+    },
+    {
+      "path": "History/Dead-Zone/DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reconciliation or deferred requirements; explicit excerpt and era review required; no raw publication."
+    },
+    {
+      "path": "History/Reference/DZ-INF-MECHANICAL-REQUIREMENTS.md",
+      "classification": "mixed_review_required",
+      "earliestYear": null,
+      "rawPublicExport": false,
+      "reason": "Internal historical reconciliation or deferred requirements; explicit excerpt and era review required; no raw publication."
     }
   ]
 }
