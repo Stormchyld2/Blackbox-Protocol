@@ -62,6 +62,8 @@ put(RA, "creator", "Provisional household food production procedure (DR-26B); no
 put(AC, "creator", "Header: creator-approved cross-era corporate continuity and historical planning baseline (2026-12-09); restricted internal-GM planning material, not player-facing. Biographies, successor identities, dates, regional histories and disclosure review stay unresolved; not a mechanical rule or availability authority.", "History/Shared/CORPORATE-CONTINUITY-MATRIX.md")
 
 
+put(RO, GH, "Historical handoff only; deferred mechanical review, not a rule or implementation authorization.", "History/Reference/DZ-INF-MECHANICAL-REQUIREMENTS.md")
+
 def header(path):
     p = ROOT / path
     if path.endswith(".md"):
