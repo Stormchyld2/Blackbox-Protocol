@@ -21,7 +21,7 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 - RF-94: quarter timing of completed field labor is not tracked.
 - RF-88 indivisible units and rounding, RF-89 settlement food stock record, RF-91 only the annual cycle, RF-92 plot priority: nonblocking, deferred.
 - F22A GM-authority wording (RF-01); F22G upkeep versus F22C deterioration overlap (RF-58); F22D generic size classes against named facilities (RF-44).
-- 10 disclosure exceptions EX-06 to EX-15 remain with the Global History owner; no classified-history leak was found (454 files scanned, 0 path leaks, GM references match the pinned list).
+- 10 disclosure exceptions EX-06 to EX-15 remain with the Global History owner; no classified-history leak was found (454 files scanned, 2 path leaks, GM references match the pinned list).
 
 ## 6. Machine verification (re-run on main plus this block)
 - Document classes: 82 Proposed or audit-owned documents, 9 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 4 reference-only, 0 unclassified.
