@@ -62,3 +62,26 @@ test('decision register records every DR-14 to DR-24 decision', () => {
   }
   for (const n of [15, 16, 19, 21, 22, 23, 24]) assert.match(row(n), /confirmed provisional/, `DR-${n}`);
 });
+
+test('historical statements in the DR-14..25 matrix and the O-080 report are kept as written and each is followed by the later decision', () => {
+  const mx = rd('Development/Audits/DR-14-25-DECISION-MATRIX-2026-12-09.md');
+  const lines = mx.split('\n');
+  const row25 = lines.find((l) => l.startsWith('| 25 | Duplicate identifier F17A'));
+  assert.ok(row25, 'matrix row 25');
+  assert.match(row25, /no rename until approved/);
+  const status = lines.find((l) => l.startsWith('DR-14 forms, units and packages approved'));
+  assert.ok(status, 'decision status paragraph');
+  assert.match(status, /\*\*5 unresolved\*\*\), so the rename is \*\*not applied\*\* and DR-25 stays pending/);
+  assert.match(lines.find((l) => l.includes('Identifier F17D:**')), /Identifier F17D:\*\* unassigned/);
+  const finalAt = lines.findIndex((l) => l.startsWith('## Final decision on DR-25'));
+  assert.ok(finalAt > lines.indexOf(row25), 'the final decision section follows the pending row');
+  assert.match(lines[finalAt + 1], /The availability document is now F17D/);
+  assert.ok(!lines.some((l) => l.startsWith('| 25x |')));
+  // O-080 report: the verification finding stands and the implementation addendum records what was then applied
+  const vl = ver.split('\n');
+  assert.match(vl[2], /Status: audit finding document\. \*\*Nothing is applied\.\*\*/);
+  assert.match(ver, /cannot be applied as approved/);
+  assert.ok(ver.indexOf('## Implementation addendum') > ver.indexOf('cannot be applied as approved'));
+  assert.match(ver, /EQ-146 Veterinary field kit\*\* was added to the catalogue/);
+  assert.ok(!/\*\*The kit is applied\.\*\*/.test(vl[2]));
+});

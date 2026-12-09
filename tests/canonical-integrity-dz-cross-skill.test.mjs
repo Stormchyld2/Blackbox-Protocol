@@ -36,3 +36,11 @@ test('the six originally deficient kits carry the creator decisions: four correc
   for (const o of ['O-080', 'O-222', 'O-225', 'O-247', 'O-335', 'O-342']) { assert.ok(rec.kits[o].proposedCorrection.why.length > 20, o); assert.match(rec.kits[o].creatorDecision, /^approved/, o); }
   assert.match(inv, /Ownership confers no competency/);
 });
+
+test('lead-skill equipment check: garden tools and rope are not animal-husbandry equipment; the veterinary kit is', () => {
+  const py = (reach) => JSON.parse(execFileSync('python3', ['-c', `import sys, json; sys.path.insert(0, 'tools/integrity'); import dz_cross_skill as d; print(json.dumps(d.lead_equipment_missing(['Animal Husbandry', 'Search', 'Vehicle Operation'], ${JSON.stringify(reach)})))`], { encoding: 'utf8' }));
+  assert.deepEqual(py(['EQ-120', 'EQ-045']), ['Animal Husbandry', 'Search']); // EQ-120 and EQ-045 (garden tools, rope) are not designated equipment; vehicles are exempt
+  assert.deepEqual(py(['EQ-146', 'EQ-137']), []);
+  assert.deepEqual(py(['EQ-119']), ['Search']);
+  assert.deepEqual(py([]), ['Animal Husbandry', 'Search']);
+});

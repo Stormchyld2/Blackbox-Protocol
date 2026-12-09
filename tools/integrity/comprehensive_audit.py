@@ -43,7 +43,7 @@ def counts():
     muts = json.loads((ROOT / "tools/integrity/mutations.json").read_text())
     tests = sorted((ROOT / "tests").glob("*.test.mjs"))
     reg = (ROOT / "Development/Audits/CICA-REMEDIATION-REGISTER-2026-12-06.md").read_text()
-    return {"mutationEntries": len(muts), "realMutations": sum(1 for m in muts if m["expect"] == "caught"), "testFiles": len(tests), "registerSections": len(re.findall(r"^## ", reg, re.M)),
+    return {"mutationEntries": len(muts), "realMutations": sum(1 for m in muts if m["expect"] == "caught" and m.get("status") != "retired"), "retiredMutations": sum(1 for m in muts if m.get("status") == "retired"), "testFiles": len(tests), "registerSections": len(re.findall(r"^## ", reg, re.M)),
             "propertyAndAgricultureRuleDocs": sorted(str(p.relative_to(ROOT)) for p in ROOT.glob("Rules/**/F2[0-2][A-E]-*.md")) + sorted(str(p.relative_to(ROOT)) for p in ROOT.glob("Mechanics/Crafting-and-Construction/F22D-*.md"))}
 
 

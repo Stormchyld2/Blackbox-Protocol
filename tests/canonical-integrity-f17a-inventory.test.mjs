@@ -91,3 +91,13 @@ test('matrix and registers record the final decision; RF-70 is closed and RF-86 
   assert.match(rf.find((l) => l.startsWith('| RF-94 ')), /Nonblocking, deferred/);
   assert.match(matrix, /DR-25/);
 });
+
+test('token classes are enforced: F17D in carry files, F17A in availability files and unassigned tokens are errors', () => {
+  const run = (kind, token, f) => JSON.parse(execFileSync('python3', ['-c', `import sys, json; sys.path.insert(0, 'tools/integrity'); import f17a_inventory as m; print(json.dumps(m.token_errors(${JSON.stringify(kind)}, ${JSON.stringify(token)}, ${JSON.stringify(f)})))`], { encoding: 'utf8' }));
+  assert.deepEqual(run('carry', 'F17D', 'Rules/World-Systems/F28-Complexity.md'), ['F17D in a carry-capacity file']);
+  assert.deepEqual(run('carry', 'F17D', 'Rules/GLOSSARY-AND-RULES-INDEX.md'), []); // the glossary names both documents
+  assert.deepEqual(run('availability', 'F17A', 'Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md'), ['F17A in an availability file']);
+  assert.deepEqual(run('unassigned', 'F17A', 'x.md'), ['F17A not assigned']);
+  assert.deepEqual(run('carry', 'F17A', 'x.md'), []);
+  assert.deepEqual(run('availability', 'F17D', 'x.md'), []);
+});

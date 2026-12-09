@@ -30,7 +30,10 @@ test('finding counts in the report equal the register and RF-70 and RF-86 are cl
 
 test('the report records the DR-25 and DR-17 outcomes (DR-25 later applied by addendum)', () => {
   assert.match(doc, /141 references reconciled individually \(70 carry, 47 availability, 19 historical or register, 5 unresolved\)/);
-  assert.match(doc, /the F17D rename is not applied/);
+  // section 5 records the state at audit time; the addendum below it says that state was superseded (checked separately so one cannot mask the other)
+  const sec5 = doc.split('\n').find((l) => l.startsWith('- Duplicate identifier F17A'));
+  assert.match(sec5, /the F17D rename is not applied/);
+  assert.match(doc, /Section 5 above records the state before that decision, in which the F17D rename is not applied/);
   assert.match(doc, /cannot be reproduced without duplicating EQ-057, EQ-058 and EQ-045/);
   assert.ok(!readdirSync('Rules/World-Systems').includes('F17A-Availability-Codes-and-Era-Access.md'));
   assert.match(doc, /## Addendum, after the author's DR-25 decision/);
