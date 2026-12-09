@@ -1,5 +1,7 @@
 <!-- Reference copy; original source remains authoritative: Development/Audits/H05-GEOGRAPHIC-ASSIGNMENT-REGISTER.md; source blob 6422c26ea7e88e4e7d4ddd74034b60ab22b4511d. Original approval and disclosure status retained. Not an independent rules or publication authority. -->
 
+**Status:** Reference-only copy; source document retains approval authority.
+
 # H05 geographic assignment register
 
 Status: approved G01/G02 assignments and open geographic verification register.
