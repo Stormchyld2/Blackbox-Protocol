@@ -2608,6 +2608,32 @@
    ]
   },
   {
+   "path": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
+   "minBytes": 5134,
+   "headings": [
+    "F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation",
+    "1. Economic design intent (approved setting)",
+    "2. Values kept unchanged",
+    "3. Reproduced affordability results (`tools/integrity/wage_food_review.py`)",
+    "4. Gameplay scenarios (executable under existing rules?)",
+    "5. Cross-system check",
+    "6. Findings",
+    "7. Supplemental mechanisms"
+   ]
+  },
+  {
+   "path": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
+   "minBytes": 4437,
+   "headings": [
+    "F20C Dead Zone Supplemental Subsistence Mechanisms: Proposals B1 and B2",
+    "1. The problem both address",
+    "2. Proposal B1: in-kind compensation",
+    "3. Proposal B2: household production",
+    "4. Comparison",
+    "5. Gaps both proposals leave"
+   ]
+  },
+  {
    "path": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
    "minBytes": 4699,
    "headings": [

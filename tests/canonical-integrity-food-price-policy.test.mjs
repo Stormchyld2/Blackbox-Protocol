@@ -119,9 +119,9 @@ test('F20A states the pricing policy, the anchor, the boundaries and the observe
 
 test('registers record DR-04, prepare DR-26, and classify every finding', () => {
   assert.match(reg, /DR-04[^\n]*Author decision: approved 2026-12-08, Option B with affordability safeguards/);
-  assert.match(reg, /\| DR-26 \|[^\n]*Decision requested, not yet presented/);
+  assert.match(reg, /\| DR-26 \|[^\n]*Author decision: Option A approved 2026-12-09/);
   const rows = rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l));
-  assert.equal(rows.length, 74);
+  assert.equal(rows.length, 78);
   const classes = ['Blocking (property chapters)', 'Blocking (Core and Signal Lost property chapters)', 'Nonblocking, deferred', 'Dependent on human playtest'];
   for (const r of rows) {
     const cells = r.split('|').map((c) => c.trim());
