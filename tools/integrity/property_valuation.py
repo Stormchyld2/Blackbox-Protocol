@@ -27,6 +27,7 @@ MATERIALS_SENSITIVITY = D("0.5")   # materials as a share of labor, SENSITIVITY 
 LANDLORD_SHARE = D("0.25")    # P, share of net yield for agricultural land use in Dead Zone
 INCOME_CEILING_SHARE = D("0.25")   # P, rent should not exceed this share of annual productive value
 USABLE_DAYS = D(266)
+PRODUCTIVE_DAYS = USABLE_DAYS * D("0.6")   # RF-86: the 40% household share is charged first, so rent paid in labor draws on 159.6 days
 EXAMPLES = {"residential": "family house", "commercial": "kitchen or restaurant", "agricultural": "barn", "industrial": "industrial hall", "small workshop": "workshop"}
 
 
@@ -91,7 +92,8 @@ def example_rows():
             m = rent(era, name, materials=D(r["replacementLaborOnly"]) * MATERIALS_SENSITIVITY)
             r["costRentWithMaterialsSensitivityPerYear"] = m["costRentPerYear"]
             r["rentInLevel3WorkerDays"] = str((D(r["referenceRentPerYear"]) / wage(era, 3)).quantize(D("0.1")))
-            r["shareOfUsableDays"] = str((D(r["rentInLevel3WorkerDays"]) / USABLE_DAYS).quantize(D("0.01")))
+            r["shareOfUsableDays"] = str((D(r["rentInLevel3WorkerDays"]) / USABLE_DAYS).quantize(D("0.01")))   # superseded basis (RF-86): household work takes 40% of the usable days
+            r["shareOfProductiveDays"] = str((D(r["rentInLevel3WorkerDays"]) / PRODUCTIVE_DAYS).quantize(D("0.01")))
             r["worn"] = rent(era, name, condition_index=2)["costRentPerYear"]
             r["highDemand"] = rent(era, name, market="x1.5")["costRentPerYear"]
             row[era] = r

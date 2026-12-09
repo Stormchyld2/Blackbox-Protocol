@@ -1,0 +1,324 @@
+#!/usr/bin/env python3
+"""RF-86 and RF-94 (2026-12-09): the shared labor budget applied to household affordability, and the quarterly labor ledger.
+
+Reads only approved or already-implemented parameters: 266 usable worker-days a member (F20A), 40% household work charged to each working member (RF-93),
+159.6 productive days left (all paid, field and other productive work draw on them), 60 household maintenance days (F20A), field-days by crop and quarter
+(F20A crop labor and its quarter shares, as implemented in agri_model.labor_by_quarter), no field work in winter, 39.8 field-days a worker in a growing quarter,
+the approved wage 2 BVU (level 1), the grain reference price, the 25% tenant share, and the labor-supported-area rule (RF-87). Creates no value, rate, yield,
+calendar or multiplier. Quarter availability of a worker is the approved annual 159.6 divided by four (calendar arithmetic, not an agricultural calendar; see
+the decision list).
+Usage: python3 -I tools/integrity/labor_ledger.py"""
+import json, sys
+from decimal import Decimal as D
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import agri_model as AM
+import labor_budget as LB
+import partial_labor as PL
+
+USABLE = LB.USABLE                      # 266
+HOUSEHOLD_WORK = LB.CHORES              # 106.4 a working member (RF-93)
+PRODUCTIVE = USABLE - HOUSEHOLD_WORK    # 159.6
+MAINT = LB.MAINT                        # 60 a household
+QAVAIL = PRODUCTIVE / 4                 # quarter availability: the annual productive days divided by four quarters
+FIELD_CAP = LB.QCAP                     # F20A: about 40 (39.78) field-days a worker in each growing quarter
+QUARTERS = (1, 2, 3, 4)
+W1 = LB.W1
+PRICE = LB.PRICE
+NEED_PERSON_YEAR = D(365)
+TENANT_SHARE = LB.SHARE
+
+
+def q(x, p="0.1"):
+    return str(D(x).quantize(D(p)))
+
+
+def acre_requirements(acres):
+    """Required field-days by quarter for cultivated acres (F20A labor by quarter; winter has none)."""
+    a = LB.per_acre()
+    return {k: v * D(acres) for k, v in a["byQuarter"].items()}
+
+
+# ---------------------------------------------------------------- ledger rows and reconciliation
+def place(worker, field_by_q, other, paid):
+    """Rows for one worker: field days first (as given by quarter), then other productive days and paid days into the free capacity, winter first (the only
+    quarter F20A fixes: no field work). The placement of other and paid days in a quarter is illustrative: the GM's employment record fixes real quarters."""
+    free = {k: QAVAIL - field_by_q.get(k, D(0)) for k in QUARTERS}
+    rows = {k: {"worker": worker, "quarter": k, "field": field_by_q.get(k, D(0)), "other": D(0), "paid": D(0)} for k in QUARTERS}
+    unplaced = {"other": D(0), "paid": D(0)}
+    for kind, days in (("other", D(other)), ("paid", D(paid))):
+        left = days
+        for k in QUARTERS:
+            take = max(D(0), min(left, free[k]))
+            rows[k][kind] += take
+            free[k] -= take
+            left -= take
+        unplaced[kind] = left
+    return [rows[k] for k in QUARTERS], unplaced
+
+
+def reconcile(rows, declared_annual=None, household_work=None):
+    """Checks one household ledger. rows: dicts with worker, quarter, field, other, paid. Returns totals and errors; annual totals are always sums of the quarters."""
+    errors = []
+    workers = {}
+    for r in rows:
+        w = workers.setdefault(r["worker"], {"quarters": {}, "field": D(0), "other": D(0), "paid": D(0)})
+        t = r["field"] + r["other"] + r["paid"]
+        qq = w["quarters"].setdefault(r["quarter"], D(0))
+        w["quarters"][r["quarter"]] = qq + t
+        for k in ("field", "other", "paid"):
+            w[k] += r[k]
+        if min(r["field"], r["other"], r["paid"]) < 0:
+            errors.append(f"{r['worker']} Q{r['quarter']}: negative days")
+        if r["quarter"] == 1 and r["field"] > 0:
+            errors.append(f"{r['worker']} Q1: field work in winter")
+        if r["field"] > FIELD_CAP + D("0.0001"):
+            errors.append(f"{r['worker']} Q{r['quarter']}: field days {q(r['field'], '0.01')} exceed the growing-quarter limit {q(FIELD_CAP, '0.01')}")
+    for name, w in workers.items():
+        w["annual"] = w["field"] + w["other"] + w["paid"]
+        for k, tot in w["quarters"].items():
+            if tot > QAVAIL + D("0.0001"):
+                errors.append(f"{name} Q{k}: {q(tot, '0.01')} days assigned against {q(QAVAIL, '0.01')} available")
+        if w["annual"] > PRODUCTIVE + D("0.0001"):
+            errors.append(f"{name}: {q(w['annual'], '0.01')} days assigned against {q(PRODUCTIVE)} productive days")
+        if abs(sum(w["quarters"].values()) - w["annual"]) > D("0.0000001"):
+            errors.append(f"{name}: annual total differs from the quarter sum")
+    for name, hw in (household_work or {}).items():
+        if D(hw) != HOUSEHOLD_WORK:
+            errors.append(f"{name}: household work charged {q(hw)} days, it is charged once at {q(HOUSEHOLD_WORK)}")
+    if declared_annual is not None:
+        for name, d in declared_annual.items():
+            if name in workers and abs(D(d) - workers[name]["annual"]) > D("0.005"):
+                errors.append(f"{name}: declared annual total {d} differs from the quarter records {q(workers[name]['annual'], '0.01')}")
+    return workers, errors
+
+
+def check_production(acres, done_by_q, field_workers, claimed):
+    """Production above what the completed labor supports is refused (RF-87)."""
+    f = supported(acres, done_by_q, field_workers)["_f"]
+    allowed = D(acres) * LB.per_acre()["net"] * f
+    return [] if D(claimed) <= allowed + D("0.05") else [f"claimed production {q(claimed)} exceeds the {q(allowed)} the completed labor supports"]
+
+
+def completion_by_quarter(rows):
+    out = {k: D(0) for k in QUARTERS}
+    for r in rows:
+        out[r["quarter"]] += r["field"]
+    return out
+
+
+def supported(acres, done_by_q, field_workers):
+    """RF-87 as approved (annual completed days with the peak-quarter capacity limit), plus the quarter detail RF-94 asks for."""
+    req = acre_requirements(acres)
+    required = sum(req.values())
+    done = sum(done_by_q.values())
+    peak = max(req.values()) if acres > 0 else D(0)
+    f = D(1) if acres == 0 else min(D(1), done / required, (FIELD_CAP * field_workers) / peak if peak > 0 else D(1))
+    # late credit: days completed in a quarter beyond that quarter's requirement that the annual total lets cover an earlier quarter's shortfall
+    short = D(0)
+    late = D(0)
+    for k in QUARTERS:
+        gap = req[k] - done_by_q[k]
+        if gap > 0:
+            short += gap
+        else:
+            cover = min(short, -gap)
+            late += cover
+            short -= cover
+    qfrac = {k: (min(D(1), done_by_q[k] / req[k]) if req[k] > 0 else None) for k in QUARTERS}
+    bound = min((v for v in qfrac.values() if v is not None), default=D(1))
+    return {"requiredByQuarter": {str(k): q(v, "0.01") for k, v in req.items()}, "completedByQuarter": {str(k): q(v, "0.01") for k, v in done_by_q.items()},
+            "remainingByQuarter": {str(k): q(max(D(0), req[k] - done_by_q[k]), "0.01") for k in QUARTERS}, "requiredTotal": q(required, "0.01"), "completedTotal": q(done, "0.01"),
+            "supportedFraction": q(f, "0.001"), "supportedAcres": q(D(acres) * f, "0.01"), "lateCreditDays": q(late, "0.01"),
+            "proposedQuarterBoundFraction": q(bound, "0.001"), "_f": f}
+
+
+# ---------------------------------------------------------------- household scenarios
+def household(label, persons, workers, acres_cult, acres_avail, employment_days, tenant=False, done_override=None, note=""):
+    """workers: list of {name, other, paid, field_share}; field days follow the F20A requirement by quarter unless done_override gives completed days by quarter."""
+    a = LB.per_acre()
+    req = acre_requirements(acres_cult)
+    fw = [w for w in workers if w.get("field_share", 0) > 0]
+    rows, unplaced, notes = [], {}, []
+    for w in workers:
+        share = D(w.get("field_share", 0))
+        by_q = {k: (done_override[k] if done_override else req[k]) * share for k in QUARTERS}
+        r, un = place(w["name"], by_q, w.get("other", 0), w.get("paid", 0))
+        rows += r
+        unplaced[w["name"]] = un
+    ws, errors = reconcile(rows)
+    for n, un in unplaced.items():
+        for k, v in un.items():
+            if v > D("0.0001"):
+                errors.append(f"{n}: {q(v, '0.01')} {k} days do not fit in the quarters")
+    paid = sum(w["paid"] for w in ws.values())
+    if paid > D(employment_days) + D("0.0001"):
+        errors.append(f"paid days {q(paid)} exceed the recorded employment {q(employment_days)}")
+    done_q = completion_by_quarter(rows)
+    sup = supported(acres_cult, done_q, len(fw)) if acres_cult > 0 else {"supportedFraction": "1.000", "supportedAcres": "0.00", "_f": D(1), "requiredByQuarter": {}, "completedByQuarter": {}, "remainingByQuarter": {},
+                                                                    "requiredTotal": "0.00", "completedTotal": "0.00", "lateCreditDays": "0.00", "proposedQuarterBoundFraction": "1.000"}
+    if D(acres_cult) > D(acres_avail):
+        errors.append(f"cultivated acres {q(acres_cult, '0.01')} exceed available acres {q(acres_avail, '0.01')}")
+    prod = D(acres_cult) * a["net"] * sup["_f"]
+    obligation = prod * TENANT_SHARE if tenant else D(0)
+    wages = paid * W1
+    bought = wages / PRICE
+    need = D(persons) * NEED_PERSON_YEAR
+    food = prod - obligation + bought
+    allocated = sum(w["annual"] for w in ws.values())
+    out = {"label": label, "note": note, "householdSize": persons, "eligibleWorkers": len(workers), "productiveDaysPerWorker": q(PRODUCTIVE), "householdWorkChargedPerWorker": q(HOUSEHOLD_WORK),
+           "paidDays": q(paid), "agriculturalDays": q(sum(w["field"] for w in ws.values())), "otherProductiveDays": q(sum(w["other"] for w in ws.values())), "totalAllocatedLabor": q(allocated),
+           "unallocatedProductiveDays": q(len(workers) * PRODUCTIVE - allocated), "employmentRecordDays": q(employment_days), "availableAcres": q(acres_avail, "0.01"), "cultivatedAcres": q(acres_cult, "0.01"),
+           "supportedFraction": sup["supportedFraction"], "supportedAcres": sup["supportedAcres"], "supportedProductionNet": q(prod), "tenantObligation": q(obligation), "wageIncomeBVU": q(wages),
+           "foodRequired": q(need), "foodProduced": q(prod - obligation), "foodPurchased": q(bought), "foodAvailable": q(food), "surplusOrDeficit": q(food - need),
+           "workers": {n: {"annual": q(w["annual"], "0.01"), "field": q(w["field"], "0.01"), "other": q(w["other"], "0.01"), "paid": q(w["paid"], "0.01"),
+                           "quarters": {str(k): q(v, "0.01") for k, v in sorted(w["quarters"].items())}} for n, w in ws.items()},
+           "quarterDetail": {k: v for k, v in sup.items() if k != "_f"}, "ledgerRows": [{"worker": r["worker"], "quarter": r["quarter"], "field": q(r["field"], "0.01"), "other": q(r["other"], "0.01"), "paid": q(r["paid"], "0.01")} for r in rows],
+           "errors": errors, "withinBudget": not errors}
+    out["_rows"] = rows
+    return out
+
+
+def acres_for(deficit, tenant=False):
+    net = LB.per_acre()["net"]
+    return max(D(0), D(deficit)) / net / ((1 - TENANT_SHARE) if tenant else 1)
+
+
+def scenarios():
+    a = LB.per_acre()
+    out = {}
+    emp = PRODUCTIVE   # illustrative GM employment record equal to the paid-day ceiling; the default record is zero (F20D 2)
+    # 1 one worker, paid only: household work first, then the household's maintenance, the rest paid
+    out["1 one-worker paid-only household"] = household("1", 4, [{"name": "A", "other": MAINT, "paid": PRODUCTIVE - MAINT}], D(0), D(0), emp,
+                                                        note="one working member and three dependants; the 60 maintenance days come out of the same 159.6")
+    # 2 two workers, paid only
+    out["2 two-worker paid-only household"] = household("2", 4, [{"name": "A", "paid": PRODUCTIVE}, {"name": "B", "other": MAINT, "paid": PRODUCTIVE - MAINT}], D(0), D(0), emp * 2,
+                                                        note="B carries the household's 60 maintenance days")
+    # 3 farming only
+    acres3 = acres_for(D(1460))
+    out["3 farming-only household"] = household("3", 4, [{"name": "A", "field_share": D("0.5")}, {"name": "B", "field_share": D("0.5"), "other": MAINT}], acres3, acres3, D(0),
+                                                note="land recorded for exactly the acreage that covers 1,460 rations; no paid work is assumed")
+    # 4 mixed
+    paid4 = PRODUCTIVE
+    deficit4 = D(1460) - paid4 * W1 / PRICE
+    acres4 = acres_for(deficit4)
+    out["4 mixed paid employment and farming"] = household("4", 4, [{"name": "A", "paid": paid4}, {"name": "B", "field_share": D(1), "other": MAINT}], acres4, acres4, paid4,
+                                                           note="A is paid the 159.6 days household work leaves; B farms the acreage that covers the rest and carries the maintenance")
+    # 5 tenant
+    acres5 = acres_for(D(1460), tenant=True)
+    out["5 tenant farming household"] = household("5", 4, [{"name": "A", "field_share": D("0.5")}, {"name": "B", "field_share": D("0.5"), "other": MAINT}], acres5, acres5, D(0), tenant=True,
+                                                  note="25% of the net harvest is delivered in kind (F20D); acreage is sized so the household keeps 1,460")
+    # 6 insufficient acreage
+    out["6 household with insufficient available acreage"] = household("6", 4, [{"name": "A", "field_share": D("0.5")}, {"name": "B", "field_share": D("0.5"), "other": MAINT}], D("1.5"), D("1.5"), D(0),
+                                                                       note="the plot record offers 1.5 acres against the 2.59 needed; spare days stay unallocated because no employment is recorded")
+    # 7 insufficient employment
+    out["7 household with insufficient paid employment"] = household("7", 4, [{"name": "A", "paid": D(60)}, {"name": "B", "other": MAINT}], D(0), D(0), D(60),
+                                                                     note="the GM's employment record offers 60 days; the rest of A's 159.6 days are not paid work")
+    # 8 partial agricultural labor, by quarter (Q2 short, Q3 over its requirement, Q4 short), total half of the requirement
+    req = acre_requirements(acres3)
+    half = sum(req.values()) / 2
+    done = {1: D(0), 2: D(2), 3: req[3] + D("2.57"), 4: D(0)}
+    done[4] = half - done[2] - done[3]
+    out["8 household with partially completed agricultural labor"] = household("8", 4, [{"name": "A", "field_share": D("0.5")}, {"name": "B", "field_share": D("0.5"), "other": MAINT}], acres3, acres3, D(0),
+                                                                               done_override=done, note="half the field-days are completed, but most late in the year; the approved annual rule credits them, the quarter detail shows the late credit")
+    for v in out.values():
+        v.pop("_rows", None)
+    return out
+
+
+# ---------------------------------------------------------------- RF-94 inventory
+def seasonal_inventory():
+    return {"defined": [
+        "F20A 1: four quarters of the campaign year; winter has no field work; spring plants and tends; summer tends and harvests grain; autumn harvests potatoes and beans and stores",
+        "F20A 1: about 40 field-days in each of the three growing quarters (39.8 on the 91-day quarter derivation) a working member",
+        "F20A 2: field worker-days an acre by crop (7.0, 23.8, 14.8) and the activity shares (plant 30%, tend 20 to 30%, harvest 40 to 50%)",
+        "F20A 3: condition multipliers apply to yield, not to labor",
+        "RF-87 (approved): production is limited to the acreage the completed field labor supports; yield per supported acre is never reduced a second time",
+        "F20D 2 and 11: each member's household work is charged once, paid, field and other days draw on the remaining 159.6, no day counts twice"],
+        "implementedButNotInF20AText": [
+        "the tool splits tending between spring and summer in equal halves (agri_model.labor_by_quarter); F20A states only 'tend 20 to 30%' and 'spring plants and tends; summer tends'",
+        "harvest labor falls in the quarter of the crop's harvest (grain summer, potatoes and beans autumn)"],
+        "missing": [
+        {"id": "S1", "item": "deadline semantics: whether field days completed after the quarter in which an activity is required still count toward that activity (or toward earlier production)", "effect": "the approved annual rule credits late days; no rule fixes a deadline"},
+        {"id": "S2", "item": "how a missed quarter affects the crop (lost area, lost yield or nothing); the only approved effect of missed labor is the supported-area rule on annual totals", "effect": "no seasonal yield penalty exists and none was invented"},
+        {"id": "S3", "item": "crop-specific planting and harvest windows within a quarter", "effect": "none defined; the quarter is the finest unit"},
+        {"id": "S4", "item": "how non-field productive days (paid, maintenance, crafting) are distributed over quarters", "effect": "not defined; the ledger takes the GM's assignment and checks only capacity"},
+        {"id": "S5", "item": "quarterly availability of a member: F20A gives 39.8 for a 91-day quarter (four quarters sum to 159.1 days) while the annual figure is 159.6 for 365 days", "effect": "0.5 day a year; the ledger uses 159.6 / 4 = 39.9 for total availability and keeps 39.8 as the field limit"},
+        {"id": "S6", "item": "whether unused days in one quarter carry to another", "effect": "no carry exists; the ledger does not allow it"}],
+        "decisionProposals": [
+        {"id": "D-94A", "question": "May field days completed after the quarter in which the work is required support earlier production?", "smallestProposal": "No: days count toward the quarter in which they are performed; supported fraction is the least quarter completion; no new number is needed because the per-quarter requirements already exist; deadlines and penalties stay undefined", "status": "unadopted, needs author decision"},
+        {"id": "D-94B", "question": "Confirm the equal split of tending between spring and summer", "smallestProposal": "State it in F20A as an assumption (it is already implemented)", "status": "unadopted"},
+        {"id": "D-94C", "question": "Confirm the quarterly availability convention", "smallestProposal": "annual 159.6 divided by four (39.9) for total days, 39.8 for field days", "status": "unadopted"}]}
+
+
+def defects():
+    """Deliberately defective ledgers; every one must be detected (the regression and mutation tests rely on this)."""
+    row = lambda w, qq, field=0, other=0, paid=0: {"worker": w, "quarter": qq, "field": D(field), "other": D(other), "paid": D(paid)}
+    out = {}
+    out["266 paid days despite the 159.6-day limit"] = reconcile([row("A", k, paid="66.5") for k in QUARTERS])[1]
+    out["household work charged twice"] = reconcile([row("A", 1, paid=10)], household_work={"A": 2 * HOUSEHOLD_WORK})[1]
+    out["overlapping assignments in one quarter"] = reconcile([row("A", 2, field=30, paid=30)])[1]
+    out["quarter total above availability"] = reconcile([row("A", 3, other=45)])[1]
+    out["annual declared different from the quarters"] = reconcile([row("A", 1, paid=20), row("A", 2, paid=20)], declared_annual={"A": "100"})[1]
+    out["winter field work"] = reconcile([row("A", 1, field=5)])[1]
+    out["field days above the growing-quarter limit"] = reconcile([row("A", 2, field=40)])[1]
+    out["paid days above the recorded employment"] = household("x", 4, [{"name": "A", "paid": D(60)}], D(0), D(0), D(10))["errors"]
+    acres = D("2.59")
+    out["unsupported agricultural production"] = check_production(acres, {1: D(0), 2: D(2), 3: D(0), 4: D(0)}, 1, D("1460"))
+    req = acre_requirements(acres)
+    late = supported(acres, {1: D(0), 2: D(0), 3: D(0), 4: sum(req.values())}, 1)
+    out["retroactive completion of seasonal work"] = [f"{late['lateCreditDays']} late days support earlier quarters"] if D(late["lateCreditDays"]) > 0 else []
+    return {"detected": {k: bool(v) for k, v in out.items()}, "messages": out}
+
+
+def late_credit_demo():
+    acres = acres_for(D(1460))
+    req = acre_requirements(acres)
+    cases = []
+    for label, done in (("on time", dict(req)), ("late catch-up: Q2 short, later quarters over", {1: D(0), 2: D(2), 3: req[3] + D("2.57"), 4: sum(req.values()) / 2 - D(2) - req[3] - D("2.57")}),
+                        ("all late (Q4 only)", {1: D(0), 2: D(0), 3: D(0), 4: min(FIELD_CAP, sum(req.values())) })):
+        s = supported(acres, done, 1)
+        cases.append({"case": label, **{k: v for k, v in s.items() if k != "_f"}})
+    return cases
+
+
+def affordability_inventory():
+    g = LB.PRICE
+    one = lambda days: W1 * D(days)
+    return [
+        {"id": "A1", "table": "DR-04 affordability analysis (food_affordability.py, DR04-FOOD-AFFORDABILITY-ANALYSIS and DZ-FOOD-AFFORDABILITY.proposed.json)", "was": "earnings = wage x 266 x employment share", "now": "wage x 159.6 x employment share", "level1": q(one(PRODUCTIVE), "0.01"), "previousLevel1": "532.00", "corrected": True},
+        {"id": "A2", "table": "F20B section 3 results and section 4 scenarios 1 and 2 (wage_food_review.py)", "was": "level 1 earnings 532.00 (91.5% of one person's grain; 3.66 times for four)", "now": "319.20 (152.5%; 6.10 times)", "corrected": True},
+        {"id": "A3", "table": "F22G affordability table and RF-59/RF-60 text (rent_reference_review.py)", "was": "earnings 532 to 3,192; level 1 combined 133.0%", "now": "319.2 to 1,915.2; level 1 combined 221.7% (level 2 no longer passes)", "corrected": True},
+        {"id": "A4", "table": "household_production examples C and verification case", "was": "deficit 1,061; 1.84 acre-share acres; 399 rations bought", "now": "deficit 1,221; 2.12 acre-share (2.17 ration-share) acres; 239 bought", "corrected": True},
+        {"id": "A5", "table": "F20C B1 and B2 worked examples", "was": "532 BVU, 266 rations, 665 of 1,460 (45.5%), 1.84 acres", "now": "319.2 BVU, 159.6 rations, 399 of 1,460 (27.3%), 2.12 acres; proposal still unapproved", "corrected": True},
+        {"id": "A6", "table": "F22B lease validation: tenant labor days against usable days; paper-play E3 (property_valuation.py, lease_validation.py)", "was": "rent days divided by 266 usable days (45% for a house lease; 0.17 for the reference rent)", "now": "divided by 159.6 productive days (75%; 0.28); E3 stays PASS", "corrected": True},
+        {"id": "A7", "table": "F20D 11-12 shared budget, scenarios and the 1.88-acre statement (labor_budget.py)", "was": "already on the shared budget", "now": "unchanged", "corrected": False},
+        {"id": "A8", "table": "RF-70 comparison (DR-13, land_value_review.py, F22G 158, F20B farm return 14.5 times)", "was": "159.6 field-days against 266 paid days", "now": "not changed here; equal-days ratio 24.2 to 24.9 times is recorded in F20D 12; RF-70 stays blocking and separate", "corrected": False},
+        {"id": "A9", "table": "property_valuation productive value of a workshop (stations x 266 days x wage)", "was": "a workstation operated 266 days", "now": "not a worker's household budget; a station can be staffed by several workers; not changed", "corrected": False}]
+
+
+def rf70_effect():
+    net_day = LB.per_acre()["net"] / LB.per_acre()["fieldDays"]
+    return {"equalDayRatioNet": q(net_day / W1), "equalDayRatioTenant": q(net_day * (1 - TENANT_SHARE) / W1), "wageBudgetYear": q(PRODUCTIVE * W1), "paidDayCeilingChange": "266 to 159.6 lowers every wage-year figure to 60% (the 14.5 times figure compared 159.6 field-days with 266 paid days)",
+            "effect": "the corrected paid-day ceiling does not change the per-day comparison (24.9 and 18.7 times); it removes the period mismatch that produced 14.5 and 10.9 times; the disparity is unchanged and RF-70 stays blocking; no wage, yield, share, land value or price was changed"}
+
+
+def conservation_checks():
+    s = scenarios()
+    rows = []
+    for k, v in s.items():
+        tot = D(v["paidDays"]) + D(v["agriculturalDays"]) + D(v["otherProductiveDays"])
+        rows.append({"scenario": k, "total": v["totalAllocatedLabor"], "sumOfParts": q(tot), "withinBudget": v["withinBudget"], "eachWorkerWithin": all(D(w["annual"]) <= PRODUCTIVE for w in v["workers"].values())})
+    return rows
+
+
+def build():
+    return {"authority": {"usableDays": str(USABLE), "householdWorkPerWorker": q(HOUSEHOLD_WORK), "productiveDays": q(PRODUCTIVE), "maintenanceDaysPerHousehold": str(MAINT), "quarterAvailability": q(QAVAIL, "0.01"),
+                          "growingQuarterFieldLimit": q(FIELD_CAP, "0.01"), "level1Wage": str(W1), "grainBVUPerRation": q(PRICE, "0.0001"), "tenantShare": str(TENANT_SHARE),
+                          "rule": "paid days + field days + other productive days <= 159.6 for each working member, and <= 39.9 in each quarter; 39.8 field-days in a growing quarter, none in winter; the household work 106.4 is charged once per member; no day is counted twice; paid days exist only as the GM's employment record allows"},
+            "inventory": affordability_inventory(), "scenarios": scenarios(), "lateCredit": late_credit_demo(), "seasonal": seasonal_inventory(), "defects": defects(), "rf70": rf70_effect(), "conservation": conservation_checks(),
+            "unchanged": "no wage, yield, price, acreage productivity, annual labor budget, household-work percentage, land value, landlord share or construction cost is altered"}
+
+
+if __name__ == "__main__":
+    print(json.dumps(build(), indent=1))

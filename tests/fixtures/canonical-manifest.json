@@ -2612,7 +2612,7 @@
   },
   {
    "path": "Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md",
-   "minBytes": 5134,
+   "minBytes": 5642,
    "headings": [
     "F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation",
     "1. Economic design intent (approved setting)",
@@ -2626,7 +2626,7 @@
   },
   {
    "path": "Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md",
-   "minBytes": 4794,
+   "minBytes": 4992,
    "headings": [
     "F20C Dead Zone Supplemental Subsistence Mechanisms: Proposals B1 and B2",
     "1. The problem both address",
@@ -2639,7 +2639,7 @@
   },
   {
    "path": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
-   "minBytes": 20056,
+   "minBytes": 26708,
    "headings": [
     "F20D Dead Zone Household Food Production Procedure",
     "1. Time period and units",
@@ -2654,7 +2654,9 @@
     "10. Approval questions",
     "11. Shared annual labor budget (RF-86, verified 2026-12-09)",
     "12. RF-70 reassessment against the corrected time basis (2026-12-09)",
-    "13. Partial labor and competencies (RF-87 and RF-90, approved 2026-12-09)"
+    "13. Partial labor and competencies (RF-87 and RF-90, approved 2026-12-09)",
+    "14. Affordability on the shared labor budget (RF-86 correction, 2026-12-09)",
+    "15. Quarterly labor ledger (RF-94, 2026-12-09)"
    ]
   },
   {
@@ -2726,7 +2728,7 @@
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 21148,
+   "minBytes": 21501,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",
@@ -2942,7 +2944,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/DZ-FOOD-AFFORDABILITY.proposed.json",
-   "minBytes": 69223,
+   "minBytes": 69438,
    "topLevelKeys": [
     "decision",
     "individualLevel1",

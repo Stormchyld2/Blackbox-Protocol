@@ -31,3 +31,5 @@ D. Drop leases in Dead Zone in favor of custody and labor-paid agreements (alrea
 F22B lease formula: **not approved, open**. It is reconsidered after material BVU valuation, land valuation and the ration BVU anchor are decided.
 
 Update 2026-12-07 (21:57Z): the author rejected this lease formula. This validation is retained as the record of why; the replacement is F22G.
+
+**Superseded basis (RF-86, 2026-12-09):** the usable-day shares above (for example 45% for a house) divide labor days by the 266 usable days, which include the 40% household share. Against the 159.6 productive days they are 1.67 times larger (75% for a house). The lease formula itself was rejected (DR-22); nothing here is a rule.

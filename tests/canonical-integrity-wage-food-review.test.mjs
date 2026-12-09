@@ -11,23 +11,28 @@ const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-
 const f22g = readFileSync('Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md', 'utf8');
 const f23a = readFileSync('Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md', 'utf8');
 
-// independent arithmetic: wage 2 BVU, 266 paid days, 365 eating days, grain 4/3 BVU a ration
-const earn = 2 * 266, grain = 4 / 3;
+// independent arithmetic: wage 2 BVU, at most 266 x 0.60 = 159.6 paid days (RF-86: paid days share the 266-day budget with household work), 365 eating days, grain 4/3 BVU a ration
+const DAYS = 266 * 0.6, earn = Math.round(2 * DAYS * 100) / 100, grain = 4 / 3;
 
 test('reproduced affordability results follow from independent arithmetic', () => {
   const r = d.reproduced;
   assert.equal(Number(r.onePerson.earnings), earn);
   assert.equal(Math.round(365 * grain * 100) / 100, Number(r.onePerson.grain));
-  assert.equal(r.onePerson.share, '91.5');
+  assert.equal(r.onePerson.share, (Math.round(365 * grain / earn * 1000) / 10).toFixed(1));
+  assert.equal(r.onePerson.share, '152.5');
   assert.equal(Math.round(4 * 365 * grain * 100) / 100, Number(r.fourPersons.grain));
-  assert.equal(r.fourPersons.multipleOfLevel1Earnings, '3.66');
+  assert.equal(r.fourPersons.multipleOfLevel1Earnings, (4 * 365 * grain / earn).toFixed(2));
+  assert.equal(r.fourPersons.multipleOfLevel1Earnings, '6.10');
   assert.equal(r.farmReturnOverAnnualLevel1Wage, '14.5');
   assert.equal(r.tenantAfterShare, '10.9');
   assert.equal(r.shareIndependent, true);
-  assert.equal(r.levelsHouseholdOfFour['1'], '27.3');
-  assert.equal(r.levelsHouseholdOfFour['4'], '109.3');
-  assert.equal(r.wageNeededAtAnchorForFour, '5.49');
-  assert.equal(r.units.usablePaidDays, '266');
+  for (const [l, w] of Object.entries({ 1: 2, 2: 3, 3: 5, 4: 8, 5: 12 })) assert.equal(r.levelsHouseholdOfFour[l], (w * DAYS / (4 * 365 * grain) * 100).toFixed(1), `level ${l}`);
+  assert.equal(r.levelsHouseholdOfFour['1'], '16.4');
+  assert.equal(r.levelsHouseholdOfFour['4'], '65.6');
+  assert.equal(r.wageNeededAtAnchorForFour, (4 * 365 / DAYS).toFixed(2));
+  assert.equal(r.wageNeededAtAnchorForFour, '9.15');
+  assert.equal(r.wageNeededPerWorkingDayForFour, '12.20');
+  assert.equal(r.units.usablePaidDays, '159.6');
   assert.equal(r.units.bvuPerRationAnchor, '1');
 });
 
@@ -36,7 +41,8 @@ test('the DR-11 housing example is a five-person house against one person grain'
   assert.equal(h.personsHoused, '5');
   assert.equal(h.grainPersons, 1);
   assert.equal(h.householdBasisMatches, false);
-  assert.equal(h.combinedShareLevel1, '133.0');
+  assert.equal(h.combinedShareLevel1, ((221 + 365 * grain) / earn * 100).toFixed(1));
+  assert.equal(h.combinedShareLevel1, '221.7');
   assert.equal(h.likeForLikeFivePersonGrain, '2433.33');
   assert.match(intent, /five-person\*\* family house/);
 });
@@ -44,7 +50,7 @@ test('the DR-11 housing example is a five-person house against one person grain'
 test('five scenarios are evaluated and the executable verdicts are stated', () => {
   const names = Object.keys(d.scenarios);
   assert.equal(names.length, 5);
-  assert.match(d.scenarios[names[1]].result, /3\.66 times/);
+  assert.match(d.scenarios[names[1]].result, /6\.10 times/);
   assert.match(d.scenarios[names[2]].result, /short 146/);
   assert.match(d.scenarios[names[3]].result, /spare 224 days at level 1 earns 448 BVU/);
   assert.match(d.scenarios[names[4]].result, /unmet 409/);
@@ -53,12 +59,14 @@ test('five scenarios are evaluated and the executable verdicts are stated', () =
 });
 
 test('B1 and B2 worked examples use existing data and add no rule', () => {
-  assert.equal(d.b1.level1WorkerYear.totalPayAtAnchor, '798');
-  assert.equal(d.b1.householdOfFourOneLevel1Earner.coverageWithAddedBenefit, '45.5');
-  assert.equal(d.b1.includedInsteadOfAdded.cash, '266');
+  assert.equal(d.b1.level1WorkerYear.totalPayAtAnchor, String(Math.round(earn + DAYS))); // 319.2 cash plus 159.6 rations at 1 BVU
+  assert.equal(d.b1.level1WorkerYear.totalPayAtAnchor, '479');
+  assert.equal(d.b1.householdOfFourOneLevel1Earner.coverageWithAddedBenefit, (((earn / grain) + DAYS) / 1460 * 100).toFixed(1));
+  assert.equal(d.b1.householdOfFourOneLevel1Earner.coverageWithAddedBenefit, '27.3');
+  assert.equal(d.b1.includedInsteadOfAdded.cash, String(Math.round(earn - DAYS)));
   assert.equal(d.b1.crewCost.addedPercent, '16.4');
   assert.equal(d.b1.crewCost.perCrewDayPercentByLevel['1'], '40.0');
-  assert.equal(d.b2.landlessHouseholdOfFourOneLevel1Earner.cultivatedAcresNeededToClose, '1.84');
+  assert.equal(d.b2.landlessHouseholdOfFourOneLevel1Earner.cultivatedAcresNeededToClose, '2.12');
   assert.equal(d.b2.tenant.tenantShortOnSameAcres, '146');
   assert.equal(d.b2.tenant.tenantAcresWithMargin, '4.15');
   assert.match(d.unchanged, /introduce no executable rule/);
@@ -81,7 +89,7 @@ test('F20C is Proposed, unauthorized and lists the required questions', () => {
   for (const h of ['Included or added', 'Valuation', 'Employers', 'Construction crews', 'Landless workers', 'Mandatory, optional or occupation-dependent',
     'Household labor', 'Land and equipment access', 'Production inputs and rates', 'Seasons', 'Storage and shortage', 'Households without farmland']) assert.ok(prop.includes(`**${h}`), h);
   assert.match(prop, /ASSUMPTION/);
-  assert.match(prop, /a landless household of four needs about \*\*1\.84 cultivated acres\*\*/);
+  assert.match(prop, /a landless household of four needs about \*\*2\.12 cultivated acres\*\*/);
   assert.match(prop, /about 4\.15 acres \(RF-75\)/);
 });
 

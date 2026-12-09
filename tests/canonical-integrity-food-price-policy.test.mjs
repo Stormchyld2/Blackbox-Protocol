@@ -51,35 +51,46 @@ test('no catalogue price, wage, rate or anchor is changed by this decision', () 
   assert.deepEqual(cmp.noChange, { cataloguePrices: true, wages: true, agriculturalRates: true, rationAnchor: true, mandatoryCalorieTracking: false, autoNormalization: false });
   assert.deepEqual(aff.parameters.wageBVUPerDay, { 1: '2', 2: '3', 3: '5', 4: '8', 5: '12' });
   assert.equal(aff.parameters.usableWorkerDays, '266');
+  assert.equal(aff.parameters.paidDayCeiling, '159.6');
 });
 
-test('individual and household affordability results', () => {
+// RF-86 (2026-12-09): paid days share the 266-day budget with household work, so earnings use 266 x 0.60 = 159.6 paid days at most.
+const PAID = 266 * 0.6;
+const WAGE = { 1: 2, 2: 3, 3: 5, 4: 8, 5: 12 };
+const BASKET = (b) => Number(Object.entries(aff.parameters.basketBVUPerRationEquivalent).find(([k]) => k.startsWith(b))[1]);
+const near = (x, y, m) => assert.ok(Math.abs(Number(x) - y) < 0.011, `${m}: ${x} vs ${y}`);
+const expectCase = (x, persons, levels, b, f, e) => {
+  const income = levels.reduce((t, l) => t + WAGE[l] * PAID * e, 0);
+  const cost = persons * 365 * BASKET(b) * f;
+  near(x.annualEarnings, income, 'earnings');
+  near(x.annualFoodCost, cost, 'cost');
+  assert.equal(x.foodAffordable, income >= cost - 1e-9, `${x.case} ${b} ${f} ${e}`);
+};
+
+test('individual and household affordability results use the shared 159.6-day paid ceiling', () => {
+  assert.equal(aff.parameters.paidDayCeiling, '159.6');
   const c = (arr, b, f = '1', e = '1') => A(arr, (x) => x.basket === b && x.foodPriceFactor === f && x.employmentShare === e);
   const l1 = aff.individualLevel1;
-  assert.equal(c(l1, 'B1').annualEarnings, '532.00');
+  assert.equal(c(l1, 'B1').annualEarnings, '319.20');
   assert.equal(c(l1, 'B1').annualFoodCost, '486.67');
-  assert.equal(c(l1, 'B1').foodShareOfEarnings, '0.9148');
-  assert.equal(c(l1, 'B1').foodResidual, '45.33');
-  assert.equal(c(l1, 'B1', '1', '0.5').foodAffordable, false);
-  assert.equal(c(l1, 'B1', '1.15').foodAffordable, false);
-  assert.equal(c(l1, 'B2').foodResidual, '14.72');
-  assert.equal(c(l1, 'B3').foodAffordable, false);
-  assert.equal(c(aff.individualSkilledLevel3, 'B1').foodShareOfEarnings, '0.3659');
-  assert.equal(c(aff.individualSkilledLevel3, 'B3').foodAffordable, true);
-  const s = aff.singleIncomeHousehold4;
-  assert.equal(c(s.level1, 'B1').foodAffordable, false);
-  assert.equal(c(s.level3, 'B1').foodAffordable, false);
-  assert.equal(c(s.level3, 'B1').foodShareOfEarnings, '1.4637');
-  assert.equal(c(s.level4, 'B1').foodAffordable, true);
-  assert.equal(c(s.level4, 'B1').foodShareOfEarnings, '0.9148');
-  assert.equal(c(s.level5, 'B1').foodShareOfEarnings, '0.6099');
-  for (const k of ['level1', 'level3', 'level4', 'level5']) assert.equal(c(s[k], 'B3').foodAffordable, false, k);
-  const t = aff.twoIncomeHousehold4;
-  assert.equal(c(t['1+1'], 'B1').foodAffordable, false);
-  assert.equal(c(t['1+3'], 'B1').foodAffordable, false);
-  assert.equal(c(t['3+3'], 'B1').foodAffordable, true);
-  assert.equal(c(t['3+3'], 'B3').foodAffordable, false);
-  assert.equal(c(t['1+5'], 'B3').foodAffordable, true);
+  assert.equal(c(l1, 'B1').foodResidual, '-167.47');
+  assert.equal(c(l1, 'B1').foodShareOfEarnings, '1.5246');
+  assert.equal(c(aff.individualSkilledLevel3, 'B1').annualEarnings, '798.00');
+  assert.equal(c(aff.individualSkilledLevel3, 'B1').foodShareOfEarnings, '0.6099');
+  assert.equal(c(aff.singleIncomeHousehold4.level4, 'B1').foodShareOfEarnings, '1.5246');
+  assert.equal(c(aff.singleIncomeHousehold4.level5, 'B1').foodShareOfEarnings, '1.0164');
+  assert.equal(c(aff.singleIncomeHousehold4.level5, 'B1').foodAffordable, false);
+  const grids = [[aff.individualLevel1, 1, [1]], [aff.individualSkilledLevel3, 1, [3]]];
+  for (const l of [1, 3, 4, 5]) grids.push([aff.singleIncomeHousehold4[`level${l}`], 4, [l]]);
+  for (const k of ['1+1', '1+3', '3+3', '1+5']) grids.push([aff.twoIncomeHousehold4[k], 4, k.split('+').map(Number)]);
+  let n = 0;
+  for (const [arr, persons, levels] of grids) for (const x of arr) {
+    expectCase(x, persons, levels, x.basket, Number(x.foodPriceFactor), Number(x.employmentShare));
+    n++;
+  }
+  assert.equal(n, grids.reduce((t, g) => t + g[0].length, 0));
+  assert.equal(c(aff.twoIncomeHousehold4['3+3'], 'B1').foodAffordable, false); // 1,596 BVU against 1,946.67
+  assert.equal(c(aff.twoIncomeHousehold4['3+3'], 'B3').foodAffordable, false);
 });
 
 test('farming household, poor-year purchase, seasonal sensitivity and recovery', () => {
@@ -96,7 +107,9 @@ test('farming household, poor-year purchase, seasonal sensitivity and recovery',
   assert.equal(p(2, '0.5').covered, false);
   assert.equal(p(3, '0.5').covered, true);
   const s = (m) => A(aff.seasonalShortageSensitivity, (x) => x.marketMultiplier === m);
-  assert.equal(s('1').level1FeedsSelfWithPaidDays, true);
+  assert.equal(s('1').paidDayCeiling, '159.6');
+  assert.equal(s('1').level1WorkingDaysPerPersonYearOfGrain, '243.33');
+  assert.equal(s('1').level1FeedsSelfWithPaidDays, false); // 243.33 working days needed against 159.6
   assert.equal(s('1.5').level1WorkingDaysPerPersonYearOfGrain, '365.00');
   assert.equal(s('1.5').level1FeedsSelfWithPaidDays, false);
   assert.equal(aff.recoveryAfterPoorYear.level1WorkingDaysToBridge, '272.67');
@@ -122,7 +135,7 @@ test('registers record DR-04, prepare DR-26, and classify every finding', () => 
   assert.match(reg, /\| DR-26 \|[^\n]*Author decision: Option A approved 2026-12-09/);
   const rows = rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l));
   assert.equal(rows.length, 94);
-  const classes = ['Blocking (property chapters)', 'Blocking (Core and Signal Lost property chapters)', 'Nonblocking, deferred', 'Dependent on human playtest', 'Closed (DR-26C', 'Closed (RF-93', 'Closed (RF-87', 'Closed (RF-90', 'Closed (DR-25'];
+  const classes = ['Blocking (property chapters)', 'Blocking (Core and Signal Lost property chapters)', 'Nonblocking, deferred', 'Dependent on human playtest', 'Closed (DR-26C', 'Closed (RF-93', 'Closed (RF-87', 'Closed (RF-90', 'Closed (DR-25', 'Closed (RF-86'];
   for (const r of rows) {
     const cells = r.split('|').map((c) => c.trim());
     assert.ok(classes.some((k) => cells[6].startsWith(k)), r);
