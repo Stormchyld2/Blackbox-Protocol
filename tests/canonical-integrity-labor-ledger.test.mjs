@@ -170,7 +170,7 @@ test('RF-70 Option A and the RF-94 clarifications (2026-12-09): wording, no inco
   const row = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} |`));
   assert.match(row('RF-94'), /Nonblocking, deferred \|$/);
   assert.match(row('RF-94'), /S1 to S7/);
-  for (const id of ['RF-58']) assert.match(row(id), /Blocking/);
+  for (const id of ['RF-58']) assert.match(row(id), /Closed \(D5/);
   for (const id of ['RF-62', 'RF-64']) assert.match(row(id), /Closed \(RF-6[24], 2026-12-09\)/);
   assert.match(row('RF-70'), /not income, cash earnings or realized profit/);
   assert.match(row('RF-70'), /capital depreciation, operating costs, risk frequency and surplus-sale procedures remain unresolved/);

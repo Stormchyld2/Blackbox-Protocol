@@ -141,8 +141,8 @@ Infrastructure is measured in its own unit with low-mechanization hours per unit
 | water distribution, trenched | foot of line | 0.60 | 500 | 300 | 123 | G-043 | 3 | 124 |
 | latrine pit and shelter | each | 24 | 1 | 24 | 10 | G-041 | 2 | 8 |
 | septic or sanitation system | each | 80 | 1 | 80 | 33 | G-043 | 4 | 44 |
-| small power installation | kW installed | 40 | 3 | 120 | 49 | G-043 | 4 | 67 |
-| power wiring run | foot of run | 0.10 | 300 | 30 | 12 | G-043 | 3 | 12 |
+| small power installation | kW installed | 40 | 3 | 120 | 49 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 4 | 67 |
+| power wiring run | foot of run | 0.10 | 300 | 30 | 12 | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | 3 | 12 |
 | gravel track or road | foot of length at 10 ft width | 0.60 | 500 | 300 | 123 | G-050 | 2 | 99 |
 | post-and-rail fence | foot of length | 0.30 | 1000 | 300 | 123 | G-041 | 1 | 94 |
 
@@ -174,8 +174,8 @@ Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchang
 | water distribution, trenched | G-043 | consistent | G-043 Plumbing fundamentals fits pipe laying | none |
 | latrine pit and shelter | G-041 | partial | G-041 Carpentry fits the screen and shelter, not the pit or lining | DZ-G-022 |
 | septic or sanitation system | G-043 | consistent in part | G-043 Plumbing fundamentals fits tank connections and field piping; sanitation competencies also exist | DZ-G-021 |
-| small power installation | G-043 | mismatch | G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped | G-071, DZ-G-047, SL-G-011, G-073, G-074 |
-| power wiring run | G-043 | mismatch | G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped | G-071, DZ-G-047, SL-G-011 |
+| small power installation | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | remapped (D1) | D1 (2026-12-09) maps electrical work to G-071 Electrical fundamentals, DZ-G-047 Low-power electrical distribution (Dead Zone) and SL-G-011 Temporary power distribution (Signal Lost); G-043 no longer applies | G-071, DZ-G-047, SL-G-011, G-073, G-074 |
+| power wiring run | G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power) | remapped (D1) | D1 (2026-12-09) maps electrical work to G-071 Electrical fundamentals, DZ-G-047 Low-power electrical distribution (Dead Zone) and SL-G-011 Temporary power distribution (Signal Lost); G-043 no longer applies | G-071, DZ-G-047, SL-G-011 |
 | gravel track or road | G-050 | partial | G-050 is Site measurement (measuring, not grading or surfacing) | DZ-G-053 |
 | post-and-rail fence | G-041 | consistent | G-041 Carpentry fits posts, rails and fixing | none |
 
@@ -193,6 +193,15 @@ Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchang
 | post-and-rail fence | timber MAT-001 (board foot is a Proposed trade unit) and nail MAT-016 exist; posts and rails per foot undefined; no fence wire record |
 
 **Findings (RF-38 to RF-43).** RF-38 the eight labor rates are unsourced. RF-39 the electrical items (small power installation, power wiring run) are mapped to G-043 Plumbing fundamentals and no electrical competency is mapped although electrical competencies exist in the registry; this is blocking for gameplay completeness and publication readiness but does not block the provisional approval of the rate table. RF-40 the well, latrine and gravel track mappings cover only part of the work. RF-41 pipe, building wire and sanitary materials exist only as Proposed F22H records and are not approved. RF-42 no per-unit material quantities are defined for any of the eight items. RF-43 the era and site factors are applied to infrastructure as if it were a facility, though some rates are method-specific (a hand-dug well has no machine-dug alternative in Core).
+
+### 6.4b Competency mapping: author decision D1 (2026-12-09)
+**Decision (D1, approved).** Electrical work (small power installation, power wiring run) is led by an existing electrical competency by era: G-071 Electrical fundamentals (any era, the Core and Signal Lost default), SL-G-011 Temporary power distribution (Signal Lost temporary installations) and DZ-G-047 Low-power electrical distribution (Dead Zone). No competency is created. Required levels, hours, rates and mixed-crew values are unchanged.
+
+**Excavation and grading are general labor under the designated lead.** Digging the well shaft, the latrine pit and trenches, and grading a gravel track need no competency of their own; they are done by the general-labor share of the crew (6.2) under the lead competency in the 6.4 table (well: G-043 or DZ-G-051; latrine pit: G-041; gravel track: G-050). The lead competency governs the check for the whole project, and no excavation gate is added.
+
+**Dead Zone maintenance note.** Once built, a Dead Zone well, latrine and track are kept up by the existing maintenance competencies: DZ-G-019 Manual well maintenance (well), DZ-G-022 Composting sanitation (latrine pit) and DZ-G-053 Community road maintenance (gravel track). They are maintenance competencies and do not lead construction.
+
+Findings RF-39 and RF-40 are closed by this decision.
 
 ### 6.5 DESIGN-NOTES 7.4 reconciliation
 After verification, DESIGN-NOTES 7.4 carries a pointer that the 1,200-hour ceiling is the **approved ladder**, and that scales 8 to 10 and the crew, era and infrastructure procedures here extend it as author-approved defaults. The approved rows and the rule text are unchanged.
@@ -232,3 +241,35 @@ Percent is (F22D − generic) ÷ generic. The latrine comparison uses the F22D 6
 | barn | 2,000 | 1,230 (−38.5%) | 2,100 (+5.0%) | 3,000 (+50.0%) |
 
 **Findings (all unresolved for final publication review; not downgraded because the calculations pass):** RF-44 the generic classes and the approved F22D values disagree for the named facilities above; RF-45 the application of era factors to the generic classes is undefined; RF-46 no F22D mapping for the shed; RF-47 no F22D mapping for the defensive wall, whose generic class is open-ended (8,000+ hours) with a crew of 30 against a ladder maximum of 20; RF-48 F21 and F22 do not point to F22D and a duplicate of the generic bullet in the gap register carries no pointer.
+
+### 6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)
+**Decision (D2, approved with consistency verification).** The generic hours in DESIGN-NOTES 7.4 (Small 40, Medium 400, Large 2,000, Major 8,000+) are the **Dead Zone low-mechanization base**, the same base as every F22D named-facility value. For an unmapped structure the era hours are the base hours times the approved era factor (Core 0.41, Signal Lost 0.70, Dead Zone 1.00; site factors as in 6.3a), rounded to a whole hour. The ladder scale and its crew maximum are then read from the era hours (6.3b). A named facility still follows precedence 1 in 6.5a (its F22D row), so the disagreement in 6.5a between a generic value and a named-facility value is settled by that precedence, not by averaging. No factor, hour or crew value is added.
+
+| Generic class | Dead Zone base hours | Core hours (scale, crew max) | Signal Lost hours (scale, crew max) | Dead Zone hours (scale, crew max) |
+|---|---:|---|---|---|
+| Small (shed, latrine) | 40 | 16 (3, 2) | 28 (4, 2) | 40 (4, 2) |
+| Medium (cabin, workshop) | 400 | 164 (6, 4) | 280 (6, 4) | 400 (6, 4) |
+| Large (clinic, barn) | 2,000 | 820 (7, 6) | 1,400 (8, 8) | 2,000 (8, 8) |
+| Major (water system, defensive wall) | 8,000 | 3,280 (9, 12) | 5,600 (9, 12) | 8,000 (9, 12) |
+
+**Defensive wall and other open-ended Major projects.** The wall has no F22D row and no per-length rate. Its Dead Zone base hours are **declared once**, before work begins, in the project record (at least 8,000), with the stage plan required at scale 8 and above (section 1). This declaration is the only definition of the hours; every later procedure (era hours, scale, crew, elapsed days, cost in 6.2) refers to the declared figure and does not restate or re-derive it. The era hours then follow the rule above. The crew maximum is the ladder maximum of the scale read, which reaches 20 only at scale 10 (era hours above 8,000 up to 20,000); no crew above 20 exists.
+
+**Consistency verification and reported conflicts (not changed here).**
+1. The crew of 20 is consistent with the approved crew model: it is the scale 10 maximum of 6.3b and section 1, and the unmapped Major example (8,000 hours, scale 9) has a crew maximum of 12, not 20.
+2. DESIGN-NOTES 7.4 prints crew 6, 12 and 30 for Medium, Large and Major. Against the ladder at the Dead Zone base the crew maxima are 4, 8 and 12. The approved 7.4 text is not edited and this procedure does not use its printed crews; elapsed time follows 6.3b. Which crew governs is reported to the author for decision.
+3. The ladder has no scale above 10. A wall whose era hours exceed 20,000 is outside the ladder, and no source says how it is staged or timed. Reported to the author; no rule is added.
+
+Findings RF-44 and RF-45 are closed by this decision. RF-47 remains open for the reported conflicts above.
+
+## 7. Block 3: ordinary construction at the table (author direction 2026-12-09)
+This section is the standard procedure. It changes no value; sections 1 to 6 are the lookups and the optional detail behind it.
+
+1. **What.** Name the structure: one of the 14 facilities of section 2, an infrastructure item of 6.4, or an unmapped structure (a generic class, 6.5b).
+2. **Materials.** Gather the structure's recorded materials (F22H and the catalogue records of section 3). Where no quantity is recorded, the GM records the list once before work starts; it is never recomputed.
+3. **Competency.** The lead competency at the listed level (section 2, 6.4, 6.4b). One level short is allowed under supervision at -10; ownership of tools confers no competency.
+4. **Time.** Read the **hours for the era** from the table in 6.3 and the **days at full crew** from section 2 (Dead Zone) or 6.3b (Core and Signal Lost). With half the crew the days double, with a quarter they quadruple; add curing days (timber 0, masonry 7, earthen 14, concrete 28). No wage, crew-mix, productivity or site-factor arithmetic is done at the table.
+5. **Checks and result.** One D100 per stage; stages are required only for major projects (scale 8 and above: site and foundation, structure, enclosure, services, finish), because each stage is a real decision about what to build first and what to leave unfinished. Success gives a usable structure with its function (F22F); a failed stage costs time or materials as the GM rules; quality or condition is recorded as usable, degraded, unusable or destroyed (F22C).
+
+**Three sizes.** A *small repair* (scale 1 to 3) is one check with no stages. *Ordinary construction* (scale 4 to 7) is one check. A *major project* (scale 8 and above, including a fortified compound, a workshop complex or infrastructure) is staged and keeps the full lookup depth above.
+
+**Optional detail, not required for play.** The mixed-crew BVU valuation (6.2), era and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.

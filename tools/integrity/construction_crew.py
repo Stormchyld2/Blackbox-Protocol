@@ -36,8 +36,8 @@ INFRA = {
     "water distribution, trenched": ("foot of line", D("0.60"), "G-043", 3, "trench, bed, pipe or channel and backfill; pipe is a material (gap)"),
     "latrine pit and shelter":      ("each", D(24), "G-041", 2, "pit, lining and screen"),
     "septic or sanitation system":  ("each", D(80), "G-043", 4, "tank, field and connections; sanitary fittings are a material gap"),
-    "small power installation":     ("kW installed", D(40), "G-043", 4, "mounting, wiring and controls; building wire is a material gap"),
-    "power wiring run":             ("foot of run", D("0.10"), "G-043", 3, "pulling and fixing wire"),
+    "small power installation":     ("kW installed", D(40), "G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power)", 4, "mounting, wiring and controls; building wire is a material gap"),
+    "power wiring run":             ("foot of run", D("0.10"), "G-071 or DZ-G-047 (Dead Zone) or SL-G-011 (Signal Lost, temporary power)", 3, "pulling and fixing wire"),
     "gravel track or road":         ("foot of length at 10 ft width", D("0.60"), "G-050", 2, "grading and surfacing; gravel is MAT-048"),
     "post-and-rail fence":          ("foot of length", D("0.30"), "G-041", 1, "posts, rails and fixing"),
 }
@@ -173,8 +173,8 @@ COMPETENCY_REVIEW = {
     "water distribution, trenched": ("consistent", "G-043 Plumbing fundamentals fits pipe laying", []),
     "latrine pit and shelter": ("partial", "G-041 Carpentry fits the screen and shelter, not the pit or lining", ["DZ-G-022"]),
     "septic or sanitation system": ("consistent in part", "G-043 Plumbing fundamentals fits tank connections and field piping; sanitation competencies also exist", ["DZ-G-021"]),
-    "small power installation": ("mismatch", "G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped", ["G-071", "DZ-G-047", "SL-G-011", "G-073", "G-074"]),
-    "power wiring run": ("mismatch", "G-043 is Plumbing fundamentals; electrical competencies exist and none is mapped", ["G-071", "DZ-G-047", "SL-G-011"]),
+    "small power installation": ("remapped (D1)", "D1 (2026-12-09) maps electrical work to G-071 Electrical fundamentals, DZ-G-047 Low-power electrical distribution (Dead Zone) and SL-G-011 Temporary power distribution (Signal Lost); G-043 no longer applies", ["G-071", "DZ-G-047", "SL-G-011", "G-073", "G-074"]),
+    "power wiring run": ("remapped (D1)", "D1 (2026-12-09) maps electrical work to G-071 Electrical fundamentals, DZ-G-047 Low-power electrical distribution (Dead Zone) and SL-G-011 Temporary power distribution (Signal Lost); G-043 no longer applies", ["G-071", "DZ-G-047", "SL-G-011"]),
     "gravel track or road": ("partial", "G-050 is Site measurement (measuring, not grading or surfacing)", ["DZ-G-053"]),
     "post-and-rail fence": ("consistent", "G-041 Carpentry fits posts, rails and fixing", []),
 }

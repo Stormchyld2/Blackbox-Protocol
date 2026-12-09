@@ -79,7 +79,8 @@ test('demand, utility and sanitation reviews state what the sources do and do no
 test('DR-10 and RF-49 to RF-55 are recorded with the required classes', () => {
   assert.match(reg, /DR-10[^\n]*Author decision: approved 2026-12-09, Option B[^\n]*not certified as a complete operational facility system/);
   const B = /Blocking \(property chapters\)[^|]*\|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 49: B, 50: B, 51: N, 52: N, 53: B, 54: B, 55: N };
+  const C = /Closed \(D3, 2026-12-09\) \|$/;
+  const cls = { 49: C, 50: B, 51: N, 52: N, 53: C, 54: C, 55: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);

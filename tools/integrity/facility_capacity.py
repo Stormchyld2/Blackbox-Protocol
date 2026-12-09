@@ -125,13 +125,52 @@ def sanitation_review():
             "ruleStatesWhichFacilitiesRequireSanitation": False}
 
 
+# D3 (author decision 2026-12-09): closed utility list, per-function default need, and demand for the six services rated by DESIGN-NOTES 8.4. No number is added.
+UTILITIES = ("water", "sanitation", "power")
+# default need by function; every other function-utility pair is "declared": needed only where the facility record declares it. Residential, storage, transport, livestock and power have no default need.
+DEFAULT_UTILITY_NEED = {"medical": ("water", "sanitation"), "food": ("water", "sanitation")}
+RATED_SERVICES = {  # service -> (demand basis, units per person-day or None)
+    "water": "population / 10 units a day", "sanitation": "population / 10 units a day (rated only where sanitation units are recorded)",
+    "food": "population / 10 units a day", "healthcare": "patients under care, as recorded", "education": "students enrolled / 5, as recorded",
+    "workshops": "worker-stations in use, as recorded"}
+
+
+def utility_needed(function, declared=()):
+    """Utilities a function needs: its default need plus any the facility record declares. Utilities are a closed list."""
+    need = set(DEFAULT_UTILITY_NEED.get(function, ())) | set(declared)
+    if not need <= set(UTILITIES):
+        raise ValueError("utility outside the closed list: %s" % sorted(need - set(UTILITIES)))
+    return sorted(need)
+
+
+def demand_units(service, population=None, recorded=None):
+    """Demand in service units for the six rated services; None where no demand exists (capacity only)."""
+    if service in ("water", "sanitation", "food"):
+        return (D(population) / D(10)) if population is not None else None
+    if service == "healthcare":
+        return D(recorded) if recorded is not None else None
+    if service == "education":
+        return (D(recorded) / D(5)) if recorded is not None else None
+    if service == "workshops":
+        return D(recorded) if recorded is not None else None
+    return None
+
+
+def d3_examples():
+    return {"population50": {s: str(demand_units(s, population=50)) for s in ("water", "sanitation", "food")},
+            "educationStudents20": str(demand_units("education", recorded=20)),
+            "clinicNeeds": utility_needed("medical"), "workshopNeedsDeclaredPower": utility_needed("workshop", ("power",)),
+            "storageNeeds": utility_needed("storage"), "noDemand": [f for f in FUNCTIONS if f not in ("medical", "education", "workshop", "food", "water")],
+            "clinicNoWaterOperational": str(operational(D(10), D(6), D(4), utility_ok=False)), "clinicWithUtilities": str(operational(D(10), D(6), D(4)))}
+
+
 def build():
     t = facility_table()
     return {"functions": {k: {"unit": v[0], "areaPerUnitSqFt": str(v[1]), "staffPer10Units": str(v[2]), "competency": v[3], "consumable": v[4]} for k, v in FUNCTIONS.items()},
             "facilities": t, "infrastructure": {k: {"function": v[0], "installedUnits": str(v[1])} for k, v in INFRASTRUCTURE_UNITS.items()},
             "conditionFactors": {k: str(v) for k, v in CONDITION.items()}, "scenarios": scenarios(),
             "areaAllocation": area_allocation(), "demandBasis": {k: {"status": v[0], "basis": v[1]} for k, v in DEMAND_BASIS.items()}, "sanitationReview": sanitation_review(),
-            "universalOneUnitRuleRejected": True, "formula": "operational = min(installed x condition x operating-time, staffing-supported, input-supported); 0 if a needed utility is absent"}
+            "universalOneUnitRuleRejected": True, "d3": {"utilities": list(UTILITIES), "defaultNeed": {k: list(v) for k, v in DEFAULT_UTILITY_NEED.items()}, "ratedServices": RATED_SERVICES, "examples": d3_examples()}, "formula": "operational = min(installed x condition x operating-time, staffing-supported, input-supported); 0 if a needed utility is absent"}
 
 
 if __name__ == "__main__":

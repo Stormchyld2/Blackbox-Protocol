@@ -93,5 +93,5 @@ test('DR-12 and RF-62 to RF-68 are recorded with their classes; RF-58 stays bloc
     assert.match(row, re);
     assert.match(row, /unresolved for final publication review/);
   }
-  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-58 |')), /Blocking \(property chapters\); blocks economic-system validation \|$/);
+  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-58 |')), /Closed \(D5, 2026-12-09\) \|$/);
 });

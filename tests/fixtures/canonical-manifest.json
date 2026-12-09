@@ -1021,7 +1021,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
-   "minBytes": 25396,
+   "minBytes": 31306,
    "headings": [
     "F22D — Construction scale extension and facility mapping (PROPOSED, D7)",
     "1. Extension of the approved ladder",
@@ -1037,8 +1037,11 @@
     "6.3b N-1: crew maximum follows the era-read scale (author direction 2026-12-09)",
     "6.4 Infrastructure without floor area",
     "6.4a Infrastructure rates: author decision DR-08, worked examples and findings",
+    "6.4b Competency mapping: author decision D1 (2026-12-09)",
     "6.5 DESIGN-NOTES 7.4 reconciliation",
-    "6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)"
+    "6.5a Source authority and generic size-class reconciliation (author decision DR-09, 2026-12-09)",
+    "6.5b Generic size classes: base, eras and the wall (author decision D2, 2026-12-09)",
+    "7. Block 3: ordinary construction at the table (author direction 2026-12-09)"
    ]
   },
   {
@@ -2693,7 +2696,7 @@
   },
   {
    "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
-   "minBytes": 13320,
+   "minBytes": 15526,
    "headings": [
     "F22C — Property maintenance, deterioration, damage and renovation",
     "1. Five kinds of cost, kept apart",
@@ -2705,6 +2708,8 @@
     "6. Consumables and damage",
     "6a. Building repair by condition step (RF-100, PROPOSED; author direction 2026-12-09)",
     "6b. Damage event record and classification (RF-100, approved by the author 2026-12-09: recorded event outcomes, no event table)",
+    "6c. Depreciation and upkeep are distinct funds (RF-58, approved D5, 2026-12-09)",
+    "6d. Block 3: no routine property accounting (author direction 2026-12-09)",
     "7. Eras"
    ]
   },
@@ -2724,7 +2729,7 @@
   },
   {
    "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
-   "minBytes": 9076,
+   "minBytes": 14103,
    "headings": [
     "F22F — Facility service capacity (PROPOSED)",
     "1. Rule",
@@ -2733,12 +2738,14 @@
     "4. Installed units for the 14 mapped facilities",
     "5. Worked checks",
     "6. Open decisions",
-    "7. Author decision DR-10 and recorded findings (2026-12-09)"
+    "7. Author decision DR-10 and recorded findings (2026-12-09)",
+    "8. Author decisions D3 and D4 (2026-12-09)",
+    "9. Block 3: utilities as three states and simple facility operation (author direction 2026-12-09)"
    ]
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 33403,
+   "minBytes": 35166,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",
@@ -2756,7 +2763,9 @@
     "12. N-2: residential upkeep and the household maintenance allowance (author direction 2026-12-09)",
     "13. Building materials basis (RF-57 and RF-98, author direction 2026-12-09)",
     "14. Core lease accounting (RF-99, Option B, author direction 2026-12-09)",
-    "16. Block 2: assigned basic living replaces standardized residential rent and affordability (author direction 2026-12-09)"
+    "15. Depreciation and upkeep reconciliation (RF-58, approved D5, 2026-12-09)",
+    "16. Block 2: assigned basic living replaces standardized residential rent and affordability (author direction 2026-12-09)",
+    "17. Block 3: valuation and rent are optional detail (author direction 2026-12-09)"
    ]
   },
   {

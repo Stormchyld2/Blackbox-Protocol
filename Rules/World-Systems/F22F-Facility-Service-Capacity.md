@@ -50,7 +50,7 @@ Water and power have no floor-area basis: they come from infrastructure (a lined
 | multi-unit residence | 4800 | residential 24 |
 | industrial hall | 6000 | workshop 24; transport 1 |
 
-A built function has at least one unit. Shares of floor area devoted to each function are assumptions (the tool lists them).
+A built function has at least one unit. Shares of floor area devoted to each function are assumptions (the tool lists them). **Explicit minimum-one-unit exception (D4, approved 2026-12-09):** this one-unit minimum is an exception to the floor-area density in section 3. Where a function's share of the floor area is smaller than one unit, the function still has one unit, and the implied floor area of that unit may exceed its share (or, for the shelter hut, the whole facility). The exception overrides the density for that function only; every other function keeps its density.
 
 ## 5. Worked checks
 - Clinic (the F22A example): installed 10, staff-supported 6, input-supported 4 → operational **4**. Degraded with full staff and supplies → **5**. No power or water where needed → **0**.
@@ -108,3 +108,36 @@ Where demand is undefined, the operational capacity above can still be computed 
 **Sanitation.** DESIGN-NOTES 8.4 approves a sanitation service unit (one day's need of 10 people), the F22 settlement record lists sanitation, and F22D 6.4 has a latrine pit and a septic system as infrastructure items with labor rates. F22F has no sanitation function, no facility has sanitation units, and no rule states which facilities require sanitation to operate. F20 treats sanitation only as a declared condition and feasibility limit.
 
 **Findings.** RF-49 no sanitation function (blocking where sanitation is needed for operation); RF-50 floor-area over-allocation, warehouse 112.5% and shelter hut 133.3% (blocking); RF-51 the well output of 5 water units has no stated basis and does not vary with depth (Proposed default); RF-52 the power output of 3 units has no stated basis (Proposed default); RF-53 needed utility undefined (blocking); RF-54 demand undefined for most functions (blocking); RF-55 competencies are generic phrases rather than competency identifiers (nonblocking). All are unresolved for final publication review; the subsystem is not declared complete or playable.
+
+## 8. Author decisions D3 and D4 (2026-12-09)
+Values stay Proposed. No capacity, density, staffing or demand number is added. Reproduce with `python3 -I tools/integrity/facility_capacity.py` (key `d3`).
+
+**Sanitation is a declared condition (D3).** A facility and the settlement record each state whether sanitation is **served** (a latrine pit and shelter, a septic or sanitation system of F22D 6.4, or an era-equivalent, serves them) or **not served**. No sanitation function or installed units are required. Where the GM or the players do record sanitation units (one unit meets one day's need of 10 people, DESIGN-NOTES 8.4), the sanitation service can be rated like the other services; where none are recorded it stays a declared condition. A medical or food function needs sanitation served (see the need table).
+
+**Closed utility list (D3).** Utilities are exactly **water, sanitation and power**. No other utility category exists. A **utility** is a continuing supply delivered by installed infrastructure (a well or water line, a sanitation system, a power installation, or an era-equivalent service such as the Core lifestyle supply of F18A). A **consumable** is stock that is used up (food, fuel, medical supplies, feed, materials, hauled water in containers) and is counted in the input-supported term of section 1. Water delivered by a well or line is a utility; water carried and stored is a consumable.
+
+**Utility need table (D3, Proposed).** A function needs a utility when this table says so or when the facility record declares it. The zero-capacity rule in section 1 applies only to a utility a function needs and that is absent (Signal Lost utilities can fail by a recorded event, F22B 4; Dead Zone facilities have no utility unless the record declares one).
+
+| Function | Water | Sanitation | Power |
+|---|---|---|---|
+| medical | needed | needed | declared |
+| food | needed | needed | declared |
+| education, workshop, water, residential | declared | declared | declared |
+| storage, power, livestock, transport | declared | declared | declared |
+
+Every cell marked declared is a need only when the facility record states it. Residential has no default need: housing shelters persons even where services are short (shortages are handled by F20 conditions, not by zero capacity).
+
+**Demand for the six rated services only (D3).** DESIGN-NOTES 8.4 rates six services, and demand exists only for them: water, sanitation and food, population divided by 10 service units a day; healthcare, the patients under care as recorded; education, the students enrolled divided by 5, as recorded; workshops, the worker-stations in use, as recorded. Storage, power, livestock, residential and transport have **capacity only**: they have no demand, no service rating and no shortage figure, and none is invented. This replaces the "undefined" statuses in section 7 for these functions, and the demand findings there are settled by it.
+
+Worked check (all eras): a settlement of 50 persons needs 5 water units, 5 sanitation units and 5 food units a day; 20 students enrolled need 4 education units; the clinic of section 5 (installed 10, staff-supported 6, input-supported 4) is operational 4 with water and sanitation served and **0** if its water is absent. A facility that declares no utility need is never reduced to 0 by a missing utility.
+
+**D4, approved portion.** The minimum-one-unit exception is stated explicitly in section 4. The warehouse storage figure (38) and the numerical correction are **not** changed; they await the author's approval (the finding RF-50 stays open).
+
+Findings RF-49, RF-53 and RF-54 are closed by D3.
+
+## 9. Block 3: utilities as three states and simple facility operation (author direction 2026-12-09)
+**Standard play.** Each utility a facility needs is in one of three states, set once and changed only by events: **Available** (normal operation), **Limited** (restricted service or meaningful shortage: a function that needs it runs at half capacity, the degraded factor of F22C) and **Unavailable** (service failure or loss: a function that needs it stops). The utilities are the closed list of section 8: water, sanitation and power. Fuel is a consumable and communications are equipment and services under their existing rules; their importance is unchanged. Residential use is not tracked: a home needs no utility accounting, and a shortage there is handled by the F20 survival conditions and the story, not by a calculation. Core utilities are Available unless an event disrupts them (inside the F18A lifestyle); Signal Lost utilities are set by recorded events and may fail (F22B 4); Dead Zone utilities are whatever infrastructure actually exists (a well gives water Available, no well means Unavailable), so survival pressure stays.
+
+**Specialized facilities keep their needs.** A clinic or kitchen needs water and sanitation; a workshop or industrial hall needs power where it declares powered equipment; the function formula of section 1 (staffed, supplied, working) runs only when a service is under pressure (section 2).
+
+**Optional detail, not required for play.** Staffing ratios, floor-area densities, installed-unit counts, service demand and ratings, and the warehouse or storage staffing figures are optional detail for a GM who wants a settlement-operations ledger. A storage building needs no staff and no calculation: it holds what fits. Nothing in sections 3 to 8 is a mandatory spreadsheet.
