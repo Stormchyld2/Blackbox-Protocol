@@ -316,7 +316,7 @@
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "**Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 rejecting a universal one-service-unit-per-facility rule. The approved serv"
+   "headerEvidence": "**Proposed (P), not canonical.** The framework was approved by the author on 2026-12-09 (DR-10, Option B) with documented findings (section 7); it is a framewor"
   },
   "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md": {
    "class": "requires_author_approval",

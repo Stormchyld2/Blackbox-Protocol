@@ -83,5 +83,5 @@ test('DR-09 and findings RF-44 to RF-48 are recorded with their classes', () => 
     assert.match(row, re);
     assert.match(row, /unresolved for final publication review/);
   }
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-(49|[5-9]\d) /.test(l)).length, 0);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-(5[6-9]|[6-9]\d) /.test(l)).length, 0);
 });
