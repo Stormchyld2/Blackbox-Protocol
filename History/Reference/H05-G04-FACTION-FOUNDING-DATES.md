@@ -1,5 +1,7 @@
 <!-- Reference copy; original source remains authoritative: Development/Audits/H05-G04-FACTION-FOUNDING-DATES.md; source blob b531b9bde008656b3251931dba46555a1bb1870d. Original approval and disclosure status retained. Not an independent rules or publication authority. -->
 
+**Status:** Reference-only copy; source document retains approval authority.
+
 # G04 — Faction founding chronology
 
 Status: Approved by owner 2026-12-02. Canonical founding years for the named principal authorities of the 2051 atlas. Geographic recognition is distinct from formal organizational founding, predecessor formation, settlement affiliation and office opening. Core 2026–2030; Signal Lost 2031–2045; Dead Zone 2046 onward.
