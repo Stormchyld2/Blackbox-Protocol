@@ -95,7 +95,7 @@ def overlap():
 def affordability():
     rent = D(PV.rent("Dead Zone", "family house")["costRentPerYear"])
     grain = FA.basket_costs()["B1 grain only"]
-    earn = lambda lvl: FA.WAGE[lvl] * FA.USABLE_DAYS
+    earn = lambda lvl: FA.WAGE[lvl] * FA.PAID_DAYS
     grain_year = FA.YEAR * grain
     levels = {}
     for lvl in range(1, 6):
@@ -106,11 +106,11 @@ def affordability():
     persons_housed = D(FC.facility_table()["family house"]["functions"]["residential"]["installedUnits"])
     return {"rentBVUPerYear": str(rent), "rentFacility": "family house", "personsHoused": str(persons_housed),
             "grainBVUPerRation": q2(grain), "grainRationsPerPersonYear": str(FA.YEAR), "grainBVUPerPersonYear": q2(grain_year),
-            "usablePaidDays": str(FA.USABLE_DAYS), "levels": levels,
+            "usablePaidDays": str(FA.PAID_DAYS), "levels": levels,
             "level1Shortfall": q1((rent + grain_year) / earn(1) * 100 - 100),
             "householdOf4OneEarnerLevel1": {"earnings": h4["annualEarnings"], "foodCost": h4["annualFoodCost"], "foodShare": q1(D(h4["annualFoodCost"]) / D(h4["annualEarnings"]) * 100),
                                             "foodPlusRentShare": q1((D(h4["annualFoodCost"]) + rent) / D(h4["annualEarnings"]) * 100)},
-            "periods": {"earnings": "one year: 266 usable paid days at the level wage", "rent": "one year", "grain": "one year: 365 rations per person"},
+            "periods": {"earnings": "one year: 159.6 paid days (266 usable days less the 40% household share, RF-86) at the level wage", "rent": "one year", "grain": "one year: 365 rations per person"},
             "sameWorker": True, "householdBasisMatches": False,
             "note": "rent is for the family house (5 persons housed) while grain is for one person; both are annual"}
 

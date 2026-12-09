@@ -144,14 +144,14 @@ test('F20D states the approved rules, defaults and limits', () => {
 
 test('findings: closed rows, retained rows, new RF-86 to RF-92 and register note', () => {
   const C = /Closed \(DR-26C, 2026-12-09\) \|$/, B = /Blocking \(property chapters\); blocks economic-system validation \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 75: C, 76: C, 77: C, 79: C, 80: C, 81: C, 82: C, 84: C, 85: C, 83: N, 78: N, 86: B, 87: /Closed \(RF-87 decision, 2026-12-09\) \|$/, 88: N, 89: N, 90: /Closed \(RF-90 decision, 2026-12-09\) \|$/, 91: N, 92: N, 70: B };
+  const cls = { 75: C, 76: C, 77: C, 79: C, 80: C, 81: C, 82: C, 84: C, 85: C, 83: N, 78: N, 86: /Closed \(RF-86, 2026-12-09\) \|$/, 87: /Closed \(RF-87 decision, 2026-12-09\) \|$/, 88: N, 89: N, 90: /Closed \(RF-90 decision, 2026-12-09\) \|$/, 91: N, 92: N, 70: B };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);
     assert.match(row, re, n);
   }
   for (const n of [86, 88, 89, 91, 92]) assert.match(rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`)), /unresolved for final publication review/);
-  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-86 |')), /overstate by 1\.67 times/);
+  assert.match(rf.split('\n').find((l) => l.startsWith('| RF-86 |')), /overstate by 1\.67 times/); // the finding text is kept; its status is Closed
   assert.match(reg, /DR-26C \(2026-12-09\): the eight household rules are approved and implemented in F20D[^\n]*RF-70 stays blocking/);
   assert.match(rf, /A row marked \*\*Closed\*\* names the decision/);
   assert.equal(rf.split('\n').filter((l) => /^\| RF-(9[5-9]) /.test(l)).length, 0);

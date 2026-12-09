@@ -122,8 +122,8 @@ test('documentation and registers state the verified facts and keep blocking fin
   assert.match(doc, /24\.2 to 24\.9 times/);
   assert.match(doc, /159\.6 excess\) is \*\*not supported\*\*/);
   const row = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} `));
-  assert.match(row('RF-86'), /Blocking/);
-  assert.match(row('RF-86'), /stays blocking until a mechanically executable shared labor model/);
+  assert.match(row('RF-86'), /Closed \(RF-86, 2026-12-09\)/);
+  assert.match(row('RF-86'), /closed 2026-12-09 \(F20D 14, labor_ledger\.py\)/);
   assert.match(row('RF-70'), /Blocking/);
   assert.match(row('RF-70'), /disparity remains/);
   assert.match(row('RF-93'), /Closed \(RF-93 decision, 2026-12-09\)/);

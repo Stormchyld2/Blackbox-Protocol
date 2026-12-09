@@ -16,18 +16,20 @@ const C = [[900, 1500, 0.10, 0.05, 0.05, 0.6], [5980, 350, 0.15, 0, 0.15, 0.2], 
 const net = C.map(([y, k, s, p, st]) => y * k / 2000 * (1 - s) * (1 - p - st));
 const rationShare = 1 / C.reduce((a, c, i) => a + c[5] / net[i], 0);
 const acreShare = C.reduce((a, c, i) => a + c[5] * net[i], 0);
-const deficit = 1460 - 2 * 266 / (4 / 3);
+// RF-86: a level 1 earner is paid at most 266 x 0.60 = 159.6 days, not 266
+const deficit = 1460 - 2 * (266 * 0.6) / (4 / 3);
 
-test('the two readings of the mix and the 1.84 verification case are reproduced independently', () => {
+test('the two readings of the mix and the 2.12 verification case are reproduced independently', () => {
   assert.equal(Math.round(rationShare * 10) / 10, Number(d.basis.rationShareNetPerAcre));
   assert.equal(Math.round(acreShare * 10) / 10, Number(d.basis.acreShareNetPerAcre));
   assert.equal(d.basis.acreShareNetPerAcre, '575.7');
   assert.equal(d.basis.rationShareNetPerAcre, '562.9');
-  assert.equal(Math.round(deficit), 1061);
+  assert.equal(Math.round(deficit), 1221);
   assert.equal(Math.round(deficit / acreShare * 100) / 100, Number(d.examples.C.verification.acreShareBasis));
-  assert.equal(d.examples.C.verification.acreShareBasis, '1.84');
+  assert.equal(d.examples.C.verification.acreShareBasis, '2.12');
+  assert.equal(d.examples.C.verification.rationShareBasis, '2.17');
   assert.equal(Math.round(deficit / rationShare * 100) / 100, Number(d.examples.C.verification.rationShareBasis));
-  assert.equal(d.examples.C.plans['1'].cultivatedAcres, '1.88');
+  assert.equal(d.examples.C.plans['1'].cultivatedAcres, '2.17');
   assert.match(f22g, /about 576 net rations in the F20A mix/);
   assert.match(f20a, /A household needs 1 ration per person per day/);
 });
@@ -45,14 +47,14 @@ test('examples A to E reproduce from the existing mechanics', () => {
   assert.equal(e.B.share.tenantObligationRations, '584');
   assert.equal(e.B.yearsFixed[1].unmet, '387');
   assert.equal(e.B.yearsShare[1].unmet, '146');
-  assert.equal(e.C.plans['1'].purchasedRations, '399');
-  assert.equal(e.C.plans['0.5'].cultivatedAcres, '2.24');
+  assert.equal(e.C.plans['1'].purchasedRations, '239');
+  assert.equal(e.C.plans['0.5'].cultivatedAcres, '2.38');
   assert.equal(e.C.plans['0'].cultivatedAcres, '2.59');
-  assert.equal(e.C.tenantShareFullEmployment.cultivatedAcres, '2.51');
-  assert.equal(e.D.plan.unmet, '1061');
+  assert.equal(e.C.tenantShareFullEmployment.cultivatedAcres, '2.89');
+  assert.equal(e.D.plan.unmet, '1221');
   assert.equal(e.D.plan.cultivatedAcres, '0.00');
   assert.deepEqual(e.D.counters.standard.dayReached, { deprived: 4, severelyDeprived: 7, critical: 21 });
-  assert.equal(e.D.counters.advanced.dayReached.critical, 29);
+  assert.equal(e.D.counters.advanced.dayReached.critical, 26);
   assert.equal(e.E.plan.unmet, '1460');
   assert.deepEqual(e.E.counters.advanced.dayReached, { deprived: 4, severelyDeprived: 7, critical: 21 });
 });

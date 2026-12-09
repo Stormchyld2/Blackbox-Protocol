@@ -42,7 +42,7 @@ A cultivated acre yields about 576 net rations in the F20A mix (60% grain, 20% p
 
 ## 6. Findings
 1. Core labor-only rents are far below real-world market rents because land and materials are omitted. For Core and Signal Lost the reference is a **floor**; a quoted or comparable rent governs where one exists.
-2. Dead Zone rent for a house is 44.2 level III worker-days a year (0.17 of usable days) before land and materials, within the tenant burden the F22B validation used (45% of usable days for a house).
+2. Dead Zone rent for a house is 44.2 level III worker-days a year (0.17 of the 266 usable days; 0.28 of the 159.6 productive days left after household work, RF-86) before land and materials. The F22B validation's tenant burden of 45% of usable days for a house is 75% of productive days (superseded basis).
 3. Materials unit values are the main missing input; the materials block supplies them.
 4. The 25% ceiling and the service lives are assumptions; the examples show the ceiling does not bind for a three-station workshop and the hall.
 
@@ -94,19 +94,19 @@ No F22H ratio is substituted: F22H is Proposed, its take-off exists only for the
 | workshop | Core | 60 | 367.1 | 440.5 | 2202 | 12.2% | 73.2% | 2642.5 |
 | workshop | Dead Zone | 60 | 25.4 | 30.5 | 152 | 12.2% | 73.1% | 182.5 |
 
-**Affordability (Dead Zone, one level 1 worker, full employment).** Sources: wages 2, 3, 5, 8 and 12 BVU a day (approved), 266 usable paid days a year (F20A), rent of the family house 221 BVU a year (section 4), grain 1.33 BVU per ration at 365 rations per person per year (486.67 BVU). Earnings, rent and grain are all annual figures, so the periods are compatible, and the worker is the same. The household is **not** the same: the rent is for the family house, which houses 5 persons, while the grain is for one person. For one level 1 worker the reported figures reproduce:
+**Affordability (Dead Zone, one level 1 worker, full employment).** Sources: wages 2, 3, 5, 8 and 12 BVU a day (approved), at most 159.6 paid days a year (F20A: 266 usable days less the 40% household share; corrected from 266 on 2026-12-09, RF-86), rent of the family house 221 BVU a year (section 4), grain 1.33 BVU per ration at 365 rations per person per year (486.67 BVU). Earnings, rent and grain are all annual figures, so the periods are compatible, and the worker is the same. The household is **not** the same: the rent is for the family house, which houses 5 persons, while the grain is for one person. For one level 1 worker the reported figures reproduce:
 
 | Level | Annual earnings | Rent | Grain for one person | Combined | Residual BVU |
 |---:|---:|---:|---:|---:|---:|
-| 1 | 532 | 41.5% | 91.5% | 133.0% | -175.67 |
-| 2 | 798 | 27.7% | 61.0% | 88.7% | 90.33 |
-| 3 | 1,330 | 16.6% | 36.6% | 53.2% | 622.33 |
-| 4 | 2,128 | 10.4% | 22.9% | 33.3% | 1420.33 |
-| 5 | 3,192 | 6.9% | 15.2% | 22.2% | 2484.33 |
+| 1 | 319.2 | 69.2% | 152.5% | 221.7% | -388.47 |
+| 2 | 478.8 | 46.2% | 101.6% | 147.8% | -228.87 |
+| 3 | 798 | 27.7% | 61.0% | 88.7% | 90.33 |
+| 4 | 1,276.8 | 17.3% | 38.1% | 55.4% | 569.13 |
+| 5 | 1,915.2 | 11.5% | 25.4% | 37.0% | 1207.53 |
 
-At level 1 the combined burden is 133.0% of earnings, a shortfall of 33.0% before any other expense. For one earner feeding a household of four the grain alone is 365.9% of earnings and with the house rent 407.5%. The failure is documented as it stands; no subsidy, extra income, wage change, alternative food price or other mechanism is assumed. Levels 2 to 5 pass for one person; the table does not claim any household is typical.
+At level 1 the combined burden is 221.7% of earnings, a shortfall of 121.7% before any other expense (it was 133.0% when earnings assumed 266 paid days, which the shared labor budget does not allow). For one earner feeding a household of four the grain alone is 609.9% of earnings and with the house rent 679.1%. The failure is documented as it stands; no subsidy, extra income, wage change, alternative food price or other mechanism is assumed. Level 3 and above pass for one person (level 2 no longer does); the table does not claim any household is typical.
 
-**Findings (RF-56 to RF-61, all unresolved for final publication review):** RF-56 the productive-value cap never binds and is defined for 3 of 14 facilities; RF-57 materials are understated and the F22H reconciliation is unresolved; RF-58 possible upkeep and depreciation overlap (up to 17.3% of the rent); RF-59 Dead Zone housing rent is 41.5% of a level 1 worker's full earnings; RF-60 rent plus grain for one person is 133.0% of full level 1 earnings (a different household basis for rent and grain); RF-61 the Core wage mapping repeats the level 1 and 2 inversion (RF-32) in dollars.
+**Findings (RF-56 to RF-61, all unresolved for final publication review):** RF-56 the productive-value cap never binds and is defined for 3 of 14 facilities; RF-57 materials are understated and the F22H reconciliation is unresolved; RF-58 possible upkeep and depreciation overlap (up to 17.3% of the rent); RF-59 Dead Zone housing rent is 69.2% of a level 1 worker's earnings at the 159.6-day paid ceiling (41.5% at 266 days, superseded by RF-86); RF-60 rent plus grain for one person is 221.7% of those earnings (133.0% at 266 days; a different household basis for rent and grain); RF-61 the Core wage mapping repeats the level 1 and 2 inversion (RF-32) in dollars.
 
 ## 9. Author decision DR-12: Core wage mapping (2026-12-09)
 **Decision (Option B).** The Core and Signal Lost daily reference wage stays **daily wage = F18A net monthly take-home income ÷ 21.7 working days**, with the F18A bands, the divisor, the level assignments, every wage value, the construction labor costs and the DR-11 rents unchanged. It is a **provisional wage reference**, not a validated occupational or competency-based compensation system. Reproduce with `python3 -I tools/integrity/wage_mapping_review.py`.

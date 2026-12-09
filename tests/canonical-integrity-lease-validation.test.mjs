@@ -16,6 +16,9 @@ test('lease validation: four examples, constant 20% annual share, upkeep half of
   assert.equal(e.industrial.monthlyLeaseNewBVU, '450.00');
   for (const v of Object.values(e)) { assert.equal(v.annualLeaseShareOfReplacement, '0.200'); assert.equal(v.upkeepShareOfLease, '0.50'); }
   assert.equal(e.residential.tenantShareOfUsableDays, '0.45');
+  // RF-86: 50 BVU a month at the level 3 wage 5 is 10 days; a month has 266/12 usable and 266 x 0.6 / 12 productive days
+  assert.equal(e.residential.tenantShareOfProductiveDays, (10 / (266 * 0.6 / 12)).toFixed(2));
+  assert.equal(e.residential.tenantShareOfProductiveDays, '0.75');
   assert.equal(m.priceAnchorsCreated, 0);
   assert.equal(m.checks.materialsPriced, false);
   assert.equal(m.checks.landPriced, false);

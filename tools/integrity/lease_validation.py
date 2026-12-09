@@ -41,7 +41,7 @@ def rows():
         out[kind] = {"facility": name, "laborHours": str(hours), "requiredLevel": r["requiredLevel"], "wageBVUPerDay": str(WAGES[level]), "replacementLaborOnlyBVU": str(rep.quantize(D("1"))),
                      "monthlyUpkeepBVU": str(up.quantize(D("0.01"))), "monthlyLeaseNewBVU": str(mo.quantize(D("0.01"))), "monthlyLeaseWorn065BVU": str(mo_worn.quantize(D("0.01"))),
                      "upkeepShareOfLease": str((up / mo).quantize(D("0.01"))), "annualLeaseShareOfReplacement": str((mo * 12 / rep).quantize(D("0.001"))),
-                     "tenantLaborDaysPerMonthAtLevel3": str((mo / tenant_day).quantize(D("0.1"))), "tenantShareOfThirtyDayMonth": str((mo / tenant_day / 30).quantize(D("0.01"))), "tenantShareOfUsableDays": str((mo / tenant_day / USABLE_DAYS_PER_MONTH).quantize(D("0.01"))),
+                     "tenantLaborDaysPerMonthAtLevel3": str((mo / tenant_day).quantize(D("0.1"))), "tenantShareOfThirtyDayMonth": str((mo / tenant_day / 30).quantize(D("0.01"))), "tenantShareOfUsableDays": str((mo / tenant_day / USABLE_DAYS_PER_MONTH).quantize(D("0.01"))), "tenantShareOfProductiveDays": str((mo / tenant_day / (USABLE_DAYS_PER_MONTH * D("0.6"))).quantize(D("0.01"))),
                      "monthsToRecoverPriceFromLeaseNet": str((price / (mo - up)).quantize(D("1"))), "workersNeededToStaffAtOneFacility": r["maxWorkers"]}
     return out
 
@@ -52,6 +52,7 @@ def checks():
             "upkeepShareIsConstant": len({v["upkeepShareOfLease"] for v in r.values()}) == 1,
             "leaseMonthsAreTenYears": LEASE_MONTHS == 120,
             "residentialShareOfUsableDaysAbove40Percent": D(r["residential"]["tenantShareOfUsableDays"]) > D("0.40"),
+            "residentialShareOfProductiveDaysAbove40Percent": D(r["residential"]["tenantShareOfProductiveDays"]) > D("0.40"),
             "materialsPriced": False, "landPriced": False, "coreAndSignalLostComputable": False}
 
 

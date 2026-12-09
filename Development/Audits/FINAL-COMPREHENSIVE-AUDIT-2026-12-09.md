@@ -1,6 +1,6 @@
 # Final comprehensive audit (2026-12-09)
 
-Status: audit report, not canon. Authorized by the author on 2026-12-09 as the single final audit against the approved baseline. It **declares nothing complete**: 19 blocking findings remain, no human playtest has been run, and 62 documents await author approval. Scope: Core, Signal Lost and Dead Zone paper rules, mechanics, supporting systems and canonical data only; no handbook, sheet, publication or software work.
+Status: audit report, not canon. Authorized by the author on 2026-12-09 as the single final audit against the approved baseline. It **declares nothing complete**: 18 blocking findings remain, no human playtest has been run, and 62 documents await author approval. Scope: Core, Signal Lost and Dead Zone paper rules, mechanics, supporting systems and canonical data only; no handbook, sheet, publication or software work.
 
 ## 1. Completed and verified corrections (since the audit began)
 Verified by tests that compare committed records with fresh tool output and by mutation tests.
@@ -10,8 +10,8 @@ Verified by tests that compare committed records with fresh tool output and by m
 ## 2. Provisional procedures (approved provisionally or in principle, values unchanged)
 F20A parameters, F22C annual maintenance, F22D scales and crew defaults, F22F capacities, F22G valuation and rental references, F22E claims, F20B intent, F20D household cycle, F22H forms, units and packages (prices held), F17C local candidates (approved in principle, no promotion), F18C (approved states and 75% rate; limits and thresholds provisional), DR-15, 16, 19, 21 to 24 (confirmed provisional).
 
-## 3. Remaining publication blockers (19 blocking findings)
-RF-01 (F22A placeholder "The GM approves any starting asset"), RF-08 (no Core or Signal Lost land valuation), RF-39, RF-40 (F22D competency mappings), RF-44, RF-45, RF-47 (F22D 6.5a size-class conflicts), RF-49, RF-50, RF-53, RF-54 (F22F sanitation function, capacity inconsistencies, undefined utility and demand), RF-57, RF-58 (F22G materials and upkeep overlap), RF-59, RF-60 (Dead Zone rent affordability), RF-62, RF-64 (wage conversion authority and Signal Lost wages), **RF-70** (agricultural return against wage: equal-day net return 24.2 to 24.9 times the level 1 wage, tenant 18.7 times; not reconciled) and **RF-86** (shared labor model: the procedure runs and tests pass, but the affordability analyses still assume 266 paid days and have not been recomputed on it). RF-70 and RF-86 stay blocking by the author's instruction.
+## 3. Remaining publication blockers (18 blocking findings)
+RF-01 (F22A placeholder "The GM approves any starting asset"), RF-08 (no Core or Signal Lost land valuation), RF-39, RF-40 (F22D competency mappings), RF-44, RF-45, RF-47 (F22D 6.5a size-class conflicts), RF-49, RF-50, RF-53, RF-54 (F22F sanitation function, capacity inconsistencies, undefined utility and demand), RF-57, RF-58 (F22G materials and upkeep overlap), RF-59, RF-60 (Dead Zone rent affordability), RF-62, RF-64 (wage conversion authority and Signal Lost wages), **RF-70** (agricultural return against wage: equal-day net return 24.2 to 24.9 times the level 1 wage, tenant 18.7 times; not reconciled) and **RF-86** (shared labor model: the procedure runs and tests pass, but the affordability analyses still assume 266 paid days and have not been recomputed on it). RF-70 stays blocking by the author's instruction. RF-86 was blocking when this report was written and was closed on 2026-12-09 after the labor correction (F20D 14); the counts in this report follow the register.
 
 ## 4. Unresolved numerical decisions
 Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalogue wire valuation at 1 BVU a foot (45% of a house takeoff) and all material prices (DR-14 held); Core and Signal Lost land value; 1,244 R11 availability values are Proposed; F20A biological and food-energy figures are Proposed; construction labor rates are adjustable defaults; the O-080 kit value (DR-17: the approved 60.12 BVU cannot be reproduced without duplicating EQ-057, EQ-058 and EQ-045; variants A1 57.00 and A2 57.62 BVU are submitted).
@@ -26,8 +26,8 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 ## 6. Machine verification (re-run on main plus this block)
 - Document classes: 82 Proposed or audit-owned documents, 9 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 4 reference-only, 0 unclassified.
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
-- Regression: full node suite passes; the mutation harness holds 447 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
-- Findings register: 94 rows; 19 blocking, 50 nonblocking deferred, 12 dependent on human playtest, 13 closed by decision.
+- Regression: full node suite passes; the mutation harness holds 469 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
+- Findings register: 94 rows; 18 blocking, 50 nonblocking deferred, 12 dependent on human playtest, 14 closed by decision.
 
 ## 7. Authority, era applicability and executability
 No wage, yield, food price, land value or construction cost was changed in this block. Signal Lost stays dollars only; Dead Zone BVU is never derived from dollars; classified history stays out of player-facing text. The household cycle, the shared labor budget and the labor-supported-area rule are executable end to end (tool, tests, mutations), which demonstrates structure, not that the household economy is balanced.
@@ -43,3 +43,6 @@ The five unresolved F17A references were read in context and assigned (four to c
 
 ## Addendum, after the DR-17 implementation (2026-12-09)
 DR-17 variant A2 was implemented as one bundled catalogue record, EQ-146 Veterinary field kit (60 oz and 9 h provisional assumptions, dollar price unset, C/C/C), added once to the O-080 kit at 57.62 BVU. The statement above that the approved figure cannot be reproduced without duplicating existing records describes the state before that decision. No other finding changed; RF-70 and RF-86 stay blocking.
+
+## Addendum, after the RF-86 and RF-94 phase (2026-12-09)
+All affordability tables that assumed 266 paid days were recomputed on the 159.6-day paid ceiling (F20D 14), eight household scenarios and a quarterly labor ledger were added (F20D 15, `labor_ledger.py`), RF-86 is closed, and RF-94 is retained with decisions D-94A to D-94C proposed. RF-70 stays blocking and separate. The Dead Zone household examples earlier in this report that use 266 paid days (for example 1.88 acres) are superseded by section 14 of the household document.

@@ -16,7 +16,7 @@ test('paper play covers every area in every era and never reports a failure as a
   assert.equal(pp.scenarios.find((s) => s.id === 'E10').status, 'FLAG');
   const e3 = pp.scenarios.find((s) => s.id === 'E3');
   assert.equal(e3.status, 'PASS');
-  assert.match(e3.detail, /0\.17 of usable days/);
+  assert.match(e3.detail, /0\.28 of a worker's 159\.6 productive days, 0\.17 of the 266 usable days/);
   assert.match(pp.humanPlaytest, /not conducted/);
 });
 

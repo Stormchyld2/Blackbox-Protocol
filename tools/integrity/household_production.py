@@ -14,7 +14,7 @@ import property_valuation as PV
 import land_value_review as LV
 
 WAGE = FA.WAGE
-DAYS = FA.USABLE_DAYS
+DAYS = FA.PAID_DAYS    # RF-86: paid-day ceiling 159.6 (266 usable days less the 40% household share)
 PRICE = FA.basket_costs()["B1 grain only"]          # BVU per ration equivalent, catalogue grain reference (1.3333); F20A 5d: a reference, not a standard
 SHARE = PV.LANDLORD_SHARE
 MARGIN = D("1.2")                                   # F20A section 5 planning margin (existing assumption)

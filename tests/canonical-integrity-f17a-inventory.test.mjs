@@ -81,12 +81,13 @@ test('every link or path naming an F17A or F17D document resolves', () => {
   assert.ok(n >= 8);
 });
 
-test('matrix and registers record the final decision; RF-70 and RF-86 stay blocking', () => {
+test('matrix and registers record the final decision; RF-70 stays blocking and RF-86 is closed', () => {
   const reg = readFileSync('Development/Audits/CONSOLIDATED-DECISION-REGISTER-2026-12-08.md', 'utf8');
   const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8').split('\n');
   assert.match(reg, /\*\*Final decision 2026-12-09:\*\* the five references were read in context/);
   assert.match(rf.find((l) => l.startsWith('| RF-02 ')), /Closed \(DR-25 decision, 2026-12-09\)/);
-  for (const id of ['RF-70', 'RF-86']) assert.match(rf.find((l) => l.startsWith(`| ${id} `)), /Blocking/);
+  assert.match(rf.find((l) => l.startsWith('| RF-70 ')), /Blocking/);
+  assert.match(rf.find((l) => l.startsWith('| RF-86 ')), /Closed \(RF-86, 2026-12-09\)/);
   assert.match(rf.find((l) => l.startsWith('| RF-94 ')), /Nonblocking, deferred/);
   assert.match(matrix, /DR-25/);
 });

@@ -75,18 +75,18 @@ test('upkeep and depreciation terms are reproduced and the overlap range is stat
 
 test('the affordability percentages reproduce and the household basis mismatch is recorded', () => {
   const a = m.affordability;
-  assert.equal(266 * 2, 532);
+  assert.equal(Math.round(266 * 0.6 * 2 * 10) / 10, 319.2); // RF-86: 159.6 paid days
   assert.equal(a.rentBVUPerYear, '221');
   assert.equal(a.grainBVUPerPersonYear, '486.67');
   assert.match(sec, /rent of the family house 221 BVU a year/);
-  assert.equal((221 / 532 * 100).toFixed(1), a.levels[1].rentShare);
-  assert.equal((365 * (4 / 3) / 532 * 100).toFixed(1), a.levels[1].grainShare);
-  assert.equal(a.levels[1].combinedShare, '133.0');
-  assert.equal(a.level1Shortfall, '33.0');
-  assert.equal(a.levels[1].residual, '-175.67');
-  assert.equal(a.levels[2].combinedShare, '88.7');
-  assert.equal(a.householdOf4OneEarnerLevel1.foodShare, '365.9');
-  assert.equal(a.householdOf4OneEarnerLevel1.foodPlusRentShare, '407.5');
+  assert.equal((221 / 319.2 * 100).toFixed(1), a.levels[1].rentShare);
+  assert.equal((365 * (4 / 3) / 319.2 * 100).toFixed(1), a.levels[1].grainShare);
+  assert.equal(a.levels[1].combinedShare, '221.7');
+  assert.equal(a.level1Shortfall, '121.7');
+  assert.equal(a.levels[1].residual, '-388.47');
+  assert.equal(a.levels[3].combinedShare, '88.7');
+  assert.equal(a.householdOf4OneEarnerLevel1.foodShare, '609.9');
+  assert.equal(a.householdOf4OneEarnerLevel1.foodPlusRentShare, '679.1');
   assert.equal(a.personsHoused, '5');
   assert.equal(a.sameWorker, true);
   assert.equal(a.householdBasisMatches, false);

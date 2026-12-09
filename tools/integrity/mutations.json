@@ -4016,6 +4016,204 @@
   "desc": "O-080 md duplicate"
  },
  {
+  "id": "M449",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "PRODUCTIVE = USABLE - HOUSEHOLD_WORK    # 159.6",
+  "new": "PRODUCTIVE = USABLE    # 159.6",
+  "expect": "caught",
+  "desc": "ledger: 266 paid days allowed"
+ },
+ {
+  "id": "M450",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "PRODUCTIVE = USABLE - HOUSEHOLD_WORK    # 159.6",
+  "new": "PRODUCTIVE = USABLE - 2 * HOUSEHOLD_WORK    # 159.6",
+  "expect": "caught",
+  "desc": "ledger: household work applied twice"
+ },
+ {
+  "id": "M451",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "            if tot > QAVAIL + D(\"0.0001\"):",
+  "new": "            if tot > 10 * QAVAIL:",
+  "expect": "caught",
+  "desc": "ledger: overlapping assignments and quarter excess not detected"
+ },
+ {
+  "id": "M452",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "QAVAIL = PRODUCTIVE / 4 ",
+  "new": "QAVAIL = PRODUCTIVE ",
+  "expect": "caught",
+  "desc": "ledger: quarter availability equals the year"
+ },
+ {
+  "id": "M453",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "> D(\"0.005\"):",
+  "new": "> D(\"1000\"):",
+  "expect": "caught",
+  "desc": "ledger: annual total inconsistent with quarters not detected"
+ },
+ {
+  "id": "M454",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "allowed + D(\"0.05\") else",
+  "new": "allowed + D(\"100000\") else",
+  "expect": "caught",
+  "desc": "ledger: unsupported production accepted"
+ },
+ {
+  "id": "M455",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "            cover = min(short, -gap)",
+  "new": "            cover = D(0)",
+  "expect": "caught",
+  "desc": "ledger: retroactive late credit not measured"
+ },
+ {
+  "id": "M456",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "        if D(hw) != HOUSEHOLD_WORK:",
+  "new": "        if False:",
+  "expect": "caught",
+  "desc": "ledger: double household work not detected"
+ },
+ {
+  "id": "M457",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "        if r[\"quarter\"] == 1 and r[\"field\"] > 0:",
+  "new": "        if False:",
+  "expect": "caught",
+  "desc": "ledger: winter field work allowed"
+ },
+ {
+  "id": "M458",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "        if r[\"field\"] > FIELD_CAP + D(\"0.0001\"):",
+  "new": "        if False:",
+  "expect": "caught",
+  "desc": "ledger: growing-quarter field limit removed"
+ },
+ {
+  "id": "M459",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "    if paid > D(employment_days) + D(\"0.0001\"):",
+  "new": "    if False:",
+  "expect": "caught",
+  "desc": "ledger: employment availability ignored"
+ },
+ {
+  "id": "M460",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "obligation = prod * TENANT_SHARE if tenant else D(0)",
+  "new": "obligation = D(0)",
+  "expect": "caught",
+  "desc": "ledger: tenant share dropped"
+ },
+ {
+  "id": "M461",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "MAINT = LB.MAINT ",
+  "new": "MAINT = D(0) ",
+  "expect": "caught",
+  "desc": "ledger: maintenance days dropped"
+ },
+ {
+  "id": "M462",
+  "file": "tools/integrity/labor_ledger.py",
+  "op": "replace",
+  "old": "    free = {k: QAVAIL - field_by_q.get(k, D(0)) for k in QUARTERS}",
+  "new": "    free = {k: QAVAIL for k in QUARTERS}",
+  "expect": "caught",
+  "desc": "ledger: field days ignored when placing paid days (overlap)"
+ },
+ {
+  "id": "M463",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "Until D-94A is decided, RF-94 is **retained**",
+  "new": "Until D-94A is decided, RF-94 is closed",
+  "expect": "caught",
+  "desc": "F20D 15 retained status"
+ },
+ {
+  "id": "M464",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "**Nothing here is adopted.**",
+  "new": "**Everything here is adopted.**",
+  "expect": "caught",
+  "desc": "F20D 15 unadopted status"
+ },
+ {
+  "id": "M465",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "closed 2026-12-09 (F20D 14, labor_ledger.py)",
+  "new": "open (F20D 14, labor_ledger.py)",
+  "expect": "caught",
+  "desc": "RF-86 register text"
+ },
+ {
+  "id": "M466",
+  "file": "tools/integrity/food_affordability.py",
+  "op": "replace",
+  "old": "PAID_DAYS = (USABLE_DAYS * (1 - AM.HOUSEHOLD_SHARE)).quantize(D(\"0.1\"))",
+  "new": "PAID_DAYS = USABLE_DAYS",
+  "expect": "caught",
+  "desc": "affordability paid days 266"
+ },
+ {
+  "id": "M467",
+  "file": "tools/integrity/wage_food_review.py",
+  "op": "replace",
+  "old": "DAYS = FA.PAID_DAYS ",
+  "new": "DAYS = FA.USABLE_DAYS ",
+  "expect": "caught",
+  "desc": "F20B review paid days 266"
+ },
+ {
+  "id": "M468",
+  "file": "tools/integrity/rent_reference_review.py",
+  "op": "replace",
+  "old": "earn = lambda lvl: FA.WAGE[lvl] * FA.PAID_DAYS",
+  "new": "earn = lambda lvl: FA.WAGE[lvl] * FA.USABLE_DAYS",
+  "expect": "caught",
+  "desc": "F22G affordability earnings 266"
+ },
+ {
+  "id": "M469",
+  "file": "tools/integrity/household_production.py",
+  "op": "replace",
+  "old": "DAYS = FA.PAID_DAYS ",
+  "new": "DAYS = FA.USABLE_DAYS ",
+  "expect": "caught",
+  "desc": "household production paid days 266"
+ },
+ {
+  "id": "M470",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "/ PRODUCTIVE_DAYS).quantize",
+  "new": "/ USABLE_DAYS).quantize",
+  "expect": "caught",
+  "desc": "rent share on usable days"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",

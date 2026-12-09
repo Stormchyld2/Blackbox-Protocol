@@ -32,10 +32,10 @@ def run():
     hh = CC.facility_rows()["family house"]["Dead Zone"]
     add("E2", "Dead Zone", "construction", "Family house with a mixed crew", "PASS" if hh["hours"] == "2000" and hh["scale"] == 8 and D(hh["mixedCrewBVU"]) < D(CL.rows()["family house"]["laborOnlyBuildBVUUpperBound"]) else "FAIL",
         f"{hh['hours']} hours, scale {hh['scale']}, {hh['elapsedDaysAtMaxCrew']} elapsed days at 8 workers, labor value {hh['mixedCrewBVU']} BVU against 100 BVU starting funds: purchase is out of reach, custody and shared construction are the route")
-    # 3 Dead Zone property acquisition: reference rent as a share of one worker's usable days
+    # 3 Dead Zone property acquisition: reference rent as a share of one worker's productive days (RF-86)
     r = PV.example_rows()["residential"]["Dead Zone"]
-    add("E3", "Dead Zone", "property acquisition", "Negotiated lease of a family house", "PASS" if D(r["shareOfUsableDays"]) <= D("0.45") else "FLAG",
-        f"reference rent {r['referenceRentPerYear']} BVU a year is {r['rentInLevel3WorkerDays']} level III worker-days ({r['shareOfUsableDays']} of usable days) before land and materials; materials sensitivity {r['costRentWithMaterialsSensitivityPerYear']} BVU")
+    add("E3", "Dead Zone", "property acquisition", "Negotiated lease of a family house", "PASS" if D(r["shareOfProductiveDays"]) <= D("0.45") else "FLAG",
+        f"reference rent {r['referenceRentPerYear']} BVU a year is {r['rentInLevel3WorkerDays']} level III worker-days ({r['shareOfProductiveDays']} of a worker's 159.6 productive days, {r['shareOfUsableDays']} of the 266 usable days; household work takes 40% first, RF-86) before land and materials; materials sensitivity {r['costRentWithMaterialsSensitivityPerYear']} BVU")
     # 4 Dead Zone maintenance over three years with a deficit
     y1 = PM.assess_year(200, 100, 0); y2 = PM.assess_year(200, 200, y1["backlogAfter"])
     add("E4", "Dead Zone", "settlement operations", "Annual maintenance with a half-done year and a catch-up year", "PASS" if (not y1["step"]) and y1["backlogAfter"] == 100 and (not y2["step"]) else "FAIL",

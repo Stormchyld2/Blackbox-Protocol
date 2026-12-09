@@ -15,7 +15,7 @@ import rent_reference_review as RR
 import land_value_review as LV
 
 W = FA.WAGE
-DAYS = FA.USABLE_DAYS
+DAYS = FA.PAID_DAYS    # RF-86: paid days share the 266-day budget with household work, so at most 159.6 a year
 GRAIN = FA.basket_costs()["B1 grain only"]      # BVU per ration equivalent, catalogue (1.3333)
 ANCHOR = D(1)                                   # approved: 1 BVU = one standard adult daily ration
 
@@ -63,7 +63,7 @@ def scenarios():
     half = FA.feed_case("s1 half", 1, (1,), GRAIN, D(1), D("0.5"))
     out["S1 landless level 1 worker"] = {"result": f"full employment earns {one['annualEarnings']} BVU against {one['annualFoodCost']} of grain (residual {one['foodResidual']}); half employment earns {half['annualEarnings']} (residual {half['foodResidual']})",
         "executable": "partly", "uses": "wages (approved), F18 prices, F20 daily ration",
-        "gaps": ["no rule says how many paid days a landless worker can find in a year (every analysis assumes up to 266)", "no housing or shelter cost procedure for a landless worker (F22B custody or agreement only)", "no non-food living-expense rule (RF-25)"]}
+        "gaps": ["no rule says how many paid days a landless worker can find in a year (every analysis now caps paid days at the 159.6 left after household work, RF-86)", "no housing or shelter cost procedure for a landless worker (F22B custody or agreement only)", "no non-food living-expense rule (RF-25)"]}
     four = FA.feed_case("s2", 4, (1,), GRAIN, D(1), D(1))
     out["S2 landless household of four, one wage earner"] = {"result": f"needs {four['annualFoodCost']} BVU of grain a year, {q(D(four['annualFoodCost']) / D(four['annualEarnings']))} times the level 1 earnings of {four['annualEarnings']}; level 3 covers {q(W[3] * DAYS / D(four['annualFoodCost']) * 100, '0.1')}%, level 4 covers {q(W[4] * DAYS / D(four['annualFoodCost']) * 100, '0.1')}%",
         "executable": "yes as arithmetic, no as a household procedure", "uses": "F18 prices, wages, F20 ration",
