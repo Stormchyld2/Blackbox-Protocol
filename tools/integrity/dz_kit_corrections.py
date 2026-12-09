@@ -27,11 +27,14 @@ OPTIONS = {
     "O-080": [("A", None, None, "recommended: no change, the medical items and rope already serve the practice; a veterinary archetype would be a catalogue addition"), ("B", "kit", "EQ-124", "carry one feed bag")],
 }
 APPROVED = {"O-225": "A", "O-222": "A", "O-335": "A", "O-247": "A", "O-342": "A", "O-080": "A"}  # creator decisions 2026-12-07
-APPLIED_CARRIED = {"O-247": "EQ-082"}  # carried additions already in the kit record; the table shows the state before them
+APPLIED_CARRIED = {"O-247": "EQ-082", "O-080": "EQ-146"}  # O-080: DR-17 (2026-12-09) added the bundled EQ-146 after the 2026-12-07 decision  # carried additions already in the kit record; the table shows the state before them
 NAME = {"O-225": "Beekeeper", "O-222": "Dairy Farmer", "O-335": "Teamster", "O-247": "Community Safety Inspector", "O-342": "General Laborer", "O-080": "Livestock Healthcare Practitioner"}
 
 
 def item(a):
+    if a == "EQ-146":   # bundled kit, dollar price unset: no price bounds, valued by its own documented labor content
+        rec = json.loads((ROOT / "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json").read_text())
+        return {"id": a, "name": rec["name"], "avail": rec["availability"], "weightOz": int(D(rec["weightOz"])), "minCents": 0, "maxCents": 0, "bvu": D(rec["dzBVU"]), "provisionalBvu": True}
     m = re.search(rf"\| {a} \| ([^|]*) \| ([^|]*) \| ([^|]*) \| ([^|]*) \| \$([\d,]+)–\$([\d,]+) \|", CAT)
     wt = m.group(4).strip()
     oz = sum(int(n) * (16 if u == "lb" else 1) for n, u in re.findall(r"(\d+) (lb|oz)", wt))

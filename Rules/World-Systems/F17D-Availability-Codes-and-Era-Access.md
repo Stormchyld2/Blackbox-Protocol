@@ -3,7 +3,7 @@
 **Status:** authoritative rule reference. Created 2026-12-06 under the owner ruling of the same date. The text below is copied verbatim from `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` (where it was written 2026-11-25); no rule has changed. It is the rule owner for the availability codes (C, R, Ra, U), their order (Blackbox Protocol / Signal Lost / Dead Zone) and the per-era access procedure.
 
 **Classification of related files (owner ruling 2026-12-06):**
-- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` is an **authoritative supporting equipment reference**. It governs the 145 equipment archetypes, the EQ identifiers and the supporting availability-code definitions. It is **not** an inventory catalogue and must not duplicate product pricing, stock or inventory records.
+- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` is an **authoritative supporting equipment reference**. It governs the 146 equipment archetypes, the EQ identifiers and the supporting availability-code definitions. It is **not** an inventory catalogue and must not duplicate product pricing, stock or inventory records.
 - The only authoritative inventory catalogues are `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` and `data/dead-zone/DEAD-ZONE-CATALOGUE.json`. Per-item availability codes live in those catalogues and are interpreted by this document.
 - Dead Zone campaign-date applicability (what exists yet in a 2046 to 2051 campaign) is in `F17B-Dead-Zone-Campaign-Date-Applicability.md` (Proposed); it never changes a code.
 - Signal Lost market-state pricing and purchase limits (per market and category, never a blanket multiplier) are in `F18C-Signal-Lost-Market-Procedure.md` (Proposed); codes and access here are unchanged by it.

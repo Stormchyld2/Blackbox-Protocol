@@ -29,7 +29,10 @@ for (const p of core.products) {
   if (!byArchetype.has(p.archetype)) byArchetype.set(p.archetype, []);
   byArchetype.get(p.archetype).push(p.availability.split('/'));
 }
-const allArchetypes = new Set(core.products.map((p) => p.archetype).filter(Boolean));
+// EQ-146 (bundled veterinary kit, DR-17) is a catalogue record, not a market product: its codes come from its record.
+const eq146 = J('World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json');
+byArchetype.set(eq146.id, [eq146.availability.split('/')]);
+const allArchetypes = new Set([...core.products.map((p) => p.archetype).filter(Boolean), eq146.id]);
 
 export function kitViolations(kitMap, archetypes, availability) {
   const out = [];

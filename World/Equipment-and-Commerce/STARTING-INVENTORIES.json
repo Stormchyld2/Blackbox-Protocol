@@ -4999,7 +4999,8 @@
     "EQ-060",
     "EQ-065",
     "EQ-064",
-    "EQ-045"
+    "EQ-045",
+    "EQ-146"
    ],
    "unavailableInEra": [],
    "wellSupportedExtras": [
@@ -5057,16 +5058,22 @@
    ],
    "referenceTotals": {
     "ordinary": {
-     "weightOz": 198,
-     "weightKg": 5.613,
+     "weightOz": 258,
+     "weightKg": 7.314,
      "referenceMinCents": 16500,
-     "referenceMaxCents": 49000
+     "referenceMaxCents": 49000,
+     "unpricedItems": [
+      "EQ-146"
+     ]
     },
     "wellSupported": {
-     "weightOz": 232,
-     "weightKg": 6.577,
+     "weightOz": 292,
+     "weightKg": 8.278,
      "referenceMinCents": 24500,
-     "referenceMaxCents": 72000
+     "referenceMaxCents": 72000,
+     "unpricedItems": [
+      "EQ-146"
+     ]
     }
    }
   },
@@ -21361,6 +21368,6 @@
   "restrictedFlags": 966,
   "rareFlags": 222,
   "notes": "Reference totals are not starting cash or actual carried load. Restricted and rare items require GM approval. Shared access candidates are excluded from personal totals. Constrained kit removes two GM-selected items; recalculate after selection.",
-  "correctionNote": "2026-12-07 creator-approved corrections: O-225 EQ-125, O-222 and O-335 EQ-124 as shared access; O-247 adds EQ-082; O-342 and O-080 unchanged."
+  "correctionNote": "2026-12-07 creator-approved corrections: O-225 EQ-125, O-222 and O-335 EQ-124 as shared access; O-247 adds EQ-082; O-342 unchanged; 2026-12-09 DR-17: O-080 adds the bundled EQ-146 veterinary field kit (dollar price unset, so price totals exclude it)."
  }
 }

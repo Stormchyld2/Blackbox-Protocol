@@ -17,6 +17,9 @@ RES = json.loads((ROOT / "Development/Audits/D13-DZ-KIT-ARCHETYPE-RESOLUTION-202
 KITS = json.loads((ROOT / "World/Equipment-and-Commerce/STARTING-INVENTORIES.json").read_text())["byOccupation"]
 CORE = json.loads((ROOT / "World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json").read_text())["products"]
 FUNDS = D(100)
+EQ146 = ROOT / "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json"
+# bundled kit records valued by their own documented labor content, never by dollars (DR-17, 2026-12-09)
+BUNDLED = {r["id"]: D(r["dzBVU"]) for r in [json.loads(EQ146.read_text())]} if EQ146.exists() else {}
 
 
 def dz_kits():
@@ -32,9 +35,10 @@ def evaluate():
         dup = len(items) != len(set(items))
         cat = [i for i in items if i in eq]
         prop = [i for i in items if i not in eq and i in res]
-        unknown = [i for i in items if i not in eq and i not in res]
+        bund = [i for i in items if i in BUNDLED and i not in eq and i not in res]
+        unknown = [i for i in items if i not in eq and i not in res and i not in BUNDLED]
         exact = sum((D(eq[i]) for i in cat), D(0)) / K
-        provisional = sum((D(res[i]["points"]) for i in prop), D(0)) / K
+        provisional = sum((D(res[i]["points"]) for i in prop), D(0)) / K + sum((BUNDLED[i] for i in bund), D(0))
         out[o] = {"name": v["name"], "catalogue": exact, "provisional": provisional, "total": exact + provisional,
                   "proposedItems": prop, "unknown": unknown, "duplicates": dup, "era_unavailable": v["unavailableInEra"]}
     return out

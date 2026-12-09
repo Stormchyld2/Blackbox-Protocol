@@ -19,11 +19,12 @@ test('approved corrections are applied exactly: shared access not carried, binoc
   assert.deepEqual(ca.sharedAccess, { 'O-225': true, 'O-222': true, 'O-335': true });
   assert.deepEqual(ca.carried, { 'O-247': true });
   assert.deepEqual(ca.toolsInKits, []);
-  assert.deepEqual(ca.noChangeItems, { 'O-342': 9, 'O-080': 8 });
+  assert.deepEqual(ca.noChangeItems, { 'O-342': 9 });
+  assert.deepEqual(ca.bundledKit, { 'O-080': 1 });
   assert.deepEqual(ca.mdListsAccess, { 'O-225': true, 'O-222': true, 'O-335': true, 'O-247': true });
   assert.ok(!inv['O-225'].items.includes('EQ-125') && !inv['O-222'].items.includes('EQ-124') && !inv['O-335'].items.includes('EQ-124'));
   assert.equal(inv['O-342'].items.length, 9);
-  assert.equal(inv['O-080'].items.length, 8);
+  assert.equal(inv['O-080'].items.length, 9);
   assert.deepEqual(ca.inspectorTotals, { weightOz: 234, weightKg: 6.634, referenceMinCents: 25300, referenceMaxCents: 78000 });
   for (const v of Object.values(full)) for (const r of v.options) assert.ok(r.kitDelta.weightOz >= 0 && r.kitDelta.minCents >= 0 && Number(r.kitDelta.bvu) >= 0);
 });

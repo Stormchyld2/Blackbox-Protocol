@@ -21,12 +21,12 @@ Wage scale against food prices and rents (RF-58 to RF-64, RF-70, RF-86); catalog
 - RF-94: quarter timing of completed field labor is not tracked.
 - RF-88 indivisible units and rounding, RF-89 settlement food stock record, RF-91 only the annual cycle, RF-92 plot priority: nonblocking, deferred.
 - F22A GM-authority wording (RF-01); F22G upkeep versus F22C deterioration overlap (RF-58); F22D generic size classes against named facilities (RF-44).
-- 10 disclosure exceptions EX-06 to EX-15 remain with the Global History owner; no classified-history leak was found (453 files scanned, 0 path leaks, GM references match the pinned list).
+- 10 disclosure exceptions EX-06 to EX-15 remain with the Global History owner; no classified-history leak was found (454 files scanned, 0 path leaks, GM references match the pinned list).
 
 ## 6. Machine verification (re-run on main plus this block)
 - Document classes: 82 Proposed or audit-owned documents, 9 approved canonical, 4 require reconciliation, 62 await author approval, 3 superseded, 4 reference-only, 0 unclassified.
 - Paper scenarios: 16 PASS, 3 FLAG, 0 BLOCKED, 0 FAIL (the flags are C5b, C9a and S3c, human playtest findings). Era paper play E1 to E10: unchanged from the 2026-12-08 readiness assessment (8 PASS, 2 FLAG).
-- Regression: full node suite passes; the mutation harness holds 432 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
+- Regression: full node suite passes; the mutation harness holds 447 real mutations with no unexpected result in the slices run for each block (equivalent mutations were retargeted).
 - Findings register: 94 rows; 19 blocking, 50 nonblocking deferred, 12 dependent on human playtest, 13 closed by decision.
 
 ## 7. Authority, era applicability and executability
@@ -40,3 +40,6 @@ Pull requests and commits for this block are listed in the thread report.
 ## Addendum, after the author's DR-25 decision (2026-12-09)
 The five unresolved F17A references were read in context and assigned (four to carry capacity, one reworded), and the availability document was renamed F17D; the carry document keeps F17A. RF-02 is closed. Section 5 above records the state before that decision, in which the F17D rename is not applied. DR-17 (O-080 kit) is still pending a discrepancy report: no existing equipment records exist for the halter and lead, hoof pick and nippers or dosing syringe.
 
+
+## Addendum, after the DR-17 implementation (2026-12-09)
+DR-17 variant A2 was implemented as one bundled catalogue record, EQ-146 Veterinary field kit (60 oz and 9 h provisional assumptions, dollar price unset, C/C/C), added once to the O-080 kit at 57.62 BVU. The statement above that the approved figure cannot be reproduced without duplicating existing records describes the state before that decision. No other finding changed; RF-70 and RF-86 stay blocking.

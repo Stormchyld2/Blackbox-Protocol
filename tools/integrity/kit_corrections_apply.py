@@ -13,7 +13,8 @@ MD = ROOT / "World/Equipment-and-Commerce/STARTING-INVENTORIES.md"
 CAT = (ROOT / "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md").read_text()
 ACCESS = {"O-225": "EQ-125", "O-222": "EQ-124", "O-335": "EQ-124"}
 CARRY = {"O-247": "EQ-082"}
-NO_CHANGE = ["O-342", "O-080"]
+NO_CHANGE = ["O-342"]
+BUNDLED = {"O-080": "EQ-146"}   # DR-17, 2026-12-09: the bundled veterinary field kit (applied by eq146_vet_kit.py)
 REASON = "bulky shared equipment; shared access, not carried (creator decision 2026-12-07)"
 
 
@@ -57,7 +58,7 @@ def check():
     k = json.loads(JS.read_text())["byOccupation"]
     md = MD.read_text()
     return {"sharedAccess": {o: any(c["id"] == a and c["source"] == "ordinary" for c in k[o]["accessCandidates"]) and a not in k[o]["items"] for o, a in ACCESS.items()},
-            "carried": {o: a in k[o]["items"] for o, a in CARRY.items()}, "noChangeItems": {o: len(k[o]["items"]) for o in NO_CHANGE},
+            "carried": {o: a in k[o]["items"] for o, a in CARRY.items()}, "bundledKit": {o: k[o]["items"].count(a) for o, a in BUNDLED.items()}, "noChangeItems": {o: len(k[o]["items"]) for o in NO_CHANGE},
             "inspectorTotals": k["O-247"]["referenceTotals"]["ordinary"], "mdListsAccess": {o: bool(re.search(rf"^\| {o} \|[^\n]*{a}", md, re.M)) for o, a in {**ACCESS, **CARRY}.items()},
             "toolsInKits": sorted({i for v in k.values() for i in v["items"] if i.startswith("CT-")})}
 

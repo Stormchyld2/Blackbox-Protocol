@@ -31,20 +31,17 @@ test('DR-14: 17 forms, units and packages are complete and conflict with nothing
   assert.match(f22h, /No price was invented/);
 });
 
-test('DR-17: the approved 60.12 BVU Option A cannot be applied because the composition duplicates existing records', () => {
+test('DR-17: variant A2 is implemented as one bundled EQ-146 added once to O-080', () => {
   const k = inv.byOccupation['O-080'];
-  assert.deepEqual(k.items, ['EQ-072', 'EQ-026', 'EQ-087', 'EQ-055', 'EQ-060', 'EQ-065', 'EQ-064', 'EQ-045']);
-  assert.ok(!k.items.includes('EQ-146'));
-  assert.ok(!cat.includes('EQ-146'));
+  assert.deepEqual(k.items, ['EQ-072', 'EQ-026', 'EQ-087', 'EQ-055', 'EQ-060', 'EQ-065', 'EQ-064', 'EQ-045', 'EQ-146']);
+  assert.match(cat, /\| EQ-146 \| Veterinary field kit/);
   assert.match(cat, /\| EQ-057 \| Bandage and dressing set/);
   assert.match(cat, /\| EQ-058 \| Antiseptic and wound-care set/);
   assert.match(cat, /\| EQ-045 \| Rope 15 m/);
-  for (const w of ['halter', 'hoof', 'drench', 'twitch']) assert.ok(!new RegExp(w, 'i').test(cat), w);
-  assert.equal(52 + 8 * 5 / 8, 57);
+  for (const w of ['halter', 'hoof', 'drench', 'twitch']) assert.equal(cat.split('\n').filter((l) => new RegExp(w, 'i').test(l) && l.startsWith('| EQ-') && !l.startsWith('| EQ-146 |')).length, 0, 'component is not a separate catalogue row: '+w);
   assert.ok(Math.abs(52 + 9 * 5 / 8 - 57.625) < 1e-9);
-  assert.match(ver, /\*\*Nothing is applied\.\*\*/);
-  assert.match(ver, /cannot be applied as approved/);
-  assert.match(row(17), /\*\*pending\*\* \(O080-KIT-VERIFICATION-2026-12-09\.md\); nothing applied/);
+  assert.match(ver, /Implementation addendum \(2026-12-09\)/);
+  assert.match(row(17), /implemented 2026-12-09\*\* as one bundled record EQ-146/);
 });
 
 test('DR-18 and DR-20: approval limited to what was authorized', () => {

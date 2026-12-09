@@ -1,6 +1,6 @@
 # Equipment catalogue — initial list and research ledger
 
-> **Classification (owner ruling 2026-12-06):** authoritative supporting equipment reference for the 145 archetypes, EQ identifiers and availability-code definitions. Not an inventory catalogue; pricing, stock and inventory records live only in `CORE-INVENTORY-CATALOGUE.json` and `data/dead-zone/DEAD-ZONE-CATALOGUE.json`. The rule owner for the availability legend and the per-era access procedure is `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md`; the copies below are retained for provenance and are checked for drift by `tests/canonical-integrity-availability.test.mjs`.
+> **Classification (owner ruling 2026-12-06):** authoritative supporting equipment reference for the 146 archetypes (EQ-001 to EQ-145 and the bundled EQ-146 veterinary field kit, added 2026-12-09), EQ identifiers and availability-code definitions. Not an inventory catalogue; pricing, stock and inventory records live only in `CORE-INVENTORY-CATALOGUE.json` and `data/dead-zone/DEAD-ZONE-CATALOGUE.json`. The rule owner for the availability legend and the per-era access procedure is `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md`; the copies below are retained for provenance and are checked for drift by `tests/canonical-integrity-availability.test.mjs`.
 
 **Dice conversion (2026-11-26):** Harm entries use Low/Moderate/High/Extreme profiles, not separate damage dice. Roll D20 for base harm 1–4 (each group of five faces), add profile 0/1/2/3, then success degree and subtract armor. Profile assignments are provisional equipment abstractions, not real-world performance.
 
@@ -117,6 +117,7 @@ Required skill (typical): Medicine. Default availability C/R/Ra.
 | EQ-064 | Common medications (assorted) | supports care; expiry tracked | C/R/Ra | 8 oz | $15–$50 | Game-reference estimate, 2026-11-25; Assorted nonprescription supplies |
 | EQ-065 | Hygiene and sanitation kit | sanitation supplies | C/R/Ra | 2 lb | $20–$50 | Game-reference estimate, 2026-11-25; Personal hygiene kit |
 | EQ-066 | Water purification tablets | safer water supplies | C/C/R | 1 oz | $10–$20 | Game-reference estimate, 2026-11-25; Packaged water treatment tablets |
+| EQ-146 | Veterinary field kit | bundled kit for livestock handling, hoof care, dosing and examination; one purchasable unit, components not sold separately | C/C/C | 3 lb 12 oz | unset | Provisional: mass and labor hours are assumptions (O-080 proposal 2026-12-07); dollar price unset; owner approval 2026-12-09 (DR-17) |
 
 ### Survival and shelter
 Required skill (typical): Survival. Default availability C/C/R.

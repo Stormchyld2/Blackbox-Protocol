@@ -2911,7 +2911,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md",
-   "minBytes": 2049,
+   "minBytes": 2108,
    "headings": [
     "Inventory catalogue authority index",
     "Authoritative (exactly two)",
@@ -3005,8 +3005,35 @@
    ]
   },
   {
+   "path": "World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json",
+   "minBytes": 2230,
+   "topLevelKeys": [
+    "access",
+    "availability",
+    "availabilityBasis",
+    "competencies",
+    "components",
+    "componentsPurchasableSeparately",
+    "distinctFrom",
+    "dollarPrice",
+    "dollarPriceStatus",
+    "dzBVU",
+    "dzBVUMethod",
+    "id",
+    "kind",
+    "laborHours",
+    "laborHoursStatus",
+    "name",
+    "o080Kit",
+    "purchasableUnit",
+    "status",
+    "weightOz",
+    "weightStatus"
+   ]
+  },
+  {
    "path": "World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md",
-   "minBytes": 114942,
+   "minBytes": 115286,
    "headings": [
     "Equipment catalogue — initial list and research ledger",
     "Two layers, kept separate",
@@ -3170,7 +3197,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.json",
-   "minBytes": 398988,
+   "minBytes": 399194,
    "topLevelKeys": [
     "byOccupation",
     "reconciliation",
@@ -3179,7 +3206,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/STARTING-INVENTORIES.md",
-   "minBytes": 52130,
+   "minBytes": 52137,
    "headings": [
     "Starting inventory packages",
     "Six pregen-specific corrections (2026-11-25)",

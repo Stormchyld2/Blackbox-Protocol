@@ -26,7 +26,7 @@ These files are unchanged. They are classified here rather than edited in place 
 
 ## Authoritative supporting equipment reference (owner ruling 2026-12-06)
 
-- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`: governs the 145 equipment archetypes, the `EQ-` identifiers and the supporting availability-code definitions (C/R/Ra/U). It is **not** an authoritative inventory catalogue and must not duplicate product pricing, stock or inventory records. The availability legend and per-era access procedure are owned by `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md`.
+- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md`: governs the 146 equipment archetypes (EQ-001 to EQ-146; EQ-146 is a bundled kit with no dollar price set), the `EQ-` identifiers and the supporting availability-code definitions (C/R/Ra/U). It is **not** an authoritative inventory catalogue and must not duplicate product pricing, stock or inventory records. The availability legend and per-era access procedure are owned by `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md`.
 
 ## Not classified by the directive (owner confirmation requested)
 
