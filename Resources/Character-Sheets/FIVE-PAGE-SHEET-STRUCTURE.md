@@ -10,6 +10,8 @@ Status: **Recovered from the 2026-12-01 Character Creator planning discussions a
 | 4 | Finances & resources | Cash; bank balance; monthly net income; living expenses; debt balances and payments; remaining monthly income; other obligations; notes. Core economic mechanics for the Quick Start |
 | 5 | Character dossier | Detailed identity; personal background; languages; character history; relevant personal information; narrative notes |
 
+**Tracking-field note (2026-12-09, author-approved).** F17 stays the authority for tracked items. Page 3 names weapons, armor, ammunition, equipment condition, carrying capacity and total carried weight; it does not yet name three F17 tracked categories: **medical supplies, fuel and power, and valuable materials**. They currently fall under "carried equipment". A later sheet revision adds labels for them; no sheet, software or character-creation mechanic is changed by this note.
+
 Approved placements: Resolve, conditions and initiative on page 1; cash, bank balances and debts on page 4; identity prompts and languages on page 5.
 
 ## Implementation notes (2026-12-06)

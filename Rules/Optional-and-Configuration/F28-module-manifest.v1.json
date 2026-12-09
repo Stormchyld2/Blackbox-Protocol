@@ -388,8 +388,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-          "blobSha": "bed06279d04f130991b449c6deb2fe69d8ef6226",
-          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226"
+          "blobSha": "6607493ba570faa7dbdf1893399e422c05b7aa62",
+          "version": "git:6607493ba570faa7dbdf1893399e422c05b7aa62"
         }
       ]
     },
@@ -476,8 +476,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-          "blobSha": "ea48a78240b027626a5709b9784887c6de9693e6",
-          "version": "git:ea48a78240b027626a5709b9784887c6de9693e6"
+          "blobSha": "9e0db1dcce02d43971dbc1676bd7098dc4cbb151",
+          "version": "git:9e0db1dcce02d43971dbc1676bd7098dc4cbb151"
         }
       ]
     },
@@ -498,8 +498,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-          "blobSha": "7293f6cf51e95ad7864169d83d3490edadfdd940",
-          "version": "git:7293f6cf51e95ad7864169d83d3490edadfdd940"
+          "blobSha": "d09b66ea8188e5c74cb27a2dc7e0148095546898",
+          "version": "git:d09b66ea8188e5c74cb27a2dc7e0148095546898"
         }
       ]
     },
@@ -4007,7 +4007,7 @@
       "dependencies": [
         {
           "ruleId": "F18",
-          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226",
+          "version": "git:6607493ba570faa7dbdf1893399e422c05b7aa62",
           "kind": "owner"
         }
       ],
@@ -4283,7 +4283,7 @@
       "dependencies": [
         {
           "ruleId": "F21",
-          "version": "git:7293f6cf51e95ad7864169d83d3490edadfdd940",
+          "version": "git:d09b66ea8188e5c74cb27a2dc7e0148095546898",
           "kind": "owner"
         }
       ],
@@ -4323,12 +4323,12 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226",
+          "version": "git:6607493ba570faa7dbdf1893399e422c05b7aa62",
           "kind": "canonical-prerequisite"
         },
         {
           "ruleId": "F20",
-          "version": "git:ea48a78240b027626a5709b9784887c6de9693e6",
+          "version": "git:9e0db1dcce02d43971dbc1676bd7098dc4cbb151",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4403,7 +4403,7 @@
         },
         {
           "ruleId": "F18",
-          "version": "git:bed06279d04f130991b449c6deb2fe69d8ef6226",
+          "version": "git:6607493ba570faa7dbdf1893399e422c05b7aa62",
           "kind": "canonical-prerequisite"
         },
         {

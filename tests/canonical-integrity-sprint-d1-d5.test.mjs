@@ -195,3 +195,74 @@ test('Block 6: Advanced load counts carried food and water by existing catalogue
   assert.equal(m['EXP-0650'], 17);
   assert.ok(!cat.some((p) => /ration unit/i.test(p.name || '')), 'no ration-unit mass record exists');
 });
+
+const rd = (p) => readFileSync(p, 'utf8');
+const F18T = rd('Rules/World-Systems/F18-Economics-and-Trade.md');
+const F20T = rd('Rules/World-Systems/F20-Survival-and-Resources.md');
+const F22DT = rd('Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md');
+
+test('Post-simplification P2: market access has three outcomes, adds no roll, and rests on the six existing availability steps', () => {
+  const av = rd('Rules/World-Systems/F17' + 'D-Availability-Codes-and-Era-Access.md');
+  for (let i = 1; i <= 6; i++) assert.ok(av.includes(`\n${i}. `), `availability step ${i}`);
+  const s = F18T.split('**Availability outcome')[1].split('- **Signal Lost Code R.**')[0];
+  for (const w of ['*Obtainable*', '*Conditional*', '*Not obtainable now*']) assert.ok(s.includes(w), w);
+  assert.match(s, /No additional roll, procedure, wealth statistic or value is added/);
+  assert.match(s, /record a non-transaction \(no funds deducted, no goods created, no confiscation\)/);
+  assert.match(s, /which stays authoritative/);
+});
+
+test('Post-simplification P6: Code R is organization/GM controlled and holds per seller and item category', () => {
+  const s = F18T.split('- **Signal Lost Code R.**')[1].split('- **Selling.**')[0];
+  assert.match(s, /controlling organization or seller sets the Restricted condition/);
+  assert.match(s, /no roll or permission statistic/);
+  assert.match(s, /holds for that \*\*seller and that item category\*\*/);
+  assert.match(s, /not access to every seller or every category/);
+  assert.match(s, /changes or revokes the authorization/);
+  assert.match(s, /narrower restriction/);
+  assert.match(F18T, /Signal Lost: market prices, limits and the F18C procedure are quoted in dollars/);
+  assert.match(F18T, /Dead Zone: local barter or labor, both sides agreed, no universal valuation; BVU is used only where a price is stated/);
+});
+
+test('Post-simplification P4: days of supply is a derived view of F17 stock, never a second ledger', () => {
+  const s = F20T.split('6. **Keeping the days-of-supply number.**')[1].split('Paper play needs only')[0];
+  assert.match(s, /never a second ledger/);
+  assert.match(s, /physical stock is owned by F17/);
+  assert.match(s, /\(b\) Resupply and transfers change the F17 stock once/);
+  assert.match(s, /\(c\) A change in group size recalculates days remaining from the same stock/);
+  assert.match(s, /\(d\) Under the approved Standard deprivation procedure \(DESIGN-NOTES 7\.3\), half a ration or more counts as supplied/);
+  assert.match(s, /Advanced and Simulation keep their F17 lots and fractional accounting/);
+  assert.match(s, /F19 travel consumption stays a declared supply cost/);
+});
+
+test('Post-simplification P5: a failed construction stage keeps spent resources, is degraded and not completed, and cannot bypass completion', () => {
+  const s = F22DT.split('**Default for a failed stage**')[1].split('*Reported conflict with F22C')[0];
+  assert.match(s, /an announced consequence always wins/);
+  assert.match(s, /\(1\) time and materials already spent remain spent/);
+  assert.match(s, /\(2\) the stage is recorded \*\*degraded\*\*/);
+  assert.match(s, /\(3\) work may continue[^;]*without automatically repeating the failed check, subject to existing completion requirements/);
+  assert.match(s, /\(4\) the group may \*\*redo that stage\*\* as a new attempt, paying its applicable time and material costs again/);
+  assert.match(s, /\(5\) the stage is \*\*unusable\*\* or \*\*destroyed\*\* only when an existing authoritative rule requires it, when that result was announced beforehand, or on a natural 100/);
+  assert.match(s, /A degraded stage does not count as a successfully completed stage/);
+  assert.match(s, /function of F22F only when every required stage has succeeded/);
+  assert.match(s, /adds no number and bypasses no competency gate/);
+  // the F22C building-condition criteria are untouched and the conflict is reported, not resolved by editing F22C
+  const f22c = rd('Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md');
+  assert.match(f22c, /\| Degraded \| enclosure or services damaged or lost; foundation and structure sound \| half capacity/);
+  assert.match(f22c, /\| Unusable \| the foundation or the structure is damaged but still stands \| capacity 0/);
+  assert.match(F22DT, /Reported conflict with F22C, not changed here/);
+  assert.match(rd('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md'), /follows the F22D 7 default \(spent time and materials stay spent, stage recorded degraded and not completed, redo allowed\)/);
+  // repairs keep the existing rework rule
+  assert.match(rd('Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md'), /failure means rework \(declared extra time and materials, usable work kept\)/);
+});
+
+test('Post-simplification P7 and RF-103: sheet note names the three missing categories; RF-103 lists exact catalogue entries and assigns no mass', () => {
+  const sh = rd('Resources/Character-Sheets/FIVE-PAGE-SHEET-STRUCTURE.md');
+  assert.match(sh, /\*\*medical supplies, fuel and power, and valuable materials\*\*/);
+  assert.match(sh, /F17 stays the authority for tracked items/);
+  assert.match(sh, /no sheet, software or character-creation mechanic is changed/);
+  const rf = rd('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md').split('\n').find((l) => l.startsWith('| RF-103 |'));
+  for (const w of ['SKU-EQ-077', 'SKU-EQ-078', 'EXP-0650', 'EXP-0651', 'rations per emergency pack', 'water ration', 'Dead Zone item masses', 'no conversion factor']) assert.ok(rf.includes(w), w);
+  const cat = JSON.parse(rd('World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json')).products;
+  const m = Object.fromEntries(cat.map((p) => [p.id, p.weight_oz]));
+  assert.deepEqual([m['SKU-EQ-077'], m['SKU-EQ-078'], m['EXP-0650'], m['EXP-0651']], [32, 192, 17, 34]);
+});
