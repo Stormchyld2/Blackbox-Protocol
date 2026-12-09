@@ -322,7 +322,7 @@
    "class": "requires_author_approval",
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "**Proposed (P), not canonical.** The rent procedure was approved provisionally by the author on 2026-12-09 (DR-11, Option B): all values and formulas are preser"
+   "headerEvidence": "**Proposed (P), not canonical.** The Core wage mapping was approved as a provisional wage reference on 2026-12-09 (DR-12, Option B). The rent procedure was appr"
   },
   "World/Characters/CHARACTER-COMPANION.md": {
    "class": "reference_only",

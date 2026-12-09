@@ -2783,6 +2783,123 @@
   "desc": "RF-59 reclassified"
  },
  {
+  "id": "M312",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "3: D(3750)",
+  "new": "3: D(3800)",
+  "expect": "caught",
+  "desc": "level 3 monthly income changed"
+ },
+ {
+  "id": "M313",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "5: D(9000)",
+  "new": "5: D(9500)",
+  "expect": "caught",
+  "desc": "level 5 monthly income changed"
+ },
+ {
+  "id": "M314",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "WORK_DAYS_MONTH = D(\"21.7\")",
+  "new": "WORK_DAYS_MONTH = D(\"21.67\")",
+  "expect": "caught",
+  "desc": "working-day divisor changed"
+ },
+ {
+  "id": "M315",
+  "file": "tools/integrity/property_valuation.py",
+  "op": "replace",
+  "old": "USABLE_DAYS = D(266)",
+  "new": "USABLE_DAYS = D(260)",
+  "expect": "caught",
+  "desc": "usable days changed"
+ },
+ {
+  "id": "M316",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "No canonical rule authorizes converting an occupational band into the wage of a competency level",
+  "new": "A canonical rule authorizes converting an occupational band into the wage of a competency level",
+  "expect": "caught",
+  "desc": "conversion authority claimed"
+ },
+ {
+  "id": "M317",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "No source sets Signal Lost wages independently of Core",
+  "new": "A source sets Signal Lost wages independently of Core",
+  "expect": "caught",
+  "desc": "Signal Lost source claimed"
+ },
+ {
+  "id": "M318",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "Neither divisor is replaced",
+  "new": "The divisor is replaced",
+  "expect": "caught",
+  "desc": "divisor replacement claimed"
+ },
+ {
+  "id": "M319",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "no source states a convention",
+  "new": "the source states a convention",
+  "expect": "caught",
+  "desc": "rounding convention claimed"
+ },
+ {
+  "id": "M320",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| source authority | F22G 9, DR-12 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks wage-system validation |",
+  "new": "| source authority | F22G 9, DR-12 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-62 reclassified"
+ },
+ {
+  "id": "M321",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| era applicability | F22G 9, DR-12 | final comprehensive audit; no change authorized | Blocking (Core and Signal Lost property chapters); blocks wage-system validation |",
+  "new": "| era applicability | F22G 9, DR-12 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-64 reclassified"
+ },
+ {
+  "id": "M322",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| calculation | F22G 8, DR-11 | final comprehensive audit; no change authorized | Blocking (property chapters); blocks economic-system validation |",
+  "new": "| calculation | F22G 8, DR-11 | final comprehensive audit; no change authorized | Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-58 downgraded"
+ },
+ {
+  "id": "M323",
+  "file": "tools/integrity/wage_mapping_review.py",
+  "op": "replace",
+  "old": "1: \"bottom of Entry\"",
+  "new": "1: \"Entry midpoint\"",
+  "expect": "caught",
+  "desc": "level 1 band rule changed"
+ },
+ {
+  "id": "M324",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "| 2 | Entry $2,200 \u2013 $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.82 |",
+  "new": "| 2 | Entry $2,200 \u2013 $3,000 | $2,600 (Entry midpoint) | 21.7 | 119.8157 | 119.80 |",
+  "expect": "caught",
+  "desc": "level 2 table wage changed"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
