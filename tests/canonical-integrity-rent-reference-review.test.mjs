@@ -100,7 +100,7 @@ test('the written tables equal the tool output', () => {
   assert.ok(sec.includes(`| workshop | Dead Zone | ${f(e.costRent)} | ${f(e.productiveValue)} | ${f(e.cap)} | ${f(e.referenceRent)} | no | ${f(e.margin)} (${e.capToCostRatio} times) |`));
   for (const [l, x] of Object.entries(m.affordability.levels)) assert.ok(sec.includes(`| ${l} | ${f(x.earnings)} | ${x.rentShare}% | ${x.grainShare}% | ${x.combinedShare}% | ${x.residual} |`), l);
   assert.match(sec, /provisionally approved, not economically validated, balanced or publication-ready/);
-  assert.match(doc, /Status: \*\*Proposed \(P\), not canonical\.\*\* The rent procedure was approved provisionally by the author on 2026-12-09 \(DR-11, Option B\)/);
+  assert.match(doc, /Status: \*\*Proposed \(P\), not canonical\.\*\* The Core wage mapping was approved as a provisional wage reference on 2026-12-09 \(DR-12, Option B\)\. The rent procedure was approved provisionally by the author on 2026-12-09 \(DR-11, Option B\)/);
 });
 
 test('DR-11 and RF-56 to RF-61 are recorded with their classes', () => {
