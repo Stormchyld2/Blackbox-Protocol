@@ -42,7 +42,7 @@ def source_checks():
 
 
 def wages(income, divisor):
-    return {k: (D(v) / D(divisor)).quantize(D("0.01")) for k, v in income.items()}
+    return {k: (D(v) / D(divisor)).quantize(D("0.01"), ROUND_HALF_UP) for k, v in income.items()}
 
 
 CURRENT = dict(P.INCOME_BAND)

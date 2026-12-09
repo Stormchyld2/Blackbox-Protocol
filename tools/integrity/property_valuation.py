@@ -8,7 +8,7 @@ sensitivity row shows a materials share. No dollar is converted to BVU and no BV
 Usage: python3 -I tools/integrity/property_valuation.py
 """
 import json, sys
-from decimal import Decimal as D
+from decimal import Decimal as D, ROUND_HALF_UP
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import construction_ladder as CL
@@ -35,13 +35,13 @@ def wage(era, level):
     """Wage per 8-hour worker-day. Dead Zone BVU is the approved scale; Core and Signal Lost dollars from the F18A income band."""
     if era == "Dead Zone":
         return CL.WAGES[level]
-    return (INCOME_BAND[level] / WORK_DAYS_MONTH).quantize(D("0.01"))
+    return (INCOME_BAND[level] / WORK_DAYS_MONTH).quantize(D("0.01"), ROUND_HALF_UP)   # F22G 9a: cents, halves up (F18C)
 
 
 def blended(era, level):
     skilled = max(level - 1, 1)
     s = CC.CREW_SHARES
-    return (s["lead"] * wage(era, level) + s["skilled"] * wage(era, skilled) + s["labor"] * wage(era, CC.LABOR_LEVEL)).quantize(D("0.01"))
+    return (s["lead"] * wage(era, level) + s["skilled"] * wage(era, skilled) + s["labor"] * wage(era, CC.LABOR_LEVEL)).quantize(D("0.01"), ROUND_HALF_UP)
 
 
 def replacement_labor(era, name):

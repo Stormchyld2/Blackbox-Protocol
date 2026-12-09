@@ -47,14 +47,45 @@ test('Signal Lost scaling illustration and the stated purchasing-power ratios', 
   assert.match(doc, /0\.80 at x1\.25, 0\.50 at x2/);
 });
 
-test('the investigation changes no finding or rule: RF-62 and RF-64 stay Blocking and the report is labelled not approved', () => {
-  assert.match(row('RF-62'), /Blocking \(property chapters\); blocks wage-system validation \|$/);
-  assert.match(row('RF-64'), /Blocking \(Core and Signal Lost property chapters\); blocks wage-system validation \|$/);
-  assert.equal(rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length, 17);
+test('the investigation report stays labelled as such; RF-62 and RF-64 were closed by the later author decisions (F22G 9a) and the other wage findings stay open', () => {
+  assert.match(row('RF-62'), /Closed \(RF-62, 2026-12-09\) \|$/);
+  assert.match(row('RF-64'), /Closed \(RF-64, 2026-12-09\) \|$/);
+  for (const id of ['RF-63', 'RF-65', 'RF-66', 'RF-67', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
+  assert.equal(rf.split('\n').filter((l) => /^\| RF-\d\d /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length, 15);
   assert.match(doc, /investigation and decision proposals, not canon, not approved/);
   assert.match(doc, /## 9\. Proposed wording, \*\*not approved\*\*/);
   assert.match(doc, /\*\*Stop\.\*\* Nothing was implemented\./);
   assert.match(d.unchanged, /no wage, band, divisor, table, finding status or rule was changed/);
   const f22g = readFileSync('Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md', 'utf8');
   assert.match(f22g, /daily wage = F18A net monthly take-home income ÷ 21\.7 working days/);
+});
+
+test('RF-62 and RF-64 decisions are implemented in F22G 9a, F18C, F18A and F22B; no value, Dead Zone wage or Signal Lost multiplier changed', () => {
+  const f22g = readFileSync('Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md', 'utf8');
+  const sec = f22g.split('## 9a.')[1].split('## 10.')[0];
+  for (const [l, w] of [['I', '101.38'], ['II', '119.82'], ['III', '172.81'], ['IV', '264.98'], ['V', '414.75']]) assert.ok(sec.includes(`| ${l} | ${w} |`), `level ${l}`);
+  for (const [l, w] of Object.entries(d.currentTable)) assert.ok(sec.includes(`| ${['', 'I', 'II', 'III', 'IV', 'V'][l]} | ${w} |`));
+  assert.match(sec, /Net take-home pay is the simplified game basis for labor cost\. Employer taxes, benefits and overhead are outside the current model\./);
+  assert.match(sec, /not a universal occupational salary/);
+  assert.match(sec, /Cents, halves up/);
+  assert.match(sec, /separate from the 266 days|are a separate allowance used for agricultural and Dead Zone time budgets/);
+  assert.match(sec, /Signal Lost inherits the Core daily reference wage table in nominal dollars\./);
+  assert.match(sec, /the recorded wage takes precedence\. There is no universal numerical cap on that discretion/);
+  assert.match(sec, /No wage is scaled automatically by scarcity, inflation, emergency conditions or F18C market-state factors/);
+  assert.match(sec, /Employment availability, the wage agreed and whether it is actually paid are three separate matters/);
+  assert.match(sec, /2, 3, 5, 8 and 12 BVU/);
+  assert.match(readFileSync('Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md', 'utf8'), /no market state, scarcity or crisis factor changes a wage automatically/);
+  assert.match(readFileSync('Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md', 'utf8'), /the GM's recorded wage overrides it/);
+  assert.match(readFileSync('Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md', 'utf8'), /not a universal salary; Signal Lost may use the wage the GM's employment record states/);
+  // unchanged values and Dead Zone wages: the valuation output equals the pre-decision output
+  const pv = JSON.parse(execFileSync('python3', ['-I', 'tools/integrity/property_valuation.py'], { encoding: 'utf8' }));
+  assert.deepEqual(pv.wagesPerDay.Core, { 1: '101.38', 2: '119.82', 3: '172.81', 4: '264.98', 5: '414.75' });
+  assert.deepEqual(pv.wagesPerDay['Dead Zone'], { 1: '2', 2: '3', 3: '5', 4: '8', 5: '12' });
+  assert.equal(pv.examples.residential.Core.replacementLaborOnly, '22024');
+  assert.equal(pv.examples.residential.Core.costRentPerYear, '3193');
+  assert.deepEqual(pv.blendedWagePerDay.Core, { 1: '110.60', 2: '113.37', 3: '127.77', 4: '160.14', 5: '214.87' });
+  // Signal Lost uses the same per-day wage as Core (hours differ by the DR-07 era factor, the wage does not)
+  assert.equal(d.familyHouse.SignalLost.blendedDailyWage, d.familyHouse.Core.blendedDailyWage);
+  // the other wage findings are not closed by implication
+  for (const id of ['RF-63', 'RF-65', 'RF-66', 'RF-67', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
 });

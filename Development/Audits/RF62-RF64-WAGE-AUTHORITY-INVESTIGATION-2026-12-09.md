@@ -1,6 +1,6 @@
 # RF-62 and RF-64 wage authority investigation (2026-12-09)
 
-Status: **investigation and decision proposals, not canon, not approved.** Authorized by the author on 2026-12-09 (investigation and proposals only). No wage, band, divisor, table, rule or finding status was changed; RF-62 and RF-64 stay **Blocking**; 17 blocking findings remain. Tool: `python3 -I tools/integrity/wage_authority_review.py` (read-only; also checks that every quoted source statement below still exists).
+Status: **investigation and decision proposals, not canon, not approved** (as written). Authorized by the author on 2026-12-09 (investigation and proposals only). **Outcome:** the author approved Option B for both findings on 2026-12-09 and they were implemented in F22G 9a; RF-62 and RF-64 are closed and 15 blocking findings remain. The text below is the investigation as it stood before that decision. Tool: `python3 -I tools/integrity/wage_authority_review.py` (read-only; also checks that every quoted source statement below still exists).
 
 ## 1. The two findings, as recorded
 
