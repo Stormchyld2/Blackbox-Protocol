@@ -121,14 +121,14 @@ test('register: N-1 to N-6 are registered individually, N-1 and N-2 closed, the 
   assert.match(row('RF-97')[6], /^Closed \(N-2, 2026-12-09\)$/);
   assert.match(row('RF-98')[6], /^Closed \(RF-98, linked to RF-57/); // closed with RF-57 by #151, never counted separately
   assert.match(row('RF-99')[6], /^Closed \(RF-99/); // Option B, #151
-  assert.match(row('RF-100')[6], /^Blocking/);
+  assert.match(row('RF-100')[6], /^Closed \(RF-100/); // closed by #152 once the event-to-condition path was executable and tested
   assert.match(row('RF-101')[6], /^Closed \(RF-101/); // boundary stated and tested, #151
   for (const [id, re] of [['RF-96', /N-1/], ['RF-97', /N-2/], ['RF-98', /N-3/], ['RF-99', /N-4/], ['RF-100', /N-5/], ['RF-101', /N-6/]]) assert.match(row(id)[2], re);
   // findings that were not in scope keep their status
   for (const id of ['RF-58', 'RF-59', 'RF-60']) assert.match(row(id)[6], /^Blocking \(property chapters\)/);
   assert.equal(row('RF-95')[6], 'Nonblocking, deferred');
   const blocking = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
-  assert.equal(blocking, 13); // 13 after #151: RF-57 and RF-99 closed, RF-98 closed with RF-57, RF-100 still blocking
+  assert.equal(blocking, 12); // 12 after #152 closed RF-100; before that 13: 13 after #151: RF-57 and RF-99 closed, RF-98 closed with RF-57, RF-100 still blocking
 });
 
 test('register: RF-59 and RF-60 carry the recomputed baseline and are not closed', () => {

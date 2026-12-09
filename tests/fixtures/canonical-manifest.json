@@ -2692,7 +2692,7 @@
   },
   {
    "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
-   "minBytes": 10360,
+   "minBytes": 13077,
    "headings": [
     "F22C — Property maintenance, deterioration, damage and renovation",
     "1. Five kinds of cost, kept apart",
@@ -2702,7 +2702,8 @@
     "4a. Recorded gaps (nonblocking for the model approval; unresolved for publication readiness)",
     "5. Small residences (simplified; PROPOSED)",
     "6. Consumables and damage",
-    "6a. Building repair by condition step (RF-100, PROPOSED; author direction 2026-12-09, partly implemented)",
+    "6a. Building repair by condition step (RF-100, PROPOSED; author direction 2026-12-09)",
+    "6b. Damage event record and classification (RF-100, PROPOSED; author decision 2026-12-09: recorded event outcomes, no event table)",
     "7. Eras"
    ]
   },
