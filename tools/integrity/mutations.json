@@ -4546,5 +4546,23 @@
   "new": "| Blocking (property chapters); blocks economic-system validation |",
   "expect": "caught",
   "desc": "RF-70 reopened as blocking (closure reverted)"
+ },
+ {
+  "id": "M496",
+  "file": "Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md",
+  "op": "replace",
+  "old": "(454 files scanned, 0 path leaks",
+  "new": "(9999 files scanned, 0 path leaks",
+  "expect": "caught",
+  "desc": "final audit records a disclosure scan larger than the live scan (coverage floor)"
+ },
+ {
+  "id": "M497",
+  "file": "Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md",
+  "op": "replace",
+  "old": "(454 files scanned, 0 path leaks",
+  "new": "(454 files scanned, 2 path leaks",
+  "expect": "caught",
+  "desc": "final audit records path leaks"
  }
 ]
