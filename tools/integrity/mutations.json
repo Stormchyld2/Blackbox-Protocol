@@ -3584,6 +3584,87 @@
   "desc": "count per line instead of per occurrence"
  },
  {
+  "id": "M401",
+  "file": "tools/integrity/partial_labor.py",
+  "op": "replace",
+  "old": "min(D(1), D(completed) / required, (QCAP * field_members) / peak)",
+  "new": "min(D(1), D(completed) / required)",
+  "expect": "caught",
+  "desc": "season cap removed"
+ },
+ {
+  "id": "M402",
+  "file": "tools/integrity/partial_labor.py",
+  "op": "replace",
+  "old": "min(D(1), D(completed) / required, (QCAP * field_members) / peak)",
+  "new": "min(D(1), D(completed) / required * D(\"1.2\"), (QCAP * field_members) / peak)",
+  "expect": "caught",
+  "desc": "completed labor overcounted"
+ },
+ {
+  "id": "M403",
+  "file": "tools/integrity/partial_labor.py",
+  "op": "replace",
+  "old": "prod = sup * a[\"net\"]",
+  "new": "prod = sup * a[\"net\"] * f",
+  "expect": "caught",
+  "desc": "yield per acre reduced a second time"
+ },
+ {
+  "id": "M404",
+  "file": "tools/integrity/partial_labor.py",
+  "op": "replace",
+  "old": "p2_available = budget - p1",
+  "new": "p2_available = budget",
+  "expect": "caught",
+  "desc": "labor days counted for two plots"
+ },
+ {
+  "id": "M405",
+  "file": "tools/integrity/partial_labor.py",
+  "op": "replace",
+  "old": "\"yieldPerAcreReducedAgain\": False}",
+  "new": "\"yieldPerAcreReducedAgain\": True}",
+  "expect": "caught",
+  "desc": "double penalty flag"
+ },
+ {
+  "id": "M406",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "Yield per acre is **not** reduced a second time",
+  "new": "Yield per acre is reduced in proportion",
+  "expect": "caught",
+  "desc": "F20D double penalty text"
+ },
+ {
+  "id": "M407",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "apply to GM-adjudicated agricultural tasks only",
+  "new": "apply to every agricultural task",
+  "expect": "caught",
+  "desc": "F20D competency scope"
+ },
+ {
+  "id": "M408",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "no automatic yield bonus, labor-speed multiplier",
+  "new": "an automatic yield bonus, labor-speed multiplier",
+  "expect": "caught",
+  "desc": "F20D competency modifiers"
+ },
+ {
+  "id": "M409",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "Closed (RF-87 decision, 2026-12-09)",
+  "new": "Nonblocking, deferred",
+  "expect": "caught",
+  "desc": "RF-87 class"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
