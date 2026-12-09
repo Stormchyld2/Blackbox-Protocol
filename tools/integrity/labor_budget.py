@@ -222,8 +222,20 @@ def single_worker():
     return rows
 
 
+def household_basis():
+    """RF-93 (approved 2026-12-09): the 40% household work applies once per working member to that member's own 266 days; a household's capacity is the sum of independent member budgets."""
+    rows = []
+    for n in (1, 2, 3, 4):
+        members = [worker(chr(65 + i)) for i in range(n)]
+        avail = sum(m["available"] for m in members)
+        hh = sum(m["household"] for m in members)
+        rows.append({"workingMembers": n, "available": q(avail), "householdWork": q(hh), "productive": q(avail - hh), "householdShareOfAvailable": q(hh / avail * 100, "0.1"),
+                     "appliedOncePerMember": hh == AM.HOUSEHOLD_SHARE * avail and all(m["household"] == CHORES for m in members)})
+    return rows
+
+
 def build():
-    return {"meaning": meaning(), "conditionalTable": conditional_table(), "singleWorker": single_worker(), "existing": reproduce_existing(), "scenarios": scenarios(), "recalc188": recalc_188(), "rf70": rf70(),
+    return {"householdBasis": household_basis(), "meaning": meaning(), "conditionalTable": conditional_table(), "singleWorker": single_worker(), "existing": reproduce_existing(), "scenarios": scenarios(), "recalc188": recalc_188(), "rf70": rf70(),
             "procedure": ["each working member has 266 usable days a year (F20A)", "household work (F20A 40%, 106.4 days a working member) and the household's 60 maintenance days are charged first",
                           "field days, paid days and any other required labor draw from what remains; no member's total exceeds 266", "field days are also limited by season to 39.8 in each of three quarters (119.4 a year)",
                           "wage income is only for paid days actually assigned inside the budget", "production is the yield of the area completed field days support"],

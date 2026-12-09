@@ -77,7 +77,7 @@ Verified unchanged by the tests: the 1 BVU ration anchor, wages of 2, 3, 5, 8 an
 ## 10. Approval questions
 1. Confirm the labor-supported-area reading in step 4 (RF-87).
 2. A rounding rule for indivisible units when splitting food or the tenant share (RF-88).
-3. Whether a household's 40% household share is per working member (F20A) or per household, since it fixes the paid days a worker can have (RF-86).
+3. ~~Whether a household's 40% household share is per working member (F20A) or per household~~ **Decided 2026-12-09 (RF-93): per working member, as F20A states; see section 11 (household work basis).**
 4. A recorded stock of food for sale in settlements (RF-89).
 5. Whether competencies G-011 to G-018 should affect field labor (RF-90); none is assumed.
 
@@ -103,6 +103,8 @@ Proposed procedure and verification only; F20A is unchanged and no value, wage, 
 5. Seasonal limit: six tenant acres, one farmer: 67.8 field days needed against 119.3 a year, peak quarter 4.87 days an acre against 39.8, so one farmer can work at most 8.17 acres by season (8.81 by annual budget). Production 3,377, tenant obligation 844.
 
 **Answers.** 1.88 acres is a correct food requirement only under the unsupported assumption of 266 paid days; with 159.6 paid days it is 2.17 acres and with 1.88 acres the household is short 162 rations. It is feasible for one worker as farmer, is not feasible with 266 paid days, and is feasible alongside paid work only at 159.6 paid days or fewer. Multiple workers make it feasible provided each keeps their own budget. Executing the cycle needs no missing mechanic beyond RF-76 (GM availability record, implemented), RF-87, RF-90 and RF-93. The acreage, wages and yields were not changed.
+
+**Household work basis (RF-93, approved 2026-12-09).** The 40% household-work share is applied **per working member** to that member's own 266 days (106.4 days), as F20A states. A household's capacity is the sum of independent member budgets (two members: 532 available, 212.8 household work, 319.2 productive; three: 798, 319.2, 478.8). The 40% is never applied a second time to a household total, and a day charged to household work cannot also be field or paid time. Preserved: 266 and 159.6 under the stated assumptions. No value changed; RF-86 stays blocking until the shared labor model is executable end to end.
 
 ## 12. RF-70 reassessment against the corrected time basis (2026-12-09)
 Comparable measures (level 1 wage 2 BVU a day, grain 1.3333 BVU a ration, 25% landlord share, ration-share mix, 11.30 field days an acre): net rations per field day 49.8 (24.9 times the wage for the same day); tenant keeps 37.3 (18.7 times); landlord receives 12.4 (6.2 times). Same-budget year (159.6 days): owner farm net 5,943 against a 319.2 BVU wage budget is 18.6 times; tenant 4,457 is 14.0 times. The earlier 14.5 times compared net output of 159.6 field days with 266 paid days (different periods); equal-days comparison is **24.2 to 24.9 times**. So correcting the time basis materially changes the ratio and **does not remove the disparity**; the cause is still unresolved because F20A does not allocate net product among labor, land, tools, capital and risk, and the price of marketable surplus is undefined. RF-70 stays blocking and open; nothing is rescaled.
