@@ -1,7 +1,7 @@
 # HW-02 — The Halden Institute in Public Memory
 ## Player-facing institutional history, 1960–January 2026
 
-The Halden Institute was founded in 1960 by Malcolm Halden, a Minneapolis-born electrical engineer and research administrator. The son of Norwegian immigrants, Halden had studied at the University of Minnesota and MIT before moving into interdisciplinary research management during the 1950s. His interests extended beyond the reliability of individual machines to the relationships between communications, transportation, public services and the people responsible for maintaining them.
+The Halden Institute was founded in Minneapolis, Minnesota, in 1960 by Malcolm Halden, a Minneapolis-born electrical engineer and research administrator. The son of Norwegian immigrants, Halden had studied at the University of Minnesota and MIT before moving into interdisciplinary research management during the 1950s. His interests extended beyond the reliability of individual machines to the relationships between communications, transportation, public services and the people responsible for maintaining them.
 
 The Institute grew out of a practical concern: a community could possess skilled workers, equipment and emergency plans and still be vulnerable to failures elsewhere. Its research brought together technical and administrative specialists to consider how essential services could remain available during serious disruption. That work belonged to a wider international tradition of emergency preparation; Halden was neither its inventor nor its sole authority.
 
@@ -17,3 +17,6 @@ A further question for researchers examining the Institute's public legacy is wh
 
 ## Editorial boundary (not reader-facing)
 Derived from public portions of 05C/05A and the Core alternate history; complements the separate GM-only HW-02 dossier. The text does not disclose Looking Glass participation, the Initiative relationship, internal coalitions, restricted governance particulars or later-era outcomes. Proposed public artifacts and exact publication titles remain to be developed. This is a sourcebook passage, not a replacement for the existing full public history or a change to the paused handbook.
+
+
+The institute retains its headquarters in Minneapolis as of January 2026 (creator-approved location, 2026-12-09; see 05G).
