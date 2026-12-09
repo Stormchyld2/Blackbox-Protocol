@@ -58,3 +58,7 @@ A separate skeptical read of 05A–05I against the revised 05 overview identifie
 ## Governance decision and milestone status — 2026-11-26
 
 The 05D capitalization (38% economic family stake and approximately 56% ordinary voting power), separate family holding/trust structure, two distinct corporate boards, and current 2026 chairs/executives have been adopted as **working canon** and reconciled in 05D, 05H and the corporate guide. This closes the governance-model decision flagged in CCA-03; detailed biographies, legal formation dates, historical tenures and proposed GM incidents retain their explicit provisional status. The corporate narrative development milestone is **closed for the current roadmap phase**, with site dossiers, F23 local ledgers and any later independent editorial review deferred. Closure does not assert a full repository-wide rules audit.
+
+
+## Creator decision — 2026-12-09
+CCA-04 headquarters-city questions are resolved by 05G: both Cindrix Corporation and the Halden Institute were founded in Minneapolis, Minnesota, and retain headquarters there in January 2026. Exact addresses and campus layouts are not required for historical completeness. Northreach founder identities follow the approved public dossier consolidated in commit dc8f7670034b399814d29ac270d3fbfc55ccadc1; older conversation drafts are not competing authority. Axiom cross-era continuity remains subject to source verification.
