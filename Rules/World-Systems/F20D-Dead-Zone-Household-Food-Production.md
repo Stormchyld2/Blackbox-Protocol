@@ -24,7 +24,7 @@ The cycle is **one year** (365 eating days; F20A's 266 usable days a working mem
 1. **Members and needs.** need = sum of members' ration requirements for the year (a household of four needs 1,460).
 2. **Land, stocks and employment.** Land: owned acres plus tenant acres allocated in the plot record. Stocks: the opening store. Employment: positions recorded and open. Anything not recorded is zero.
 3. **Assign non-overlapping labor.** Per working member: household tasks, maintenance, field days and paid days within the budget. An assignment that exceeds the budget is rejected for that member.
-4. **Production from completed work.** The cultivated area is split by the F20A diet shares; required field-days by quarter are the F20A figures; production is the net yield of the area the completed work supports: the fraction min(completed field-days / required, one worker-quarter capacity of 39.8 days a field worker / peak quarter requirement). Inadequate labor therefore reduces the worked area; it never yields unlimited production (the yield from incomplete labor is an interpretation awaiting approval, RF-87).
+4. **Production from completed work.** The cultivated area is split by the F20A diet shares; required field-days by quarter are the F20A figures; production is the net yield of the area the completed work supports: the fraction min(completed field-days / required, one worker-quarter capacity of 39.8 days a field worker / peak quarter requirement). Inadequate labor therefore reduces the worked area; it never yields unlimited production (the labor-supported-area rule, approved 2026-12-09, section 13).
 5. **Tenant obligations.** Step 1 of section 3 on the tenant acres' harvest only.
 6. **Wages and other confirmed resources.** Days worked in a recorded position, inside its days and expiry, at its recorded wage. Days outside earn nothing.
 7. **Purchases.** Money (opening money plus wages) buys rations at the applicable price, no more than the seller has.
@@ -75,11 +75,11 @@ Verified unchanged by the tests: the 1 BVU ration anchor, wages of 2, 3, 5, 8 an
 **Closed by this implementation (procedure implemented, tested and executable for divisible rations):** RF-75, RF-76 (availability record), RF-77, RF-79, RF-80, RF-81, RF-82, RF-84, RF-85. **Retained:** RF-70 (blocking; the farm-return discrepancy is not resolved and RF-86 changes its basis), RF-83 (narrowed to RF-87 and RF-90), RF-78, RF-22 and the other affordability findings. **New:** RF-86 shared time budget against 266 paid days (blocking); RF-87 yield from incomplete labor; RF-88 indivisible units and rounding; RF-89 no settlement food stock record; RF-90 competencies not used by any rule for field work; RF-91 only the annual cycle is defined; RF-92 no priority between households competing for a plot. The household-production mechanics are **not** complete: passing tests shows structure, not that landless, tenant or mixed households are playable.
 
 ## 10. Approval questions
-1. Confirm the labor-supported-area reading in step 4 (RF-87).
+1. ~~Confirm the labor-supported-area reading in step 4 (RF-87).~~ **Approved 2026-12-09; see section 13.**
 2. A rounding rule for indivisible units when splitting food or the tenant share (RF-88).
 3. ~~Whether a household's 40% household share is per working member (F20A) or per household~~ **Decided 2026-12-09 (RF-93): per working member, as F20A states; see section 11 (household work basis).**
 4. A recorded stock of food for sale in settlements (RF-89).
-5. Whether competencies G-011 to G-018 should affect field labor (RF-90); none is assumed.
+5. ~~Whether competencies G-011 to G-018 should affect field labor (RF-90)~~ **Decided 2026-12-09: only in GM-adjudicated agricultural tasks; see section 13.**
 
 ## 11. Shared annual labor budget (RF-86, verified 2026-12-09)
 Proposed procedure and verification only; F20A is unchanged and no value, wage, yield or acreage was altered. Tool: `tools/integrity/labor_budget.py`.
@@ -108,3 +108,14 @@ Proposed procedure and verification only; F20A is unchanged and no value, wage, 
 
 ## 12. RF-70 reassessment against the corrected time basis (2026-12-09)
 Comparable measures (level 1 wage 2 BVU a day, grain 1.3333 BVU a ration, 25% landlord share, ration-share mix, 11.30 field days an acre): net rations per field day 49.8 (24.9 times the wage for the same day); tenant keeps 37.3 (18.7 times); landlord receives 12.4 (6.2 times). Same-budget year (159.6 days): owner farm net 5,943 against a 319.2 BVU wage budget is 18.6 times; tenant 4,457 is 14.0 times. The earlier 14.5 times compared net output of 159.6 field days with 266 paid days (different periods); equal-days comparison is **24.2 to 24.9 times**. So correcting the time basis materially changes the ratio and **does not remove the disparity**; the cause is still unresolved because F20A does not allocate net product among labor, land, tools, capital and risk, and the price of marketable surplus is undefined. RF-70 stays blocking and open; nothing is rescaled.
+
+## 13. Partial labor and competencies (RF-87 and RF-90, approved 2026-12-09)
+Tool: `tools/integrity/partial_labor.py`. No yield, field-day figure, wage, price or capacity value is altered.
+
+**Labor-supported-area rule (RF-87).** Agricultural production is limited to the acreage the completed field labor supports. Supported fraction = the least of 1, completed field-days divided by required field-days (F20A: 11.30 an acre on the 60/20/20 split), and 39.8 field-days a field worker divided by the peak-quarter requirement. Production is the unchanged F20A net yield of the supported acreage (562.9 net rations an acre on the ration-share mix, condition multipliers as declared). Yield per acre is **not** reduced a second time: incomplete labor reduces area, never yield per supported acre.
+- **Worked example.** 2.59 acres need 29.3 field-days. With half completed (14.7 days) the supported fraction is 0.500, supported area 1.30 acres, production 730 rations against 1,460; a quarter of the labor supports 0.65 acres (365); no labor, no production. Ten acres, one farmer: 113.0 days required, but the peak-quarter capacity supports only 0.817 (8.17 acres, 4,598 rations); with two farmers all 10 acres are supported (5,629).
+- **Rounding.** Supported acres are shown to 0.01 acre and production to 0.1 ration. Nothing is rounded inside the calculation; the cycle's existing rounding-down of food quantities is unchanged.
+- **One day, one use.** A day assigned to one plot is not available to another plot, and a day assigned to a paid position is not a field day; a member whose assignments plus household work exceed 266 days is rejected for that member (a member assigned 150 field and 100 paid days is rejected and none of those days counts).
+- **Not defined (RF-94).** The rule uses the annual total with the peak-quarter capacity limit; it does not track which quarter the completed days were worked in.
+
+**Competencies (RF-90).** Competencies G-011 to G-018, DZ-G-011 to DZ-G-014 and G-199 apply to GM-adjudicated agricultural tasks only (a specific difficult task, such as treating a blight or diagnosing soil), resolved with the existing competency mechanics and common I to V rubric. They give no automatic yield bonus, labor-speed multiplier, acreage increase or penalty, and the F20A reference production, field-day figures and this procedure stay competency-neutral.
