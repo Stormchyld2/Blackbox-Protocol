@@ -3764,6 +3764,33 @@
   "desc": "DR-25 status in matrix"
  },
  {
+  "id": "M421",
+  "file": "Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md",
+  "op": "replace",
+  "old": "**declares nothing complete**",
+  "new": "**declares the system complete**",
+  "expect": "caught",
+  "desc": "final audit completeness claim"
+ },
+ {
+  "id": "M422",
+  "file": "Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md",
+  "op": "replace",
+  "old": "RF-70 and RF-86 stay blocking by the author's instruction",
+  "new": "RF-70 and RF-86 are closed",
+  "expect": "caught",
+  "desc": "final audit RF-70 and RF-86"
+ },
+ {
+  "id": "M423",
+  "file": "Development/Audits/FINAL-COMPREHENSIVE-AUDIT-2026-12-09.md",
+  "op": "replace",
+  "old": "the F17D rename is not applied",
+  "new": "the F17D rename is applied",
+  "expect": "caught",
+  "desc": "final audit rename status"
+ },
+ {
   "id": "C01",
   "file": "README.md",
   "op": "replace",
