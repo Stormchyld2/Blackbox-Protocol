@@ -82,7 +82,8 @@ test('insufficient acreage, insufficient employment and partial labor', () => {
   near(s7.paidDays, 60, 's7 paid'); near(s7.foodPurchased, 60 * W / PRICE, 's7 rations'); assert.ok(n(s7.paidDays) <= n(s7.employmentRecordDays));
   assert.equal(s8.supportedFraction, '0.500');
   near(s8.supportedAcres, 2.59 / 2, 's8 supported acres'); near(s8.supportedProductionNet, NEED / 2, 's8 production');
-  assert.equal(s8.quarterDetail.lateCreditDays, '2.57'); // the annual rule credits late days
+  assert.equal(s8.quarterDetail.annualRuleFraction, '0.500'); // on time, so both rules agree
+  assert.deepEqual(s8.quarterDetail.windows.map((w) => w.completion), ['0.500', '0.500', '0.500', '0.500']);
   for (const s of S) assert.equal(s.tenantObligation === '0.0' || s.label === '5', true);
 });
 
@@ -95,16 +96,30 @@ test('defective ledgers are all detected (266 paid days, double household work, 
   assert.match(d.defects.messages['annual declared different from the quarters'][0], /declared annual total 100 differs/);
 });
 
-test('RF-87 integration: late days are flagged, never converted into a second penalty, and the quarter-bound reading is unadopted', () => {
-  const [onTime, late, allLate] = d.lateCredit;
-  assert.equal(onTime.lateCreditDays, '0.00'); assert.equal(onTime.supportedFraction, '1.000');
-  assert.equal(late.supportedFraction, '0.500'); assert.equal(late.proposedQuarterBoundFraction, '0.089');
-  assert.equal(allLate.supportedFraction, '1.000'); assert.equal(allLate.proposedQuarterBoundFraction, '0.000'); assert.ok(n(allLate.lateCreditDays) > 20);
-  assert.equal(d.seasonal.decisionProposals.length, 3);
-  for (const p of d.seasonal.decisionProposals) assert.match(p.status, /^unadopted/);
+test('D-94A: labor counts in the quarter performed; late days credit nothing earlier; windows without a requirement never reduce support', () => {
+  const [onTime, half, catchUp, allLate, plantLate] = d.lateCredit;
+  assert.equal(onTime.supportedFraction, '1.000'); assert.equal(onTime.lateCreditDaysUnderAnnualRule, '0.00');
+  assert.equal(half.supportedFraction, '0.500'); assert.equal(half.annualRuleFraction, '0.500');
+  assert.equal(catchUp.supportedFraction, '0.500'); assert.equal(catchUp.annualRuleFraction, '0.698'); assert.equal(catchUp.lateCreditDaysUnderAnnualRule, '3.00');
+  assert.equal(allLate.supportedFraction, '0.000'); assert.equal(allLate.annualRuleFraction, '1.000'); assert.ok(n(allLate.lateCreditDaysUnderAnnualRule) > 22);
+  assert.equal(plantLate.supportedFraction, '0.000'); // planting done in autumn credits nothing to the spring requirement
+  for (const c of d.lateCredit) assert.ok(n(c.supportedFraction) <= n(c.annualRuleFraction) + 1e-9, c.case);
+  // independent window arithmetic: grain 7.0, potato 23.8, bean 14.8 field-days an acre, shares plant .30/.30/.30, tend .20/.30/.30, harvest .50/.40/.40 on the 60/20/20 ration split
+  const w = onTime.windows;
+  assert.equal(w.length, 4); // winter has no window
+  for (const x of w) assert.ok(!x.quarters.includes(1));
+  assert.deepEqual(w.map((x) => x.quarters), [[2], [2, 3], [3], [4]]);
+  assert.equal(w.reduce((t, x) => t + n(x.required), 0).toFixed(1), '29.3');
+  assert.equal(w[0].required, '8.80'); assert.equal(w[1].required, '7.67'); assert.equal(w[2].required, '5.61'); assert.equal(w[3].required, '7.24');
+  for (const x of w) assert.equal(x.credited, x.required);
   assert.equal(d.seasonal.missing.length, 6);
-  assert.match(f20d, /\*\*Nothing here is adopted\.\*\*/);
-  assert.match(f20d, /RF-94 is \*\*retained\*\*/);
+  assert.match(d.seasonal.decisions['D-94A'], /approved 2026-12-09 with qualifications and implemented/);
+  assert.match(d.seasonal.decisions['D-94B'], /^not recorded/);
+  assert.match(d.seasonal.decisions['D-94C'], /^recorded only as far as it confirms F20A/);
+  assert.match(f20d, /## 16\. Seasonal labor decisions \(D-94A, D-94B, D-94C; 2026-12-09\)/);
+  assert.match(f20d, /\*\*D-94B \(not recorded; authorization requested\)\.\*\*/);
+  assert.match(f20d, /\*\*RF-94 stays open and nonblocking\*\* until S1 to S6 are resolved/);
+  for (const c of d.lateCredit) assert.ok(f20d.includes(`| ${c.case} | ${c.supportedFraction} | ${c.annualRuleFraction} | ${c.lateCreditDaysUnderAnnualRule} |`), c.case);
 });
 
 test('RF-70 effect is reported, RF-70 and RF-86 findings, and the written scenario table equals the tool', () => {
