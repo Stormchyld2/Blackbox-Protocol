@@ -5365,5 +5365,23 @@
   "new": "EARNINGS_LEVEL1 = D(\"532\")",
   "expect": "caught",
   "desc": "F22H: report uses the superseded 266-day earnings basis"
+ },
+ {
+  "id": "M577",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "If a category falls short, run the deprivation lookup above once for that category and day",
+  "new": "If a category falls short, ignore the deprivation lookup for that category and day",
+  "expect": "caught",
+  "desc": "Block 5 shortage no longer runs the approved deprivation lookup"
+ },
+ {
+  "id": "M578",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "*Dead Zone:* days of food and water are always tracked",
+  "new": "*Dead Zone:* days of food and water are never tracked",
+  "expect": "caught",
+  "desc": "Block 5 Dead Zone survival tracking removed"
  }
 ]
