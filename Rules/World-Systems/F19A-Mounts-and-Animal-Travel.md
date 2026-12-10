@@ -54,7 +54,7 @@ Other animals (AN-04, AN-06 to AN-12) are not travel animals. Taming a wild anim
 
 ## 6. Feed, water and care *(P)*
 
-A mount or draft animal needs **4 food ration units and 4 water ration units per day** (a person needs 1 of each, F20); a dog needs 1 food and 1 water; a goat or sheep 1 food and 1. Where forage and clean water are available along the route, the GM may waive the food cost for a day. Heat, cold and heavy work double needs, as F20 does for characters. An animal without feed loses its stamina recovery for that day; one without water at the end of a day will not travel the next until watered. **Care** (grooming, hoof and tack checks) is a daily Animal Husbandry maintenance task, routine if the character has the time; skipping it for several days is a story complication, not an automatic penalty.
+A mount or draft animal needs **4 food ration units and 4 water ration units per day** (a person needs 1 of each, F20); a dog needs 1 food and 1 water; a goat or sheep 1 food and 1. Where forage and clean water are available along the route, the GM may waive the food cost for a day. Heat, cold and heavy work double needs, as F20 does for characters. An animal without feed loses its stamina recovery for that day; one without water at the end of a day will not travel the next until watered. **Care** (grooming, hoof and tack checks) is a daily Animal Husbandry maintenance task, routine if the character has the time; skipping it for several days is a story complication, not an automatic penalty. **Connection to F20 and F17 (no new tracking):** these are F20's abstract ration units (a water unit is the F20 planning quart; no mass is derived, F20 Block 5 item 7). An animal's units are a declared supply cost subtracted from the same inventory stock and days-of-supply number as the party's (F20 Block 5 items 6 and 7; the carry-capacity document section 7 item 3), never a separate animal ledger. Values are unchanged; whether they suit each species is the observation-only finding RF-104.
 
 ## 7. Judgment-call register
 
@@ -63,7 +63,7 @@ A mount or draft animal needs **4 food ration units and 4 water ration units per
 3. Load factor 3 for riding and pack animals; draft doubled.
 4. Riding uses Animal Husbandry (no new skill).
 5. Mounted combat −10 at a gallop; mount attacked at +10.
-6. Animal feed: 4 food and 4 water ration units per day for large animals.
+6. Animal feed: 4 food and 4 water ration units per day for large animals (F20 ration units drawn from the same stock; see section 6).
 
 ## 8. Acceptance
 
