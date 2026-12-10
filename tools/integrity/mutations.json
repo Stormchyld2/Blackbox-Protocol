@@ -5694,9 +5694,18 @@
   "id": "M613",
   "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
   "op": "replace",
-  "old": "| F13 falls, environmental harm, poison and illness resistance (owner text; approval status unconfirmed, see F13 row-split record) | Guided if relevant | Compact | Core |",
-  "new": "| F13 falls, environmental harm, poison and illness resistance (owner text; approval status unconfirmed, see F13 row-split record) | Guided if relevant | Compact | Off |",
+  "old": "| F13 falls, environmental harm, poison and illness resistance (owner-governed; author decision 2026-12-10, see F13 row-split record) | Guided if relevant | Compact | Core |",
+  "new": "| F13 falls, environmental harm, poison and illness resistance (owner-governed; author decision 2026-12-10, see F13 row-split record) | Guided if relevant | Compact | Off |",
   "expect": "caught",
   "desc": "F13 falls/exposure off in Standard"
+ },
+ {
+  "id": "M614",
+  "file": "Development/Audits/F28-F13-ROW-SPLIT-2026-12-10.md",
+  "op": "replace",
+  "old": "Option A approved",
+  "new": "Option B approved",
+  "expect": "caught",
+  "desc": "F13 decision record states wrong option"
  }
 ]

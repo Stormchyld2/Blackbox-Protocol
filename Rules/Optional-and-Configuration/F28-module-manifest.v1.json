@@ -8,7 +8,7 @@
     "branch": "qs01-publication-reconciliation-mainline",
     "commit": "54f6ab10eb38d3c91eb633a8a207a545577924df",
     "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-    "blobSha": "94aa5af67893fb65df662bc04ad11cefe851a43c",
+    "blobSha": "661f6d2ea989527dbe1d39fc569e21b862ea76d5",
     "authority": "F28 with owner-rule sources; F27 governs layers/packages; F31 governs executable implementation"
   },
   "invariants": [
@@ -597,8 +597,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-          "blobSha": "94aa5af67893fb65df662bc04ad11cefe851a43c",
-          "version": "git:94aa5af67893fb65df662bc04ad11cefe851a43c"
+          "blobSha": "661f6d2ea989527dbe1d39fc569e21b862ea76d5",
+          "version": "git:661f6d2ea989527dbe1d39fc569e21b862ea76d5"
         }
       ]
     },
@@ -1383,7 +1383,7 @@
     {
       "id": "blackbox:f28:setting:f28-2:034c-f13-falls-environmental-harm-poison-illness",
       "family": "F28.2",
-      "ownerLabel": "F13 falls, environmental harm, poison and illness resistance (owner text; approval status unconfirmed, see F13 row-split record)",
+      "ownerLabel": "F13 falls, environmental harm, poison and illness resistance (owner-governed; author decision 2026-12-10, see F13 row-split record)",
       "ownerRuleIds": [
         "F13"
       ],
@@ -1395,7 +1395,7 @@
         "simulation": "Provider, supply and time ledger",
         "custom": "Core outcomes; compatible detail"
       },
-      "approvalStatus": "proposed",
+      "approvalStatus": "owner-governed",
       "sourceLine": 132
     },
     {
