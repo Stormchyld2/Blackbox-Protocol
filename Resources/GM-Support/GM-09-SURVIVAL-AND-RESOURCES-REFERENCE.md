@@ -7,7 +7,7 @@
 | Food | **1 ration unit per character per day** |
 | Water | **1 ration unit per character per day** |
 
-GM declares altered demand before the interval when fictional conditions justify it (e.g. heat/exertion or cold/inadequate shelter). A unit is an **abstract game ration**, not a physical medical standard. Do not infer that a retail package equals one ration unit. **Water unit:** one US quart is one water ration unit (planning convention, no mass; F20 Block 5 item 7). **Animals:** the F19A section 6 units are subtracted from the same stock, never a second ledger. **Load (Advanced/Simulation):** a package counts once at its catalogue mass; no mass is derived from rations or days of supply (the carry-capacity document section 7 item 3).
+GM declares altered demand before the interval when fictional conditions justify it (e.g. heat/exertion or cold/inadequate shelter). A unit is an **abstract game ration**, not a physical medical standard. Do not infer that a retail package equals one ration unit. **Water unit:** one US quart is one water ration unit (planning convention; F20 Block 5 item 7); in Advanced and Simulation load carried water counts 2.1 lb per quart plus the container's empty mass, once (the carry-capacity document section 7 item 3). **Animals:** the F19A section 6 units are subtracted from the same stock, never a second ledger. **Load (Advanced/Simulation):** a package counts once at its catalogue mass; no mass is derived from rations or days of supply (the carry-capacity document section 7 item 3).
 
 ## Daily GM resource ledger
 | Day | People | Food demand / supplied | Water demand / supplied | Shelter/exposure | Resource change / note |
