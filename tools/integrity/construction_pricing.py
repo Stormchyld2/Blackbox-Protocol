@@ -3,7 +3,7 @@
 
 Dead Zone reference BVU per trade unit comes from, in order:
   1. a catalogue valuation (DZ-LOCAL basePoints / K=4) times the stated unit conversion, class "materials" (authority-derived, applied);
-  2. a labor-content value (hours / 8 x the approved wage of the work's level 2/3/5/8/12): hours are ASSUMPTION, so these stay Proposed until approved.
+  2. a labor-content value (hours / 8 x the approved wage of the work's level 2/3/5/8/12): hours are creator-approved valuation assumptions for the fourteen labor-content forms only, not production durations.
 A settlement price applies the settlement's "materials" factor once to the exact reference and rounds once to a quarter-BVU (D4).
 A catalogue item priced by merchant quote carries the merchant's price with no factor. Lots: whole packages are paid in full; the bulk and small package sizes come from the form record.
 """
@@ -14,6 +14,7 @@ from decimal import Decimal as D, ROUND_CEILING
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import settlement_price as SP  # noqa: E402
+import construction_material_families as CM  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 WAGE = {1: D(2), 2: D(3), 3: D(5), 4: D(8), 5: D(12)}
@@ -29,13 +30,24 @@ def forms():
         return {x["id"]: x for x in json.load(f)["forms"]}
 
 
+def approved_labor_reference(form_id):
+    """Exact economic reference from the approved assumed hours; not a crafting duration."""
+    for row in CM.FORMS:
+        if row[0] == form_id and row[10] is not None and row[12] is None:
+            return row[10] / D(8) * WAGE[row[11]]
+    return None
+
+
 def reference_bvu(form_id):
-    """(exact reference BVU per trade unit, basis, applied) for a form; applied is True only for catalogue-authority values."""
+    """(exact reference BVU per trade unit, basis, applied) for a form; applied is True for catalogue and approved labor valuations."""
     f = forms()[form_id]
     if form_id in AUTHORITY:
         item, per = AUTHORITY[form_id]
         rec = SP.items()[item]
         return D(rec["basePoints"]) / SP.K * per, f"catalogue {item} {rec['basePoints']} points / K=4 x {per}", True
+    labor = approved_labor_reference(form_id)
+    if labor is not None:
+        return labor, "labor content (hours assumed): " + f["dzBVUMethod"], True
     return D(f["dzBVUPerTradeUnit"]), "labor content (hours assumed): " + f["dzBVUMethod"], False
 
 
@@ -104,7 +116,7 @@ def table_rows():
 def table_markdown():
     out = ["| Item | Material | Unit or lot | Existing reference authority | Recommended DZ BVU per unit | Recommended Core dollar reference per unit | Derivation | Dependencies | Mechanical consequence |", "|---|---|---|---|---:|---:|---|---|---|"]
     for r in table_rows():
-        auth = "catalogue (applied)" if r["applied"] else "approved wage scale x assumed hours"
+        auth = "catalogue (applied)" if r["id"] in AUTHORITY else ("creator-approved wage scale x assumed hours" if r["applied"] else "approved wage scale x assumed hours")
         if r["id"] == "MAT-092":
             auth = "catalogue DZ-LOCAL-064 (pane size undeclared)"
         bvu_txt = f"{r['bvu'].normalize():f}"
