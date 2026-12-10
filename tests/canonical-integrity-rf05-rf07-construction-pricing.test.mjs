@@ -42,7 +42,14 @@ test('lots: whole packages are paid in full; units convert exactly; approved lab
   assert.equal(py('str(C.reference_bvu("MAT-094")[0])'), '0.1875');
   assert.equal(py('str(C.reference_bvu("MAT-098")[0])'), '1.875');
   assert.equal(Number(py('C.price("MAT-088",100,"DZ-SET-001")').exact), 159.375);
-  assert.equal(py('C.reference_bvu("MAT-092")[2]'), false);
+  assert.equal(py('C.reference_bvu("MAT-092")[2]'), true);
+  assert.equal(py('str(C.reference_bvu("MAT-092")[0])'), '0.625');
+  assert.equal(py('C.price("MAT-092",7,"DZ-SET-001")').tradeUnitsPaid, '12');
+  assert.equal(Number(py('C.price("MAT-092",7,"DZ-SET-001")').exact), 6.375);
+  assert.equal(py('C.core_estimate("MAT-092",7)').status, 'GM quote required');
+  assert.equal(py('C.core_estimate("MAT-092",7)').exactCents, null);
+  assert.equal(py('C.core_estimate("MAT-092",7,100)').exactCents, '1200');
+  assert.equal(py('C.core_estimate("MAT-093",1)').status, 'derived reference');
   assert.equal(Number(p.exact), 68.85);
 });
 
