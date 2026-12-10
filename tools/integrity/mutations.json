@@ -1403,8 +1403,8 @@
   "id": "M157",
   "file": "tools/integrity/construction_material_families.py",
   "op": "replace",
-  "old": "D(\"1.30\"), 100, 1, None, 3, \"DZ-LOCAL-064\"",
-  "new": "D(\"1.30\"), 100, 1, D(1), 3, None",
+  "old": "D(\"1.30\"), 102, 6, None, 3, \"DZ-LOCAL-064\"",
+  "new": "D(\"1.30\"), 102, 6, D(1), 3, None",
   "expect": "caught",
   "desc": "Glass stops reusing the DZ catalogue valuation"
  },
