@@ -60,3 +60,17 @@ test('A-8: one trauma kit consumed per stabilization attempt; first aid kit dail
   assert.match(GM02, /up one trauma kit \(EQ-056\), success or failure/);
   assert.match(GM03, /one trauma kit EQ-056 consumed per attempt/);
 });
+
+const F14 = r('Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md');
+test('penalty cap is Standard-only everywhere it is stated, and F28 row matches', () => {
+  assert.match(F12B, /Standard preset only\)\.\*\* Advanced and Simulation keep the existing cumulative penalties with no −30 cap/);
+  assert.match(F13, /\*\*Standard preset only\*\*, injury, stress and condition penalties/);
+  assert.match(F14, /\*\*Standard preset only\*\*, stress-band, injury and condition penalties/);
+  assert.match(GM01, /Standard preset only\)/);
+  assert.match(GM03, /in the Standard preset only, injury, stress and condition/);
+  assert.match(F28, /\| F13\/F14\/F12B stacked injury, stress and condition penalties \| Not specified \| Not specified \| Cumulative, combined cap −30; feasibility on raw sum first \| Cumulative, no cap \| Cumulative, no cap \|/);
+  const row = JSON.parse(r('Rules/Optional-and-Configuration/F28-module-manifest.v1.json')).subsystemSettings.find((x) => x.id.includes('034b-stacked'));
+  assert.equal(row.presetValues.advanced, 'Cumulative, no cap');
+  assert.equal(row.presetValues.simulation, 'Cumulative, no cap');
+  assert.match(row.presetValues.standard, /cap −30/);
+});

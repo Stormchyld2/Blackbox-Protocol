@@ -874,7 +874,7 @@
   },
   {
    "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
-   "minBytes": 10496,
+   "minBytes": 10574,
    "headings": [
     "F13 — Damage, Injuries and Recovery",
     "Health and injury",
@@ -891,7 +891,7 @@
   },
   {
    "path": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
-   "minBytes": 4090,
+   "minBytes": 4162,
    "headings": [
     "F14 — Psychological Mechanics",
     "Pressure and resilience",
@@ -1630,12 +1630,12 @@
   },
   {
    "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
-   "minBytes": 4709,
+   "minBytes": 4836,
    "headings": [
     "GM-01 — Difficulty and Checks Quick Reference",
     "Before the roll",
     "Difficulty ladder (R03)",
-    "Stacked penalties: order and cap (Standard)",
+    "Stacked penalties: order and cap (Standard preset only)",
     "Competency bonus (existing approved values)",
     "D100 outcome bands (R06)",
     "Assistance and retry (R02)",
@@ -1663,7 +1663,7 @@
   },
   {
    "path": "Resources/GM-Support/GM-03-INJURY-AND-RECOVERY-REFERENCE.md",
-   "minBytes": 4248,
+   "minBytes": 4272,
    "headings": [
     "GM-03 — Injury, Dying and Recovery Reference",
     "Injury from penetrating harm",
@@ -2169,7 +2169,7 @@
   },
   {
    "path": "Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md",
-   "minBytes": 12495,
+   "minBytes": 12629,
    "headings": [
     "F12B — Conditions, Area Effects and Vehicle Combat",
     "1. Conditions",
