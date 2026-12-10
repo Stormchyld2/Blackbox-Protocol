@@ -1,5 +1,5 @@
 # RF-106 pricing-class correction proposal (2026-12-10)
-**Status:** PROPOSAL, not canon and not applied. Written at the author's direction (2026-12-10). The water, materials and general settlement factors stay **inactive**. The food factor rule (F18, Group 4) stays operational unchanged. No catalogue classification, price or retailer inventory is altered by this document.
+**Status:** SUPERSEDED. Approved and implemented 2026-12-10 as P1 to P4; see RF106-DECISION-RECORD-2026-12-10.md. Original proposal text follows. Written at the author's direction (2026-12-10). The water, materials and general settlement factors stay **inactive**. The food factor rule (F18, Group 4) stays operational unchanged. No catalogue classification, price or retailer inventory is altered by this document.
 
 ## 1. The problem (confirmed)
 Each of the 804 priced Dead Zone items in `data/dead-zone/settlement-pricing.proposed.json` carries one `category` (food 53, water 10, materials 28, general 713). No canonical document defines these categories. The existing tools already work around them: `agri_reconcile.py` excludes seeds, cheesecloth and fishing gear from the food list by name keyword.
