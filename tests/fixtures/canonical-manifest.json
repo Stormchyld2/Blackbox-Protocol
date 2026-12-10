@@ -2703,7 +2703,7 @@
   },
   {
    "path": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
-   "minBytes": 15526,
+   "minBytes": 18636,
    "headings": [
     "F22C — Property maintenance, deterioration, damage and renovation",
     "1. Five kinds of cost, kept apart",
@@ -2711,6 +2711,8 @@
     "3. Deterioration thresholds (approved)",
     "4. Backlog and recovery (approved 2026-12-08, DR-05 Option B; gaps in 4a)",
     "4a. Recorded gaps (nonblocking for the model approval; unresolved for publication readiness)",
+    "4b. Restoration of lost condition (author decision A1, 2026-12-10)",
+    "4c. Unusable property (author decision B1, 2026-12-10)",
     "5. Small residences (simplified; PROPOSED)",
     "6. Consumables and damage",
     "6a. Building repair by condition step (RF-100, PROPOSED; author direction 2026-12-09)",
@@ -2736,7 +2738,7 @@
   },
   {
    "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
-   "minBytes": 14984,
+   "minBytes": 15069,
    "headings": [
     "F22F — Facility service capacity (PROPOSED)",
     "1. Rule",
@@ -2753,7 +2755,7 @@
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 35327,
+   "minBytes": 35513,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",

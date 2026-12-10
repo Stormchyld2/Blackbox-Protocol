@@ -2216,8 +2216,8 @@
   "id": "M246",
   "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
   "op": "replace",
-  "old": "The hours required to restore one lost condition step are **undefined**",
-  "new": "The hours required to restore one lost condition step are 40",
+  "old": "Degraded to usable: **25%** of the building's era-adjusted construction hours (F22D)",
+  "new": "Degraded to usable: **40 hours** of the building's era-adjusted construction hours (F22D)",
   "expect": "caught",
   "desc": "F22C restoration hours invented"
  },
@@ -2225,8 +2225,8 @@
   "id": "M247",
   "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
   "op": "replace",
-  "old": "not complete** while they remain",
-  "new": "complete** while they remain",
+  "old": "**not complete** for publication readiness while it remains",
+  "new": "**complete** for publication readiness while it remains",
   "expect": "caught",
   "desc": "F22C subsystem declared complete"
  },
@@ -2234,10 +2234,10 @@
   "id": "M248",
   "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
   "op": "replace",
-  "old": "occupancy, functionality beyond capacity 0, whether maintenance obligations continue to accrue",
-  "new": "occupancy",
+  "old": "The condition does not void a lease, loan, debt or commitment.",
+  "new": "The condition voids a lease, loan, debt or commitment.",
   "expect": "caught",
-  "desc": "F22C unusable gap narrowed"
+  "desc": "F22C unusable property voids existing obligations"
  },
  {
   "id": "M249",
@@ -2252,10 +2252,10 @@
   "id": "M250",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "F22C 4a, DR-05 | author decision later; none invented | Nonblocking, deferred |\n| RF-31",
-  "new": "F22C 4a, DR-05 | author decision later; none invented | Blocking (property chapters) |\n| RF-31",
+  "old": "| F22C 4a, DR-05 | Author decision A1 (2026-12-10)",
+  "new": "| F22C 4a, DR-05 | author decision later; none invented",
   "expect": "caught",
-  "desc": "RF-30 reclassified as blocking"
+  "desc": "RF-30 reverts to an undecided finding"
  },
  {
   "id": "M251",
@@ -5761,5 +5761,50 @@
   "new": "one US gallon is one water ration unit",
   "expect": "caught",
   "desc": "G5: GM-09 water unit changed"
+ },
+ {
+  "id": "M621",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "Unusable to usable: **50%**, one figure, never 25% plus 50%.",
+  "new": "Unusable to usable: **75%**, one figure, never 25% plus 50%.",
+  "expect": "caught",
+  "desc": "G3: unusable restoration share changed"
+ },
+ {
+  "id": "M622",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "Restoration does not reduce or erase backlog",
+  "new": "Restoration reduces backlog",
+  "expect": "caught",
+  "desc": "G3: restoration erases backlog"
+ },
+ {
+  "id": "M623",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "**The household-home exemption lapses** while the property is unusable.",
+  "new": "**The household-home exemption continues** while the property is unusable.",
+  "expect": "caught",
+  "desc": "G3: exemption survives unusable"
+ },
+ {
+  "id": "M624",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "is a valuation factor only, never functional capacity",
+  "new": "is also functional capacity",
+  "expect": "caught",
+  "desc": "G3: 0.20 treated as capacity"
+ },
+ {
+  "id": "M625",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "**The normal upkeep schedule continues.**",
+  "new": "**The normal upkeep schedule pauses.**",
+  "expect": "caught",
+  "desc": "G3: upkeep pauses while unusable"
  }
 ]
