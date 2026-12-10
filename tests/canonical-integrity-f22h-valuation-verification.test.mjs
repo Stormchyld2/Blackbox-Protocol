@@ -15,24 +15,24 @@ test('every held unit value and the takeoff recompute, and nothing is approved',
   // independent re-addition of quantity x held unit value
   const total = v.lines.reduce((s, r) => s + r.quantity * Number(r.unitBVUHeld), 0);
   assert.ok(Math.abs(total - Number(v.totals.takeoffTotal)) < 0.5);
-  assert.equal(Number(v.totals.takeoffTotal).toFixed(0), '3300');
-  assert.equal(Number(v.totals.withoutWire).toFixed(0), '1800');
-  assert.match(f22h, /3300 BVU of materials, or 1800 BVU/);
+  assert.equal(Number(v.totals.takeoffTotal).toFixed(0), '3050');
+  assert.equal(Number(v.totals.withoutWire).toFixed(0), '1550');
+  assert.match(f22h, /3050 BVU of materials, or 1550 BVU/);
   assert.match(f22h, /Held, not approved/);
 });
 
 test('the unsupported conversions and the floor-versus-takeoff implications are reproduced', () => {
   const w = v.lines.find((r) => r.id === 'MAT-095');
   assert.equal(w.extendedBVU, '1500.00');
-  assert.equal(v.totals.wireShareOfTotal, '45.5%');
+  assert.equal(v.totals.wireShareOfTotal, '49.2%');
   assert.equal(v.glassPaneSensitivity['6 sq ft pane (2 ft x 3 ft)'].glassBVU, '50.00');
   assert.equal(v.glassPaneSensitivity['12 sq ft pane (3 ft x 4 ft)'].glassBVU, '25.00');
   assert.equal(80 / 6 * 3.75, 50);
   const rent = (m) => (1525 + m) * (1 / 40 + 0.02);
   assert.equal(rent(0).toFixed(0), '69');
-  assert.equal(v.implications.withoutWire.costRentPerYear.slice(0, 5), rent(1800.25).toFixed(2).slice(0, 5));
-  assert.equal(v.implications.complete.value, '4825');
-  assert.equal(v.implications.complete.shareOfLevel1Earnings, '68.0%');
+  assert.equal(v.implications.withoutWire.costRentPerYear.slice(0, 5), rent(1550.25).toFixed(2).slice(0, 5));
+  assert.equal(v.implications.complete.value, '4575');
+  assert.equal(v.implications.complete.shareOfLevel1Earnings, '64.5%');
   assert.ok(v.notInTakeoff.length >= 10);
 });
 

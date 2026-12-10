@@ -41,6 +41,9 @@ def approved_labor_reference(form_id):
 def reference_bvu(form_id):
     """(exact reference BVU per trade unit, basis, applied) for a form; applied is True for catalogue and approved labor valuations."""
     f = forms()[form_id]
+    if form_id == "MAT-092":
+        rec = SP.items()["DZ-LOCAL-064"]
+        return D(rec["basePoints"]) / SP.K / PANE_SQUARE_FEET, "catalogue DZ-LOCAL-064 15 points / K=4 = 3.75 BVU a pane, divided by 6 sq ft (approved)", True
     if form_id in AUTHORITY:
         item, per = AUTHORITY[form_id]
         rec = SP.items()[item]
@@ -64,6 +67,8 @@ def price(form_id, trade_units, settlement_id, package="exact"):
     if package in ("bulk", "small"):
         size = f["bulkPackageTradeUnits"] if package == "bulk" else f["smallCraftingPackageTradeUnits"]
         units = D(whole_packages(units, size) * size)
+    if form_id == "MAT-092":
+        units = D(whole_packages(units, PANE_SQUARE_FEET)) * PANE_SQUARE_FEET
     ref, basis, applied = reference_bvu(form_id)
     factor = SP.profiles()[settlement_id]["materials"]
     exact = ref * units * D(factor) / 100
@@ -76,7 +81,7 @@ def merchant_quote(price_bvu, units):
     return {"final": str(SP.quarter_round(D(str(price_bvu)) * D(str(units)))), "basis": "merchant quote, no factor"}
 
 
-# Core and Signal Lost dollar reference candidates, one existing Core package record per row (same material only). Dollars never come from BVU.
+# Approved Core and Signal Lost derived material reference valuations, one existing Core package record per row (same material only). Dollars never come from BVU.
 CORE_ANALOG = {
     "MAT-093": ("MAT-010", "copper stock", "same material"),
     "MAT-095": ("MAT-010", "copper stock (conductor content only; insulation not priced)", "same material, partial"),
@@ -84,7 +89,8 @@ CORE_ANALOG = {
     "MAT-099": ("MAT-007", "steel sheet stock", "same material"),
     "MAT-102": ("MAT-006", "mild steel stock", "same material"),
 }
-PANE_OPTIONS = (D(1), D(6), D(12))  # square feet per DZ-LOCAL-064 pane, from the held sensitivity
+PANE_SQUARE_FEET = D(6)  # creator-approved 2 x 3 ft reference pane
+PANE_OPTIONS = (D(1), D(6), D(12))  # historical sensitivity only
 
 
 def _packages():
@@ -93,13 +99,26 @@ def _packages():
 
 
 def core_reference_cents(form_id):
-    """Recommended Core/Signal Lost dollar reference per trade unit, cents, from an existing same-material package: price per oz x net oz per trade unit. None when no same-material analog exists."""
+    """Approved Core/Signal Lost derived material valuation per trade unit, cents, from an existing same-material package: price per oz x net oz per trade unit. None when no same-material analog exists."""
     if form_id not in CORE_ANALOG:
         return None
     pk = _packages()[CORE_ANALOG[form_id][0]]
     per_oz = D(pk["price_cents"]) / D(pk["net_quantity"])
     net = D(forms()[form_id]["netOzPerTradeUnit"])
     return per_oz * net
+
+
+def core_estimate(form_id, trade_units, quote_cents=None):
+    """Material valuation in cents, not a retail offer. A merchant quote overrides the reference; missing quotes stay visible."""
+    units = D(str(trade_units))
+    if form_id == "MAT-092":
+        units = D(whole_packages(units, PANE_SQUARE_FEET)) * PANE_SQUARE_FEET
+    ref = core_reference_cents(form_id)
+    if quote_cents is not None:
+        return {"status": "merchant quote", "exactCents": str(D(str(quote_cents)) * units)}
+    if ref is None:
+        return {"status": "GM quote required", "exactCents": None}
+    return {"status": "derived reference", "exactCents": str(ref * units)}
 
 
 def table_rows():
@@ -118,18 +137,18 @@ def table_markdown():
     for r in table_rows():
         auth = "catalogue (applied)" if r["id"] in AUTHORITY else ("creator-approved wage scale x assumed hours" if r["applied"] else "approved wage scale x assumed hours")
         if r["id"] == "MAT-092":
-            auth = "catalogue DZ-LOCAL-064 (pane size undeclared)"
+            auth = "catalogue DZ-LOCAL-064 (6 sq ft pane approved)"
         bvu_txt = f"{r['bvu'].normalize():f}"
         basis = r["basis"].replace("labor content (hours assumed): labor content:", "labor content (hours assumed):")
         if r["id"] == "MAT-092":
-            bvu_txt = "0.625 (6 sq ft pane; the record holds 3.75 at an implicit 1 sq ft)"
-            basis = "catalogue DZ-LOCAL-064 15 points / K=4 = 3.75 BVU a pane, divided by the declared pane size (decision)"
+            bvu_txt = "0.625"
+            basis = "catalogue DZ-LOCAL-064 15 points / K=4 = 3.75 BVU a pane, divided by 6 sq ft (approved)"
         core = "none: GM-quoted, no same-material analog" if r["core"] is None else "$%.2f" % (float(r["core"]) / 100)
         dep = "F22H take-off; F22G materials term; F22D infrastructure" if r["id"] in ("MAT-093", "MAT-094", "MAT-095", "MAT-096") else "F22H take-off; F22G materials term"
         cons = "applied: settlement-adjusted pricing works now" if r["applied"] else "provisional until approved: valued in take-off, rent materials term stays a floor"
         out.append(f"| {r['id']} | {r['name']} | {r['unit']} | {auth} | {bvu_txt} | {core} | {basis} | {dep} | {cons} |")
     out.append("")
-    out.append("Glass pane size (MAT-092): the catalogue prices a pane 'each' (15 points = 3.75 BVU) with no stated size. Declaring the pane size sets the unit: 1 sq ft = 3.75 BVU per sq ft, 6 sq ft (2 x 3 ft) = 0.625, 12 sq ft (3 x 4 ft) = 0.3125.")
+    out.append("Glass pane size (MAT-092): approved 6 sq ft (2 x 3 ft), 3.75 BVU per pane, 0.625 BVU per sq ft. Whole-pane purchases are rounded up before settlement adjustment.")
     return "\n".join(out)
 
 
@@ -140,6 +159,9 @@ def validate():
         ref, _, ok = reference_bvu(fid)
         if not ok:
             errs.append(fid)
+    glass = fm["MAT-092"]
+    if (glass["smallCraftingPackageTradeUnits"], glass["bulkPackageTradeUnits"]) != (6, 102) or D(glass["dzBVUPerTradeUnit"]) != reference_bvu("MAT-092")[0]:
+        errs.append("glass package or reference mismatch")
     if reference_bvu("MAT-095")[0] != D(1):
         errs.append("wire reference")
     return {"errors": errs, "forms": len(fm)}

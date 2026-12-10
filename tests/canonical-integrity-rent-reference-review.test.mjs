@@ -55,20 +55,20 @@ test('the cap is verified and never binds; where it is undefined no cap is evalu
 });
 
 test('the F22H material comparison is recalculated independently', () => {
-  // N-2 changes only the upkeep term; the material basis (labor 1525, 50% sensitivity, F22H 1800 and 3300) is unchanged
+  // N-2 changes only the upkeep term; the material basis (labor 1525, 50% sensitivity, F22H 1550 and 3050) is unchanged
   assert.equal(m.materials.labor, '1525');
   assert.equal(m.materials.sensitivityShare, '0.5');
-  assert.equal(m.materials.f22hMaterialsWithoutWiring, '1800');
-  assert.equal(m.materials.f22hMaterialsTotal, '3300');
+  assert.equal(m.materials.f22hMaterialsWithoutWiring, '1550');
+  assert.equal(m.materials.f22hMaterialsTotal, '3050');
   const rent = (mat) => Math.round((1525 + mat) * (1 / 40 + 0.02));
   assert.equal(rent(0), 69);
   assert.equal(rent(762), 103);
-  assert.equal(rent(1800), 150);
-  assert.equal(rent(3300), 217);
-  assert.equal(m.materials.f22hWithoutWiring.costRent, '150');
-  assert.equal(m.materials.f22hTotal.costRent, '217');
-  assert.equal(m.materials.f22hWithoutWiring.increaseOverLaborOnly, '117.4');
-  assert.equal(m.materials.f22hTotal.increaseOverLaborOnly, '214.5');
+  assert.equal(rent(1550), 138);
+  assert.equal(rent(3050), 206);
+  assert.equal(m.materials.f22hWithoutWiring.costRent, '138');
+  assert.equal(m.materials.f22hTotal.costRent, '206');
+  assert.equal(m.materials.f22hWithoutWiring.increaseOverLaborOnly, '100.0');
+  assert.equal(m.materials.f22hTotal.increaseOverLaborOnly, '198.6');
   assert.equal(m.materials.otherFacilitiesAvailable, false);
   assert.equal(m.materials.coreDollarMaterialPricesAvailable, false);
 });

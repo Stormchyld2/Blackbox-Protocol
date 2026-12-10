@@ -32,6 +32,9 @@ def line_check():
         if reuse:
             recomputed = D(pts[reuse]["basePoints"]) / 4
             method = f"catalogue valuation {reuse}: {pts[reuse]['basePoints']} points per {pts[reuse]['saleUnit']} / 4"
+            if mid == "MAT-092":
+                recomputed /= D(6)
+                method += " / 6 sq ft per approved pane"
             source = "existing catalogue valuation (quote mode conditional_reference, GM review flagged)"
         else:
             recomputed = (D(hrs) / 8 * C.WAGE[lvl])

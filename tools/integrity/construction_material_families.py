@@ -25,7 +25,7 @@ FORMS = [
  ("MAT-089", "Insulation", "Loose-fill insulation", "bag", "one bag of 25 lb net", D(25), "ASSUMPTION typical bag", D("1.02"), 20, 1, D(4), 1, None, "durable_general", "natural fills (straw, DZ-LOCAL-149) use the straw record"),
  ("MAT-090", "Weatherproofing", "Weather membrane", "roll", "one roll covering 150 square feet", D(12), "ASSUMPTION", D("1.05"), 4, 1, D(6), 2, None, "durable_general", "in Dead Zone a tarpaulin (DZ-LOCAL-151) is the local analogue"),
  ("MAT-091", "Weatherproofing", "Sealant cartridge", "cartridge", "one 10 fl oz cartridge", D("0.9"), "ASSUMPTION", D("1.10"), 12, 1, D(2), 2, None, "specialist_power", "shelf life limited"),
- ("MAT-092", "Glazing", "Window glass sheet", "square foot", "one square foot of 1/8 inch sheet", D("1.64"), "SOURCE computed: glass density about 2.5 g/cm3 x 3.2 mm", D("1.30"), 100, 1, None, 3, "DZ-LOCAL-064", "specialist_power", "DZ catalogue values a pane 'each' with no stated size: a pane size must be declared before converting to square feet"),
+ ("MAT-092", "Glazing", "Window glass sheet", "square foot", "one square foot of 1/8 inch sheet", D("1.64"), "SOURCE computed: glass density about 2.5 g/cm3 x 3.2 mm", D("1.30"), 102, 6, None, 3, "DZ-LOCAL-064", "specialist_power", "approved 6 sq ft pane; bulk 17 panes, small 1 pane"),
  ("MAT-093", "Pipe", "Copper pipe, 1/2 inch", "foot", "one foot of 1/2 inch nominal pipe", D("0.285"), "ASSUMPTION typical type L wall", D("1.10"), 100, 10, D("0.4"), 3, None, "specialist_power", "salvage normal in Dead Zone; DZ-LOCAL-106 fittings are a separate lot"),
  ("MAT-094", "Pipe", "Plastic pipe, 1/2 inch", "foot", "one foot of 1/2 inch nominal pipe", D("0.16"), "ASSUMPTION", D("1.10"), 100, 10, D("0.3"), 3, None, "specialist_power", "not produced locally in Dead Zone; salvage only"),
  ("MAT-095", "Building wire", "Building wire, 12 AWG cable", "foot", "one foot of insulated twelve-gauge cable", D("0.03"), "ASSUMPTION", D("1.05"), 250, 25, None, 3, "DZ-LOCAL-031", "specialist_power", "DZ catalogue values copper wire per foot with no stated gauge: gauge and insulation must be declared"),
@@ -76,7 +76,10 @@ def form_rows():
                "availabilityCategory": cat, "availability": CATEGORY_CODE[cat], "availabilityBasis": "R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B", "note": note, "status": "proposed"}
         if reuse:
             p = pts[reuse]
-            if i == "MAT-102":
+            if i == "MAT-092":
+                row["dzBVUPerTradeUnit"] = str(D(p["basePoints"]) / 4 / 6)
+                row["dzBVUMethod"] = "existing catalogue valuation DZ-LOCAL-064 (15 points per pane); approved 6 sq ft per pane"
+            elif i == "MAT-102":
                 bvu = (D(p["basePoints"]) / 4 * lb).quantize(D("0.01"))   # per lb of scrap steel x lb per foot
                 row["dzBVUPerTradeUnit"] = str(bvu)
                 row["dzBVUMethod"] = f"existing catalogue valuation {reuse} ({p['basePoints']} points per lb, 4 points = 1 BVU) x {lb} lb"
