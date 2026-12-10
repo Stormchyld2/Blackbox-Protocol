@@ -377,8 +377,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
-          "blobSha": "c8d2f20ae23c617da60e67edefc1a24a6afafccc",
-          "version": "git:c8d2f20ae23c617da60e67edefc1a24a6afafccc"
+          "blobSha": "a52ad1932e6deb532a24d47e77d823841fe33732",
+          "version": "git:a52ad1932e6deb532a24d47e77d823841fe33732"
         }
       ]
     },
@@ -432,8 +432,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
-          "blobSha": "6cbf6df15c50f7784ce2d84c52b57616f0697db2",
-          "version": "git:6cbf6df15c50f7784ce2d84c52b57616f0697db2"
+          "blobSha": "711c03ebc23a2968482a38513092246389ff4652",
+          "version": "git:711c03ebc23a2968482a38513092246389ff4652"
         }
       ]
     },
@@ -476,8 +476,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-          "blobSha": "01ad9c1c4312dd4db0f15549cd7ef13f69d5b925",
-          "version": "git:01ad9c1c4312dd4db0f15549cd7ef13f69d5b925"
+          "blobSha": "7d11ab4b1f224e208a1eae649b2714d7bd5bea5e",
+          "version": "git:7d11ab4b1f224e208a1eae649b2714d7bd5bea5e"
         }
       ]
     },
@@ -4010,7 +4010,7 @@
       "dependencies": [
         {
           "ruleId": "F17A",
-          "version": "git:c8d2f20ae23c617da60e67edefc1a24a6afafccc",
+          "version": "git:a52ad1932e6deb532a24d47e77d823841fe33732",
           "kind": "owner"
         },
         {
@@ -4130,7 +4130,7 @@
       "dependencies": [
         {
           "ruleId": "F19A",
-          "version": "git:6cbf6df15c50f7784ce2d84c52b57616f0697db2",
+          "version": "git:711c03ebc23a2968482a38513092246389ff4652",
           "kind": "owner"
         },
         {
@@ -4180,7 +4180,7 @@
         },
         {
           "ruleId": "F17A",
-          "version": "git:c8d2f20ae23c617da60e67edefc1a24a6afafccc",
+          "version": "git:a52ad1932e6deb532a24d47e77d823841fe33732",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4385,7 +4385,7 @@
         },
         {
           "ruleId": "F20",
-          "version": "git:01ad9c1c4312dd4db0f15549cd7ef13f69d5b925",
+          "version": "git:7d11ab4b1f224e208a1eae649b2714d7bd5bea5e",
           "kind": "canonical-prerequisite"
         }
       ],

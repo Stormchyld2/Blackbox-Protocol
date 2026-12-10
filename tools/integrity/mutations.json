@@ -5532,10 +5532,10 @@
   "id": "M595",
   "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
   "op": "replace",
-  "old": "and it derives no mass: the mass of water is not defined by this rule (the carry-capacity document section 7 item 3; RF-103).",
-  "new": "and one quart weighs 2 lb.",
+  "old": "**2.1 lb per US quart** counted in Advanced and Simulation carried load only",
+  "new": "**2 lb per US quart** counted in Advanced and Simulation carried load only",
   "expect": "caught",
-  "desc": "RF-103: water planning unit invents a mass"
+  "desc": "RF-103 C3: F20 water mass changed (retargeted 2026-12-10)"
  },
  {
   "id": "M596",
@@ -5748,10 +5748,10 @@
   "id": "M619",
   "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
   "op": "replace",
-  "old": "which derives no mass",
-  "new": "which derives one pound per unit",
+  "old": "never more than its stated capacity",
+  "new": "with no limit on its capacity",
   "expect": "caught",
-  "desc": "G5: water ration unit given a mass"
+  "desc": "RF-103 C3: container water above capacity allowed (retargeted 2026-12-10)"
  },
  {
   "id": "M620",
@@ -5896,5 +5896,50 @@
   "new": "rounding=ROUND_DOWN) / 4",
   "expect": "caught",
   "desc": "G4: tool rounds down"
+ },
+ {
+  "id": "M636",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "and gets no water mass added",
+  "new": "and also gets its water mass added",
+  "expect": "caught",
+  "desc": "C3: filled record counted twice"
+ },
+ {
+  "id": "M637",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "**2.1 lb per US quart** (33.6 oz)",
+  "new": "**2.0 lb per US quart** (32 oz)",
+  "expect": "caught",
+  "desc": "C3: carry-capacity water mass changed"
+ },
+ {
+  "id": "M638",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "Standard is unchanged (items, not pounds), and water consumption rates are unchanged.",
+  "new": "Standard counts pounds, and water consumption rates change.",
+  "expect": "caught",
+  "desc": "C3: Standard or consumption changed"
+ },
+ {
+  "id": "M639",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "water mass is never also derived from days of supply under (b)",
+  "new": "water mass is also derived from days of supply under (b)",
+  "expect": "caught",
+  "desc": "C3: days of supply derives mass"
+ },
+ {
+  "id": "M640",
+  "file": "tools/integrity/water_mass.py",
+  "op": "replace",
+  "old": "Decimal(\"2.1\") * 16",
+  "new": "Decimal(\"2.0\") * 16",
+  "expect": "caught",
+  "desc": "C3: tool water mass changed"
  }
 ]
