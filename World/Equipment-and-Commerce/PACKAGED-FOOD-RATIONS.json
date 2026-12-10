@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 1,
+ "decision": "C1 Option A (author, 2026-12-10): ration units = total edible energy in kcal / 2,000; correctly derived and sourced values authorized for implementation. C2 is reported, not implemented (representative cans vary 2.5 times).",
+ "method": "Ration units = total edible energy of the package in kcal divided by 2,000 (F20A 5a). A package weight, a serving count or an advertised survival duration never sets the ration quantity. Fractions are kept; Standard half-ration supply and Advanced fractional accounting apply unchanged; a partly consumed package keeps its gross catalogue mass until it is empty.",
+ "records": [
+  {
+   "archetype": "EQ-077",
+   "appliesTo": [
+    "SKU-EQ-077",
+    "SKU-0305",
+    "SKU-0306",
+    "SKU-0307",
+    "SKU-0308"
+   ],
+   "name": "Emergency food rations (pack)",
+   "status": "approved",
+   "approval": "Author authorization 2026-12-10 for correctly derived, sourced values (C1 Option A)",
+   "catalogueGrossMassOz": 32,
+   "referenceProduct": "Emergency ration pack of nine 400 kcal bars (the 3,600 kcal size of the common 2,400/3,600 kcal emergency ration lines)",
+   "barsPerPack": 9,
+   "kcalPerBar": 400,
+   "totalKcal": 3600,
+   "netProductMassG": 756,
+   "netProductMassOz": "26.67",
+   "rationUnitsPerPackage": "1.8",
+   "calculation": "9 bars x 400 kcal = 3,600 kcal; 3,600 / 2,000 = 1.8 ration units",
+   "notRationQuantities": "The nine bars are servings, not ration units; the 72-hour or three-day label (3 bars, 1,200 kcal a day) is an advertised duration, not three ration units.",
+   "variation": "Sizes of the same line: 1,200 kcal (0.6), 2,400 kcal (1.2), 3,600 kcal (1.8). The 3,600 kcal pack is the reference because its net mass (1.6 lb) fits the archetype's 2 lb gross catalogue mass; a 2,400 kcal pack nets about 1.07 lb.",
+   "sources": [
+    {
+     "title": "Emergency Food Rations, 5-Year Shelf Life Survival Bars (Canadian Red Cross store)",
+     "url": "https://products.redcross.ca/products/3600-calorie-food-ration",
+     "facts": "2,400 kcal (6 bars) and 3,600 kcal (9 bars) packs"
+    },
+    {
+     "title": "3600 Calorie 72HOURS Emergency Food Ration",
+     "url": "https://72hours.ca/collections/all/products/3600-calorie-72hours-emergency-food-ration",
+     "facts": "9 bars of 400 kcal, 3,600 kcal, product weight 1.6 lb (756 g)"
+    },
+    {
+     "title": "Mainstay Emergency Food Rations (Aircraft Spruce)",
+     "url": "https://www.aircraftspruce.com/catalog/pspages/emergencyfood.php",
+     "facts": "3,600 kcal pack of nine 400 kcal portions"
+    }
+   ]
+  },
+  {
+   "archetype": "EQ-078",
+   "appliesTo": [
+    "SKU-EQ-078",
+    "SKU-0309",
+    "SKU-0310",
+    "SKU-0311",
+    "SKU-0312"
+   ],
+   "name": "Canned food (case)",
+   "status": "pending reference",
+   "catalogueGrossMassOz": 192,
+   "cans": 12,
+   "grossMassPerCanOz": 16,
+   "note": "Not implemented: representative cans vary 2.5 times in energy. Candidates (ration units = can contents kcal / 2,000), reported for the author's choice of reference value.",
+   "candidates": [
+    {
+     "product": "Campbell's Chunky Chicken Noodle Soup, 15.25 oz",
+     "contentsG": 432,
+     "kcalPer100g": 46,
+     "kcalPerCan": "198.72",
+     "rationUnitsPerCan": "0.0993600",
+     "perCase": "1.19232",
+     "source": "https://world.openfoodfacts.org/product/0051000148803/campbell-s-chunky-chicken-noodle-soup"
+    },
+    {
+     "product": "Canned red kidney beans, solids and liquids, 15 oz (425 g) can",
+     "contentsG": 425,
+     "kcalPer100g": 81,
+     "kcalPerCan": "344.25",
+     "rationUnitsPerCan": "0.172125",
+     "perCase": "2.0655",
+     "source": "https://fdc.nal.usda.gov/portal-data/external/175195"
+    },
+    {
+     "product": "Southgate Chili with Beans, 15 oz (425 g)",
+     "contentsG": 425,
+     "kcalPer100g": 118,
+     "kcalPerCan": "501.5",
+     "rationUnitsPerCan": "0.25075",
+     "perCase": "3.009",
+     "source": "https://world.openfoodfacts.org/product/0071846922436"
+    }
+   ],
+   "recommendedReference": "The middle product (canned beans, 0.172125 ration unit per can, 2.0655 per case of twelve) because it is the median and rests on an authoritative nutrient database; the range 0.099 to 0.251 per can (1.19 to 3.01 per case) is the real spread."
+  }
+ ]
+}

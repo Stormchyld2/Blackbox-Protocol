@@ -1,0 +1,67 @@
+{
+ "schemaVersion": 1,
+ "decision": "C4 (author, 2026-12-10): standardized gameplay reference specifications for the three Dead Zone water vessels; not assertions that real containers share one size or weight. Filled mass = empty mass + quarts held x 2.1 lb (C3).",
+ "waterMassOzPerQuart": "33.6",
+ "rules": [
+  "A container acquired is empty unless the record or the GM's declared fiction says otherwise; acquiring a container, acquiring water and a filled container are separate inventory events.",
+  "Quarts held never exceed capacity; a transfer conserves quantity (what leaves one vessel enters the other, up to the destination's free capacity).",
+  "Emptying a vessel removes the water mass and keeps the vessel's empty mass.",
+  "Standard counts the vessel as one item; the mass columns apply in Advanced and Simulation only.",
+  "One quart is one F20 water ration unit; partial fills count quarts actually held."
+ ],
+ "vessels": [
+  {
+   "id": "DZ-LOCAL-158",
+   "name": "Water barrel",
+   "construction": "Wooden barrel (oak staves)",
+   "capacityUsGallons": 30,
+   "capacityQuarts": 120,
+   "emptyMassOz": 1248,
+   "emptyMassLb": 78,
+   "maxContentsMassOz": "4032.0",
+   "fullMassOz": "5280.0",
+   "fullMassLb": 330,
+   "massBasis": "Median of three listed weights for new 30 US gal American oak barrels: 60 lb, 78 lb, 85 lb (spread 60 to 85 lb). Listed product weights, not stated as empty weights; treated as empty because the barrels are sold empty.",
+   "sources": [
+    "https://howdybrewer.com/products/30-gallon-american-oak-wood-barrel (60 lb)",
+    "https://www.piwine.com/american-oak-barrel-30-gallon.html (78 lb)",
+    "https://morewinemaking.com/products/ak-american-oak-barrel-30-gal.html (85 lb)"
+   ]
+  },
+  {
+   "id": "DZ-LOCAL-159",
+   "name": "Water container",
+   "construction": "Rigid portable container",
+   "capacityUsGallons": 1,
+   "capacityQuarts": 4,
+   "emptyMassOz": 8,
+   "emptyMassLb": 0.5,
+   "maxContentsMassOz": "134.4",
+   "fullMassOz": "142.4",
+   "fullMassLb": 8.9,
+   "massBasis": "Derived from two existing catalogue records of rigid food-grade containers, both 2 oz per quart of capacity: food storage container 12 qt = 24 oz, food-grade storage bucket 5 gal (20 qt) = 40 oz; 4 qt x 2 oz = 8 oz. Outside range for context: HDPE 1 gal jug about 3.2 oz shipping weight; Igloo 1 gal insulated jug 1.26 lb (20 oz).",
+   "sources": [
+    "Core catalogue EXP-0063: Food storage container, 12 qt (24 oz)",
+    "Core catalogue EXP-1430: Food-grade storage bucket, 5 gal (40 oz)",
+    "https://www.webstaurantstore.com/1-gallon-128-oz-translucent-hdpe-jug-with-handle/500JBM050G.html",
+    "https://www.walmart.com/ip/101307158"
+   ]
+  },
+  {
+   "id": "DZ-LOCAL-160",
+   "name": "Water storage vessel",
+   "construction": "Rigid food-grade storage vessel",
+   "capacityUsGallons": 5,
+   "capacityQuarts": 20,
+   "emptyMassOz": 40,
+   "emptyMassLb": 2.5,
+   "maxContentsMassOz": "672.0",
+   "fullMassOz": "712.0",
+   "fullMassLb": 44.5,
+   "massBasis": "Author-approved existing catalogue record: Food-grade storage bucket, 5 gal, 40 oz.",
+   "sources": [
+    "Core catalogue EXP-1430: Food-grade storage bucket, 5 gal (40 oz)"
+   ]
+  }
+ ]
+}

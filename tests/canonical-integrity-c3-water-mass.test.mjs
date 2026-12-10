@@ -40,7 +40,7 @@ test('Standard counts items not pounds; consumption and the quart unit are uncha
   assert.match(carry, /not a redefinition of the quart/);
 });
 test('no invented capacity, no food ration mass, animals stay supply costs; GM-09 and F19A agree', () => {
-  assert.match(carry, /not given an invented one \(RF-103 C4\)/);
+  assert.match(carry, /not given an invented one/);
   assert.match(carry, /No food ration-unit mass is defined/);
   assert.match(carry, /consumed by animals \(F19A section 6\) are supply costs, not load/);
   assert.match(gm09, /2\.1 lb per quart plus the container's empty mass, once/);
