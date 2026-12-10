@@ -31,13 +31,18 @@ test('wire and angle are applied by catalogue authority at K=4; the settlement f
   assert.equal(py('C.price("MAT-095",100,"DZ-SET-001")').authorityApplied, true);
 });
 
-test('lots: whole packages are paid in full; units convert exactly; forms on assumed hours stay provisional', () => {
+test('lots: whole packages are paid in full; units convert exactly; approved labor valuations retain exact precision', () => {
   assert.equal(py('C.whole_packages(45,40)'), 2);
   assert.equal(py('C.whole_packages(40,40)'), 1);
   assert.equal(py('C.price("MAT-100",45,"DZ-SET-001","bulk")').tradeUnitsPaid, '80');
   assert.equal(py('C.price("MAT-095",30,"DZ-SET-001","small")').tradeUnitsPaid, '50');
   const p = py('C.price("MAT-086",36,"DZ-SET-001")');
-  assert.equal(p.authorityApplied, false); assert.match(p.status, /provisional/);
+  assert.equal(p.authorityApplied, true); assert.equal(p.status, 'applied');
+  assert.equal(py('str(C.reference_bvu("MAT-088")[0])'), '1.875');
+  assert.equal(py('str(C.reference_bvu("MAT-094")[0])'), '0.1875');
+  assert.equal(py('str(C.reference_bvu("MAT-098")[0])'), '1.875');
+  assert.equal(Number(py('C.price("MAT-088",100,"DZ-SET-001")').exact), 159.375);
+  assert.equal(py('C.reference_bvu("MAT-092")[2]'), false);
   assert.equal(Number(p.exact), 68.85);
 });
 
