@@ -5815,5 +5815,86 @@
   "new": "the percentages are added across the two causes",
   "expect": "caught",
   "desc": "G3: overlapping restoration percentages added"
+ },
+ {
+  "id": "M627",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "applied **once**: 10 BVU",
+  "new": "applied **twice**: 10 BVU",
+  "expect": "caught",
+  "desc": "G4: factor applied twice"
+ },
+ {
+  "id": "M628",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "at factor 85 is 8.50 BVU",
+  "new": "at factor 85 is 8.00 BVU",
+  "expect": "caught",
+  "desc": "G4: factor 85 example wrong"
+ },
+ {
+  "id": "M629",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "round once at the final transaction under",
+  "new": "round each unit under",
+  "expect": "caught",
+  "desc": "G4: rounding per unit"
+ },
+ {
+  "id": "M630",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "It applies to food only;",
+  "new": "It applies to food and water;",
+  "expect": "caught",
+  "desc": "G4: factor extended to water"
+ },
+ {
+  "id": "M631",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "automatically adds no price multiplier",
+  "new": "adds a price multiplier",
+  "expect": "caught",
+  "desc": "G4: event adds price multiplier"
+ },
+ {
+  "id": "M632",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "are not used in the Dead Zone",
+  "new": "are used in the Dead Zone",
+  "expect": "caught",
+  "desc": "G4: Signal Lost mechanics imported"
+ },
+ {
+  "id": "M633",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "There is no seasonal price modifier.",
+  "new": "There is a seasonal price modifier.",
+  "expect": "caught",
+  "desc": "G4: seasonal price modifier added"
+ },
+ {
+  "id": "M634",
+  "file": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
+  "op": "replace",
+  "old": "remains provisional under DR-04",
+  "new": "is approved under DR-04",
+  "expect": "caught",
+  "desc": "G4: DR-04 promoted"
+ },
+ {
+  "id": "M635",
+  "file": "tools/integrity/settlement_food_price.py",
+  "op": "replace",
+  "old": "rounding=ROUND_HALF_UP) / 4",
+  "new": "rounding=ROUND_DOWN) / 4",
+  "expect": "caught",
+  "desc": "G4: tool rounds down"
  }
 ]
