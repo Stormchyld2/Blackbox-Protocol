@@ -1,5 +1,5 @@
 # Data completion: consolidated creator decisions (2026-12-10)
-**Status:** PROPOSALS for author decision, not canon. Nothing here changes a rule, value or approval status. Baseline main 3b6813f (PR #175 merged: C3 water mass). RF-106 has its own document: `RF106-CLASSIFICATION-PROPOSAL-2026-12-10.md`.
+**Status:** HISTORICAL PROPOSALS (written before the author's decisions of 2026-12-10, which supersede them: RF-106 P1 to P4 approved, C1/C2 Option A, C4 reference specifications, C5 conditional block approval, RF-104 species-based model with numbers pending; implementation records are in the decision records named in each section as they land). Original text: PROPOSALS for author decision, not canon. Nothing here changes a rule, value or approval status. Baseline main 3b6813f (PR #175 merged: C3 water mass). RF-106 has its own document: `RF106-CLASSIFICATION-PROPOSAL-2026-12-10.md`.
 
 ## C1 and C2: ration quantities of packaged food (RF-103)
 **Original requirement.** A packaged food record must say how many F20 ration units it adds to stock; F20 forbids implicit package-to-ration conversion (F20 reference fixture F20-09; GM-09: a retail package is not one ration; carry-capacity rule: days of supply is never a mass formula).
