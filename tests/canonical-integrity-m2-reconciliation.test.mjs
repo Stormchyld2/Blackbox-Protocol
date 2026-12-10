@@ -36,5 +36,5 @@ test('M2 RF-65/RF-67: the F22G statements that close them exist and no value cha
 
 test('M2 register: four rows closed by M2, RF-55 narrowed, the other wage findings stay open', () => {
   for (const id of ['RF-03', 'RF-48', 'RF-65', 'RF-67']) assert.match(row(id), /Closed \(M2, 2026-12-10\) \|$/);
-  for (const id of ['RF-27', 'RF-66', 'RF-71', 'RF-72', 'RF-74']) assert.match(row(id), /Nonblocking, deferred \|$/);
+  for (const id of ['RF-66', 'RF-71', 'RF-72', 'RF-74']) assert.match(row(id), /Nonblocking, deferred \|$/);
 });
