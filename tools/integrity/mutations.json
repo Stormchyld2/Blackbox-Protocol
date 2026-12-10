@@ -4857,8 +4857,8 @@
   "id": "M522",
   "file": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
   "op": "replace",
-  "old": "Real-property financing is therefore **not executable**",
-  "new": "Real-property financing is therefore **executable**",
+  "old": "**Real property is not financed in any era.**",
+  "new": "**Real property is financed under F18B.**",
   "expect": "caught",
   "desc": "real-property financing documented as executable"
  },
@@ -5707,5 +5707,32 @@
   "new": "Option B approved",
   "expect": "caught",
   "desc": "F13 decision record states wrong option"
+ },
+ {
+  "id": "M615",
+  "file": "Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md",
+  "op": "replace",
+  "old": "Core uses dollars; real property is never financed",
+  "new": "Core uses dollars and financing; real property may be financed",
+  "expect": "caught",
+  "desc": "G2: F22B reopens real-property financing in section 1"
+ },
+ {
+  "id": "M616",
+  "file": "Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md",
+  "op": "replace",
+  "old": "add no days to any budget",
+  "new": "add days to the budget",
+  "expect": "caught",
+  "desc": "G2: non-working members add labor days"
+ },
+ {
+  "id": "M617",
+  "file": "Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md",
+  "op": "replace",
+  "old": "generic Small class, 40 base hours, crew 2",
+  "new": "generic Small class, 400 base hours, crew 2",
+  "expect": "caught",
+  "desc": "G2: shed base hours changed"
  }
 ]

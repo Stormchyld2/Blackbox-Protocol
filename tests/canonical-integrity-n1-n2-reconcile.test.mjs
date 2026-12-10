@@ -126,7 +126,7 @@ test('register: N-1 to N-6 are registered individually, N-1 and N-2 closed, the 
   for (const [id, re] of [['RF-96', /N-1/], ['RF-97', /N-2/], ['RF-98', /N-3/], ['RF-99', /N-4/], ['RF-100', /N-5/], ['RF-101', /N-6/]]) assert.match(row(id)[2], re);
   // findings that were not in scope keep their status
   for (const id of ['RF-58', 'RF-59', 'RF-60']) assert.match(row(id)[6], /^Blocking \(property chapters\)|^Closed \(Block 2|^Closed \(D5/);
-  assert.equal(row('RF-95')[6], 'Nonblocking, deferred');
+  assert.equal(row('RF-95')[6], 'Closed (G2, 2026-12-10)');
   const blocking = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
   assert.equal(blocking, 0); // 12 after #152 closed RF-100; before that 13: 13 after #151: RF-57 and RF-99 closed, RF-98 closed with RF-57, RF-100 still blocking
 });
