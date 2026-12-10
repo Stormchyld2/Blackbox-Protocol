@@ -19,10 +19,7 @@ Classify by **penetrating harm before the current-HP clamp**, not raw damage or 
 | Zero HP following severe/critical harm or established life-threatening cause | Unstable; start with the configured deterioration limit (three boxes by default; F28B: Forgiving four, Unforgiving two) |
 | End of each **subsequent** round while unstable | Mark one box; **do not tick in the initial depletion round** |
 | Configured box limit reached | Death under Standard mortality; apply selected F07A Gentle or No death alternative where enabled |
-| Eligible stabilization attempt | Helper spends main action, appropriate care resources and Medicine check |
-| Stabilization success | Stop deterioration |
-| Stabilization failure | Action and declared resources consumed |
-| Stabilization critical failure | Mark one deterioration box; resolve the selected mortality outcome at the configured limit |
+| Stabilization attempt, success, failure, critical failure | One procedure: F13 "Saving a fallen teammate" (summary in GM-02) |
 | Stable at zero | Still incapacitated until eligible HP recovery; consciousness is separate |
 | New harm | May reopen instability; no reset of old boxes until definitive care resolves episode |
 
@@ -52,7 +49,7 @@ Recovery index = floor((2×CON + WIL)/3). One qualified care assessment per 24-h
 | Severe | 7 days |
 | Critical | 14 days |
 
-These are **not automatic cures**. Conditions may persist; record function, care, resources and reassessment. Same rates across all eras, but care availability changes.
+**Injury penalty ends only when both** current HP is at maximum **and** the minimum eligible rest for the injury's severity has elapsed (A-7). These are **not automatic cures**. Conditions may persist; record function, care, resources and reassessment. Same rates across all eras, but care availability changes.
 
 ## Worked case
 A character with recovery index **65**, stable and eligible to rest, gains **2 HP** after 24 hours. A qualified Medicine check at **strong** success with supplies adds **1 HP**, totaling **3 HP** that day. A second helper cannot add another recovery bonus.

@@ -9,7 +9,7 @@ Printable aid, Phase 02 deliverable 2 plus the worked examples and example of pl
 | 1. Stakes | What does success or failure change? If nothing, or only one thing can happen, do not roll. | R01 |
 | 2. Approach | What is the character actually doing? Name one lead skill by the task, not the occupation. | 3.2, F09B |
 | 3. Difficulty | Choose one R03 step for the task: +30, +20, +10, 0, −10, −20, −30, −40. | R03 |
-| 4. Modifiers | Add distinct ones once each: helpers (+5 each, max +10), specialization or competency bonus (one, the highest), cover (−10, −20), tools, aim (+10). Do not double count. | R02, R03, F11A |
+| 4. Modifiers | Add distinct ones once each: helpers (+5 each, max +10), specialization or competency bonus (one, the highest; competency level I +0, II +5, III +10, IV +15, V +20, untrained +0), cover (−10, −20), tools, aim (+10). Do not double count. | R02, R03, F11A |
 | 5. Roll | One D100. At or under the target (clamped 1 to 99) succeeds. Read the degree (R06). | R06 |
 | 6. Result | State the consequence. Retry only after changed circumstances (R02). Optional D20 circumstance die only if an outside factor matters (R04). | R02, R04 |
 

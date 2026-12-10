@@ -5563,5 +5563,41 @@
   "new": "current shortage ticks and protected stamina rules govern",
   "expect": "caught",
   "desc": "RF-105: F28 inventory restores current shortage ticks"
+ },
+ {
+  "id": "M599",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "(1) current HP has returned to maximum, and (2) the minimum",
+  "new": "(1) current HP has returned to maximum, or (2) the minimum",
+  "expect": "caught",
+  "desc": "A-7: injury penalty ends on either condition"
+ },
+ {
+  "id": "M600",
+  "file": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
+  "op": "replace",
+  "old": "| +0 | +0 | +5 | +10 | +15 | +20 |",
+  "new": "| +0 | +0 | +5 | +10 | +20 | +25 |",
+  "expect": "caught",
+  "desc": "Competency bonus table altered"
+ },
+ {
+  "id": "M601",
+  "file": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
+  "op": "replace",
+  "old": "| 13 | 7.1.14 | Character validation",
+  "new": "| 13 | 7.1.13 | Character validation",
+  "expect": "caught",
+  "desc": "F07.1 stage 13 mapped to wrong section"
+ },
+ {
+  "id": "M602",
+  "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+  "op": "replace",
+  "old": "| F11 delay and ready (4.3; F11A Ready/Delay entries) | Off | Off | Off; optional add-on |",
+  "new": "| F11 delay and ready (4.3; F11A Ready/Delay entries) | Off | Off | Provisional only |",
+  "expect": "caught",
+  "desc": "A-9: delay/ready back in Standard"
  }
 ]
