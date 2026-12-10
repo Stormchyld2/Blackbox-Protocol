@@ -21,7 +21,7 @@
 
 **Example:** base skill 60 gives targets **90 / 80 / 70 / 60 / 50 / 40 / 30 / 20** across the ladder, before other distinct modifiers.
 
-## Stacked penalties: order and cap (Standard preset only)
+## Stacked penalties: order and cap (Quick Start, Casual and Standard)
 Advanced and Simulation keep cumulative penalties with no −30 cap (step 2 is skipped; the raw −40 infeasibility test still applies).
 1. **Feasible?** Judge on the raw penalties first: raw sum over −40, or impossible in the fiction, means no roll.
 2. **Cap:** injury (highest once) + stress band (highest once) + conditions, combined no worse than **−30**.
