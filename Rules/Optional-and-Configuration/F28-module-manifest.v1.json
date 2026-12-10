@@ -234,8 +234,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md",
-          "blobSha": "36ff6794e8649b0ebbe46c7c6585ae7f19843b4b",
-          "version": "git:36ff6794e8649b0ebbe46c7c6585ae7f19843b4b"
+          "blobSha": "1127e3e4aefd3abe4f2f39169c758c87d52d20c5",
+          "version": "git:1127e3e4aefd3abe4f2f39169c758c87d52d20c5"
         }
       ]
     },
@@ -256,8 +256,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
-          "blobSha": "b9d12b0f656f4a9db11b7e72f58b57a884822302",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302"
+          "blobSha": "0db4353280296dc1b5e0fc5d20b9b708ac8912b9",
+          "version": "git:0db4353280296dc1b5e0fc5d20b9b708ac8912b9"
         }
       ]
     },
@@ -278,8 +278,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
-          "blobSha": "418caddd83294fd7c9a048169f5edc6187e80f03",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03"
+          "blobSha": "d9a2c65009defcd73e54edffe7bee0a51413ccef",
+          "version": "git:d9a2c65009defcd73e54edffe7bee0a51413ccef"
         }
       ]
     },
@@ -3746,7 +3746,7 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:0db4353280296dc1b5e0fc5d20b9b708ac8912b9",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -3882,7 +3882,7 @@
       "dependencies": [
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:d9a2c65009defcd73e54edffe7bee0a51413ccef",
           "kind": "owner"
         }
       ],
@@ -4102,7 +4102,7 @@
         },
         {
           "ruleId": "F12B",
-          "version": "git:36ff6794e8649b0ebbe46c7c6585ae7f19843b4b",
+          "version": "git:1127e3e4aefd3abe4f2f39169c758c87d52d20c5",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4187,12 +4187,12 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:0db4353280296dc1b5e0fc5d20b9b708ac8912b9",
           "kind": "canonical-prerequisite"
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:d9a2c65009defcd73e54edffe7bee0a51413ccef",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4467,7 +4467,7 @@
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:d9a2c65009defcd73e54edffe7bee0a51413ccef",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4477,7 +4477,7 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:0db4353280296dc1b5e0fc5d20b9b708ac8912b9",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4637,7 +4637,7 @@
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:d9a2c65009defcd73e54edffe7bee0a51413ccef",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4672,12 +4672,12 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:0db4353280296dc1b5e0fc5d20b9b708ac8912b9",
           "kind": "canonical-prerequisite"
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:d9a2c65009defcd73e54edffe7bee0a51413ccef",
           "kind": "canonical-prerequisite"
         },
         {

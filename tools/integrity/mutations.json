@@ -5599,5 +5599,23 @@
   "new": "| F11 delay and ready (4.3; F11A Ready/Delay entries) | Off | Off | Provisional only |",
   "expect": "caught",
   "desc": "A-9: delay/ready back in Standard"
+ },
+ {
+  "id": "M603",
+  "file": "Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md",
+  "op": "replace",
+  "old": "cannot be worse than **\u221230**",
+  "new": "cannot be worse than **\u221240**",
+  "expect": "caught",
+  "desc": "Penalty cap changed"
+ },
+ {
+  "id": "M604",
+  "file": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
+  "op": "replace",
+  "old": "consumes **one** kit, whether the attempt succeeds or fails",
+  "new": "consumes **one** kit, only when the attempt succeeds",
+  "expect": "caught",
+  "desc": "A-8: kit consumed only on success"
  }
 ]

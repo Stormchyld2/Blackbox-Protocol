@@ -44,3 +44,19 @@ test('A-9: delay/ready split from surprise and joiners; Standard is Off for dela
   const rows = JSON.stringify(m);
   assert.ok(rows.includes('024b-f11-delay-and-ready'));
 });
+
+const F12B = r('Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md');
+test('penalty cap: -30 combined, difficulty separate, feasibility judged first on raw sum', () => {
+  assert.match(F12B, /\(1\) \*\*Feasibility first\.\*\*[^]*raw, uncapped[^]*never converts an infeasible situation/);
+  assert.match(F12B, /\(2\) \*\*Cap\.\*\*[^]*cannot be worse than \*\*−30\*\*/);
+  assert.match(F12B, /\(3\) \*\*Difficulty\.\*\*[^]*separately, not counted toward the −30/);
+  assert.ok(F12B.indexOf('Feasibility first') < F12B.indexOf('**Cap.**') && F12B.indexOf('**Cap.**') < F12B.indexOf('**Difficulty.**'));
+  assert.match(GM01, /Raw −60 is infeasible, not a capped roll/);
+  assert.match(F13, /combined modifier is capped at −30/);
+});
+test('A-8: one trauma kit consumed per stabilization attempt; first aid kit daily care only', () => {
+  assert.match(F13, /consumes \*\*one\*\* kit, whether the attempt succeeds or fails/);
+  assert.match(F13, /first aid kit \(EQ-055\) stays limited to its daily-care function/);
+  assert.match(GM02, /up one trauma kit \(EQ-056\), success or failure/);
+  assert.match(GM03, /one trauma kit EQ-056 consumed per attempt/);
+});
