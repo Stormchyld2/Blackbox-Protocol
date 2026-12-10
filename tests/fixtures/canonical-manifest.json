@@ -2547,7 +2547,7 @@
   },
   {
    "path": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
-   "minBytes": 6773,
+   "minBytes": 9069,
    "headings": [
     "F19A — Mounts and Animal Travel",
     "Owner ruling — horses only",
@@ -2557,6 +2557,7 @@
     "4. Riding and handling",
     "5. The animal table",
     "6. Feed, water and care *(P)*",
+    "6a. Animal water reference table (author-approved 2026-12-10, RF-104)",
     "7. Judgment-call register",
     "8. Acceptance"
    ]
@@ -2589,7 +2590,7 @@
   },
   {
    "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-   "minBytes": 11687,
+   "minBytes": 11726,
    "headings": [
     "F20 Survival and Resources",
     "Resource accounting",
@@ -2606,7 +2607,7 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 20082,
+   "minBytes": 20474,
    "headings": [
     "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method, shortage handling and livestock structure approved 2026-12-08; biological and food-energy values PROPOSED, revision 5)",
     "1. Units",

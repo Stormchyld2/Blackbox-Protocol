@@ -54,7 +54,29 @@ Other animals (AN-04, AN-06 to AN-12) are not travel animals. Taming a wild anim
 
 ## 6. Feed, water and care *(P)*
 
-A mount or draft animal needs **4 food ration units and 4 water ration units per day** (a person needs 1 of each, F20); a dog needs 1 food and 1 water; a goat or sheep 1 food and 1. Where forage and clean water are available along the route, the GM may waive the food cost for a day. Heat, cold and heavy work double needs, as F20 does for characters. An animal without feed loses its stamina recovery for that day; one without water at the end of a day will not travel the next until watered. **Care** (grooming, hoof and tack checks) is a daily Animal Husbandry maintenance task, routine if the character has the time; skipping it for several days is a story complication, not an automatic penalty. **Connection to F20 and F17 (no new tracking):** these are F20's abstract ration units (a water unit is the F20 planning quart; animal consumption is a supply cost, not load; carried water counts under the carry-capacity document section 7 item 3). An animal's units are a declared supply cost subtracted from the same inventory stock and days-of-supply number as the party's (F20 Block 5 items 6 and 7; the carry-capacity document section 7 item 3), never a separate animal ledger. Values are unchanged; whether they suit each species is the observation-only finding RF-104.
+A mount or draft animal needs **4 food ration units per day** (a person needs 1, F20); a dog needs 1 food; a goat or sheep 1. Water follows the shared reference table in section 6a. Where forage is available along the route, the GM may waive the food cost for a day. Heat, cold and heavy work double the day's water and food need, as F20 does for characters; the doubling applies once to a day however many of those conditions apply, and no other modifier is added. An animal without feed loses its stamina recovery for that day; one without water at the end of a day will not travel the next until watered. **Care** (grooming, hoof and tack checks) is a daily Animal Husbandry maintenance task, routine if the character has the time; skipping it for several days is a story complication, not an automatic penalty. **Connection to F20 and F17 (no new tracking):** these are F20's abstract ration units (a water unit is the F20 planning quart; animal consumption is a supply cost, not load; carried water counts under the carry-capacity document section 7 item 3). An animal's units are a declared supply cost subtracted from the same inventory stock and days-of-supply number as the party's (F20 Block 5 items 6 and 7; the carry-capacity document section 7 item 3), never a separate animal ledger. The water values are the author-approved species table in section 6a (RF-104); food values are unchanged.
+
+## 6a. Animal water reference table (author-approved 2026-12-10, RF-104)
+
+This is the one authoritative daily water table for animals. F20A reads the same values for livestock and derives annual need from them; no other table or number may be used. The data is `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json` and the tool is `tools/integrity/animal_water.py`. The values are **standardized gameplay references, not universal physiological requirements**; they come from extension and veterinary sources (NDSU AS1763, OMAFRA, USDA NRCS, eXtension, PetMD) and sit inside the sourced range of each species.
+
+| Animal | US quarts per day |
+|---|---|
+| Horse | 36 |
+| Draft cattle | 44 |
+| Milking cow | 100 |
+| Dog | 1.5 |
+| Goat | 8 |
+| Sheep | 6 |
+| Laying hen | 0.3 |
+
+- **Unit.** One US quart is one F20 water ration unit and counts 2.1 lb when carried (C3). Fractions are kept: a hen is 0.3 a day, ten hens 3.
+- **Consumption is not transport.** The table is what an animal drinks in a day. Only water actually loaded counts for carried load (Advanced and Simulation) and only once, at 2.1 lb a quart plus the container's empty mass. Drinking has no mass.
+- **Local water.** An animal that drinks at suitable water found or reached through the existing F20 and F19 resource-access procedures (a source on the route, a settlement or farm supply) takes nothing from carried stock that day. Carried water is drawn only for the part the animal cannot drink at a source.
+- **No double counting.** One animal-day is charged once, to the procedure that supplies it: the party's F17 stock while travelling, or the farm or settlement (F20A) while the animal is housed there. A day charged to one is not charged to the other. This uses the shared F17 stock and the party's days-of-supply number; there is no animal ledger.
+- **Conditions.** The reference is for normal temperature and moderate activity (a milking cow at about 50 lb of milk). Heat, cold and heavy work double the day once, as section 6 says. Production, lactation and workload are already inside the reference value and are not added again; the GM does not stack a second multiplier. (Source note: the data support doubling for heat and heavy work on horses and cattle; the cold doubling and the poultry doubling are broader than the sourced factors, and the rule is left as approved.)
+- **Annual need** for livestock is the daily value times 365 at reference conditions (F20A).
+- **Not an expansion.** The table covers exactly the animals above; other animals have no approved value.
 
 ## 7. Judgment-call register
 
@@ -63,7 +85,7 @@ A mount or draft animal needs **4 food ration units and 4 water ration units per
 3. Load factor 3 for riding and pack animals; draft doubled.
 4. Riding uses Animal Husbandry (no new skill).
 5. Mounted combat −10 at a gallop; mount attacked at +10.
-6. Animal feed: 4 food and 4 water ration units per day for large animals (F20 ration units drawn from the same stock; see section 6).
+6. Animal feed: 4 food ration units per day for large animals and the section 6a water table (F20 ration units drawn from the same stock; see section 6).
 
 ## 8. Acceptance
 

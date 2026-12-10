@@ -432,8 +432,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
-          "blobSha": "711c03ebc23a2968482a38513092246389ff4652",
-          "version": "git:711c03ebc23a2968482a38513092246389ff4652"
+          "blobSha": "255db43db8f918e74e9da58977e2b624b87ce7d5",
+          "version": "git:255db43db8f918e74e9da58977e2b624b87ce7d5"
         }
       ]
     },
@@ -476,8 +476,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-          "blobSha": "0f679f9b09e72dceb1bdb785ddf82482828f586e",
-          "version": "git:0f679f9b09e72dceb1bdb785ddf82482828f586e"
+          "blobSha": "7fce02c0808e4b7cb5b484c8358f66b2d2feabf3",
+          "version": "git:7fce02c0808e4b7cb5b484c8358f66b2d2feabf3"
         }
       ]
     },
@@ -4130,7 +4130,7 @@
       "dependencies": [
         {
           "ruleId": "F19A",
-          "version": "git:711c03ebc23a2968482a38513092246389ff4652",
+          "version": "git:255db43db8f918e74e9da58977e2b624b87ce7d5",
           "kind": "owner"
         },
         {
@@ -4385,7 +4385,7 @@
         },
         {
           "ruleId": "F20",
-          "version": "git:0f679f9b09e72dceb1bdb785ddf82482828f586e",
+          "version": "git:7fce02c0808e4b7cb5b484c8358f66b2d2feabf3",
           "kind": "canonical-prerequisite"
         }
       ],

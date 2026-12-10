@@ -6103,5 +6103,50 @@
   "new": "\"rationUnitsPerCan\": \"0.0993600\",\n   \"totalKcal\"",
   "expect": "caught",
   "desc": "C2: per-can reference changed to the soup candidate"
+ },
+ {
+  "id": "M659",
+  "file": "World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json",
+  "op": "replace",
+  "old": "\"quartsPerDay\": \"36\"",
+  "new": "\"quartsPerDay\": \"4\"",
+  "expect": "caught",
+  "desc": "RF-104: horse water reverted to the old value"
+ },
+ {
+  "id": "M660",
+  "file": "tools/integrity/animal_water.py",
+  "op": "replace",
+  "old": "return q * 2 if conditions else q",
+  "new": "return q * (2 ** conditions) if conditions else q",
+  "expect": "caught",
+  "desc": "RF-104: conditions compound"
+ },
+ {
+  "id": "M661",
+  "file": "tools/integrity/animal_water.py",
+  "op": "replace",
+  "old": "    if at_source:\n        return D(0), D(str(carried_quarts)), D(0)\n",
+  "new": "",
+  "expect": "caught",
+  "desc": "RF-104: animal at a source still draws carried water"
+ },
+ {
+  "id": "M662",
+  "file": "tools/integrity/agri_reconcile.py",
+  "op": "replace",
+  "old": "str(s[\"waterUnitsPerDay\"] * 365)",
+  "new": "str((s[\"waterUnitsPerDay\"] * 365).quantize(D(\"1\")))",
+  "expect": "caught",
+  "desc": "RF-104: annual livestock water rounded"
+ },
+ {
+  "id": "M663",
+  "file": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
+  "op": "replace",
+  "old": "| Goat | 8 |",
+  "new": "| Goat | 1 |",
+  "expect": "caught",
+  "desc": "RF-104: F19A table disagrees with the data"
  }
 ]

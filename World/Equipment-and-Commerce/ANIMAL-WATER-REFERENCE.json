@@ -1,0 +1,87 @@
+{
+ "schemaVersion": 1,
+ "decision": "RF-104 (author, 2026-12-10): species-based standardized gameplay reference values, one authoritative table shared by F19A section 6a and F20A. Standardized gameplay references, not universal physiological requirements.",
+ "unit": "US quarts per animal per day; one quart is one F20 water ration unit; carried water counts 2.1 lb per quart (C3)",
+ "referenceConditions": "normal temperature, moderate activity; milking cow at about 50 lb of milk a day; lactation for other species is not added unless the GM declares it",
+ "status": "approved",
+ "modifiers": "The table value is the reference. F19A's existing rule (heat, cold or heavy work double the daily need) is unchanged and applies once to a day however many of its conditions apply; it never compounds, and no other environmental, production or workload multiplier is added. Annual livestock water (F20A) is the table value x 365 at reference conditions and is not doubled again for conditions already counted day by day.",
+ "records": [
+  {
+   "id": "horse",
+   "name": "Horse",
+   "usedBy": "F19A mount; F20A not listed",
+   "quartsPerDay": "36",
+   "previousF19A": "4",
+   "previousF20A": "n/a",
+   "sourcedRangeQuartsPerDay": "33 to 48 (idle 8.2 gal; moderate work 10.8 gal; Ontario avg 32.5 L; NRCS 12 gal)",
+   "sources": "NDSU AS1763 Table 3 (NRC); OMAFRA Table 4; USDA NRCS"
+  },
+  {
+   "id": "draft cattle",
+   "name": "Draft cattle",
+   "usedBy": "F19A draft animal; F20A draft animal",
+   "quartsPerDay": "44",
+   "previousF19A": "4",
+   "previousF20A": "8",
+   "sourcedRangeQuartsPerDay": "32 to 82 (dry cow 9 to 13 gal; bulls 8 to 20.6 gal by temperature; Ontario dry cow avg 41 L)",
+   "sources": "NDSU Tables 1 and 2; OMAFRA Tables 1 and 2"
+  },
+  {
+   "id": "milking cow",
+   "name": "Milking cow",
+   "usedBy": "F20A dairy cow",
+   "quartsPerDay": "100",
+   "previousF19A": "n/a",
+   "previousF20A": "8",
+   "sourcedRangeQuartsPerDay": "72 to 180 (30 lb milk 18 to 22 gal; 50 lb 23 to 27; 100 lb 35 to 41; NRCS 35 to 45 gal)",
+   "sources": "NDSU Table 2; OMAFRA Table 1; USDA NRCS"
+  },
+  {
+   "id": "dog",
+   "name": "Dog",
+   "usedBy": "F19A dog (about 50 lb)",
+   "quartsPerDay": "1.5",
+   "previousF19A": "1",
+   "previousF20A": "n/a",
+   "sourcedRangeQuartsPerDay": "1 oz per lb per day: 0.6 (20 lb) to 3.1 (100 lb)",
+   "sources": "PetMD veterinary guidance (single source)"
+  },
+  {
+   "id": "goat",
+   "name": "Goat",
+   "usedBy": "F19A goat; F20A goat",
+   "quartsPerDay": "8",
+   "previousF19A": "1",
+   "previousF20A": "1",
+   "sourcedRangeQuartsPerDay": "4 to 16 (1 to 3 gal; NRCS 2 to 4 gal); lactating plus 1 qt per pint of milk",
+   "sources": "eXtension goat nutrition; USDA NRCS"
+  },
+  {
+   "id": "sheep",
+   "name": "Sheep",
+   "usedBy": "F19A sheep; F20A sheep",
+   "quartsPerDay": "6",
+   "previousF19A": "1",
+   "previousF20A": "1",
+   "sourcedRangeQuartsPerDay": "4 to 12 (ewe 1 to 2 gal; lactating 2 to 3 gal; NRCS 2 gal)",
+   "sources": "NDSU Table 4; OMAFRA Table 5; USDA NRCS"
+  },
+  {
+   "id": "laying hen",
+   "name": "Laying hen",
+   "usedBy": "F20A laying hen",
+   "quartsPerDay": "0.3",
+   "previousF19A": "n/a",
+   "previousF20A": "0.1",
+   "sourcedRangeQuartsPerDay": "0.26 to 0.36 (OMAFRA 250 mL read as mL; NRCS 9 gal per 100 hens)",
+   "sources": "OMAFRA Table 8; USDA NRCS"
+  }
+ ],
+ "sourceUrls": [
+  "https://www.ndsu.edu/agriculture/extension/publications/livestock-water-requirements",
+  "https://www.ontario.ca/page/water-requirements-livestock",
+  "https://www.nrcs.usda.gov/sites/default/files/2022-10/Water%20Conservation%20and%20Use%20on%20Livestock.pdf",
+  "https://goats.extension.org/goat-nutrition-water",
+  "https://www.petmd.com/dog/nutrition/evr_dg_the_importance_of_water"
+ ]
+}
