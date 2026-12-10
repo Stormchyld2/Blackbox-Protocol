@@ -53,7 +53,11 @@ test('canonical text: F22C 4b and 4c, F22G 0.20 for unusable, F22F distinguishes
   assert.match(f22c, /\*\*Functional capacity is zero\*\*/);
   assert.match(f22c, /\*\*Existing obligations remain enforceable\.\*\*/);
   assert.match(f22c, /\*\*The normal upkeep schedule continues\.\*\*/);
-  assert.match(f22c, /\*\*The household-home exemption lapses\*\* while the property is unusable/);
+  assert.match(f22c, /\*\*The household-home exemption lapses only for the days the property is unusable\.\*\*[^\n]*R × unusable days ÷ days in the maintenance year/);
+  assert.match(f22c, /clears both; the percentages are never added across the two causes, and labor and materials are never counted twice/);
+  const rec = rd('Development/Audits/GROUP3-DECISION-RECORD-2026-12-10.md');
+  assert.match(rec, /one restoration project at the \*\*higher\*\* applicable repair percentage/);
+  assert.match(rec, /lapses \*\*only for the days the property is unusable\*\*/);
   assert.match(f22c, /no closure status and no occupancy tracker/);
   assert.match(f22g, /\*\*Unusable property \(F22C\) uses the 0\.20 factor\*\*[^\n]*valuation factor only, never functional capacity/);
   assert.match(f22f, /unusable 0 \(F22C 4c\)\. The F22G 0\.20 condition factor for unusable property is a valuation factor, not capacity/);

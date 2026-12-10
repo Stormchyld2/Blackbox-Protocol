@@ -5784,8 +5784,8 @@
   "id": "M623",
   "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
   "op": "replace",
-  "old": "**The household-home exemption lapses** while the property is unusable.",
-  "new": "**The household-home exemption continues** while the property is unusable.",
+  "old": "**The household-home exemption lapses only for the days the property is unusable.**",
+  "new": "**The household-home exemption continues while the property is unusable.**",
   "expect": "caught",
   "desc": "G3: exemption survives unusable"
  },
@@ -5806,5 +5806,14 @@
   "new": "**The normal upkeep schedule pauses.**",
   "expect": "caught",
   "desc": "G3: upkeep pauses while unusable"
+ },
+ {
+  "id": "M626",
+  "file": "Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md",
+  "op": "replace",
+  "old": "the percentages are never added across the two causes",
+  "new": "the percentages are added across the two causes",
+  "expect": "caught",
+  "desc": "G3: overlapping restoration percentages added"
  }
 ]
