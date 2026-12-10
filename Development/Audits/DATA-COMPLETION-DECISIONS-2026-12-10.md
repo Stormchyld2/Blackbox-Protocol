@@ -1,0 +1,36 @@
+# Data completion: consolidated creator decisions (2026-12-10)
+**Status:** PROPOSALS for author decision, not canon. Nothing here changes a rule, value or approval status. Baseline main 3b6813f (PR #175 merged: C3 water mass). RF-106 has its own document: `RF106-CLASSIFICATION-PROPOSAL-2026-12-10.md`.
+
+## C1 and C2: ration quantities of packaged food (RF-103)
+**Original requirement.** A packaged food record must say how many F20 ration units it adds to stock; F20 forbids implicit package-to-ration conversion (F20 reference fixture F20-09; GM-09: a retail package is not one ration; carry-capacity rule: days of supply is never a mass formula).
+**Authority.** F20 (one abstract ration unit per person per day; one number, days of supply, derived from F17 stock; Block 5 items 1, 2, 6), F20A 5a/5c (approved method: energy of the food divided by 2,000 kcal; approved staples only), carry-capacity document section 7 item 3.
+**Data.** EQ-077 emergency food rations pack (32 oz, SKU-EQ-077, SKU-0305 to 0308; mechanics text "food units per F20", no count). EQ-078 canned food case (192 oz, twelve standard cans, SKU-EQ-078, SKU-0309 to 0312; "food units; long shelf life", no ration count). No approved value exists anywhere. The three-day retail label on emergency packs is not three rations. Neither archetype is in the Dead Zone legacy catalogue; both are Core products available C/R/Ra.
+**Interfaces.** Standard needs one number per pack to add it to days of supply; Advanced and Simulation keep F17 lots with fractional accounting and gross mass (carry-capacity document rules a to d); depletion is the daily one-ration subtraction. Era: Core tracks days of supply only under disruption; Signal Lost where access is restricted; Dead Zone always.
+**Missing.** Rations per EQ-077 pack; rations per EQ-078 can or case.
+**Recommendation (values not invented; method follows the approved energy rule).** Verify retail energy values from the same kind of cited sources used for DR-01, then set rations = kcal / 2,000, recorded Proposed. Expected order of size from typical labels: a 2 lb emergency pack about 2 rations; a case of twelve cans about 2 to 3 rations. **Option A (recommended):** author approves the method and the sourced values once produced. **Option B:** author states round numbers directly (for example 2 per pack, 2 per case). **Option C:** leave unconverted; the GM states an explicit conversion each time (works, but that is a per-table placeholder).
+**Implemented now:** nothing (no approved value).
+
+## C4: Dead Zone water vessel masses and capacities (RF-103)
+**Original requirement.** Dead Zone items DZ-LOCAL-158, 159 and 160 have no mass or capacity, so Advanced load (carry-capacity document) and container water mass (C3) cannot be computed.
+**Data.** 158 water barrels, each, capacity unspecified, made from wood. 159 water containers, lot of 1, reference capacity 1 US gal (4 quarts). 160 water storage vessels, lot of 1, reference capacity 5 US gal (20 quarts); material and cleanliness verified, material not stated. No empty mass for any of them. Existing records that bracket them: EQ-073 collapsible five-gallon jug 16 oz; food-grade storage bucket 5 gal 40 oz; EQ-072 one-quart bottle 6 oz; food storage container 12 qt 24 oz. No existing one-gallon empty container record.
+**Cannot complete from existing rules:** mapping a Dead Zone item to a Core record is an equivalence decision (like the approved valuation anchors, not an equipment substitution).
+**Interfaces.** Standard unaffected (items). Advanced and Simulation: empty mass + quarts held x 2.1 lb (C3); capacity caps contents.
+**Decisions.** D-C4a capacity of 158 (needs a stated figure). D-C4b empty masses. **Recommendation:** map 160 to the existing 40 oz five-gallon bucket record only if the author accepts a rigid vessel (EQ-073 is collapsible), supply 159 from a sourced one-gallon value, give 158 a stated capacity first; or have the author supply all three masses. I did not estimate any.
+
+## RF-104: animal water consumption
+**Original requirement.** F19A section 6 water units per animal suit each species and agree with other rules.
+**What exists.** F19A (Proposed (P), horses only mounts): mount or draft animal 4 water units a day, dog 1, goat or sheep 1, doubled by heat, cold or heavy work. F20A section 6 (Proposed): draft animal and dairy cow 8 a day, goat and sheep 1, laying hen 0.1. F20: one unit = one US quart, abstract planning convention, not physiology. Units are drawn from the same F17 stock and days-of-supply number as the party's (no separate animal ledger); animal consumption is a supply cost, not load; carried water counts under C3.
+**Reading.** A simplified gameplay abstraction of daily consumption drawn from shared supply. It is neither an extra carried allowance nor a realistic intake (four quarts is physically low for a horse).
+**Animal classes affected.** Horses (the only mounts), cattle as draft animals, dogs, goats and sheep (F19A); in F20A also dairy cows, hens. **Missing values:** none to execute F19A as written (every F19A animal has a value). **Contradiction:** draft animal and cow are 4 a day in F19A and 8 a day in F20A.
+**Complexity and era.** Standard subtracts the declared units from days of supply; Advanced and Simulation account the quarts and (C3) their mass; Dead Zone tracks always, Signal Lost under restriction, Core only on disruption. Mass effect: 4 units is 8.4 lb a day, 8 units 16.8 lb, doubled 33.6 lb.
+**Decision D-104:** **Option A (recommended):** keep F19A at 4 and 1, document F20A's annual livestock figures as a separate holding model, and record that neither claims realism. **Option B:** set draft and cattle to 8 in F19A (consistent, heavier water load). **Option C:** a per-species table (new values, expands species; not recommended without sources). No rate changed.
+
+## C5: the 23 Proposed Dead Zone food conversions
+**Original requirement.** Convert non-staple Dead Zone foods to ration units (kcal / 2,000) with cited sources; the 23 values stay Proposed until verified individually.
+**Authority.** F20A 5a (nine approved staple rows), 5c (method approved 2026-12-08; 26 records, 23 with energy values, 2 not human food, 1 salt), DZ-FOOD-ENERGY-BASIS.proposed.json, DR-01 follow-ups approved (jerky default, jam jar 16 oz, hard bread 1.7 oz, shellfish in lb of shucked meat).
+**Reclassified.** Not merely deferred: in the Dead Zone, days of supply are always tracked, so a party holding dried meat, honey, jam or cheese needs a conversion to count it. The nine staples (grain, flour, oats, cornmeal, potatoes, beans, peas, eggs) cover the main diet, so play is not blocked, but any other food has no approved conversion. **DATA COMPLETION.**
+**Missing.** Individual author acceptance of each value. **Recommendation:** approve the 23 as one block; the method and the four open interpretation questions are already approved, and each record carries its source for spot checks. Until then they remain Proposed and unused as rules.
+**Implemented now:** nothing (no promotion allowed).
+
+## Summary of creator decisions requested
+P1 to P4 (RF-106 proposal); C1/C2 option A, B or C and approval of sourced values; D-C4a and D-C4b; D-104 option; C5 block approval.

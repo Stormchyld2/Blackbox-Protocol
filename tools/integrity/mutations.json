@@ -5941,5 +5941,41 @@
   "new": "Decimal(\"2.0\") * 16",
   "expect": "caught",
   "desc": "C3: tool water mass changed"
+ },
+ {
+  "id": "M641",
+  "file": "Development/Audits/RF106-CLASSIFICATION-PROPOSAL-2026-12-10.md",
+  "op": "replace",
+  "old": "first match wins; one class per item, one factor per purchase",
+  "new": "first match wins; items may take several factors",
+  "expect": "caught",
+  "desc": "RF106: multipurpose item takes several factors"
+ },
+ {
+  "id": "M642",
+  "file": "Development/Audits/RF106-CLASSIFICATION-PROPOSAL-2026-12-10.md",
+  "op": "replace",
+  "old": "The water, materials and general settlement factors stay **inactive**",
+  "new": "The water, materials and general settlement factors are **active**",
+  "expect": "caught",
+  "desc": "RF106: factors activated"
+ },
+ {
+  "id": "M643",
+  "file": "Development/Audits/DATA-COMPLETION-DECISIONS-2026-12-10.md",
+  "op": "replace",
+  "old": "**Implemented now:** nothing (no approved value).\n\n## C4",
+  "new": "**Implemented now:** rations per pack set to 2.\n\n## C4",
+  "expect": "caught",
+  "desc": "RF106: ration value invented"
+ },
+ {
+  "id": "M644",
+  "file": "tools/integrity/rf106_classification.py",
+  "op": "replace",
+  "old": "\"DZ-LOCAL-158\": \"general\"",
+  "new": "\"DZ-LOCAL-158\": \"water\"",
+  "expect": "caught",
+  "desc": "RF106: water barrel left as water"
  }
 ]
