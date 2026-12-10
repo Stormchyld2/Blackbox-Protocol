@@ -4,6 +4,8 @@ Status: scope and optional business demand generation (2026-11-30) approved by J
 
 ## 1. Establish the premises
 
+**Named facilities.** For a named facility (the 14 mapped in F22D), the hours, crew, scale and stages come from `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` (author decision DR-09, 2026-12-09); the generic size classes in DESIGN-NOTES 7.4 apply only where F22D has no mapping.
+
 A property is a place with actual access, ownership or custody, not a reward granted by character level. It may be a rented apartment, restaurant, farm, workshop, clinic, office, shared safe meeting place, warehouse or community headquarters. The property record references location, owner/custodian, authorized users, terms and obligations, existing facilities and their condition, staffing, stock, dependencies and outstanding projects. A rental agreement may permit use without ownership; an employee may have access without the ability to sell the building. A starting asset is one the character acquires at creation by an F22B route under the starting-asset procedure of F07.1 7.1.13 (starting funds, F18B financing where executable, or a campaign configuration entry); there is no per-asset GM approval.
 
 Use the existing F22 facility record for services, F17 instance or lot records for equipment, F18 for leases, compensation, obligations and transactions, and F21 for renovations. Do not copy stocks into a separate property inventory. A party may designate a manager, but ownership, spending rights and decisions remain recorded with consent.

@@ -50,7 +50,8 @@ test('Signal Lost scaling illustration and the stated purchasing-power ratios', 
 test('the investigation report stays labelled as such; RF-62 and RF-64 were closed by the later author decisions (F22G 9a) and the other wage findings stay open', () => {
   assert.match(row('RF-62'), /Closed \(RF-62, 2026-12-09\) \|$/);
   assert.match(row('RF-64'), /Closed \(RF-64, 2026-12-09\) \|$/);
-  for (const id of ['RF-63', 'RF-65', 'RF-66', 'RF-67', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
+  for (const id of ['RF-63', 'RF-66', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
+  for (const id of ['RF-65', 'RF-67']) assert.match(row(id), /Closed \(M2, 2026-12-10\) \|$/);
   assert.equal(rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length, 0);
   assert.match(doc, /investigation and decision proposals, not canon, not approved/);
   assert.match(doc, /## 9\. Proposed wording, \*\*not approved\*\*/);
@@ -87,5 +88,6 @@ test('RF-62 and RF-64 decisions are implemented in F22G 9a, F18C, F18A and F22B;
   // Signal Lost uses the same per-day wage as Core (hours differ by the DR-07 era factor, the wage does not)
   assert.equal(d.familyHouse.SignalLost.blendedDailyWage, d.familyHouse.Core.blendedDailyWage);
   // the other wage findings are not closed by implication
-  for (const id of ['RF-63', 'RF-65', 'RF-66', 'RF-67', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
+  for (const id of ['RF-63', 'RF-66', 'RF-68']) assert.match(row(id), /Nonblocking, deferred \|$/);
+  for (const id of ['RF-65', 'RF-67']) assert.match(row(id), /Closed \(M2, 2026-12-10\) \|$/);
 });

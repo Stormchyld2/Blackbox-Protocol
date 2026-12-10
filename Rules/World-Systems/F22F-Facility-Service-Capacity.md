@@ -23,8 +23,8 @@ Each facility has one or more **functions**. Each function has an **installed ca
 | workshop | worker-station (approved) | 200 | 10 | trade competency of the shop | materials and fuel or power |
 | storage | storage unit = 50 sq ft usable floor, about 250 cubic ft stacked (P) | 62.5 | 0.5 | none | none |
 | food | food unit = one day's food for 10 people (approved) | 100 | 2.5 | food preparation | food stock, fuel, water |
-| water | water unit = one day's water for 10 people (approved) | 0 | 1 | plumbing or well competency | power or labor to lift |
-| power | power unit = 1 kW installed for 8 operating hours (P) | 0 | 2 | electrical competency | fuel, sun or flow |
+| water | water unit = one day's water for 10 people (approved) | 0 | 1 | plumbing or well competency: G-043 Plumbing fundamentals, or DZ-G-051 for a lined hand-dug well (F22D 6.4) | power or labor to lift |
+| power | power unit = 1 kW installed for 8 operating hours (P) | 0 | 2 | electrical competency: G-071 Electrical fundamentals, SL-G-011 in Signal Lost temporary installations, DZ-G-047 in the Dead Zone (F22D 6.4b, decision D1) | fuel, sun or flow |
 | livestock | animal housed (P) | 50 | 0.5 | stock handling | feed and water (F20A) |
 | residential | person housed (P) | 200 | 0 | none | none |
 | transport | vehicle bay or loading position (P) | 1000 | 2 | driving or handling | fuel or draft feed |

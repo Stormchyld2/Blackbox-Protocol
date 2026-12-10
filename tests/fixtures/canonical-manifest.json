@@ -321,7 +321,7 @@
   },
   {
    "path": "Development/GAP-REGISTER.md",
-   "minBytes": 28394,
+   "minBytes": 28512,
    "headings": [
     "Manual drafting gap register (remaining design backlog)",
     "A. Equipment and economy",
@@ -986,7 +986,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-   "minBytes": 11450,
+   "minBytes": 11729,
    "headings": [
     "F21 Crafting and Manufacturing",
     "Project contract",
@@ -1007,7 +1007,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md",
-   "minBytes": 5289,
+   "minBytes": 5568,
    "headings": [
     "F22 Construction and Settlements",
     "Settlement record",
@@ -2678,7 +2678,7 @@
   },
   {
    "path": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
-   "minBytes": 4871,
+   "minBytes": 5151,
    "headings": [
     "F22A — Property, businesses and headquarters",
     "1. Establish the premises",
@@ -2736,7 +2736,7 @@
   },
   {
    "path": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
-   "minBytes": 14805,
+   "minBytes": 14984,
    "headings": [
     "F22F — Facility service capacity (PROPOSED)",
     "1. Rule",
@@ -2753,7 +2753,7 @@
   },
   {
    "path": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
-   "minBytes": 35166,
+   "minBytes": 35327,
    "headings": [
     "F22G — Property valuation and rental reference procedures (PROPOSED)",
     "1. What this covers and what it keeps",

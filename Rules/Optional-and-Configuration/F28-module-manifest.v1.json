@@ -498,8 +498,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md",
-          "blobSha": "f3f4a479cab18d9ef11a465dd750a55870e6a784",
-          "version": "git:f3f4a479cab18d9ef11a465dd750a55870e6a784"
+          "blobSha": "878a88301acb092b7d95ad1e2a8634604f9027ba",
+          "version": "git:878a88301acb092b7d95ad1e2a8634604f9027ba"
         }
       ]
     },
@@ -509,8 +509,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md",
-          "blobSha": "eae76a23b104ed61ef8544b0f075907db7dc6bc6",
-          "version": "git:eae76a23b104ed61ef8544b0f075907db7dc6bc6"
+          "blobSha": "37ac516f202282d4e9e65955cac39a3eb9680fc1",
+          "version": "git:37ac516f202282d4e9e65955cac39a3eb9680fc1"
         }
       ]
     },
@@ -520,8 +520,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
-          "blobSha": "509db86bcefa879fc494b30a18a94b34f769ed50",
-          "version": "git:509db86bcefa879fc494b30a18a94b34f769ed50"
+          "blobSha": "278edf846921d068e27be29efeb3ec2b8e4e69c9",
+          "version": "git:278edf846921d068e27be29efeb3ec2b8e4e69c9"
         }
       ]
     },
@@ -4322,7 +4322,7 @@
       "dependencies": [
         {
           "ruleId": "F21",
-          "version": "git:f3f4a479cab18d9ef11a465dd750a55870e6a784",
+          "version": "git:878a88301acb092b7d95ad1e2a8634604f9027ba",
           "kind": "owner"
         }
       ],
@@ -4352,12 +4352,12 @@
       "dependencies": [
         {
           "ruleId": "F22A",
-          "version": "git:509db86bcefa879fc494b30a18a94b34f769ed50",
+          "version": "git:278edf846921d068e27be29efeb3ec2b8e4e69c9",
           "kind": "owner"
         },
         {
           "ruleId": "F22",
-          "version": "git:eae76a23b104ed61ef8544b0f075907db7dc6bc6",
+          "version": "git:37ac516f202282d4e9e65955cac39a3eb9680fc1",
           "kind": "canonical-prerequisite"
         },
         {
