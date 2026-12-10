@@ -116,7 +116,8 @@ Source authority: [R01–R06](../../Development/DESIGN-NOTES.md#core-resolution-
 | R05 pressure die | Excluded | Excluded | Excluded | Excluded | Excluded | Excluded from canon |
 | F11 clock, deadlines, concurrency | Guided elapsed blocks | Compact blocks | Calendar and meaningful blocks | Individual schedules and interruptions | Event/resource ledger | Core clock; independent detail |
 | F11 action budget and initiative | Guided; quick initiative option available | Compact; quick option available | Rolled initiative default | Rolled default | Rolled default | Core budget; explicit quick option |
-| F11 surprise, delay/ready, joiners; F11A proposed additions | Provisional only | Provisional only | Provisional only | Provisional only | Provisional only | Explicit authorized playtest only |
+| F11 surprise and joiners; F11A proposed additions | Provisional only | Provisional only | Provisional only | Provisional only | Provisional only | Explicit authorized playtest only |
+| F11 delay and ready (4.3; F11A Ready/Delay entries) | Off | Off | Off; optional add-on | Optional add-on; provisional | Optional add-on; provisional | Explicit authorized playtest only |
 | F12 attacks, defense, grappling, chases, harm | Guided when relevant | Compact | Core | Core | Core | Mandatory when applicable |
 | F12/F12A range and ammunition | Abstract bands and encounter uses | Same | Same | Distance detail; defined capacity/load costs | Advanced plus resource ledger | Compatible abstract or detailed accounting |
 | F12/F12A armor, rapid fire | Guided when relevant | Compact | Core | Core | Core | Core; equipment prerequisites |

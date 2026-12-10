@@ -874,7 +874,7 @@
   },
   {
    "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
-   "minBytes": 9464,
+   "minBytes": 10014,
    "headings": [
     "F13 — Damage, Injuries and Recovery",
     "Health and injury",
@@ -1630,11 +1630,12 @@
   },
   {
    "path": "Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md",
-   "minBytes": 3848,
+   "minBytes": 4233,
    "headings": [
     "GM-01 — Difficulty and Checks Quick Reference",
     "Before the roll",
     "Difficulty ladder (R03)",
+    "Competency bonus (existing approved values)",
     "D100 outcome bands (R06)",
     "Assistance and retry (R02)",
     "Extended tasks (R02)",
@@ -1644,7 +1645,7 @@
   },
   {
    "path": "Resources/GM-Support/GM-02-COMBAT-AND-ENCOUNTER-REFERENCE.md",
-   "minBytes": 10593,
+   "minBytes": 10711,
    "headings": [
     "GM-02 — Combat and Encounter Quick Reference",
     "Encounter flow",
@@ -1661,7 +1662,7 @@
   },
   {
    "path": "Resources/GM-Support/GM-03-INJURY-AND-RECOVERY-REFERENCE.md",
-   "minBytes": 4155,
+   "minBytes": 4087,
    "headings": [
     "GM-03 — Injury, Dying and Recovery Reference",
     "Injury from penetrating harm",
@@ -1832,7 +1833,7 @@
   },
   {
    "path": "Resources/GM-Support/GM-15-RESOLUTION-DESK-REFERENCE-AND-EXAMPLE-OF-PLAY.md",
-   "minBytes": 5861,
+   "minBytes": 5919,
    "headings": [
     "GM-15 — Resolution Desk Reference, Worked Examples and an Example of Play",
     "1. Desk reference: one task in six steps",
@@ -2004,7 +2005,7 @@
   },
   {
    "path": "Rules/Characters/F07.1-Character-Creation-Sequence.md",
-   "minBytes": 11985,
+   "minBytes": 12417,
    "headings": [
     "F07 — Character Creation",
     "F07.1 — Character Creation Sequence",
@@ -2111,7 +2112,7 @@
   },
   {
    "path": "Rules/Combat-and-Health/F11-Time-and-Action-Economy.md",
-   "minBytes": 9925,
+   "minBytes": 10069,
    "headings": [
     "F11 — Time and Action Economy",
     "1. Shared clock",
@@ -2131,7 +2132,7 @@
   },
   {
    "path": "Rules/Combat-and-Health/F11A-Standard-Actions.md",
-   "minBytes": 6811,
+   "minBytes": 6851,
    "headings": [
     "F11A — Standard Actions",
     "1. The budget (existing rule, F11 section 4)",

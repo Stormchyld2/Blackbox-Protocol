@@ -25,8 +25,8 @@ Each round a character has **one main action, one movement allowance and one rea
 | **Use item** *(P)* | Movement or main | Only if the task is uncertain | See 3.5. | This file |
 | **Observe or search** | Main | PER, Search or Surveillance | Look for a specific thing. Results follow F15 clue rules. | F15 |
 | **Stabilize a fallen character** | Main | Medicine | Stop deterioration. | F13 |
-| **Ready** | Main, response uses reaction | Per the response | Prepare a response to a stated trigger. | F11 4.3 |
-| **Delay** | Not an action | None | Move later in the order. | F11 4.3 |
+| **Ready** | Main, response uses reaction | Per the response | Prepare a response to a stated trigger. *(Advanced-optional.)* | F11 4.3 |
+| **Delay** | Not an action | None | Move later in the order. *(Advanced-optional.)* | F11 4.3 |
 | **Defend** | Reaction | DEX evasion or Close Combat | Oppose an attack. | F12 |
 | **Operate or interact** *(P)* | Movement (simple) or main (complex) | Only if uncertain | Open a door, work a control, climb a short ladder, hand something over. | This file |
 | **Communicate** | Incidental (a sentence), main (a conversation under pressure) | Social skill only if uncertain | Shout a warning, give an order, negotiate. | F16 |

@@ -21,6 +21,13 @@
 
 **Example:** base skill 60 gives targets **90 / 80 / 70 / 60 / 50 / 40 / 30 / 20** across the ladder, before other distinct modifiers.
 
+## Competency bonus (existing approved values)
+| Competency level | Untrained | I | II | III | IV | V |
+|---|---:|---:|---:|---:|---:|---:|
+| Bonus to the D100 target | +0 | +0 | +5 | +10 | +15 | +20 |
+
+Apply only the **highest** applicable competency bonus once per check; never sum overlapping competencies or earlier level totals (DESIGN-NOTES, B(L)=5×max(0,L−1)). Example: skill 60, Difficult (−20), competency IV (+15) gives a target of 55.
+
 ## D100 outcome bands (R06)
 For final target **T**, after clamp: 01 critical success; rolls **02 through floor(T/5)** exceptional; rolls **floor(T/5)+1 through floor(T/2)** strong; remaining rolls through **T** standard; rolls above T through **99** failure; 100 critical failure. Empty ranges do not apply. A higher degree always takes precedence.
 
