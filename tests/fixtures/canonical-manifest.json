@@ -1076,7 +1076,7 @@
   },
   {
    "path": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
-   "minBytes": 8807,
+   "minBytes": 9805,
    "headings": [
     "F17A: Carry capacity, weight classes and encumbrance",
     "1. What already exists (kept)",
@@ -2547,7 +2547,7 @@
   },
   {
    "path": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
-   "minBytes": 9069,
+   "minBytes": 9209,
    "headings": [
     "F19A — Mounts and Animal Travel",
     "Owner ruling — horses only",
@@ -2949,6 +2949,20 @@
    ]
   },
   {
+   "path": "World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json",
+   "minBytes": 3556,
+   "topLevelKeys": [
+    "decision",
+    "modifiers",
+    "records",
+    "referenceConditions",
+    "schemaVersion",
+    "sourceUrls",
+    "status",
+    "unit"
+   ]
+  },
+  {
    "path": "World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md",
    "minBytes": 2108,
    "headings": [
@@ -3045,7 +3059,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/DZ-WATER-VESSELS.json",
-   "minBytes": 3023,
+   "minBytes": 3274,
    "topLevelKeys": [
     "decision",
     "rules",

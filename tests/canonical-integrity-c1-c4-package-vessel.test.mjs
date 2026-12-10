@@ -81,5 +81,5 @@ test('rules and register: F20 item 8, vessel text in the carry-capacity document
   assert.match(carry, /emptying a vessel removes the water mass and keeps the vessel's empty mass/);
   assert.match(carry, /water barrel 30 US gal \(120 quarts\), 78 lb empty/);
   const row = rf.split('\n').find((l) => l.startsWith('| RF-103 |'));
-  assert.match(row, /C1 closed 2026-12-10/); assert.match(row, /C4 closed 2026-12-10/); assert.match(row, /C2 closed 2026-12-10/); assert.match(row, /Nonblocking, deferred \|$/);
+  assert.match(row, /C1 closed 2026-12-10/); assert.match(row, /C4 closed 2026-12-10/); assert.match(row, /C2 closed 2026-12-10/); assert.match(row, /Closed \(RF103, 2026-12-10\) \|$/);
 });

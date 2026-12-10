@@ -46,9 +46,9 @@ test('no invented capacity, no food ration mass, animals stay supply costs; GM-0
   assert.match(gm09, /2\.1 lb per quart plus the container's empty mass, once/);
   assert.match(f19a, /animal consumption is a supply cost, not load/);
 });
-test('RF-103 stays open with C3 closed and C1, C2, C4, C5 outstanding', () => {
+test('RF-103 is closed (RF103) with C3 and C1, C2, C4, C5 all closed', () => {
   const row = rf.split('\n').find((l) => l.startsWith('| RF-103 |'));
   assert.match(row, /C3 closed by author decision 2026-12-10/);
   for (const k of ['C1', 'C2', 'C4', 'C5']) assert.match(row, new RegExp(`${k} `));
-  assert.match(row, /Nonblocking, deferred \|$/);
+  assert.match(row, /Closed \(RF103, 2026-12-10\) \|$/);
 });

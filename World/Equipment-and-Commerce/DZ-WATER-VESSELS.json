@@ -45,7 +45,8 @@
     "Core catalogue EXP-1430: Food-grade storage bucket, 5 gal (40 oz)",
     "https://www.webstaurantstore.com/1-gallon-128-oz-translucent-hdpe-jug-with-handle/500JBM050G.html",
     "https://www.walmart.com/ip/101307158"
-   ]
+   ],
+   "referenceClassification": "Derived and creator-approved (2026-12-10) standardized gameplay reference assumption: 2 oz per quart from the catalogue buckets (EXP-0063 12 qt = 24 oz, EXP-1430 5 gal = 40 oz); not an independently sourced physical specification."
   },
   {
    "id": "DZ-LOCAL-160",

@@ -83,5 +83,5 @@ test('category-dependent systems are unaffected: food-energy records and agricul
 test('RF-106 is closed by this decision; RF-103 and RF-104 stay open', () => {
   const cls = (id) => rf.split('\n').find((l) => l.startsWith(`| ${id} |`)).split('|').map((x) => x.trim()).at(-2);
   assert.equal(cls('RF-106'), 'Closed (RF106, 2026-12-10)');
-  assert.match(cls('RF-103'), /^Nonblocking/); assert.match(cls('RF-104'), /^Closed \(RF104/);
+  assert.match(cls('RF-103'), /^Closed \(RF103/); assert.match(cls('RF-104'), /^Closed \(RF104/);
 });
