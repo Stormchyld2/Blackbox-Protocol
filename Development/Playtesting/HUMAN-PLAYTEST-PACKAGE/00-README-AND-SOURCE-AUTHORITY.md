@@ -9,6 +9,7 @@
 | `02-TRACK-A-CORE.md` | Sessions A1 and A2 (Core, 3 players, Standard) |
 | `03-TRACK-B-SIGNAL-LOST.md` | Session B1 (Signal Lost, 3 players, Standard) |
 | `04-TRACK-C-DEAD-ZONE.md` | Sessions C1 (Standard) and C2 (Standard then Advanced encumbrance) |
+| `09-SESSION-A1-EXECUTION-KIT.md` | Session A1 only: GM preparation checklist, exact source paths, walkthrough record, execution findings, scenario script |
 | `05-CROSS-ERA-AND-PRESET-VALIDATION.md` | Four comparable scenes, the six F28 presets, comparison matrix and checklist |
 | `06-REFERENCE-SHEETS.md` | One-page mechanical references per era, era start cards and days-of-supply fields |
 | `07-COVERAGE-AND-BLOCKERS.md` | Coverage by era and subsystem, known open items, what remains before scheduling |

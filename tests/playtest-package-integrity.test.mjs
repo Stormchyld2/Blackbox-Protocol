@@ -9,7 +9,7 @@ const read = (p) => readFileSync(p, 'utf8');
 const LABEL = 'NONCANONICAL — PLAYTEST ONLY';
 
 test('package has the required materials (00 to 08)', () => {
-  for (const n of ['00-README', '01-GM-GUIDE', '02-TRACK-A', '03-TRACK-B', '04-TRACK-C', '05-CROSS-ERA', '06-REFERENCE', '07-COVERAGE', '08-ERA-PREGENS']) {
+  for (const n of ['00-README', '01-GM-GUIDE', '02-TRACK-A', '03-TRACK-B', '04-TRACK-C', '05-CROSS-ERA', '06-REFERENCE', '07-COVERAGE', '08-ERA-PREGENS', '09-SESSION-A1']) {
     assert.ok(files.some((f) => f.startsWith(n)), `missing ${n}`);
   }
   const gm = read(`${DIR}/01-GM-GUIDE-SETUP-AND-FORMS.md`);
