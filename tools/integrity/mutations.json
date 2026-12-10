@@ -6193,5 +6193,50 @@
   "new": "a standard mass per ration unit is assumed",
   "expect": "caught",
   "desc": "RF-103: universal mass per ration introduced"
+ },
+ {
+  "id": "M669",
+  "file": "tools/integrity/construction_pricing.py",
+  "op": "replace",
+  "old": "exact = ref * units * D(factor) / 100",
+  "new": "exact = ref * units * D(factor) * D(factor) / 10000",
+  "expect": "caught",
+  "desc": "RF-05/07: settlement factor applied twice"
+ },
+ {
+  "id": "M670",
+  "file": "tools/integrity/construction_pricing.py",
+  "op": "replace",
+  "old": "rounding=ROUND_CEILING",
+  "new": "rounding=\"ROUND_FLOOR\"",
+  "expect": "caught",
+  "desc": "RF-05/07: partial package not paid in full"
+ },
+ {
+  "id": "M671",
+  "file": "tools/integrity/construction_pricing.py",
+  "op": "replace",
+  "old": "\"MAT-102\": (\"DZ-LOCAL-134\", D(\"3.19\"))",
+  "new": "\"MAT-102\": (\"DZ-LOCAL-134\", D(\"3.99\"))",
+  "expect": "caught",
+  "desc": "RF-05/07: angle weight conversion changed"
+ },
+ {
+  "id": "M672",
+  "file": "tools/integrity/construction_pricing.py",
+  "op": "replace",
+  "old": "return D(f[\"dzBVUPerTradeUnit\"]), \"labor content (hours assumed): \"",
+  "new": "return D(f[\"dzBVUPerTradeUnit\"]), True, \"labor content (hours assumed): \"",
+  "expect": "caught",
+  "desc": "RF-05/07: assumed-hours value marked applied"
+ },
+ {
+  "id": "M673",
+  "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
+  "op": "replace",
+  "old": "| Closed (RF05, 2026-12-10) |",
+  "new": "| Nonblocking, deferred |",
+  "expect": "caught",
+  "desc": "RF-05 reopened"
  }
 ]
