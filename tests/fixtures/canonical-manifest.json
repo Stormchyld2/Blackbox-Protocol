@@ -2606,7 +2606,7 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 19177,
+   "minBytes": 20082,
    "headings": [
     "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method, shortage handling and livestock structure approved 2026-12-08; biological and food-energy values PROPOSED, revision 5)",
     "1. Units",
@@ -2617,6 +2617,7 @@
     "5a. Production, ration and sale units (PROPOSED)",
     "5b. When production falls short (approved 2026-12-08 as a mode clarification; no new hunger system)",
     "5c. Proposed energy bases for the other 26 catalogue foods (PROPOSED; author review pending)",
+    "5c-i. Approval of the verified energy conversions (author-approved 2026-12-10, C5)",
     "5d. Food price policy and comparison (approved 2026-12-08; the comparison table is PROPOSED)",
     "6. Livestock (structure approved 2026-12-08; biological figures PROPOSED)",
     "7. Eras",
@@ -2996,7 +2997,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json",
-   "minBytes": 22503,
+   "minBytes": 29323,
    "topLevelKeys": [
     "approvedInterpretations",
     "counts",
@@ -3039,6 +3040,17 @@
     "statesBySettlementItemPairs",
     "status",
     "unresolvedBasisItems"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/DZ-WATER-VESSELS.json",
+   "minBytes": 3023,
+   "topLevelKeys": [
+    "decision",
+    "rules",
+    "schemaVersion",
+    "vessels",
+    "waterMassOzPerQuart"
    ]
   },
   {
@@ -3206,6 +3218,16 @@
     "SKU specification checklist",
     "Balancing and economic controls",
     "Next execution gate"
+   ]
+  },
+  {
+   "path": "World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json",
+   "minBytes": 4041,
+   "topLevelKeys": [
+    "decision",
+    "method",
+    "records",
+    "schemaVersion"
    ]
   },
   {

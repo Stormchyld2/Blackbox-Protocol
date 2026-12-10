@@ -1760,10 +1760,10 @@
   "id": "M196",
   "file": "tools/integrity/food_energy_basis.py",
   "op": "replace",
-  "old": "\"variants\": variants, \"notes\": notes, \"status\": \"Proposed\"}",
-  "new": "\"variants\": variants, \"notes\": notes, \"status\": \"Approved\"}",
+  "old": "\"notes\": notes, \"status\": APPROVED_STATUS, \"verification\": VERIFICATION}",
+  "new": "\"notes\": notes, \"status\": \"Proposed\", \"verification\": VERIFICATION}",
   "expect": "caught",
-  "desc": "Researched value marked Approved"
+  "desc": "Verified record demoted to Proposed (retargeted 2026-12-10, C5)"
  },
  {
   "id": "M197",
@@ -1787,10 +1787,10 @@
   "id": "M199",
   "file": "Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md",
   "op": "replace",
-  "old": "| **open** until the author reviews",
-  "new": "| **closed** until the author reviews",
+  "old": "| Closed (C5, 2026-12-10) |",
+  "new": "| **open** until the author reviews |",
   "expect": "caught",
-  "desc": "RF-12 closed before review"
+  "desc": "RF-12 reopened after C5 verification (retargeted 2026-12-10)"
  },
  {
   "id": "M200",
@@ -6067,5 +6067,32 @@
   "new": "\"status\": \"approved\"",
   "expect": "caught",
   "desc": "C2: pending reference promoted"
+ },
+ {
+  "id": "M655",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "\"salt\": (\"Salt, table\", FDC + \"173468\", D(0), \"no energy\")",
+  "new": "\"salt\": (\"Salt, table\", FDC + \"173468\", D(5), \"no energy\")",
+  "expect": "caught",
+  "desc": "C5: salt given a caloric value"
+ },
+ {
+  "id": "M656",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "\"variants\": [], \"status\": APPROVED_STATUS, \"verification\": VERIFICATION_NON_FOOD, \"rationUnits\": \"none\",\n                \"notes\": \"Fodder",
+  "new": "\"variants\": [], \"status\": APPROVED_STATUS, \"verification\": VERIFICATION_NON_FOOD, \"rationUnits\": \"some\",\n                \"notes\": \"Fodder",
+  "expect": "caught",
+  "desc": "C5: animal feed given ration units"
+ },
+ {
+  "id": "M657",
+  "file": "tools/integrity/food_energy_basis.py",
+  "op": "replace",
+  "old": "\"status\": APPROVED_STATUS, \"verification\": VERIFICATION}",
+  "new": "\"status\": APPROVED_STATUS}",
+  "expect": "caught",
+  "desc": "C5: approved record without verification"
  }
 ]
