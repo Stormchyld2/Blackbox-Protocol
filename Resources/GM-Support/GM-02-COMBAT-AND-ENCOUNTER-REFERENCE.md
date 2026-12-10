@@ -9,7 +9,7 @@
 | Turn resources | **One main action, movement and reaction**; main may convert to movement |
 | Initiative | Each participant rolls **D20 + IM** once at the start (IM = floor((Initiative − 50)/10)); highest first. Ties: higher Initiative stat, then PER, then simultaneous |
 | Surprise | Surprised participants lose **main, move and reaction in round 1 only**; no extra round, no automatic hit (F11 4.2) |
-| Delay / Ready | Delay: act after any later turn, score drops to that slot. Ready: spend main action; response uses reaction (F11 4.3) |
+| Delay / Ready (Advanced-optional) | Delay: act after any later turn, score drops to that slot. Ready: spend main action; response uses reaction (F11 4.3) |
 | Joining | Roll D20 + IM on joining; act in that slot this round if later than the current turn, else next round (F11 4.4) |
 | Position | Engaged / near / far / out of reach (abstract bands) |
 | Reaction defense | Aware, eligible defender declares **before dice**; DEX evasion or applicable Close Combat defense |
@@ -74,9 +74,10 @@ Full text in F12A and F12B. Class harm: unarmed and improvised Low; knives, hatc
 **Area effect:** roll one D20 once (base + profile); each target one DEX evasion: strong+ none, standard half (round down), failure full; one profile step lower per band from the origin; armor once.
 
 ## Saving a fallen teammate — quick procedure
+Summary only; the authoritative text is F13 "Saving a fallen teammate". Each attempt uses up one trauma kit (EQ-056), success or failure; the first aid kit (EQ-055) is daily care only.
 1. **At zero HP:** character is incapacitated, not automatically dead. Mark **unstable** for severe/critical injury or an established life-threatening condition; otherwise stable.
 2. **Teammate aid:** a teammate with applicable medical training, suitable resources and an available **main action** makes the existing **Medicine D100 check**. Success stabilizes; ordinary failure expends the action/resources; critical failure additionally marks **one deterioration box**.
-3. **If still unstable:** mark one box at the end of each **subsequent** unresolved unstable round, never the initial depletion round. **Three boxes means death.** Other eligible teammates can try on later turns; protection and evacuation use normal actions.
+3. **If still unstable:** mark one box at the end of each **subsequent** unresolved unstable round, never the initial depletion round. **At the configured box limit (three by default; F28B) resolve mortality.** Other eligible teammates can try on later turns; protection and evacuation use normal actions.
 4. **After stabilization:** deterioration stops, but HP and consciousness do not automatically return. Use F13 rest and recovery rules. No extra rescue mechanic or automatic revival.
 
 ## Encounter record (one line per participant)
