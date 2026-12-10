@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "decision": "C1 Option A (author, 2026-12-10): ration units = total edible energy in kcal / 2,000; correctly derived and sourced values authorized for implementation. C2 is reported, not implemented (representative cans vary 2.5 times).",
+ "decision": "C1 Option A and C2 (author, 2026-12-10): ration units = total edible energy in kcal / 2,000; EQ-077 = 1.8; EQ-078 standardized to the canned kidney-bean median, 0.172125 per can and 2.0655 per twelve-can case.",
  "method": "Ration units = total edible energy of the package in kcal divided by 2,000 (F20A 5a). A package weight, a serving count or an advertised survival duration never sets the ration quantity. Fractions are kept; Standard half-ration supply and Advanced fractional accounting apply unchanged; a partly consumed package keeps its gross catalogue mass until it is empty.",
  "records": [
   {
@@ -54,12 +54,21 @@
     "SKU-0312"
    ],
    "name": "Canned food (case)",
-   "status": "pending reference",
+   "status": "approved",
+   "approval": "Author decision 2026-12-10 (C2): kidney-bean median is the standardized EQ-078 reference",
    "catalogueGrossMassOz": 192,
    "cans": 12,
    "grossMassPerCanOz": 16,
-   "note": "Not implemented: representative cans vary 2.5 times in energy. Candidates (ration units = can contents kcal / 2,000), reported for the author's choice of reference value.",
-   "candidates": [
+   "referenceProduct": "Canned red kidney beans, solids and liquids, 15 oz (425 g) can (USDA FDC 175195, 81 kcal per 100 g)",
+   "kcalPerCan": "344.25",
+   "rationUnitsPerCan": "0.172125",
+   "totalKcal": "4131",
+   "rationUnitsPerPackage": "2.0655",
+   "calculation": "425 g x 81 kcal/100 g = 344.25 kcal a can; 344.25 / 2,000 = 0.172125 ration units; x 12 cans = 4,131 kcal = 2.0655 ration units a case",
+   "notRationQuantities": "A can is not one ration unit and a case is not twelve; servings per can and label serving counts are not ration quantities.",
+   "specificProducts": "A product with established nutritional values may use its own canonical conversion (contents kcal / 2,000); the standardized reference applies when the catalogue item is a generic canned food case.",
+   "selectionRationale": "Observed variation among representative cans is 0.09936 (chicken noodle soup) to 0.25075 (chili with beans) ration units a can, 2.5 times. The kidney-bean can is the median and rests on an authoritative nutrient database, so it is the standardized reference; the spread is documented, not averaged.",
+   "variationCandidates": [
     {
      "product": "Campbell's Chunky Chicken Noodle Soup, 15.25 oz",
      "contentsG": 432,
@@ -87,8 +96,7 @@
      "perCase": "3.009",
      "source": "https://world.openfoodfacts.org/product/0071846922436"
     }
-   ],
-   "recommendedReference": "The middle product (canned beans, 0.172125 ration unit per can, 2.0655 per case of twelve) because it is the median and rests on an authoritative nutrient database; the range 0.099 to 0.251 per can (1.19 to 3.01 per case) is the real spread."
+   ]
   }
  ]
 }
