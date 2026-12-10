@@ -5838,19 +5838,19 @@
   "id": "M629",
   "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
   "op": "replace",
-  "old": "round once at the final transaction under",
-  "new": "round each unit under",
+  "old": "**round once at the final transaction** under",
+  "new": "**round each line** under",
   "expect": "caught",
-  "desc": "G4: rounding per unit"
+  "desc": "RF106/G4: rounding per line"
  },
  {
   "id": "M630",
   "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
   "op": "replace",
-  "old": "It applies to food only;",
-  "new": "It applies to food and water;",
+  "old": "decides nothing about human consumption, rations, crafting, equipment use or production",
+  "new": "decides eligibility for human consumption, rations, crafting, equipment use or production",
   "expect": "caught",
-  "desc": "G4: factor extended to water"
+  "desc": "RF106: pricing class decides eligibility"
  },
  {
   "id": "M631",
@@ -5890,12 +5890,12 @@
  },
  {
   "id": "M635",
-  "file": "tools/integrity/settlement_food_price.py",
+  "file": "tools/integrity/settlement_price.py",
   "op": "replace",
   "old": "rounding=ROUND_HALF_UP) / 4",
   "new": "rounding=ROUND_DOWN) / 4",
   "expect": "caught",
-  "desc": "G4: tool rounds down"
+  "desc": "G4/RF106: tool rounds down"
  },
  {
   "id": "M636",
@@ -5941,5 +5941,59 @@
   "new": "Decimal(\"2.0\") * 16",
   "expect": "caught",
   "desc": "C3: tool water mass changed"
+ },
+ {
+  "id": "M641",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "first match wins",
+  "new": "all matches apply",
+  "expect": "caught",
+  "desc": "RF106: first-match precedence removed"
+ },
+ {
+  "id": "M642",
+  "file": "Rules/World-Systems/F18-Economics-and-Trade.md",
+  "op": "replace",
+  "old": "takes **no** factor",
+  "new": "takes the factor",
+  "expect": "caught",
+  "desc": "RF106: merchant quote takes factor"
+ },
+ {
+  "id": "M643",
+  "file": "data/dead-zone/settlement-pricing.proposed.json",
+  "op": "replace",
+  "old": "\"itemId\": \"DZ-LOCAL-158\",\n   \"saleUnit\": \"each (capacity specified)\",\n   \"category\": \"water\",\n   \"pricingClass\": \"general\"",
+  "new": "\"itemId\": \"DZ-LOCAL-158\",\n   \"saleUnit\": \"each (capacity specified)\",\n   \"category\": \"water\",\n   \"pricingClass\": \"water\"",
+  "expect": "caught",
+  "desc": "RF106: water barrel pricingClass reverted to water"
+ },
+ {
+  "id": "M644",
+  "file": "tools/integrity/pricing_class.py",
+  "op": "replace",
+  "old": "\"DZ-LOCAL-158\": \"general\"",
+  "new": "\"DZ-LOCAL-158\": \"water\"",
+  "expect": "caught",
+  "desc": "RF106: approved map keeps barrel as water"
+ },
+ {
+  "id": "M645",
+  "file": "tools/integrity/settlement_price.py",
+  "op": "replace",
+  "old": "K = Decimal(4)",
+  "new": "K = Decimal(5)",
+  "expect": "caught",
+  "desc": "RF106: K=4 changed"
+ },
+ {
+  "id": "M646",
+  "file": "tools/integrity/settlement_price.py",
+  "op": "replace",
+  "old": "if rec[\"quoteMode\"] != \"conditional_reference\":",
+  "new": "if False:",
+  "expect": "caught",
+  "desc": "RF106: merchant quotes take factor"
  }
 ]

@@ -2504,7 +2504,7 @@
   },
   {
    "path": "Rules/World-Systems/F18-Economics-and-Trade.md",
-   "minBytes": 18359,
+   "minBytes": 19649,
    "headings": [
     "F18 Economics and Trade",
     "Markets and value",
@@ -2606,7 +2606,7 @@
   },
   {
    "path": "Rules/World-Systems/F20A-Agricultural-Production-Procedure.md",
-   "minBytes": 19048,
+   "minBytes": 19177,
    "headings": [
     "F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method, shortage handling and livestock structure approved 2026-12-08; biological and food-energy values PROPOSED, revision 5)",
     "1. Units",
@@ -3403,7 +3403,7 @@
   },
   {
    "path": "data/dead-zone/DEAD-ZONE-CATALOGUE.json",
-   "minBytes": 1929150,
+   "minBytes": 1948111,
    "topLevelKeys": [
     "baselineYear",
     "chains",
@@ -3479,7 +3479,7 @@
   },
   {
    "path": "data/dead-zone/settlement-pricing.proposed.json",
-   "minBytes": 174192,
+   "minBytes": 198000,
    "topLevelKeys": [
     "baselineYear",
     "coverage",

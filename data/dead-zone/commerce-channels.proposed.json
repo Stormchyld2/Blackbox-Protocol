@@ -5,7 +5,7 @@
   "data/dead-zone/supplier-branches.json": "ac00c186144cf35e1258ee41bfe8bbb4a62abe2e",
   "data/dead-zone/supplier-master-inventories.json": "98cc1d9bff52c6cc0621048828521dc96491b463",
   "data/dead-zone/equipment-catalogue.proposed.json": "7c42fcd95fd668ce6281a31c0f4777708f0b012d",
-  "data/dead-zone/settlement-pricing.proposed.json": "beec288ab767ad84f2c381861c0dbe82a41d728e"
+  "data/dead-zone/settlement-pricing.proposed.json": "fc221714e70b4b10bc9052d2b971304860352700"
  },
  "policy": {
   "defaultChannels": [

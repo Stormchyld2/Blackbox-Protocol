@@ -6,3 +6,5 @@
 4. **Applicability.** Food factors only (food items with a catalogue BVU price, Dead Zone campaign years 2046-2051 per F17B, a settlement with a profile). Water, materials and general factors exist in the data but are not authorized for use here; they are reported as unresolved applicability (RF-27 residual). A settlement with no profile uses the catalogue price. Core and Signal Lost are unaffected.
 5. **Tool.** `tools/integrity/settlement_food_price.py` reproduces the calculation for regression tests.
 Out of scope and unchanged: RF-103, RF-104, BVU anchors, wages, crisis multipliers, merchant capacities, buyback rates.
+
+7. **Superseded in part (2026-12-10).** RF-106 P1 to P4 extended the factor to water, materials and general items through a separate pricingClass field; see `RF106-DECISION-RECORD-2026-12-10.md`. The food rule, the once-only application, D4 rounding and the absence of seasonal or Signal Lost mechanics stand.
