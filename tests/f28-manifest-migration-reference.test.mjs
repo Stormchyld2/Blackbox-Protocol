@@ -98,8 +98,8 @@ test('F28-M01 manifest pins all six presets and a versioned canonical source', (
   assert.match(manifest.canonicalSource.blobSha, /^[a-f0-9]{40}$/);
 });
 
-test('F28-M02 all 167 subsystem rows bind actual owner IDs and six exact preset values', () => {
-  assert.equal(manifest.subsystemSettings.length, 167);
+test('F28-M02 all 168 subsystem rows bind actual owner IDs and six exact preset values', () => {
+  assert.equal(manifest.subsystemSettings.length, 168);
   for (const row of manifest.subsystemSettings) {
     assert.ok(row.ownerRuleIds.length, row.id);
     for (const id of row.ownerRuleIds) assert.ok(ruleMap.has(id), `${row.id} unresolved owner ${id}`);

@@ -5680,5 +5680,23 @@
   "new": "Cents, half to even. No value changes.",
   "expect": "caught",
   "desc": "M2: F22G rounding convention changed (RF-67)"
+ },
+ {
+  "id": "M612",
+  "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+  "op": "replace",
+  "old": "| F13 recovery and stamina (approved baseline: DESIGN-NOTES 3 and 4.3) | Guided if relevant | Compact | Core |",
+  "new": "| F13 recovery and stamina (approved baseline: DESIGN-NOTES 3 and 4.3) | Guided if relevant | Compact | Off |",
+  "expect": "caught",
+  "desc": "F13 recovery and stamina off in Standard"
+ },
+ {
+  "id": "M613",
+  "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+  "op": "replace",
+  "old": "| F13 falls, environmental harm, poison and illness resistance (owner text; approval status unconfirmed, see F13 row-split record) | Guided if relevant | Compact | Core |",
+  "new": "| F13 falls, environmental harm, poison and illness resistance (owner text; approval status unconfirmed, see F13 row-split record) | Guided if relevant | Compact | Off |",
+  "expect": "caught",
+  "desc": "F13 falls/exposure off in Standard"
  }
 ]
