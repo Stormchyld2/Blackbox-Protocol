@@ -159,6 +159,9 @@ def validate():
         ref, _, ok = reference_bvu(fid)
         if not ok:
             errs.append(fid)
+    glass = fm["MAT-092"]
+    if (glass["smallCraftingPackageTradeUnits"], glass["bulkPackageTradeUnits"]) != (6, 102) or D(glass["dzBVUPerTradeUnit"]) != reference_bvu("MAT-092")[0]:
+        errs.append("glass package or reference mismatch")
     if reference_bvu("MAT-095")[0] != D(1):
         errs.append("wire reference")
     return {"errors": errs, "forms": len(fm)}
