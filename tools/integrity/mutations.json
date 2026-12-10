@@ -6225,8 +6225,8 @@
   "id": "M672",
   "file": "tools/integrity/construction_pricing.py",
   "op": "replace",
-  "old": "return D(f[\"dzBVUPerTradeUnit\"]), \"labor content (hours assumed): \"",
-  "new": "return D(f[\"dzBVUPerTradeUnit\"]), True, \"labor content (hours assumed): \"",
+  "old": "return labor, \"labor content (hours assumed): \" + f[\"dzBVUMethod\"], True",
+  "new": "return labor, \"labor content (hours assumed): \" + f[\"dzBVUMethod\"], False",
   "expect": "caught",
   "desc": "RF-05/07: assumed-hours value marked applied"
  },
