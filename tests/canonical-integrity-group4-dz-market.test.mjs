@@ -62,5 +62,5 @@ test('era behavior: Dead Zone only; no profile means catalogue price', () => {
 });
 test('RF-27 and RF-28 stay closed by Group 4; RF-103 and RF-104 stay open', () => {
   assert.equal(cls('RF-27'), 'Closed (G4, 2026-12-10)'); assert.equal(cls('RF-28'), 'Closed (G4, 2026-12-10)');
-  assert.match(cls('RF-103'), /^Nonblocking/); assert.match(cls('RF-104'), /^Closed \(RF104/);
+  assert.match(cls('RF-103'), /^Closed \(RF103/); assert.match(cls('RF-104'), /^Closed \(RF104/);
 });

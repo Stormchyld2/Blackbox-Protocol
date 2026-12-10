@@ -188,7 +188,7 @@ test('Block 6: Advanced load counts carried food and water by existing catalogue
   assert.match(enc, /the GM does not invent one/);
   assert.match(enc, /Standard is unchanged: it counts items, not pounds/);
   const rf = readFileSync('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md', 'utf8');
-  assert.match(rf, /\| RF-103 \|[^\n]*\| Nonblocking, deferred \|/);
+  assert.match(rf, /\| RF-103 \|[^\n]*\| Closed \(RF103, 2026-12-10\) \|/);
   const cat = JSON.parse(readFileSync('World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json', 'utf8')).products;
   const m = Object.fromEntries(cat.map((p) => [p.id, p.weight_oz]));
   assert.equal(m['SKU-EQ-077'], 32);
@@ -298,7 +298,7 @@ test('RF-103 editorial: packages count once at gross catalogue mass, days of sup
   assert.match(f20, /thresholds water 2\/3\/5 days and food 4\/7\/21 days/);
   const rf = rd('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md').split('\n').find((l) => l.startsWith('| RF-103 |'));
   for (const w2 of ['C1', 'C2', 'C4', 'C5', 'deferred', 'C5 closed 2026-12-10', 'DZ-LOCAL-158']) assert.ok(rf.includes(w2), w2);
-  assert.ok(rf.endsWith('| Nonblocking, deferred |'));
+  assert.ok(rf.endsWith('| Closed (RF103, 2026-12-10) |'));
 });
 
 test('RF-104: closed by the author decision; F19A 6a is the one water table', () => {

@@ -377,8 +377,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
-          "blobSha": "cad5e993719ca8566d010a49a44a326e66e3aa39",
-          "version": "git:cad5e993719ca8566d010a49a44a326e66e3aa39"
+          "blobSha": "bf2795a554525b32c9091e1e2cc7039481398bd7",
+          "version": "git:bf2795a554525b32c9091e1e2cc7039481398bd7"
         }
       ]
     },
@@ -432,8 +432,8 @@
       "sourceFiles": [
         {
           "path": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
-          "blobSha": "255db43db8f918e74e9da58977e2b624b87ce7d5",
-          "version": "git:255db43db8f918e74e9da58977e2b624b87ce7d5"
+          "blobSha": "9f8061fd8345496e33b37c5bd4bb54ad01f56a7d",
+          "version": "git:9f8061fd8345496e33b37c5bd4bb54ad01f56a7d"
         }
       ]
     },
@@ -4010,7 +4010,7 @@
       "dependencies": [
         {
           "ruleId": "F17A",
-          "version": "git:cad5e993719ca8566d010a49a44a326e66e3aa39",
+          "version": "git:bf2795a554525b32c9091e1e2cc7039481398bd7",
           "kind": "owner"
         },
         {
@@ -4130,7 +4130,7 @@
       "dependencies": [
         {
           "ruleId": "F19A",
-          "version": "git:255db43db8f918e74e9da58977e2b624b87ce7d5",
+          "version": "git:9f8061fd8345496e33b37c5bd4bb54ad01f56a7d",
           "kind": "owner"
         },
         {
@@ -4180,7 +4180,7 @@
         },
         {
           "ruleId": "F17A",
-          "version": "git:cad5e993719ca8566d010a49a44a326e66e3aa39",
+          "version": "git:bf2795a554525b32c9091e1e2cc7039481398bd7",
           "kind": "canonical-prerequisite"
         }
       ],

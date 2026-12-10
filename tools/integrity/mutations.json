@@ -6148,5 +6148,50 @@
   "new": "| Goat | 1 |",
   "expect": "caught",
   "desc": "RF-104: F19A table disagrees with the data"
+ },
+ {
+  "id": "M664",
+  "file": "tools/integrity/food_inventory.py",
+  "op": "replace",
+  "old": "        if l[\"massOzPerUnit\"] is None:\n            raise ValueError(f\"lot {l['id']} has no established physical mass; none is derived from ration units\")\n",
+  "new": "        if l[\"massOzPerUnit\"] is None:\n            continue\n",
+  "expect": "caught",
+  "desc": "RF-103: lot without mass silently counts zero"
+ },
+ {
+  "id": "M665",
+  "file": "tools/integrity/food_inventory.py",
+  "op": "replace",
+  "old": "whole = D(math.ceil(l[\"units\"])) if l[\"kind\"] == \"package\" else l[\"units\"]",
+  "new": "whole = l[\"units\"]",
+  "expect": "caught",
+  "desc": "RF-103: partly eaten package loses mass before empty"
+ },
+ {
+  "id": "M666",
+  "file": "tools/integrity/food_inventory.py",
+  "op": "replace",
+  "old": "    if preset not in PRESETS_WITH_MASS:\n        return None\n",
+  "new": "",
+  "expect": "caught",
+  "desc": "RF-103: Standard counts mass"
+ },
+ {
+  "id": "M667",
+  "file": "tools/integrity/food_inventory.py",
+  "op": "replace",
+  "old": "l[\"units\"] = l[\"units\"] - take / l[\"rationsPerUnit\"]",
+  "new": "l[\"units\"] = l[\"units\"] - take",
+  "expect": "caught",
+  "desc": "RF-103: consumption treats ration units as units of mass or count"
+ },
+ {
+  "id": "M668",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "no universal mass per ration unit exists and none is derived or assumed",
+  "new": "a standard mass per ration unit is assumed",
+  "expect": "caught",
+  "desc": "RF-103: universal mass per ration introduced"
  }
 ]

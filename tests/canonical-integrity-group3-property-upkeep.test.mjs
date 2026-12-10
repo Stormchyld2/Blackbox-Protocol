@@ -66,5 +66,5 @@ test('canonical text: F22C 4b and 4c, F22G 0.20 for unusable, F22F distinguishes
 test('register: RF-30 and RF-31 closed by G3; RF-29, RF-103, RF-104 unchanged', () => {
   assert.equal(cls('RF-30'), 'Closed (G3, 2026-12-10)'); assert.equal(cls('RF-31'), 'Closed (G3, 2026-12-10)');
   assert.match(cls('RF-29'), /^Dependent on human playtest/);
-  assert.equal(cls('RF-103'), 'Nonblocking, deferred'); assert.match(cls('RF-104'), /^Closed \(RF104/);
+  assert.match(cls('RF-103'), /^Closed \(RF103/); assert.match(cls('RF-104'), /^Closed \(RF104/);
 });
