@@ -5622,8 +5622,8 @@
   "id": "M605",
   "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
   "op": "replace",
-  "old": "Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, no cap | Cumulative, no cap",
-  "new": "Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, combined cap \u221230 | Cumulative, no cap",
+  "old": "| Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, no cap | Cumulative, no cap |",
+  "new": "| Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, combined cap \u221230 | Cumulative, no cap |",
   "expect": "caught",
   "desc": "Penalty cap leaks into Advanced"
  },
@@ -5631,10 +5631,19 @@
   "id": "M606",
   "file": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
   "op": "replace",
-  "old": "In the **Standard preset only**, stress-band",
-  "new": "In every preset, stress-band",
+  "old": "In the **Quick Start, Casual and Standard presets**, stress-band",
+  "new": "In the **Standard preset only**, stress-band",
   "expect": "caught",
-  "desc": "Penalty cap no longer Standard-only in F14"
+  "desc": "Penalty cap narrowed to Standard in F14"
+ },
+ {
+  "id": "M607",
+  "file": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
+  "op": "replace",
+  "old": "| Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, no cap",
+  "new": "| Not specified | Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, combined cap \u221230; feasibility on raw sum first | Cumulative, no cap",
+  "expect": "caught",
+  "desc": "Quick Start loses penalty cap"
  },
  {
   "id": "M608",
