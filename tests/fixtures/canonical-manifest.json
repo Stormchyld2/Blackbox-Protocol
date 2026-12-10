@@ -1048,7 +1048,7 @@
   },
   {
    "path": "Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md",
-   "minBytes": 7509,
+   "minBytes": 8573,
    "headings": [
     "F22H — Construction materials, trade units and equipment (PROPOSED)",
     "1. Reuse before adding",
@@ -1058,7 +1058,8 @@
     "5. Historical eligibility and availability",
     "6. Check against the property model",
     "7. Open decisions",
-    "8. Decision of 2026-12-09 (DR-14)"
+    "8. Decision of 2026-12-09 (DR-14)",
+    "9. Pricing completion (author directive 2026-12-10, RF-05 and RF-07)"
    ]
   },
   {
@@ -1076,7 +1077,7 @@
   },
   {
    "path": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
-   "minBytes": 9805,
+   "minBytes": 9881,
    "headings": [
     "F17A: Carry capacity, weight classes and encumbrance",
     "1. What already exists (kept)",
