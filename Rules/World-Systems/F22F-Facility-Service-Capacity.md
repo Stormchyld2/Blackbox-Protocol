@@ -7,7 +7,7 @@ Each facility has one or more **functions**. Each function has an **installed ca
 
 **operational = min(installed × condition × operating time, staffing-supported, input-supported); 0 if a needed utility is absent.**
 
-- *Condition* follows F22C: usable 1.0, degraded 0.5 (half capacity), unusable 0.
+- *Condition* follows F22C: usable 1.0, degraded 0.5 (half capacity), unusable 0 (F22C 4c). The F22G 0.20 condition factor for unusable property is a valuation factor, not capacity.
 - *Operating time* is the share of the interval the facility is open or powered (1.0 by default).
 - *Staffing-supported* is the units the present staff can run: staff present divided by the staff per 10 units, times 10, and only staff who hold the competency count.
 - *Input-supported* is the units the consumables on hand can supply (food, fuel, medical supplies, feed, materials).

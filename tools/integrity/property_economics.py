@@ -180,6 +180,22 @@ def apply_event(state, record):
     return {"status": "recorded", "damageSource": record["damageSource"], "evidence": record["evidence"], "eventCondition": derived, "condition": cond, "state": state}
 
 
+def restore_deterioration(era, name, deterioration, open_event=None, parts=None):
+    """F22C 4b (author decision A1, 2026-12-10): restoring a condition step lost to deterioration is the section 6a repair at the share of the worse of the deterioration
+    condition and any open event condition (one project, shares never added across causes). It never counts toward R and never changes backlog."""
+    cond = worse(deterioration, open_event or "usable")
+    proj = repair(era, name, cond, parts)
+    proj["restoration"] = True
+    proj["clears"] = ["deterioration"] + (["open event damage"] if open_event and open_event != "usable" else [])
+    return proj
+
+
+def unusable_consequences():
+    """F22C 4c (author decision B1, 2026-12-10): unusable = capacity 0, upkeep continues, household-home exemption lapses; the F22G 0.20 factor is valuation only."""
+    return {"functionalCapacityFactor": "0", "valuationConditionFactor": str(PV.CONDITION[4]), "newObligationsUsingFunctions": False,
+            "existingObligationsEnforceable": True, "upkeepScheduleContinues": True, "householdHomeExemption": "lapses", "closureStatus": None, "occupancyTracker": None}
+
+
 def repair_state(state, era, name, parts=None):
     """Repair the open event damage: degraded 25%, unusable 50%, destroyed needs reconstruction. A repair restores only the event condition, so the building
     returns to its deterioration condition (never above it) and the open damage is cleared; backlog is not touched."""
