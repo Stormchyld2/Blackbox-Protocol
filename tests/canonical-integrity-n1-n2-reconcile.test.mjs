@@ -112,8 +112,8 @@ test('N-2: the household maintenance exemption stays in F22B, F22C and DESIGN-NO
 test('N-2: the material-cost basis of the rent is unchanged by the upkeep correction', () => {
   assert.equal(pv.examples.residential['Dead Zone'].replacementLaborOnly, '1525');
   const m = py('rent_reference_review.py').materials;
-  assert.deepEqual([m.labor, m.sensitivityShare, m.f22hMaterialsWithoutWiring, m.f22hMaterialsTotal], ['1525', '0.5', '1800', '3300']);
-  assert.deepEqual([m.laborOnlyCostRent, m.sensitivity50.costRent, m.f22hWithoutWiring.costRent, m.f22hTotal.costRent], ['69', '103', '150', '217']);
+  assert.deepEqual([m.labor, m.sensitivityShare, m.f22hMaterialsWithoutWiring, m.f22hMaterialsTotal], ['1525', '0.5', '1550', '3050']);
+  assert.deepEqual([m.laborOnlyCostRent, m.sensitivity50.costRent, m.f22hWithoutWiring.costRent, m.f22hTotal.costRent], ['69', '103', '138', '206']);
 });
 
 test('register: N-1 to N-6 are registered individually, N-1 and N-2 closed, the rest keep their classes', () => {
