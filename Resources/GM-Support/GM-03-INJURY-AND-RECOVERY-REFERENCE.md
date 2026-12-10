@@ -10,7 +10,7 @@
 | 4–6 | Severe | −20 |
 | 7+ | Critical | −30 or infeasible where justified |
 
-Classify by **penetrating harm before the current-HP clamp**, not raw damage or the actual HP decrement. Record both values. For example, 5 penetrating harm against 2 remaining HP causes a severe injury and reduces HP by 2. Use only the **highest applicable injury penalty once** on a task; do not duplicate it through attribute impairment. HP stays between 0 and maximum.
+Classify by **penetrating harm before the current-HP clamp**, not raw damage or the actual HP decrement. Record both values. For example, 5 penetrating harm against 2 remaining HP causes a severe injury and reduces HP by 2. Use only the **highest applicable injury penalty once** on a task (in the Standard preset only, injury, stress and condition penalties together are capped at −30; feasibility is judged on the raw sum first; see GM-01); do not duplicate it through attribute impairment. HP stays between 0 and maximum.
 
 ## At zero HP
 | Condition | Procedure |
@@ -19,7 +19,7 @@ Classify by **penetrating harm before the current-HP clamp**, not raw damage or 
 | Zero HP following severe/critical harm or established life-threatening cause | Unstable; start with the configured deterioration limit (three boxes by default; F28B: Forgiving four, Unforgiving two) |
 | End of each **subsequent** round while unstable | Mark one box; **do not tick in the initial depletion round** |
 | Configured box limit reached | Death under Standard mortality; apply selected F07A Gentle or No death alternative where enabled |
-| Stabilization attempt, success, failure, critical failure | One procedure: F13 "Saving a fallen teammate" (summary in GM-02) |
+| Stabilization attempt, success, failure, critical failure | One procedure: F13 "Saving a fallen teammate" (summary in GM-02); one trauma kit EQ-056 consumed per attempt, success or failure |
 | Stable at zero | Still incapacitated until eligible HP recovery; consciousness is separate |
 | New harm | May reopen instability; no reset of old boxes until definitive care resolves episode |
 

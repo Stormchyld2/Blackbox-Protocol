@@ -8,7 +8,7 @@
     "branch": "qs01-publication-reconciliation-mainline",
     "commit": "54f6ab10eb38d3c91eb633a8a207a545577924df",
     "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-    "blobSha": "91c382aad3cc6765da95470ec5c910cf1bc1eb06",
+    "blobSha": "19623ef1840574efa11b26fd598acce19a5fd4a0",
     "authority": "F28 with owner-rule sources; F27 governs layers/packages; F31 governs executable implementation"
   },
   "invariants": [
@@ -234,8 +234,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md",
-          "blobSha": "36ff6794e8649b0ebbe46c7c6585ae7f19843b4b",
-          "version": "git:36ff6794e8649b0ebbe46c7c6585ae7f19843b4b"
+          "blobSha": "53aabbab976fdf7ad071ea7a2d8addb6047ed1da",
+          "version": "git:53aabbab976fdf7ad071ea7a2d8addb6047ed1da"
         }
       ]
     },
@@ -256,8 +256,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md",
-          "blobSha": "b9d12b0f656f4a9db11b7e72f58b57a884822302",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302"
+          "blobSha": "2c3cc8b3b18898b6662f6307d94115b503626258",
+          "version": "git:2c3cc8b3b18898b6662f6307d94115b503626258"
         }
       ]
     },
@@ -278,8 +278,8 @@
       "sourceFiles": [
         {
           "path": "Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md",
-          "blobSha": "418caddd83294fd7c9a048169f5edc6187e80f03",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03"
+          "blobSha": "6e5272962bc16a24a0cf60519d0c2f9b93a9b2a6",
+          "version": "git:6e5272962bc16a24a0cf60519d0c2f9b93a9b2a6"
         }
       ]
     },
@@ -597,8 +597,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-          "blobSha": "91c382aad3cc6765da95470ec5c910cf1bc1eb06",
-          "version": "git:91c382aad3cc6765da95470ec5c910cf1bc1eb06"
+          "blobSha": "19623ef1840574efa11b26fd598acce19a5fd4a0",
+          "version": "git:19623ef1840574efa11b26fd598acce19a5fd4a0"
         }
       ]
     },
@@ -1343,6 +1343,26 @@
       "sourceLine": 129
     },
     {
+      "id": "blackbox:f28:setting:f28-2:034b-stacked-injury-stress-condition-penalties",
+      "family": "F28.2",
+      "ownerLabel": "F13/F14/F12B stacked injury, stress and condition penalties",
+      "ownerRuleIds": [
+        "F12B",
+        "F13",
+        "F14"
+      ],
+      "presetValues": {
+        "quickStart": "Not specified",
+        "casual": "Not specified",
+        "standard": "Cumulative, combined cap −30; feasibility on raw sum first",
+        "advanced": "Cumulative, no cap",
+        "simulation": "Cumulative, no cap",
+        "custom": "Per base preset"
+      },
+      "approvalStatus": "owner-governed",
+      "sourceLine": 130
+    },
+    {
       "id": "blackbox:f28:setting:f28-2:034-f13-exposure-falls-recovery-stamina",
       "family": "F28.2",
       "ownerLabel": "F13 exposure, falls, recovery, stamina",
@@ -1358,7 +1378,7 @@
         "custom": "Core outcomes; compatible detail"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 130
+      "sourceLine": 131
     },
     {
       "id": "blackbox:f28:setting:f28-2:035-f13a-lingering-injuries",
@@ -1376,7 +1396,7 @@
         "custom": "Authorized playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 131
+      "sourceLine": 132
     },
     {
       "id": "blackbox:f28:setting:f28-2:036-f14-stress-resilience-bands-recovery",
@@ -1394,7 +1414,7 @@
         "custom": "Core outcomes; compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 132
+      "sourceLine": 133
     },
     {
       "id": "blackbox:f28:setting:f28-2:037-f14-persistent-pressure-conditions",
@@ -1412,7 +1432,7 @@
         "custom": "Explicit agreement"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 133
+      "sourceLine": 134
     },
     {
       "id": "blackbox:f28:setting:f28-2:038-f14a-pressure-examples",
@@ -1430,7 +1450,7 @@
         "custom": "Reference only; no new mechanics"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 134
+      "sourceLine": 135
     },
     {
       "id": "blackbox:f28:setting:f28-2:039-f07a-mortality-alternatives-f28b-tone-and-lethality",
@@ -1449,7 +1469,7 @@
         "custom": "Independent"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 135
+      "sourceLine": 136
     },
     {
       "id": "blackbox:f28:setting:f28-3:040-f15-essential-conclusions-and-independent-routes",
@@ -1467,7 +1487,7 @@
         "custom": "Mandatory core"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 154
+      "sourceLine": 155
     },
     {
       "id": "blackbox:f28:setting:f28-3:041-f15-observation-interpretation-and-verification",
@@ -1485,7 +1505,7 @@
         "custom": "Mandatory core"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 155
+      "sourceLine": 156
     },
     {
       "id": "blackbox:f28:setting:f28-3:042-f15-evidence-records",
@@ -1503,7 +1523,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 156
+      "sourceLine": 157
     },
     {
       "id": "blackbox:f28:setting:f28-3:043-f15-visibility-and-gm-truth-separation",
@@ -1521,7 +1541,7 @@
         "custom": "Mandatory"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 157
+      "sourceLine": 158
     },
     {
       "id": "blackbox:f28:setting:f28-3:044-f15-f19d-sustained-research",
@@ -1540,7 +1560,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 158
+      "sourceLine": 159
     },
     {
       "id": "blackbox:f28:setting:f28-3:045-f15a-approved-task-scope-and-authorization-distinction",
@@ -1558,7 +1578,7 @@
         "custom": "Mandatory when applicable"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 159
+      "sourceLine": 160
     },
     {
       "id": "blackbox:f28:setting:f28-3:046-f15a-detailed-security-grades-intervals-and-response-proposals",
@@ -1576,7 +1596,7 @@
         "custom": "Authorized playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 160
+      "sourceLine": 161
     },
     {
       "id": "blackbox:f28:setting:f28-3:047-f15b-approved-alert-state-scope-and-fictional-causality",
@@ -1594,7 +1614,7 @@
         "custom": "Mandatory when applicable"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 161
+      "sourceLine": 162
     },
     {
       "id": "blackbox:f28:setting:f28-3:048-f15b-granular-intrusion-and-alert-effect-proposals",
@@ -1612,7 +1632,7 @@
         "custom": "Authorized playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 162
+      "sourceLine": 163
     },
     {
       "id": "blackbox:f28:setting:f28-3:049-f15c-optional-operation-procedure",
@@ -1630,7 +1650,7 @@
         "custom": "Authorized playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 163
+      "sourceLine": 164
     },
     {
       "id": "blackbox:f28:setting:f28-3:050-f16-social-resolution-and-player-agency",
@@ -1648,7 +1668,7 @@
         "custom": "Mandatory core"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 164
+      "sourceLine": 165
     },
     {
       "id": "blackbox:f28:setting:f28-3:051-f16-attitude-standing-and-reputation",
@@ -1666,7 +1686,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 165
+      "sourceLine": 166
     },
     {
       "id": "blackbox:f28:setting:f28-3:052-f16-optional-contextual-standing-modifier",
@@ -1684,7 +1704,7 @@
         "custom": "Independent opt-in"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 166
+      "sourceLine": 167
     },
     {
       "id": "blackbox:f28:setting:f28-3:053-f16-authority-and-obligations",
@@ -1702,7 +1722,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 167
+      "sourceLine": 168
     },
     {
       "id": "blackbox:f28:setting:f28-3:054-f16-gm-18-optional-starting-rank",
@@ -1720,7 +1740,7 @@
         "custom": "Independent opt-in"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 168
+      "sourceLine": 169
     },
     {
       "id": "blackbox:f28:setting:f28-3:055-f16a-approved-six-step-legal-procedure-and-era-adaptation",
@@ -1738,7 +1758,7 @@
         "custom": "Mandatory when applicable"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 169
+      "sourceLine": 170
     },
     {
       "id": "blackbox:f28:setting:f28-3:056-f16a-unreviewed-granular-numerical-subproposals",
@@ -1756,7 +1776,7 @@
         "custom": "Authorized playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 170
+      "sourceLine": 171
     },
     {
       "id": "blackbox:f28:setting:f28-3:057-f16a-safety-and-off-screen-presentation",
@@ -1774,7 +1794,7 @@
         "custom": "Independent table agreement"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 171
+      "sourceLine": 172
     },
     {
       "id": "blackbox:f28:setting:f28-4:058-f17-item-identity-ownership-custody-and-access",
@@ -1792,7 +1812,7 @@
         "custom": "Mandatory core"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 188
+      "sourceLine": 189
     },
     {
       "id": "blackbox:f28:setting:f28-4:059-f17-quantity-unit-consumption-and-transfer",
@@ -1810,7 +1830,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 189
+      "sourceLine": 190
     },
     {
       "id": "blackbox:f28:setting:f28-4:060-f17-condition-and-explicit-wear",
@@ -1828,7 +1848,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 190
+      "sourceLine": 191
     },
     {
       "id": "blackbox:f28:setting:f28-4:061-f17-compatibility-and-requirements",
@@ -1846,7 +1866,7 @@
         "custom": "Mandatory applicable requirements"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 191
+      "sourceLine": 192
     },
     {
       "id": "blackbox:f28:setting:f28-4:062-f17a-mass-based-encumbrance",
@@ -1864,7 +1884,7 @@
         "custom": "Explicit Advanced/Simulation detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 192
+      "sourceLine": 193
     },
     {
       "id": "blackbox:f28:setting:f28-4:063-f17a-athletics-capacity-adjustment",
@@ -1882,7 +1902,7 @@
         "custom": "With mass-based encumbrance"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 193
+      "sourceLine": 194
     },
     {
       "id": "blackbox:f28:setting:f28-4:064-f17-shared-stock-reservations-and-fulfillment",
@@ -1900,7 +1920,7 @@
         "custom": "Mandatory integrity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 194
+      "sourceLine": 195
     },
     {
       "id": "blackbox:f28:setting:f28-4:065-f17-campaign-stock-initialization-and-weekly-restock",
@@ -1918,7 +1938,7 @@
         "custom": "Same; GM overrides"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 195
+      "sourceLine": 196
     },
     {
       "id": "blackbox:f28:setting:f28-4:066-f17-supply-reports-and-player-availability",
@@ -1936,7 +1956,7 @@
         "custom": "Same"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 196
+      "sourceLine": 197
     },
     {
       "id": "blackbox:f28:setting:f28-4:067-f17-optional-native-notifications",
@@ -1954,7 +1974,7 @@
         "custom": "Independent settings"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 197
+      "sourceLine": 198
     },
     {
       "id": "blackbox:f28:setting:f28-4:068-f18-local-quotes-currency-and-barter",
@@ -1972,7 +1992,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 198
+      "sourceLine": 199
     },
     {
       "id": "blackbox:f28:setting:f28-4:069-f18-atomic-purchases-resale-and-compensation",
@@ -1990,7 +2010,7 @@
         "custom": "Mandatory integrity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 199
+      "sourceLine": 200
     },
     {
       "id": "blackbox:f28:setting:f28-4:070-f18-f18a-starting-funds-and-monthly-accounting",
@@ -2009,7 +2029,7 @@
         "custom": "Core cash accounting if selected"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 200
+      "sourceLine": 201
     },
     {
       "id": "blackbox:f28:setting:f28-4:071-f18a-lifestyle-costs-and-net-income-bands",
@@ -2027,7 +2047,7 @@
         "custom": "Same owner-approved reference; Means campaigns use Means only"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 201
+      "sourceLine": 202
     },
     {
       "id": "blackbox:f28:setting:f28-4:072-f18-means-0-6-alternative",
@@ -2045,7 +2065,7 @@
         "custom": "Mutually exclusive with cash tracking"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 202
+      "sourceLine": 203
     },
     {
       "id": "blackbox:f28:setting:f28-4:073-f18-basic-banking",
@@ -2063,7 +2083,7 @@
         "custom": "Cash mode and service access required"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 203
+      "sourceLine": 204
     },
     {
       "id": "blackbox:f28:setting:f28-4:074-f18b-purchase-financing",
@@ -2081,7 +2101,7 @@
         "custom": "Cash mode and service access required"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 204
+      "sourceLine": 205
     },
     {
       "id": "blackbox:f28:setting:f28-4:075-f18b-proposed-numerical-terms",
@@ -2099,7 +2119,7 @@
         "custom": "No ratification by preset"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 205
+      "sourceLine": 206
     },
     {
       "id": "blackbox:f28:setting:f28-4:076-f18b-monthly-payment-arrears-and-repo",
@@ -2117,7 +2137,7 @@
         "custom": "Mandatory for applicable agreements"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 206
+      "sourceLine": 207
     },
     {
       "id": "blackbox:f28:setting:f28-4:077-f18-f18b-service-disruption-and-era-transition",
@@ -2136,7 +2156,7 @@
         "custom": "Mandatory continuity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 207
+      "sourceLine": 208
     },
     {
       "id": "blackbox:f28:setting:f28-5:078-f19-route-feasibility-access-and-knowledge",
@@ -2154,7 +2174,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 226
+      "sourceLine": 227
     },
     {
       "id": "blackbox:f28:setting:f28-5:079-f19-elapsed-time-stops-and-interruptions",
@@ -2172,7 +2192,7 @@
         "custom": "Mandatory elapsed-time continuity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 227
+      "sourceLine": 228
     },
     {
       "id": "blackbox:f28:setting:f28-5:080-f19b-foot-speed-terrain-and-pace",
@@ -2190,7 +2210,7 @@
         "custom": "Approved calibration"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 228
+      "sourceLine": 229
     },
     {
       "id": "blackbox:f28:setting:f28-5:081-f19b-exertion-and-recovery",
@@ -2208,7 +2228,7 @@
         "custom": "Mandatory applicable effects"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 229
+      "sourceLine": 230
     },
     {
       "id": "blackbox:f28:setting:f28-5:082-f19b-burden-effects",
@@ -2226,7 +2246,7 @@
         "custom": "Compatible F17/F17A mode"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 230
+      "sourceLine": 231
     },
     {
       "id": "blackbox:f28:setting:f28-5:083-f19b-bicycle-vehicle-and-boat-travel",
@@ -2244,7 +2264,7 @@
         "custom": "Approved reference"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 231
+      "sourceLine": 232
     },
     {
       "id": "blackbox:f28:setting:f28-5:084-f19a-supported-riding-animals",
@@ -2262,7 +2282,7 @@
         "custom": "Mandatory restriction"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 232
+      "sourceLine": 233
     },
     {
       "id": "blackbox:f28:setting:f28-5:085-f19a-detailed-gait-animal-stamina-load-care-and-mounted-combat",
@@ -2280,7 +2300,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 233
+      "sourceLine": 234
     },
     {
       "id": "blackbox:f28:setting:f28-5:086-f19-environmental-exposure-and-hazard-consequences",
@@ -2298,7 +2318,7 @@
         "custom": "Mandatory applicable core"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 234
+      "sourceLine": 235
     },
     {
       "id": "blackbox:f28:setting:f28-5:087-f19c-unified-hazard-procedure-and-profile-guidance",
@@ -2316,7 +2336,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 235
+      "sourceLine": 236
     },
     {
       "id": "blackbox:f28:setting:f28-5:088-f19d-exploration-activities-and-team-assistance-applications",
@@ -2334,7 +2354,7 @@
         "custom": "Explicit playtest applications"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 236
+      "sourceLine": 237
     },
     {
       "id": "blackbox:f28:setting:f28-5:089-f19d-extended-research-and-negotiations-applications",
@@ -2352,7 +2372,7 @@
         "custom": "Explicit playtest applications"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 237
+      "sourceLine": 238
     },
     {
       "id": "blackbox:f28:setting:f28-5:090-f19d-regional-map-grid-exploration",
@@ -2370,7 +2390,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 238
+      "sourceLine": 239
     },
     {
       "id": "blackbox:f28:setting:f28-5:091-f19d-competitions-and-gatherings-applications",
@@ -2388,7 +2408,7 @@
         "custom": "Explicit playtest applications"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 239
+      "sourceLine": 240
     },
     {
       "id": "blackbox:f28:setting:f28-5:092-f20-resource-identity-stock-and-allocation",
@@ -2406,7 +2426,7 @@
         "custom": "Mandatory ledger integrity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 240
+      "sourceLine": 241
     },
     {
       "id": "blackbox:f28:setting:f28-5:093-f20-daily-food-water-demand-and-shortage",
@@ -2424,7 +2444,7 @@
         "custom": "Compatible accounting mode"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 241
+      "sourceLine": 242
     },
     {
       "id": "blackbox:f28:setting:f28-5:094-f20-shelter-sanitation-and-energy-constraints",
@@ -2442,7 +2462,7 @@
         "custom": "Applicable core constraints"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 242
+      "sourceLine": 243
     },
     {
       "id": "blackbox:f28:setting:f28-5:095-f20-quality-expiry-and-spoilage",
@@ -2460,7 +2480,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 243
+      "sourceLine": 244
     },
     {
       "id": "blackbox:f28:setting:f28-5:096-f20-production-replenishment-and-loss",
@@ -2478,7 +2498,7 @@
         "custom": "Core plus compatible detail"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 244
+      "sourceLine": 245
     },
     {
       "id": "blackbox:f28:setting:f28-5:097-f20a-twelve-fictional-disease-profiles",
@@ -2496,7 +2516,7 @@
         "custom": "Subject to table boundaries"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 245
+      "sourceLine": 246
     },
     {
       "id": "blackbox:f28:setting:f28-5:098-f20a-granular-disease-parameters-and-epidemic-clocks",
@@ -2514,7 +2534,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 246
+      "sourceLine": 247
     },
     {
       "id": "blackbox:f28:setting:f28-5:099-f20a-illness-related-stress-recovery",
@@ -2532,7 +2552,7 @@
         "custom": "Mandatory F14 when rest qualifies"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 247
+      "sourceLine": 248
     },
     {
       "id": "blackbox:f28:setting:f28-6:100-f21-project-identity-and-prerequisites",
@@ -2550,7 +2570,7 @@
         "custom": "Mandatory gates"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 269
+      "sourceLine": 270
     },
     {
       "id": "blackbox:f28:setting:f28-6:101-f21-labor-elapsed-time-and-capacity",
@@ -2568,7 +2588,7 @@
         "custom": "Mandatory actual time"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 270
+      "sourceLine": 271
     },
     {
       "id": "blackbox:f28:setting:f28-6:102-f21-input-reservation-and-consumption",
@@ -2586,7 +2606,7 @@
         "custom": "Mandatory stock integrity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 271
+      "sourceLine": 272
     },
     {
       "id": "blackbox:f28:setting:f28-6:103-f21-routine-guaranteed-standard",
@@ -2604,7 +2624,7 @@
         "custom": "Mandatory player choice when eligible"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 272
+      "sourceLine": 273
     },
     {
       "id": "blackbox:f28:setting:f28-6:104-f21-uncertain-completion-and-workmanship",
@@ -2622,7 +2642,7 @@
         "custom": "Approved resolution"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 273
+      "sourceLine": 274
     },
     {
       "id": "blackbox:f28:setting:f28-6:105-f21-scale-and-competency-gates",
@@ -2640,7 +2660,7 @@
         "custom": "Mandatory gates"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 274
+      "sourceLine": 275
     },
     {
       "id": "blackbox:f28:setting:f28-6:106-f21-substitutions-and-supervision",
@@ -2658,7 +2678,7 @@
         "custom": "Approved modifiers only"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 275
+      "sourceLine": 276
     },
     {
       "id": "blackbox:f28:setting:f28-6:107-f21-stages-rework-and-abandonment",
@@ -2676,7 +2696,7 @@
         "custom": "Mandatory actual consequences"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 276
+      "sourceLine": 277
     },
     {
       "id": "blackbox:f28:setting:f28-6:108-f21-repair-and-maintenance",
@@ -2694,7 +2714,7 @@
         "custom": "Mandatory instance identity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 277
+      "sourceLine": 278
     },
     {
       "id": "blackbox:f28:setting:f28-6:109-f21-manufacturing-output",
@@ -2712,7 +2732,7 @@
         "custom": "Mandatory unique output"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 278
+      "sourceLine": 279
     },
     {
       "id": "blackbox:f28:setting:f28-6:110-f21-quality-sensitive-valuation",
@@ -2730,7 +2750,7 @@
         "custom": "F18 authority; multipliers proposed"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 279
+      "sourceLine": 280
     },
     {
       "id": "blackbox:f28:setting:f28-6:111-f21-recovered-recipe-data",
@@ -2748,7 +2768,7 @@
         "custom": "Explicit validation/playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 280
+      "sourceLine": 281
     },
     {
       "id": "blackbox:f28:setting:f28-6:112-f22-construction-and-handover",
@@ -2766,7 +2786,7 @@
         "custom": "Mandatory completion gates"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 281
+      "sourceLine": 282
     },
     {
       "id": "blackbox:f28:setting:f28-6:113-f22-settlement-and-population-records",
@@ -2784,7 +2804,7 @@
         "custom": "Mandatory actual events"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 282
+      "sourceLine": 283
     },
     {
       "id": "blackbox:f28:setting:f28-6:114-f22-installed-operational-capacity-and-demand",
@@ -2802,7 +2822,7 @@
         "custom": "Approved applicable calculation"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 283
+      "sourceLine": 284
     },
     {
       "id": "blackbox:f28:setting:f28-6:115-f22-service-units-and-ratings",
@@ -2820,7 +2840,7 @@
         "custom": "No independent rating"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 284
+      "sourceLine": 285
     },
     {
       "id": "blackbox:f28:setting:f28-6:116-f22-labor-and-upkeep",
@@ -2838,7 +2858,7 @@
         "custom": "Approved applicable costs"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 285
+      "sourceLine": 286
     },
     {
       "id": "blackbox:f28:setting:f28-6:117-f22-morale-and-reviews",
@@ -2856,7 +2876,7 @@
         "custom": "Approved review rules"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 286
+      "sourceLine": 287
     },
     {
       "id": "blackbox:f28:setting:f28-6:118-f22a-property-business-hq-scope",
@@ -2874,7 +2894,7 @@
         "custom": "Scope approved"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 287
+      "sourceLine": 288
     },
     {
       "id": "blackbox:f28:setting:f28-6:119-f22a-detailed-property-operating-procedure",
@@ -2892,7 +2912,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 288
+      "sourceLine": 289
     },
     {
       "id": "blackbox:f28:setting:f28-6:120-f22a-optional-business-demand-generation",
@@ -2910,7 +2930,7 @@
         "custom": "Independently selectable"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 289
+      "sourceLine": 290
     },
     {
       "id": "blackbox:f28:setting:f28-6:121-f22a-ownership-access-and-obligations",
@@ -2928,7 +2948,7 @@
         "custom": "Mandatory authority and consent"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 290
+      "sourceLine": 291
     },
     {
       "id": "blackbox:f28:setting:f28-7:122-f23-faction-identity-and-purpose",
@@ -2946,7 +2966,7 @@
         "custom": "Mandatory identity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 312
+      "sourceLine": 313
     },
     {
       "id": "blackbox:f28:setting:f28-7:123-f23-membership-and-assets",
@@ -2964,7 +2984,7 @@
         "custom": "Mandatory provenance"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 313
+      "sourceLine": 314
     },
     {
       "id": "blackbox:f28:setting:f28-7:124-f23-audience-standing",
@@ -2982,7 +3002,7 @@
         "custom": "F16 scale"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 314
+      "sourceLine": 315
     },
     {
       "id": "blackbox:f28:setting:f28-7:125-f23-hidden-objectives-and-standing",
@@ -3000,7 +3020,7 @@
         "custom": "Mandatory visibility"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 315
+      "sourceLine": 316
     },
     {
       "id": "blackbox:f28:setting:f28-7:126-f23-independent-actions",
@@ -3018,7 +3038,7 @@
         "custom": "Actual prerequisites"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 316
+      "sourceLine": 317
     },
     {
       "id": "blackbox:f28:setting:f28-7:127-f23-optional-progress-clocks",
@@ -3036,7 +3056,7 @@
         "custom": "Independently selectable"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 317
+      "sourceLine": 318
     },
     {
       "id": "blackbox:f28:setting:f28-7:128-f23-review-and-labor",
@@ -3054,7 +3074,7 @@
         "custom": "F11 authority"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 318
+      "sourceLine": 319
     },
     {
       "id": "blackbox:f28:setting:f28-7:129-f23-succession-split-merger",
@@ -3072,7 +3092,7 @@
         "custom": "Mandatory integrity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 319
+      "sourceLine": 320
     },
     {
       "id": "blackbox:f28:setting:f28-7:130-f23a-helper-classifications-and-acquisition",
@@ -3090,7 +3110,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 320
+      "sourceLine": 321
     },
     {
       "id": "blackbox:f28:setting:f28-7:131-f23a-command-limits-and-direction",
@@ -3108,7 +3128,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 321
+      "sourceLine": 322
     },
     {
       "id": "blackbox:f28:setting:f28-7:132-f23a-pay-ratios-and-provisions",
@@ -3126,7 +3146,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 322
+      "sourceLine": 323
     },
     {
       "id": "blackbox:f28:setting:f28-7:133-f23a-loyalty-defaults-and-departure-thresholds",
@@ -3144,7 +3164,7 @@
         "custom": "Explicit playtest only"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 323
+      "sourceLine": 324
     },
     {
       "id": "blackbox:f28:setting:f28-7:134-f11-f12-f13-f14-r02-existing-npc-action-harm-pressure-and-assist",
@@ -3166,7 +3186,7 @@
         "custom": "Mandatory when applicable"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 324
+      "sourceLine": 325
     },
     {
       "id": "blackbox:f28:setting:f28-7:135-f24-authoritative-entity-references",
@@ -3184,7 +3204,7 @@
         "custom": "No shadow ledgers"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 325
+      "sourceLine": 326
     },
     {
       "id": "blackbox:f28:setting:f28-7:136-f24-campaign-clock-and-event-queue",
@@ -3202,7 +3222,7 @@
         "custom": "F11 authority"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 326
+      "sourceLine": 327
     },
     {
       "id": "blackbox:f28:setting:f28-7:137-f24-prerequisites-and-blocked-events",
@@ -3220,7 +3240,7 @@
         "custom": "Mandatory"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 327
+      "sourceLine": 328
     },
     {
       "id": "blackbox:f28:setting:f28-7:138-f24-simultaneous-event-conflicts",
@@ -3238,7 +3258,7 @@
         "custom": "Mandatory"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 328
+      "sourceLine": 329
     },
     {
       "id": "blackbox:f28:setting:f28-7:139-f24-event-identity-and-causal-triggers",
@@ -3256,7 +3276,7 @@
         "custom": "Mandatory replay protection"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 329
+      "sourceLine": 330
     },
     {
       "id": "blackbox:f28:setting:f28-7:140-f24-actual-state-versus-knowledge",
@@ -3274,7 +3294,7 @@
         "custom": "Mandatory privacy"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 330
+      "sourceLine": 331
     },
     {
       "id": "blackbox:f28:setting:f28-7:141-f24-regional-indicators-and-era-eligibility",
@@ -3292,7 +3312,7 @@
         "custom": "Approved thresholds"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 331
+      "sourceLine": 332
     },
     {
       "id": "blackbox:f28:setting:f28-7:142-f24-collapse-scenarios-and-overlays",
@@ -3310,7 +3330,7 @@
         "custom": "No compulsory collapse"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 332
+      "sourceLine": 333
     },
     {
       "id": "blackbox:f28:setting:f28-7:143-f24-snapshots-and-corrections",
@@ -3328,7 +3348,7 @@
         "custom": "Mandatory continuity"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 333
+      "sourceLine": 334
     },
     {
       "id": "blackbox:f28:setting:f28-8:144-f25-anomaly-horror-opt-in",
@@ -3346,7 +3366,7 @@
         "custom": "Independent consent"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 354
+      "sourceLine": 355
     },
     {
       "id": "blackbox:f28:setting:f28-8:145-f25-dossier-truth-and-limits",
@@ -3364,7 +3384,7 @@
         "custom": "Mandatory limits/privacy"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 355
+      "sourceLine": 356
     },
     {
       "id": "blackbox:f28:setting:f28-8:146-f25-discovery-and-counterplay",
@@ -3382,7 +3402,7 @@
         "custom": "Mandatory feasible routes"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 356
+      "sourceLine": 357
     },
     {
       "id": "blackbox:f28:setting:f28-8:147-f25-exposure-and-pressure",
@@ -3400,7 +3420,7 @@
         "custom": "F14 authority"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 357
+      "sourceLine": 358
     },
     {
       "id": "blackbox:f28:setting:f28-8:148-f25-recovery-and-harm",
@@ -3418,7 +3438,7 @@
         "custom": "No alternate recovery"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 358
+      "sourceLine": 359
     },
     {
       "id": "blackbox:f28:setting:f28-8:149-f25-tone-and-boundaries",
@@ -3436,7 +3456,7 @@
         "custom": "Mandatory consent"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 359
+      "sourceLine": 360
     },
     {
       "id": "blackbox:f28:setting:f28-8:150-f26-adventure-contract",
@@ -3454,7 +3474,7 @@
         "custom": "Mandatory applicable references"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 360
+      "sourceLine": 361
     },
     {
       "id": "blackbox:f28:setting:f28-8:151-f26-preparation-and-clue-redundancy",
@@ -3472,7 +3492,7 @@
         "custom": "F15 authority"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 361
+      "sourceLine": 362
     },
     {
       "id": "blackbox:f28:setting:f28-8:152-f26-character-entry-and-scaling",
@@ -3490,7 +3510,7 @@
         "custom": "No forced occupation"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 362
+      "sourceLine": 363
     },
     {
       "id": "blackbox:f28:setting:f28-8:153-f26-missions-and-employment",
@@ -3508,7 +3528,7 @@
         "custom": "Voluntary participation"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 363
+      "sourceLine": 364
     },
     {
       "id": "blackbox:f28:setting:f28-8:154-f26-software-board-generation",
@@ -3526,7 +3546,7 @@
         "custom": "Independent setting"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 364
+      "sourceLine": 365
     },
     {
       "id": "blackbox:f28:setting:f28-8:155-f26-personal-objectives-and-handouts",
@@ -3544,7 +3564,7 @@
         "custom": "Mandatory visibility"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 365
+      "sourceLine": 366
     },
     {
       "id": "blackbox:f28:setting:f28-8:156-f26-session-closure",
@@ -3562,7 +3582,7 @@
         "custom": "F10/F24 authority"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 366
+      "sourceLine": 367
     },
     {
       "id": "blackbox:f28:setting:f28-8:157-f26-open-world-creation",
@@ -3580,7 +3600,7 @@
         "custom": "No mandatory adventure"
       },
       "approvalStatus": "proposed",
-      "sourceLine": 367
+      "sourceLine": 368
     },
     {
       "id": "blackbox:f28:setting:f28-8:158-f26-collapse-overlays",
@@ -3598,7 +3618,7 @@
         "custom": "Independent campaign choice"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 368
+      "sourceLine": 369
     },
     {
       "id": "blackbox:f28:setting:f28-8:159-f27-content-layers",
@@ -3616,7 +3636,7 @@
         "custom": "Mandatory precedence"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 369
+      "sourceLine": 370
     },
     {
       "id": "blackbox:f28:setting:f28-8:160-f27-namespaced-identity-version",
@@ -3634,7 +3654,7 @@
         "custom": "Mandatory provenance"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 370
+      "sourceLine": 371
     },
     {
       "id": "blackbox:f28:setting:f28-8:161-f27-package-manifest-and-validation",
@@ -3652,7 +3672,7 @@
         "custom": "Mandatory validation"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 371
+      "sourceLine": 372
     },
     {
       "id": "blackbox:f28:setting:f28-8:162-f27-override-conflicts-dependencies",
@@ -3670,7 +3690,7 @@
         "custom": "Mandatory closure"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 372
+      "sourceLine": 373
     },
     {
       "id": "blackbox:f28:setting:f28-8:163-f27-activation-and-disable",
@@ -3688,7 +3708,7 @@
         "custom": "Mandatory safe migration"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 373
+      "sourceLine": 374
     },
     {
       "id": "blackbox:f28:setting:f28-8:164-f27-offline-export-and-rights",
@@ -3706,7 +3726,7 @@
         "custom": "F30 authority"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 374
+      "sourceLine": 375
     },
     {
       "id": "blackbox:f28:setting:f28-8:165-f27-creator-templates-and-conversions",
@@ -3724,7 +3744,7 @@
         "custom": "Explicit compatibility"
       },
       "approvalStatus": "owner-governed",
-      "sourceLine": 375
+      "sourceLine": 376
     }
   ],
   "configurationOptions": [
@@ -3746,7 +3766,7 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:2c3cc8b3b18898b6662f6307d94115b503626258",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -3882,7 +3902,7 @@
       "dependencies": [
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:6e5272962bc16a24a0cf60519d0c2f9b93a9b2a6",
           "kind": "owner"
         }
       ],
@@ -4102,7 +4122,7 @@
         },
         {
           "ruleId": "F12B",
-          "version": "git:36ff6794e8649b0ebbe46c7c6585ae7f19843b4b",
+          "version": "git:53aabbab976fdf7ad071ea7a2d8addb6047ed1da",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4187,12 +4207,12 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:2c3cc8b3b18898b6662f6307d94115b503626258",
           "kind": "canonical-prerequisite"
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:6e5272962bc16a24a0cf60519d0c2f9b93a9b2a6",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4467,7 +4487,7 @@
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:6e5272962bc16a24a0cf60519d0c2f9b93a9b2a6",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4477,7 +4497,7 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:2c3cc8b3b18898b6662f6307d94115b503626258",
           "kind": "canonical-prerequisite"
         },
         {
@@ -4637,7 +4657,7 @@
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:6e5272962bc16a24a0cf60519d0c2f9b93a9b2a6",
           "kind": "canonical-prerequisite"
         }
       ],
@@ -4672,12 +4692,12 @@
         },
         {
           "ruleId": "F13",
-          "version": "git:b9d12b0f656f4a9db11b7e72f58b57a884822302",
+          "version": "git:2c3cc8b3b18898b6662f6307d94115b503626258",
           "kind": "canonical-prerequisite"
         },
         {
           "ruleId": "F14",
-          "version": "git:418caddd83294fd7c9a048169f5edc6187e80f03",
+          "version": "git:6e5272962bc16a24a0cf60519d0c2f9b93a9b2a6",
           "kind": "canonical-prerequisite"
         },
         {
