@@ -5563,5 +5563,41 @@
   "new": "current shortage ticks and protected stamina rules govern",
   "expect": "caught",
   "desc": "RF-105: F28 inventory restores current shortage ticks"
+ },
+ {
+  "id": "M599",
+  "file": "Rules/World-Systems/F22A-Property-and-Headquarters.md",
+  "op": "replace",
+  "old": "(author decision DR-09, 2026-12-09); the generic size classes in DESIGN-NOTES 7.4 apply only where F22D has no mapping.",
+  "new": "(author decision DR-09, 2026-12-09).",
+  "expect": "caught",
+  "desc": "M2: F22A drops the generic-class limit of the F22D pointer"
+ },
+ {
+  "id": "M600",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "G-071 Electrical fundamentals, SL-G-011 in Signal Lost temporary installations, DZ-G-047 in the Dead Zone (F22D 6.4b, decision D1)",
+  "new": "electrical competency",
+  "expect": "caught",
+  "desc": "M2: F22F power lead reverts to a generic phrase"
+ },
+ {
+  "id": "M601",
+  "file": "Rules/World-Systems/F22F-Facility-Service-Capacity.md",
+  "op": "replace",
+  "old": "G-043 Plumbing fundamentals, or DZ-G-051 for a lined hand-dug well (F22D 6.4)",
+  "new": "plumbing or well competency",
+  "expect": "caught",
+  "desc": "M2: F22F water lead reverts to a generic phrase"
+ },
+ {
+  "id": "M602",
+  "file": "Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md",
+  "op": "replace",
+  "old": "Cents, halves up (as F18C). No value changes.",
+  "new": "Cents, half to even. No value changes.",
+  "expect": "caught",
+  "desc": "M2: F22G rounding convention changed (RF-67)"
  }
 ]

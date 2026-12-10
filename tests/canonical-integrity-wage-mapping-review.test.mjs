@@ -86,7 +86,8 @@ test('source facts for the competency-level and Signal Lost questions hold in th
 test('DR-12 and RF-62 to RF-68 are recorded with their classes; RF-58 stays blocking', () => {
   assert.match(reg, /DR-12[^\n]*Author decision: approved provisionally 2026-12-09, Option B[^\n]*not validated, fully reconciled or publication-ready/);
   const B = /Closed \(RF-62, 2026-12-09\) \|$/, SB = /Closed \(RF-64, 2026-12-09\) \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 62: B, 63: N, 64: SB, 65: N, 66: N, 67: N, 68: N };
+  const M2 = /Closed \(M2, 2026-12-10\) \|$/;
+  const cls = { 62: B, 63: N, 64: SB, 65: M2, 66: N, 67: M2, 68: N };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);
