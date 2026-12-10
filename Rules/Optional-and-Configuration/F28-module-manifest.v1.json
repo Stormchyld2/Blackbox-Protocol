@@ -8,7 +8,7 @@
     "branch": "qs01-publication-reconciliation-mainline",
     "commit": "54f6ab10eb38d3c91eb633a8a207a545577924df",
     "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-    "blobSha": "72dca97792e35e67d5cdf8a690a6dc41ad369e6e",
+    "blobSha": "4a524600d04f8813af1b0d6b33928b695dcec0ad",
     "authority": "F28 with owner-rule sources; F27 governs layers/packages; F31 governs executable implementation"
   },
   "invariants": [
@@ -597,8 +597,8 @@
       "sourceFiles": [
         {
           "path": "Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md",
-          "blobSha": "72dca97792e35e67d5cdf8a690a6dc41ad369e6e",
-          "version": "git:72dca97792e35e67d5cdf8a690a6dc41ad369e6e"
+          "blobSha": "4a524600d04f8813af1b0d6b33928b695dcec0ad",
+          "version": "git:4a524600d04f8813af1b0d6b33928b695dcec0ad"
         }
       ]
     },
@@ -2399,7 +2399,7 @@
       "presetValues": {
         "quickStart": "Guided ticks",
         "casual": "Compact ticks",
-        "standard": "Integer shortage ticks",
+        "standard": "Whole-day shortage lookup",
         "advanced": "Fractional accounting",
         "simulation": "Fractional accounting",
         "custom": "Compatible accounting mode"
