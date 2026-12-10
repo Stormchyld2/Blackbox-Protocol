@@ -5995,5 +5995,77 @@
   "new": "if False:",
   "expect": "caught",
   "desc": "RF106: merchant quotes take factor"
+ },
+ {
+  "id": "M647",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "**1.8 ration units**",
+  "new": "**3 ration units**",
+  "expect": "caught",
+  "desc": "C1: EQ-077 rations changed in rule"
+ },
+ {
+  "id": "M648",
+  "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
+  "op": "replace",
+  "old": "A package is never assumed to be one ration unit.",
+  "new": "A package is assumed to be one ration unit.",
+  "expect": "caught",
+  "desc": "C1: package assumed one ration"
+ },
+ {
+  "id": "M649",
+  "file": "World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json",
+  "op": "replace",
+  "old": "\"rationUnitsPerPackage\": \"1.8\"",
+  "new": "\"rationUnitsPerPackage\": \"3\"",
+  "expect": "caught",
+  "desc": "C1: EQ-077 data value changed"
+ },
+ {
+  "id": "M650",
+  "file": "World/Equipment-and-Commerce/DZ-WATER-VESSELS.json",
+  "op": "replace",
+  "old": "\"emptyMassOz\": 40,",
+  "new": "\"emptyMassOz\": 4,",
+  "expect": "caught",
+  "desc": "C4: 5-gal vessel empty mass changed"
+ },
+ {
+  "id": "M651",
+  "file": "tools/integrity/packaged_food.py",
+  "op": "replace",
+  "old": "if q < 0 or q > D(v[\"capacityQuarts\"]):",
+  "new": "if q < 0:",
+  "expect": "caught",
+  "desc": "C4: capacity check removed"
+ },
+ {
+  "id": "M652",
+  "file": "tools/integrity/packaged_food.py",
+  "op": "replace",
+  "old": "a = min(a, s, cap - d)",
+  "new": "a = min(a, s)",
+  "expect": "caught",
+  "desc": "C4: transfer ignores destination capacity"
+ },
+ {
+  "id": "M653",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "emptying a vessel removes the water mass and keeps the vessel's empty mass",
+  "new": "emptying a vessel removes the water mass and the vessel's empty mass",
+  "expect": "caught",
+  "desc": "C4: emptying removes container mass"
+ },
+ {
+  "id": "M654",
+  "file": "World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json",
+  "op": "replace",
+  "old": "\"status\": \"pending reference\"",
+  "new": "\"status\": \"approved\"",
+  "expect": "caught",
+  "desc": "C2: pending reference promoted"
  }
 ]
