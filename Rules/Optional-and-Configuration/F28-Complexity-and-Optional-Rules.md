@@ -127,7 +127,7 @@ Source authority: [R01–R06](../../Development/DESIGN-NOTES.md#core-resolution-
 | F12C minor NPCs and NPC Groups | Available GM abstraction | Available | Available | Available | Available | Independent GM selection |
 | F12C force clashes | Optional provisional use | Same | Same | Same | Same | Explicit opt-in |
 | F13 HP, severity, stability, deterioration, consciousness | Guided | Compact | HP and primary condition | Individual injury records | Advanced plus care capacity | Core outcomes; independent records |
-| F13/F14/F12B stacked injury, stress and condition penalties | Not specified | Not specified | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, no cap | Cumulative, no cap | Per base preset |
+| F13/F14/F12B stacked injury, stress and condition penalties | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, combined cap −30; feasibility on raw sum first | Cumulative, no cap | Cumulative, no cap | Follows selected modules |
 | F13 exposure, falls, recovery, stamina | Guided if relevant | Compact | Core | Detailed care/rest records | Provider, supply and time ledger | Core outcomes; compatible detail |
 | F13A lingering injuries | Proposed; off | Off | Off | Off | Off | Authorized playtest only |
 | F14 stress, resilience, bands, recovery | Guided | Compact | Stress and current band | Distinct event records | Longitudinal records and support availability | Core outcomes; compatible detail |
