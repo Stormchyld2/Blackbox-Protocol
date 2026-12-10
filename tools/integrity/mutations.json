@@ -5532,7 +5532,7 @@
   "id": "M595",
   "file": "Rules/World-Systems/F20-Survival-and-Resources.md",
   "op": "replace",
-  "old": "and it derives no mass: the mass of water is not defined by this rule.",
+  "old": "and it derives no mass: the mass of water is not defined by this rule (the carry-capacity document section 7 item 3; RF-103).",
   "new": "and one quart weighs 2 lb.",
   "expect": "caught",
   "desc": "RF-103: water planning unit invents a mass"
@@ -5734,5 +5734,32 @@
   "new": "generic Small class, 400 base hours, crew 2",
   "expect": "caught",
   "desc": "G2: shed base hours changed"
+ },
+ {
+  "id": "M618",
+  "file": "Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md",
+  "op": "replace",
+  "old": "never a separate animal ledger",
+  "new": "tracked in a separate animal ledger",
+  "expect": "caught",
+  "desc": "G5: animal water gets its own ledger"
+ },
+ {
+  "id": "M619",
+  "file": "Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md",
+  "op": "replace",
+  "old": "which derives no mass",
+  "new": "which derives one pound per unit",
+  "expect": "caught",
+  "desc": "G5: water ration unit given a mass"
+ },
+ {
+  "id": "M620",
+  "file": "Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md",
+  "op": "replace",
+  "old": "one US quart is one water ration unit",
+  "new": "one US gallon is one water ration unit",
+  "expect": "caught",
+  "desc": "G5: GM-09 water unit changed"
  }
 ]
