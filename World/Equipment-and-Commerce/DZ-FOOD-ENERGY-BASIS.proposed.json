@@ -6,8 +6,8 @@
   "DZ-LOCAL-073": "1.7 oz (48.1941893125 g) per cracker with the USDA matzo analog; a standardized catalogue reference, not a universal historical weight",
   "DZ-LOCAL-140": "the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell needs a separately established edible-yield conversion and the shucked value is never applied to gross in-shell weight"
  },
- "decisionNote": "The four approved catalogue interpretations do not approve the 26 records: every record stays Proposed pending substantive review.",
- "status": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values",
+ "decisionNote": "C5 (author, 2026-12-10): approval conditional on individual verification; all records passed: 23 with verified energy values, 2 not human food (no ration units), the remainder convert by identified contents. The four earlier interpretations are preserved.",
+ "status": "Approved (author, 2026-12-10, C5) after individual verification; salt carries no caloric value; animal feed and hay give no ration units",
  "method": "rations per sale unit = kcal per sale unit / 2,000; energy equivalence only, not nutritional adequacy; values unrounded",
  "noPriceChange": true,
  "foods": [
@@ -17,7 +17,9 @@
    "saleUnit": "lb",
    "valueKind": "not human food",
    "variants": [],
-   "status": "Proposed",
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: not human food; gives no ration units",
+   "rationUnits": "none",
    "notes": "Fodder is not a human ration, so no human energy value applies. Livestock feeding uses the F20A grain row and the hen feed table, not this conversion."
   },
   {
@@ -40,7 +42,8 @@
     }
    ],
    "notes": "Cooked or dried carrots are different records and are not covered.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-036",
@@ -62,7 +65,8 @@
     }
    ],
    "notes": "Rehydrated or stewed apples are not covered.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-038",
@@ -84,7 +88,8 @@
     }
    ],
    "notes": "Unsweetened or other berries differ; the value is for the sweetened blueberry record only.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-039",
@@ -106,7 +111,8 @@
     }
    ],
    "notes": "Shares the Salted fish record; a lean white fish. Fattier dried fish holds more energy.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-040",
@@ -118,7 +124,8 @@
    "valueKind": "by identified contents",
    "variants": [],
    "notes": "No single value: the catalogue lot must record its ingredients, so it converts by the identified ingredient's record. A lot with no identified contents is not a valid lot under its own definition and has no conversion.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-041",
@@ -167,7 +174,8 @@
     }
    ],
    "notes": "Converts by the fruit the lot records. The four references bracket 240 to 317 kcal per 100 g; no mixed-fruit average is invented.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-042",
@@ -198,7 +206,8 @@
     }
    ],
    "notes": "Beef jerky is the approved default reference. Cured dried beef (153 kcal per 100 g) is kept as a documented alternative variant. The two are different preparation methods and are not interchangeable.",
-   "status": "Proposed",
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment",
    "approvedInterpretation": "beef jerky is the default reference (410 kcal per 100 g, 1 lb); cured dried beef is a documented alternative variant; the two are not interchangeable"
   },
   {
@@ -221,7 +230,8 @@
     }
    ],
    "notes": "Very low energy per pound.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-053",
@@ -243,7 +253,8 @@
     }
    ],
    "notes": "Density is from CAMEO (Museum of Fine Arts, Boston), not from the nutrient record. A quart is a large quantity: the energy is in oil, which is not a complete food.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-059",
@@ -274,7 +285,8 @@
     }
    ],
    "notes": "Converts by the species caught; the two references bracket lean and fatty fish. Whole-fish edible yield was not retrieved, so a pound of whole fish is not covered.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-060",
@@ -323,7 +335,8 @@
     }
    ],
    "notes": "Converts by the vegetable; the references span 18 to 41 kcal per 100 g. Starchy vegetables (potatoes) are already in the approved table.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-065",
@@ -345,7 +358,8 @@
     }
    ],
    "notes": "",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-073",
@@ -367,7 +381,8 @@
     }
    ],
    "notes": "USDA holds no hardtack record, so a flour-and-water cracker is used as an analog. Cross-check: the historical Union ration was 9 to 10 crackers a day, which is about 1,800 kcal at this value, close to one ration.",
-   "status": "Proposed",
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment",
    "approvedInterpretation": "1.7 oz (48.1941893125 g) per cracker with the USDA matzo analog; a standardized catalogue reference, not a universal historical weight"
   },
   {
@@ -390,7 +405,8 @@
     }
    ],
    "notes": "Cheddar stands in for hard cheese in general.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-075",
@@ -398,7 +414,9 @@
    "saleUnit": "lb",
    "valueKind": "not human food",
    "variants": [],
-   "status": "Proposed",
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: not human food; gives no ration units",
+   "rationUnits": "none",
    "notes": "Hay is livestock fodder. F20A counts it as forage acres and winter stored feed, not as human rations."
   },
   {
@@ -421,7 +439,8 @@
     }
    ],
    "notes": "",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-083",
@@ -443,7 +462,8 @@
     }
    ],
    "notes": "Energy 278 kcal per 100 g (calculated, not analytical).",
-   "status": "Proposed",
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment",
    "approvedInterpretation": "the standard catalogue jar is 16 oz (1 lb, 453.59237 g) of net edible contents, 278 kcal per 100 g; container weight is excluded from nutrition and counted in inventory weight where applicable; a catalogue sale-unit definition, not a USDA packaging specification"
   },
   {
@@ -466,7 +486,8 @@
     }
    ],
    "notes": "Cooked or dried onions are not covered.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-105",
@@ -488,7 +509,8 @@
     }
    ],
    "notes": "Other pickled vegetables vary; this is the cucumber record only.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-110",
@@ -510,7 +532,8 @@
     }
    ],
    "notes": "A canned fruit record stands in for preserved fruit; the syrup strength varies.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-123",
@@ -532,7 +555,8 @@
     }
    ],
    "notes": "No energy; salt is a preservative and a seasoning, not a ration.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-124",
@@ -554,7 +578,8 @@
     }
    ],
    "notes": "Shares the Dried fish record.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-140",
@@ -576,7 +601,8 @@
     }
    ],
    "notes": "Clams stand in for shellfish. Shellfish sold in the shell needs a separately established edible-yield conversion; the shucked-meat value must not be applied to gross in-shell weight.",
-   "status": "Proposed",
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment",
    "approvedInterpretation": "the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell needs a separately established edible-yield conversion and the shucked value is never applied to gross in-shell weight"
   },
   {
@@ -599,7 +625,8 @@
     }
    ],
    "notes": "Lox is a mild-cure product; hot-smoked dry fish would hold more energy.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   },
   {
    "id": "DZ-LOCAL-155",
@@ -621,7 +648,8 @@
     }
    ],
    "notes": "Low energy; a condiment and preservative.",
-   "status": "Proposed"
+   "status": "Approved (author 2026-12-10, C5)",
+   "verification": "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
   }
  ],
  "counts": {

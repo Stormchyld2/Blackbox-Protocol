@@ -1,10 +1,10 @@
 {
  "status": "classification record; records existing approvals, promotes nothing",
  "summary": {
-  "documents": 84,
+  "documents": 83,
   "approved_canonical": 10,
   "requires_reconciliation": 4,
-  "requires_author_approval": 62,
+  "requires_author_approval": 61,
   "superseded": 3,
   "rejected": 0,
   "reference_only": 5,
@@ -359,12 +359,6 @@
    "decisionOwner": "creator",
    "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
    "headerEvidence": "Proposed; observations of the existing economy, not target bands; nothing is approved or adjusted"
-  },
-  "World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json": {
-   "class": "requires_author_approval",
-   "decisionOwner": "creator",
-   "rationale": "Proposed by this audit under creator decisions; numbers need creator approval.",
-   "headerEvidence": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values"
   },
   "World/Equipment-and-Commerce/DZ-FOOD-PRICE-COMPARISON.proposed.json": {
    "class": "requires_author_approval",

@@ -297,7 +297,7 @@ test('RF-103 editorial: packages count once at gross catalogue mass, days of sup
   assert.ok(cat.every((p) => !p.resource_conversion), 'no ration conversion assigned');
   assert.match(f20, /thresholds water 2\/3\/5 days and food 4\/7\/21 days/);
   const rf = rd('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md').split('\n').find((l) => l.startsWith('| RF-103 |'));
-  for (const w2 of ['C1', 'C2', 'C4', 'C5', 'deferred', 'unapproved until verified individually', 'DZ-LOCAL-158']) assert.ok(rf.includes(w2), w2);
+  for (const w2 of ['C1', 'C2', 'C4', 'C5', 'deferred', 'C5 closed 2026-12-10', 'DZ-LOCAL-158']) assert.ok(rf.includes(w2), w2);
   assert.ok(rf.endsWith('| Nonblocking, deferred |'));
 });
 

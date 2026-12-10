@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """DR-01 (author decision 2026-12-08, Option B with safeguards): proposed energy bases for the Dead Zone catalogue foods that had none.
-Method (approved): rations per sale unit = kcal per sale unit / 2,000. Every value here stays PROPOSED until the author reviews it; RF-12 stays open.
+Method (approved): rations per sale unit = kcal per sale unit / 2,000. Author-approved 2026-12-10 (C5) after individual verification of each record; RF-12 closed.
 Ration-equivalents are energy equivalents only: they say nothing about protein, fat, micronutrients, variety or safety (complete adequacy is not implied).
 No food price, BVU valuation or era price is read or changed here. Values are exact decimals and are never rounded in the data file.
 Source records are USDA FoodData Central (FDC) SR Legacy records, read 2026-12-08 through portal-data/external/<FDC id>, unless a mirror is named.
@@ -54,7 +54,7 @@ def row(cid, name, unit, grams, grams_basis, choices, state, notes, kind="single
         rec, src, k100, yld = R[key]
         kcal = k100 * grams / D(100)
         variants.append({"label": label, "record": rec, "source": src, "kcalPer100g": str(k100), "edibleYield": yld, "kcalPerSaleUnit": str(kcal), "rationsPerSaleUnit": str(kcal / KCAL_PER_RATION)})
-    return {"id": cid, "name": name, "saleUnit": unit, "gramsPerSaleUnit": str(grams), "saleUnitDefinition": grams_basis, "preparationState": state, "valueKind": kind, "variants": variants, "notes": notes, "status": "Proposed"}
+    return {"id": cid, "name": name, "saleUnit": unit, "gramsPerSaleUnit": str(grams), "saleUnitDefinition": grams_basis, "preparationState": state, "valueKind": kind, "variants": variants, "notes": notes, "status": APPROVED_STATUS, "verification": VERIFICATION}
 
 
 def rows():
@@ -88,9 +88,9 @@ def rows():
      row("DZ-LOCAL-142", "Smoked fish", "lb", LB_G, "1 avoirdupois lb = 453.59237 g", [("chinook salmon, smoked (lox)", "lox")], "smoked, regular", "Lox is a mild-cure product; hot-smoked dry fish would hold more energy."),
      row("DZ-LOCAL-155", "Vinegar", "US qt", qt_vinegar, "1 US qt = 4 cups of 239 g (FDC portion weight)", [("cider vinegar", "cider_vinegar")], "liquid", "Low energy; a condiment and preservative."),
     ]
-    out.append({"id": "DZ-LOCAL-001", "name": "Animal feed", "saleUnit": "lb", "valueKind": "not human food", "variants": [], "status": "Proposed",
+    out.append({"id": "DZ-LOCAL-001", "name": "Animal feed", "saleUnit": "lb", "valueKind": "not human food", "variants": [], "status": APPROVED_STATUS, "verification": VERIFICATION_NON_FOOD, "rationUnits": "none",
                 "notes": "Fodder is not a human ration, so no human energy value applies. Livestock feeding uses the F20A grain row and the hen feed table, not this conversion."})
-    out.append({"id": "DZ-LOCAL-075", "name": "Hay", "saleUnit": "lb", "valueKind": "not human food", "variants": [], "status": "Proposed",
+    out.append({"id": "DZ-LOCAL-075", "name": "Hay", "saleUnit": "lb", "valueKind": "not human food", "variants": [], "status": APPROVED_STATUS, "verification": VERIFICATION_NON_FOOD, "rationUnits": "none",
                 "notes": "Hay is livestock fodder. F20A counts it as forage acres and winter stored feed, not as human rations."})
     out.sort(key=lambda r: r["id"])
     for r in out:
@@ -99,6 +99,9 @@ def rows():
     return out
 
 
+APPROVED_STATUS = "Approved (author 2026-12-10, C5)"
+VERIFICATION = "Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment"
+VERIFICATION_NON_FOOD = "Verified 2026-12-10: not human food; gives no ration units"
 APPROVED = {
     "DZ-LOCAL-042": "beef jerky is the default reference (410 kcal per 100 g, 1 lb); cured dried beef is a documented alternative variant; the two are not interchangeable",
     "DZ-LOCAL-083": "the standard catalogue jar is 16 oz (1 lb, 453.59237 g) of net edible contents, 278 kcal per 100 g; container weight is excluded from nutrition and counted in inventory weight where applicable; a catalogue sale-unit definition, not a USDA packaging specification",
@@ -110,8 +113,8 @@ def build():
     rs = rows()
     ok = lambda r: any(v["rationsPerSaleUnit"] for v in r["variants"])
     return {"decision": "DR-01 Option B with safeguards, 2026-12-08; follow-up interpretations approved 2026-12-08",
-            "approvedInterpretations": APPROVED, "decisionNote": "The four approved catalogue interpretations do not approve the 26 records: every record stays Proposed pending substantive review.",
-             "status": "Proposed; nothing here is approved; RF-12 stays open until the author accepts the values",
+            "approvedInterpretations": APPROVED, "decisionNote": "C5 (author, 2026-12-10): approval conditional on individual verification; all records passed: 23 with verified energy values, 2 not human food (no ration units), the remainder convert by identified contents. The four earlier interpretations are preserved.",
+             "status": "Approved (author, 2026-12-10, C5) after individual verification; salt carries no caloric value; animal feed and hay give no ration units",
             "method": "rations per sale unit = kcal per sale unit / 2,000; energy equivalence only, not nutritional adequacy; values unrounded",
             "noPriceChange": True, "foods": rs,
             "counts": {"records": len(rs), "withEnergyValue": sum(1 for r in rs if ok(r)), "byIdentifiedContents": sum(1 for r in rs if r["valueKind"] == "by identified contents"),
