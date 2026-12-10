@@ -301,9 +301,8 @@ test('RF-103 editorial: packages count once at gross catalogue mass, days of sup
   assert.ok(rf.endsWith('| Nonblocking, deferred |'));
 });
 
-test('RF-104: the animal-water realism review is a nonblocking finding and the F19A values stay unchanged', () => {
+test('RF-104: closed by the author decision; F19A 6a is the one water table', () => {
   const rf = rd('Development/Audits/REMAINING-FINDINGS-REGISTER-2026-12-08.md').split('\n').find((l) => l.startsWith('| RF-104 |'));
-  assert.ok(rf && rf.endsWith('| Nonblocking, deferred |'));
-  assert.match(rf, /no new value assigned/);
-  assert.match(rd('Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md'), /needs \*\*4 food ration units and 4 water ration units per day\*\* \(a person needs 1 of each, F20\)/);
+  assert.ok(rf && rf.endsWith('| Closed (RF104, 2026-12-10) |'));
+  assert.match(rd('Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md'), /## 6a\. Animal water reference table \(author-approved 2026-12-10, RF-104\)/);
 });

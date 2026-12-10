@@ -9,20 +9,21 @@ from decimal import Decimal as D
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import agri_model as AM
+import animal_water as AW  # RF-104: one authoritative daily water table shared with F19A
 ROOT = Path(__file__).resolve().parents[2]
 K = D(4)  # approved D13 scale constant
 QUARTERS = (1, 2, 3, 4)
 # Per animal (hen: per hen) per year. SOURCE: USU Extension small-farm forage page (hay and AUM), Univ. of Delaware backyard layer fact sheet (feed, eggs). Rest ASSUMPTION.
 LIVESTOCK = {
-    "draft animal":  {"forageAcres": D(1), "careHoursPerDay": D(2), "waterUnitsPerDay": D(8), "mortality": D("0.02"), "birthsPerFemale": D("0.5"), "weanSurvival": D("0.85"), "foodKcalYear": 0, "quarterShare": None,
+    "draft animal":  {"forageAcres": D(1), "careHoursPerDay": D(2), "waterUnitsPerDay": AW.quarts_per_day("draft animal"), "mortality": D("0.02"), "birthsPerFemale": D("0.5"), "weanSurvival": D("0.85"), "foodKcalYear": 0, "quarterShare": None,
                       "src": "forage: USU Extension, horse up to 1 head per fertile non-irrigated acre, hay 0.5 ton a month; care 2 h/day is ASSUMPTION (0.25 worker-day)"},
-    "dairy cow":     {"forageAcres": D(2), "careHoursPerDay": D("1.5"), "waterUnitsPerDay": D(8), "mortality": D("0.03"), "birthsPerFemale": D(1), "weanSurvival": D("0.85"), "foodKcalYear": 300 * 5200,
+    "dairy cow":     {"forageAcres": D(2), "careHoursPerDay": D("1.5"), "waterUnitsPerDay": AW.quarts_per_day("dairy cow"), "mortality": D("0.03"), "birthsPerFemale": D(1), "weanSurvival": D("0.85"), "foodKcalYear": 300 * 5200,
                       "quarterShare": (D("0.15"), D("0.35"), D("0.30"), D("0.20")), "src": "forage: USU Extension cattle 1 head per acre only on fertile land, hay 0.4 ton a month; 2 acres is the reference default; milk 5,200 kcal x 300 days ASSUMPTION"},
-    "goat":          {"forageAcres": D("0.2"), "careHoursPerDay": D("0.5"), "waterUnitsPerDay": D(1), "mortality": D("0.05"), "birthsPerFemale": D("1.5"), "weanSurvival": D("0.80"), "foodKcalYear": 250 * 1500,
+    "goat":          {"forageAcres": D("0.2"), "careHoursPerDay": D("0.5"), "waterUnitsPerDay": AW.quarts_per_day("goat"), "mortality": D("0.05"), "birthsPerFemale": D("1.5"), "weanSurvival": D("0.80"), "foodKcalYear": 250 * 1500,
                       "quarterShare": (D("0.20"), D("0.35"), D("0.30"), D("0.15")), "src": "forage: USU Extension goats 5 to 10 head per acre on fertile non-irrigated land, hay 0.1 ton a month; milk 1,500 kcal x 250 days ASSUMPTION"},
-    "sheep":         {"forageAcres": D("0.2"), "careHoursPerDay": D("0.25"), "waterUnitsPerDay": D(1), "mortality": D("0.05"), "birthsPerFemale": D("1.2"), "weanSurvival": D("0.85"), "foodKcalYear": 50000,
+    "sheep":         {"forageAcres": D("0.2"), "careHoursPerDay": D("0.25"), "waterUnitsPerDay": AW.quarts_per_day("sheep"), "mortality": D("0.05"), "birthsPerFemale": D("1.2"), "weanSurvival": D("0.85"), "foodKcalYear": 50000,
                       "quarterShare": (D("0"), D("0.20"), D("0.30"), D("0.50")), "src": "forage: USU Extension sheep 5 to 10 head per acre, hay 0.1 ton a month; about one 50,000 kcal lamb per ewe-year is ASSUMPTION; wool has no value here (open)"},
-    "laying hen":    {"forageAcres": D(0), "careHoursPerDay": D("0.04"), "waterUnitsPerDay": D("0.1"), "mortality": D("0.20"), "birthsPerFemale": D(0), "weanSurvival": D(0), "foodKcalYear": 209 * 70,
+    "laying hen":    {"forageAcres": D(0), "careHoursPerDay": D("0.04"), "waterUnitsPerDay": AW.quarts_per_day("laying hen"), "mortality": D("0.20"), "birthsPerFemale": D(0), "weanSurvival": D(0), "foodKcalYear": 209 * 70,
                       "quarterShare": (D("0.15"), D("0.30"), D("0.30"), D("0.25")), "feedLbYear": D(80), "src": "SOURCE Univ. of Delaware: about 209 eggs and 78 to 83 lb of feed per hen-year, 4.5 lb feed per dozen; 70 kcal per egg ASSUMPTION"},
 }
 FRESH_SPOILAGE = D("0.10")   # ASSUMPTION: share of fresh milk, eggs and meat lost before use unless preserved
@@ -39,7 +40,7 @@ def per_animal(name):
     feed_rations = D(s.get("feedLbYear", 0)) * D(AM.CROPS["grain"]["kcalLb"]) / AM.KCAL_PER_RATION
     care_days = s["careHoursPerDay"] * 365 / AM.HOURS_PER_WORKDAY
     return {"grossRationsYear": str(gross.quantize(D("1"))), "usableRationsYear": str(usable.quantize(D("1"))), "forageAcres": str(s["forageAcres"]), "grainRationsGivenUpIfForageWereGrain": str(forage_given_up.quantize(D("1"))),
-            "grainFeedRations": str(feed_rations.quantize(D("1"))), "careWorkerDaysYear": str(care_days.quantize(D("1"))), "waterUnitsYear": str((s["waterUnitsPerDay"] * 365).quantize(D("1"))),
+            "grainFeedRations": str(feed_rations.quantize(D("1"))), "careWorkerDaysYear": str(care_days.quantize(D("1"))), "waterUnitsYear": str(s["waterUnitsPerDay"] * 365),
             "calorieNetPositive": usable > forage_given_up + feed_rations, "mortality": str(s["mortality"]), "weanedOffspringPerFemaleYear": str((s["birthsPerFemale"] * s["weanSurvival"]).quantize(D("0.01"))),
             "quarterShare": None if s["quarterShare"] is None else [str(q) for q in s["quarterShare"]]}
 

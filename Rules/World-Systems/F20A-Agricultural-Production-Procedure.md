@@ -111,7 +111,7 @@ Livestock are a supplement, not the staple. Reference defaults per animal (from 
 | sheep | 0.2 | 11 | 365 | 0.05 | 1.02 | 22 |
 | laying hen | 0 | 2 | 36 | 0.20 | 0.00 | 6 |
 
-- **Feed and water:** forage acres come from the holding; hens need bought or grown grain (60 rations a year each). Water is counted in units per year and is a care obligation (F20 water).
+- **Feed and water:** forage acres come from the holding; hens need bought or grown grain (60 rations a year each). Water is counted in units per year and is a care obligation (F20 water). The daily water per animal is the shared table in F19A section 6a (draft cattle 44, milking cow 100, goat 8, sheep 6, laying hen 0.3 US quarts a day, author-approved 2026-12-10); the annual figure is that value times 365 at reference conditions, exact and unrounded (draft cattle 16,060, milking cow 36,500, goat 2,920, sheep 2,190, laying hen 109.5), and conditions already counted day by day are not applied again. These are standardized gameplay references.
 - **Seasons:** output and births follow the quarter shares in the tool (dairy and goats peak in spring and summer, sheep lamb in spring, hens lay mostly in spring and summer). Winter needs stored feed; without it treat the animal as underfed.
 - **Underfeeding:** fed at least three quarters (three quarters exactly counts): full output. Below half: output 40%, no births that year, mortality doubled. From one half up to three quarters (one half exactly counts): output 75%. The calculation tool applies exactly this step rule.
 - **Losses:** annual mortality above, plus the 10% carry loss for stored products. Usable output is gross output less processing and spoilage.
