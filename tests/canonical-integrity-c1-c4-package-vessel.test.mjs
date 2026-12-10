@@ -23,15 +23,22 @@ test('servings and advertised duration are not ration quantities; sources are ci
   assert.ok(r.sources.length >= 2 && r.sources.every((s) => s.url.startsWith('https://')));
   assert.match(f20, /the bars are servings, and the three-day label is an advertised duration/);
 });
-test('EQ-078 has no approved ration value (variation reported) and no implicit conversion exists', () => {
+test('EQ-078 (C2) is the approved kidney-bean median: 0.172125 a can, 2.0655 a case, variation documented', () => {
   const r = pk.records.find((x) => x.archetype === 'EQ-078');
-  assert.equal(r.status, 'pending reference'); assert.ok(!('rationUnitsPerPackage' in r));
-  const per = r.candidates.map((c) => Number(c.rationUnitsPerCan));
+  assert.equal(r.status, 'approved'); assert.equal(r.rationUnitsPerPackage, '2.0655'); assert.equal(r.rationUnitsPerCan, '0.172125');
+  assert.equal(Number(r.rationUnitsPerCan) * r.cans, Number(r.rationUnitsPerPackage));
+  assert.equal(Number(r.kcalPerCan), (425 * 81) / 100); assert.equal(Number(r.totalKcal), 4131);
+  const per = r.variationCandidates.map((c) => Number(c.rationUnitsPerCan));
   assert.ok(Math.max(...per) / Math.min(...per) > 2.4);
-  for (const c of r.candidates) assert.equal(Number(c.rationUnitsPerCan), (c.contentsG * c.kcalPer100g) / 100 / 2000);
-  assert.throws(() => py('print(json.dumps(S(P.package_rations("EQ-078",1))))'));
+  assert.ok(per.sort((a, b) => a - b)[1] === Number(r.rationUnitsPerCan), 'reference is the median');
+  assert.match(r.selectionRationale, /median/); assert.match(r.specificProducts, /own canonical conversion/);
+  for (const c of r.variationCandidates) assert.equal(Number(c.rationUnitsPerCan), (c.contentsG * c.kcalPer100g) / 100 / 2000);
+  assert.equal(Number(py('print(json.dumps(S(P.package_rations("EQ-078",1))))')), 2.0655);
+  assert.equal(Number(py('print(json.dumps(S(P.package_rations("EQ-078",2.5))))')), 5.16375);
   assert.throws(() => py('print(json.dumps(S(P.package_rations("EQ-999",1))))'));
-  assert.match(f20, /the GM invents none/);
+  assert.match(f20, /2\.0655 ration units/); assert.match(f20, /the GM invents none/);
+  // purchase to days of supply to depletion for a party of 3 eating two cases
+  assert.equal(Number(py('print(json.dumps(S(P.days_of_supply(P.package_rations("EQ-078",2),3))))')), 1.377);
 });
 test('gross catalogue masses are preserved and a partly eaten package keeps its mass until empty', () => {
   const m = Object.fromEntries(core.map((p) => [p.id, p.weight_oz]));
@@ -68,11 +75,11 @@ test('no water above capacity, water counted once, transfers conserve quantity',
   assert.deepEqual(t.map(Number), [8, 4, 2, 12]); // destination free capacity 2; 12 quarts before and after
   assert.deepEqual(py('s,d,a=P.transfer(1,0,4,5); print(json.dumps([S(s),S(d)]))').map(Number), [0, 1]);
 });
-test('rules and register: F20 item 8, vessel text in the carry-capacity document, RF-103 C1/C4 closed, C2/C5 open', () => {
-  assert.match(f20, /8\. \*\*Packaged food \(author-approved 2026-12-10, C1\)\.\*\* A package is never assumed to be one ration unit/);
+test('rules and register: F20 item 8, vessel text in the carry-capacity document, RF-103 C1/C2/C4 closed', () => {
+  assert.match(f20, /8\. \*\*Packaged food \(author-approved 2026-12-10, C1 and C2\)\.\*\* A package is never assumed to be one ration unit/);
   assert.match(carry, /A container is acquired empty unless its record or the declared fiction says otherwise/);
   assert.match(carry, /emptying a vessel removes the water mass and keeps the vessel's empty mass/);
   assert.match(carry, /water barrel 30 US gal \(120 quarts\), 78 lb empty/);
   const row = rf.split('\n').find((l) => l.startsWith('| RF-103 |'));
-  assert.match(row, /C1 closed 2026-12-10/); assert.match(row, /C4 closed 2026-12-10/); assert.match(row, /C2 canned case/); assert.match(row, /Nonblocking, deferred \|$/);
+  assert.match(row, /C1 closed 2026-12-10/); assert.match(row, /C4 closed 2026-12-10/); assert.match(row, /C2 closed 2026-12-10/); assert.match(row, /Nonblocking, deferred \|$/);
 });

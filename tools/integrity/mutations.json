@@ -6063,10 +6063,10 @@
   "id": "M654",
   "file": "World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json",
   "op": "replace",
-  "old": "\"status\": \"pending reference\"",
-  "new": "\"status\": \"approved\"",
+  "old": "\"rationUnitsPerPackage\": \"2.0655\"",
+  "new": "\"rationUnitsPerPackage\": \"3.009\"",
   "expect": "caught",
-  "desc": "C2: pending reference promoted"
+  "desc": "C2: case reference changed to the chili candidate (retargeted 2026-12-10)"
  },
  {
   "id": "M655",
@@ -6094,5 +6094,14 @@
   "new": "\"status\": APPROVED_STATUS}",
   "expect": "caught",
   "desc": "C5: approved record without verification"
+ },
+ {
+  "id": "M658",
+  "file": "World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json",
+  "op": "replace",
+  "old": "\"rationUnitsPerCan\": \"0.172125\",\n   \"totalKcal\"",
+  "new": "\"rationUnitsPerCan\": \"0.0993600\",\n   \"totalKcal\"",
+  "expect": "caught",
+  "desc": "C2: per-can reference changed to the soup candidate"
  }
 ]

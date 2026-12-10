@@ -2589,7 +2589,7 @@
   },
   {
    "path": "Rules/World-Systems/F20-Survival-and-Resources.md",
-   "minBytes": 11471,
+   "minBytes": 11687,
    "headings": [
     "F20 Survival and Resources",
     "Resource accounting",
@@ -3222,7 +3222,7 @@
   },
   {
    "path": "World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json",
-   "minBytes": 4041,
+   "minBytes": 4750,
    "topLevelKeys": [
     "decision",
     "method",
