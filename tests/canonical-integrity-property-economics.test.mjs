@@ -62,7 +62,7 @@ test('RF-99: ordinary Core rent is never a second charge; Signal Lost and Dead Z
   assert.match(f22g, /does \*\*not\*\* become an additional lifestyle expense/);
   assert.match(f22g, /no mortgage or property-financing mechanic is added/);
   assert.match(row('RF-99')[6], /^Closed \(RF-99, 2026-12-09\)$/);
-  assert.match(row('RF-95')[6], /^Nonblocking, deferred$/);
+  assert.match(row('RF-95')[6], /^Closed \(G2, 2026-12-10\)$/);
 });
 
 test('RF-100: repair fractions, project placement, parts and the maintenance boundary', () => {

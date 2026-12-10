@@ -90,12 +90,13 @@ test('RF-01 text: the circular GM approval is gone and the three routes are stat
   assert.match(rd('Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md'), /a starting asset without payment, executable financing or a configuration entry fails/);
 });
 
-test('F22B keeps the financing permission and states that real-property financing is not executable', () => {
+test('F22B no longer permits real-property financing (A-3): cash, lease, custody, possession or claim', () => {
   const b = rd('Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md');
-  assert.match(b, /F22B keeps its permission for a Core purchase to use financing, and nothing here removes it/);
-  assert.match(b, /Real-property financing is therefore \*\*not executable\*\*/);
-  assert.match(b, /Minimum author decision/);
-  assert.match(b, /purchase \(financing only where F18B has an eligible category/);
+  assert.match(b, /\*\*Real property is not financed in any era\.\*\*/);
+  assert.match(b, /A property is bought \*\*for cash\*\*/);
+  assert.match(b, /F22B no longer permits a financed Core purchase/);
+  assert.match(b, /purchase for cash \(no real-property financing, section 6\)/);
+  assert.doesNotMatch(b, /keeps its permission/);
   assert.match(b, /plus the recorded \*\*land quote\*\*/);
 });
 
@@ -109,11 +110,11 @@ test('STARTING-INVENTORIES line 11 agrees with F18 D1 and the approved starting-
   assert.match(rd('Rules/World-Systems/F18-Economics-and-Trade.md'), /Signal Lost: \*\*\$1,500\*\*/);
 });
 
-test('register: RF-01 and RF-08 closed individually, RF-95 open and nonblocking, blocking count 13 before N-1 to N-6 (15 after)', () => {
+test('register: RF-01 and RF-08 closed individually, RF-95 closed by G2, blocking count 13 before N-1 to N-6 (15 after)', () => {
   assert.ok(row('RF-01')[6].startsWith('Closed (RF-01'));
   assert.ok(row('RF-08')[6].startsWith('Closed (RF-08'));
-  assert.equal(row('RF-95')[6], 'Nonblocking, deferred');
-  assert.match(row('RF-95')[5], /author decision/);
+  assert.equal(row('RF-95')[6], 'Closed (G2, 2026-12-10)');
+  assert.match(row('RF-95')[5], /A-3 applied/);
   const blocking = rf.split('\n').filter((l) => /^\| RF-\d{2,3} /.test(l) && l.split('|').map((x) => x.trim())[6].startsWith('Blocking')).length;
   assert.equal(blocking, 0); // 12 after #152 closed RF-100; before that 13: 13 + RF-99 + RF-100 (N-4, N-5) - RF-57 - RF-99 closed by #151; RF-98 closed with RF-57, never counted separately
 });

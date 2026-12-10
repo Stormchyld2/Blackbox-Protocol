@@ -90,7 +90,7 @@ test('B1 stays deferred in F20C and DR-26B is recorded', () => {
 
 test('RF-79 to RF-85 were reassessed by DR-26C: closed or retained as recorded', () => {
   const C = /Closed \(DR-26C, 2026-12-09\) \|$/, N = /Nonblocking, deferred \|$/;
-  const cls = { 79: C, 80: C, 81: C, 82: C, 83: N, 84: C, 85: C };
+  const cls = { 79: C, 80: C, 81: C, 82: C, 83: /Closed \(G2, 2026-12-10\) \|$/, 84: C, 85: C };
   for (const [n, re] of Object.entries(cls)) {
     const row = rf.split('\n').find((l) => l.startsWith(`| RF-${n} |`));
     assert.ok(row, n);
