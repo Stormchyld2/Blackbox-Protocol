@@ -8,7 +8,7 @@ Designated SRD material will be released under Creative Commons Attribution 4.0 
 - Core D100 resolution, degrees, difficulty, opposed checks and assistance.
 - Seven attributes, derived statistics, general skill names and creation/advancement procedures.
 - Generic competency framework and original neutral examples, not the complete proprietary occupation or competency catalogues.
-- Generic time, action, injury, stress, inventory, resource and project interfaces.
+- Generic time, action, initiative, combat procedure, harm, injury, condition, stress, inventory, resource and project interfaces (no weapon, armor or equipment statistics).
 - Homebrew record templates and compatibility identifiers.
 
 ## Exclusion schedule
